@@ -21,17 +21,17 @@
 ## Kapitoly
 - Predhovor (typst/kapitoly/predhovor.typ) – napísaný 2026-11-17; sľubuje: nezávislé kontroly po častiach, len súdmi potvrdené fakty o žijúcich, začiernenie len podľa originálu.
 - [[kapitoly/kap-01-najstarsie-remeslo]] – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); schválená, **etalón**.
-- [[kapitoly/kap-02-tajne-pismo]] – tajné písmo od Histiaia po al-Kindího; plán čaká na schválenie.
+- [[kapitoly/kap-02-tajne-pismo]] – tajné písmo od Histiaia po al-Kindího; napísaná, čaká na posúdenie.
 
 ## Osoby
-- [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
+- [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
 
 ## Prípady
 - [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
 
 ## Pojmy
-- [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
+- [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
 
 ## Pramene
-- [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]]
+- [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]]
 - Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.

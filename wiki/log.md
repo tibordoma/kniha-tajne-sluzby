@@ -50,3 +50,8 @@
 ## [2026-11-17] etalón + plán | Kap. 1 schválená, plán kap. 2
 - Autor: kap. 1 bez pripomienok → etalón (CLAUDE.md, rozhodnutia.md); hlas.md – 9 úryvkov s komentárom. Obrázky 1280 px z Commons sa nezmenšujú (wikimedia.py upravený). Veľké kontroly po celých častiach.
 - Plán kap. 2 poslaný → [[kapitoly/kap-02-tajne-pismo]].
+
+## [2026-11-17] kapitola | Kap. 2 napísaná
+- Autor poslal 3 AI ilustrácie a „pokračuj“ → plán kap. 2 schválený. Gorgó-AI má v okne aténsku Akropolu s Parthenónom → navrhnutý nový prompt.
+- Rešerš: Perseus (Herodotos), LacusCurtius (Suetonius, Plutarchos, Polybios), archive.org (Aineias Taktikos, Loeb 1923), Wikipédia. Frekvencia písmen v slovenčine vypočítaná z ~500 000 písmen (autorove texty + 2 články sk.wikipedia; API Wikipédie obmedzovalo dopyty).
+- typst: ch02.typ (~6 000 slov), schémy Caesarov posun a Polybiov štvorec v Typste, graf v nastroje/graf_ch02_frekvencia.py, 2 úlohy Vyskúšajte si, 2 kniha-box. 4 obrázky z Commons, licencie v raw/licencie/.

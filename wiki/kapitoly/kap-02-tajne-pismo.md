@@ -1,10 +1,15 @@
 # Kapitola 2 – Tajné písmo: od vytetovanej hlavy po frekvenčnú analýzu
 
-**Stav:** plán poslaný autorovi 2026-11-17, čaká na schválenie.
-**Súbor:** typst/kapitoly/ch02.typ (zatiaľ neexistuje)
+**Stav:** napísaná 2026-11-17 (plán schválený – autor poslal ilustrácie a „pokračuj“), čaká na posúdenie.
+**Súbor:** typst/kapitoly/ch02.typ
 **Časť:** I – Tajomstvá starého sveta
 **Most dnu (z kap. 1):** „…ako ľudia prišli na to, že správu sa dá ukryť alebo zašifrovať, a ako iní ľudia prišli na to, ako ju prečítať aj tak.“ (+ Kautiljovo gúdhalekhja)
-**Most von → kap. 3 (Walsingham):** šifra, ktorej verila Mária Stuartovna, a muž, ktorý ju prečítal frekvenčnou analýzou.
+**Most von → kap. 3 (Walsingham):** posledná veta: „Jeden z nich sedel v Londýne v službách anglickej kráľovnej Alžbety a jeho počítanie písmen rozhodlo o osude inej kráľovnej, ktorá verila, že jej listy nikto neprečíta.“ (Phelippes nemenovaný.) Spomenuté: Cicco Simonetta 1474, Kerckhoffs 1883.
+
+## Čo kapitola zavádza
+Pojem-box: steganografia, šifra a kód. Do slovníka: kryptografia, kľúč, zámena (substitúcia), prešmyk (transpozícia), kryptoanalýza, frekvenčná analýza. [[pojmy/steganografia-kryptografia]] [[pojmy/sifra-kod-kluc]]. Útok hrubou silou – vysvetlený v texte (nie v slovníku). Kerckhoffsova zásada – len spomenutá, podrobne neskôr.
+Osoby: [[osoby/histiaios]], [[osoby/al-kindi]]. Úlohy: Vyskúšajte si 2.1 (Caesar), 2.2 (zámena, kľúč WJXBUGMYKOCVLAISRTEHZNQPFD).
+Kniha a skutočnosť: Poe – Zlatý chrobák; Doyle – Tancujúci panáčikovia.
 
 ## Plán (návrh)
 Úvodná scéna: Súsy, okolo 499 pred n. l. – Histiaios z Milétu na perzskom dvore oholí otrokovi hlavu, vytetuje správu, počká, kým vlasy dorastú; adresát má otroka len oholiť (Herodotos 5, 35).
@@ -17,12 +22,21 @@
 
 Prvky: časová os (starovek + stredovek), 2 – 3 pojmy (zvyšok do slovníka cez #do-slovnika), 2 – 3 ukážky z prameňov, 2 úlohy Vyskúšajte si, graf početnosti písmen, schémy (skytalé, Polybiov štvorec, Caesarov posun), zhrnutie. Bez kariet, bez stavu spisu, bez mapy.
 
-## Obrázky (plán)
-- AI: Histiaios a otrok s vytetovanou hlavou (16 : 9)
-- AI: Gorgó zoškrabuje vosk z tabuľky (16 : 9)
-- AI: al-Kindí v Bagdade počíta písmená (16 : 9)
-- Wikimedia: prvá strana al-Kindího rukopisu; Poeov kryptogram zo Zlatého chrobáka (1843); tancujúci panáčikovia zo Strandu (1903); prípadne rekonštrukcia skytalé
-- Vlastné: graf početnosti písmen v slovenčine (z voľne dostupných textov), schémy
+## Obrázky (stav)
+| súbor | čo | licencia |
+|---|---|---|
+| 02-01-frekvencia-pismen.svg | graf, nastroje/graf_ch02_frekvencia.py | vlastný |
+| 02-03-skytale.jpg | rekonštrukcia skytalé | CC BY-SA 4.0, Burkhard Mücke |
+| 02-05-alkindi-rukopis.png | 1. strana al-Kindího spisu (327 px) | voľné dielo |
+| 02-06-zlaty-chrobak.jpg | Poeov kryptogram | voľné dielo |
+| 02-07-tancujuci-panacikovia.jpg | Paget 1903 (290 px) | voľné dielo |
+| 02-10-histiaios-ai.jpg | AI | prijaté (písmená na hlave nie sú grécke – drobnosť) |
+| 02-11-gorgo-ai.jpg | AI | **chyba: v okne Akropola s Parthenónom** → pregenerovať |
+| 02-12-alkindi-ai.jpg | AI | prijaté |
+Schémy v ch02.typ: Caesarov posun, Polybiov štvorec.
 
-## Overiť pri rešerši
+## Rešerš (stav)
+Overené: Herodotos 5, 35 a 7, 239; Aineias 31; Plutarchos Lys. 19; Polybios 10, 45 – 46; Suetonius Iul. 56, Aug. 88; Wikipédia (Egypt, Mezopotámia, atbaš, Kámasútra, al-Kindí, Ibn ad-Durajhim, al-Kalkašandí, Poe, Doyle). Neoverené z prameňa: Plínius (nepoužitý), nález al-Kindího rukopisu v Istanbule (v texte bez roku), klopací kód cárskych väzňov a vo Vietname (všeobecne známe), Kerckhoffs 1883, Bagdad 762.
+
+## Pôvodný zoznam na overenie
 Herodotos 5, 35 a 7, 239; Aineias Taktikos 31; Plínius (mlieko rastliny ako atrament); Suetonius Iul. 56, Aug. 88; Plutarchos, Lysandros 19; Polybios 10, 45 – 47; Chnumhotep II. a mezopotámska tabuľka (Kahn); Jeremiáš 25, 26 a 51, 41; Kámasútra (64 umení); al-Kindí – názov spisu, nález rukopisu (Istanbul, Süleymaniye), vydanie 1987; Ibn ad-Durajhim, al-Kalkašandí (Subh al-aša, 1412).

@@ -1,0 +1,32 @@
+{
+ "pismen": 502097,
+ "zdroj": "autorove texty (Dejepis 1–4, Záhady 1, Prehistória vzory, Prísne tajné kap. 1 + predhovor) + 2 články sk.wikipedia (Bratislava, Druhá svetová vojna); diakritika zložená (á→a, č→c…), ch = c + h",
+ "frekvencia_percent": {
+  "a": 11.05,
+  "b": 1.62,
+  "c": 3.29,
+  "d": 3.53,
+  "e": 8.44,
+  "f": 0.33,
+  "g": 0.48,
+  "h": 2.43,
+  "i": 7.37,
+  "j": 1.91,
+  "k": 4.15,
+  "l": 4.6,
+  "m": 3.08,
+  "n": 5.98,
+  "o": 9.72,
+  "p": 3.01,
+  "q": 0.0,
+  "r": 5.22,
+  "s": 5.51,
+  "t": 5.1,
+  "u": 3.21,
+  "v": 4.56,
+  "w": 0.09,
+  "x": 0.06,
+  "y": 2.48,
+  "z": 2.78
+ }
+}
