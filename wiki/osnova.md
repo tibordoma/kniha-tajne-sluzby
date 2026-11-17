@@ -1,6 +1,6 @@
-# Osnova knihy – NÁVRH 3 na diskusiu (2026-11-17)
+# Osnova knihy – verzia 3 (2026-11-17)
 
-Stav: návrh, autor ho neschválil. Po schválení sa z každej kapitoly stane stránka `kapitoly/kap-NN-*.md`.
+Stav: rozsah 38 kapitol schválený autorom 2026-11-17. Obsah jednotlivých kapitol sa ešte spresní v pláne každej kapitoly. Pri pláne kapitoly vzniká stránka `kapitoly/kap-NN-*.md`.
 
 Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá polovica sa delí podľa remesla a techniky, pretože postupy studenej vojny a dneška sa ťahajú cez desaťročia a chronológia by z nich urobila kroniku. Československo a Slovensko v texte tam, kde sa to hodí, a samostatne pri odboji a pri ŠtB.
 
@@ -58,6 +58,5 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 
 Príloha: časová os, slovník špiónskeho žargónu, riešenia šifier („Vyskúšajte si“).
 
-## Na rozhodnutie
-- 38 kapitol je blízko veľkého rozsahu (Dejepis 42). Kandidáti na zlúčenie, ak má byť okolo 33: 7 do 8, 6 do 5, 22 + 23, 13 do 9, 37 do 35.
+## Poznámky
 - Názov je rozhodnutý: Prísne tajné – Dejiny špionáže, jej remesla a vynálezov.

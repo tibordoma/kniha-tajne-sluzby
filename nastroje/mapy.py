@@ -65,7 +65,9 @@ class Mapa:
         return self.tr.transform(lon, lat)
 
     def _polygon(self, geom, **kw):
-        geom = geom.intersection(self.orez)
+        if not geom.is_valid:
+            geom = geom.buffer(0)
+        geom = geom.intersection(self.orez).simplify(0.00002)
         if geom.is_empty:
             return
         g = transform(lambda x, y, z=None: self.tr.transform(x, y), geom)
@@ -138,3 +140,96 @@ class Mapa:
     def uloz(self, cesta):
         self.fig.savefig(cesta, format="svg", facecolor=self.fig.get_facecolor())
         plt.close(self.fig)
+
+
+# =====================================================================
+#  PLÁN MESTA z výrezu OpenStreetMap (raw/mapy/osm/<nazov>.geojson,
+#  vytvorí ho nastroje/osm_vyrez.py). V popise mapy uviesť
+#  „Podklad: © prispievatelia OpenStreetMap“.
+# =====================================================================
+PLAN_POZADIE = "#F6F3EE"
+PLAN_PARK = "#E2E6D8"
+PLAN_VODA = "#D5E0E8"
+PLAN_CESTA = "#FFFFFF"
+PLAN_OBRYS = "#CFC8BC"
+SIRKY = {"motorway": 3.2, "trunk": 3.0, "primary": 2.4, "secondary": 1.9, "tertiary": 1.4,
+         "motorway_link": 1.2, "trunk_link": 1.2, "primary_link": 1.2, "secondary_link": 1.0,
+         "tertiary_link": 0.9, "residential": 0.75, "unclassified": 0.75,
+         "living_street": 0.6, "pedestrian": 0.6}
+
+
+class PlanMesta(Mapa):
+    def __init__(self, nazov, rozsah=None, velkost=(16, 11)):
+        with open(os.path.join(RAW, "osm", nazov + ".geojson")) as f:
+            self.data = json.load(f)
+        x0, y0, x1, y1 = rozsah or self.data["bbox"]
+        lon0, lat0 = (x0 + x1) / 2, (y0 + y1) / 2
+        proj = f"+proj=tmerc +lon_0={lon0} +lat_0={lat0} +k=1 +datum=WGS84 +units=m"
+        self.tr = Transformer.from_crs("EPSG:4326", proj, always_xy=True)
+        self.fig = plt.figure(figsize=(velkost[0] / 2.54, velkost[1] / 2.54))
+        self.ax = self.fig.add_axes([0, 0, 1, 1])
+        self.ax.set_axis_off()
+        (ax0, ay0), (ax1, ay1) = self.tr.transform(x0, y0), self.tr.transform(x1, y1)
+        # Rozsah sa prispôsobí pomeru strán obrázka, aby sa mapa nedeformovala.
+        sirka, vyska = ax1 - ax0, ay1 - ay0
+        pomer = velkost[0] / velkost[1]
+        if sirka / vyska > pomer:
+            stred = (ay0 + ay1) / 2; vyska = sirka / pomer; ay0, ay1 = stred - vyska / 2, stred + vyska / 2
+        else:
+            stred = (ax0 + ax1) / 2; sirka = vyska * pomer; ax0, ax1 = stred - sirka / 2, stred + sirka / 2
+        self.ax.set_xlim(ax0, ax1)
+        self.ax.set_ylim(ay0, ay1)
+        self.ax.set_aspect("equal")
+        self.ax.set_facecolor(PLAN_POZADIE)
+        self.fig.patch.set_facecolor(PLAN_POZADIE)
+        self.orez = box(x0 - 0.05, y0 - 0.05, x1 + 0.05, y1 + 0.05)
+
+    def podklad(self, zvyraznit=()):
+        """zvyraznit: názvy objektov (name), ktoré sa vyfarbia farbou knihy."""
+        f = self.data["features"]
+        for druh, farba, z in (("park", PLAN_PARK, 1), ("voda", PLAN_VODA, 2)):
+            for p in f:
+                if p["properties"]["druh"] == druh:
+                    self._polygon(shape(p["geometry"]), facecolor=farba, edgecolor="none", zorder=z)
+        for p in f:
+            if p["properties"]["druh"] == "tok":
+                xs, ys = zip(*[self.p(*q) for q in p["geometry"]["coordinates"]])
+                self.ax.plot(xs, ys, color=PLAN_VODA, linewidth=2.5, zorder=2)
+        def xy(coords, tol=2.5):
+            # Zjednodušenie čiary (tolerancia v metroch) -- menšie SVG.
+            from shapely.geometry import LineString as L
+            pts = [self.p(*q) for q in coords]
+            if len(pts) > 2:
+                pts = list(L(pts).simplify(tol).coords)
+            return zip(*pts)
+        cesty = [p for p in f if p["properties"]["druh"] == "cesta"]
+        cesty.sort(key=lambda p: SIRKY.get(p["properties"]["highway"], 0.6))
+        for obrys in (True, False):
+            for p in cesty:
+                w = SIRKY.get(p["properties"]["highway"], 0.6)
+                xs, ys = xy(p["geometry"]["coordinates"])
+                self.ax.plot(xs, ys, color=PLAN_OBRYS if obrys else PLAN_CESTA,
+                             linewidth=w + (0.7 if obrys else 0), zorder=3 if obrys else 4,
+                             solid_capstyle="round", solid_joinstyle="round")
+        for p in f:
+            if p["properties"]["druh"] == "zeleznica":
+                xs, ys = zip(*[self.p(*q) for q in p["geometry"]["coordinates"]])
+                self.ax.plot(xs, ys, color="#A9A39A", linewidth=0.9, linestyle=(0, (3, 2)), zorder=4)
+        for p in f:
+            if p["properties"]["druh"] == "objekt" and p["properties"].get("name") in zvyraznit:
+                self._polygon(shape(p["geometry"]), facecolor=ZVYRAZNENIE, edgecolor=CERVENA,
+                              linewidth=0.8, zorder=5)
+
+    def mierka(self, metrov=500, poloha=(0.04, 0.05)):
+        x0, x1 = self.ax.get_xlim(); y0, y1 = self.ax.get_ylim()
+        x = x0 + (x1 - x0) * poloha[0]; y = y0 + (y1 - y0) * poloha[1]
+        self.ax.plot([x, x + metrov], [y, y], color=TEXT, linewidth=1.6, zorder=10, solid_capstyle="butt")
+        for xx in (x, x + metrov):
+            self.ax.plot([xx, xx], [y - 25, y + 25], color=TEXT, linewidth=0.8, zorder=10)
+        popis = f"{metrov} m" if metrov < 1000 else f"{metrov // 1000} km"
+        self.ax.text(x + metrov / 2, y + 45, popis, ha="center", va="bottom", fontsize=7, color=TEXT, zorder=10)
+
+    def popis_ulice(self, lon, lat, text, uhol=0, velkost=6.5):
+        x, y = self.p(lon, lat)
+        self.ax.text(x, y, text, ha="center", va="center", fontsize=velkost, color="#8C857A",
+                     fontstyle="italic", rotation=uhol, zorder=6)

@@ -12,11 +12,17 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-17 – Názov: Prísne tajné – Dejiny špionáže, jej remesla a vynálezov. – Vybral autor zo 7 návrhov.
 - 2026-11-17 – Prvky prevzaté zo Záhad: karty (spis operácie, karta agenta, karta prístroja, karta osobnosti), stav spisu namiesto verdiktu, video, záhlavie strán, zoznamy so správnymi stranami, verzia knihy osobná/web. – Osvedčené v Záhadách.
 - 2026-11-17 – Mapy kreslí Claude skriptami v nastroje/ z Natural Earth, plochý štýl „ako zo spisu“. – Jednotný vzhľad, voľné dielo.
+- 2026-11-17 – Plány miest (Moskva, Viedeň, Berlín…) z OpenStreetMap (výrezy BBBike), s uvedením „© prispievatelia OpenStreetMap“. – Autor ich chce.
+- 2026-11-17 – Kniha má jednu verziu; prepínač osobná/web sa nepoužíva (odstránený). – Autor neplánuje dve verzie.
+- 2026-11-17 – Časová os, stav spisu a karty len tam, kde sa hodia, nenadužívať. – Kniha nie je kvázi detektívka ako Záhady.
+- 2026-11-17 – Pri videách QR kód (tlač) aj klikateľný odkaz. – Možno neskôr aj EPUB verzia.
 - 2026-11-17 – Autorovi sa posielajú len zmenené súbory z typst/. – Prehľadnosť.
 
 ## Písanie
 - 2026-11-17 – Tón: populárno-náučný, pútavý, nie učebnica ani vysokoškolské skriptá; myšlienky nechať doznieť, nesekať text. – Kniha na čítanie, nie na štúdium.
 - 2026-11-17 – Ku každej kapitole najprv poslať plán na schválenie. – Autor riadi obsah.
+- 2026-11-17 – Rozsah 38 kapitol podľa osnovy 3. – Autor schválil.
+- 2026-11-17 – Konvencia krycích názvov (pozri [[styl/jazyk]]). – Autor schválil.
 - 2026-11-17 – Narativné prvky (úvodná scéna, nadväznosť, odsek o význame, poučná záverečná podkapitola, most) a rámčeky nevyhadzovať, kde sa hodia; nie sú povinné v každej kapitole. – Pútavosť bez schematickosti.
 - 2026-11-17 – Proti driftu: pred písaním čítať etalónové kapitoly; nezavádzať zošnurované štýlové pravidlá ani čísla. – Spôsobujú tiky.
 - 2026-11-17 – Etalón sa určí až z prvých napísaných a schválených kapitol (jedna príbehová, jedna technická). – Hlas tejto knihy ešte neexistuje.

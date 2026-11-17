@@ -64,9 +64,6 @@
 #show math.equation.where(block: false): it => box(it)
 // -----------------------------------------------------------------------
 
-// Verzia knihy: "osobna" (s chránenými fotografiami) alebo "web".
-#nastav-verziu("osobna")
-
 #show: front-matter
 
 // #include "kapitoly/predhovor.typ"   // napíše sa, keď bude jasná štruktúra

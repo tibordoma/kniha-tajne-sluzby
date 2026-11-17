@@ -1,6 +1,7 @@
 #import "@preview/bookly:5.3.0": *
 #import "@preview/bookly:5.3.0": minitoc as bookly-minitoc
 #import "@preview/hydra:0.6.3": hydra
+#import "@preview/tiaoma:0.4.0": qrcode
 
 // Obsah kapitoly sa nesmie rozdeliť na dve strany.
 #let minitoc = block(breakable: false, width: 100%, bookly-minitoc)
@@ -310,8 +311,9 @@
 
 // ---------------------------------------------------------------------
 // Odkaz na video (oficiálne videá služieb a múzeí, dobové zábery).
-// V PDF sa naň dá kliknúť, pod popisom je adresa pre tlačenú verziu.
-// Len výnimočne a len na stabilné zdroje (CIA, NSA, IWM, NARA, OSN).
+// V PDF (a neskôr v EPUB) sa naň dá kliknúť; v tlačenej knihe ho
+// otvorí QR kód vpravo, pod popisom je aj adresa.
+// Len výnimočne a len na stabilné zdroje (CIA, NSA, FBI, NARA, OSN, IWM).
 //   #video("https://...")[Henry Cabot Lodge ukazuje erb v OSN (1960)]
 // ---------------------------------------------------------------------
 #let _play(farba) = image(bytes(
@@ -322,9 +324,9 @@
 #let video(url, popis) = context {
   let p = states.colors.get().primary
   block(breakable: false, width: 100%, above: 1.1em, below: 1.1em, grid(
-    columns: (auto, 1fr),
+    columns: (auto, 1fr, auto),
     column-gutter: 0.75em,
-    align: horizon + left,
+    align: (horizon + left, horizon + left, horizon + right),
     link(url, _play(p)),
     {
       set par(first-line-indent: 0pt, justify: false)
@@ -332,6 +334,7 @@
       linebreak()
       text(size: 0.72em, fill: p.lighten(35%), font: "DejaVu Sans Mono", url)
     },
+    link(url, qrcode(url, width: 1.7cm)),
   ))
 }
 
@@ -437,6 +440,7 @@
 //  Pásik pod nadpisom kapitoly: obdobia dejín spravodajstva rovnako
 //  široké (nie v pomere), zvýrazní sa to, o čom je kapitola. Kapitoly
 //  z V. časti (remeslo) môžu zvýrazniť viac období naraz.
+//  Nie v každej kapitole -- len tam, kde orientácia v čase pomôže.
 //    #casova-os("studená vojna")
 //    #casova-os(("svetové vojny", "studená vojna"))
 // =====================================================================
@@ -578,8 +582,9 @@
 // Stav spisu -- na konci kapitoly o operácii alebo prípade: čo sa dnes
 // vie a čo ostáva utajené. Prvý argument je krátke označenie:
 // „odtajnené“, „čiastočne odtajnené“, „stále utajené“, „sporné“,
-// „známe len zo svedectiev“. Nasleduje jedna-dve vety. Nie v každej
-// kapitole.
+// „známe len zo svedectiev“. Nasleduje jedna-dve vety.
+// Striedmo: len pri kapitolách o konkrétnej operácii či prípade, kde
+// je otázka utajenia naozaj zaujímavá. Kniha nie je detektívka.
 //   #stav-spisu[čiastočne odtajnené][CIA zverejnila ...]
 // ---------------------------------------------------------------------
 #let stav-spisu(stav, body) = context {
@@ -622,18 +627,4 @@
     table.header(..hlavicka.map(t => text(fill: white, weight: "bold", t))),
     ..bunky,
   )
-}
-
-// ---------------------------------------------------------------------
-// Verzia knihy: osobná (predvolená, s fotografiami, ktoré sú chránené
-// autorským právom) alebo webová (chránené fotografie nahradí schéma
-// či AI ilustrácia). Prepínač je v main.typ (#nastav-verziu("osobna")
-// alebo "web"); ak sa pri preklade zadá --input verzia=…, má prednosť.
-//   typst compile --input verzia=web main.typ kniha-web.pdf
-//   #podla-verzie(osobna, web) vráti obsah podľa zvolenej verzie.
-// ---------------------------------------------------------------------
-#let verzia-knihy = state("verzia-knihy", "osobna")
-#let nastav-verziu(v) = verzia-knihy.update(sys.inputs.at("verzia", default: v))
-#let podla-verzie(osobna, web) = context {
-  if verzia-knihy.get() == "web" { web } else { osobna }
 }

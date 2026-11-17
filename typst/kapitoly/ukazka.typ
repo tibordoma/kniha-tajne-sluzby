@@ -76,6 +76,12 @@ Tento odsek ukazuje bežný text knihy so zarážkou a slovenským delením slov
   [Ukážka mapy: let lietadla U-2 Francisa Garyho Powersa 1. mája 1960. Plánovaná trasa je zjednodušená. Podklad: Natural Earth, voľné dielo],
 ) <map:u2>
 
+#mapa(
+  placement: auto,
+  image("../obrazky/ukazka/00-03-plan-moskva.svg", width: 100%),
+  [Ukážka plánu mesta: centrum Moskvy. V rezidencii Spaso House visel erb s plošticou. Podklad: © prispievatelia OpenStreetMap],
+) <map:moskva>
+
 == Rámčeky knihy
 
 #figure(

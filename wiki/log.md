@@ -22,3 +22,10 @@
 - Mapy: nastroje/mapy.py + ukážka U-2 (1. 5. 1960), podklad Natural Earth v raw/mapy/. Trasu U-2 overiť pri písaní kapitoly.
 - Vzory hlasu doplnené o Prehistóriu.
 - Otvorené: rozsah osnovy, návrhy „Vyskúšajte si“ s riešeniami v prílohe, slovník žargónu, QR kódy pri videách, konvencia pre krycie názvy.
+
+## [2026-11-17] rozhodnutia | Rozsah, plány miest, QR, krycie názvy
+- Rozsah 38 kapitol schválený; jedna verzia knihy (prepínač osobná/web odstránený); časovú os, stav spisu a karty nenadužívať.
+- Plány miest z OpenStreetMap: Overpass je z prostredia nedostupný, extrakty BBBike fungujú. Nový nastroje/osm_vyrez.py a PlanMesta v nastroje/mapy.py; ukážka centrum Moskvy (Spaso House, veľvyslanectvo USA, Kremeľ, Lubianka) – polohy budov z OSM.
+- QR kód pri #video (balík tiaoma 0.4.0).
+- Konvencia krycích názvov zapísaná do jazyk.md.
+- Otvorené: „Vyskúšajte si“ s riešeniami v prílohe, slovník žargónu (autor sa nevyjadril); plán prvej kapitoly.

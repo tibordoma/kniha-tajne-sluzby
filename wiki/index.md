@@ -5,7 +5,7 @@
 ## Riadenie
 - [[log]] – chronologický záznam práce.
 - [[rozhodnutia]] – autorove rozhodnutia s dátumom a dôvodom; nemenia sa bez autora.
-- [[osnova]] – štruktúra knihy (návrh 3, 38 kapitol, na diskusiu).
+- [[osnova]] – štruktúra knihy (verzia 3, 38 kapitol, rozsah schválený).
 
 ## Štýl
 - [[styl/hlas]] – úryvky z etalónu s komentárom (prázdne, kým nie je etalón).
@@ -16,7 +16,7 @@
 
 ## Obrázky a mapy
 - [[obrazky/zdroje]] – odkiaľ berieme obrázky a ako sa overuje licencia.
-- `nastroje/mapy.py` – spoločný štýl máp; `nastroje/mapa_*.py` – jedna mapa = jeden skript. Podklady v `raw/mapy/` (Natural Earth).
+- `nastroje/mapy.py` – spoločný štýl máp; `nastroje/mapa_*.py` – jedna mapa = jeden skript. Podklady v `raw/mapy/` (Natural Earth). Plány miest: `nastroje/osm_vyrez.py` (výrez z OSM) + `PlanMesta` v mapy.py; podklady v `raw/mapy/osm/`.
 
 ## Kapitoly
 (zatiaľ žiadne)

@@ -19,7 +19,7 @@ Lint (kontrola wiki proti textu) len na pokyn autora. Nová relácia začína v�
 ## Kde čo je
 - `raw/` – stiahnuté pramene a licencie; nemenia sa.
 - `wiki/` – pomôcka pre písanie (index, log, rozhodnutia, styl/, kapitoly/, osoby/, pripady/, technika/, organizacie/, pojmy/, miesta/, pramene/, obrazky/). Odkazy `[[osoby/lev-termen]]`.
-- `nastroje/` – skripty na mapy (Natural Earth z `raw/mapy/`), spúšťať `python3 -I nastroje/mapa_*.py`.
+- `nastroje/` – skripty na mapy (Natural Earth a výrezy OpenStreetMap z `raw/mapy/`), spúšťať `python3 -I nastroje/mapa_*.py`.
 - `typst/` – samotná kniha (`main.typ`, `styl.typ`, `kapitoly/`, `obrazky/`, `literatura.bib`).
   Preklad: `typst compile typst/main.typ` (bookly 5.3.0, písma Lato a Lete Sans Math).
 
