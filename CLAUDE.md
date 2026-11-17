@@ -1,4 +1,4 @@
-# Kniha o tajných službách – schéma
+# Prísne tajné – Dejiny špionáže, jej remesla a vynálezov – schéma
 
 Populárno-náučná kniha o dejinách tajných služieb od staroveku po dnešok. Zaujímajú ju ľudia a príbehy, ale rovnako postupy a vynálezy, o ktorých bežný čitateľ nemá ani tušenia: ploštice, šifry, mŕtve schránky, odpočúvanie na diaľku. Píše sa pre zvedavého dospelého čitateľa na čítanie v pokoji. Nie je to učebnica: text rozpráva a myšlienky nechávame doznieť aj za cenu dlhšieho odseku.
 
@@ -19,6 +19,7 @@ Lint (kontrola wiki proti textu) len na pokyn autora. Nová relácia začína v�
 ## Kde čo je
 - `raw/` – stiahnuté pramene a licencie; nemenia sa.
 - `wiki/` – pomôcka pre písanie (index, log, rozhodnutia, styl/, kapitoly/, osoby/, pripady/, technika/, organizacie/, pojmy/, miesta/, pramene/, obrazky/). Odkazy `[[osoby/lev-termen]]`.
+- `nastroje/` – skripty na mapy (Natural Earth z `raw/mapy/`), spúšťať `python3 -I nastroje/mapa_*.py`.
 - `typst/` – samotná kniha (`main.typ`, `styl.typ`, `kapitoly/`, `obrazky/`, `literatura.bib`).
   Preklad: `typst compile typst/main.typ` (bookly 5.3.0, písma Lato a Lete Sans Math).
 

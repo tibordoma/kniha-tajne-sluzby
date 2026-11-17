@@ -1,4 +1,4 @@
-# Osnova knihy – NÁVRH 2 na diskusiu (2026-11-17)
+# Osnova knihy – NÁVRH 3 na diskusiu (2026-11-17)
 
 Stav: návrh, autor ho neschválil. Po schválení sa z každej kapitoly stane stránka `kapitoly/kap-NN-*.md`.
 
@@ -47,17 +47,17 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 30. Dáždnik, polónium, novičok – Markov, Litvinenko, Skripaľ, Kim Čong-nam
 
 ## Časť VI – Súčasnosť
-31. Veľké uši – od Echelonu po Snowdena
-32. ★ Hon na bin Ládina – od 11. septembra po Abbottábád
-33. ★ Čína – nový protivník: priemyselná špionáž, hackeri a balón nad Amerikou
-34. Špión vo vrecku – telefón, metadáta a Pegasus
-35. Kybernetické zbrane – Stuxnet a vojna v sieti
-36. Tajomstvá na očiach – OSINT a Bellingcat (MH17, Skripaľ, Navaľnyj)
-37. Čo príde – umelá inteligencia, deepfake, kvantové počítače, koniec utajenia?
+31. ★ Slovensko po roku 1989 – od federálnej služby k SIS: únos prezidentovho syna (1995), Gorila, únos z Berlína (2017), ruskí špióni a Bohuš Garbár (2022) – len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami
+32. Veľké uši – od Echelonu po Snowdena
+33. ★ Hon na bin Ládina – od 11. septembra po Abbottábád
+34. ★ Čína – nový protivník: priemyselná špionáž, hackeri a balón nad Amerikou
+35. Špión vo vrecku – telefón, metadáta a Pegasus
+36. Kybernetické zbrane – Stuxnet a vojna v sieti
+37. Tajomstvá na očiach – OSINT a Bellingcat (MH17, Skripaľ, Navaľnyj)
+38. Čo príde – umelá inteligencia, deepfake, kvantové počítače, koniec utajenia?
 
 Príloha: časová os, slovník špiónskeho žargónu, riešenia šifier („Vyskúšajte si“).
 
 ## Na rozhodnutie
-- 37 kapitol je blízko veľkého rozsahu (Dejepis 42). Kandidáti na zlúčenie, ak má byť okolo 32: 7 do 8, 6 do 5, 22 + 23, 13 do 9, 36 do 34.
-- Voliteľne: Slovensko po roku 1989 (SIS, únos 1995, Gorila, únos z Berlína 2017) – citlivé, živé osoby; len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami.
-- Pracovný názov a podtitul.
+- 38 kapitol je blízko veľkého rozsahu (Dejepis 42). Kandidáti na zlúčenie, ak má byť okolo 33: 7 do 8, 6 do 5, 22 + 23, 13 do 9, 37 do 35.
+- Názov je rozhodnutý: Prísne tajné – Dejiny špionáže, jej remesla a vynálezov.

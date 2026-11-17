@@ -15,3 +15,10 @@
 - Vzorové kapitoly z Dejepisu (1–4) a Záhad (1) uložené do raw/vzory-ine-knihy/.
 - Osnova 2: 37 kapitol (nové: Redl, Pinkerton, Bernhard, ženy v teréne, čs. odboj, Sorge, ilegáli, Stasi, Mossad, spisovatelia-špióni, verbovanie, sledovanie, číselné stanice, masky, Watergate, SOSUS, zvieratá, bin Ládin, Čína).
 - Otvorené: výber palety, rozsah osnovy, názov.
+
+## [2026-11-17] rozhodnutia | Paleta, názov, prvky zo Záhad, mapy
+- Autor vybral paletu A (signálna červená) a názov „Prísne tajné – Dejiny špionáže, jej remesla a vynálezov“; chce kapitolu o Slovensku po roku 1989 (osnova 3, 38 kapitol).
+- styl.typ prepracovaný podľa Záhad: zoznamy-strany, zahlavie-stran (hydra 0.6.3), rozšírené predlozky-sk, video, karty (spis operácie, agent, prístroj, osobnosť), stav spisu, začiernený text, nová časová os (obdobia dejín spravodajstva), verzia osobná/web. Geologická časová os, karta tvora a synchronoptická tabuľka odstránené.
+- Mapy: nastroje/mapy.py + ukážka U-2 (1. 5. 1960), podklad Natural Earth v raw/mapy/. Trasu U-2 overiť pri písaní kapitoly.
+- Vzory hlasu doplnené o Prehistóriu.
+- Otvorené: rozsah osnovy, návrhy „Vyskúšajte si“ s riešeniami v prílohe, slovník žargónu, QR kódy pri videách, konvencia pre krycie názvy.

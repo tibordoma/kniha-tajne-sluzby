@@ -3,7 +3,6 @@
 #import "styl.typ": *
 
 // ---- Farebná paleta (pečiatka „prísne tajné“ -- signálna červená) ----
-// NÁVRH, čaká na schválenie autorom (wiki/rozhodnutia.md).
 // Pojem a zhrnutie sú naladené na paletu v styl.typ (farba-pojmu, farba-zhrnutia).
 #let paleta = (
   primary: rgb("#A51F24"),    // nadpisy kapitol, banner, hlavičky tabuliek, časová os
@@ -20,7 +19,7 @@
 #let aktualizacia = "Aktualizované v " + mesiace-lokal.at(dnes.month() - 1) + " " + str(dnes.year())
 
 #show: bookly.with(
-  title: [Tajné služby],                    // pracovný názov
+  title: [Prísne tajné],
   author: "Erik Kučera",
   theme: modern,
   lang: "sk",
@@ -34,7 +33,7 @@
     set par(first-line-indent: 0pt, justify: false)
     set text(hyphenate: false)
     book-title-page(
-      subtitle: [Príbehy, postupy a vynálezy, o ktorých sa nehovorí],  // pracovný podtitul
+      subtitle: [Dejiny špionáže, jej remesla a vynálezov],
       series: "História · Technika · Súčasnosť",
       institution: "Osobná knižnica",
       edition: aktualizacia,
@@ -57,11 +56,16 @@
 #show: popisy-sk
 #show: predlozky-sk
 #show: cislovanie-styl
+#show: zoznamy-strany
+#show: zahlavie-stran
 #show heading.where(level: 1): set text(hyphenate: false)
 // Šablóna bookly pridáva za každý vzorec medzeru; pri vzorcoch v texte
 // by sa potom vysádzala medzera pred bodkou či čiarkou („a³ .“).
 #show math.equation.where(block: false): it => box(it)
 // -----------------------------------------------------------------------
+
+// Verzia knihy: "osobna" (s chránenými fotografiami) alebo "web".
+#nastav-verziu("osobna")
 
 #show: front-matter
 
