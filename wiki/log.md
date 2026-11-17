@@ -41,3 +41,8 @@
 - Wikimedia: nastroje/wikimedia.py (s čakaním pri 429); 4 obrázky s licenciou v raw/licencie/.
 - typst: ch01.typ, nová Časť I, obálka na titulnej strane, ukážková kapitola vyradená z main.typ (súbor ostal). Mapy: adjustable datalim (bez prázdnych pásov).
 - Otvorené: verdikt autora ku kap. 1, etalón, prípadné pregenerovanie Kadéša.
+
+## [2026-11-17] predhovor | Predhovor, nový Kadéš, obrázky ≤ 1000 px
+- Nový Kadéš-AI od autora prijatý (zostali ~10 špíc namiesto 6 – drobnosť).
+- nastroje/wikimedia.py zmenšuje stiahnuté obrázky na ≤ 1000 px (Commons posielal 1280 px); 01-02 a 01-05 zmenšené.
+- Predhovor (~1 000 slov, podľa najkratšieho – Dejepis): úvod cez romány, stavba šiestich častí, ako čítať (ukážka scény: Lodge v OSN 1960, 3 rámčeky), „Ako sa píše o tajomstvách“ (pramene, žijúce osoby, začiernenie), prepis a krycie názvy, ako kniha vznikla. Oba poslané súbory predhovoru boli totožné (Dejepis).

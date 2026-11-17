@@ -57,6 +57,13 @@ if __name__ == "__main__":
         ciel = sys.argv[3]
         with open(ciel, "wb") as f:
             f.write(_otvor(i["url"]).read())
+        # Commons posiela najbližší štandardný náhľad (napr. 1280 px) --
+        # zmenšiť na najviac 1000 px šírky (rozhodnutie autora).
+        from PIL import Image
+        im = Image.open(ciel)
+        if im.width > 1000:
+            im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
+            im.save(ciel, quality=90) if ciel.lower().endswith((".jpg", ".jpeg")) else im.save(ciel)
         os.makedirs(os.path.join(KOREN, "raw", "licencie"), exist_ok=True)
         with open(os.path.join(KOREN, "raw", "licencie", os.path.basename(ciel) + ".json"), "w") as f:
             json.dump(i, f, ensure_ascii=False, indent=1)

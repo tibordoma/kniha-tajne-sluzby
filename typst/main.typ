@@ -67,7 +67,7 @@
 
 #show: front-matter
 
-// #include "kapitoly/predhovor.typ"   // napíše sa, keď bude jasná štruktúra
+#include "kapitoly/predhovor.typ"
 
 // Hlavná časť musí začínať na pravej (nepárnej) strane, aby kapitoly
 // otvárané vpravo mali nepárne čísla strán.

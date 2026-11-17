@@ -19,6 +19,7 @@
 - `nastroje/mapy.py` – spoločný štýl máp; `nastroje/mapa_*.py` – jedna mapa = jeden skript. Podklady v `raw/mapy/` (Natural Earth). Plány miest: `nastroje/osm_vyrez.py` (výrez z OSM) + `PlanMesta` v mapy.py; podklady v `raw/mapy/osm/`.
 
 ## Kapitoly
+- Predhovor (typst/kapitoly/predhovor.typ) – napísaný 2026-11-17; sľubuje: nezávislé kontroly po častiach, len súdmi potvrdené fakty o žijúcich, začiernenie len podľa originálu.
 - [[kapitoly/kap-01-najstarsie-remeslo]] – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); napísaná, čaká na posúdenie.
 
 ## Osoby
