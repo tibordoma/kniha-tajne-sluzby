@@ -66,3 +66,9 @@
 - Rešerš z Wikipédie (Babington Plot, Phelippes, Gifford, Walsingham, Chartley…); Wikimedia veľmi obmedzovala (429), sťahovanie na pozadí s dlhými prestávkami.
 - typst: ch03.typ (~4 000 slov), karta osobnosti Walsingham, spis operácie Pivný sud, stav spisu „sporné“, schéma cesty listov, úloha 3.1 (nomenklátor), film-box, kniha-box, mapa Anglicka 1586.
 - Plán kap. 4 (Čierne komory) poslaný → [[kapitoly/kap-04-cierne-komory]].
+
+## [2026-11-17] kapitola | Kap. 4 napísaná – Časť I hotová
+- Autor poslal 3 AI ilustrácie a „pokračuj“, s pokynom zastaviť sa pred kontrolou Časti I a dohodnúť roly kontrolórov.
+- Rešerš: Wikipédia (en, de) – Geheime Kabinettskanzlei, Cabinet noir, Rossignol, Great Cipher, Bazeries, Iron Mask, Willes, Mazzini, Alberti, Vigenère, Kasiski. Wikimedia trvalo 429 → Albertiho kotúč nakreslený vlastným skriptom.
+- typst: ch04.typ, Vigenèrova tabuľka v Typste, úloha 4.1. Kniha 73 strán.
+- Ďalší krok: dohoda o roliach nezávislej kontroly Časti I (návrh poslaný autorovi).

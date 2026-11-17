@@ -103,8 +103,8 @@ Kým lúštitelia zdokonaľovali svoje remeslo, šifranti nespali. Jednoduchá z
 
 #figure(
   placement: auto,
-  image("../obrazky/ch04/04-02-alberti-disk.jpg", width: 45%),
-  caption: [Albertiho šifrovací kotúč z roku 1467: vonkajší kruh je pevný, vnútorný sa otáča. Pootočením po niekoľkých slovách sa mení celá abeceda],
+  image("../obrazky/ch04/04-02-alberti-disk.svg", width: 45%),
+  caption: [Albertiho šifrovací kotúč z roku 1467 podľa jeho vlastného opisu. Vonkajší pevný kruh (_Stabilis_) nesie veľké písmená otvoreného textu a čísla 1 až 4 pre kódové slová, vnútorný otočný kruh (_Mobilis_) poprehadzované malé písmená šifry. Pootočením po niekoľkých slovách sa zmení celá abeceda. Vlastná schéma],
 ) <fig:alberti>
 
 O storočie neskôr ju taliansky tajomník Giovan Battista Bellaso premenil na systém, ktorý sa dal ľahko zapamätať. Namiesto otáčania kotúča navrhol použiť kľúčové slovo. Každé písmeno kľúča určuje, o koľko sa má posunúť príslušné písmeno správy, a keď sa kľúč minie, začne sa znova od začiatku. Šifra sa neskôr omylom pripísala francúzskemu diplomatovi Blaisovi de Vigenèrovi, ktorý v roku 1586 opísal jej zdokonalenú podobu, a pod jeho menom ju poznáme dodnes. Francúzi jej hovorili _le chiffre indéchiffrable_, nerozlúštiteľná šifra, a dlho to bola pravda.

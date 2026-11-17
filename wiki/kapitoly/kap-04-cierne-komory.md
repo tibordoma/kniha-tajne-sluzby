@@ -21,12 +21,12 @@ Prvky: mýtus (železná maska – Bulonde × Dauger), ako to fungovalo ×2 (Ve�
 
 Prvky: časová os (stredovek a renesancia + vek revolúcií), karta prístroja (Albertiho disk?) – len ak sa hodí, Vyskúšajte si 4.1, mýtus (železná maska), na cestách (Viedeň – Hofburg/Ballhausplatz; Paríž), medzitým u nás, na zamyslenie, zhrnutie. Mapa poštových trás? (asi nie).
 
-## Obrázky (plán)
-- AI: viedenská tajná kancelária ráno (16 : 9)
-- AI: Rossignol podáva rozlúštený list pri Réalmonte (16 : 9)
-- AI: Bazeries nad Veľkou šifrou v Paríži 1890 (16 : 9)
-- Wikimedia: Albertiho disk, Vigenèrova tabuľka, portrét Rossignola, Ľudovít XIV., Bazeries
-- Vlastné: schéma Vigenèrovej tabuľky, Albertiho disk v Typste
+## Obrázky (stav)
+| súbor | čo | licencia |
+|---|---|---|
+| 04-02-alberti-disk.svg | Albertiho kotúč, vlastná schéma (nastroje/schema_ch04_alberti.py) podľa abecied z De componendis cifris | vlastný |
+| 04-10-viedenska-kancelaria-ai.jpg, 04-11-rossignol-ai.jpg, 04-12-bazeries-ai.jpg | AI | prijaté |
+Vigenèrova tabuľka v Typste. Wikimedia (429) – portréty Rossignola a Bazeriesa nestiahnuté, netreba.
 
 ## Rešerš (stav)
 Pozri [[pramene/kap04-pramene]]. Réalmont – rok sporný (1626/1628), v texte „koncom 20. rokov“. Neoverené z prameňa: Taxis 1490 (Innsbruck – Mechelen), Kossuth (ručne písané správy, zatknutie 1837), Willesov rod v lúštiarni, zrušenie lúštiarne 1844, posmešné obálky (Punch), Jeffersonov valec (36 kotúčov, 1795), M-94, Bazeries – postup písmená → dvojice → slabiky (Singh), rakúska ústava 1867 a čl. 22 Ústavy SR.
