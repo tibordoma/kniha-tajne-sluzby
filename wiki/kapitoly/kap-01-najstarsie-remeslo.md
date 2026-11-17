@@ -1,4 +1,5 @@
-# Kapitola 1 – Najstaršie remeslo: vyzvedači staroveku
+# Kapitola 1 – Kráľove oči a uši: vyzvedači staroveku
+(súbor wiki sa volá pôvodným názvom kap-01-najstarsie-remeslo)
 
 **Stav:** skontrolovaná autorom 2026-11-17 – bez pripomienok. **Etalón** (príbehová kapitola).
 **Súbor:** typst/kapitoly/ch01.typ (~6 000 slov vrátane rámčekov)
@@ -17,7 +18,7 @@ Odkazy dopredu v texte: kap. 10 (Double Cross), Cambridgeská päťka, Českoslo
 1. Dvaja beduíni a jeden kráľ – Kadéš ako prvá doložená dezinformácia a prvý obraz výsluchu; prečo Ramesses uveril. Pojem: spravodajstvo (rozviedka). Pojem: dezinformácia. Vedeli ste: mierová zmluva s Chetitmi (asi 1259 pred n. l.).
 2. Vyzvedači v zasľúbenej krajine – Mojžišových dvanásť (Nm 13 – 14): dve vyhodnotenia z tých istých faktov; hrozno z Eškolu. Jozue a Rahab (Joz 2): krytie, úkryt pod ľanom, šarlátová šnúra. „Druhé najstaršie remeslo.“ Historickosť (Jericho a archeológia) – príbeh ukazuje, ako ľudia remeslu rozumeli. Vedeli ste: Odyseus a Dolón (Ilias, 10. spev).
 3. Sun-c': poznať protivníka – Umenie vojny, 13. kapitola; päť druhov vyzvedačov (tabuľka), „predvídanie nemožno získať od duchov“, obrátený vyzvedač ako najcennejší. Osobnosť: Sun-c'. Ako to vieme: bambusové doštičky z Jin-čchüe-šanu (1972). Mýtus: jeden autor v 6. storočí pred n. l.
-4. Kautilja a kráľove oči – Arthašástra, kniha 1: sieť usadených a putujúcich vyzvedačov (schéma), prestrojenia, skúšky vernosti úradníkov (upadha). Krátko Perzia: „kráľove oči a uši“. Osobnosť: Kautilja. Pozor: v Dejepise už je citát M. Webera – nepoužiť.
+4. Kautilja: štát, ktorý počúva – Arthašástra, kniha 1: sieť usadených a putujúcich vyzvedačov (schéma), prestrojenia, skúšky vernosti úradníkov (upadha). Krátko Perzia: „kráľove oči a uši“. Osobnosť: Kautilja. Pozor: v Dejepise už je citát M. Webera – nepoužiť.
 5. Rím: prieskumníci, prestrojenci a tajná polícia – Scipio a Syfaxov tábor (203 pred n. l., Livius 30,4); Varus a Teutoburský les (9 n. l.) – varovanie, ktorému neuveril; frumentarii (Hadrián) → agentes in rebus. Na cestách: Kalkriese. Medzitým u nás: len ak rešerš nájde doklad (markomanské vojny).
 6. Čo vedeli už starovekí – poučná záverečná podkapitola: človek ako zdroj, klam, dôvera a zrada, vyhodnotenie (Ramesses uveril nepravde, Varus neuveril pravde, desať vyzvedačov z dvanástich videlo obrov), tajnosť správ → most.
 

@@ -20,8 +20,9 @@
 
 ## Kapitoly
 - Predhovor (typst/kapitoly/predhovor.typ) – napísaný 2026-11-17; sľubuje: nezávislé kontroly po častiach, len súdmi potvrdené fakty o žijúcich, začiernenie len podľa originálu.
-- [[kapitoly/kap-01-najstarsie-remeslo]] – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); schválená, **etalón**.
+- [[kapitoly/kap-01-najstarsie-remeslo]] – Kráľove oči a uši: vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); schválená, **etalón**.
 - [[kapitoly/kap-02-tajne-pismo]] – tajné písmo od Histiaia po al-Kindího; napísaná, čaká na posúdenie.
+- [[kapitoly/kap-03-sifra-ktora-stala-hlavu]] – Walsingham a Mária Stuartovna; plán čaká na schválenie.
 
 ## Osoby
 - [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)

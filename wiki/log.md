@@ -55,3 +55,8 @@
 - Autor poslal 3 AI ilustrácie a „pokračuj“ → plán kap. 2 schválený. Gorgó-AI má v okne aténsku Akropolu s Parthenónom → navrhnutý nový prompt.
 - Rešerš: Perseus (Herodotos), LacusCurtius (Suetonius, Plutarchos, Polybios), archive.org (Aineias Taktikos, Loeb 1923), Wikipédia. Frekvencia písmen v slovenčine vypočítaná z ~500 000 písmen (autorove texty + 2 články sk.wikipedia; API Wikipédie obmedzovalo dopyty).
 - typst: ch02.typ (~6 000 slov), schémy Caesarov posun a Polybiov štvorec v Typste, graf v nastroje/graf_ch02_frekvencia.py, 2 úlohy Vyskúšajte si, 2 kniha-box. 4 obrázky z Commons, licencie v raw/licencie/.
+
+## [2026-11-17] úprava + plán | Názov kap. 1, Gorgó, plán kap. 3
+- Kap. 1 premenovaná na „Kráľove oči a uši: vyzvedači staroveku“ (autor: „Najstaršie remeslo“ pripomína kurtizány); podkap. 1.4 „Kautilja: štát, ktorý počúva“.
+- Gorgó-AI 2. verzia prijatá a vymenená.
+- Plán kap. 3 poslaný → [[kapitoly/kap-03-sifra-ktora-stala-hlavu]].

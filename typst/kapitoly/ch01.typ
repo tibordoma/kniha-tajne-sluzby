@@ -56,7 +56,7 @@
   })
 }
 
-= Najstaršie remeslo: vyzvedači staroveku
+= Kráľove oči a uši: vyzvedači staroveku
 
 #casova-os("starovek")
 
@@ -194,7 +194,7 @@ Rovnako súčasne znie, ako Sun-c' hovorí o dôvere a tajnosti. S nikým v celo
   Sun-c' vraj sedel v 6. storočí pred~n.~l. nad zväzkom bambusových doštičiek a od prvej po poslednú vetu napísal _Umenie vojny_ sám. Text však opisuje vojny s obrovskými armádami a mnohoročným obliehaním, aké Čína poznala až v nasledujúcich storočiach, v takzvanom období bojujúcich štátov. Väčšina bádateľov si preto myslí, že kniha dostala dnešnú podobu v 5. alebo 4. storočí pred~n.~l. a že do nej prispeli viacerí. Sun-c' je skôr menom školy ako podpisom jedného autora.
 ]
 
-== Kautilja a kráľove oči
+== Kautilja: štát, ktorý počúva
 
 Okolo roku 321 pred~n.~l. sa v Indii zmocnil vlády mladý Čandragupta Maurja a založil ríšu, ktorá sa neskôr rozprestierala od dnešného Afganistanu po Bengálsko. Podľa tradície stál za jeho úspechom radca menom Kautilja, nazývaný aj Čánakja, a jemu sa pripisuje _Arthašástra_, „náuka o prospechu“, rozsiahla príručka vládnutia. Tá bola stáročia zabudnutá, kým ju v roku 1905 nenašiel v rukopise knihovník v Majsúre na juhu Indie. Bádatelia sa dodnes prú, nakoľko je dielom jedného človeka. Text v dnešnej podobe je zrejme o niekoľko storočí mladší ako Čandragupta, no opisuje svet, v ktorom vládnu králi s hlavnými mestami, pokladnicami a desiatkami úradov. A v tom svete sú vyzvedači všade.
 

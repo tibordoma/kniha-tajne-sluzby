@@ -31,7 +31,7 @@ Prvky: časová os (starovek + stredovek), 2 – 3 pojmy (zvyšok do slovníka c
 | 02-06-zlaty-chrobak.jpg | Poeov kryptogram | voľné dielo |
 | 02-07-tancujuci-panacikovia.jpg | Paget 1903 (290 px) | voľné dielo |
 | 02-10-histiaios-ai.jpg | AI | prijaté (písmená na hlave nie sú grécke – drobnosť) |
-| 02-11-gorgo-ai.jpg | AI | **chyba: v okne Akropola s Parthenónom** → pregenerovať |
+| 02-11-gorgo-ai.jpg | AI (2. verzia) | prijaté (za oknom olivy a Taygetos) |
 | 02-12-alkindi-ai.jpg | AI | prijaté |
 Schémy v ch02.typ: Caesarov posun, Polybiov štvorec.
 

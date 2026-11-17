@@ -1,0 +1,28 @@
+# Kapitola 3 – Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
+
+**Stav:** plán poslaný autorovi 2026-11-17, čaká na schválenie.
+**Súbor:** typst/kapitoly/ch03.typ (zatiaľ neexistuje)
+**Časť:** I – Tajomstvá starého sveta
+**Most dnu (z kap. 2):** lúštiteľ v službách kráľovnej Alžbety, ktorého počítanie písmen rozhodlo o osude inej kráľovnej.
+**Most von → kap. 4 (Čierne komory):** z jednotlivca s brkom sa stane štátny úrad, ktorý otvára cudzie listy každý deň (Viedeň, Paríž, Londýn).
+
+## Plán (návrh)
+Úvodná scéna: Chartley, leto 1586 – do panstva, kde strážia Máriu Stuartovnu, prichádza každý týždeň sud piva; v jeho zátke je kožené puzdro s listami. Mária verí, že je to jej jediná tajná cesta k svetu. Netuší, že každý list predtým prešiel stolom v Londýne.
+1. Väznená kráľovná – Mária, Alžbeta, katolícke sprisahania; prečo je Mária pre Angličanov nebezpečná aj vo väzení.
+2. Muž, ktorý nespal – Francis Walsingham: Bartolomejská noc v Paríži (1572), štátny tajomník od 1573, sieť informátorov po Európe; Throckmortonovo sprisahanie (1583). Karta osobnosti: Walsingham.
+3. Pivný sud – Gilbert Gifford ako dvojitý agent, sládok, ktorý bral peniaze z oboch strán, cesta listov cez Walsinghamov stôl. Spis operácie (Babingtonovo sprisahanie, 1586).
+4. Lúštiteľ – Thomas Phelippes, nomenklátor (zámena + kódové značky za slová + nuly), frekvenčná analýza v praxi (nadväznosť na al-Kindího). Ako to fungovalo: nomenklátor. Vyskúšajte si 3.1 (malý nomenklátor).
+5. Šibenica na liste – Máriina odpoveď zo 17. júla 1586, Phelippesova šibenica, podvrhnutý dovetok s otázkou na mená, zatknutie Babingtona, súd vo Fotheringhay, poprava 8. 2. 1587. Ako to vieme: listy v Národnom archíve. Stav spisu: sporné (provokácia, podvrhnutý dovetok, Máriina vina).
+6. Čo z toho vyplýva – šifra, ktorej sa verí, je nebezpečnejšia než nijaká; dvojitý agent ako srdce operácie (Sun-c'); provokácia a hranica medzi odhalením a nastrčením sprisahania → most k čiernym komorám.
+
+Prvky: film-box (Mária, kráľovná škótska, 2018 – stretnutie kráľovien, ktoré sa nikdy nestalo), kniha-box (Ken Follett, Stĺp ohňa, 2017), Na cestách (Westminsterské opátstvo – obe kráľovné pár metrov od seba; Fotheringhay), na zamyslenie, zhrnutie. Mapa Anglicka 1586 (Chartley, Londýn, Fotheringhay, Tixall, Burton). Časová os („stredovek a renesancia“).
+
+## Obrázky (plán)
+- AI: sud piva a skryté puzdro v Chartley (16 : 9)
+- AI: Phelippes lúšti list pri sviečke (16 : 9)
+- AI: Mária diktuje odpoveď tajomníkom (16 : 9)
+- Wikimedia: portréty Walsinghama, Márie, Alžbety; Máriin nomenklátor (The National Archives – overiť licenciu); Babingtonov list/šibenica; Fotheringhay
+- SVG: mapa, schéma cesty listov (Mária → sud → Gifford → Phelippes → Walsingham → späť)
+
+## Overiť pri rešerši
+Chartley (od decembra 1585), sládok z Burtonu, Gifford (príchod december 1585), Babingtonov list 6. 7. 1586, Máriina odpoveď 17. 7. 1586, šibenica na liste, dovetok (kto ho napísal), Nau a Curll (tajomníci), zatknutie Babingtona (august), poprava sprisahancov 20. – 21. 9. 1586, súd vo Fotheringhay (október), poprava 8. 2. 1587; Walsingham (1532 – 1590), štátny tajomník 1573; Throckmorton 1583, vyhostenie Mendozu; Phelippes – opis, jazyky; Máriin nomenklátor – počet znakov, nuly.

@@ -7,7 +7,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 ★ = nové oproti návrhu 1. 📖 = kde sa núka rámček „Kniha a skutočnosť“.
 
 ## Časť I – Tajomstvá starého sveta (do roku 1800)
-1. Najstaršie remeslo – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím) ✔ napísaná, etalón
+1. Kráľove oči a uši – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím) ✔ napísaná, etalón
 2. Tajné písmo – od vytetovanej hlavy po frekvenčnú analýzu (Histiaios, Caesar, al-Kindí) ✔ napísaná
 3. Šifra, ktorá stála hlavu – Walsingham a Mária Stuartovna
 4. Čierne komory – keď štát čítal cudzie listy (Viedeň, Paríž, Londýn)

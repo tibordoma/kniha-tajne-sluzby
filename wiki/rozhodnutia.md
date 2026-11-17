@@ -24,11 +24,12 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-17 – Tón: populárno-náučný, pútavý, nie učebnica ani vysokoškolské skriptá; myšlienky nechať doznieť, nesekať text. – Kniha na čítanie, nie na štúdium.
 - 2026-11-17 – Ku každej kapitole najprv poslať plán na schválenie. – Autor riadi obsah.
 - 2026-11-17 – Rozsah 38 kapitol podľa osnovy 3. – Autor schválil.
+- 2026-11-17 – Kap. 1 premenovaná na „Kráľove oči a uši: vyzvedači staroveku“ (podkap. 1.4 „Kautilja: štát, ktorý počúva“). – „Najstaršie remeslo“ pripomína prostitúciu; vtip o „druhom najstaršom remesle“ pri Rahab ostáva.
 - 2026-11-17 – Konvencia krycích názvov (pozri [[styl/jazyk]]). – Autor schválil.
 - 2026-11-17 – Narativné prvky (úvodná scéna, nadväznosť, odsek o význame, poučná záverečná podkapitola, most) a rámčeky nevyhadzovať, kde sa hodia; nie sú povinné v každej kapitole. – Pútavosť bez schematickosti.
 - 2026-11-17 – Proti driftu: pred písaním čítať etalónové kapitoly; nezavádzať zošnurované štýlové pravidlá ani čísla. – Spôsobujú tiky.
 - 2026-11-17 – Etalón sa určí až z prvých napísaných a schválených kapitol (jedna príbehová, jedna technická). – Hlas tejto knihy ešte neexistuje.
-- 2026-11-17 – Kapitola 1 (Najstaršie remeslo) schválená bez pripomienok = prvý etalón (príbehový). Technický etalón sa určí neskôr. – Autor nemal pripomienky.
+- 2026-11-17 – Kapitola 1 (pôvodne „Najstaršie remeslo“, dnes „Kráľove oči a uši“) schválená bez pripomienok = prvý etalón (príbehový). Technický etalón sa určí neskôr. – Autor nemal pripomienky.
 - 2026-11-17 – Veľké automatizované kontroly (fakty, jazyk, logika, objektivita) až po veľkých ucelených častiach knihy. – Autor potvrdil.
 - 2026-11-17 – Vzorom hlasu sú zatiaľ autorove kapitoly z Dejepisu, Záhad a Prehistórie (raw/vzory-ine-knihy/). – Do etalónu.
 - 2026-11-17 – Kniha bude mať kapitolu o Slovensku po roku 1989; len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami. – Želanie autora; žijúce osoby.
