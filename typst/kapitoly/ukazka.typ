@@ -1,0 +1,99 @@
+#import "@preview/bookly:5.3.0": *
+#import "../styl.typ": *
+
+// =====================================================================
+//  DOČASNÁ KAPITOLA -- ukážka palety a všetkých prvkov sadzby.
+//  Text je len na posúdenie farieb, nie návrh kapitoly. Po napísaní
+//  prvej skutočnej kapitoly sa súbor aj s riadkom v main.typ odstráni.
+// =====================================================================
+
+= Ukážka sadzby: ucho v erbe
+
+#uvodna-scena[
+  Bolo leto 1945 a vojna v Európe sa práve skončila. Do rezidencie amerického veľvyslanca v Moskve prišla skupina sovietskych pionierov s darom: ručne vyrezávaným dreveným erbom Spojených štátov, orlom so štítom a zväzkom šípov. Veľvyslanec Averell Harriman bol dojatý a erb dal zavesiť vo svojej pracovni. Visel tam celé roky a prežil aj niekoľko jeho nástupcov. Nik netušil, že orol celý ten čas počúva.
+]
+
+Tento odsek ukazuje bežný text knihy so zarážkou a slovenským delením slov. Ploštica ukrytá v erbe nemala batériu, nemala drôty a sama od seba nevysielala nič. Preto ju dlho nenašla ani jedna z prehliadok, pri ktorých technici hľadali zdroj elektrického prúdu alebo signál vychádzajúci z miestnosti. Ožila až vtedy, keď na budovu zvonka namierili rádiový lúč -- a vtedy sa z nej stalo malé zrkadlo, ktoré odrážalo späť to, čo sa v pracovni hovorilo (obrázok~@fig:zlatoust).#footnote[Takto vyzerá poznámka pod čiarou.]
+
+#minitoc
+
+== Rámčeky knihy
+
+#figure(
+  placement: auto,
+  image("../obrazky/ukazka/00-01-zlatoust-schema.svg", width: 100%),
+  caption: [Ako fungovala ploštica v erbe -- ukážka vlastnej schémy v SVG. Zjednodušené],
+) <fig:zlatoust>
+
+#ako-to-fungovalo[
+  Za orlím zobákom bola dutina uzavretá tenkou membránou, v nej kovový valček s anténou. Keď v miestnosti niekto hovoril, membrána sa nepatrne chvela a menila tým vlastnosti dutiny. Lúč z vysielača mimo budovy sa od antény odrážal a jeho odraz niesol stopu tých chvení. Poslucháči ich potom v prijímači premenili späť na reč.
+]
+
+#vedeli-ste[
+  Ukážka rámčeka so zaujímavosťou. Kratšia poznámka, ktorá spestrí výklad.
+]
+
+#ako-to-vieme[
+  Ukážka rámčeka „Ako to vieme?“ -- v tejto knihe napríklad odtajnené dokumenty, archívy a výpovede prebehlíkov.
+]
+
+#mytus[
+  Ukážka rámčeka „Mýtus a skutočnosť“.
+]
+
+#na-cestach[
+  Ukážka rámčeka „Na cestách“ -- múzeá a miesta, kde sa dá niečo z kapitoly vidieť na vlastné oči.
+]
+
+#film-box("ukážkový film")[
+  Ukážka rámčeka „Film a skutočnosť“ -- pri téme tajných služieb sa ponúka viac ako pri ktorejkoľvek inej knihe.
+]
+
+#dolezite-box[
+  Ukážka rámčeka „Dôležité“ -- len výnimočne.
+]
+
+#z-pramena[ukážkový prameň][
+  Ukážka krátkeho citátu z prameňa, napríklad z odtajneného dokumentu.
+]
+
+#pojem-box("ploštica")[
+  Ukážka rámčeka s pojmom. Farba je naladená na novú paletu (bridlicová modrosivá).
+]
+
+#osobnost("Lev Termen (1896 – 1993)")[
+  Ukážka portrétu osobnosti.
+]
+
+#na-zamyslenie[
+  Ukážka otázky na zamyslenie.
+]
+
+#medzitym[
+  Ukážka rámčeka „Medzitým u nás“ -- vo farbe palety.
+]
+
+== Rámčeky zo šablóny bookly
+
+#info-box[Ukážka `info-box`.]
+#tip-box[Ukážka `tip-box`.]
+#warning-box[Ukážka `warning-box`.]
+#important-box[Ukážka `important-box`.]
+#proof-box[Ukážka `proof-box`.]
+#question-box[Ukážka `question-box`.]
+
+== Tabuľka
+
+#figure(
+  tabulka((auto, 1fr), ([Rok], [Udalosť]),
+    [1945], [Pionieri darujú erb americkému veľvyslancovi],
+    [1960], [Erb s plošticou ukážu svetu v OSN],
+  ),
+  kind: table,
+  caption: [Ukážka tabuľky v štýle knihy],
+)
+
+#zhrnutie[
+  - Ukážka zhrnutia kapitoly. Farba je naladená na záhlavie strán (tmavý karmín).
+  - Zhrnutie sa nedelí cez stranu.
+]

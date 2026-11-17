@@ -1,0 +1,26 @@
+# Kniha o tajných službách – schéma
+
+Populárno-náučná kniha o dejinách tajných služieb od staroveku po dnešok. Zaujímajú ju ľudia a príbehy, ale rovnako postupy a vynálezy, o ktorých bežný čitateľ nemá ani tušenia: ploštice, šifry, mŕtve schránky, odpočúvanie na diaľku. Píše sa pre zvedavého dospelého čitateľa na čítanie v pokoji. Nie je to učebnica: text rozpráva a myšlienky nechávame doznieť aj za cenu dlhšieho odseku.
+
+## Etalón
+Etalónové kapitoly zatiaľ nie sú určené (autor ich určí po prvých kapitolách; zapíšu sa sem a do `wiki/rozhodnutia.md`). Keď budú, pred písaním každej novej kapitoly sa čítajú **celé**.
+
+## Postup kapitoly
+1. Prečítať `wiki/index.md`, posledné záznamy v `wiki/log.md`, `wiki/rozhodnutia.md`, stránku kapitoly a stránky susedných kapitol.
+2. Poslať autorovi plán (a prompty na AI ilustrácie); po schválení ho zapísať do stránky kapitoly.
+3. Rešerš: pramene do `raw/`, fakty do stránok osôb, prípadov, techniky a prameňov – nie do textu kapitoly.
+4. Pred písaním: celé etalónové kapitoly, `wiki/styl/` (hlas, drift, jazyk), stránky pojmov a osôb, ktoré kapitola použije.
+5. Napísať kapitolu z wiki; pri každom pojme a osobe overiť, či už nie sú vysvetlené inde.
+6. Preložiť knihu, skontrolovať sadzbu, poslať autorovi **len zmenené súbory** z `typst/`.
+7. Aktualizovať stránku kapitoly (stav, verdikt, most), nové stránky wiki, `index.md` a riadok v `log.md`.
+
+Lint (kontrola wiki proti textu) len na pokyn autora. Nová relácia začína vždy: `index.md` → posledné záznamy `log.md` → `rozhodnutia.md` → stránka rozpracovanej kapitoly.
+
+## Kde čo je
+- `raw/` – stiahnuté pramene a licencie; nemenia sa.
+- `wiki/` – pomôcka pre písanie (index, log, rozhodnutia, styl/, kapitoly/, osoby/, pripady/, technika/, organizacie/, pojmy/, miesta/, pramene/, obrazky/). Odkazy `[[osoby/lev-termen]]`.
+- `typst/` – samotná kniha (`main.typ`, `styl.typ`, `kapitoly/`, `obrazky/`, `literatura.bib`).
+  Preklad: `typst compile typst/main.typ` (bookly 5.3.0, písma Lato a Lete Sans Math).
+
+## Bez autora sa nemení
+Nič v `wiki/rozhodnutia.md`.
