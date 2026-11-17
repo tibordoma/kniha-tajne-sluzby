@@ -1,0 +1,14 @@
+# Mapové podklady
+
+Natural Earth 1:50m (ne_50m_*.geojson), verzia z repozitára nvkelso/natural-earth-vector, stiahnuté 2026-11-17.
+Licencia: voľné dielo (public domain), https://www.naturalearthdata.com/about/terms-of-use/ – uvádzať „Podklad: Natural Earth“.
+Hranice sú dnešné; pri historických mapách (ZSSR, Československo, NDR) sa štáty zlučujú v skripte.
+
+## Plány miest – OpenStreetMap
+`osm/*.geojson` sú malé výrezy (cesty, voda, parky, železnice, vybrané objekty) z extraktov BBBike
+(https://download.bbbike.org/osm/bbbike/<Mesto>/<Mesto>.osm.pbf), vytvorené skriptom `nastroje/osm_vyrez.py`.
+Veľké .pbf sa do repozitára neukladajú (stiahnuť znova, md5 v CHECKSUM.txt na BBBike).
+Licencia: © prispievatelia OpenStreetMap, ODbL 1.0 – v popise mapy „Podklad: © prispievatelia OpenStreetMap“.
+Server Overpass je z cloudového prostredia nedostupný; BBBike funguje.
+
+- `osm/moskva-centrum.geojson` – Moscow.osm.pbf zo 15. 11. 2026 (md5 2c37dfaa58051f023e1823142fec386e), výrez 37.560–37.660 E, 55.738–55.772 N.

@@ -1,0 +1,37 @@
+# Rozhodnutia autora
+
+Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich nemení bez autora.
+
+## Sadzba
+- 2026-11-17 – Kniha sa píše v Typste so šablónou Prehistórie (bookly, téma modern). – Osvedčená sadzba.
+- 2026-11-17 – Bookly 5.3.0. – Najnovšia verzia.
+- 2026-11-17 – Farby a štýl rámčekov aj s piktogramami ostávajú ako v Prehistórii; pojem a zhrnutie sa prefarbia k novej palete. – Mení sa len farebná identita knihy.
+- 2026-11-17 – Paleta musí byť iná ako v autorových ostatných knihách (zoznam v [[styl/palety-inych-knih]]). – Odlíšenie kníh.
+- 2026-11-17 – Nový rámček „Kniha a skutočnosť“ (Forsyth, Clancy, Ludlum, le Carré…); v jednej kapitole ich môže byť viac. – Autor tieto romány rád číta.
+- 2026-11-17 – Paleta A, signálna červená: primary #A51F24, secondary #F1D9D9, boxeq #FAF1F1, header #5A1013; pojem #3D4A57, zhrnutie #5A1013. – Odlišná od ostatných kníh, pečiatka „prísne tajné“.
+- 2026-11-17 – Názov: Prísne tajné – Dejiny špionáže, jej remesla a vynálezov. – Vybral autor zo 7 návrhov.
+- 2026-11-17 – Prvky prevzaté zo Záhad: karty (spis operácie, karta agenta, karta prístroja, karta osobnosti), stav spisu namiesto verdiktu, video, záhlavie strán, zoznamy so správnymi stranami, verzia knihy osobná/web. – Osvedčené v Záhadách.
+- 2026-11-17 – Mapy kreslí Claude skriptami v nastroje/ z Natural Earth, plochý štýl „ako zo spisu“. – Jednotný vzhľad, voľné dielo.
+- 2026-11-17 – Plány miest (Moskva, Viedeň, Berlín…) z OpenStreetMap (výrezy BBBike), s uvedením „© prispievatelia OpenStreetMap“. – Autor ich chce.
+- 2026-11-17 – Kniha má jednu verziu; prepínač osobná/web sa nepoužíva (odstránený). – Autor neplánuje dve verzie.
+- 2026-11-17 – Časová os, stav spisu a karty len tam, kde sa hodia, nenadužívať. – Kniha nie je kvázi detektívka ako Záhady.
+- 2026-11-17 – Pri videách QR kód (tlač) aj klikateľný odkaz. – Možno neskôr aj EPUB verzia.
+- 2026-11-17 – Autorovi sa posielajú len zmenené súbory z typst/. – Prehľadnosť.
+
+## Písanie
+- 2026-11-17 – Tón: populárno-náučný, pútavý, nie učebnica ani vysokoškolské skriptá; myšlienky nechať doznieť, nesekať text. – Kniha na čítanie, nie na štúdium.
+- 2026-11-17 – Ku každej kapitole najprv poslať plán na schválenie. – Autor riadi obsah.
+- 2026-11-17 – Rozsah 38 kapitol podľa osnovy 3. – Autor schválil.
+- 2026-11-17 – Konvencia krycích názvov (pozri [[styl/jazyk]]). – Autor schválil.
+- 2026-11-17 – Narativné prvky (úvodná scéna, nadväznosť, odsek o význame, poučná záverečná podkapitola, most) a rámčeky nevyhadzovať, kde sa hodia; nie sú povinné v každej kapitole. – Pútavosť bez schematickosti.
+- 2026-11-17 – Proti driftu: pred písaním čítať etalónové kapitoly; nezavádzať zošnurované štýlové pravidlá ani čísla. – Spôsobujú tiky.
+- 2026-11-17 – Etalón sa určí až z prvých napísaných a schválených kapitol (jedna príbehová, jedna technická). – Hlas tejto knihy ešte neexistuje.
+- 2026-11-17 – Vzorom hlasu sú zatiaľ autorove kapitoly z Dejepisu, Záhad a Prehistórie (raw/vzory-ine-knihy/). – Do etalónu.
+- 2026-11-17 – Kniha bude mať kapitolu o Slovensku po roku 1989; len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami. – Želanie autora; žijúce osoby.
+- 2026-11-17 – Nezávislé kontroly agentmi len po veľkých častiach a na pokyn autora. – Náklady a šum.
+- 2026-11-17 – Práca podľa vzoru LLM Wiki (raw/ → wiki/ → CLAUDE.md). – Kniha vzniká cez mnoho relácií.
+
+## Obrázky
+- 2026-11-17 – Rastrové AI ilustrácie generuje autor iným modelom podľa promptu v angličtine, ktorý dodá Claude; AI obrázky od autora ostávajú v origináli. – Claude rastrové obrázky negeneruje.
+- 2026-11-17 – Fotografie z Wikimedie ukladať najviac 1000 px na šírku. – Veľkosť PDF.
+- 2026-11-17 – Licencie obrázkov overuje Claude sám; autorovi hlási len tie, ktoré sa overiť nedajú. Keď sa obrázok nedá stiahnuť, napísať presný súbor a odkaz. – Šetrí autorovi čas.

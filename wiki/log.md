@@ -1,0 +1,31 @@
+# Log
+
+## [2026-11-17] založenie | Kostra projektu
+- Prevzatá šablóna z Prehistórie (styl.typ, sk-lokalizacia.typ, citačný štýl), bookly zvýšené na 5.3.0.
+- Zistené: bookly 5.3.0 nepozná slovenčinu a pri `lang: "sk"` prepne text na angličtinu → slová sa delili po anglicky (týka sa aj Prehistórie). Opravené riadkom `#set text(lang: "sk")` v main.typ.
+- V rámčekoch sa prvý odsek za nadpisom už neodsadzuje (v Prehistórii bol odsadený).
+- Paleta: tri návrhy (A pečiatka, B atrament, C grafit a jantár); v main.typ je zatiaľ A. Čaká sa na autorove palety iných kníh.
+- Dočasná kapitola `typst/kapitoly/ukazka.typ` s ukážkou všetkých rámčekov.
+- Otvorené: rozsah, osnova, názov, paleta, etalón, nové prvky sadzby (časová os, karta prístroja).
+
+## [2026-11-17] diskusia | Palety, rámček, osnova 2
+- Autor poslal palety iných kníh → [[styl/palety-inych-knih]]. Porovnanie ΔE: grafit (C) ≈ Vesmír (4), karmín (A) blízko Senzorov (13), petrolejová (B) blízko Vesmíru (13) → vyradené. Nové návrhy: A signálna červená #A51F24 (ΔE 27 od Senzorov), D olivová #4B5320 (25 od Prehistórie), E hrdzavá #8C3B12 (26 od Dejepisu). V main.typ je A.
+- Pridaný rámček `kniha-box` („Kniha a skutočnosť“, atramentová modrá #2C3E73, piktogram knihy).
+- jazyk.md potvrdený autorom a doplnený o pravidlá z pamäte; rozhodnutia.md doplnené (obrázky, plány, etalón).
+- Vzorové kapitoly z Dejepisu (1–4) a Záhad (1) uložené do raw/vzory-ine-knihy/.
+- Osnova 2: 37 kapitol (nové: Redl, Pinkerton, Bernhard, ženy v teréne, čs. odboj, Sorge, ilegáli, Stasi, Mossad, spisovatelia-špióni, verbovanie, sledovanie, číselné stanice, masky, Watergate, SOSUS, zvieratá, bin Ládin, Čína).
+- Otvorené: výber palety, rozsah osnovy, názov.
+
+## [2026-11-17] rozhodnutia | Paleta, názov, prvky zo Záhad, mapy
+- Autor vybral paletu A (signálna červená) a názov „Prísne tajné – Dejiny špionáže, jej remesla a vynálezov“; chce kapitolu o Slovensku po roku 1989 (osnova 3, 38 kapitol).
+- styl.typ prepracovaný podľa Záhad: zoznamy-strany, zahlavie-stran (hydra 0.6.3), rozšírené predlozky-sk, video, karty (spis operácie, agent, prístroj, osobnosť), stav spisu, začiernený text, nová časová os (obdobia dejín spravodajstva), verzia osobná/web. Geologická časová os, karta tvora a synchronoptická tabuľka odstránené.
+- Mapy: nastroje/mapy.py + ukážka U-2 (1. 5. 1960), podklad Natural Earth v raw/mapy/. Trasu U-2 overiť pri písaní kapitoly.
+- Vzory hlasu doplnené o Prehistóriu.
+- Otvorené: rozsah osnovy, návrhy „Vyskúšajte si“ s riešeniami v prílohe, slovník žargónu, QR kódy pri videách, konvencia pre krycie názvy.
+
+## [2026-11-17] rozhodnutia | Rozsah, plány miest, QR, krycie názvy
+- Rozsah 38 kapitol schválený; jedna verzia knihy (prepínač osobná/web odstránený); časovú os, stav spisu a karty nenadužívať.
+- Plány miest z OpenStreetMap: Overpass je z prostredia nedostupný, extrakty BBBike fungujú. Nový nastroje/osm_vyrez.py a PlanMesta v nastroje/mapy.py; ukážka centrum Moskvy (Spaso House, veľvyslanectvo USA, Kremeľ, Lubianka) – polohy budov z OSM.
+- QR kód pri #video (balík tiaoma 0.4.0).
+- Konvencia krycích názvov zapísaná do jazyk.md.
+- Otvorené: „Vyskúšajte si“ s riešeniami v prílohe, slovník žargónu (autor sa nevyjadril); plán prvej kapitoly.

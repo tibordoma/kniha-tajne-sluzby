@@ -1,0 +1,25 @@
+# Index wiki
+
+Čítať ako prvé. Jedna stránka = jeden riadok.
+
+## Riadenie
+- [[log]] – chronologický záznam práce.
+- [[rozhodnutia]] – autorove rozhodnutia s dátumom a dôvodom; nemenia sa bez autora.
+- [[osnova]] – štruktúra knihy (verzia 3, 38 kapitol, rozsah schválený).
+
+## Štýl
+- [[styl/hlas]] – úryvky z etalónu s komentárom (prázdne, kým nie je etalón).
+- [[styl/drift]] – príklady, kde sa text zvrhol, a ich oprava.
+- [[styl/jazyk]] – jazykové konvencie určené autorom (potvrdené).
+- [[styl/palety-inych-knih]] – palety autorových iných kníh, aby sa farby neopakovali.
+- `raw/vzory-ine-knihy/` – autorove kapitoly z Dejepisu (1–4), Záhad (1) a Prehistórie (predhovor, 1, 5, 20–22) ako vzor hlasu, kým nie je etalón.
+
+## Obrázky a mapy
+- [[obrazky/zdroje]] – odkiaľ berieme obrázky a ako sa overuje licencia.
+- `nastroje/mapy.py` – spoločný štýl máp; `nastroje/mapa_*.py` – jedna mapa = jeden skript. Podklady v `raw/mapy/` (Natural Earth). Plány miest: `nastroje/osm_vyrez.py` (výrez z OSM) + `PlanMesta` v mapy.py; podklady v `raw/mapy/osm/`.
+
+## Kapitoly
+(zatiaľ žiadne)
+
+## Osoby, prípady, technika, organizácie, pojmy, miesta, pramene
+(zatiaľ žiadne)

@@ -1,0 +1,62 @@
+# Osnova knihy – verzia 3 (2026-11-17)
+
+Stav: rozsah 38 kapitol schválený autorom 2026-11-17. Obsah jednotlivých kapitol sa ešte spresní v pláne každej kapitoly. Pri pláne kapitoly vzniká stránka `kapitoly/kap-NN-*.md`.
+
+Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá polovica sa delí podľa remesla a techniky, pretože postupy studenej vojny a dneška sa ťahajú cez desaťročia a chronológia by z nich urobila kroniku. Československo a Slovensko v texte tam, kde sa to hodí, a samostatne pri odboji a pri ŠtB.
+
+★ = nové oproti návrhu 1. 📖 = kde sa núka rámček „Kniha a skutočnosť“.
+
+## Časť I – Tajomstvá starého sveta (do roku 1800)
+1. Najstaršie remeslo – vyzvedači od Biblie cez Sun-c' a Kautiljovu Arthašástru po Rím
+2. Tajné písmo – od Caesarovej šifry po Al-Kindího a frekvenčnú analýzu
+3. Šifra, ktorá stála hlavu – Walsingham a Mária Stuartovna
+4. Čierne komory – keď štát čítal cudzie listy (Viedeň, Paríž, Londýn)
+
+## Časť II – Vek telegrafu a revolúcií (1775 – 1918)
+5. Neviditeľný atrament – Washingtonovi špióni a Napoleonov Schulmeister
+6. Tajná polícia a súkromní detektívi – Fouché, cárska Ochrana, Pinkerton ★
+7. ★ Plukovník Redl – špión, ktorý predal monarchiu (Viedeň 1913)
+8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách
+
+## Časť III – Vojna mozgov (1918 – 1945)
+9. Enigma – Poliaci, Bletchley Park a Turing
+10. Umenie klamu – Mincemeat, Garbo a Double Cross, Armáda duchov, falošné libry operácie Bernhard ★ (📖 Fleming)
+11. Dielne pána Q a ženy v teréne – vynálezy SOE a OSS, Virginia Hallová, Noor Inayat Khanová ★
+12. ★ Československý odboj – agent A-54, Moravcova rozviedka, Anthropoid
+13. Tichomorie – Richard Sorge v Tokiu ★, Purpur, Midway, navahskí rádisti
+
+## Časť IV – Studená vojna: ľudia a služby
+14. Atómoví špióni a Venona
+15. Cambridgeská päťka (📖 le Carré: Jeden musí z kola von)
+16. Berlín – tunel, Glienickský most a múr (📖 le Carré: Ten, kto prišiel z chladu)
+17. ★ Ilegáli – špióni s cudzím životom: Abel, Lonsdale, Anna Chapmanová, výmeny 2010 a 2024
+18. Za železnou oponou – ŠtB a Stasi: Akcia Kameň, Asanácia, pachové konzervy, Romeovia Markusa Wolfa ★
+19. Krtkovia – Penkovskij, Gordijevskij a útek Pimlico, Ames, Hanssen (📖 Clancy: Kardinál z Kremľa)
+20. ★ Mossad – Eichmann, Boží hnev, Lillehammer (📖 Forsyth: Spis Odessa)
+21. ★ Špióni s perom – Maugham, Fleming, Greene, le Carré, Dahl, Forsyth: spisovatelia, ktorí slúžili
+
+## Časť V – Remeslo a technika
+22. ★ Ako sa verbuje – peniaze, ideológia, vydieranie, ego; „lastovičky“ a Romeo agenti
+23. ★ Moskovské pravidlá – sledovanie a ako sa mu vyhnúť
+24. Spojenie – mŕtve schránky, mikrobodky, dutá minca, číselné stanice ★, jednorazové heslá
+25. ★ Masky a pasy – Tony Mendez, prestrojenie, Argo, falošné doklady (📖 Forsyth: Deň Šakala)
+26. Ucho v stene – erb s plošticou, prešpikovaná budova veľvyslanectva, Watergate ★, laser na okne a žiarovka
+27. Oči na oblohe – U-2, Corona, Kubánska kríza
+28. Pod hladinou – SOSUS ★, Ivy Bells, projekt Azorian (📖 Clancy: Hon na Červený október)
+29. Čudné projekty – MKUltra, Stargate, detektor lži ★, zvieratá v službách: holuby, delfíny, mačka, beluga Hvaldimir ★ (📖 Ludlum: Bourne)
+30. Dáždnik, polónium, novičok – Markov, Litvinenko, Skripaľ, Kim Čong-nam
+
+## Časť VI – Súčasnosť
+31. ★ Slovensko po roku 1989 – od federálnej služby k SIS: únos prezidentovho syna (1995), Gorila, únos z Berlína (2017), ruskí špióni a Bohuš Garbár (2022) – len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami
+32. Veľké uši – od Echelonu po Snowdena
+33. ★ Hon na bin Ládina – od 11. septembra po Abbottábád
+34. ★ Čína – nový protivník: priemyselná špionáž, hackeri a balón nad Amerikou
+35. Špión vo vrecku – telefón, metadáta a Pegasus
+36. Kybernetické zbrane – Stuxnet a vojna v sieti
+37. Tajomstvá na očiach – OSINT a Bellingcat (MH17, Skripaľ, Navaľnyj)
+38. Čo príde – umelá inteligencia, deepfake, kvantové počítače, koniec utajenia?
+
+Príloha: časová os, slovník špiónskeho žargónu, riešenia šifier („Vyskúšajte si“).
+
+## Poznámky
+- Názov je rozhodnutý: Prísne tajné – Dejiny špionáže, jej remesla a vynálezov.
