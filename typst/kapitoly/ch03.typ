@@ -163,8 +163,8 @@ Mária a jej priatelia používali šifru, akú vtedy používali takmer všetky
 
 #figure(
   placement: auto,
-  image("../obrazky/ch03/03-04-mariin-nomenklator.jpg", width: 80%),
-  caption: [Nomenklátor, ktorý Mária Stuartovna používala v korešpondencii s Babingtonom. Hore znaky pre písmená a nuly, dole kódové znaky pre slová. Národný archív v Londýne, voľné dielo],
+  image("../obrazky/ch03/03-04-mariin-nomenklator.jpg", width: 62%),
+  caption: [Šifrové a kódové tabuľky Márie Stuartovnej. Hore znaky pre písmená, nuly a zdvojenie písmen, pod nimi stovky kódových znakov pre panovníkov, šľachticov, krajiny, mesiace a časté slová. Štátne spisy, Národný archív v Londýne, voľné dielo],
 ) <fig:nomenklator>
 
 #figure(
@@ -176,10 +176,11 @@ Mária a jej priatelia používali šifru, akú vtedy používali takmer všetky
 #vyskusajte-si[
   Tento krátky list je zašifrovaný malým nomenklátorom. Nad každým znakom zámennej šifry je písmeno, ktoré zastupuje, pod tabuľkou sú kódové znaky a nuly. Rozlúštite ho. (Diakritiku sme vynechali.)
 
-  #nomenklator-ukazka
-
-  #v(0.3em)
-  #align(center, text(weight: "bold", size: 1.1em, tracking: 0.12em)[Ω Λ EIET DTFQ Σ. Ψ Δ OEI C Φ.])
+  #block(breakable: false)[
+    #nomenklator-ukazka
+    #v(0.3em)
+    #align(center, text(weight: "bold", size: 1.1em, tracking: 0.12em)[Ω Λ EIET DTFQ Σ. Ψ Δ OEI C Φ.])
+  ]
 ][
   Ω = kráľovná, Λ a Δ sú nuly, EIET = CHCE, DTFQ = MENA, Σ = šiestich šľachticov, Ψ = pošlite, OEI = ICH, C = V, Φ = liste: *„Kráľovná chce mená šiestich šľachticov. Pošlite ich v liste.“* Presne o toto žiadal Babingtona dovetok, ktorý k Máriinmu listu pridal Phelippes. Aj on použil Máriin vlastný nomenklátor, a preto mu Babington nemal prečo neveriť.
 ]
@@ -204,8 +205,8 @@ Keď Phelippes list rozlúštil, nakreslil na jeho obálku šibenicu a poslal ho
 
 #figure(
   placement: auto,
-  image("../obrazky/ch03/03-05-babington-dovetok.jpg", width: 85%),
-  caption: [Dovetok, ktorý Thomas Phelippes na Walsinghamov pokyn pridal k listu Márie Stuartovnej. Je napísaný Máriinou šifrou a žiada Babingtona o mená sprisahancov. Národný archív v Londýne, voľné dielo],
+  image("../obrazky/ch03/03-05-babington-dovetok.jpg", width: 58%),
+  caption: [Hore dovetok, ktorý Thomas Phelippes na Walsinghamov pokyn pridal k listu Márie Stuartovnej. Je napísaný Máriinou šifrou a žiada Babingtona o mená sprisahancov. Dole Babingtonov vlastnoručný záznam šifry, ktorú používal v korešpondencii s Máriou: abeceda, nuly, zdvojenia a znaky pre časté slová. Podpísal ho vo väzení 1. septembra 1586. Národný archív v Londýne, voľné dielo],
 ) <fig:dovetok>
 
 Babington na dovetok už nestihol odpovedať. Kňaza Ballarda zatkli 4. augusta a pri mučení prezradil Babingtona. Ten na niekoľko dní utiekol, skrýval sa v lesoch severne od Londýna a vraj si dokonca zafarbil tvár orechovou šťavou, ale do polovice augusta boli všetci sprisahanci za mrežami. Máriu pozvali 11. augusta na poľovačku. Keď sa k nej priblížil oddiel jazdcov, vraj si najprv myslela, že prichádzajú jej osloboditelia. Bol to však oddiel kráľovnej, ktorý ju odviezol do neďalekého sídla Tixall, kým jej ľudia v Chartley prehľadávali izby a odnášali celú truhlicu listín. Babingtona, Ballarda a ďalších sprisahancov popravili 20. septembra 1586 krutým spôsobom, aký sa vtedy používal pri velezrade: obesili ich, ešte živých sňali zo šibenice a rozštvrtili. Poprava vyvolala medzi divákmi také zhrozenie, že kráľovná nariadila, aby druhú skupinu odsúdených nechali na šibenici visieť, kým nezomrú.

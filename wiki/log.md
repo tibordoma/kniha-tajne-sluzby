@@ -60,3 +60,9 @@
 - Kap. 1 premenovaná na „Kráľove oči a uši: vyzvedači staroveku“ (autor: „Najstaršie remeslo“ pripomína kurtizány); podkap. 1.4 „Kautilja: štát, ktorý počúva“.
 - Gorgó-AI 2. verzia prijatá a vymenená.
 - Plán kap. 3 poslaný → [[kapitoly/kap-03-sifra-ktora-stala-hlavu]].
+
+## [2026-11-17] kapitola | Kap. 3 napísaná, plán kap. 4
+- Autor poslal 3 AI ilustrácie a „pokračuj“ → plán kap. 3 schválený; dohodnutý postup Časť I → kontrola agentmi → technická kapitola (26) → etalóny.
+- Rešerš z Wikipédie (Babington Plot, Phelippes, Gifford, Walsingham, Chartley…); Wikimedia veľmi obmedzovala (429), sťahovanie na pozadí s dlhými prestávkami.
+- typst: ch03.typ (~4 000 slov), karta osobnosti Walsingham, spis operácie Pivný sud, stav spisu „sporné“, schéma cesty listov, úloha 3.1 (nomenklátor), film-box, kniha-box, mapa Anglicka 1586.
+- Plán kap. 4 (Čierne komory) poslaný → [[kapitoly/kap-04-cierne-komory]].
