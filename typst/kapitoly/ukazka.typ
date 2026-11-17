@@ -49,6 +49,10 @@ Tento odsek ukazuje bežný text knihy so zarážkou a slovenským delením slov
   Ukážka rámčeka „Film a skutočnosť“ -- pri téme tajných služieb sa ponúka viac ako pri ktorejkoľvek inej knihe.
 ]
 
+#kniha-box("ukážkový román")[
+  Ukážka rámčeka „Kniha a skutočnosť“ -- čo zo špionážnych románov zodpovedá skutočnosti. V jednej kapitole ich môže byť aj viac.
+]
+
 #dolezite-box[
   Ukážka rámčeka „Dôležité“ -- len výnimočne.
 ]
@@ -58,7 +62,7 @@ Tento odsek ukazuje bežný text knihy so zarážkou a slovenským delením slov
 ]
 
 #pojem-box("ploštica")[
-  Ukážka rámčeka s pojmom. Farba je naladená na novú paletu (bridlicová modrosivá).
+  Ukážka rámčeka s pojmom. Farba je naladená na paletu.
 ]
 
 #osobnost("Lev Termen (1896 – 1993)")[
@@ -94,6 +98,6 @@ Tento odsek ukazuje bežný text knihy so zarážkou a slovenským delením slov
 )
 
 #zhrnutie[
-  - Ukážka zhrnutia kapitoly. Farba je naladená na záhlavie strán (tmavý karmín).
+  - Ukážka zhrnutia kapitoly. Farba je rovnaká ako záhlavie strán.
   - Zhrnutie sa nedelí cez stranu.
 ]

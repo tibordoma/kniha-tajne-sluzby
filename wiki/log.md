@@ -7,3 +7,11 @@
 - Paleta: tri návrhy (A pečiatka, B atrament, C grafit a jantár); v main.typ je zatiaľ A. Čaká sa na autorove palety iných kníh.
 - Dočasná kapitola `typst/kapitoly/ukazka.typ` s ukážkou všetkých rámčekov.
 - Otvorené: rozsah, osnova, názov, paleta, etalón, nové prvky sadzby (časová os, karta prístroja).
+
+## [2026-11-17] diskusia | Palety, rámček, osnova 2
+- Autor poslal palety iných kníh → [[styl/palety-inych-knih]]. Porovnanie ΔE: grafit (C) ≈ Vesmír (4), karmín (A) blízko Senzorov (13), petrolejová (B) blízko Vesmíru (13) → vyradené. Nové návrhy: A signálna červená #A51F24 (ΔE 27 od Senzorov), D olivová #4B5320 (25 od Prehistórie), E hrdzavá #8C3B12 (26 od Dejepisu). V main.typ je A.
+- Pridaný rámček `kniha-box` („Kniha a skutočnosť“, atramentová modrá #2C3E73, piktogram knihy).
+- jazyk.md potvrdený autorom a doplnený o pravidlá z pamäte; rozhodnutia.md doplnené (obrázky, plány, etalón).
+- Vzorové kapitoly z Dejepisu (1–4) a Záhad (1) uložené do raw/vzory-ine-knihy/.
+- Osnova 2: 37 kapitol (nové: Redl, Pinkerton, Bernhard, ženy v teréne, čs. odboj, Sorge, ilegáli, Stasi, Mossad, spisovatelia-špióni, verbovanie, sledovanie, číselné stanice, masky, Watergate, SOSUS, zvieratá, bin Ládin, Čína).
+- Otvorené: výber palety, rozsah osnovy, názov.

@@ -2,12 +2,25 @@
 
 Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich nemení bez autora.
 
+## Sadzba
 - 2026-11-17 – Kniha sa píše v Typste so šablónou Prehistórie (bookly, téma modern). – Osvedčená sadzba.
 - 2026-11-17 – Bookly 5.3.0. – Najnovšia verzia.
 - 2026-11-17 – Farby a štýl rámčekov aj s piktogramami ostávajú ako v Prehistórii; pojem a zhrnutie sa prefarbia k novej palete. – Mení sa len farebná identita knihy.
-- 2026-11-17 – Paleta musí byť iná ako v autorových ostatných knihách. – Odlíšenie kníh.
+- 2026-11-17 – Paleta musí byť iná ako v autorových ostatných knihách (zoznam v [[styl/palety-inych-knih]]). – Odlíšenie kníh.
+- 2026-11-17 – Nový rámček „Kniha a skutočnosť“ (Forsyth, Clancy, Ludlum, le Carré…); v jednej kapitole ich môže byť viac. – Autor tieto romány rád číta.
 - 2026-11-17 – Autorovi sa posielajú len zmenené súbory z typst/. – Prehľadnosť.
+
+## Písanie
 - 2026-11-17 – Tón: populárno-náučný, pútavý, nie učebnica ani vysokoškolské skriptá; myšlienky nechať doznieť, nesekať text. – Kniha na čítanie, nie na štúdium.
-- 2026-11-17 – Rámčeky a zaujímavé prvky šablóny sa využívajú tvorivo, kde dávajú zmysel, nie v každej kapitole. – Aby nezovšedneli.
+- 2026-11-17 – Ku každej kapitole najprv poslať plán na schválenie. – Autor riadi obsah.
+- 2026-11-17 – Narativné prvky (úvodná scéna, nadväznosť, odsek o význame, poučná záverečná podkapitola, most) a rámčeky nevyhadzovať, kde sa hodia; nie sú povinné v každej kapitole. – Pútavosť bez schematickosti.
+- 2026-11-17 – Proti driftu: pred písaním čítať etalónové kapitoly; nezavádzať zošnurované štýlové pravidlá ani čísla. – Spôsobujú tiky.
+- 2026-11-17 – Etalón sa určí až z prvých napísaných a schválených kapitol (jedna príbehová, jedna technická). – Hlas tejto knihy ešte neexistuje.
+- 2026-11-17 – Vzorom hlasu sú zatiaľ autorove kapitoly z Dejepisu a Záhad (raw/vzory-ine-knihy/). – Do etalónu.
+- 2026-11-17 – Nezávislé kontroly agentmi len po veľkých častiach a na pokyn autora. – Náklady a šum.
 - 2026-11-17 – Práca podľa vzoru LLM Wiki (raw/ → wiki/ → CLAUDE.md). – Kniha vzniká cez mnoho relácií.
-- 2026-11-17 – Rastrové AI ilustrácie generuje autor iným modelom podľa promptov, ktoré dodá Claude. – Claude rastrové obrázky negeneruje.
+
+## Obrázky
+- 2026-11-17 – Rastrové AI ilustrácie generuje autor iným modelom podľa promptu v angličtine, ktorý dodá Claude; AI obrázky od autora ostávajú v origináli. – Claude rastrové obrázky negeneruje.
+- 2026-11-17 – Fotografie z Wikimedie ukladať najviac 1000 px na šírku. – Veľkosť PDF.
+- 2026-11-17 – Licencie obrázkov overuje Claude sám; autorovi hlási len tie, ktoré sa overiť nedajú. Keď sa obrázok nedá stiahnuť, napísať presný súbor a odkaz. – Šetrí autorovi čas.

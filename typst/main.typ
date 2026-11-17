@@ -2,13 +2,14 @@
 #import "sk-lokalizacia.typ": sk
 #import "styl.typ": *
 
-// ---- Farebná paleta (pečiatka „prísne tajné“ -- karmín a grafit) -------
+// ---- Farebná paleta (pečiatka „prísne tajné“ -- signálna červená) ----
 // NÁVRH, čaká na schválenie autorom (wiki/rozhodnutia.md).
+// Pojem a zhrnutie sú naladené na paletu v styl.typ (farba-pojmu, farba-zhrnutia).
 #let paleta = (
-  primary: rgb("#8E2A2F"),    // nadpisy kapitol, banner, hlavičky tabuliek, časová os
-  secondary: rgb("#EEDDDD"),  // striedavé riadky tabuliek
-  boxeq: rgb("#F8F2F2"),      // pozadie zvýraznených blokov
-  header: rgb("#5E1F24"),     // živé záhlavie strán
+  primary: rgb("#A51F24"),    // nadpisy kapitol, banner, hlavičky tabuliek, časová os
+  secondary: rgb("#F1D9D9"),  // striedavé riadky tabuliek
+  boxeq: rgb("#FAF1F1"),      // pozadie zvýraznených blokov
+  header: rgb("#5A1013"),     // živé záhlavie strán
 )
 // -----------------------------------------------------------------------
 

@@ -17,8 +17,8 @@
 // z palety v main.typ, takže pri zmene palety sa prefarbia samy.
 // Pojem a zhrnutie sú naladené na paletu -- menia sa spolu s ňou.
 // ---------------------------------------------------------------------
-#let farba-pojmu = rgb("#3D4A57")      // bridlicová modrosivá (ako atrament na spise) -- pojmy
-#let farba-zhrnutia = rgb("#5E1F24")   // tmavý karmín (ako záhlavie strán) -- zhrnutie
+#let farba-pojmu = rgb("#3D4A57")      // bridlicová modrosivá (ako grafit na spise) -- pojmy
+#let farba-zhrnutia = rgb("#5A1013")   // tmavá červená (ako záhlavie strán) -- zhrnutie
 #let farba-osobnosti = rgb("#0F9D6B")  // zelená -- portréty osobností
 #let farba-zamyslenia = rgb("#7B5EA7") // fialová -- otázky na zamyslenie
 
@@ -108,8 +108,8 @@
 #let z-pramena = slovami-objavitela
 
 // ---------------------------------------------------------------------
-// Film a skutočnosť -- čo z filmov (Jurský park, Jurský svet a iné)
-// zodpovedá vede a čo nie. Rovnaký vzhľad ako rámčeky bookly, vlastný
+// Film a skutočnosť -- čo z filmov (James Bond, Most špiónov, Argo a iné)
+// zodpovedá skutočnosti a čo nie. Rovnaký vzhľad ako rámčeky bookly, vlastný
 // piktogram filmovej klapky.
 //   #film-box("Jurský park (1993)")[...]
 // ---------------------------------------------------------------------
@@ -138,7 +138,38 @@
   ],
 )
 
-// Skutočný zlom v dejinách života (veľké vymieranie, dopad asteroidu)
+// ---------------------------------------------------------------------
+// Kniha a skutočnosť -- čo zo špionážnych románov (Forsyth, Clancy,
+// Ludlum, le Carré, Fleming) zodpovedá skutočnosti a čo nie. Rovnaký
+// vzhľad ako film-box, piktogram otvorenej knihy, atramentová modrá.
+// V jednej kapitole ich môže byť aj viac.
+//   #kniha-box("Frederick Forsyth: Deň Šakala (1971)")[...]
+// ---------------------------------------------------------------------
+#let farba-knihy = rgb("#2C3E73")      // atramentová modrá -- román
+#let _kniha-ikona(farba) = image(bytes(
+  "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'>"
+  + "<g fill='none' stroke='" + farba.to-hex() + "' stroke-width='1.4' stroke-linejoin='round' stroke-linecap='round'>"
+  + "<path d='M8 4.2 C6.4 3 4 2.7 1.6 3.1 L1.6 13 C4 12.6 6.4 12.9 8 14 C9.6 12.9 12 12.6 14.4 13 L14.4 3.1 C12 2.7 9.6 3 8 4.2 Z'/>"
+  + "<path d='M8 4.2 L8 14'/>"
+  + "</g></svg>"), format: "svg", width: 1.5em)
+#let kniha-box(kniha, body) = grid(
+  columns: (auto, 1fr),
+  column-gutter: 0.75em,
+  align: top + left,
+  [#v(0.5em)#_kniha-ikona(farba-knihy)],
+  block(
+    stroke: (left: 1.25pt + farba-knihy),
+    fill: farba-knihy.lighten(90%),
+    inset: 1em,
+    width: 100%,
+    breakable: true,
+  )[
+    #block(below: 0.6em, sticky: true, text(weight: "bold", fill: farba-knihy.darken(10%))[Kniha a skutočnosť: #kniha])
+    #bez-prvej-zarazky(body)
+  ],
+)
+
+// Skutočný zlom (zásadná udalosť, ktorá zmenila pravidlá hry)
 // -- používať výnimočne
 #let dolezite-box = ikonovy-box("Dôležité", icon: "stop", color: rgb("#E05252"))
 
