@@ -81,6 +81,7 @@
 #include "kapitoly/ch01.typ"      // Kráľove oči a uši: vyzvedači staroveku
 #include "kapitoly/ch02.typ"      // Tajné písmo: od vytetovanej hlavy po frekvenčnú analýzu
 #include "kapitoly/ch03.typ"      // Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
+#include "kapitoly/ch04.typ"      // Čierne komory: keď štát čítal cudzie listy
 
 #show: appendix
 

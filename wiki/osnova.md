@@ -10,7 +10,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 1. Kráľove oči a uši – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím) ✔ napísaná, etalón
 2. Tajné písmo – od vytetovanej hlavy po frekvenčnú analýzu (Histiaios, Caesar, al-Kindí) ✔ napísaná
 3. Šifra, ktorá stála hlavu – Walsingham a Mária Stuartovna ✔ napísaná
-4. Čierne komory – keď štát čítal cudzie listy (Viedeň, Paríž, Londýn)
+4. Čierne komory – keď štát čítal cudzie listy (Viedeň, Paríž, Londýn) ✔ napísaná – Časť I hotová
 
 ## Časť II – Vek telegrafu a revolúcií (1775 – 1918)
 5. Neviditeľný atrament – Washingtonovi špióni a Napoleonov Schulmeister
