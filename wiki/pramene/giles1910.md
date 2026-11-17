@@ -1,0 +1,3 @@
+# Sun-c' – Umenie vojny, preklad L. Giles 1910
+**Kľúč:** giles1910 · raw/pramene/suntzu-giles-1910.txt (archive.org artofwaroldestmi00suntuoft, voľné dielo)
+13. kapitola „The Use of Spies“: v. 1 – 2 (100 000 mužov, 1000 uncí striebra denne; šetriť 100 uncí na vyzvedačoch je „vrchol neľudskosti“), v. 4 – 6 (predvídanie nie od duchov, nie z podobnosti, nie výpočtom – len od ľudí), v. 7 – 13 (päť druhov), v. 14 (nikto bližší, nikto štedrejšie odmenený, nič tajnejšie), v. 19 (prezradenie pred časom – smrť vyzvedačovi aj tomu, komu to povedal), v. 21 – 25 (obrátený vyzvedač najdôležitejší), v. 26 (I Č' a Lü Ja). Giles: znak 間 = „škára“, svetlo mesiaca cez škáru zatvorených dverí. ISTÉ

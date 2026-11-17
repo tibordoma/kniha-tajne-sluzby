@@ -19,7 +19,17 @@
 - `nastroje/mapy.py` – spoločný štýl máp; `nastroje/mapa_*.py` – jedna mapa = jeden skript. Podklady v `raw/mapy/` (Natural Earth). Plány miest: `nastroje/osm_vyrez.py` (výrez z OSM) + `PlanMesta` v mapy.py; podklady v `raw/mapy/osm/`.
 
 ## Kapitoly
-- [[kapitoly/kap-01-najstarsie-remeslo]] – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); plán čaká na schválenie.
+- [[kapitoly/kap-01-najstarsie-remeslo]] – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); napísaná, čaká na posúdenie.
 
-## Osoby, prípady, technika, organizácie, pojmy, miesta, pramene
-(zatiaľ žiadne)
+## Osoby
+- [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
+
+## Prípady
+- [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
+
+## Pojmy
+- [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
+
+## Pramene
+- [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]]
+- Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.

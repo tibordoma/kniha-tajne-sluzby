@@ -1,0 +1,6 @@
+# Kautilja – Arthašástra, preklad R. Shamasastry 1915
+**Kľúč:** shamasastry1915 · raw/pramene/arthasastra-shamasastry-1915.txt (archive.org kautilyas-arthashastra)
+- I, 10: skúšky ministrov štyrmi pokušeniami (náboženstvo, peniaze, láska, strach) cez vyzvedačov-spolužiakov; Kautilja: kráľ ani kráľovná nesmú byť návnadou; nečistých poslať do baní a lesov. ISTÉ
+- I, 11: deväť druhov – falošný žiak, odpadlý pustovník, hospodár, obchodník, askéta (päť „ústavov“), spolužiak, ohnivák (tíkšna), travič, žobravá mníška. Falošný askéta „veští“ podľa znamení učeníkov, ktorí mu vopred zistili fakty. ISTÉ
+- I, 12: siroty vychované štátom = spolužiaci; travič ako kuchár, holič, maser…; hrbáči, trpaslíci, herci, speváci; mníška nosí správy z domov ministrov; „ústavy a putujúci vyzvedači sa nesmú navzájom poznať“; správy cez hudobné nástroje, tajné písmo (gúdhalekhja) a znamenia; zhoda troch nezávislých zdrojov = spoľahlivé, časté rozpory → vyzvedačov potrestať tajne alebo prepustiť. ISTÉ
+Datovanie: pripisuje sa Kautiljovi (Čanakjovi), radcovi Čandraguptu (okolo 321 pred n. l.), text dostal podobu neskôr (bádatelia kladú redakciu okolo prelomu letopočtu). Objavený 1905 v Majsúre. SPORNÉ (datovanie)

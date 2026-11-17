@@ -1,0 +1,4 @@
+# Biblia – Numeri 13 – 14, Jozue 2
+Vlastný preklad z verejne dostupných znení. Nm 13, 17 – 20 zadanie (krajina, ľud silný/slabý, mestá – tábory či pevnosti, pôda, stromy); 13, 23 strapec hrozna na žrdi, granátové jablká, figy; 13, 33 „ako kobylky“; 14, 34 štyridsať rokov, rok za deň; 14, 37 desiati zomreli; Jozue a Káleb ostali. Joz 2: dvaja muži zo Šittímu tajne, dom nevestky Rahab, ľan na streche, brána sa zatvára za tmy, „strach z vás na nás padol“ (2, 9), dom na hradbe, spustila ich po šnúre oknom, tri dni v horách, šarlátová šnúra v okne; 2, 24 hlásenie Jozuovi. ISTÉ
+Jericho: Kenyonová (1952 – 1958) – hradby, ktoré Garstang (1930 – 1936) datoval okolo 1400 pred n. l., sú staršie; v neskorej dobe bronzovej malé osídlenie. Novšie (Nigro) – obnovené staršie opevnenie. SPORNÉ – v texte opatrne.
+Logo izraelského ministerstva cestovného ruchu: dvaja vyzvedači nesú ovocie (strapec hrozna). ISTÉ podľa Wikipédie (ovocie); hrozno – všeobecne známe.

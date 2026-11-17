@@ -1,11 +1,15 @@
 # Kapitola 1 – Najstaršie remeslo: vyzvedači staroveku
 
-**Stav:** plán poslaný autorovi 2026-11-17, čaká na schválenie.
-**Súbor:** typst/kapitoly/ch01.typ (zatiaľ neexistuje)
+**Stav:** napísaná 2026-11-17 (plán schválený autorom tým, že poslal ilustrácie a napísal „pokračuj“), čaká na posúdenie autorom. Kandidát na etalón (príbehová kapitola).
+**Súbor:** typst/kapitoly/ch01.typ (~6 000 slov vrátane rámčekov)
 **Časť:** I – Tajomstvá starého sveta
-**Rozsah:** okolo 5 500 slov
 **Most dnu:** prvá kapitola knihy (za predhovorom).
-**Most von → kap. 2 (Tajné písmo):** správa od vyzvedača musí docestovať a cestou ju môže prečítať nepriateľ.
+**Most von → kap. 2 (Tajné písmo):** posledná veta: „V nasledujúcej kapitole sa pozrieme, ako ľudia prišli na to, že správu sa dá ukryť alebo zašifrovať, a ako iní ľudia prišli na to, ako ju prečítať aj tak.“ Kautiljovo gúdhalekhja spomenuté ako háčik.
+
+## Čo kapitola zavádza
+Pojmy (pojem-box, slovník): [[pojmy/dezinformacia]], [[pojmy/spravodajstvo]] (aj kontrarozviedka). Do slovníka: obrátený (dvojitý) agent [[pojmy/dvojity-agent]]. Prvé zmienky (bez vysvetlenia, podrobne neskôr): kompartmentalizácia [[pojmy/oddelenie-buniek]] → Cambridgeská päťka; Double Cross → kap. 10; Stalin a varovania; Philby.
+Osoby: [[osoby/ramesses-ii]], [[osoby/sun-c]], [[osoby/kautilja]], [[osoby/rim-scipio-varus]]. Prípady: [[pripady/kades-1274]], [[pripady/syfaxov-tabor-203]], [[pripady/teutoburg-9]].
+Odkazy dopredu v texte: kap. 10 (Double Cross), Cambridgeská päťka, Československo (Perzské „kráľove oči“).
 
 ## Plán (návrh)
 Úvodná scéna: Kadéš 1274 pred n. l. – dvaja „prebehlí“ beduíni (Šasu) navrávajú Ramessovi II., že chetitské vojsko je ďaleko pri Halabe; Ramesses s divíziou Amon sa ponáhľa ku Kadéšu; jeho hliadka chytí dvoch chetitských vyzvedačov, po bití priznajú, že vojsko stojí za mestom. Chetitské vozy rozbijú divíziu Re. Ramesses prežije a dá výjav výsluchu vytesať do chrámov.
@@ -19,15 +23,20 @@
 
 Prvky: časová os („starovek“), mapa staroveku, tabuľka piatich druhov vyzvedačov, schéma Kautiljovej siete, 2 – 3 ukážky z prameňov, na zamyslenie, zhrnutie. Bez kariet a bez stavu spisu.
 
-## Obrázky (plán)
-- AI: Kadéš – výsluch chetitských vyzvedačov (16 : 9)
-- AI: Rahab spúšťa vyzvedačov z hradieb Jericha (16 : 9)
-- AI: Scipiovi centurióni ako otroci v Syfaxovom tábore (16 : 9)
-- Wikimedia: reliéf bitky pri Kadéši (Abú Simbel)
-- Wikimedia: stará kresba výsluchu chetitských vyzvedačov (voľné dielo)
-- Wikimedia: bambusové doštičky Sun-c' alebo socha Sun-c'
-- Wikimedia: maska rímskeho jazdca z Kalkriese
-- SVG: schéma Kautiljovej siete, mapa staroveku
+## Obrázky (stav)
+| súbor | čo | licencia (overená) |
+|---|---|---|
+| 01-01-mapa-staroveky-svet.svg | mapa, nastroje/mapa_ch01_staroveky_svet.py | Natural Earth, voľné dielo |
+| 01-02-kades-relief.jpg | Breastedova kresba reliéfu v Ramesseu (1903) | voľné dielo (Commons) |
+| 01-03-vysluch-vyzvedacov.png | foto výsluchu, Breastedova výprava 1905 – 1906 | PD-US (Commons); miesto reliéfu neuvedené |
+| 01-05-bambusove-dosticky.jpg | doštičky z Jin-čchüe-šanu | CC BY-SA 3.0, AlexHe34 |
+| 01-08-kalkriese-maska.jpg | maska z Kalkriese | CC0, Marco Prins |
+| 01-10-kades-ai.jpg | AI od autora | – ; chyby: ťažký voz s 8+ špicami, kôň v prehoze, červený plášť, prilby s lícnicami → navrhnuté pregenerovať |
+| 01-11-rahab-ai.jpg | AI od autora | – ; v poriadku |
+| 01-12-scipio-ai.jpg | AI od autora | – ; v poriadku |
+Licencie: raw/licencie/*.json. Schéma Kautiljovej siete je v ch01.typ (Typst). Tabuľka Sun-c' v ch01.typ.
 
 ## Otvorené otázky
-- Overiť: Arthašástra a tajné písmo vyzvedačov (saṃjñālipi?); Livius 30,4 meno bitého centuriona (Statorius?); Tacitus Ann. 1,55 (Segestes); Xenofón Kýr. 8,2 (oči a uši).
+- Overené: Arthašástra I, 10 – 12; Frontinus 1, 1, 3 (Statorius – nie Livius); Tacitus 1, 55; Velleius 2, 118; Xenofón 8, 2, 10; Breasted § 319 – 330.
+- Neoverené z prameňa (všeobecne známe): Herodotos 8, 98 a nápis na newyorskej pošte; Suetonius Aug. 23 („Vare, legiones redde“); Knightley 1986; logo ministerstva (hrozno); Clunn 1987.
+- Verdikt autora: čaká.

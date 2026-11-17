@@ -37,6 +37,7 @@
       series: "História · Technika · Súčasnosť",
       institution: "Osobná knižnica",
       edition: aktualizacia,
+      cover: image("obrazky/obalka.jpg", width: 75%),
       version-usage: "Tento text je určený na osobné použitie.",
     )
   },
@@ -76,9 +77,8 @@
 
 #tableofcontents
 
-// Dočasná kapitola: ukážka farieb a všetkých prvkov sadzby.
-// Po napísaní prvej skutočnej kapitoly sa odstráni.
-#include "kapitoly/ukazka.typ"
+#part[Tajomstvá starého sveta]
+#include "kapitoly/ch01.typ"      // Najstaršie remeslo: vyzvedači staroveku
 
 #show: appendix
 

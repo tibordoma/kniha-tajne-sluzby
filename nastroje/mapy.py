@@ -58,8 +58,10 @@ class Mapa:
         self.ax.set_ylim(min(ys), max(ys))
         self.ax.set_facecolor(VODA)
         self.fig.patch.set_facecolor(VODA)
-        self.ax.set_aspect("equal")
-        self.orez = box(lon0 - 20, lat0 - 15, lon1 + 20, lat1 + 15)
+        # Pomer strán sa dorovná rozšírením výrezu (nie zmenšením mapy),
+        # aby okolo mapy neostali prázdne pásy.
+        self.ax.set_aspect("equal", adjustable="datalim")
+        self.orez = box(lon0 - 30, lat0 - 20, lon1 + 30, lat1 + 20)
 
     def p(self, lon, lat):
         return self.tr.transform(lon, lat)
