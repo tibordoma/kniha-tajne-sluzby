@@ -3,7 +3,7 @@
 Populárno-náučná kniha o dejinách tajných služieb od staroveku po dnešok. Zaujímajú ju ľudia a príbehy, ale rovnako postupy a vynálezy, o ktorých bežný čitateľ nemá ani tušenia: ploštice, šifry, mŕtve schránky, odpočúvanie na diaľku. Píše sa pre zvedavého dospelého čitateľa na čítanie v pokoji. Nie je to učebnica: text rozpráva a myšlienky nechávame doznieť aj za cenu dlhšieho odseku.
 
 ## Etalón
-Etalónové kapitoly zatiaľ nie sú určené (autor ich určí po prvých kapitolách; zapíšu sa sem a do `wiki/rozhodnutia.md`). Keď budú, pred písaním každej novej kapitoly sa čítajú **celé**.
+Etalón: `typst/kapitoly/ch01.typ` (príbehová kapitola, schválená 2026-11-17). Technický etalón autor určí neskôr. Pred písaním každej novej kapitoly sa etalón číta **celý**.
 
 ## Postup kapitoly
 1. Prečítať `wiki/index.md`, posledné záznamy v `wiki/log.md`, `wiki/rozhodnutia.md`, stránku kapitoly a stránky susedných kapitol.

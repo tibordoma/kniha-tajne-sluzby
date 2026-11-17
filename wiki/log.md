@@ -46,3 +46,7 @@
 - Nový Kadéš-AI od autora prijatý (zostali ~10 špíc namiesto 6 – drobnosť).
 - nastroje/wikimedia.py zmenšuje stiahnuté obrázky na ≤ 1000 px (Commons posielal 1280 px); 01-02 a 01-05 zmenšené.
 - Predhovor (~1 000 slov, podľa najkratšieho – Dejepis): úvod cez romány, stavba šiestich častí, ako čítať (ukážka scény: Lodge v OSN 1960, 3 rámčeky), „Ako sa píše o tajomstvách“ (pramene, žijúce osoby, začiernenie), prepis a krycie názvy, ako kniha vznikla. Oba poslané súbory predhovoru boli totožné (Dejepis).
+
+## [2026-11-17] etalón + plán | Kap. 1 schválená, plán kap. 2
+- Autor: kap. 1 bez pripomienok → etalón (CLAUDE.md, rozhodnutia.md); hlas.md – 9 úryvkov s komentárom. Obrázky 1280 px z Commons sa nezmenšujú (wikimedia.py upravený). Veľké kontroly po celých častiach.
+- Plán kap. 2 poslaný → [[kapitoly/kap-02-tajne-pismo]].

@@ -1,6 +1,6 @@
 # Kapitola 1 – Najstaršie remeslo: vyzvedači staroveku
 
-**Stav:** napísaná 2026-11-17 (plán schválený autorom tým, že poslal ilustrácie a napísal „pokračuj“), čaká na posúdenie autorom. Kandidát na etalón (príbehová kapitola).
+**Stav:** skontrolovaná autorom 2026-11-17 – bez pripomienok. **Etalón** (príbehová kapitola).
 **Súbor:** typst/kapitoly/ch01.typ (~6 000 slov vrátane rámčekov)
 **Časť:** I – Tajomstvá starého sveta
 **Most dnu:** prvá kapitola knihy (za predhovorom).
@@ -31,7 +31,7 @@ Prvky: časová os („starovek“), mapa staroveku, tabuľka piatich druhov vyz
 | 01-03-vysluch-vyzvedacov.png | foto výsluchu, Breastedova výprava 1905 – 1906 | PD-US (Commons); miesto reliéfu neuvedené |
 | 01-05-bambusove-dosticky.jpg | doštičky z Jin-čchüe-šanu | CC BY-SA 3.0, AlexHe34 |
 | 01-08-kalkriese-maska.jpg | maska z Kalkriese | CC0, Marco Prins |
-| 01-10-kades-ai.jpg | AI od autora | – ; chyby: ťažký voz s 8+ špicami, kôň v prehoze, červený plášť, prilby s lícnicami → navrhnuté pregenerovať |
+| 01-10-kades-ai.jpg | AI od autora (2. verzia) | – ; prijaté, drobnosť: ~10 špíc namiesto 6 |
 | 01-11-rahab-ai.jpg | AI od autora | – ; v poriadku |
 | 01-12-scipio-ai.jpg | AI od autora | – ; v poriadku |
 Licencie: raw/licencie/*.json. Schéma Kautiljovej siete je v ch01.typ (Typst). Tabuľka Sun-c' v ch01.typ.
@@ -39,4 +39,4 @@ Licencie: raw/licencie/*.json. Schéma Kautiljovej siete je v ch01.typ (Typst). 
 ## Otvorené otázky
 - Overené: Arthašástra I, 10 – 12; Frontinus 1, 1, 3 (Statorius – nie Livius); Tacitus 1, 55; Velleius 2, 118; Xenofón 8, 2, 10; Breasted § 319 – 330.
 - Neoverené z prameňa (všeobecne známe): Herodotos 8, 98 a nápis na newyorskej pošte; Suetonius Aug. 23 („Vare, legiones redde“); Knightley 1986; logo ministerstva (hrozno); Clunn 1987.
-- Verdikt autora: čaká.
+- Verdikt autora: schválená bez pripomienok (2026-11-17).

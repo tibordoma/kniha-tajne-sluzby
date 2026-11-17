@@ -8,7 +8,7 @@
 - [[osnova]] – štruktúra knihy (verzia 3, 38 kapitol, rozsah schválený).
 
 ## Štýl
-- [[styl/hlas]] – úryvky z etalónu s komentárom (prázdne, kým nie je etalón).
+- [[styl/hlas]] – 9 úryvkov z etalónu (kap. 1) s komentárom.
 - [[styl/drift]] – príklady, kde sa text zvrhol, a ich oprava.
 - [[styl/jazyk]] – jazykové konvencie určené autorom (potvrdené).
 - [[styl/palety-inych-knih]] – palety autorových iných kníh, aby sa farby neopakovali.
@@ -20,7 +20,8 @@
 
 ## Kapitoly
 - Predhovor (typst/kapitoly/predhovor.typ) – napísaný 2026-11-17; sľubuje: nezávislé kontroly po častiach, len súdmi potvrdené fakty o žijúcich, začiernenie len podľa originálu.
-- [[kapitoly/kap-01-najstarsie-remeslo]] – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-01-najstarsie-remeslo]] – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); schválená, **etalón**.
+- [[kapitoly/kap-02-tajne-pismo]] – tajné písmo od Histiaia po al-Kindího; plán čaká na schválenie.
 
 ## Osoby
 - [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
