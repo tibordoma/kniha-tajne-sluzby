@@ -46,3 +46,23 @@
 - Nový Kadéš-AI od autora prijatý (zostali ~10 špíc namiesto 6 – drobnosť).
 - nastroje/wikimedia.py zmenšuje stiahnuté obrázky na ≤ 1000 px (Commons posielal 1280 px); 01-02 a 01-05 zmenšené.
 - Predhovor (~1 000 slov, podľa najkratšieho – Dejepis): úvod cez romány, stavba šiestich častí, ako čítať (ukážka scény: Lodge v OSN 1960, 3 rámčeky), „Ako sa píše o tajomstvách“ (pramene, žijúce osoby, začiernenie), prepis a krycie názvy, ako kniha vznikla. Oba poslané súbory predhovoru boli totožné (Dejepis).
+
+## [2026-11-17] etalón + plán | Kap. 1 schválená, plán kap. 2
+- Autor: kap. 1 bez pripomienok → etalón (CLAUDE.md, rozhodnutia.md); hlas.md – 9 úryvkov s komentárom. Obrázky 1280 px z Commons sa nezmenšujú (wikimedia.py upravený). Veľké kontroly po celých častiach.
+- Plán kap. 2 poslaný → [[kapitoly/kap-02-tajne-pismo]].
+
+## [2026-11-17] kapitola | Kap. 2 napísaná
+- Autor poslal 3 AI ilustrácie a „pokračuj“ → plán kap. 2 schválený. Gorgó-AI má v okne aténsku Akropolu s Parthenónom → navrhnutý nový prompt.
+- Rešerš: Perseus (Herodotos), LacusCurtius (Suetonius, Plutarchos, Polybios), archive.org (Aineias Taktikos, Loeb 1923), Wikipédia. Frekvencia písmen v slovenčine vypočítaná z ~500 000 písmen (autorove texty + 2 články sk.wikipedia; API Wikipédie obmedzovalo dopyty).
+- typst: ch02.typ (~6 000 slov), schémy Caesarov posun a Polybiov štvorec v Typste, graf v nastroje/graf_ch02_frekvencia.py, 2 úlohy Vyskúšajte si, 2 kniha-box. 4 obrázky z Commons, licencie v raw/licencie/.
+
+## [2026-11-17] úprava + plán | Názov kap. 1, Gorgó, plán kap. 3
+- Kap. 1 premenovaná na „Kráľove oči a uši: vyzvedači staroveku“ (autor: „Najstaršie remeslo“ pripomína kurtizány); podkap. 1.4 „Kautilja: štát, ktorý počúva“.
+- Gorgó-AI 2. verzia prijatá a vymenená.
+- Plán kap. 3 poslaný → [[kapitoly/kap-03-sifra-ktora-stala-hlavu]].
+
+## [2026-11-17] kapitola | Kap. 3 napísaná, plán kap. 4
+- Autor poslal 3 AI ilustrácie a „pokračuj“ → plán kap. 3 schválený; dohodnutý postup Časť I → kontrola agentmi → technická kapitola (26) → etalóny.
+- Rešerš z Wikipédie (Babington Plot, Phelippes, Gifford, Walsingham, Chartley…); Wikimedia veľmi obmedzovala (429), sťahovanie na pozadí s dlhými prestávkami.
+- typst: ch03.typ (~4 000 slov), karta osobnosti Walsingham, spis operácie Pivný sud, stav spisu „sporné“, schéma cesty listov, úloha 3.1 (nomenklátor), film-box, kniha-box, mapa Anglicka 1586.
+- Plán kap. 4 (Čierne komory) poslaný → [[kapitoly/kap-04-cierne-komory]].

@@ -24,10 +24,14 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-17 – Tón: populárno-náučný, pútavý, nie učebnica ani vysokoškolské skriptá; myšlienky nechať doznieť, nesekať text. – Kniha na čítanie, nie na štúdium.
 - 2026-11-17 – Ku každej kapitole najprv poslať plán na schválenie. – Autor riadi obsah.
 - 2026-11-17 – Rozsah 38 kapitol podľa osnovy 3. – Autor schválil.
+- 2026-11-17 – Kap. 1 premenovaná na „Kráľove oči a uši: vyzvedači staroveku“ (podkap. 1.4 „Kautilja: štát, ktorý počúva“). – „Najstaršie remeslo“ pripomína prostitúciu; vtip o „druhom najstaršom remesle“ pri Rahab ostáva.
 - 2026-11-17 – Konvencia krycích názvov (pozri [[styl/jazyk]]). – Autor schválil.
 - 2026-11-17 – Narativné prvky (úvodná scéna, nadväznosť, odsek o význame, poučná záverečná podkapitola, most) a rámčeky nevyhadzovať, kde sa hodia; nie sú povinné v každej kapitole. – Pútavosť bez schematickosti.
 - 2026-11-17 – Proti driftu: pred písaním čítať etalónové kapitoly; nezavádzať zošnurované štýlové pravidlá ani čísla. – Spôsobujú tiky.
 - 2026-11-17 – Etalón sa určí až z prvých napísaných a schválených kapitol (jedna príbehová, jedna technická). – Hlas tejto knihy ešte neexistuje.
+- 2026-11-17 – Kapitola 1 (pôvodne „Najstaršie remeslo“, dnes „Kráľove oči a uši“) schválená bez pripomienok = prvý etalón (príbehový). Technický etalón sa určí neskôr. – Autor nemal pripomienky.
+- 2026-11-17 – Veľké automatizované kontroly (fakty, jazyk, logika, objektivita) až po veľkých ucelených častiach knihy. – Autor potvrdil.
+- 2026-11-17 – Postup: dopísať Časť I (kap. 1 – 4) → nezávislá kontrola agentmi → technická kapitola mimo poradia (návrh: kap. 26 Ucho v stene) → kontrola → až potom definitívne etalóny (kap. 1 príbehový, technický). Dovtedy je kap. 1 schválená, ale etalón len predbežný. – Autor navrhol, Claude súhlasí.
 - 2026-11-17 – Vzorom hlasu sú zatiaľ autorove kapitoly z Dejepisu, Záhad a Prehistórie (raw/vzory-ine-knihy/). – Do etalónu.
 - 2026-11-17 – Kniha bude mať kapitolu o Slovensku po roku 1989; len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami. – Želanie autora; žijúce osoby.
 - 2026-11-17 – Nezávislé kontroly agentmi len po veľkých častiach a na pokyn autora. – Náklady a šum.
@@ -35,5 +39,5 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 
 ## Obrázky
 - 2026-11-17 – Rastrové AI ilustrácie generuje autor iným modelom podľa promptu v angličtine, ktorý dodá Claude; AI obrázky od autora ostávajú v origináli. – Claude rastrové obrázky negeneruje.
-- 2026-11-17 – Fotografie z Wikimedie ukladať najviac 1000 px na šírku. – Veľkosť PDF.
+- 2026-11-17 – Fotografie z Wikimedie ukladať najviac 1000 px na šírku; štandardný náhľad Commons 1280 px je v poriadku a nezmenšuje sa (01-02, 01-05 už zmenšené ostávajú). – Veľkosť PDF; upresnené autorom.
 - 2026-11-17 – Licencie obrázkov overuje Claude sám; autorovi hlási len tie, ktoré sa overiť nedajú. Keď sa obrázok nedá stiahnuť, napísať presný súbor a odkaz. – Šetrí autorovi čas.
