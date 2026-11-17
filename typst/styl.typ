@@ -231,6 +231,50 @@
 #let hadanka = ikonovy-box("Hádanka", icon: "question", color: purple)
 
 // ---------------------------------------------------------------------
+// Vyskúšajte si -- skutočná šifra alebo úloha na rozlúštenie. Úlohy sa
+// číslujú v rámci kapitoly (2.1, 2.2) a riešenia sa samy zozbierajú do
+// prílohy #riesenia-uloh. Odkazy na stranu idú oboma smermi.
+//   #vyskusajte-si[Rozlúštite: SULVQH WDMQH][Posun o tri: PRÍSNE TAJNÉ.]
+// ---------------------------------------------------------------------
+#let _uloha = counter("vyskusajte-si")
+#let vyskusajte-si(zadanie, riesenie) = {
+  _uloha.step()
+  context {
+    let kap = counter(heading).get().at(0, default: 0)
+    let n = _uloha.get().first()
+    let id = str(kap) + "." + str(n)
+    let lab = "riesenie-" + str(kap) + "-" + str(n)
+    [#metadata((id: id, lab: lab, riesenie: riesenie))<uloha-zadanie>]
+    let ciel = query(label(lab))
+    custom-box(icon: "question", color: purple)[
+      #block(below: 0.6em, sticky: true, text(weight: "bold", fill: purple.darken(20%))[Vyskúšajte si #id])
+      #bez-prvej-zarazky(zadanie)
+      #if ciel.len() > 0 {
+        let loc = ciel.first().location()
+        let strana = numbering(loc.page-numbering(), ..counter(page).at(loc))
+        align(right, text(size: 0.85em, style: "italic", fill: purple.darken(20%),
+          link(loc)[Riešenie je v prílohe na strane #strana.]))
+      }
+    ]
+  }
+}
+
+#let riesenia-uloh = context {
+  let p = states.colors.get().primary
+  set par(first-line-indent: 0pt, justify: true)
+  for m in query(<uloha-zadanie>) {
+    let loc = m.location()
+    let strana = numbering(loc.page-numbering(), ..counter(page).at(loc))
+    [#block(above: 1.1em, below: 0em)[
+      #text(weight: "bold", fill: p)[Vyskúšajte si #m.value.id]
+      #text(size: 0.85em, fill: p)[#link(loc)[(zadanie na s.~#strana)]]
+      #linebreak()
+      #m.value.riesenie
+    ]#label(m.value.lab)]
+  }
+}
+
+// ---------------------------------------------------------------------
 // Ukážky z prameňov (vlastný preklad voľne dostupného originálu).
 //   #z-pramena[Zimmermannov telegram (1917)][...]       -- dokument
 //   #z-archivu[CIA, hlásenie z 8. mája 1952][...]       -- odtajnený spis
@@ -289,11 +333,66 @@
 // -- používať výnimočne
 #let dolezite-box = ikonovy-box("Dôležité", icon: "stop", color: rgb("#E05252"))
 
-// ---------------------------------------------------------------------
+// =====================================================================
+//  SLOVNÍK ŠPIÓNA -- heslá sa zbierajú samy z rámčekov s pojmom
+//  a z neviditeľných značiek #do-slovnika; na konci knihy ich
+//  #slovnik-spiona vypíše v slovenskej abecede aj so stranou, kde sú
+//  vysvetlené. Pri opakovanom hesle platí prvý výskyt.
+//   #pojem-box("mŕtva schránka")[Dlhé vysvetlenie v texte.]
+//   #pojem-box("legenda", slovnik: [Krátka verzia do slovníka.])[...]
+//   #pojem-box("rozviedka", slovnik: none)[...]   -- do slovníka nejde
+//   #do-slovnika("krtko")[agent, ktorý roky pracuje vo vnútri ...]
+// =====================================================================
+#let do-slovnika(heslo, vysvetlenie) = [#metadata((heslo: heslo, text: vysvetlenie))<slovnik-heslo>]
+
 // Pojem -- vysvetlenie dôležitého pojmu (nečíslované).
-//   #pojem-box("mŕtva schránka")[...]
-// ---------------------------------------------------------------------
-#let pojem-box(nazov, body) = ram(title: "Pojem: " + nazov, color: farba-pojmu)[#body]
+#let pojem-box(nazov, body, slovnik: auto) = {
+  ram(title: "Pojem: " + nazov, color: farba-pojmu)[#body]
+  if slovnik != none { do-slovnika(nazov, if slovnik == auto { body } else { slovnik }) }
+}
+
+// Kľúč na triedenie podľa slovenskej abecedy: č, ch, š, ž sú samostatné
+// písmená, ostatné písmená s diakritikou sa radia ako základné
+// (á ako a, ô ako o); pri zhode rozhodne pôvodný zápis.
+#let _poradie = "a b c č d e f g h ch i j k l m n o p q r s š t u v w x y z ž".split(" ")
+#let _zaklad = (
+  "á": "a", "ä": "a", "ď": "d", "é": "e", "ě": "e", "í": "i", "ĺ": "l", "ľ": "l",
+  "ň": "n", "ó": "o", "ô": "o", "ö": "o", "ŕ": "r", "ť": "t", "ú": "u", "ü": "u", "ý": "y",
+)
+#let _kluc-sk(slovo) = {
+  let z = lower(slovo).clusters()
+  let out = ""
+  let i = 0
+  while i < z.len() {
+    let c = z.at(i)
+    if c == "c" and i + 1 < z.len() and z.at(i + 1) == "h" { c = "ch"; i += 1 }
+    let c = _zaklad.at(c, default: c)
+    let k = _poradie.position(x => x == c)
+    out += if k == none { "99" } else if k < 10 { "0" + str(k) } else { str(k) }
+    i += 1
+  }
+  out + "|" + lower(slovo)
+}
+
+#let slovnik-spiona = context {
+  let p = states.colors.get().primary
+  let videne = ()
+  let hesla = ()
+  for m in query(<slovnik-heslo>) {
+    let h = lower(m.value.heslo)
+    if h not in videne { videne.push(h); hesla.push(m) }
+  }
+  hesla = hesla.sorted(key: m => _kluc-sk(m.value.heslo))
+  set par(first-line-indent: 0pt, justify: true, hanging-indent: 1em)
+  for m in hesla {
+    let loc = m.location()
+    let strana = numbering(loc.page-numbering(), ..counter(page).at(loc))
+    block(above: 0.9em, below: 0em)[
+      #text(weight: "bold", fill: p.darken(10%), m.value.heslo) -- #m.value.text
+      #text(size: 0.85em, fill: p)[#link(loc)[(s.~#strana)]]
+    ]
+  }
+}
 
 // Krátky portrét vedľajšej postavy: #osobnost("Lev Termen (1896 – 1993)")[...]
 #let osobnost(meno, body) = ram(title: "Osobnosť: " + meno, color: farba-osobnosti)[#body]
@@ -377,6 +476,7 @@
   show figure.where(kind: "mapa"): set figure(numbering: cislo)
   show heading.where(level: 1): it => {
     counter(figure.where(kind: "mapa")).update(0)
+    _uloha.update(0)
     it
   }
   body

@@ -82,6 +82,12 @@
 
 #show: appendix
 
+= Slovník špióna
+#slovnik-spiona
+
+= Riešenia úloh
+#riesenia-uloh
+
 // Štýl iso-690-numeric vysádza „(prel..)“ a „…?.“ – opraví sa to tu.
 #show bibliography: it => {
   show "..)": ".)"

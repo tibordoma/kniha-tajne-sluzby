@@ -29,3 +29,8 @@
 - QR kód pri #video (balík tiaoma 0.4.0).
 - Konvencia krycích názvov zapísaná do jazyk.md.
 - Otvorené: „Vyskúšajte si“ s riešeniami v prílohe, slovník žargónu (autor sa nevyjadril); plán prvej kapitoly.
+
+## [2026-11-17] prvky + plán | Vyskúšajte si, Slovník špióna, plán kap. 1
+- styl.typ: #vyskusajte-si (číslovanie v kapitole, riešenia v prílohe s odkazmi oboma smermi), #pojem-box s parametrom slovnik, #do-slovnika, #slovnik-spiona (slovenská abeceda: č, ch, š, ž samostatne), #riesenia-uloh. main.typ: prílohy Slovník špióna a Riešenia úloh.
+- Pomery AI ilustrácií: kapitoly 16 : 9, obálka 1 : 1.
+- Plán kap. 1 poslaný autorovi → [[kapitoly/kap-01-najstarsie-remeslo]].

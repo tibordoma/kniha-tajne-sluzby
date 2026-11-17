@@ -19,7 +19,7 @@
 - `nastroje/mapy.py` – spoločný štýl máp; `nastroje/mapa_*.py` – jedna mapa = jeden skript. Podklady v `raw/mapy/` (Natural Earth). Plány miest: `nastroje/osm_vyrez.py` (výrez z OSM) + `PlanMesta` v mapy.py; podklady v `raw/mapy/osm/`.
 
 ## Kapitoly
-(zatiaľ žiadne)
+- [[kapitoly/kap-01-najstarsie-remeslo]] – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); plán čaká na schválenie.
 
 ## Osoby, prípady, technika, organizácie, pojmy, miesta, pramene
 (zatiaľ žiadne)
