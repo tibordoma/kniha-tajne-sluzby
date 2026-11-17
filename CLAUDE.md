@@ -3,7 +3,7 @@
 Populárno-náučná kniha o dejinách tajných služieb od staroveku po dnešok. Zaujímajú ju ľudia a príbehy, ale rovnako postupy a vynálezy, o ktorých bežný čitateľ nemá ani tušenia: ploštice, šifry, mŕtve schránky, odpočúvanie na diaľku. Píše sa pre zvedavého dospelého čitateľa na čítanie v pokoji. Nie je to učebnica: text rozpráva a myšlienky nechávame doznieť aj za cenu dlhšieho odseku.
 
 ## Etalón
-Etalón: `typst/kapitoly/ch01.typ` (príbehová kapitola, schválená 2026-11-17). Technický etalón autor určí neskôr. Pred písaním každej novej kapitoly sa etalón číta **celý**.
+Etalón (predbežný, definitívny po kontrole Časti I agentmi): `typst/kapitoly/ch01.typ` (príbehová kapitola). Technický etalón: plánovaná kap. 26 (Ucho v stene), napíše sa mimo poradia po Časti I. Pred písaním každej novej kapitoly sa etalón číta **celý**.
 
 ## Postup kapitoly
 1. Prečítať `wiki/index.md`, posledné záznamy v `wiki/log.md`, `wiki/rozhodnutia.md`, stránku kapitoly a stránky susedných kapitol.

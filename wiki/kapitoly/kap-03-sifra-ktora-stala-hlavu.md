@@ -1,10 +1,14 @@
 # Kapitola 3 – Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
 
-**Stav:** plán poslaný autorovi 2026-11-17, čaká na schválenie.
-**Súbor:** typst/kapitoly/ch03.typ (zatiaľ neexistuje)
+**Stav:** napísaná 2026-11-17 (plán schválený – autor poslal ilustrácie a „pokračuj“), čaká na posúdenie. ~4 000 slov (kratšia než plán, príbeh je sústredený).
+**Súbor:** typst/kapitoly/ch03.typ
 **Časť:** I – Tajomstvá starého sveta
 **Most dnu (z kap. 2):** lúštiteľ v službách kráľovnej Alžbety, ktorého počítanie písmen rozhodlo o osude inej kráľovnej.
-**Most von → kap. 4 (Čierne komory):** z jednotlivca s brkom sa stane štátny úrad, ktorý otvára cudzie listy každý deň (Viedeň, Paríž, Londýn).
+**Most von → kap. 4 (Čierne komory):** posledná veta: „Vo Viedni, v Paríži aj v Londýne vznikali v nasledujúcom storočí úrady, ktoré otvárali cudzie listy každý deň, s úradníkmi, pečatidlami a pravidelným platom. O týchto čiernych komorách bude ďalšia kapitola.“
+
+## Čo kapitola zavádza
+Do slovníka: nomenklátor, nula. Provokácia – len naznačená (odkaz na kap. 18 ŠtB). Odkazy dopredu: Enigma (slepá dôvera v šifru), kap. 18.
+Prvky: karta osobnosti (Walsingham), spis operácie (Pivný sud), stav spisu „sporné“, Vyskúšajte si 3.1 (nomenklátor – text podvrhnutého dovetku), film-box (Mária, kráľovná škótska 2018), kniha-box (Follett, Stĺp ohňa), Na cestách (Fotheringhay, Westminster), mapa Anglicka 1586, schéma cesty listov (Typst).
 
 ## Plán (návrh)
 Úvodná scéna: Chartley, leto 1586 – do panstva, kde strážia Máriu Stuartovnu, prichádza každý týždeň sud piva; v jeho zátke je kožené puzdro s listami. Mária verí, že je to jej jediná tajná cesta k svetu. Netuší, že každý list predtým prešiel stolom v Londýne.

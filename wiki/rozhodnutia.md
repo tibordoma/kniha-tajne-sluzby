@@ -31,6 +31,7 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-17 – Etalón sa určí až z prvých napísaných a schválených kapitol (jedna príbehová, jedna technická). – Hlas tejto knihy ešte neexistuje.
 - 2026-11-17 – Kapitola 1 (pôvodne „Najstaršie remeslo“, dnes „Kráľove oči a uši“) schválená bez pripomienok = prvý etalón (príbehový). Technický etalón sa určí neskôr. – Autor nemal pripomienky.
 - 2026-11-17 – Veľké automatizované kontroly (fakty, jazyk, logika, objektivita) až po veľkých ucelených častiach knihy. – Autor potvrdil.
+- 2026-11-17 – Postup: dopísať Časť I (kap. 1 – 4) → nezávislá kontrola agentmi → technická kapitola mimo poradia (návrh: kap. 26 Ucho v stene) → kontrola → až potom definitívne etalóny (kap. 1 príbehový, technický). Dovtedy je kap. 1 schválená, ale etalón len predbežný. – Autor navrhol, Claude súhlasí.
 - 2026-11-17 – Vzorom hlasu sú zatiaľ autorove kapitoly z Dejepisu, Záhad a Prehistórie (raw/vzory-ine-knihy/). – Do etalónu.
 - 2026-11-17 – Kniha bude mať kapitolu o Slovensku po roku 1989; len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami. – Želanie autora; žijúce osoby.
 - 2026-11-17 – Nezávislé kontroly agentmi len po veľkých častiach a na pokyn autora. – Náklady a šum.
