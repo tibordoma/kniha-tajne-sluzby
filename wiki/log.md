@@ -29,3 +29,20 @@
 - QR kód pri #video (balík tiaoma 0.4.0).
 - Konvencia krycích názvov zapísaná do jazyk.md.
 - Otvorené: „Vyskúšajte si“ s riešeniami v prílohe, slovník žargónu (autor sa nevyjadril); plán prvej kapitoly.
+
+## [2026-11-17] prvky + plán | Vyskúšajte si, Slovník špióna, plán kap. 1
+- styl.typ: #vyskusajte-si (číslovanie v kapitole, riešenia v prílohe s odkazmi oboma smermi), #pojem-box s parametrom slovnik, #do-slovnika, #slovnik-spiona (slovenská abeceda: č, ch, š, ž samostatne), #riesenia-uloh. main.typ: prílohy Slovník špióna a Riešenia úloh.
+- Pomery AI ilustrácií: kapitoly 16 : 9, obálka 1 : 1.
+- Plán kap. 1 poslaný autorovi → [[kapitoly/kap-01-najstarsie-remeslo]].
+
+## [2026-11-17] kapitola | Kap. 1 napísaná
+- Autor poslal 3 AI ilustrácie + obálku a napísal „pokračuj“ → plán kap. 1 schválený. Kadéš-AI má chyby (voz, plášť, prilby) – navrhnutý opravený prompt.
+- Rešerš: agenti zlyhali na Gutenbergu/Wikisource; texty stiahnuté curlom z archive.org (Breasted, Giles, Shamasastry), LacusCurtius (Frontinus, Velleius, Tacitus, HA), Latin Library, Perseus (Xenofón). Bitý centurión Statorius je u Frontina, nie u Livia.
+- Wikimedia: nastroje/wikimedia.py (s čakaním pri 429); 4 obrázky s licenciou v raw/licencie/.
+- typst: ch01.typ, nová Časť I, obálka na titulnej strane, ukážková kapitola vyradená z main.typ (súbor ostal). Mapy: adjustable datalim (bez prázdnych pásov).
+- Otvorené: verdikt autora ku kap. 1, etalón, prípadné pregenerovanie Kadéša.
+
+## [2026-11-17] predhovor | Predhovor, nový Kadéš, obrázky ≤ 1000 px
+- Nový Kadéš-AI od autora prijatý (zostali ~10 špíc namiesto 6 – drobnosť).
+- nastroje/wikimedia.py zmenšuje stiahnuté obrázky na ≤ 1000 px (Commons posielal 1280 px); 01-02 a 01-05 zmenšené.
+- Predhovor (~1 000 slov, podľa najkratšieho – Dejepis): úvod cez romány, stavba šiestich častí, ako čítať (ukážka scény: Lodge v OSN 1960, 3 rámčeky), „Ako sa píše o tajomstvách“ (pramene, žijúce osoby, začiernenie), prepis a krycie názvy, ako kniha vznikla. Oba poslané súbory predhovoru boli totožné (Dejepis).

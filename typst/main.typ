@@ -37,6 +37,7 @@
       series: "História · Technika · Súčasnosť",
       institution: "Osobná knižnica",
       edition: aktualizacia,
+      cover: image("obrazky/obalka.jpg", width: 75%),
       version-usage: "Tento text je určený na osobné použitie.",
     )
   },
@@ -66,7 +67,7 @@
 
 #show: front-matter
 
-// #include "kapitoly/predhovor.typ"   // napíše sa, keď bude jasná štruktúra
+#include "kapitoly/predhovor.typ"
 
 // Hlavná časť musí začínať na pravej (nepárnej) strane, aby kapitoly
 // otvárané vpravo mali nepárne čísla strán.
@@ -76,11 +77,16 @@
 
 #tableofcontents
 
-// Dočasná kapitola: ukážka farieb a všetkých prvkov sadzby.
-// Po napísaní prvej skutočnej kapitoly sa odstráni.
-#include "kapitoly/ukazka.typ"
+#part[Tajomstvá starého sveta]
+#include "kapitoly/ch01.typ"      // Najstaršie remeslo: vyzvedači staroveku
 
 #show: appendix
+
+= Slovník špióna
+#slovnik-spiona
+
+= Riešenia úloh
+#riesenia-uloh
 
 // Štýl iso-690-numeric vysádza „(prel..)“ a „…?.“ – opraví sa to tu.
 #show bibliography: it => {

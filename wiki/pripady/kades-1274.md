@@ -1,0 +1,2 @@
+# Kadéš, máj 1274 pred n. l.
+Ramesses II. (4 divízie: Amon, Re, Ptah, Sutech/Set) proti Muwatallimu II. Klam Šasu → Ramesses s divíziou Amon pred ostatnými, tábor severozápadne od Kadéša; výsluch chetitských vyzvedačov; Chetiti zaútočia na divíziu Re a potom na tábor; Ramesses sa ubráni (pomoc z Amurru), výsledok nerozhodný, Kadéš ostal chetitský. Egyptské tvrdenie: 2 500 chetitských vozov. Kap. 1 – úvodná scéna a prvá podkapitola. [[pramene/breasted1906]]

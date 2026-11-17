@@ -134,8 +134,17 @@ Tento odsek ukazuje bežný text knihy so zarážkou a slovenským delením slov
   Ukážka citátu aktéra alebo svedka, napríklad zo spomienok agenta.
 ]
 
-#pojem-box("ploštica")[
-  Ukážka rámčeka s pojmom. Farba je naladená na paletu.
+#pojem-box("ploštica", slovnik: [skryté odpočúvacie zariadenie, ktoré zachytáva zvuk v miestnosti a prenáša ho poslucháčom.])[
+  Ukážka rámčeka s pojmom. Farba je naladená na paletu. Pojem sa sám zapíše do Slovníka špióna na konci knihy.
+]
+
+#do-slovnika("dezinformácia")[zámerne nepravdivá informácia podstrčená protivníkovi, aby sa rozhodol zle.]
+#do-slovnika("agent")[človek, ktorý pre službu tajne získava informácie; dôstojník služby, ktorý ho vedie, sa nazýva riadiaci dôstojník.]
+
+#vyskusajte-si[
+  Julius Caesar podľa Suetonia posúval každé písmeno o tri miesta v abecede. Rozlúštite: *SULVQH WDMQH*
+][
+  Každé písmeno posunieme o tri miesta späť (S → P, U → R, L → I…): *PRISNE TAJNE*, teda „prísne tajné“.
 ]
 
 #osobnost("Lev Termen (1896 – 1993)")[

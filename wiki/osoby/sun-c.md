@@ -1,0 +1,2 @@
+# Sun-c' (Sun Wu, Sunzi)
+Prepis: Sun-c' (pinyin Sunzi). Podľa S'-ma Čchiena generál z Čchi v službách kráľa Che-lü z Wu (koniec 6. stor. pred n. l.); príhoda s cvičením palácových žien. Historickosť SPORNÁ; text vznikal zrejme v 5. – 4. stor. pred n. l. Bambusové doštičky z Jin-čchüe-šanu (Linyi, Šan-tung, 1972, hrob z 2. stor. pred n. l.). Kap. 1: 13. kapitola o vyzvedačoch. [[pramene/giles1910]]

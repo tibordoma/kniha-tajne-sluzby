@@ -1,0 +1,10 @@
+# Rímske a grécke pramene ku kap. 1
+- **Livius 30, 3 – 6** (raw/pramene/livius-30-la.html, Latin Library): zimné tábory – kartáginský z dreva, numídsky z trstiny a rohoží, mnohí bývali aj mimo valu (30, 3). Scipio posiela s vyslancami prvých centuriónov „v otrockom odeve“ ako sluhov, aby zistili vchody, rozloženie, vzdialenosť táborov, stráže (30, 4). Nočný útok, požiar, okolo 40 000 mŕtvych, vyše 5 000 zajatých (30, 6). ISTÉ · kľúč livius30
+- **Frontinus, Stratagémy 1, 1, 3** (raw/pramene/frontinus-strat1-en.html, LacusCurtius, Bennett 1925): Laelius ako vyslanec k Syfaxovi, tribúni a centurióni ako otroci; Lucius Statorius, ktorého v tábore spoznávali, dostal od Laelia palicou ako otrok. ISTÉ · kľúč frontinus1925
+- **Velleius Paterculus 2, 118** (raw/pramene/velleius-2-en.html): Segestes oznámil sprisahanie Varovi a žiadal dať sprisahancov do okov; Varus neuveril. ISTÉ · kľúč velleius1924
+- **Tacitus, Anály 1, 55** (raw/pramene/tacitus-ann1-la.html): Segestes odhalil prípravy vzbury často a naposledy na hostine pred bojom, radil Varovi dať do okov jeho samého, Arminia a ďalších náčelníkov. ISTÉ · kľúč tacitus-annaly
+- **Historia Augusta, Hadrián 11, 4 – 6** (raw/pramene/ha-hadrian-*.html): Hadrián cez frumentariov zisťoval všetko tajné aj o priateľoch; príhoda s listom manželky („Aj tebe moja žena písala to, čo mne?“). ISTÉ · kľúč magie1921
+- **Aurelius Victor, De Caesaribus 39, 44 – 45** (raw/pramene/aurvictor-la.html): Dioklecián odstránil „zhubný druh“ frumentariov, „ktorým sú teraz veľmi podobní agentes rerum“; mali zisťovať nepokoje v provinciách, ale vymýšľali obvinenia, šírili strach a drancovali. ISTÉ · kľúč aureliusvictor
+- **Xenofón, Kýrova výchova 8, 2, 10 – 12** (raw/pramene/xenofon-kyr-8-2.html, Perseus, Miller 1914): „kráľove oči“ a „kráľove uši“ získal darmi a poctami za správy. ISTÉ · kľúč xenofon1914
+- **Ilias, 10. spev**: Dolón, Odyseus a Diomédes, Rhésos. ISTÉ (obsah všeobecne známy)
+- **Herodotos 8, 98**: perzskí kuriéri, „ani sneh, ani dážď…“ – nápis na poštovej budove v New Yorku. ISTÉ (obsah všeobecne známy, overiť citát pri použití)

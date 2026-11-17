@@ -1,3 +1,4 @@
 *.pdf
 _*.typ
 *.pbf
+__pycache__/

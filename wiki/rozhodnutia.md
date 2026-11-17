@@ -16,6 +16,8 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-17 – Kniha má jednu verziu; prepínač osobná/web sa nepoužíva (odstránený). – Autor neplánuje dve verzie.
 - 2026-11-17 – Časová os, stav spisu a karty len tam, kde sa hodia, nenadužívať. – Kniha nie je kvázi detektívka ako Záhady.
 - 2026-11-17 – Pri videách QR kód (tlač) aj klikateľný odkaz. – Možno neskôr aj EPUB verzia.
+- 2026-11-17 – Rámček „Vyskúšajte si“ (šifry a úlohy, riešenia sa zbierajú do prílohy) a Slovník špióna (heslá z pojmov a #do-slovnika, príloha). – Autor schválil.
+- 2026-11-17 – AI ilustrácie v kapitolách 16 : 9 na celú šírku, obálka 1 : 1 (ako v Prehistórii). – Jednotný vzhľad.
 - 2026-11-17 – Autorovi sa posielajú len zmenené súbory z typst/. – Prehľadnosť.
 
 ## Písanie
