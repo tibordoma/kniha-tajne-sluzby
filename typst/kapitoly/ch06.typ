@@ -30,7 +30,7 @@ Ministrom polície sa stal v júli 1799. O štyri mesiace pomohol generálovi Bo
 #figure(
   placement: auto,
   image("../obrazky/ch06/06-02-fouche.jpg", width: 48%),
-  caption: [Joseph Fouché, vojvoda z Otranta, na portréte Reného Berthona z roku 1809. Voľné dielo],
+  caption: [Joseph Fouché, vojvoda z Otranta, v slávnostnej uniforme. Portrét podľa Reného Théodora Berthona (1809), voľné dielo],
 ) <fig:fouche>
 
 #pojem-box("tajná (politická) polícia", slovnik: [polícia, ktorá nestíha zločiny, ale ľudí podľa ich názorov a politickej činnosti; pracuje tajne, cez donášačov, sledovanie a čítanie pošty.])[
@@ -105,16 +105,16 @@ Lincoln to neskôr ľutoval, pretože tlač sa dozvedela, že nový prezident pr
 
 #figure(
   placement: auto,
-  image("../obrazky/ch06/06-05-volck-baltimore.jpg", width: 70%),
-  caption: [Posmešná rytina baltimorského zubára a karikaturistu Adalberta Volcka _Prechod cez Baltimore_ (1863): vystrašený Lincoln vykúka z dverí nákladného vagóna. Metropolitné múzeum umenia v New Yorku, voľné dielo],
+  image("../obrazky/ch06/06-05-volck-baltimore.jpg", width: 55%),
+  caption: [Posmešný lept baltimorského zubára a karikaturistu Adalberta Volcka _Prechod cez Baltimore_ z cyklu _Konfederačné vojnové lepty_: vystrašený Lincoln v čiapke a plášti vykúka z nákladného vagóna železnice, ktorá ho v noci viezla, a zľakne sa ho aj mačka. Metropolitné múzeum umenia v New Yorku, voľné dielo],
 ) <fig:volck>
 
 O niekoľko týždňov vypukla občianska vojna a Pinkerton viedol spravodajskú službu generála George McClellana, veliteľa najväčšej armády Únie. Jeho agenti sa prezliekali za vojakov a prívržencov Juhu a vypočúvali zajatcov, dezertérov, utečencov a utečených otrokov. Pinkerton potom generálovi predkladal počty nepriateľských vojakov, ktoré boli silne nadsadené, a McClellan, opatrný aj bez toho, sa podľa nich neodvážil zaútočiť. Historik T. Harry Williams nazval Pinkertonovu službu „najhoršou spravodajskou službou, akú kedy mal nejaký generál“. Iní historici ho bránia, že čísla, ktoré dodával, boli presnejšie a nadsadzoval ich až McClellan sám. Tak či onak, chyba nebola v zbieraní správ, ale v ich vyhodnotení. Pinkerton bol výborný detektív, ktorý vedel nájsť jedného zlodeja, no nevedel odhadnúť armádu.
 
 #figure(
   placement: auto,
-  image("../obrazky/ch06/06-04-pinkerton-lincoln.jpg", width: 85%),
-  caption: [Allan Pinkerton (vľavo) s prezidentom Lincolnom a generálom Johnom McClernandom pri Antietame v októbri 1862. Fotografia Alexandra Gardnera, Knižnica Kongresu USA, voľné dielo],
+  image("../obrazky/ch06/06-04-pinkerton-lincoln.jpg", width: 62%),
+  caption: [Allan Pinkerton (vľavo, v nízkom klobúku) s prezidentom Lincolnom a generálom Johnom McClernandom pri Antietame 3. októbra 1862. Fotografia Alexandra Gardnera, Knižnica Kongresu USA, voľné dielo],
 ) <fig:antietam>
 
 Po vojne sa Pinkertonova agentúra stala najväčšou súkromnou policajnou organizáciou na svete. Prenasledovala vlakových lupičov, Jesseho Jamesa aj falšovateľov a Pinkerton ešte v posledných rokoch života pracoval na systéme, ktorý by sústredil záznamy o zločincoch z celej krajiny. Zároveň si ju však najímali majitelia baní a tovární proti robotníkom. Jej agent James McParland sa v 70. rokoch pod menom James McKenna vlúdil medzi Molly Maguires, tajný spolok írskych baníkov v Pensylvánii, ktorý bojoval proti majiteľom baní aj násilím, a jeho svedectvo poslalo viacerých z nich na šibenicu. V júli 1892 prišlo tristo pinkertonovcov do oceliarne v Homesteade pri Pittsburghu rozbiť štrajk a v prestrelke s robotníkmi zomrelo šestnásť ľudí. Meno Pinkerton sa odvtedy medzi americkými robotníkmi vyslovovalo ako nadávka. Abolicionista a bývalý chartista, ktorý v mladosti možno utekal pred zatknutím, zanechal po sebe firmu, ktorú si robotníci pamätali ako súkromnú armádu bohatých.
