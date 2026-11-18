@@ -101,3 +101,5 @@
 - Časť I: mapy (názvy vôd 7 – 7,5 pt, rieka Moskva vo vode, mapa 1.1 bez dnešných hraníc, mapa 3.1 s Rye a menším výrezom), Albertiho kotúč (čitateľné písmená, 7,7 pt), cesta listov (Walsingham ako bočná vetva odpisu), Kautilja (rozvetvenie), Caesar, Vigenère 8 pt, graf 7,5 pt, úloha 3.1 s náhodnou abecedou (RXNKJGSBFQTAWVIUPDHOYMZCEL).
 - styl.typ: záhlavie prílohy (A.), osobnosť nedeliteľná, delenie; main.typ: adresy v literatúre bez opakovaného spojovníka; bib: 4 nové pramene, opravené formáty.
 - Kniha 97 strán, bez varovaní.
+
+## [2026-11-18] rozhodnutie | Etalóny definitívne (kap. 1 a 26); štyri „úderné“ vety v kap. 26 prepísané, nový príznak 5 v drift.md. Ďalej: plán kap. 5 (Časť II).

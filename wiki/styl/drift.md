@@ -26,3 +26,8 @@ Kde to funguje: kap. 1 – myšlienka o Ramessovi a Varovi zaznie raz, naplno v 
 Úryvok (kap. 4, pôvodná podkapitola o Viedni): scéna opíše siedmu hodinu ráno, pečate a odpisovačov a o dve strany ďalej text: „Pošta… prichádzala do kancelárie o siedmej ráno… Jedni roztápali pečate, iní odpisovali…“
 Čo sa pokazilo: výklad prerozpráva to, čo čitateľ práve zažil v scéne, namiesto toho, aby pridal, čo scéna nepovedala.
 Kde to funguje: kap. 1, odsek hneď po scéne („Ramesses bitku prežil, no len o vlások…“).
+
+## 5. Úderná veta odtrhnutá od rozprávania
+Úryvok (kap. 26, pôvodné znenie): „Prvé podozrenie neprišlo od Američanov.“ / „Na pohľad nebolo čo obdivovať.“ / „Pomôže obyčajná fľaša.“ / „Nápoveď prišla od spojenca.“
+Čo sa pokazilo: krátka efektná veta na začiatku odseku znie ako upútavka; predbieha fakt, ktorý príde hneď potom, a vytrhne čitateľa z plynulého rozprávania (pripomienka autora 2026-11-18).
+Kde to funguje: kap. 1 – odseky sa začínajú faktom alebo otázkou, ktorú si kladie aj čitateľ („Prečo Ramesses beduínom uveril?“), a prirovnanie je súčasťou vety, nie samostatné heslo.

@@ -1,6 +1,6 @@
 # Kapitola 26 – Ucho v stene: ploštice, rezonátory a lúč na okne
 
-**Stav:** napísaná 2026-11-18, skontrolovaná siedmimi rolami a prepracovaná podľa [[kontroly/kap26-prehlad]] (autor schválil všetky body B). Kandidát na technický etalón.
+**Stav:** napísaná 2026-11-18, skontrolovaná siedmimi rolami a prepracovaná podľa [[kontroly/kap26-prehlad]] (autor schválil všetky body B). **Technický etalón** (autor 2026-11-18); štyri „úderné“ vety prepísané (drift 5).
 **Súbor:** typst/kapitoly/ch26.typ (píše sa mimo poradia ako technický etalón)
 **Časť:** V – Remeslo a technika
 **Most dnu (z kap. 25 Masky a pasy):** zatiaľ nenapísaná – úvod kapitoly musí obstáť aj bez nej.
