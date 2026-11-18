@@ -110,3 +110,4 @@
 - Rešerš: CIA Intelligence in the War of Independence (PDF), Wikipédia (Culper, Hale, André, Arnold, Shippen, Agent 355, Roe, Townsend, Jay, atrament, knižná šifra, Ulm, Prešporský mier, Schulmeister en/de, Savary, Cooper, TURN), ADB 1891 a Fondation Napoléon (Schulmeister). Mount Vernon a Clements Library odmietajú automatické sťahovanie. wiki: pramene/kap05, pripady/culperov-kruzok-1778, pripady/arnold-andre-1780, osoby/schulmeister, osoby/nathan-hale.
 - typst: ch05.typ, main.typ (Časť II), bib (3 položky), 4 fotky z Commons, 2 mapy (mapy.py: podklad_10m, rieky; Natural Earth 1:10m v raw/mapy).
 - Kniha 119 strán, bez varovaní. Kontrola proti drift.md a na opakovania urobená.
+## [2026-11-18] plán | Kap. 6 Tajná polícia a súkromní detektívi – plán a 4 prompty (16 : 9) poslané autorovi.
