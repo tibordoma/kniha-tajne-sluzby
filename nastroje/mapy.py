@@ -79,10 +79,11 @@ class Mapa:
             x, y = poly.exterior.xy
             self.ax.fill(x, y, **kw)
 
-    def podklad(self, zvyraznit=(), zvyraznenie=None):
+    def podklad(self, zvyraznit=(), zvyraznenie=None, hranice=True):
+        """hranice=False: bez dnešných štátnych hraníc (staroveké mapy)."""
         k = krajiny()
         for kod, g in k.items():
-            self._polygon(g, facecolor=SUS, edgecolor=SUS_HRANICA, linewidth=0.35, zorder=1)
+            self._polygon(g, facecolor=SUS, edgecolor=SUS_HRANICA if hranice else SUS, linewidth=0.35, zorder=1)
         if zvyraznit:
             spolu = unary_union([k[c] for c in zvyraznit if c in k])
             self._polygon(spolu, facecolor=zvyraznenie or ZVYRAZNENIE, edgecolor=TMAVA,

@@ -28,9 +28,13 @@
   set align(center)
   block(fill: p, radius: 3pt, inset: (x: 14pt, y: 7pt),
     text(fill: white, weight: "bold", size: 0.9em)[kráľ a jeho najvyšší ministri])
-  v(-0.3em)
-  line(start: (0pt, 0pt), end: (0pt, 10pt), stroke: 1pt + p)
-  v(-0.3em)
+  // Rozvetvenie od kráľa k obom stĺpcom (T).
+  block(width: 100%, height: 14pt, above: 0pt, below: 3pt, {
+    place(line(start: (50%, 0pt), end: (50%, 7pt), stroke: 1pt + p))
+    place(line(start: (25%, 7pt), end: (75%, 7pt), stroke: 1pt + p))
+    place(line(start: (25%, 7pt), end: (25%, 14pt), stroke: 1pt + p))
+    place(line(start: (75%, 7pt), end: (75%, 14pt), stroke: 1pt + p))
+  })
   set align(left)
   grid(
     columns: (1fr, 1fr),
@@ -196,13 +200,13 @@ Rovnako súčasne znie, ako Sun-c' hovorí o dôvere a tajnosti. S nikým v celo
 
 == Kautilja: štát, ktorý počúva
 
-Okolo roku 321 pred~n.~l. sa v Indii zmocnil vlády mladý Čandragupta Maurja a založil ríšu, ktorá sa neskôr rozprestierala od dnešného Afganistanu po Bengálsko. Podľa tradície stál za jeho úspechom radca menom Kautilja, nazývaný aj Čánakja, a jemu sa pripisuje _Arthašástra_, „náuka o prospechu“, rozsiahla príručka vládnutia. Tá bola stáročia zabudnutá, kým ju v roku 1905 nenašiel v rukopise knihovník v Majsúre na juhu Indie. Nakoľko je dielom jedného človeka, na to majú bádatelia rôzne názory. Text v dnešnej podobe je zrejme o niekoľko storočí mladší ako Čandragupta, no opisuje svet, v ktorom vládnu králi s hlavnými mestami, pokladnicami a desiatkami úradov. A v tom svete sú vyzvedači všade.
+Okolo roku 321 pred~n.~l. sa v Indii zmocnil vlády mladý Čandragupta Maurja a založil ríšu so sídlom v Pátaliputre, dnešnej Patne, ktorá sa neskôr rozprestierala od dnešného Afganistanu po Bengálsko. Podľa tradície stál za jeho úspechom radca menom Kautilja, nazývaný aj Čánakja, a jemu sa pripisuje _Arthašástra_, „náuka o prospechu“, rozsiahla príručka vládnutia. Tá bola stáročia zabudnutá, kým ju v roku 1905 nenašiel v rukopise knihovník v Majsúre na juhu Indie. Nakoľko je dielom jedného človeka, na to majú bádatelia rôzne názory. Text v dnešnej podobe je zrejme o niekoľko storočí mladší ako Čandragupta, no opisuje svet, v ktorom vládnu králi s hlavnými mestami, pokladnicami a desiatkami úradov. A v tom svete sú vyzvedači všade.
 
 Kým Sun-c' hovorí o vyzvedačoch vo vojne, Arthašástra hovorí predovšetkým o vyzvedačoch v mieri a vo vlastnej krajine. Kráľ podľa nej potrebuje vedieť, čo robia jeho ministri, kňazi, vojvodcovia, dedič trónu, vrátnici, správca harému, výberca daní aj veliteľ mestskej stráže. A pre každého z nich má mať niekoho, kto sa pozerá. Kniha rozlišuje deväť druhov vyzvedačov (obrázok~@fig:kautilja). Piati z nich sú usadení ľudia, ktorí vedú dôveryhodný život a pod jeho rúškom zbierajú správy, napríklad zbankrotovaný kupec, ktorému štát pomôže znova začať, alebo falošný svätec. Štyria ďalší sú putujúci a pohybujú sa tesne pri ľuďoch, ktorých sledujú, od odvážlivcov, ktorí pri dvore nosia kráľovský dáždnik či sandále, až po „travičov“ prezlečených za kuchárov, holičov a sluhov.
 
 #figure(
   schema-kautilja,
-  caption: [Sieť vyzvedačov podľa prvej knihy Arthašástry. Usadení vyzvedači majú dôveryhodné zamestnanie, putujúci sa pohybujú blízko ľudí, ktorých sledujú],
+  caption: [Sieť vyzvedačov podľa prvej knihy Arthašástry. Usadení vyzvedači majú dôveryhodné zamestnanie, putujúci sa pohybujú blízko ľudí, ktorých sledujú. Vlastná schéma],
 ) <fig:kautilja>
 
 Niektoré z týchto rolí sú vymyslené s takou rafinovanosťou, že by sa nimi nemusel hanbiť ani dnešný scenárista. Falošný askéta sa podľa Arthašástry usadí na okraji mesta so zástupom oholených či zarastených učeníkov a predstiera, že sa živí len hrsťou trávy raz za mesiac, hoci tajne jedáva, čo má rád. Vyzvedači prezlečení za obchodníkov ho uctievajú ako svätca a jeho učeníci rozhlasujú, že má nadprirodzené schopnosti. Keď k nemu prídu ľudia vypočuť si svoju budúcnosť, veští im z dlane, no v skutočnosti hovorí to, čo mu vopred posunkami prezradili učeníci, ktorí si o návštevníkoch všetko zistili. Predpovie im malé zisky, požiar, zlodejov, odmenu od kráľa alebo zmenu na ministerstve, a keďže kráľov minister potom naozaj koná tak, aby sa veštba splnila, sláva veštca rastie a ľudia mu prezrádzajú čoraz viac. Veštiareň sa tak stáva najlepšou kanceláriou tajnej služby v celom meste.

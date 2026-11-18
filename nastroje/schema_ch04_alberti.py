@@ -18,12 +18,15 @@ for i in range(n):
         s.append(f'<line x1="{cx+ra*math.cos(a):.1f}" y1="{cy+ra*math.sin(a):.1f}" x2="{cx+rb*math.cos(a):.1f}" y2="{cy+rb*math.sin(a):.1f}" stroke="{col}" stroke-width="{w}"/>')
     am = 2 * math.pi * i / n - math.pi / 2
     deg = math.degrees(am) + 90
+    # Písmená v dolnej polovici otočiť o 180°, aby nestáli hore nohami (q × b, m × w).
+    if 90 < deg % 360 < 270:
+        deg += 180
     for (rr, t, col, fs, fw) in (((r1 + r2) / 2, von[i], C, 15, "bold"), ((r3 + r4) / 2, vnu[i], T, 14, "normal")):
         x, y = cx + rr * math.cos(am), cy + rr * math.sin(am)
         s.append(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{fs}" font-weight="{fw}" fill="{col}" text-anchor="middle" dominant-baseline="central" transform="rotate({deg:.1f} {x:.1f} {y:.1f})">{t.replace("&","&amp;")}</text>')
 s.append(f'<circle cx="{cx}" cy="{cy}" r="5" fill="{C}"/>')
-s.append(f'<text x="{cx}" y="{cy-30}" font-size="10" fill="{T}" text-anchor="middle">otočný kruh</text>')
-s.append(f'<text x="{cx}" y="{cy+38}" font-size="10" fill="{T}" text-anchor="middle">(Mobilis)</text>')
+s.append(f'<text x="{cx}" y="{cy-30}" font-size="12" fill="{T}" text-anchor="middle">otočný kruh</text>')
+s.append(f'<text x="{cx}" y="{cy+38}" font-size="12" fill="{T}" text-anchor="middle">(Mobilis)</text>')
 s.append('</svg>')
 cesta = os.path.join(KOREN, "typst", "obrazky", "ch04", "04-02-alberti-disk.svg")
 open(cesta, "w").write("\n".join(s)); print(cesta)

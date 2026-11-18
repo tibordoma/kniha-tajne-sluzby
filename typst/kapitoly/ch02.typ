@@ -15,9 +15,9 @@
     column-gutter: 1pt,
     row-gutter: 2pt,
     align: horizon,
-    text(size: 0.7em, fill: p.darken(30%))[otvorený text#h(0.4em)],
+    align(right, text(size: 0.7em, fill: p.darken(30%))[otvorený text#h(0.4em)]),
     ..abc.map(c => bunka(c, p.lighten(90%))),
-    text(size: 0.7em, fill: p.darken(30%))[šifrový text#h(0.4em)],
+    align(right, text(size: 0.7em, fill: p.darken(30%))[šifrový text#h(0.4em)]),
     ..abc.enumerate().map(((i, c)) => bunka(text(fill: white, abc.at(calc.rem(i + k, 26))), p, tucne: true)),
   )
 }
@@ -139,7 +139,7 @@ Caesarova šifra je zámena v najjednoduchšej podobe: celá abeceda sa posunie 
 #figure(
   caesar-posun(3),
   kind: image,
-  caption: [Caesarova šifra s posunom o tri miesta v dnešnej abecede. Horný riadok je otvorený text, dolný šifrový: z PRISNE TAJNE sa stane SULVQH WDMQH],
+  caption: [Caesarova šifra s posunom o tri miesta v dnešnej abecede. Horný riadok je otvorený text, dolný šifrový: z PRISNE TAJNE sa stane SULVQH WDMQH. Vlastná schéma],
 ) <fig:caesar>
 
 Proti nevzdelanému poslovi alebo náhodnému zlodejovi stačila aj takáto šifra. Proti premýšľavému protivníkovi nie. Caesarova šifra má totiž len toľko kľúčov, koľko je písmen v abecede mínus jedna: v dnešnej abecede s dvadsiatimi šiestimi písmenami len dvadsaťpäť. Kto dostane do rúk zašifrovaný list a tuší, že ide o posun, vyskúša prvé slovo s posunom o jedno miesto, potom o dve a tak ďalej. Najneskôr pri dvadsiatom piatom pokuse sa mu z nezmyselných písmen vynorí latinčina. Odborníci tomuto postupu hovoria útok hrubou silou a je to najjednoduchší spôsob lúštenia: vyskúšať všetky kľúče jeden po druhom.#do-slovnika("útok hrubou silou")[lúštenie, pri ktorom sa vyskúšajú všetky možné kľúče jeden po druhom; proti šifre s veľkým počtom kľúčov je beznádejné.]
