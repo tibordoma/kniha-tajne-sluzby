@@ -11,6 +11,7 @@
     fill: if zvyrazni { p } else { p.lighten(92%) },
     stroke: (top: 2pt + p),
     radius: (bottom: 3pt),
+    height: 4.1em,
     inset: (x: 5pt, y: 5pt),
     {
       set par(justify: false, first-line-indent: 0pt, leading: 0.45em)
@@ -25,21 +26,23 @@
     column-gutter: 3pt,
     row-gutter: 6pt,
     align: horizon,
+    // Walsingham dostáva len odpis: bočná vetva nad Phelippesom.
+    [], [], [], [], uzol([Walsingham], [číta odpis v Londýne]), [], [],
+    [], [], [], [], align(center, text(fill: p, size: 0.66em)[↑ odpis]), [], [],
     uzol([Babington], [a francúzsky vyslanec v Londýne]),
     sipka[→],
     uzol([Gifford], [kuriér, ktorému všetci veria]),
     sipka[→],
     uzol([Phelippes], [otvorí, rozlúšti, odpíše, znova zapečatí], zvyrazni: true),
     sipka[→],
-    uzol([Walsingham], [číta odpis v Londýne]),
-    [], [], [], [], align(center, text(fill: p, size: 1.1em)[↓]), [], [],
+    uzol([Gifford], [dostane originál späť zapečatený]),
+    [], [], [], [], [], [], align(center, text(fill: p, size: 1.1em)[↓]),
+    [], [],
     uzol([Mária], [v Chartley, verí, že nik nečíta]),
     sipka[←],
     uzol([sud piva], [krabička v zátke]),
     sipka[←],
     uzol([sládok], [z Burtonu, platia mu obe strany]),
-    sipka[←],
-    uzol([Gifford], [odovzdá list sládkovi]),
   )
   v(0.3em)
   align(center, text(size: 0.72em, style: "italic", fill: p.darken(20%))[Máriine odpovede putovali presne opačnou cestou -- a tiež cez Phelippesov stôl.])
@@ -51,7 +54,7 @@
 #let nomenklator-ukazka = context {
   let p = states.colors.get().primary
   let abc = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".clusters()
-  let sif = "QWERTYUIOPASDFGHJKLZXCVBNM".clusters()
+  let sif = "RXNKJGSBFQTAWVIUPDHOYMZCEL".clusters()
   let bunka(t, f, biele: false) = box(width: 100%, height: 1.2em, fill: f,
     align(center + horizon, text(size: 0.74em, fill: if biele { white } else { black }, weight: if biele { "bold" } else { "regular" }, t)))
   set par(first-line-indent: 0pt, justify: false)
@@ -131,7 +134,7 @@ Mária bola v tom čase práve prevezená do Chartley (mapa~@map:anglicko) a dlh
 
 #figure(
   schema-cesta-listov,
-  caption: [Cesta listov Márie Stuartovnej v roku 1586],
+  caption: [Cesta listov Márie Stuartovnej v roku 1586. Vlastná schéma],
 ) <fig:cesta-listov>
 
 #spis-operacie(
@@ -185,7 +188,7 @@ A textu mal čoraz viac. Šifra, ktorú si Mária s Babingtonom dohodli, sa poč
     #nomenklator-ukazka
   ]
 ][
-  *Ω EIET DTFQ Σ. Ψ OEI C Φ.* Kódové znaky: Ω = kráľovná, Σ = šiestich šľachticov, Ψ = pošlite, Φ = list. Po písmenách sa šifrujú slová CHCE → EIET, MENA → DTFQ, ICH → OEI a V → C. Nuly Δ a Λ môžete vložiť kamkoľvek, napríklad Ω Λ EIET DTFQ Σ. Ψ Δ OEI C Φ. Presne takú úlohu mal v lete 1586 Phelippes: dovetok musel vyzerať, akoby ho zašifroval Máriin tajomník. Babington v ňom videl vlastnú šifru, a preto nemal prečo neveriť.
+  *Ω NBNJ WJVR Σ. Ψ FNB M Φ.* Kódové znaky: Ω = kráľovná, Σ = šiestich šľachticov, Ψ = pošlite, Φ = list. Po písmenách sa šifrujú slová CHCE → NBNJ, MENA → WJVR, ICH → FNB a V → M. Nuly Δ a Λ môžete vložiť kamkoľvek, napríklad Ω Λ NBNJ WJVR Σ. Ψ Δ FNB M Φ. Presne takú úlohu mal v lete 1586 Phelippes: dovetok musel vyzerať, akoby ho zašifroval Máriin tajomník. Babington v ňom videl vlastnú šifru, a preto nemal prečo neveriť.
 ]
 
 == Šibenica na liste

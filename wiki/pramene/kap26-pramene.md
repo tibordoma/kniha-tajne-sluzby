@@ -20,3 +20,14 @@ Všetko v raw/pramene/ (stiahnuté 2026-11-18).
 | wiki-en-Sensitive_compartmented_information_facility.html | SCIF – zabezpečené miestnosti, aj dočasné (hotel), Obama v Havane 2016 | ISTÉ |
 
 NEOVERENÉ – nepoužiť: ploštice nájdené na Pražskom hrade 1990 (nenašiel som prameň), Termen hral pre Lenina (1922) – len ak sa overí.
+
+## Doplnené po kontrole kap. 26 (2026-11-18)
+| súbor | čo dokladá | spoľahlivosť |
+|---|---|---|
+| cryptomuseum-thing.html (podľa správy FBI 23. 9. a 1. 12. 1952, odtajnenej 2019) | 1951 britský operátor počul britského atašé; Don Bailey (DWS) nič nenašiel; neskôr americký operátor – knižnica Spaso House; Kennan 1952, sovietski robotníci; Bezjian sa vrátil v septembri 1952 ako hosť na 3 dni, Kennan diktoval nevinný text, kryštálový (neladený) prijímač, 10. 9. 1952 signál zo steny za erbom, po zvesení zmizol, spal s ním pod vankúšom; FBI 16. – 17. 9. dutinový rezonátor 1 650 – 1 800 MHz, 1½ λ, do 1. 12. dve funkčné kópie; SCEL 1 100 MHz; Wright 10 týždňov po večeroch (podľa Spycatcher tvrdí, že USA nevedeli – CM to vyvracia); membrána 6,35 µm (FBI) × 75 µm (Wiki); vonkajší Ø 24 mm; otvory pod zobákom; erb visel v knižnici; Washington Evening Star 20. 3. 1953; Lodge ukázal repliku; Easy Chair – NRP Noordwijk, od 1955, 5 generácií pasívnych; FBI skúšala na 75 stôp | ISTÉ |
+| cia-compromise-great-seal.html | CIA (2020): ožarovanie z auta pred domom; objav 1952 za Kennana; USA objav tajili – čas na výskum a politická páka; Lodge ukázal drevenú repliku; hlasovanie 7 : 2 | ISTÉ (oficiálny článok CIA) |
+| un-spv860-1960.txt | S/PV.860: Gromyko – „z akej divadelnej hry“ (ods. 84), Lodge – „I did not produce any pictures… wooden carving“ (ods. 85) | ISTÉ (doslovný zápis) |
+| seattletimes-1990-embassy.html | Šejmov (KGB, útek máj 1980) varoval; prefabrikované stĺpy a nosníky „special enterprise“ KGB; Američania na výrobu nesmeli; výbor vedený CIA nechal stavať; anomálie od 1982; august 1985 vykázanie robotníkov; röntgen, búranie stien; ploštice v betóne + harabúrdie (plechovky, rúry, kľúče); ploštice vo zvaroch s hustotou kovu; zlaté drôty spájajúce výstuž; „Batwing“ – zdroj energie na 100 rokov (anonymné zdroje); „osemposchodový mikrofón“ (člen výboru Snemovne); Reagan 1988 rozhodol zbúrať | NOVINY (anonymné zdroje – v texte „podľa amerických novín“) |
+| csmonitor-1987-embassy.html | dohoda 1972 – sovietsky dodávateľ vyrábal mimo staveniska bez dozoru; Sovieti vo Washingtone dozerali na všetko, oceľové nosníky röntgenom | NOVINY |
+| bgu-lamphone.html = Wired (12. 6. 2020) | Boneh: „Attacks only get better“, „beautiful application of side channels“ | ISTÉ |
+| Commons File:Watergate_complex.jpg | PD-USGov-DOJ, NARA id 304965, Government Exhibit 1 (súd s vlamačmi) | ISTÉ |

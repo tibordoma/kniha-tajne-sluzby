@@ -1,6 +1,6 @@
 # Kapitola 26 – Ucho v stene: ploštice, rezonátory a lúč na okne
 
-**Stav:** napísaná 2026-11-18 (~5 500 slov), čaká na posúdenie autorom; po kontrole technický etalón.
+**Stav:** napísaná 2026-11-18, skontrolovaná siedmimi rolami a prepracovaná podľa [[kontroly/kap26-prehlad]] (autor schválil všetky body B). Kandidát na technický etalón.
 **Súbor:** typst/kapitoly/ch26.typ (píše sa mimo poradia ako technický etalón)
 **Časť:** V – Remeslo a technika
 **Most dnu (z kap. 25 Masky a pasy):** zatiaľ nenapísaná – úvod kapitoly musí obstáť aj bez nej.
@@ -36,3 +36,10 @@ Fotky: 26-02 replika erbu (Daderot, CC0), 26-03 Termen 1928 (NYT, PD), 26-04 Wat
 **Most dnu:** úvod obstojí bez kap. 25. **Most von → kap. 27:** „Ucho v stene má jednu slabinu…: musí byť blízko… Musí sa pozrieť zhora.“ Odkazy: kap. 18 (ŠtB odpočúvanie), 32 (Snowden), 35 (telefón).
 Overené a vypustené: ploštice na Pražskom hrade 1990 (nedoložené – namiesto toho Havel a Lány podľa Kaisera), Termen a Lenin (neoverené), meno technika NSA (Anderson/Arneson – pramene sa líšia).
 Kontrola proti drift.md: holý fakt na konci 26.3 (moskovský signál) presunutý; 26.7 dotiahnutá myšlienkou; Na zamyslenie sa pýta na iné než text.
+
+## Po kontrole (2026-11-18)
+- Erb podľa správy FBI (Crypto Museum, CIA): objav 10. 9. 1952 (Kennan diktuje, Bezjian s neladeným prijímačom), FBI rozlúštila sama, Wright ako druhá verzia, kmitočet sporný (FBI ~1 700 × 330 MHz), Lodge ako odpoveď Gromykovi.
+- Rezonátor laicky (fľaša), rámec mikrofón – energia – cesta von pri Selectricu (nová vlastná schéma 26.7), budove (Šejmov, röntgen, Batwing), Watergate (telefónne ploštice) aj laseri.
+- Vyváženosť: Easy Chair, Berlínsky tunel, U-2 a americká krycia historka, Nixon – odvolanie a milosť, Havel – ŠtB existovala do 2/1990.
+- Štruktúra: Church/FISA ako štvrtá obrana v 26.7, mýtus za film-boxom, jeden most na konci.
+- Pramene: CIA 2020, Seattle Times 1990, Christian Science Monitor 1987, Wired 2020, OSN S/PV.860.

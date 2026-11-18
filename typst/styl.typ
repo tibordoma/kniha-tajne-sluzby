@@ -127,7 +127,8 @@
         let head = if it.numbering != none {
           // Číslo kapitoly z počítadla nadpisov (funguje aj pri kapitole
           // vysádzanej mimo poradia s nastaveným počítadlom).
-          str(counter(heading).at(it.location()).first()) + ". " + it.body
+          // V prílohe sa číslo vysádza písmenom (A. Slovník špióna).
+          numbering(it.numbering, counter(heading).at(it.location()).first()).trim(".") + ". " + it.body
         } else { it.body }
         grid(columns: (auto, 1fr), column-gutter: 0.5em, align: horizon,
           align(left)[#head], ciara(rtl))
@@ -406,7 +407,8 @@
 }
 
 // Krátky portrét vedľajšej postavy: #osobnost("Lev Termen (1896 – 1993)")[...]
-#let osobnost(meno, body) = ram(title: "Osobnosť: " + meno, color: farba-osobnosti)[#body]
+// Rámček sa nedelí (inak doň môže vbehnúť plávajúci obrázok); patrí doň do pol strany textu.
+#let osobnost(meno, body) = block(breakable: false, width: 100%, ram(title: "Osobnosť: " + meno, color: farba-osobnosti)[#body])
 
 // Otázka na zamyslenie (bez číslovania a bez odpovedí v prílohe)
 #let na-zamyslenie = ram.with(title: "Na zamyslenie", color: farba-zamyslenia)
@@ -542,6 +544,7 @@
     "prostriedok": "pro-strie-dok", "nezakrýva": "ne-za-krý-va",
     "precestoval": "pre-ces-to-val", "odcestoval": "od-ces-to-val", "pricestoval": "pri-ces-to-val",
     "prelistovať": "pre-lis-to-vať", "pozostalých": "po-zo-sta-lých", "pozostalí": "po-zo-sta-lí",
+    "roztiahnutými": "roz-tiah-nu-tý-mi", "roztiahnutý": "roz-tiah-nu-tý", "roztiahnuté": "roz-tiah-nu-té",
     // kontrola Časti I
     ..("ý", "á", "é", "ého", "ej", "om", "ú", "ých", "ým", "ými", "ému").map(k => (
       ("takzvan" + k, "tak-zva-n" + k),
@@ -551,7 +554,7 @@
   )
   show regex("\\b(" + delenie.keys().join("|") + ")\\b"): it => text(hyphenate: false,
     delenie.at(it.text).replace("-", "\u{00AD}"))
-  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs)\\w*"): it => text(hyphenate: false, it.text)
+  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs|Harriman|Averell|Weizmann|OpenStreetMap|Bezjian|Lipset|Termen|Theremin|Selectric)\\w*"): it => text(hyphenate: false, it.text)
   // Sun-c' sa nesmie rozdeliť na spojovníku.
   show regex("Sun-c\\b"): it => box(it.text)
   body

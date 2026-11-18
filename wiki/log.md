@@ -94,3 +94,10 @@
 ## [2026-11-18] obrázok | 26-11 objavenie erbu – 2. verzia prijatá (sneh a smer antény sú drobnosti, sneh zavinil môj prompt).
 
 ## [2026-11-18] kontrola | Kap. 26 – sedem kontrol spustených (6 rolí + nová rola schémy a mapy aj pre Časť I).
+
+## [2026-11-18] kontrola | Kap. 26 + schémy Časti I – opravy
+- Sedem kontrol (aj nová rola schémy a mapy); prehľad wiki/kontroly/kap26-prehlad.md. Autor: B všetko podľa návrhu, AI obrázky kap. 26 ostávajú 3 : 2.
+- Kap. 26 prepracovaná: erb podľa FBI, rezonátor laicky, rámec pri každom prípade, budova podľa Seattle Times a CSM, Easy Chair, presuny (Church/FISA, mýtus), jazyk (~100 opráv), nová schéma Selectricu, rezonátor so správnou geometriou.
+- Časť I: mapy (názvy vôd 7 – 7,5 pt, rieka Moskva vo vode, mapa 1.1 bez dnešných hraníc, mapa 3.1 s Rye a menším výrezom), Albertiho kotúč (čitateľné písmená, 7,7 pt), cesta listov (Walsingham ako bočná vetva odpisu), Kautilja (rozvetvenie), Caesar, Vigenère 8 pt, graf 7,5 pt, úloha 3.1 s náhodnou abecedou (RXNKJGSBFQTAWVIUPDHOYMZCEL).
+- styl.typ: záhlavie prílohy (A.), osobnosť nedeliteľná, delenie; main.typ: adresy v literatúre bez opakovaného spojovníka; bib: 4 nové pramene, opravené formáty.
+- Kniha 97 strán, bez varovaní.

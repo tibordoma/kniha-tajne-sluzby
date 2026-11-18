@@ -100,6 +100,10 @@
 
 // Štýl iso-690-numeric vysádza „(prel..)“ a „…?.“ – opraví sa to tu.
 #show bibliography: it => {
+  // Adresy sa nedelia so spojovníkom (spojovník v URL by zavádzal).
+  // Slovenské pravidlo opakuje spojovník na začiatku riadka – v adrese by
+  // zavádzal, preto sa adresy sádzajú ako „anglický“ text bez delenia.
+  show link: set text(hyphenate: false, lang: "en")
   show "..)": ".)"
   show "?.": "?"
   it

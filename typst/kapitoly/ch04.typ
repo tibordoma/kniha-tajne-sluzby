@@ -8,14 +8,14 @@
   let p = states.colors.get().primary
   let abc = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".clusters()
   set par(first-line-indent: 0pt, justify: false)
-  set text(size: 7pt)
+  set text(size: 8pt)
   table(
     columns: (1fr,) * 27,
     inset: (x: 0pt, y: 1.8pt),
     align: center + horizon,
     stroke: none,
-    fill: (x, y) => if x == 0 and y == 0 { none } else if x == 0 or y == 0 { p } else if calc.rem(x + y, 2) == 0 { p.lighten(93%) } else { none },
-    [], ..abc.map(c => text(fill: white, weight: "bold", c)),
+    fill: (x, y) => if x == 0 or y == 0 { p } else if calc.rem(x + y, 2) == 0 { p.lighten(93%) } else { none },
+    text(fill: white, weight: "bold")[↓→], ..abc.map(c => text(fill: white, weight: "bold", c)),
     ..range(26).map(r => (
       text(fill: white, weight: "bold", abc.at(r)),
       ..range(26).map(c => abc.at(calc.rem(r + c, 26))),
@@ -116,7 +116,7 @@ O storočie neskôr ju taliansky tajomník Giovan Battista Bellaso premenil na s
 #figure(
   vigenerova-tabulka,
   kind: table,
-  caption: [Vigenèrova tabuľka. Riadok určuje písmeno kľúča, stĺpec písmeno správy, v ich priesečníku je písmeno šifrového textu: kľúč V a správa P dajú K],
+  caption: [Vigenèrova tabuľka. Riadok (↓) určuje písmeno kľúča, stĺpec (→) písmeno správy, v ich priesečníku je písmeno šifrového textu: kľúč V a správa P dajú K],
 ) <tab:vigenere>
 
 #vyskusajte-si[
