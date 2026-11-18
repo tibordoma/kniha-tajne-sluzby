@@ -25,7 +25,7 @@ Prvky: časová os (studená vojna + digitálny vek), karta prístroja, osobnos�
 | súbor | čo | stav |
 |---|---|---|
 | 26-10-erb-ai.jpg | pionieri odovzdávajú erb Harrimanovi (1945) | prijaté |
-| 26-11-objavenie-ai.jpg | objavenie 1952 | **pregenerovať** – ploštica bola v erbe, nie v stene; z okna Spaso House nevidno Kremeľ (nový prompt poslaný autorovi 2026-11-18) |
+| 26-11-objavenie-ai.jpg | objavenie 1952 | prijaté (2. verzia, 2026-11-18): ploštica v erbe, bez Kremľa; drobnosti – sneh za oknom (Kennan bol veľvyslancom máj – september 1952, chyba v mojom prompte), anténa smeruje hore, v skutočnosti 23 cm nadol |
 | 26-12-watergate-ai.jpg | Frank Wills a páska na zámke | prijaté |
 | 26-13-termen-ai.jpg | Termen v šarage | prijaté (na fotografii z roku 1928 má Termen tiež fúzy – sedí) |
 

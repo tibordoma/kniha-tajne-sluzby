@@ -90,3 +90,5 @@
 - Rešerš: Wikipédia (Thing, Termen, GUNMAN, veľvyslanectvo, Spaso, Watergate, Wills, Church, FISA, SCIF, Rozhovor, laser), Crypto Museum (Thing, Selectric), MIT 2014, Lamphone 2020, Hochman (Post45) – olivka v martini, Echo24 (Kaiser) – Havel a ploštice. Pramene v raw/pramene, wiki: kap26-pramene, osoby/lev-termen, pripady (erb, gunman, watergate), technika/odpocuvanie.
 - typst: ch26.typ, ch26-schemy.typ (rezonátor, laser), mapa 26.1 (nastroje/mapa_ch26_moskva.py), 4 fotky z Commons; main.typ – Časť V a počítadlá (kap. 26), styl.typ – záhlavie párnych strán berie číslo z počítadla nadpisov; bib – 7 položiek.
 - Kniha 95 strán, bez varovaní. Kontrola proti drift.md urobená.
+
+## [2026-11-18] obrázok | 26-11 objavenie erbu – 2. verzia prijatá (sneh a smer antény sú drobnosti, sneh zavinil môj prompt).
