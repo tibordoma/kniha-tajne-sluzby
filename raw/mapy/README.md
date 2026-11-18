@@ -1,6 +1,7 @@
 # Mapové podklady
 
 Natural Earth 1:50m (ne_50m_*.geojson), verzia z repozitára nvkelso/natural-earth-vector, stiahnuté 2026-11-17.
+Natural Earth 1:10m (ne_10m_land, ne_10m_rivers_lake_centerlines) z toho istého repozitára, stiahnuté 2026-11-18 – pre malé výrezy (kap. 5).
 Licencia: voľné dielo (public domain), https://www.naturalearthdata.com/about/terms-of-use/ – uvádzať „Podklad: Natural Earth“.
 Hranice sú dnešné; pri historických mapách (ZSSR, Československo, NDR) sa štáty zlučujú v skripte.
 
