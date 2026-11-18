@@ -28,21 +28,21 @@
 - [[kapitoly/kap-03-sifra-ktora-stala-hlavu]] – Walsingham a Mária Stuartovna; napísaná, čaká na posúdenie.
 - [[kapitoly/kap-04-cierne-komory]] – čierne komory Viedne, Paríža a Londýna; napísaná, čaká na posúdenie.
 - [[kapitoly/kap-05-neviditelny-atrament]] – Neviditeľný atrament (Hale, Culperov krúžok, Arnold a André, Schulmeister, Prešporský mier); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-06-tajna-policia]] – Tajná polícia a súkromní detektívi (Fouché, Vidocq, Pinkerton, Ochrana, Azef); plán poslaný, čaká na schválenie.
+- [[kapitoly/kap-06-tajna-policia]] – Tajná polícia a súkromní detektívi (Fouché, Vidocq, Pinkerton, Ochrana, Azef); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
-- [[osoby/schulmeister]] · [[osoby/nathan-hale]] · [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
+- [[osoby/fouche-vidocq]] · [[osoby/pinkerton-warne]] · [[osoby/azef-malinovskij]] · [[osoby/schulmeister]] · [[osoby/nathan-hale]] · [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
 
 ## Prípady
-- [[pripady/culperov-kruzok-1778]] · [[pripady/arnold-andre-1780]] · [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
+- [[pripady/saint-nicaise-1800]] · [[pripady/culperov-kruzok-1778]] · [[pripady/arnold-andre-1780]] · [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
 
 ## Pojmy
-- [[pojmy/cierna-komora]] · [[pojmy/mnohoabecedna-sifra]] · [[pojmy/nomenklator]] · [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
+- [[pojmy/perlustracia]] · [[pojmy/cierna-komora]] · [[pojmy/mnohoabecedna-sifra]] · [[pojmy/nomenklator]] · [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
 
 ## Technika
 - [[technika/odpocuvanie]] – princípy ploštíc, bočné kanály, obrana.
 
 ## Pramene
-- [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
+- [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
 - Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.

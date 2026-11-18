@@ -111,3 +111,9 @@
 - typst: ch05.typ, main.typ (Časť II), bib (3 položky), 4 fotky z Commons, 2 mapy (mapy.py: podklad_10m, rieky; Natural Earth 1:10m v raw/mapy).
 - Kniha 119 strán, bez varovaní. Kontrola proti drift.md a na opakovania urobená.
 ## [2026-11-18] plán | Kap. 6 Tajná polícia a súkromní detektívi – plán a 4 prompty (16 : 9) poslané autorovi.
+
+## [2026-11-18] kapitola | Kap. 6 Tajná polícia a súkromní detektívi
+- Autor poslal 4 AI ilustrácie a „pokračuj“ → plán schválený (Azef na ilustrácii s bradou – drobnosť).
+- Rešerš: Wikipédia (Saint-Nicaise, Fouché, Vidocq, Javert, Pinkerton, agentúra, Kate Warne, Baltimore Plot, Okhrana, Azef, Malinovskij, Bogrov, Burcev, Rachkovskij, Protokoly, nihilistická šifra, McParland, Údolie strachu, ru Perljustracija), CIA Fischer 1997 (Ochrana v Paríži), Izmozik 2000 (čierny kabinet v Rusku). Smithsonian odmieta automatické sťahovanie. wiki: pramene/kap06, pripady/saint-nicaise-1800, osoby/fouche-vidocq, osoby/pinkerton-warne, osoby/azef-malinovskij, pojmy/perlustracia.
+- typst: ch06.typ, main.typ, bib (2 položky), mapa 6.1 (Lincoln), fotky z Commons; nastroje/wikimedia.py – štandardná šírka náhľadu 1280 px (neštandardných 1000 px Wikimedia blokovala chybou 429).
+- Medzitým u nás vypustené (bez doloženého prepojenia), ťukací kód nahradený nihilistickou šifrou (ťukanie už je v kap. 2).

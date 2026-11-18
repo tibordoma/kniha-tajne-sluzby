@@ -1,6 +1,6 @@
 # Kapitola 6 – Tajná polícia a súkromní detektívi: Fouché, Vidocq, Pinkerton a cárska Ochrana
 
-**Stav:** plán poslaný autorovi 2026-11-18, čaká na schválenie.
+**Stav:** plán schválený 2026-11-18 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie.
 **Súbor:** typst/kapitoly/ch06.typ
 **Časť:** II – Vek telegrafu a revolúcií
 **Most dnu (z kap. 5):** Savary a Fouché, polícia obracia remeslo dovnútra; v Amerike súkromní detektívi.
@@ -22,3 +22,12 @@ AI (16 : 9): Fouchého agenti pri troskách vozíka (1800), Vidocq v prestrojen�
 
 ## Overiť pri rešerši
 Vyšetrovanie Saint-Nicaise (kôň, predavač, Cadoudalovi ľudia), Fouchého roky a výroky; Vidocq – roky Sûreté a agentúry, vplyv na Huga a Balzaca; Pinkerton – rok agentúry, logo, Kate Warne 1856, Baltimore, McClellan; Ochrana – rok, perlustrácia (čísla), Azef (Plehve 1904, veľkoknieža Sergej 1905, Burcev 1908), Malinovskij, Bogrov; Protokoly – podiel Ochrany sporný; ťukací kód – dekabristi (Bestužev?); medzitým u nás.
+
+## Ako je napísaná (2026-11-18)
+Podkapitoly: Minister, ktorý vedel všetko · Zlodej, ktorý chytal zlodejov · Oko, ktoré nikdy nespí · Ochrana · Muž, ktorému verili obe strany · Kto stráži strážcov. Okolo 6 000 slov.
+Prvky: časová os, rytina výbuchu (06-01, CC0), portrét Fouchého, mapa 6.1 Lincolnova nočná cesta (nastroje/mapa_ch06_lincoln.py), Volckova karikatúra, fotografia Pinkerton – Lincoln – McClernand (Antietam 1862), pojmy: tajná (politická) polícia, perlustrácia, provokatér; do slovníka: konfident; kniha-box ×2 (Hugo: Bedári; Doyle: Údolie strachu), osobnosť Kate Warneová, ako to fungovalo (perlustrácia podľa Izmozika), Vyskúšajte si 6.1 (nihilistická šifra, kľúč VOLJA → AZEF JE AGENT), karta agenta Azef, mýtus (Protokoly – falzifikát, podiel Ochrany nedokázaný), na cestách (Graceland, Hoover), na zamyslenie (hranica agent × provokatér dnes), zhrnutie.
+Zmeny oproti plánu: ťukací kód nahradený nihilistickou šifrou (ťukací kód už je v kap. 2); Medzitým u nás vypustené – pre Fouchého, Vidocqa, Pinkertona ani Ochranu som nenašiel doložené slovenské prepojenie (prepojenie príde v kap. 7 – Redl); osobnosť Vidocq nahradená textom.
+AI: 06-10 Saint-Nicaise, 06-11 Vidocq, 06-12 Lincoln (Warneová, Pinkerton), 06-13 Azef (drobnosť: Azef nemal bradu, len fúzy).
+Overené a vypustené: Fouché a Robespierre v Arrase, počty Pinkertonovho nadsadzovania („dvakrát až trikrát“), rezervácia lôžok Warneovou, ikony v Gaponovom sprievode, pôvod Krivoša, osud ulice Saint-Nicaise, súd nad Azefom.
+**Most dnu:** z kap. 5 (Savary, Fouché). **Most von → kap. 7:** dve obálky s peniazmi na viedenskej pošte (1913).
+Kontrola proti drift.md: formulka „skoro všetko, o čom bude reč“ (ozvena kap. 1) prepísaná; koniec časti o Bogrovovi dotiahnutý pointou; úderné vety zlúčené („Spisovatelia ho milovali“, „Lincoln to neskôr ľutoval“, „Azef nebol jediný“).
