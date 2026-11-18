@@ -92,3 +92,5 @@
 - Kniha 95 strán, bez varovaní. Kontrola proti drift.md urobená.
 
 ## [2026-11-18] obrázok | 26-11 objavenie erbu – 2. verzia prijatá (sneh a smer antény sú drobnosti, sneh zavinil môj prompt).
+
+## [2026-11-18] kontrola | Kap. 26 – sedem kontrol spustených (6 rolí + nová rola schémy a mapy aj pre Časť I).
