@@ -34,7 +34,7 @@ Výklad dopĺňajú farebné rámčeky. Najčastejšie z nich vysvetľujú, ako 
   Z čoho sa poznatky skladajú: z odtajnených dokumentov, súdnych spisov, archívov, výpovedí prebehlíkov alebo rozboru fotografií.
 ]
 
-Dva rámčeky patria len tejto knihe. Porovnávajú skutočnosť so špionážnymi filmami a románmi, od Jamesa Bonda po _Deň šakala_:
+Dva rámčeky patria len tejto knihe. Porovnávajú skutočnosť s filmami a románmi, od Jamesa Bonda po _Deň šakala_:
 
 #kniha-box("autor a názov románu")[
   Čo zo špionážnych románov zodpovedá skutočnosti a čo si autor vymyslel. Filmy majú podobný rámček s filmovou klapkou.
@@ -52,6 +52,6 @@ Mená z jazykov, ktoré nepoužívajú latinku, píšeme tak, aby ich slovenský
 
 == Ako kniha vznikla
 
-Text vznikal s pomocou nástrojov umelej inteligencie, ktoré pomáhali pri rešerši, pri písaní aj pri kreslení máp a schém. Po dopísaní každej časti prešiel text nezávislou kontrolou z viacerých strán -- historickou, jazykovou, čitateľskou a technickou. Fotografie pochádzajú prevažne z Wikimedia Commons a z archívov amerických úradov, ktorých diela sú voľné, a ich popis uvádza autora a licenciu. Mapy sú nakreslené z voľných údajov Natural Earth a OpenStreetMap. Ilustrácie, ktoré vytvorila umelá inteligencia, sú tak označené a ukazujú, ako to mohlo vyzerať, nie ako to naozaj vyzeralo.
+Text vznikal s pomocou nástrojov umelej inteligencie, ktoré pomáhali pri rešerši, pri písaní aj pri kreslení máp a schém. Po dopísaní každej časti prešiel text nezávislou kontrolou z viacerých strán, od faktov a jazyka po vyváženosť výkladu a sadzbu. Fotografie pochádzajú prevažne z Wikimedia Commons a z archívov amerických úradov, ktorých diela sú voľné, a ich popis uvádza autora a licenciu. Mapy sú nakreslené z voľných údajov Natural Earth a OpenStreetMap. Ilustrácie, ktoré vytvorila umelá inteligencia, sú tak označené a ukazujú, ako to mohlo vyzerať, nie ako to naozaj vyzeralo.
 
 Dátumy, mená a čísla sa overovali v prameňoch a v odbornej literatúre, no pri téme, ktorá sa celé storočia skrývala, platí viac ako inde, že posledné slovo ešte nepadlo. Každé nové odtajnenie môže niečo opraviť -- a práve to je na dejinách špionáže to najzaujímavejšie.

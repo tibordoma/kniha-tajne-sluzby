@@ -9,8 +9,8 @@ Etalón (predbežný, definitívny po kontrole Časti I agentmi): `typst/kapitol
 1. Prečítať `wiki/index.md`, posledné záznamy v `wiki/log.md`, `wiki/rozhodnutia.md`, stránku kapitoly a stránky susedných kapitol.
 2. Poslať autorovi plán (a prompty na AI ilustrácie); po schválení ho zapísať do stránky kapitoly.
 3. Rešerš: pramene do `raw/`, fakty do stránok osôb, prípadov, techniky a prameňov – nie do textu kapitoly.
-4. Pred písaním: celé etalónové kapitoly, `wiki/styl/` (hlas, drift, jazyk), stránky pojmov a osôb, ktoré kapitola použije.
-5. Napísať kapitolu z wiki; pri každom pojme a osobe overiť, či už nie sú vysvetlené inde.
+4. Pred písaním: celé etalónové kapitoly, `wiki/styl/hlas.md` a `jazyk.md`, stránky pojmov a osôb, ktoré kapitola použije. `drift.md` sa pred písaním nečíta.
+5. Napísať kapitolu z wiki; pri každom pojme a osobe overiť, či už nie sú vysvetlené inde. Hotový koncept skontrolovať proti `wiki/styl/drift.md` a na opakovania (slová, obraty, formulky).
 6. Preložiť knihu, skontrolovať sadzbu, poslať autorovi **len zmenené súbory** z `typst/`.
 7. Aktualizovať stránku kapitoly (stav, verdikt, most), nové stránky wiki, `index.md` a riadok v `log.md`.
 

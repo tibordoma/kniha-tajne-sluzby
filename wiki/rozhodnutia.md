@@ -33,6 +33,9 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-17 – Veľké automatizované kontroly (fakty, jazyk, logika, objektivita) až po veľkých ucelených častiach knihy. – Autor potvrdil.
 - 2026-11-17 – Kontrola častí: 6 nezávislých rolí (historik/fakty, jazykový redaktor, cieľový čitateľ, kryptológ/technika, objektivita, štruktúra a sadzba); výstup = zoznam nálezov (miesto, citát, problém, závažnosť, návrh); do textu nezasahujú. Jasné opravy sa urobia hromadne, sporné a tie, ktoré menia obsah či tón, rozhoduje autor. – Autor schválil.
 - 2026-11-17 – Postup: dopísať Časť I (kap. 1 – 4) → nezávislá kontrola agentmi → technická kapitola mimo poradia (návrh: kap. 26 Ucho v stene) → kontrola → až potom definitívne etalóny (kap. 1 príbehový, technický). Dovtedy je kap. 1 schválená, ale etalón len predbežný. – Autor navrhol, Claude súhlasí.
+- 2026-11-18 – Predhovor ostáva pred Obsahom (bod 22). – Autor to tak má aj v iných knihách.
+- 2026-11-18 – Predhovor: rámčeky „Kniha a skutočnosť“ porovnávajú skutočnosť „s filmami a románmi“; kontroly sa v predhovore nerátajú. – Autor súhlasil.
+- 2026-11-18 – drift.md: len podstatné vzory (4), len príznak bez vzorovej „lepšej“ vety, číta sa až po napísaní konceptu ako kontrolný zoznam, nie pred písaním. – Proti tikom; autor súhlasil.
 - 2026-11-18 – Kontrola Časti I: jasné opravy (A) urobené hromadne; z bodov na rozhodnutie (B) autor schválil všetky podľa návrhu okrem 22 (poloha Obsahu) a 25 (dve vety predhovoru) – vysvetlené, čakajú – a 32 (drift.md): zapisovať opatrne, aby nevznikli tiky, dohodne sa. Prehľad: [[kontroly/cast-1-prehlad]]. – Autor rozhodol.
 - 2026-11-17 – Vzorom hlasu sú zatiaľ autorove kapitoly z Dejepisu, Záhad a Prehistórie (raw/vzory-ine-knihy/). – Do etalónu.
 - 2026-11-17 – Kniha bude mať kapitolu o Slovensku po roku 1989; len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami. – Želanie autora; žijúce osoby.

@@ -12,7 +12,7 @@
 
 ## Štýl
 - [[styl/hlas]] – 9 úryvkov z etalónu (kap. 1) s komentárom.
-- [[styl/drift]] – príklady, kde sa text zvrhol, a ich oprava.
+- [[styl/drift]] – 4 príznaky driftu z Časti I; kontrolný zoznam na hotový koncept, nečíta sa pred písaním.
 - [[styl/jazyk]] – jazykové konvencie určené autorom (potvrdené).
 - [[styl/palety-inych-knih]] – palety autorových iných kníh, aby sa farby neopakovali.
 - `raw/vzory-ine-knihy/` – autorove kapitoly z Dejepisu (1–4), Záhad (1) a Prehistórie (predhovor, 1, 5, 20–22) ako vzor hlasu, kým nie je etalón.

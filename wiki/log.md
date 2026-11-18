@@ -80,3 +80,7 @@
 - Sadzba: nedeliteľné úlohy a rámčeky, zoznamy v Obsahu, číslo strany v zoznamoch, delenie slov, CSL (Prel., vyd., cit.). Kniha 75 strán, bez varovaní.
 - wiki: jazyk.md (vzorce z kontroly), rozhodnutia.md, pramene (Behre, SEB), stránky kapitol, index.
 - Ďalej: rozhodnúť body 22, 25, dohodnúť drift.md; potom technická kapitola 26 (Ucho v stene).
+
+## [2026-11-18] rozhodnutie | Body 22, 25, drift.md
+- Autor: predhovor ostáva pred Obsahom; „s filmami a románmi“; kontroly v predhovore nerátať; drift.md len 4 podstatné príznaky bez vzorových viet, číta sa až po napísaní (CLAUDE.md krok 4 a 5 upravené).
+- typst: predhovor.typ. Ďalej: plán kapitoly 26 (Ucho v stene).
