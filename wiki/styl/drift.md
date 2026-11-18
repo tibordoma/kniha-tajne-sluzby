@@ -8,8 +8,9 @@ Zapisuje sa len to, čo mení kvalitu textu. Drobnosti (opakované slovo, formul
 
 ## 1. Kronika namiesto príbehu
 Úryvok (kap. 2, pôvodná podkapitola „Prvé šifry“): „Okolo roku 1900 pred n. l. dal vytesať jeden vznešený Egypťan… O niekoľko storočí neskôr, okolo roku 1500 pred n. l., zapísal remeselník… Biblia ukrýva šifru… Aj v Indii… Kámasútra…“
-Čo sa pokazilo: rad nesúvisiacich položiek zoradených podľa dátumu, žiadna z nich nie je rozpovedaná do pointy a nič nedoznie.
-Kde to funguje: kap. 1, „Dvaja beduíni a jeden kráľ“ – jeden prípad, rozpovedaný do konca a dotiahnutý do myšlienky.
+Čo sa pokazilo: položky stoja vedľa seba len preto, že sú staré; nič ich nespája, žiadna nie je rozpovedaná do pointy a nič nedoznie.
+Pozor: viac prípadov nie je chyba. Často je užitočné rozvinúť dva či tri prípady, ktoré spája jedna myšlienka, a ďalšie dať do tabuľky, časovej osi alebo rámčeka. Chybou je len zoznam bez spojiva a bez pointy.
+Kde to funguje: kap. 1 – Kadéš a Teutoburský les, dva prípady spojené jednou myšlienkou („zrkadlový obraz“); tabuľka Sun-c'ových vyzvedačov namiesto vymenovania v texte.
 
 ## 2. Podkapitola končí holým faktom
 Úryvok (kap. 4, pôvodný koniec časti o Willesovi): „…je pochovaný vo Westminsterskom opátstve, kde leží aj Mária Stuartovna. Podľa historikov sa lúštenie v jeho rodine dedilo ešte celé desaťročia.“
