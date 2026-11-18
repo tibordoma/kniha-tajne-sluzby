@@ -84,3 +84,9 @@
 ## [2026-11-18] rozhodnutie | Body 22, 25, drift.md
 - Autor: predhovor ostáva pred Obsahom; „s filmami a románmi“; kontroly v predhovore nerátať; drift.md len 4 podstatné príznaky bez vzorových viet, číta sa až po napísaní (CLAUDE.md krok 4 a 5 upravené).
 - typst: predhovor.typ. Ďalej: plán kapitoly 26 (Ucho v stene).
+
+## [2026-11-18] kapitola | Kap. 26 Ucho v stene (mimo poradia)
+- Autor poslal 4 AI ilustrácie („skontroluj, pokračuj“): erb, Watergate, Termen prijaté; objavenie 1952 treba pregenerovať (ploštica bola v erbe, nie v stene; z okna Spaso House nevidno Kremeľ) – nový prompt poslaný.
+- Rešerš: Wikipédia (Thing, Termen, GUNMAN, veľvyslanectvo, Spaso, Watergate, Wills, Church, FISA, SCIF, Rozhovor, laser), Crypto Museum (Thing, Selectric), MIT 2014, Lamphone 2020, Hochman (Post45) – olivka v martini, Echo24 (Kaiser) – Havel a ploštice. Pramene v raw/pramene, wiki: kap26-pramene, osoby/lev-termen, pripady (erb, gunman, watergate), technika/odpocuvanie.
+- typst: ch26.typ, ch26-schemy.typ (rezonátor, laser), mapa 26.1 (nastroje/mapa_ch26_moskva.py), 4 fotky z Commons; main.typ – Časť V a počítadlá (kap. 26), styl.typ – záhlavie párnych strán berie číslo z počítadla nadpisov; bib – 7 položiek.
+- Kniha 95 strán, bez varovaní. Kontrola proti drift.md urobená.

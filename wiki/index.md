@@ -27,16 +27,20 @@
 - [[kapitoly/kap-02-tajne-pismo]] – tajné písmo od Histiaia po al-Kindího; napísaná, čaká na posúdenie.
 - [[kapitoly/kap-03-sifra-ktora-stala-hlavu]] – Walsingham a Mária Stuartovna; napísaná, čaká na posúdenie.
 - [[kapitoly/kap-04-cierne-komory]] – čierne komory Viedne, Paríža a Londýna; napísaná, čaká na posúdenie.
+- [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, čaká na posúdenie, budúci technický etalón.
 
 ## Osoby
-- [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
+- [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
 
 ## Prípady
-- [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
+- [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
 
 ## Pojmy
 - [[pojmy/cierna-komora]] · [[pojmy/mnohoabecedna-sifra]] · [[pojmy/nomenklator]] · [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
 
+## Technika
+- [[technika/odpocuvanie]] – princípy ploštíc, bočné kanály, obrana.
+
 ## Pramene
-- [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
+- [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
 - Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.

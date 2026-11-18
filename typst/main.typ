@@ -83,6 +83,13 @@
 #include "kapitoly/ch03.typ"      // Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
 #include "kapitoly/ch04.typ"      // Čierne komory: keď štát čítal cudzie listy
 
+// Časti II -- IV sa ešte píšu. Kapitola 26 (technický etalón) vznikla mimo
+// poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
+#counter("part").update(4)
+#part[Remeslo a technika]
+#counter(heading).update(25)
+#include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
+
 #show: appendix
 
 = Slovník špióna

@@ -125,7 +125,9 @@
     } else {
       align(left)[#hydra(1, display: (_, it) => {
         let head = if it.numbering != none {
-          counter(heading.where(level: 1)).display() + " " + it.body
+          // Číslo kapitoly z počítadla nadpisov (funguje aj pri kapitole
+          // vysádzanej mimo poradia s nastaveným počítadlom).
+          str(counter(heading).at(it.location()).first()) + ". " + it.body
         } else { it.body }
         grid(columns: (auto, 1fr), column-gutter: 0.5em, align: horizon,
           align(left)[#head], ciara(rtl))

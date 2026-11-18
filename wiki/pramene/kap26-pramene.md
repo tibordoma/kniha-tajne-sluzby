@@ -1,0 +1,22 @@
+# Pramene ku kap. 26 (Ucho v stene)
+Všetko v raw/pramene/ (stiahnuté 2026-11-18).
+
+| súbor | čo dokladá | spoľahlivosť |
+|---|---|---|
+| wiki-en-The_Thing_(listening_device).html | erb 4. 8. 1945, Harriman, Spaso House, 7 rokov, objav 1952 (Kennan), britský rádiooperátor 1951, Ford a Bezjian, sweep so „zavýjaním“, konštrukcia (anténa 23 cm, dutina 19 × 17,5 mm, membrána 75 µm, 31 g, ~330 MHz), Peter Wright 800 MHz, SATYR, Lodge v OSN 26. 5. 1960 (citát S/PV.860) | ISTÉ (Wikipédia s odkazmi na Crypto Museum, Glinsky, Kennan) |
+| cryptomuseum-thing.html | podrobnosti erbu a rezonátora | ISTÉ |
+| wiki-en-Leon_Theremin.html | Termen 1896 – 1993, théremin 1920, USA 1927 – 1938, Lavinia Williams, návrat 1938, Butyrka, Kolyma, šaraška (Tupolev, Koroľov), Buran (IR lúč na okno, Stalinova cena 1947 – podľa Galejeva), KGB do 1966, konzervatórium, 1991 Stanford | ISTÉ (Buran a Beria – podľa jedného svedka, v texte opatrne) |
+| wiki-en-Project_GUNMAN.html, cryptomuseum-selectric.html | 16 písacích strojov IBM Selectric (1976 – 1984), Moskva a Leningrad; tip od Francúzov (ďalekopis); Reagan schválil 1984; 10 t dnu, 11 t von, výťah „údržba“; 23. 7. 1984 röntgen – technik NSA (meno sa v prameňoch líši: Anderson/Arneson – v texte bez mena), odmena 5 000 USD; magnetometre pri ramenách hlavy, 6 bitov, buffer, dávky na 30/60/90 MHz; prvý útok na otvorený text pred šifrovaním | ISTÉ |
+| wiki-en-Embassy_of_the_United_States,_Moscow.html | stará budova Mochovaja 1934 – 1953, Novinskij bulvár 1953 – 2000, mikrovlnné ožarovanie 1953 – 1976 (Moscow Signal), požiar 1977, nová budova od 1979 sovietski robotníci, 1985 plná ploštíc v stĺpoch a stenách, 1994 dohoda – horné 3 poschodia nahradené 4 novými, otvorená máj 2000 | ISTÉ |
+| wiki-en-Spaso_House.html | Spasopeskovská námestie 10, 1913 – 1914 (Vtorov), rezidencia od 1933 | ISTÉ |
+| wiki-en-Watergate_scandal.html, wiki-en-Frank_Wills_(security_guard).html | 28. 5. 1972 prvé vlámanie, odpočúvané telefóny Olivera a O'Brienovej sekretárky (jeden vysielač nefungoval); 17. 6. páska vodorovne na zámkoch (McCord), Wills o 1:00 pásku odstránil, ~1:50 nová páska, polícia o 3 min; nová ploštica maskovaná ako hlásič dymu; McCord bývalý CIA; Wills 24 r., 80 USD týždenne, zápis o 1:47 v Národnom archíve, hral sám seba vo Všetkých prezidentových mužoch, zomrel 2000 v chudobe; Nixonov nahrávací systém 16. 2. 1971 – 12. 7. 1973, 3 432 hodín; „smoking gun“ 23. 6. 1972; demisia 9. 8. 1974 | ISTÉ |
+| wiki-en-Church_Committee.html, wiki-en-Foreign_Intelligence_Surveillance_Act.html | Churchov výbor 1975 (CIA, NSA, FBI; COINTELPRO, MKUltra); FISA podpísaný 25. 10. 1978, súd FISC | ISTÉ |
+| wiki-en-The_Conversation.html | Coppola, Gene Hackman (Harry Caul), Zlatá palma 1974, premiéra 7. 4. 1974, scenár z polovice 60. rokov, nakrútené 1972 – 1973; Hal Lipset technický poradca; Martin Kaiser: záverečná scéna inšpirovaná Termenovým erbom („bol to sám nástroj“) | ISTÉ |
+| post45-martini-olive.html | Brian Hochman, Post45 (2016): Lipset, „bug in the martini olive“ na pojednávaní v Senáte vo februári 1965 (Long), už 1959 pred Henningsovým výborom; mýtus rástol, bolo to z väčšej časti divadlo; Life 20. 5. 1966 rekonštrukcia | ISTÉ |
+| wiki-en-Laser_microphone.html | princíp (odraz od okna alebo predmetu, interferometria), Buran ako predchodca | ISTÉ |
+| mit-visual-microphone.html | MIT, Microsoft, Adobe 2014 (Abe Davis): reč z videa vrecka od čipsov, 15 stôp (≈ 4,5 m) cez zvukotesné sklo, 2 000 – 6 000 snímok/s, aj bežná kamera 60 snímok/s (horšie) | ISTÉ |
+| bgu-lamphone.html | Lamphone 2020 (Nassi, Pirutin, Zadov; Ben-Gurionova univerzita a Weizmannov inštitút): ďalekohľad + elektrooptický senzor (~400 USD), visiaca žiarovka, ~25 m (80 stôp), reč rozpoznal Google, „Let It Be“ rozpoznal Shazam; obmedzenia: visiaca žiarovka, hlasný zvuk | ISTÉ |
+| echo24-havel-odposlech.html | Daniel Kaiser (úryvok zo životopisu Havla): Havel na Štedrý večer 1989 presúval rokovania k susedom; porady vo Vikárke (stredoveké klenby bez ploštíc); týždeň po nástupe v Lánoch našli „gigantickú vysielačku“ – „Vše je nepochybně stále odposloucháváno, včetně parku. Ale to nám je jedno.“ | ISTÉ (úryvok z knihy) |
+| wiki-en-Sensitive_compartmented_information_facility.html | SCIF – zabezpečené miestnosti, aj dočasné (hotel), Obama v Havane 2016 | ISTÉ |
+
+NEOVERENÉ – nepoužiť: ploštice nájdené na Pražskom hrade 1990 (nenašiel som prameň), Termen hral pre Lenina (1922) – len ak sa overí.
