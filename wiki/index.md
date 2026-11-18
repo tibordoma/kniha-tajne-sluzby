@@ -12,7 +12,7 @@
 
 ## Štýl
 - [[styl/hlas]] – 9 úryvkov z etalónu (kap. 1) s komentárom.
-- [[styl/drift]] – 4 príznaky driftu z Časti I; kontrolný zoznam na hotový koncept, nečíta sa pred písaním.
+- [[styl/drift]] – 5 príznakov driftu (Časť I a kap. 26); kontrolný zoznam na hotový koncept, nečíta sa pred písaním.
 - [[styl/jazyk]] – jazykové konvencie určené autorom (potvrdené).
 - [[styl/palety-inych-knih]] – palety autorových iných kníh, aby sa farby neopakovali.
 - `raw/vzory-ine-knihy/` – autorove kapitoly z Dejepisu (1–4), Záhad (1) a Prehistórie (predhovor, 1, 5, 20–22) ako vzor hlasu, kým nie je etalón.
@@ -27,6 +27,7 @@
 - [[kapitoly/kap-02-tajne-pismo]] – tajné písmo od Histiaia po al-Kindího; napísaná, čaká na posúdenie.
 - [[kapitoly/kap-03-sifra-ktora-stala-hlavu]] – Walsingham a Mária Stuartovna; napísaná, čaká na posúdenie.
 - [[kapitoly/kap-04-cierne-komory]] – čierne komory Viedne, Paríža a Londýna; napísaná, čaká na posúdenie.
+- [[kapitoly/kap-05-neviditelny-atrament]] – Neviditeľný atrament (Hale, Culperov krúžok, Arnold a André, Schulmeister); plán poslaný, čaká na schválenie.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby

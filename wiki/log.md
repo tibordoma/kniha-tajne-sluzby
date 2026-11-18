@@ -103,3 +103,4 @@
 - Kniha 97 strán, bez varovaní.
 
 ## [2026-11-18] rozhodnutie | Etalóny definitívne (kap. 1 a 26); štyri „úderné“ vety v kap. 26 prepísané, nový príznak 5 v drift.md. Ďalej: plán kap. 5 (Časť II).
+## [2026-11-18] plán | Kap. 5 Neviditeľný atrament – plán a 3 prompty (16 : 9) poslané autorovi.
