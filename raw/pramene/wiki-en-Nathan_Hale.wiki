@@ -1,0 +1,259 @@
+{{Short description|American Patriot and soldier (1755–1776)}}
+{{Use American English|date=April 2026}}
+{{Use mdy dates|date=February 2017}}
+{{pp|small=yes}}
+{{hatnote group|
+{{Distinguish|Nathan Gale}}
+{{Other uses}}
+}}
+{{Infobox spy
+ |name           = Nathan Hale
+ |image          = Nathan-hale-cityhall.jpg
+ |caption        = ''[[Statue of Nathan Hale (New York City)|Nathan Hale]]'', by [[Frederick MacMonnies]], [[New York City Hall|City Hall Park]], [[New York City|New York]]
+ |birth_date     = June 6, 1755
+ |birth_place    = [[Coventry, Connecticut|Coventry]], [[Connecticut Colony]], [[British America]]
+ |death_date     = {{Death date and age|1776|9|22|1755|6|6}}
+ |death_place    = British-occupied [[New York City]]
+ |death_cause    = [[Execution by hanging]]
+ |citizenship    = 
+ |education      = [[Yale College]]
+|occupation     = {{hlist|Soldier|spy}}
+ |known_for      = 
+ |parents        = Richard Hale<br/>Elizabeth Strong
+ |awards         = 
+ |country        = 
+ |allegiance     = [[United States]]
+ |service_branch = [[Continental Army]]
+ |agency         = [[7th Connecticut Regiment]]<br/>[[Knowlton's Rangers]]
+ |corporation    = 
+ |service_years  = 1775-1776
+ |rank           = [[Captain (United States O-3)|Captain]]
+ |code_name      = 
+ |operation      = 
+{{tree list}}
+* [[American Revolutionary War]]
+** [[New York and New Jersey campaign|New York campaign]]
+{{tree list/end}}
+ |other          = 
+ |module         = 
+ |signature      = 
+}}
+'''Nathan Hale''' (June 6, 1755 – September 22, 1776) was an American [[Patriot (American Revolution)|Patriot]], soldier, and spy for the [[Continental Army]] during the [[American Revolutionary War]]. He volunteered for an [[Military intelligence|intelligence]]-gathering mission in [[New York City]] but was captured by the British and executed. Hale is considered an American hero and in 1985 was officially designated the state hero of [[Connecticut]].<ref name="hero"/>
+
+==Early life and family==
+Nathan Hale was born in [[Coventry, Connecticut]], in 1755, to Deacon Richard Hale and Elizabeth Strong, a descendant of Elder [[John Strong (colonist)|John Strong]].<ref>''The History of the Descendants of Elder John Strong, Northampton, Mass'' by Benjamin Dwight, pp. 331–332</ref> He was a great-grandson of the Reverend [[John Hale (Beverly minister)|John Hale]], an important figure in the [[Salem witch trials]] of 1692. He was also the grand-uncle of [[Edward Everett Hale]], a Unitarian minister, writer, and activist noted for social causes including [[Abolitionism in the United States|abolitionism]]. He was the uncle of journalist [[Nathan Hale (journalist)|Nathan Hale]], who founded the ''[[Boston Daily Advertiser]]'' and helped establish the ''[[North American Review]]''.<ref name="NAR"/>
+
+In 1769, when Nathan Hale was fourteen years old, he was sent with his brother Enoch, who was sixteen, to [[Yale College]]. He was a classmate of fellow [[Patriot (American Revolution)|Patriot]] spy [[Benjamin Tallmadge]].<ref name=NHweb/> The Hale brothers belonged to the [[Linonian Society]] of Yale, which debated topics in astronomy, mathematics, literature, and the ethics of [[Slavery in the United States|slavery]]. Nathan graduated with first-class honors in 1773 at age 18 and became a teacher, first in [[East Haddam, Connecticut|East Haddam]] and later in [[New London, Connecticut|New London]].<ref name=":0">{{Cite web|title = Capt. Nathan Hale (1755–1776) – Sons of the American Revolution, Connecticut – CTSSAR|url = http://www.connecticutsar.org/patriots/hale_nathan.htm|website = www.connecticutsar.org|access-date = January 16, 2016|archive-url = https://web.archive.org/web/20061105013230/http://www.connecticutsar.org/patriots/hale_nathan.htm|archive-date = November 5, 2006|url-status = usurped}}</ref>
+
+==American Revolutionary War==
+After the [[American Revolutionary War|Revolutionary War]] began in 1775, Hale joined a Connecticut militia unit and was elected [[first lieutenant]] within five months.<ref>{{Cite web|title = Nathan Hale: Yale 1773 :: Curator: Richard E. Mooney|url = http://www.library.yale.edu/mssa/exhibits/hale/RevolutionaryWar_item02.html|website = www.library.yale.edu|access-date = January 16, 2016|page = 2}}</ref> His company participated in the [[Siege of Boston]], but Hale remained behind. It has been suggested that he was unsure as to whether he wanted to fight, or possibly that he was hindered because his teaching contract in [[New London, Connecticut]] did not expire until several months later, in July 1775. On July 4, 1775, Hale received a letter from his classmate and friend [[Benjamin Tallmadge]], who had gone to Boston to see the siege for himself. He wrote to Hale, "Was I in your condition, I think the more extensive service would be my choice. Our holy Religion, the honor of our God, a glorious country, & a happy constitution is what we have to defend."<ref>{{cite book|url=https://books.google.com/books?id=ISBN1428600434|title=Documentary Life of Nathan Hale|isbn=1428600434}}</ref> Tallmadge's letter was so inspiring that, several days later, Hale accepted a commission as first lieutenant in the [[7th Connecticut Regiment]] under Colonel Charles Webb of [[Stamford, Connecticut|Stamford]].
+
+Hale was also a member of [[Knowlton's Rangers]], the first organized [[intelligence service]] organization of the [[United States of America]], led by Lieutenant Colonel [[Thomas Knowlton]]. In the spring of 1776, the Continental Army moved to [[Manhattan Island|Manhattan]] to defend New York City against the anticipated British attack. In August, the British soundly defeated the Continentals in the [[Battle of Long Island]] via a flanking move from [[Staten Island]] across [[Brooklyn, New York|Brooklyn]]. General [[George Washington]] was desperate to determine the location of the imminent British invasion of Manhattan. To that end, Washington called for a spy behind enemy lines, and Hale was the only volunteer.<ref name=":0" />
+<gallery>
+File:Nathan Hale commission as captain in the nineteenth regiment of foot.jpg|Commission of Nathan Hale, captain in the Nineteenth Regiment of foot, commanded by Colonel Charles Webb. Signed by [[John Hancock]]. January 1, 1776.
+File:Nathan Hale bronze by MacMonnies IMG 3817.JPG|Nathan Hale as depicted in bronze (1890) by [[Frederick William MacMonnies]] at the [[Brooklyn Museum]]
+File:Beekman House.gif|Beekman House, Manhattan
+</gallery>
+
+===Intelligence-gathering mission===
+On September 8, 1776, Hale volunteered to go behind enemy lines and report on British troop movements, which he knew was an act of [[Espionage|spying]] punishable by death. On September 12, he was ferried across [[Long Island Sound]] to [[Huntington, New York]], on British-controlled Long Island. Hale planned to disguise himself as a Dutch schoolteacher looking for work,<ref>{{cite book|last=McCullough|first=David|title=1776|year=2005|publisher=Simon & Schuster|isbn=978-0743226714|author-link=David McCullough|url=https://books.google.com/books?id=uu1mC6zWNTwC}}</ref> although he did not travel under an assumed name and reportedly carried with him his Yale diploma bearing his name.<ref>{{cite web | last1=Smith | first1=John L. Jr. |title=9 Rules of Spying That Nathan Hale Failed to Follow |url=https://allthingsliberty.com/2015/05/9-rules-of-spying-that-nathan-hale-failed-to-follow/#_edn17 |website=Journal of the American Revolution |access-date=13 November 2019 |date=May 21, 2015}}</ref>
+
+While Hale was undercover, New York City—then an area at the southern tip of Manhattan, mostly south of what is now Chambers Street—fell to British forces on September 15, so Washington was forced to retreat to the north in [[Battle of Harlem Heights|Harlem Heights]] (now [[Morningside Heights]]).{{sfn|Neff|1845|pp=299–308}} On September 21, a quarter of the lower portion of Manhattan burned in the [[Great Fire of New York (1776)|Great New York Fire of 1776]]. The fire was later widely thought to have been started by American saboteurs in order to keep the city from falling into British hands,<ref name="fire"/> and though [[Scorched earth|setting fire]] to New York during Washington's retreat had indeed been proposed, Washington and [[Second Continental Congress|Congress]] had rejected the idea and denied responsibility. The Americans accused British soldiers of starting the fires without orders from their superiors so they could sack the city.<ref name="fire"/> 
+
+An account of Hale's capture, later obtained by the [[Library of Congress]], was written by [[Consider Tiffany]], a Connecticut shopkeeper and Loyalist. In Tiffany's account, Major [[Robert Rogers (British Army officer)|Robert Rogers]] of the [[Queen's Rangers]] saw Hale in a tavern and recognized him. After luring Hale into betraying his allegiance by pretending to be a Patriot himself, Rogers and his Rangers apprehended Hale near [[Flushing Bay]] in [[Queens]], New York.<ref name="betray"/> Another story is that Hale's cousin, a Loyalist named Samuel Hale, was the one who revealed his true identity.<ref>{{Cite news |date=1970-07-04 |title=Harvard's Hale, a Tory, Linked To Betrayal of His Yale Cousin |language=en-US |work=The New York Times |url=https://www.nytimes.com/1970/07/04/archives/harvards-hale-a-tory-linked-to-betrayal-of-his-yale-cousin-letter.html |access-date=2023-03-12 |issn=0362-4331}}</ref>
+
+British General [[William Howe, 5th Viscount Howe|William Howe]] had established his headquarters in the Beekman House in a then-rural part of Manhattan, on a rise between what are now [[50th Street (Manhattan)|50th]] and [[51st Street (Manhattan)|51st]] Streets between First and Second Avenues,{{sfn|Haswell|1896|p=22}} near where [[Beekman Place]] commemorates the connection. Hale reportedly was questioned by Howe, and physical evidence was found on him. Rogers provided information about the case. According to some accounts, Hale spent the night in a greenhouse at the mansion, while others say he spent it in a bedroom there. He requested a Bible; his request was denied. Sometime later, he requested a clergyman. Again, the request was denied.
+
+===Death and purported last words===
+[[File:Nathan Hale hanged by British 1776.gif|thumb|The British hang Nathan Hale in New York City, 1776]]
+According to the standards of the time, spies were [[hanging|hanged]] as [[illegal combatant]]s. By all accounts, Hale comported himself well before the hanging.{{sfn|Seymour|2006|p=292}}{{sfn|Seymour|2006|p=xxxi}}{{sfn|Seymour|2006|p=438}}  Frederick MacKensie, a British officer, wrote this diary entry for the day:{{sfn|Seymour|2006|p=292}}
+
+{{blockquote |He behaved with great composure and resolution, saying he thought it the duty of every good Officer, to obey any orders given him by his Commander-in-Chief; and desired the Spectators to be at all times prepared to meet death in whatever shape it might appear.}}
+
+On the morning of September 22, 1776, Hale was marched along [[Boston Post Road#Manhattan|Post Road]] to the Park of Artillery, which was next to a public house called the Dove Tavern (at modern-day [[66th Street (Manhattan)|66th Street]] and [[Third Avenue (Manhattan)|Third Avenue]]), and hanged.<ref name=ctssar/> He was 21 years old.
+
+No official records were kept of Hale's final speech. It has traditionally been reported that his last words, either entirely or in part, were: "I only regret that I have but one life to lose for my country." The account of the quote originated with British Captain [[John Montresor]], who was present at the hanging. The next day, he spoke with American Captain [[William Hull]] under a [[flag of truce]]. Hull recorded in his memoirs the following quote by Montresor:
+
+{{blockquote|"On the morning of his execution," continued the officer, "my station was near the fatal spot, and I requested the [[Provost Marshal]] [William Cunningham] to permit the prisoner to sit in my [[Pole marquee|marquee]], while he was making the necessary preparations. Captain Hale entered: he was calm, and bore himself with gentle dignity, in the consciousness of rectitude and high intentions. He asked for writing materials, which I furnished him: he wrote two letters, one to his mother and one to a brother officer. He was shortly after summoned to the [[gallows]]. But a few persons were around him, yet his characteristic dying words were remembered. He said, 'I only regret, that I have but one life to lose for my country.{{'"}}{{sfn|Seymour|2006|p=310}}}}
+
+Because Hull was not an eyewitness to Hale's speech, some historians have questioned the reliability of this account.<ref name=ctssar/>
+
+Over the years, there has been a great deal of speculation as to whether Hale uttered this line or some variation of it.<ref>{{Cite journal|title = A Possible Source for Nathan Hale's Dying Words|jstor = 1918934|journal = The William and Mary Quarterly|date = January 1, 1985|pages = 394–396|volume = 42|issue = 3|doi = 10.2307/1918934|first = F. K.|last = Donnelly}}</ref>  If Hale did not originate the statement, it is possible he instead repeated a passage from [[Joseph Addison]]'s play ''[[Cato (tragedy)|Cato]]'',{{sfn|Seymour|2006|p=xxxii}} which was widely popular at the time and an ideological inspiration to many Patriots:
+
+{{blockquote|<poem>
+How beautiful is death, when earn'd by virtue!
+Who would not be that youth? What pity is it
+That we can die but once to serve our country.
+</poem>}}
+
+It is almost certain that Hale's last speech was longer than one sentence. Several early accounts mention different things he said. These are not necessarily contradictory, but rather, together they give an idea of what the speech might have been like. The following quotes are all taken from George Dudley Seymour's book, ''Documentary Life of Nathan Hale'', published in 1941 by the author. Enoch Hale, Nathan's brother, wrote in his diary after he questioned people who had been present, October 26, 1776, "When at the Gallows he spoke & told them that he was a Capt in the Cont Army by name Nathan Hale."{{sfn|Seymour|2006|p=301}} The February 13, 1777, issue of the ''Essex Journal'' stated, "However, at the gallows, he made a sensible and spirited speech; among other things, told them they were shedding the blood of the innocent, and that if he had ten thousand lives, he would lay them all down, if called to it, in defence of his injured, bleeding Country."{{sfn|Seymour|2006|p=303}} The May 17, 1781, issue of the ''Independent Chronicle and the Universal Advertiser'' gave the following version: "I am so satisfied with the cause in which I have engaged, that my only regret is, that I have not more lives than one to offer in its service."{{sfn|Seymour|2006|p=327}}
+
+Aside from the site at 66th Street and Third Avenue, two other sites in [[Manhattan]] claim to be the hanging site:
+* [[City Hall Park, Manhattan|City Hall Park]], where a statue of Hale designed by [[Frederick William MacMonnies]] was erected in 1890<ref name=nym>{{cite magazine|url=http://nymag.com/arts/books/features/robert-sullivan-my-american-revolution-2012-9/|title=Permanent Revolution|magazine=New York magazine|date=September 10, 2012}}</ref>
+* Inside [[Grand Central Terminal]]<ref name=nym/>
+
+[[File:Hale_Yale_plaque.jpg|thumb|right|250px|Yale Club plaque]]
+The [[Yale Club of New York City|Yale Club]] bears a plaque hung by the [[Daughters of the American Revolution]] which states the event occurred "near" the Club.<ref>{{Cite web|url=https://untappedcities.com/2011/02/11/nathan-hale-banana-republic/|title=Nathan Hale Uttered His Famous Last Words at a Banana Republic?|date=February 12, 2011}}</ref>  Yale is Hale's alma mater and the Club is at [[44th Street (Manhattan)|44th Street]] and [[Vanderbilt Avenue#Manhattan|Vanderbilt Avenue]], mere feet from Grand Central Terminal. Another account places Hale's execution at [[Bergen Beach, Brooklyn]], but there is no evidence to support this claim.<ref>{{cite web |last=Black |first=Frederick R. |url=https://www.nps.gov/parkhistory/online_books/gate/jamaica_bay_hrs.pdf |title=Jamaica Bay: A History |publisher=[[United States Department of the Interior]], [[National Park Service]] |date=1981 |pages=11–12 }}</ref>
+
+Hale's body was never found. His family erected an empty grave [[cenotaph]] in Nathan Hale Cemetery in [[South Coventry Historic District]], Connecticut.<ref name=NHweb/>
+
+==Legacy==
+===Statues and appearance===
+[[File:Nathan-Hale-statue-Chicago-Tribune-Tower-figure.jpg|thumb|Statue by [[Bela Pratt]] at the [[Tribune Tower]], Chicago]]
+[[File:Nathan Hale statue at Wadsworth Atheneum.jpg|thumb|Statue by Enoch Smith Woods at [[Wadsworth Atheneum]], Hartford, Connecticut, erected 1893]]
+[[File:Nathan Hale Statue by Enoch Smith Woods, East Haddam, CT - September 2018.jpg|thumb|Bust in [[East Haddam, Connecticut]], sculpted by Enoch Smith Woods between 1885 and 1900]]
+[[File:Statue of Nathan Hale at Fort Nathan Hale in New Haven, CT.jpg|thumb|Statue by [[Bela Lyon Pratt]] at [[Fort Nathan Hale]]]]
+[[File:Nathan Hale statue flanked by two soldiers Yale University 1917.jpg|thumb|Nathan Hale statue flanked by [[Yale University|Yale]] servicemen, Yale campus, [[New Haven, Connecticut]], November 1917]]
+[[File:NathnHalEmbar2.jpg|thumb|Marker in Freese Park, Norwalk, Connecticut that is denoted as the embarkation point for Hale's fatal mission]]
+Statues of Hale are based on idealized archetypes; no contemporaneous portraits of him have been found.<ref name=NHweb/><ref name="Seymour1907"/> Documents and letters reveal Hale was an informed, practical, detail-oriented man who planned ahead.<ref name=NHweb/> Of his appearance and demeanor, fellow soldier Lieutenant Elisha Bostwick wrote that Hale had blue eyes, flaxen blond hair, darker eyebrows, and stood slightly taller than the average height of the time, with mental powers of a sedate mind and piousness. Bostwick wrote:<ref name=NHweb/><ref name=AHMweb/>
+{{blockquote|I can now in imagination see his person & hear his voice—his person I should say was a little above the common stature in height, his shoulders of a moderate breadth, his limbs strait & very plump: regular features—very fair skin—blue eyes—flaxen or very light hair which was always kept short—his eyebrows a shade darker than his hair & his voice rather sharp or piercing—his bodily agility was remarkable. I have seen him follow a football and kick it over the tops of the trees in the [[Bowery]] at New York, (an exercise which he was fond of)—his mental powers seemed to be above the common sort—his mind of a sedate and sober cast, & he was undoubtedly Pious; for it was remark'd that when any of the soldiers of his company were sick he always visited them & usually Prayed for & with them in their sickness.<ref name=AHMweb/>}}
+
+Hale has been honored with a number of standing images:
+* A [[Statue of Nathan Hale (New York City)|statue]] designed by [[Frederick William MacMonnies]] was dedicated on the anniversary of [[Evacuation Day (New York)|Evacuation Day]], November 25, 1893, at City Hall Park, New York.<ref>{{cite web|title=City Hall Park, Nathan Hale|url=http://www.nycgovparks.org/parks/cityhallpark/monuments/654|publisher=[[New York City Department of Parks and Recreation]]}}</ref> The statue established Hale's modern idealized square-jawed image.{{citation needed|date=April 2014}} A copy of MacMonnies's statue stands in Williams Park in [[New London, Connecticut]].
+* A statue of Hale, sculpted 1908–1912 by [[Bela Pratt]], was cast in 1912 and stands in front of [[Connecticut Hall]], where Hale resided while at Yale. Copies of this sculpture stand at the [[Phillips Academy]] in [[Andover, Massachusetts]]; the [[Nathan Hale Homestead]] in Coventry; the [[Connecticut Governor's Residence]] in [[Hartford, Connecticut]]; [[Fort Nathan Hale]] in [[New Haven, Connecticut]]; [[Mitchell College]] in [[New London, Connecticut]]; the Department of Justice in [[Washington, D.C.]]; [[Statue of Nathan Hale (Chicago)|at the Tribune Tower in Chicago]]; at the headquarters of the [[Central Intelligence Agency]] in [[Langley, Virginia]].<ref name=CIA>{{cite web|url=https://www.cia.gov/news-information/featured-story-archive/a-walk-outside-headquarters.html|archive-url=https://web.archive.org/web/20090714232247/https://www.cia.gov/news-information/featured-story-archive/a-walk-outside-headquarters.html|url-status=dead|archive-date=July 14, 2009|title=The CIA campus. A walk outside headquarters|publisher=Central Intelligence Agency|date=July 9, 2009|access-date=July 10, 2014}}</ref>; and [[Statue of Nathan Hale (Washington, D.C.)|in front of the Robert F. Kennedy Department of Justice Building in Washington, D.C.]]
+
+* A statue by Enoch Smith Woods in bronze, dating from 1889, was installed in 1893 at the [[Wadsworth Atheneum]].<ref>{{Cite web| title = RESTORATION PROJECT: Enoch Smith Woods, Nathan Hale, 1889| work = The Wadsworth| access-date = 2026-09-22| url = https://www.thewadsworth.org/nathan-hale/}}</ref>
+
+* A statue of Hale by [[Karl Gerhardt]] (1886) on the first floor of the [[Connecticut State Capitol]] in Hartford includes an inscription of his reported last words.<ref name="ctgov"/><ref>{{Cite web| title = Explore Nathan Hale, Capitol Lobby| work = Public Art CT| access-date = 2026-09-22| url = https://www.publicartct.org/artwork/nathan-hale/}}</ref>
+* A statue of Hale is displayed at the [[Tulane University Law School]] reading room. 
+* A statue by [[William Ordway Partridge]], at the corner of Summit and Portland Avenues in [[Saint Paul, Minnesota]], was installed in 1907.<ref>[https://www.stpaul.gov/departments/parks-recreation/natural-resources/arts-gardens/public-art/nathan-hale "Nathan Hale"]. [[Saint Paul Minnesota]]. Retrieved September 25, 2017.</ref><ref>{{Cite web| title = Statue - Nathan Hale Chapter DAR St. Paul MN| access-date = 2026-09-22| date = 2018-11-03| url = https://www.nathanhalechapter.org/history/statue/}}</ref>
+
+Other markers include:
+* A memorial for him located in [[Huntington, New York]], where he landed for his fatal spying mission.
+* A historical marker in [[Central Norwalk|Freese Park]], [[Norwalk, Connecticut]], that is denoted as the embarkation point.<ref>{{cite web|title=Nathan Hale: Patriot Spy|url=http://ctamericanrevolution.com/tours/Tours_8_Nathan_Hale_January_2013.pdf|website=Revolutionary Connecticut|access-date=15 February 2017}}</ref>
+* A {{convert|45|ft|adj=on}} [[obelisk]] known as the [[Captain Nathan Hale Monument]] was erected in his honor in 1846 in his birthplace of Coventry, Connecticut.{{citation needed|date=April 2014}}
+In January 1899 a play based on Hale's life, ''Nathan Hale'' by [[Clyde Fitch]], opened at New York's [[Knickerbocker Theatre (Broadway)|Knickerbocker Theatre]], where it played successfully for eight weeks. It then toured for more than a year, with 41-year-old [[Nat Goodwin]] playing Hale and Goodwin's wife [[Maxine Elliott]] playing Alice Adams.<ref>{{Cite book|author=Lachman, Marvin|url=http://worldcat.org/oclc/903807427|title=The villainous stage : crime plays on Broadway and in the West End|date=2014|publisher=McFarland|isbn=978-0786495344|oclc=903807427}}</ref>
+
+===Namesake items===
+{{More citations needed section|date=September 2016}}
+[[File:Nathan Hale 1925 Issue-half-cent.jpg|thumb|Nathan Hale appeared on U.S. postage stamps issued in 1925 and 1929. The likeness is from a statue by [[Bela Lyon Pratt]].]]
+* The hamlet of [[Halesite, New York]] (formerly Huntington Harbor) on Long Island is named after Hale. There is a memorial plaque set into a large boulder, which was removed from the beach nearby where Hale is thought to have landed on his fateful mission.
+* Nathan Hale Army Depot, a [[United States Army|U.S. Army]] installation, is located in [[Darmstadt, Germany]].
+* [[Fort Nathan Hale]], a Revolutionary War-era fort and historic site in [[New Haven, Connecticut]], is named after him.
+* The Nathan Hale dormitory on the University of Connecticut campus in [[Storrs, Connecticut]], is named after Hale.
+* The Nathan Hale dormitory, traditionally a freshman girls' dorm, at [[Phillips Academy]] in [[Andover, Massachusetts]], is named after Hale.
+* The Nathan Hale Center at [[Robert Morris University]], dedicated in 1971, is a classroom building located on campus.
+* Nathan Hale Hall is a building at [[Farmingdale State College]] in [[Farmingdale, New York]], which is home to Biology and Art Centers.
+* Nathan Hale Hall is a barracks building at [[Fort George G. Meade]], Maryland.
+* Nathan Hale Hall is the main academic building at [[Mitchell College]] in [[New London, Connecticut]].
+* The Nathan Hale Memorial Chapter of the [[Daughters of the American Revolution]] was organized June 6, 1900, in [[East Haddam, Connecticut]]. The ceremony took place at the [[Nathan Hale Schoolhouse (East Haddam)|one-room schoolhouse]] where he once taught.
+* High schools named after Hale include Nathan Hale-Ray High School in [[East Haddam, Connecticut]] (where he was schoolmaster), [[Nathan Hale High School (Washington)|Nathan Hale High School]] in [[Seattle, Washington]], and high schools in [[West Allis, Wisconsin]], and [[Tulsa, Oklahoma]].
+* Middle schools named after Hale include Nathan Hale-Ray Middle School in East Haddam, Connecticut; [[Nathan Hale Middle School]] in [[Norwalk, Connecticut]] (the departure point for his final mission); and Captain Nathan Hale Middle School in [[Coventry, Connecticut]] (his birthplace); as well as middle schools in [[Northvale, New Jersey]]; [[Omaha, Nebraska]]; [[Cleveland, Ohio]]; and [[Crestwood, Illinois]].<ref>{{cite web |url=http://www.district130.org/schools/nhp/1_nathan_hale_home%20page.htm |title=Nathan Hale Primary |access-date=2007-09-24 |url-status=dead |archive-url=https://web.archive.org/web/20080820080658/http://www.district130.org/schools/nhp/1_nathan_hale_home%20page.htm |archive-date=August 20, 2008 |df=mdy-all }}</ref>
+* There are elementary schools named after Hale in [[Roxbury, Boston]]; [[New London, Connecticut]]; [[Enfield, Connecticut]]; [[Manchester, Connecticut]]; [[Meriden, Connecticut]]; New Haven, Connecticut; [[Whiting, Indiana]]; [[Schaumburg, Illinois]]; [[Lansing, Illinois]]; Crestwood, Illinois; [[Chicago, Illinois]]; [[Carteret, New Jersey]]; Northvale, New Jersey; [[Mesa, Arizona]]; and [[Minneapolis, Minnesota]].
+* The [[United States Navy]] submarine [[USS Nathan Hale (SSBN-623)|USS ''Nathan Hale'' (SSBN-623)]] was named in his honor.
+* The Nathan Hale Ancient [[Fife and drum corps|Fife and Drum Corps]] from Coventry, Connecticut, is named after him and includes a division called [[Knowlton's Rangers|Knowlton's Connecticut Rangers]].
+* "Nathaniel Hale" Battalion is the name of the Battalion for Army ROTC based at the [[University of Connecticut]], with Knowlton Company (Company A) at the University of Connecticut and Sillman Company (Company B) at [[Sacred Heart University]].
+* Campsite Nathan Hale at [[Suffolk County Council (Boy Scouts of America)|Baiting Hollow Scout Camp]], [[Baiting Hollow, New York|Baiting Hollow]], New York.
+
+===Ballads===
+Two early ballads attempt to recreate Hale's last speech. ''Songs and Ballads of the Revolution'' (1855), collected by F. Moore, contained the "Ballad of Nathan Hale" (anonymous), dated 1776: "Thou pale king of terrors, thou life's gloomy foe, Go frighten the slave; go frighten the slave; Tell tyrants, to you their allegiance they owe. No fears for the brave; no fears for the brave.";{{sfn|Seymour|2006|p=356}} and "To the Memory of Capt. Nathan Hale", by Eneas Munson Sr., was written soon after Hale's death:{{sfn|Seymour|2006|p=361}}
+
+{{poemquote|"Hate of oppression's arbitrary plan,
+The love of freedom, and the rights of man;
+A strong desire to save from slavery's chain
+The future millions of the western main,
+And hand down safe, from men's invention cleared,
+The sacred truths which all the just revered;
+For ends like these, I wish to draw my breath,"
+He bravely cried, "or dare encounter death."
+And when a cruel wretch pronounced his doom,
+Replied, {{"'}}Tis well,{{snd}}for all is peace to come;
+The sacred cause for which I drew my sword
+Shall yet prevail, and peace shall be restored.
+I've served with zeal the land that gave me birth,
+Fulfilled my course, and done my work on earth;
+Have ever aimed to tread that shining road
+That leads a mortal to the blessed God.
+I die resigned, and quit life's empty stage,
+For brighter worlds my every wish engage;
+And while my body slumbers in the dust,
+My soul shall join the assemblies of the just."}}
+
+Munson had tutored Hale before college, and knew him and his family well, so even though the particulars of this speech may be unlikely, Munson knew first-hand what Hale's opinions were.
+
+==See also==
+* [[Intelligence in the American Revolutionary War]]
+* [[Intelligence operations in the American Revolutionary War]]
+* [[Nathan Hale Homestead]]
+* [[Kusunoki Masashige]]{{snd}}a [[Japanese people|Japanese]] [[samurai]], also famous for his last words before execution
+* [[Daniel Hale (intelligence analyst)|Daniel Hale]], a descendant equally tried for [[Espionage Act of 1917|espionage]]<ref>{{Cite web|last1=Devereaux|first1=Ryan|last2=Hussain|first2=Murtaza|title=Daniel Hale Sentenced to 45 Months in Prison for Drone Leak|url=https://theintercept.com/2021/07/27/daniel-hale-drone-leak-sentencing/|access-date=2021-07-28|website=The Intercept|date=July 27, 2021|language=en}}</ref>
+* [[Liberty's Kids|Liberty's Kids episode 16]]
+
+==References==
+===Citations===
+{{Reflist|40em|refs=
+
+<ref name="hero">{{Cite web|url=http://www.sots.ct.gov/RegisterManual/SectionX/SITESEALSYMB.htm |title= Sites, Seals, Symbols |access-date=January 4, 2007 |year=2006 |work=Interactive Connecticut State Register & Manual |publisher=State of Connecticut |archive-url = https://web.archive.org/web/20061216130115/http://www.sots.ct.gov/RegisterManual/SectionX/SITESEALSYMB.htm <!-- Bot retrieved archive --> |archive-date = December 16, 2006}}</ref>
+
+<ref name=NHweb>{{Cite web|url=http://www.hartnet.org/als/nathanhale/faq.htm |title=FAQ |access-date=January 22, 2007 |last=Mobed |first=Desiree |author2=Baker, Mary Beth |publisher=The Nathan Hale website |archive-url = https://web.archive.org/web/20061101065240/http://www.hartnet.org/als/nathanhale/faq.htm <!-- Bot retrieved archive --> |archive-date = November 1, 2006}}</ref>
+
+<ref name="fire">{{Cite web|url=http://www.u-s-history.com/pages/h550.html |title=Nathan Hale |access-date=February 9, 2007}}</ref>
+
+<ref name="betray">{{Cite web|url=https://www.loc.gov/loc/lcib/0307-8/hale.html |title=Nathan Hale Revisited – A Tory's Account of the Arrest of the First American Spy |access-date=February 9, 2007 |last=Hutson |first=James |date=July–August 2003 |work=Information Bulletin |publisher=[[The Library of Congress]]}}</ref>
+
+<ref name=ctssar>{{Cite web |url=http://www.connecticutsar.org/patriots/hale_nathan_2.htm |title=Captain Nathan Hale (1755–1776) |access-date=February 9, 2007 |last=Ortner |first=Mary J. |year=2001 |work=Patriots |publisher=The Connecticut Society of the Sons of the American Revolution |archive-url=https://web.archive.org/web/20080705134759/http://www.connecticutsar.org/patriots/hale_nathan_2.htm |archive-date=July 5, 2008 |url-status=usurped |df=mdy-all }}</ref>
+
+<ref name="ctgov">{{Cite web|url=http://www.kids.ct.gov/kids/cwp/view.asp?a=2572&q=314100 |archive-url=https://archive.today/20140913204428/http://www.kids.ct.gov/kids/cwp/view.asp?a=2572&q=314100 |url-status=dead |archive-date=September 13, 2014 |title=ConneCT Kids Connecticut Government The Connecticut State Capitol 4|access-date=September 13, 2014}}</ref>
+
+<ref name=AHMweb>{{Cite web |url=http://www.americanheritage.com/articles/magazine/ah/1964/3/1964_3_50.shtml |title=The Last Days and Valiant Death of Nathan Hale |access-date=January 22, 2007 |date=April 1964 |work=American Heritage Magazine |publisher=American Heritage Inc. |url-status=dead |archive-url=https://web.archive.org/web/20070929122501/http://www.americanheritage.com/articles/magazine/ah/1964/3/1964_3_50.shtml |archive-date=September 29, 2007 |df=mdy-all }}</ref>
+
+<ref name="NAR">{{Cite journal|last = Kennedy | year = 1885 | title = Edward Everett Hale | journal=The Century |  volume = 29|  page = 339| publisher = The Century Co. | location = New York|first =Wm. Sloane | url=https://babel.hathitrust.org/cgi/pt?id=hvd.32044048604995&seq=353 }}</ref>
+
+<!--not used
+<ref name="St.Paul">{{Cite web|url=http://www.stpaul.gov/index.aspx?NID=3166 |title=St. Paul, Minnesota government|access-date=September 13, 2014}}</ref>-->
+
+<ref name="Seymour1907">{{cite book|author=George Dudley Seymour|title=The familiar Hale: an attempt to show by what standards of age, appearance and character the proposed statue to Nathan Hale for the campus of Yale college should be judged|url=https://archive.org/details/familiarhaleatte00seym|access-date=October 17, 2010|year=1907|publisher=The Yale publishing association|pages=[https://archive.org/details/familiarhaleatte00seym/page/6 6]–7}}</ref>
+
+}}
+
+===Sources===
+* {{Cite book|author=H. W. Crocker III|title=Don't Tread on Me|publisher=Crown Forum|year=2006|location=New York|isbn=978-1400053636|url=https://archive.org/details/donttreadonme40000croc}}
+* {{cite book|first=Charles Haynes |last=Haswell|title=Reminiscences of New York by an octogenarian (1816 to 1860)|url=https://archive.org/details/reminiscencesne01haswgoog|access-date=October 17, 2010|year=1896|publisher=Harper|author-link=Charles Haynes Haswell}}
+* {{cite book|first=Jacob K. |last=Neff|title=The Army and Navy of America: containing a view of the heroic adventures, battles, naval engagements, remarkable incidents, and glorious achievements in the cause of freedom, from the period of the French and Indian Wars to the close of the Florida War : independent of an account of warlike operations on land and sea : enlivened by a variety of the most interesting anecdotes, and splendidly embellished with numerous engravings|url=https://archive.org/details/armyandnavyamer00neffgoog|page=[https://archive.org/details/armyandnavyamer00neffgoog/page/n307 299]|access-date=October 17, 2010|year=1845|publisher=John S. Gable}}
+* {{cite book|first=George D. |last=Seymour|title=Documentary Life of Nathan Hale: Comprising All Available Official and Private Documents Bearing on the Life of the Patriot|url=https://books.google.com/books?id=PxkkjSRgMiAC&pg=PA487|access-date=October 17, 2010|date= 2006|publisher=Kessinger Publishing|isbn=978-1428600430}}
+
+==Further reading==
+* Baker, Mark Allen. "Spies of Revolutionary Connecticut, From Benedict Arnold to Nathan Hale." Charleston: The History Press, 2014. {{ISBN|978-1626194076}}
+* Circian. "The Story of Nathan Hale." Archiving Early America. N.p., 2011. Web. October 3, 2011. [http://www.earlyamerica.com/review/2001_summer_fall/n_hale.html A Time for Heroes: The Story of Nathan Hale].
+* Fleming, Thomas. "George Washington, Spymaster." American Heritage. American Heritage Publishing Company, 2011. Web. October 3, 2011. [http://www.americanheritage.com/content/george-washington-spymaster George Washington, Spymaster].
+* Durante, Dianne, ''Outdoor Monuments of Manhattan: A Historical Guide'' (New York University Press, 2007): description of MacMonnies's Nathan Hale at City Hall Park, New York.
+* {{cite news |id={{ProQuest|430873870}} |last1=Kirby |first1=David |title=Making it Work; Nathan Hale Was Here ... and Here ... and Here |url=https://www.nytimes.com/1997/11/23/nyregion/making-it-work-nathan-hale-was-here-and-here-and-here.html |work=The New York Times |date=23 November 1997 |page=3 }}
+* Miller, Tom. "The Lost 1763 Beekman Mansion 'Mount Pleasant'{{snd}}50th Street and 1st Avenue." Daytonian in Manhattan. n.p., September 21, 2011. Web. October 3, 2011. [http://daytoninmanhattan.blogspot.com/2011/09/lost-1763-beekman-mansion-mount.html Daytonian in Manhattan: The Lost 1763 Beekman Mansion "Mount Pleasant" – 50th Street and 1st Avenue].
+* Ortner, Mary J. "Captain Nathan Hale." The Connecticut Society of the Sons of the American Revolution. n.p., 2010. Web. October 3, 2011. [https://web.archive.org/web/20080705134759/http://www.connecticutsar.org/patriots/hale_nathan_2.htm Captain Nathan Hale].
+* Phelps, William M. ''Nathan Hale: The Life and Death of America's First Spy.'' St. Martin's Press, New York. 2008. {{ISBN|0312376413}}
+* Rose, Alexander. ''Washington's Spies:  The Story of America's First Spy Ring.'' Random House, New York. 2006.  {{ISBN|0553804219}}.
+
+==External links==
+{{Commons category|Nathan Hale}}
+{{Wikiquote|Nathan Hale}}
+* [http://www.earlyamerica.com/review/2001_summer_fall/n_hale.html A Time for Heroes: The Story of Nathan Hale]
+* {{Cite Appletons'|wstitle=Hale, John|year=1892|notaref=x |short=x}}
+* {{Cite web|url=http://www.connecticutsar.org/patriots/hale_nathan_2.htm|title=Captain Nathan Hale (1755–1776)|last=Ortner|first=Mary J.|year=2001|publisher=The Connecticut Society of the [[Sons of the American Revolution]]|access-date=November 3, 2009|archive-url=https://web.archive.org/web/20080705134759/http://www.connecticutsar.org/patriots/hale_nathan_2.htm|archive-date=July 5, 2008|url-status=usurped|df=mdy-all}}
+* {{Cite web|url=https://www.loc.gov/loc/lcib/0307-8/hale.html|title=Nathan Hale Revisited|last=Hutson|first=James|work=Information Bulletin: July/August 2003|publisher=Library of Congress|quote=[A newly discovered] account of the capture of Nathan Hale fits the facts as we know them so well that one is tempted to accept it as being substantially true.}}
+* {{Cite web|url=http://www.u-s-history.com/pages/h550.html|title=Nathan Hale, American Patriot|publisher=U-S-History.com}}
+* {{usurped|1=[https://web.archive.org/web/20041022093924/http://www.connecticutsar.org/ The Connecticut Society of the Sons of the American Revolution]}}
+* A [[radio drama]] about his spy mission is available as the "[http://otrrlibrary.org/OTRRLib/Library%20Files/D%20Series/Destination%20Freedom/Destination%20Freedom%2051-01-07%20Nathan%20Hale%20Story.mp3 Nathan Hale Story]", a presentation from ''[[Destination Freedom]]''
+
+{{New York in the American Revolutionary War}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Hale, Nathan}}
+[[Category:Nathan Hale| ]]
+[[Category:1755 births]]
+[[Category:1776 deaths]]
+[[Category:American Revolutionary War executions]]
+[[Category:Continental Army officers from Connecticut]]
+[[Category:Executed spies]]
+[[Category:People of Connecticut in the American Revolution]]
+[[Category:People from Coventry, Connecticut]]
+[[Category:United States Army Rangers]]
+[[Category:Yale College alumni]]
+[[Category:Yale University alumni]]
+[[Category:Executed people from Connecticut]]
+[[Category:Executed military personnel]]
+[[Category:People convicted of spying for the United States]]
+[[Category:People executed by the Kingdom of Great Britain]]
+[[Category:People executed by the British military by hanging]]
+[[Category:Symbols of Connecticut]]
+[[Category:American spies during the American Revolution]]

@@ -1,0 +1,87 @@
+{{For|the Primate's Palace in Poland|Primate's Palace, Warsaw}}
+
+{{Multiple issues|
+{{More citations needed|date=September 2023}}
+{{One source|date=September 2023}}
+}}
+{{Infobox building
+| name                = Primacial Palace
+| native_name         = Primaciálny palác
+| former_names        = Prímási palota
+| alternate_names     = 
+| image               = Palacio primacial, Bratislava, Eslovaquia, 2020-02-01, DD 30.jpg
+| caption             = Front facade of the Primacial Palace
+| pushpin_map         = 
+| altitude            = 
+| building_type       = [[Palace]]
+| architectural_style = [[Classicist]]
+| structural_system   = 
+| cost                = 
+| ren_cost            = 
+| location            = [[Bratislava]], [[Slovakia]]
+| address             = Primaciálne námestie 1, 814 99, Bratislava
+| client              = 
+| owner               = 
+| current_tenants     = Office of the [[Mayor of Bratislava]]
+| landlord            = 
+| coordinates         = 
+| construction_start_date = 1777
+| completion_date     = {{Start date and age|1781}}
+| inauguration_date   = 
+| renovation_date     = 
+| demolished_date     = 
+| destruction_date    = 
+| height              = 
+| diameter            = 
+| other_dimensions    = 
+| floor_count         = 
+| floor_area          = 
+| main_contractor     = 
+| architect           = Melchior Hefele
+| architecture_firm   = 
+| structural_engineer = 
+| services_engineer   = 
+| civil_engineer      = 
+| other_designers     = 
+| quantity_surveyor   = 
+| awards              = 
+| ren_architect       = 
+| ren_firm            = 
+| ren_str_engineer    = 
+| ren_serv_engineer   = 
+| ren_civ_engineer    = 
+| ren_oth_designers   = 
+| ren_qty_surveyor    = 
+| ren_awards          = 
+| references          = 
+}}
+
+The '''Primacial Palace''' ({{langx|sk|Primaciálny palác}}, {{langx|hu|Prímási palota}}) is a [[Neoclassical architecture|neoclassical]] palace in the [[Old Town, Bratislava|Old Town]] of [[Bratislava]] the capital of [[Slovakia]]. It was built from 1778 to 1781 for [[Archbishop of Esztergom]] [[József Batthyány]], [[Primate (bishop)|Primate]] of the [[Kingdom of Hungary]], after the design of architect [[Melchior Hefele]]. In 1805, the Palace's Hall of Mirrors saw the signing of the [[Peace of Pressburg (1805)|fourth Peace of Pressburg]], ending the [[War of the Third Coalition]] (Pressburg is the old name of Bratislava). Today, it serves as the seat of [[Mayor of Bratislava]]. The Archbishops of Esztergom had also the [[Episcopal Summer Palace, Bratislava|Episcopal Summer Palace]] (the current seat of the [[government of Slovakia]]) in the same city.
+
+== History ==
+
+The palace and its most famous chamber, the Hall of Mirrors, were the location of the signing of the [[Peace of Pressburg (1805)|fourth Peace of Pressburg]] by [[Johann I Josef, Prince of Liechtenstein]], [[Ignácz Gyulay]] and [[Charles Maurice de Talleyrand-Périgord|Charles Maurice de Talleyrand]] in 1805 after the [[Battle of Austerlitz]], which effectively ended the [[War of the Third Coalition]]. As a result of the Peace of Pressburg, the Holy Roman Empire was dissolved, and [[Francis I of Austria|Emperor Francis II]] proclaimed himself Emperor Francis I of Austria; this is commemorated today by a Roman-style bust of the Emperor on the staircase next to the Hall of Mirrors. The opening sessions of the [[Hungarian diet|Hungarian Diet]], which convened in the University Library, took place here as well. [[István Széchenyi]] offered his yearly income to establish here the [[Hungarian Academy of Sciences]]. Here [[Ferdinand I of Austria|Ferdinand V of Hungary]] promoted the first responsible Hungarian government ''(első felelős magyar kormány)'' and signed the [[April laws]], where [[Lajos Batthyány]], [[Lajos Kossuth]], [[Bertalan Szemere]], [[Ferenc Deák (politician)|Ferenc Deák]], [[Paul III Anton, Prince Esterházy|Pál Esterházy]], [[István Széchenyi]], [[Lázár Mészáros]], [[József Eötvös]] and [[Gábor Klauzál]] Hungarian ministers were also present.
+The city purchased the palace in 1903. During reconstruction in 1903, a series of six previously unknown [[tapestry|tapestries]] were found behind a wall, depicting the legend of [[Hero and Leander]] and their tragic love. The tapestries were woven in the 1630s at the [[Mortlake Tapestry Works]], near [[London]].<ref>{{cite web |title=Tapestries from England |work=Galéria mesta Bratislavy (City Gallery of Bratislava) |url=http://www.gmb.sk/en/exhibition/10 |accessdate=2009-05-20 }}</ref>
+
+According to old [[Hungarian newspapers]], literary lectures and author evenings were arranged in its Hall of Mirrors between the two [[world war]]s. [[Zseni Várnai]], [[Aladár Schöpflin]], [[Zsigmond Móricz]], [[Thomas Mann]] also took part in these events.
+
+The scholar [[Paracelsus]] used to live here briefly and there is a memorial plate commemorating his visit.
+
+The Palace served as a temporary seat of the [[President of Slovakia]] before the [[Grassalkovich Palace]] became the permanent presidential residence in 1996.
+
+The Palace is open to the public as a tourist attraction. The famous Hall of Mirrors serves as the location for Bratislava City Council meetings.{{citation needed|date=August 2012}}
+
+==References==
+{{Commons category|Primate's Palace, Bratislava}}
+{{Reflist}}
+{{Coord|48|8|39|N|17|6|34|E|type:landmark_region:SK|display=title}}
+
+{{Palaces in Bratislava}}
+{{Authority control}}
+
+[[Category:Buildings and structures in Bratislava]]
+[[Category:Palaces in Bratislava]]
+[[Category:Neoclassical architecture in Slovakia]]
+[[Category:Neoclassical palaces]]
+[[Category:18th-century architecture in Slovakia]]
+[[Category:Buildings and structures completed in 1781]]

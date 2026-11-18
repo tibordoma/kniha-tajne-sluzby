@@ -91,6 +91,23 @@ class Mapa:
         for f in nacitaj("ne_50m_lakes"):
             self._polygon(shape(f["geometry"]), facecolor=VODA, edgecolor="none", zorder=3)
 
+    def podklad_10m(self):
+        """Podrobná súš (Natural Earth 1:10m) bez hraníc -- pre malé výrezy (pobrežia, zálivy)."""
+        for f in nacitaj("ne_10m_land"):
+            self._polygon(shape(f["geometry"]), facecolor=SUS, edgecolor=SUS_HRANICA, linewidth=0.35, zorder=1)
+
+    def rieky(self, nazvy, mierka="50m", sirka=0.9):
+        """Vybrané rieky podľa anglického názvu (Natural Earth name)."""
+        for f in nacitaj("ne_%s_rivers_lake_centerlines" % mierka):
+            if f["properties"].get("name") not in nazvy:
+                continue
+            g = shape(f["geometry"]).intersection(self.orez)
+            for ln in getattr(g, "geoms", [g]):
+                if ln.geom_type != "LineString" or ln.is_empty:
+                    continue
+                xs, ys = zip(*[self.p(x, y) for x, y in ln.coords])
+                self.ax.plot(xs, ys, color="#B9CBD8", linewidth=sirka, zorder=3, solid_capstyle="round")
+
     def trasa(self, body, farba=CERVENA, sirka=1.6, styl="-", sipka=True, zorder=6):
         """body: zoznam (lon, lat); kreslí sa po hlavnej kružnici medzi bodmi."""
         from pyproj import Geod

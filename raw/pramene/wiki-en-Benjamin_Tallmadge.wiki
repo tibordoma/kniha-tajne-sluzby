@@ -1,0 +1,137 @@
+{{short description|18th-century American military officer (1754–1835)}}
+{{Use American English|date=July 2026}}
+{{Use mdy dates|date=May 2017}}
+{{Infobox officeholder
+| name          = Benjamin Tallmadge
+| image         = Benjamin Tallmadge by Ezra Ames.JPG
+| caption       = Tallmadge {{c.|1825}}
+| state         = [[Connecticut]]
+| district      = {{ushr|CT|AL|at-large}}
+| term          = March 4, 1801 – March 3, 1817
+| predecessor   = [[William Edmond]]
+| successor     = [[Thomas Scott Williams]]
+| birth_date    = {{birth date|1754|2|25}}
+| birth_place   = [[Setauket, New York|Setauket]] or [[Brookhaven, New York|Brookhaven]], [[Province of New York]]
+| death_date    = {{Death date and age|1835|3|7|1754|2|25}}
+| death_place   = [[Litchfield, Connecticut]], U.S.
+| spouse        = {{plainlist|
+* {{marriage|Mary Floyd|1784|1805|reason=died}}
+* {{marriage|Maria Hallett|1808}}
+}}
+| children      = 7, including [[Frederick A. Tallmadge]]
+| known_for     = Organized the [[Culper Ring|Culper Spy Ring]]
+| education     = [[Yale College]]
+| occupation    = Statesman
+| signature     = Benjamin Tallmadge signature.jpg
+| nickname      = John Bolton
+| allegiance    = United States
+| branch        = [[2nd Continental Light Dragoons]]
+| rank          = [[Captain]]<br/>[[Major (rank)|Major]] ([[Brevet]] [[Lieutenant Colonel]] post-war)
+| service_years = 1776–1783
+| battles       = {{tree list}}
+* [[American Revolutionary War]]
+** [[Battle of Trenton]]
+** [[Battle of Monmouth]]
+** [[Battle of Stony Point]]
+** [[Battle of Fort St. George]]
+** [[Siege of Yorktown]]
+{{tree list/end}}
+}}
+'''Benjamin Tallmadge''' (February 25, 1754 – March 7, 1835) was an American military officer, [[spymaster]], and politician. He is best known for his service as an officer in the [[Continental Army]] during the [[American Revolutionary War]]. He acted as leader of the [[Culper Ring]] during the war, a celebrated network of spies in New York where major British forces were based. He also led a successful raid across [[Long Island]] that culminated in the [[Battle of Fort St. George]]. After the war, Tallmadge was elected to the [[US House of Representatives]] as a member of the [[Federalist Party]].
+
+==Early life==
+Tallmadge was born February 25, 1754, the son of Susannah Smith and Rev. Benjamin Tallmadge Sr., a clergyman in [[Setauket, New York]], a hamlet of the Town of [[Brookhaven, New York]], on [[Long Island]].<ref name="Appleton's">[https://archive.org/stream/appletonscyclop06wilsrich/appletonscyclop06wilsrich_djvu.txt Tallmadue, Benjamin: Soldier] [[Appleton's Cyclopedia of American Biography]], Vol. VI, pg.25, D. Appleton and Company, New York, 1889. Retrieved online at the [[Internet Archive]] May 14, 2009. Note: the scanned text at the Internet Archive includes a typo error, listing his name as 'Tallmadue, Benjamin, soldier'</ref><ref name="bioguide.congress.gov">[http://bioguide.congress.gov/scripts/biodisplay.pl?index=T000029 TALLMADGE, Benjamin]</ref> He graduated from [[Yale]] in 1773, where he was a member of [[Brothers in Unity]]<ref>{{cite web |title=A Catalogue on the Society of Brothers in Unity 1841 |url=https://books.google.com/books?id=CqBLAAAAMAAJ&dq=Yale+%22Brothers+in+Unity%22&pg=PA3 |website=Google Preview Books | year=1841 |publisher=Yale University}}</ref> and was a classmate and close friend of the American Revolutionary War spy [[Nathan Hale]].<ref>[https://web.archive.org/web/20020517153051/http://ursamajor.hartnet.org/als/nathanhale/faq.htm Nathan Hale]</ref> He also served as superintendent of Wethersfield High School from 1773 to 1776.<ref name="bioguide.congress.gov" />
+
+==American Revolutionary War==
+[[File:Benjamin Tallmadge by John Trumbull.jpg|thumb|left|Major Tallmadge of the 2nd Continental Dragoons.]]
+Tallmadge was a major in the [[2nd Continental Light Dragoons]] and was initially commissioned on June 20, 1776.<ref name="bioguide.congress.gov" /> He was given the position of director of military intelligence by George Washington after [[Nathaniel Sackett]] was relieved of his duties because he did not gain any ground from the enemy.<ref>{{Cite news|url=https://news.nationalgeographic.com/2017/07/george-washington-spy-letter/|archive-url=https://web.archive.org/web/20170703111442/http://news.nationalgeographic.com/2017/07/george-washington-spy-letter/|url-status=dead|archive-date=July 3, 2017|title=The Letter That Won the American Revolution|date=2017-07-03|access-date=2017-11-03}}</ref> Tallmadge was in charge of bringing intelligence from British-controlled New York to the Continental army, and he did so by assembling a network of spies known as the [[Culper Ring]], with the help of [[Abraham Woodhull]] and [[Robert Townsend (spy)|Robert Townsend]].<ref>{{Cite book|title=General Washington's Spies on Long Island and in New York|last=Pennypacker|first=Morton|publisher=The Long Island Historical Society|year=1939|location=New York}}</ref>
+
+The Culper Ring was involved in revealing the betrayal of Major General [[Benedict Arnold]]. Arnold's British contact, Major [[John André]], was caught and taken to North Castle, where the commander, Colonel [[John Jameson (colonel)|John Jameson]], ordered Lieutenant [[Solomon Allen]] to take the incriminating documents found with André to Arnold, who was still in command at [[Fort Clinton (West Point)|West Point]]. Tallmadge suspected André of being a spy and Arnold of being his accomplice, and tried to have Jameson reverse his orders. He was unsuccessful, but did convince Jameson to send a rider and take André to Salem, eight miles east of the Hudson River, and to send the documents to Washington. Allen still reported to Arnold with Jameson's note outlining the events. Later, Jameson was chastised by Washington for warning Arnold and allowing his escape. André was placed in Tallmadge's custody, awaiting execution.
+
+On November 21, 1780, Tallmadge and his dragoons rowed across Long Island Sound from [[Fairfield, Connecticut]] to [[Cedar Beach (Brookhaven, New York)|Cedar Beach]] in [[Mount Sinai, New York]]. The next day, they proceeded to the south shore, where they captured and burned down [[Manor St. George]]. On their march back to Mt. Sinai, Tallmadge stopped in [[Coram, New York]] and ordered the burning of 300 tons of hay which the British had been stockpiling for the winter. Washington, on hearing the news, sent the following letter to Tallmadge:
+<blockquote>I have received with much pleasure the report of your successful enterprise upon Fort St. George, and was pleased with the destruction of the hay at Coram, which must be severely felt by the enemy at this time. I beg you to accept my thanks for your spirited execution of this business.<ref>Bayles, Thomas R ''The Early Years in Middle Island, Coram, Yaphank, and Ridge''. Ed. Suzanne Johnson. Middle Island, NY: Longwood Public Library, 1989.</ref>
+</blockquote>
+
+Tallmadge served at Washington's headquarters from March 1781 until the Continental Army was disbanded in November 1783. He was admitted as an original member of The [[Society of the Cincinnati]] in the state of [[Connecticut]] when it was established in July 1783<ref>Metcalf, Bryce (1938) ''Original Members and Other Officers Eligible to the [[Society of the Cincinnati]], 1783–1938: With the Institution, Rules of Admission, and Lists of the Officers of the General and State Societies'', Strasburg, VA: Shenandoah Publishing House, Inc. p. 304.</ref> and [[Brevet (military)|brevetted]] to the rank of [[Lieutenant colonel (United States)|lieutenant colonel]] on September 30, 1783.<ref name="TalmadgeBook" /> He subsequently served as Assistant Treasurer (1785–1789), Treasurer (1789–1793), Vice President (1793–1796) and President (1796–1801) of the Society of the Cincinnati in the state of Connecticut<ref>Metcalf, pp. 15-16.</ref><ref>{{cite news |date=July 12, 1790 |title=Hartford: The Society of the Cincinnati of this State |url=https://www.newspapers.com/clip/48338756/cincinnati/ |work=[[Hartford Courant]] |location=Hartford, CT |page=2 |via=[[Newspapers.com]]}}</ref><ref>{{cite book |date=1904 |title=The New York Genealogical and Biographical Record |volume=35 |url=https://books.google.com/books?id=5uA6AQAAMAAJ&pg=PA290 |location=New York, NY |publisher=New York Genealogical and Biographical Society |page=290 |via=[[Google Books]]}}</ref> and continues to be represented by a living descendant in the society today.<ref>{{cite web |title=Officers Represented in the Society of the Cincinnati |url=https://www.americanrevolutioninstitute.org/soldiers-and-sailors-of-the-revolutionary-war/officers-represented-in-the-society-of-the-cincinnati/ |website=The American Revolution Institute of the Society of the Cincinnati |access-date=9 April 2021}}</ref>
+
+==Later life==
+===Career===
+In 1792, Tallmadge was appointed postmaster of [[Litchfield, Connecticut]]. He served until he resigned to assume his seat in Congress.<ref>{{cite book |last=Hall |first=Charles Swain |date=1943 |title=Benjamin Tallmadge, Revolutionary Soldier and American Businessman |url=https://books.google.com/books?id=0nABAAAAMAAJ&q=%22postmaster+of+litchfield%22 |location=New York, NY |publisher=Columbia University Press |pages=163, 171, 371 |via=[[Google Books]]}}</ref> He established a successful mercantile and importing business<ref>{{cite book |date=1991 |title=My Country |volume=25-27 |url=https://books.google.com/books?id=hmUKAQAAMAAJ&q=mercantile |location=Litchfield, CT |publisher=Litchfield Historical Society |page=11 |via=[[Google Books]]}}</ref> and was the first president of the Phoenix Branch Bank, a position he held from 1814 to 1826.<ref>{{cite book |last=Kilbourne |first=Payne Kenyon |date=1859 |title=Sketches and Chronicles of the Town of Litchfield, Connecticut |url=https://archive.org/details/sketcheschronicl01kilb |location=Hartford, CT |publisher=Case, Lockwood and Company |page=[https://archive.org/details/sketcheschronicl01kilb/page/n263 234] |via=[[Internet Archive]]}}</ref>
+
+===House of Representatives===
+On March 4, 1801, Tallmadge succeeded [[William Edmond]] as a [[Federalist Party]] member of the [[US House of Representatives]] to represent Connecticut's at-large congressional district, his second bid for this seat after an initial run in 1798, where he finished 10th (with the top 7 candidates winning).<ref>{{Cite web |title=Our Campaigns - CT At-Large Race - Sep 07, 1798 |url=https://www.ourcampaigns.com/RaceDetail.html?RaceID=333162 |access-date=2024-12-27 |website=www.ourcampaigns.com}}</ref> He served until March 3, 1817, when he was succeeded by [[Thomas Scott Williams]].<ref name="bioguide">{{cite web|title=TALLMADGE, Benjamin - Biographical Information|url=http://bioguide.congress.gov/scripts/biodisplay.pl?index=t000029|website=bioguide.congress.gov|publisher=[[Biographical Directory of the United States Congress]]|access-date=November 10, 2016}}</ref>
+
+[[File:Benjamin_Tallmadge_by_Ralph_Earl.jpeg|thumb|upright|Benjamin Tallmadge with son William 1790]]
+
+In 1829, Tallmadge was among a group of Federalists who defended [[Uriah Tracy]] against accusations by [[John Quincy Adams]] and [[William Plumer]]. Adams and Plumer had claimed Tracy was a leader of an 1804 effort to lead New England to [[Secession in the United States#New England Federalists and the Hartford Convention|secede from the United States]].<ref>Henry Adams, ed. ''Documents Relating to New England Federalism, 1800–1815''. New York: Burt Franklin, 1877, p. 102.</ref>
+
+==Personal life==
+Tallmadge married Mary Floyd (1764–1805) on March 18, 1784, daughter of [[William Floyd]], a signer of the [[United States Declaration of Independence|Declaration of Independence]] and a U.S Representative from New York. Their children included:<ref name="TalmadgeBook">{{cite book|last1=Talmadge|first1=Arthur White|title=The Talmadge, Tallmadge and Talmage genealogy; being the descendants of Thomas Talmadge of Lynn, Massachusetts, with an appendix including other families|date=1909|publisher=The Grafton press|location=New York|url=https://archive.org/details/talmadgetallmadg00intalm|access-date=November 10, 2016}}</ref>
+* William Smith Tallmadge (1785–1822), a lieutenant colonel in the 46th United States Infantry in the [[War of 1812]]; he died unmarried in [[Moscow, New York]]<ref name="TalmadgeBook"/>
+* Henry Floyd Tallmadge (1787–1854), who married Maria Andrews Canfield (b. 1800).
+* Maria Jones Tallmadge (1790–1878), who married [[John Paine Cushman]] (1784–1848), a member of the House of Representatives from New York's 10th congressional district<ref name="TalmadgeBook"/>
+* Benjamin Tallmadge (1792–1831), who died unmarried near [[Gibraltar]] while a lieutenant in the United States Navy<ref name="TalmadgeBook"/>
+* [[Frederick A. Tallmadge|Frederick Augustus Tallmadge]] (1794–1869), who married Elizabeth H. Canfield (1793–1878)<ref name="TalmadgeBook"/>
+* Harriet Wadsworth Tallmadge (1797–1856),<ref name="TalmadgeBook"/> who married John Delafield (1786–1853), brother of [[Edward Delafield]] and [[Richard Delafield]]
+* George Washington Tallmadge (1803–1838), who married Laura Pease (1807–1893), daughter of [[Calvin Pease]]<ref name="TalmadgeBook"/>
+
+==Death==
+Mary died in 1805, and Tallmadge married Maria Hallett (d. 1838) in 1808, daughter of his friend Joseph Hallett.<ref name="TalmadgeBook"/>  Tallmadge died March 7, 1835, in Litchfield, Connecticut.  He is buried in East Cemetery in Litchfield, Connecticut.
+
+==Legacy==
+[[Fort Huachuca]], Arizona, is the home of Army intelligence, and Tallmadge Hall there is named in Tallmadge's honor. The town of [[Tallmadge, Ohio]] is also named in Tallmadge's honor.<ref>{{cite web |title=Tallmadge, Ohio |date=n.d. |access-date=May 4, 2015 |website=Ohio History Central |url=http://www.ohiohistorycentral.org/w/Tallmadge,_Ohio}}</ref> The Boy Scouts of America's Benjamin Tallmadge District serves the north shore of Eastern Long Island.<ref>{{cite web |title=Benjamin Tallmadge BSA |date=n.d. |access-date=August 9, 2015 |website=Benjamin Tallmadge District |url=http://www.btdistrict.org/id18.htm |archive-url=https://web.archive.org/web/20150908104903/http://www.btdistrict.org/id18.htm |archive-date=September 8, 2015 |url-status=dead }}</ref>
+
+[[Talmadge, Maine]] is named for Tallmadge, who owned the township in the early 1800s.<ref>{{cite web |title=Benjamin Tallmadge's Will, 1831-1834 |access-date=April 15, 2021 |url=https://findingaids.princeton.edu/catalog/C0243_c027}}</ref>
+
+Tallmadge is a main character in the [[AMC (TV channel)|AMC]] series ''[[Turn: Washington's Spies]]'', played by [[Seth Numrich]].<ref>{{cite web|last=Andreeva|first=Nellie|title=TCA: AMC Picks Up 'Halt & Catch Fire' & 'Turn' To Series|date=July 26, 2013 |url=https://deadline.com/2013/07/tca-amc-picks-up-halt-catch-fire-turn-to-series-550123/|publisher=Deadline|access-date=March 22, 2014}}</ref>
+
+Tallmadge is portrayed by Dave Morrissey, Jr., in the 2017 feature film ''One Life to Give'' and its sequel ''Traitor'' created by TBR News Media.<ref>[https://tbrnewsmedia.com/tag/one-life-to-give/ info needed]</ref>
+
+==See also==
+* [[Intelligence in the American Revolutionary War]]
+* [[Intelligence operations in the American Revolutionary War]]
+
+==Footnotes==
+{{reflist}}
+
+==Further reading==
+* Benjamin Tallmadge, ''Memoir of Col. Benjamin Tallmadge'' (Reprint Services Corporation, 1858) {{ISBN|0-7812-8377-9}}
+* Charles Swain Hall, ''Benjamin Tallmadge: Revolutionary Soldier and American Businessman'' (Columbia University Press, 1943)
+* Mark Allen Baker, ''Spies of Revolutionary Connecticut, From Benedict Arnold to Nathan Hale'' (The History Press, 2014) {{ISBN|978-1-62619-407-6}}
+
+==External links==
+* [https://collections.westchestergov.com/digital/collection/mcdonald/search/searchterm/tallmadge%2C%20benjamin%2C%201754-1835/field/person/mode/exact/conn/and WCHS McDonald Interviews, subject: Benjamin Tallmadge] at Westchester County Archives Digital Collections
+* [https://www.stonybrook.edu/commcms/libspecial/collections/manuscripts/tallmadge.html Benjamin Tallmadge Collection]
+* {{find a Grave|8045247}}
+* [https://www.societyofthecincinnati.org The Society of the Cincinnati]
+* [https://www.americanrevolutioninstitute.org The American Revolution Institute]
+
+{{s-start}}
+{{s-par|us-hs}}
+{{US House succession box
+|state=Connecticut
+|district=AL
+|before=[[William Edmond]]
+|after=[[Thomas Scott Williams]]
+|years=March 4, 1801 – March 3, 1817
+}}
+{{s-end}}
+
+{{United States representatives from Connecticut}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Tallmadge, Benjamin}}
+[[Category:1754 births]]
+[[Category:1835 deaths]]
+[[Category:Continental Army officers from Connecticut]]
+[[Category:American bankers]]
+[[Category:Yale College alumni]]
+[[Category:Spymasters]]
+[[Category:Federalist Party United States representatives from Connecticut]]
+[[Category:People from Setauket, New York]]
+[[Category:People of New York (state) in the American Revolution]]
+[[Category:American spies during the American Revolution]]
+[[Category:19th-century United States representatives]]
+[[Category:Candidates in the 1798 United States elections]]
+[[Category:Burials at East Cemetery (Litchfield, Connecticut)]]

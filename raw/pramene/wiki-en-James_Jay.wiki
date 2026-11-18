@@ -1,0 +1,78 @@
+{{Short description|Colonial American physician}}
+{{about||the microbiologist|James M. Jay}}
+{{Use American English|date=July 2026}}
+{{infobox officeholder
+| name        = Sir James Jay
+| image       = Sir James Jay.jpg
+| office      = Member of the [[New York State Senate]]
+| term_start  = October 7, 1778
+| term_end    = July 22, 1782
+| predecessor = [[Philip Livingston]]
+| successor   = [[James Duane (Continental Congress)|James Duane]]
+| birth_date  = October 16, 1732
+| birth_place = [[New York City]], [[Province of New York]], [[British America]]
+| death_date  = 1815
+| death_place =
+| education   = [[University of Edinburgh]]
+| parents     = Peter Jay<br> Mary Van Cortlandt Jay
+| spouse      = {{marriage|Anne Erwin|1785}}
+| children    = 2
+| relations   = [[John Jay]] (brother)<br>[[Peter A. Jay]] (nephew)<br>[[William Jay (jurist)|William Jay]] (nephew)<br>[[Jacobus Van Cortlandt]] (grandfather) 
+}}
+'''Sir James Jay''' (October 16, 1732 – 1815) was an [[Thirteen Colonies|American]] [[physician]] and [[politician]]. He was brother of [[John Jay]], one of the [[Founding Fathers of the United States]]. While initially a supporter of American independence, he later changed his views becoming a [[Loyalist (American Revolution)|Loyalist]] and went into exile in London after the [[Treaty of Paris (1783)|Treaty of Paris]] recognised independence.
+
+==Early life ==
+The Jays were a prominent merchant family in New York City, descended from [[Huguenot]]s who had come to New York to escape religious persecution in France.  In 1685 the [[Edict of Nantes]] had been revoked, thereby abolishing the rights of [[Protestant]]s and confiscating their property. Among those affected was Jay's [[paternal]] grandfather, Augustus Jay. He moved from France to New York, where he built a successful merchant empire.<ref>Pellew, George: "American Statesman John Jay", p. 1. Houghton Mifflin, 1890</ref> Jay's father, Peter Jay, born in New York City in 1704, became a wealthy trader in furs, wheat, timber, and other commodities.<ref name="stahr-p1-5" />
+
+James Jay was born in New York City;  later the family moved to [[Rye (city), New York|Rye, New York]], when Peter Jay retired from business following a smallpox epidemic that had blinded two of his children.<ref>Clary, Suzanne. [https://issuu.com/westonmagazinegroup/docs/upper_east_side_magazine-53/46 From a Peppercorn to a Path Through History] {{Webarchive|url=https://web.archive.org/web/20160316033816/https://issuu.com/westonmagazinegroup/docs/upper_east_side_magazine-53/46 |date=2016-03-16 }}. ''Upper East Side Magazine'', Weston Magazine Publishers, Issue 53, October 2014.</ref>
+
+James' mother was Mary [[Van Cortlandt family|Van Cortlandt]], who had married Peter Jay in 1728, in the Dutch Church.<ref name="stahr-p1-5">{{cite book |last=Stahr |first=Walter |title=John Jay: Founding Father|publisher=Continuum Publishing Group|year=2006|isbn=978-0-8264-1879-1|pages=1–5|url=https://books.google.com/books?id=yYKRZ2DBDqYC&pg=PA1}}</ref> They had ten children together, seven of whom survived into adulthood.<ref name="jayuni">{{cite web|url=http://www.columbia.edu/cu/lweb/digital/jay/biography.html|title=A Brief Biography of John Jay|publisher=Columbia University|year=2002|work=The Papers of John Jay}}</ref>  Mary's father, [[Jacobus Van Cortlandt]], had been born in [[New Amsterdam]] in 1658. Cortlandt served on the [[New York General Assembly]], was twice [[mayor of New York City]], and also held a variety of judicial and military offices. Two of his children (the other one being his son Frederick) married into the Jay family.
+
+==Career==
+James Jay studied medicine in [[Edinburgh]], and became a practicing physician.<ref name="masshist">{{cite web |title=Adams Papers Digital Edition |url=http://www.masshist.org/publications/adams-papers/index.php/view/ADMS-04-03-02-0010 |website=www.masshist.org |publisher=[[Massachusetts Historical Society]] |access-date=25 March 2020}}</ref>  Along with [[William Smith (Episcopalian priest)|William Smith]], he was instrumental in obtaining the endowments for [[Benjamin Franklin]]'s projected college in [[Philadelphia]] (now known as the [[University of Pennsylvania]]) in 1755, and [[Columbia University|King's College]] in New York (now [[Columbia University]]). For the purpose of soliciting contributions for the latter college, he visited [[England]] in 1762, where he was knighted by King [[George III]] in 1763.<ref name=nie/><ref name=ea>{{Cite Americana|wstitle=Jay, James}}</ref>
+
+His writings include two pamphlets relating to the collections made for the colleges in America (1771 and 1774) and ''Reflections and Observations on the [[Gout]]'' (1772).<ref name=nie>{{NIE|wstitle=Jay, James|year=1905|inline=1}}</ref>
+
+===Politics===
+On October 7, 1778, Sir James was appointed by the [[New York State Assembly]] as one of the representatives from the Southern District in the [[New York State Senate]], to fill the vacancy caused by the death of [[Philip Livingston]]. He sat in the [[2nd New York State Legislature|2nd]], [[3rd New York State Legislature|3rd]], [[4th New York State Legislature|4th]] and [[5th New York State Legislature]]s. At first he was a supporter of independence. He actively promoted the [[bill of attainder|Bill of Attainder]] and Confiscation which the legislature passed on 22 October 1779 directed at 59 loyalists.<ref name=appletons>{{Cite Appletons' |last=Jay |first=John |authorlink=John Jay (lawyer) |wstitle=Jay, John|year=1892 }}</ref><ref>{{Cite journal |last=Lynch |first=Jack |url=http://www.history.org/foundation/journal/spring02/attainder.cfm|title=A Patriot, A Traitor, and a Bill of Attainder|via=history.org|journal=Colonial Williamsburg|year=2002|url-status=dead|archive-url=https://web.archive.org/web/20020602155255/http://www.history.org/foundation/journal/spring02/attainder.cfm|archive-date=2 June 2002}}</ref> This bill was an anathema to Jay's brother John who saw it as persecuting people for their opinions.<ref name=jones>{{Cite book |last=Jones |first=Thomas |title=History of New York during the Revolutionary War|publisher=New York Historical Society |pages=[https://archive.org/details/historyofnewyork02jone/page/538 538]–540|url=https://archive.org/details/historyofnewyork02jone|year=1879 }}</ref>
+
+In 1782, Sir James connived to get himself arrested by the British so he could present a plan of reconciliation with Great Britain, as he was very suspicious of the French. He was treated as a spy and imprisoned, and his senate seat was declared vacant. [[Guy Carleton, 1st Baron Dorchester|Guy Carleton]] released him and allowed him to go to England. This led to suspicions about his loyalties among the revolutionaries.<ref name=appletons/><ref name=dab>{{Cite DAB|title=Jay, John|year=1936}}</ref> In a letter to Peter Van Schaak of 17 September 1782, John Jay stated that "If after making so much bustle in and for America, he has, as it is surmised, improperly made his peace with Britain, I shall endeavor to forget that my father has such a son." After the Revolution, the brothers had little contact with one another.<ref name=dab/>
+
+===Invention of invisible ink===
+[[Invisible ink]] was used occasionally after Sir James invented two special fluids, and sent a supply to his brother [[John Jay]] in New York. Sir James would use the ink at the bottom of brief, friendly letters to his brother and even send the letters unsealed, so that British authorities might inspect the contents. Using this method, James told John of the British ministry's decision to force the colonies into submission; he also wrote from London to [[Benjamin Franklin]] and [[Silas Deane]] in Paris and warned them of Gen. [[John Burgoyne]]'s intended invasion from Canada. Deane had been given a supply of ink by John Jay shortly before sailing for France in March 1776 as a spy, and later James Jay sent him additional supplies. Letters from Deane were specially handled by John Jay who treated them with the particular chemical to make the writing visible; even [[Robert Morris (financier)|Robert Morris]], [[American Revolutionary War]] financier, submitted his Deane letters to Jay for treatment and kept the invisible ink technique confidential. Later secret reports of [[George Washington]] together with those of his spies in New York, [[Abraham Woodhull]] of Long Island (codename: Samuel Culper) and [[Robert Townsend (spy)|Robert Townsend]] of New York City (codename: Culper Jr), were written in what Washington termed "white ink"; the second liquid was used to make the secret writing visible.<ref>''United States Diplomatic Codes and Ciphers: 1775–1938'' by Ralph E. Weber, Nov. 1, 2010, p. 59.</ref>
+
+===Later life===
+By the end of 1784, Sir James had returned to America where he resumed the practice of medicine and attended [[William Livingston]] (the first [[Governor of New Jersey]] and father of [[Sarah Livingston Jay]], his brother John's wife) in his final illness.<ref name="Jay2010"/> In 1800, he ran for New Jersey Assembly, but lost.  He petitioned Congress for repayment of a loan he made during the Revolutionary War, but failed in that as well.<ref name="Jay2010"/>
+
+In 1813, Sir James presented a "Narrative" to Congress which insisted that in Europe he worked to implement plans to attack British commerce and ports.<ref name=jones/>
+
+==Personal life==
+In 1785, after Jay returned to New York, he was married to Anne Erwin (1750–1840) and they lived in [[Springfield Township, Burlington County, New Jersey|Springfield, New Jersey]]<ref name="Rosenberg2018">{{cite book |last1=Rosenberg |first1=Chaim M. |title=The Loyalist Conscience: Principled Opposition to the American Revolution |date=2018 |publisher=McFarland |isbn=978-1-4766-7245-8 |page=95 |url=https://books.google.com/books?id=Z7VqDwAAQBAJ&pg=PA95 |access-date=25 March 2020 |language=en}}</ref> (although some sources claim they never married).<ref name="merchantshouse"/>  Together, they were the parents of two children,<ref name="Jay2010">{{cite book |last1=Jay |first1=John |last2=Jay |first2=Sarah Livingston |title=Selected Letters of John Jay and Sarah Livingston Jay: Correspondence by or to the First Chief Justice of the United States and His Wife |date=2010 |publisher=McFarland |isbn=978-0-7864-4504-2 |page=11 |url=https://books.google.com/books?id=KNtJzVyAfh0C&pg=PA11 |access-date=25 March 2020 |language=en}}</ref> including Mary ([[née]] Jay) Okill (1785–1859), a "vivacious woman"<ref name="Davenport1919"/> who became a "headmistress of one of the most highly regarded female academies in New York City."<ref name="merchantshouse"/>  She married merchant and broker John Okill,<ref name="Teresa1962">{{cite book |last1=Teresa |first1=Sister Mary |title=The Fruit of His Compassion: The Life of Mother Mary Veronica, Foundress of the Sisters of the Divine Compassion |date=1962 |publisher=Pageant Press |location=27 |url=https://books.google.com/books?id=oUyY8IpOAkcC |access-date=25 March 2020 |language=en}}</ref> and was mother of Mary Helena Okill (1815–1893) (who married [[Dennis Hart Mahan]], a [[military theory|military theorist]], [[civil engineer]] and professor at the [[United States Military Academy]] at [[West Point, New York|West Point]]; they were the parents of naval historian and theorist Rear Admiral [[Alfred Thayer Mahan]]).<ref name="merchantshouse">{{cite web |title=Ladies of Refinement: The Women Who Educated the Tredwell Daughters |url=http://merchantshouse.org/blog/girls-school/ |website=merchantshouse.org |publisher=[[Merchant's House Museum]] |access-date=25 March 2020 |date=27 September 2018}}</ref><ref name="Davenport1919">{{cite book |last1=Davenport |first1=Charles Benedict |last2=Scudder |first2=Mary Theresa |title=Naval Officers: Their Heredity and Development |date=1919 |publisher=Carnegie Institution of Washington |page=126 |url=https://books.google.com/books?id=EWESAAAAYAAJ&pg=PA126 |access-date=25 March 2020 |language=en}}</ref>
+
+Sir Jay died in 1815. He was buried in Jay Cemetery in Rye.<ref name="Wells1938">{{cite book |last1=Wells |first1=Mrs Laura (Jay) |title=The Jay family of La Rochelle and New York, province and state: a chronicle of family tradition |date=1938 |publisher=Printed for the Order of colonial lords of manors in America by the J. B. Watkins company |isbn=9780598994899 |url=https://books.google.com/books?id=xldVAAAAMAAJ |access-date=25 March 2020 |language=en}}</ref>
+
+==References==
+{{reflist|30em}}
+
+==External links==
+*{{find a Grave|124168262}}
+
+{{John Jay|state=collapsed}}
+{{Authority control}}
+
+{{DEFAULTSORT:Jay, James}}
+[[Category:1732 births]]
+[[Category:1815 deaths]]
+[[Category:Van Cortlandt family]]
+[[Category:John Jay]]
+[[Category:18th-century American medical doctors]]
+[[Category:Huguenot participants in the American Revolution]]
+[[Category:Loyalists in the American Revolution from New York (state)]]
+[[Category:Medical doctors from New York City]]
+[[Category:Politicians from New York City]]
+[[Category:New York (state) state senators]]
+[[Category:Gout researchers]]
+[[Category:Jay family|James]]
+[[Category:Alumni of the University of Edinburgh]]
+[[Category:18th-century members of the New York State Legislature]]
+[[Category:Medical doctors from the Province of New York]]

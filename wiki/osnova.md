@@ -13,7 +13,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 4. Čierne komory – keď štát čítal cudzie listy (Viedeň, Paríž, Londýn) ✔ napísaná – Časť I hotová
 
 ## Časť II – Vek telegrafu a revolúcií (1775 – 1918)
-5. Neviditeľný atrament – Washingtonovi špióni a Napoleonov Schulmeister
+5. Neviditeľný atrament – Washingtonovi špióni a Napoleonov Schulmeister ✔ napísaná
 6. Tajná polícia a súkromní detektívi – Fouché, cárska Ochrana, Pinkerton ★
 7. ★ Plukovník Redl – špión, ktorý predal monarchiu (Viedeň 1913)
 8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách

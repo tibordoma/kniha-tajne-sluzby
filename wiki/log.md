@@ -104,3 +104,9 @@
 
 ## [2026-11-18] rozhodnutie | Etalóny definitívne (kap. 1 a 26); štyri „úderné“ vety v kap. 26 prepísané, nový príznak 5 v drift.md. Ďalej: plán kap. 5 (Časť II).
 ## [2026-11-18] plán | Kap. 5 Neviditeľný atrament – plán a 3 prompty (16 : 9) poslané autorovi.
+
+## [2026-11-18] kapitola | Kap. 5 Neviditeľný atrament
+- Autor poslal 3 AI ilustrácie (16 : 9) a „pokračuj“ → plán schválený. Drobnosti v ilustráciách hlásené autorovi (obálka, veža dómu v Ulme).
+- Rešerš: CIA Intelligence in the War of Independence (PDF), Wikipédia (Culper, Hale, André, Arnold, Shippen, Agent 355, Roe, Townsend, Jay, atrament, knižná šifra, Ulm, Prešporský mier, Schulmeister en/de, Savary, Cooper, TURN), ADB 1891 a Fondation Napoléon (Schulmeister). Mount Vernon a Clements Library odmietajú automatické sťahovanie. wiki: pramene/kap05, pripady/culperov-kruzok-1778, pripady/arnold-andre-1780, osoby/schulmeister, osoby/nathan-hale.
+- typst: ch05.typ, main.typ (Časť II), bib (3 položky), 4 fotky z Commons, 2 mapy (mapy.py: podklad_10m, rieky; Natural Earth 1:10m v raw/mapy).
+- Kniha 119 strán, bez varovaní. Kontrola proti drift.md a na opakovania urobená.

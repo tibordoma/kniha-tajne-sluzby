@@ -1,6 +1,6 @@
 # Kapitola 5 – Neviditeľný atrament: Washingtonovi špióni a Napoleonov Schulmeister
 
-**Stav:** plán poslaný autorovi 2026-11-18, čaká na schválenie.
+**Stav:** plán schválený 2026-11-18 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie.
 **Súbor:** typst/kapitoly/ch05.typ
 **Časť:** II – Vek telegrafu a revolúcií (1775 – 1918), prvá kapitola časti
 **Most dnu (z kap. 4):** „…tajné písmo sa presťahovalo z kancelárií na bojiská… vyzvedači si posielali správy neviditeľným atramentom.“
@@ -24,3 +24,13 @@ AI (16 : 9): Woodhull píše atramentom, Roe pri schránke na pastvine, Schulmei
 
 ## Overiť pri rešerši
 Čísla v kódovej knihe (711 Washington, 727 New York?), schránka na pastvine (tradícia?), Newport 1780, Arnoldova cena a odmena, Schulmeisterova úloha pri Ulme (Savaryho pamäti), anekdota o Čestnej légii, Haleova veta.
+
+## Ako je napísaná (2026-11-18)
+Podkapitoly: Hrdina bez remesla · Samuel Culper píše domov · Atrament, ktorý sa objaví · Cena za West Point · Klam ako zbraň · Muž, ktorý vraj oklamal generála · Remeslo bez úradu. Okolo 6 500 slov.
+Prvky: časová os (vek revolúcií), mapa 5.1 (New York a Long Island, Natural Earth 1:10m – nastroje/mapa_ch05_newyork.py), mapa 5.2 (ťaženie 1805 – nastroje/mapa_ch05_1805.py), z prameňa ×2 (Washington 1777 o tajnosti, Washington o atramente), mýtus (Agentka 355 a bielizeň Anny Strongovej), film-box TURN, ako to funguje (dva druhy atramentu), Vyskúšajte si 5.1 (Tallmadgeova abeceda + čísla, riešenie BRITI CHYSTAJU UTOK NA RHODE ISLAND; pokus s citrónom), ako to fungovalo (knižná šifra), karta agenta (Arnold), medzitým u nás (Prešporský mier), kniha-box (Cooper: Špión), na cestách, na zamyslenie (oceňovať špiónov? Bissell × Schulmeister), zhrnutie. Do slovníka: mŕtva schránka, knižná šifra.
+Zmena oproti plánu: Schulmeister ako legenda verzus pramene (ADB 1891: vplyv na Macka nemal; Fondation Napoléon: pracoval pre Rakúšanov a Macka varoval); nová podkapitola Klam ako zbraň (Washingtonove klamy, Newport). Osobnosť a samostatný mýtus o Schulmeisterovi nie sú – je to v texte.
+Fotky (voľné dielo): 05-02 Durand Zajatie Andrého (1833), 05-03 Andrého autoportrét (Yale), 05-04 stránka Tallmadgeovej kódovej knihy (LoC), 05-05 Thévenin Kapitulácia Ulmu. Portrét Schulmeistera sa nestiahol (Wikimedia 429), netreba.
+AI: 05-10 Woodhull, 05-11 schránka (drobnosť: obálka s chlopňou je anachronizmus, listy sa skladali a pečatili), 05-12 Schulmeister a Mack (popis „Ako to opisuje legenda“; drobnosti: veža Ulmského dómu bola dostavaná až 1890, Mack mal v roku 1805 53 rokov, rakúska generálska šerpa bola zlato-čierna).
+Overené a vypustené: podiel Culperovcov na odhalení Arnolda (nedoložené), citát 355 („outwit them all“ – pramene sa líšia), „cisár špiónov“ a „zlato, nie kríž“ (neoverené), detaily seriálu TURN, adresát Washingtonovho listu 1777 (Dayton – neoverené, v texte „jednému zo svojich dôstojníkov“).
+**Most dnu:** z kap. 4 (tajné písmo na bojiská, neviditeľný atrament). **Most von → kap. 6:** Savary a Fouché, polícia obracia remeslo dovnútra; v Amerike súkromní detektívi.
+Kontrola proti drift.md: konce podkapitol dotiahnuté (Schulmeister – Čestná légia, Culper – opatrnosť), Hale × André bez formulky z kap. 1 („závisí od toho, kto rozpráva“ nahradené pointou o zákonoch vojny), na zamyslenie sa pýta na iné ako text, úderné vety zlúčené.

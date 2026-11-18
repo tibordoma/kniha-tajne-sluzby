@@ -83,7 +83,10 @@
 #include "kapitoly/ch03.typ"      // Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
 #include "kapitoly/ch04.typ"      // Čierne komory: keď štát čítal cudzie listy
 
-// Časti II -- IV sa ešte píšu. Kapitola 26 (technický etalón) vznikla mimo
+#part[Vek telegrafu a revolúcií]
+#include "kapitoly/ch05.typ"      // Neviditeľný atrament: Washingtonovi špióni a Napoleonov Schulmeister
+
+// Časti II -- IV sa ešte píšu (z Časti II je hotová kap. 5). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
 #counter("part").update(4)
 #part[Remeslo a technika]
