@@ -1,0 +1,25 @@
+# Kapitola 7 – Plukovník Redl: špión, ktorý predal monarchiu (Viedeň 1913)
+
+**Stav:** plán poslaný autorovi 2026-11-18, čaká na schválenie.
+**Súbor:** typst/kapitoly/ch07.typ
+**Časť:** II – Vek telegrafu a revolúcií
+**Most dnu (z kap. 6):** dve obálky s peniazmi na viedenskej pošte (1913), kontrarozviedka čaká, kto si po ne príde.
+**Most von → kap. 8 (Veľká vojna):** o rok neskôr vojna; čo Redl predal, sa ukáže (alebo nie) v Haliči a v Srbsku.
+
+## Os kapitoly
+Najnebezpečnejší zradca je ten, kto zradcov hľadá: šéf rakúsko-uhorskej kontrarozviedky, ktorý zaviedol moderné metódy, predával Rusku tajomstvá. Odhalili ho jeho vlastné metódy (kontrola pošty) a jeho prípad sa dostal na verejnosť len vďaka náhode (futbal, zámočník, Kisch). Okolo 6 000 slov.
+
+## Plán (návrh)
+Úvodná scéna: Viedeň, sobota 24. 5. 1913 – pošta na Fleischmarkte, dvaja detektívi týždne čakajú pri prepážke poste restante na obálky „Opernball 13“; zvonček, muž si ich vyzdvihne, taxík, stratené puzdro na nôž.
+1. Opernball 13 – pasca: obálky z Eydtkuhnenu s bankovkami a adresami, nemecká pošta/Nicolai, Evidenzbureau (Ronge).
+2. Muž, ktorý chytal špiónov – Redlova kariéra, metódy (fonograf, odtlačky, skrytý fotoaparát, „tajný archív“), život nad pomery.
+3. Noc v hoteli Klomser – konfrontácia, revolver, samovražda; príkaz zhora a pokus o utajenie.
+4. Zámočník z futbalového klubu – prehliadka bytu v Prahe, Egon Erwin Kisch a „vyvrátenie“ v novinách. Medzitým u nás (Praha).
+5. Čo predal – mobilizačné plány, agenti, Rusko (aj Francúzsko, Taliansko?), motív peniaze/vydieranie; škody sporné.
+6. Strážca, ktorý zradil – kontrarozviedka ako najlepšie miesto pre krtka (Philby, Ames, Hanssen); most ku kap. 8.
+
+Prvky: časová os, plán Viedne (OSM: pošta Fleischmarkt, hotel Klomser, ministerstvo vojny, Evidenzbureau), karta agenta (Redl), ako to fungovalo (kontrola pošty a poste restante; alebo Redlove metódy), čo by ste usúdili vy (stopy: obálky, taxík, puzdro), mýtus (Redl zavinil porážky v roku 1914; vydieranie pre homosexualitu – čo je doložené), film-box Plukovník Redl (Szabó, 1985), kniha (Kisch: Prípad plukovníka Redla; Zweig: Svet včerajška), medzitým u nás (Praha 1913 – Redl veliteľ štábu VIII. zboru, Kisch), na cestách (Viedeň – Herrengasse, Fleischmarkt; Praha), na zamyslenie, zhrnutie. Do slovníka: kontrarozviedka, poste restante.
+AI (16 : 9): pošta 1913 s detektívmi, hotel Klomser v noci (dôstojníci a revolver), zámočník a dôstojníci v Redlovom pražskom byte.
+
+## Overiť pri rešerši
+Dátumy (24./25. 5. 1913), kto bol na pošte, Nicolai a nemecká strana, presné obálky a sumy, Redlove funkcie a roky, jeho metódy, hotel Klomser (Herrengasse 19?), dôstojníci (Höfer, Urbański, Vorlíček?), samovražda, Kisch a zámočník Wagner (futbal, Sturm), čo naozaj predal (Plán III?), Rusko (Batiušin), pochybnosti historikov, film 1985.

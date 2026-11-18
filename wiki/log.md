@@ -118,3 +118,4 @@
 - typst: ch06.typ, main.typ, bib (2 položky), mapa 6.1 (Lincoln), fotky z Commons; nastroje/wikimedia.py – štandardná šírka náhľadu 1280 px (neštandardných 1000 px Wikimedia blokovala chybou 429).
 - Medzitým u nás vypustené (bez doloženého prepojenia), ťukací kód nahradený nihilistickou šifrou (ťukanie už je v kap. 2).
 - Tri obrázky (Fouché, Antietam, Volck) dodal autor – Commons sťahovanie blokovalo. Kniha 137 strán, bez varovaní. Rámček Kniha a skutočnosť zostáva deliteľný (nedeliteľný spôsoboval nekonvergenciu sadzby).
+## [2026-11-18] plán | Kap. 7 Plukovník Redl – plán a 3 prompty (16 : 9) poslané autorovi.

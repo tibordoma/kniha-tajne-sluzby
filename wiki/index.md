@@ -29,6 +29,7 @@
 - [[kapitoly/kap-04-cierne-komory]] – čierne komory Viedne, Paríža a Londýna; napísaná, čaká na posúdenie.
 - [[kapitoly/kap-05-neviditelny-atrament]] – Neviditeľný atrament (Hale, Culperov krúžok, Arnold a André, Schulmeister, Prešporský mier); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-06-tajna-policia]] – Tajná polícia a súkromní detektívi (Fouché, Vidocq, Pinkerton, Ochrana, Azef); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-07-redl]] – Plukovník Redl (Opernball 13, hotel Klomser, Kisch); plán poslaný, čaká na schválenie.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
