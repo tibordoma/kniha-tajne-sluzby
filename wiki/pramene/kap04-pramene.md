@@ -11,3 +11,11 @@ Wikipédia (raw/pramene/wiki-en-*.html, wiki-de-Geheime_Kabinettskanzlei.html, s
 - Alberti 1467, De componendis cifris, disk Formula: Stabilis/Mobilis, 24 polí, zmena po 3 – 4 slovách. ISTÉ
 - Vigenère: Bellaso 1553 (kľúčové slovo), Vigenère (1523 – 1596) – pripísané omylom v 19. stor.; „le chiffre indéchiffrable“; Scientific American 1917 „impossible of translation“; Babbage 1854 (nezverejnil), Kasiski 1863. ISTÉ
 - Americká Black Chamber 1917 – 1929 (Yardley), Stimson: „Gentlemen do not read each other's mail.“ ISTÉ
+
+## Behre 1963 (doplnené pri kontrole Časti I)
+Göran Behre, Postspionaget under 1700-talet, Scandia 29 (1963), č. 2, s. 292 – 319; text v raw/pramene/behre1963-postspionaget.txt. O Viedni preberá Franz Stix, Zur Geschichte und Organisation der Wiener Geheimen Ziffernkanzlei (MIÖG 51, 1937). ISTÉ (podľa Behreho):
+- Organizačné plány 1734 a 1746, názov Geheime Kabinets-Kanzlei ustálila inštrukcia Márie Terézie 1763.
+- Plán 1734: 1 tajný kabinetný tajomník, 1 šifrový tajomník, 1 adjunkt, 3 odpisovači (Interceptionskopisten), 1 poštový úradník „für die geheimen Visita auf dem Postamt“, 1 doručovateľ.
+- Karol VI. osobne odovzdával gratifikácie; Mária Terézia zblízka sledovala lúštenie a tvorbu šifier; personál z rodín generácia za generáciou; praktikantský systém doložený od 1751.
+- Apríl 1745: Rusko sa sťažuje Švédsku na vyslanca v Turecku E. Carlsona na základe listov, ktoré otvoril rakúsky dvor a poslal Rusku; švédsky kráľ sa čuduje „nezákonnému kroku“, kancelária usudzuje, že Carlsonova šifra je „vo viacerých rukách“, posiela novú.
+- Scheffer (Paríž, 40. roky) – list od Tessina meškal 14 dní (môže sa hodiť do kap. o Paríži).

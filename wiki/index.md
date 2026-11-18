@@ -7,6 +7,9 @@
 - [[rozhodnutia]] – autorove rozhodnutia s dátumom a dôvodom; nemenia sa bez autora.
 - [[osnova]] – štruktúra knihy (verzia 3, 38 kapitol, rozsah schválený).
 
+## Kontroly
+- [[kontroly/cast-1-prehlad]] – zlúčený prehľad kontroly Časti I a autorove rozhodnutia; plné správy cast-1-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba.
+
 ## Štýl
 - [[styl/hlas]] – 9 úryvkov z etalónu (kap. 1) s komentárom.
 - [[styl/drift]] – príklady, kde sa text zvrhol, a ich oprava.
@@ -35,5 +38,5 @@
 - [[pojmy/cierna-komora]] · [[pojmy/mnohoabecedna-sifra]] · [[pojmy/nomenklator]] · [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
 
 ## Pramene
-- [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]]
+- [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
 - Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.

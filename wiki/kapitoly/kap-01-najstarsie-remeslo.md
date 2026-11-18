@@ -41,3 +41,6 @@ Licencie: raw/licencie/*.json. Schéma Kautiljovej siete je v ch01.typ (Typst). 
 - Overené: Arthašástra I, 10 – 12; Frontinus 1, 1, 3 (Statorius – nie Livius); Tacitus 1, 55; Velleius 2, 118; Xenofón 8, 2, 10; Breasted § 319 – 330.
 - Neoverené z prameňa (všeobecne známe): Herodotos 8, 98 a nápis na newyorskej pošte; Suetonius Aug. 23 („Vare, legiones redde“); Knightley 1986; logo ministerstva (hrozno); Clunn 1987.
 - Verdikt autora: schválená bez pripomienok (2026-11-17).
+
+## Kontrola Časti I (2026-11-18)
+Prešla šiestimi nezávislými kontrolami; jasné opravy a schválené body B urobené. Pozri [[kontroly/cast-1-prehlad]].

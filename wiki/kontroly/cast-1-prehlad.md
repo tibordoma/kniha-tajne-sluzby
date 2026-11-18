@@ -182,3 +182,13 @@ Kalkriese – germánsky, či rímsky val; rok nálezu al-Kindího rukopisu; uka
 pivný sud?; Babingtonova orechová šťava; Phelippes vo väzení pre dlhy; rozpad
 Walsinghamovej siete; Jeffersonov valec 1795 vs. 1790 – 1793; Georgel 1774; Rossignol
 a Versailles (dvor tam až od 1682 – asi treba „na dvore“); Mazzini a Bandierovci.
+
+---
+
+## Rozhodnutie autora a stav (2026-11-18)
+- A: všetky jasné opravy urobené (okrem S-5 a S-4, ktoré sú v bode 25).
+- B: urobené všetky okrem 22 (Obsah pred predhovorom – vysvetlené, čaká), 25 (predhovor: žáner rámčekov a šesť pohľadov kontroly – vysvetlené, čaká) a 32 (drift.md – dohodne sa, pozor na tiky).
+- B13 Phelippes pri práci: pramene konkrétnu chvíľu lúštenia nezachytávajú; doplnený len doložený odsek (šifra sa celé leto nemenila, čítal listy skôr než adresáti), bez vymyslenej scény.
+- B15 Viedeň: nový prameň Behre 1963 (Scandia 29/2, podľa Stix 1937) – personál podľa plánu z 1734 (osem ľudí), odmeny od Karola VI., Mária Terézia, rodiny a praktikanti od 1751, prípad Carlson 1745 (Viedeň otvorila listy a poslala ich Rusku). raw/pramene/behre1963-postspionaget.txt.
+- B21: do literatúry pridané Livius, Tacitus, Aurelius Victor, Behre, Biblia (SEB, porovnávací preklad); CSL vypisuje prekladateľa („Prel.“), „2. vyd.“, slovenské „cit.“ a „Dostupné na“.
+- Sadzba: úlohy, ukážky z prameňov a rámčeky s piktogramom sú nedeliteľné; zoznamy máp, obrázkov a tabuliek v Obsahu; číslo strany v zoznamoch neodpadá; Vigenèrova tabuľka 7 pt.

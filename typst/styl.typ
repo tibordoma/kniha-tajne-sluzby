@@ -66,7 +66,16 @@
       let strana = if vzor == none { str(counter(page).at(ciel).first()) } else { numbering(vzor, ..counter(page).at(ciel)) }
       block(above: 1.25em, below: 0em)
       v(0.25em)
-      link(ciel, [#text(it.prefix(), fill: colors.primary)#h(0.6em)#it.body() #box(width: 1fr, it.fill) #strana])
+      // Mriežka: popis sa láme vo svojom stĺpci, číslo strany ostáva
+      // vpravo na poslednom riadku a nikdy neodpadne na nový riadok.
+      link(ciel, grid(
+        columns: (auto, 1fr, auto),
+        column-gutter: 0.6em,
+        align: (left + top, left + top, right + bottom),
+        text(it.prefix(), fill: colors.primary),
+        [#it.body() #box(width: 1fr, it.fill)],
+        strana,
+      ))
     }
   }
   body
@@ -194,13 +203,13 @@
 // ---------------------------------------------------------------------
 // Rámčeky s piktogramom (farby a ikony z bookly ostávajú).
 // Téma modern pri týchto rámčekoch nadpis nezobrazuje, preto ho
-// vkladáme tučne do prvého riadka obsahu. Dajú sa zalomiť cez stranu,
-// no aj tak patria do nich krátke texty (zhruba do pol strany).
+// vkladáme tučne do prvého riadka obsahu. Rámček sa nedelí cez stranu
+// (kontrola Časti I), preto doň patria len krátke texty, zhruba do pol strany.
 // ---------------------------------------------------------------------
-#let ikonovy-box(nazov, icon: "info", color: rgb(29, 144, 208)) = body => custom-box(icon: icon, color: color)[
+#let ikonovy-box(nazov, icon: "info", color: rgb(29, 144, 208)) = body => block(breakable: false, width: 100%, custom-box(icon: icon, color: color)[
   #block(below: 0.6em, sticky: true, text(weight: "bold", fill: color.darken(20%), nazov))
   #bez-prvej-zarazky(body)
-]
+])
 
 // Zaujímavosť, ktorá spestrí výklad
 #let vedeli-ste = ikonovy-box("Vedeli ste, že…?")
@@ -246,7 +255,7 @@
     let lab = "riesenie-" + str(kap) + "-" + str(n)
     [#metadata((id: id, lab: lab, riesenie: riesenie))<uloha-zadanie>]
     let ciel = query(label(lab))
-    custom-box(icon: "question", color: purple)[
+    block(breakable: false, width: 100%, custom-box(icon: "question", color: purple)[
       #block(below: 0.6em, sticky: true, text(weight: "bold", fill: purple.darken(20%))[Vyskúšajte si #id])
       #bez-prvej-zarazky(zadanie)
       #if ciel.len() > 0 {
@@ -255,7 +264,7 @@
         align(right, text(size: 0.85em, style: "italic", fill: purple.darken(20%),
           link(loc)[Riešenie je v prílohe na strane #strana.]))
       }
-    ]
+    ])
   }
 }
 
@@ -280,11 +289,11 @@
 //   #z-archivu[CIA, hlásenie z 8. mája 1952][...]       -- odtajnený spis
 //   #slovami-svedka[Oleg Gordijevskij, spomienky][...]  -- aktér, svedok
 // ---------------------------------------------------------------------
-#let _ukazka(nadpis, zdroj, body) = custom-box(icon: "report", color: eastern)[
+#let _ukazka(nadpis, zdroj, body) = block(breakable: false, width: 100%, custom-box(icon: "report", color: eastern)[
   #block(below: 0.6em, sticky: true, text(weight: "bold", fill: eastern.darken(20%), nadpis))
   #bez-prvej-zarazky(emph(body))
   #align(right, text(size: 0.9em)[-- #zdroj])
-]
+])
 #let z-pramena(zdroj, body) = _ukazka("Z prameňa", zdroj, body)
 #let z-archivu(zdroj, body) = _ukazka("Z odtajneného spisu", zdroj, body)
 #let slovami-svedka(zdroj, body) = _ukazka("Slovami svedka", zdroj, body)
@@ -465,7 +474,10 @@
   },
 )
 
-#let zoznam-map = outline(title: [Zoznam máp], target: figure.where(kind: "mapa"))
+#let zoznam-map = {
+  set par(first-line-indent: 0pt)
+  outline(title: [Zoznam máp], target: figure.where(kind: "mapa"))
+}
 
 // ---------------------------------------------------------------------
 // Číslovanie máp v tvare <kapitola>.<poradie> + reset na
@@ -528,10 +540,18 @@
     "prostriedok": "pro-strie-dok", "nezakrýva": "ne-za-krý-va",
     "precestoval": "pre-ces-to-val", "odcestoval": "od-ces-to-val", "pricestoval": "pri-ces-to-val",
     "prelistovať": "pre-lis-to-vať", "pozostalých": "po-zo-sta-lých", "pozostalí": "po-zo-sta-lí",
+    // kontrola Časti I
+    ..("ý", "á", "é", "ého", "ej", "om", "ú", "ých", "ým", "ými", "ému").map(k => (
+      ("takzvan" + k, "tak-zva-n" + k),
+      ("podvrhnut" + k, "pod-vrh-nu-t" + k),
+      ("dvojit" + k, "dvo-ji-t" + k),
+    )).flatten().chunks(2).to-dict(),
   )
   show regex("\\b(" + delenie.keys().join("|") + ")\\b"): it => text(hyphenate: false,
     delenie.at(it.text).replace("-", "\u{00AD}"))
-  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley)\\w*"): it => text(hyphenate: false, it.text)
+  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs)\\w*"): it => text(hyphenate: false, it.text)
+  // Sun-c' sa nesmie rozdeliť na spojovníku.
+  show regex("Sun-c\\b"): it => box(it.text)
   body
 }
 

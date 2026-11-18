@@ -33,3 +33,6 @@ Pozri [[pramene/kap04-pramene]]. Réalmont – rok sporný (1626/1628), v texte 
 
 ## Pôvodný zoznam na overenie
 Viedeň – Geheime Kabinettskanzlei (Logen), časy 7:00 a 9:30, predaj odpisov, zrušenie 1848; Rossignol a Réalmont 1628; Veľká šifra (587 čísiel slabík), Bazeries 1893, Bulonde a železná maska; Secret Office, Deciphering Branch 1703 (Edward Willes), Mazzini 1844; Alberti 1467, Vigenère 1586; Taxisovci; prešporský snem.
+
+## Kontrola Časti I (2026-11-18)
+Prešla šiestimi nezávislými kontrolami; jasné opravy a schválené body B urobené. Pozri [[kontroly/cast-1-prehlad]].

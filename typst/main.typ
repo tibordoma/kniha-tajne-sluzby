@@ -104,6 +104,8 @@
   style: "iso690-numeric-kniha.csl",
 )
 
+// Zoznamy máp, obrázkov a tabuliek patria aj do Obsahu.
+#show outline: set heading(outlined: true)
 #zoznam-map
 #listoffigures
 #listoftables

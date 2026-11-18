@@ -72,3 +72,11 @@
 - Rešerš: Wikipédia (en, de) – Geheime Kabinettskanzlei, Cabinet noir, Rossignol, Great Cipher, Bazeries, Iron Mask, Willes, Mazzini, Alberti, Vigenère, Kasiski. Wikimedia trvalo 429 → Albertiho kotúč nakreslený vlastným skriptom.
 - typst: ch04.typ, Vigenèrova tabuľka v Typste, úloha 4.1. Kniha 73 strán.
 - Ďalší krok: dohoda o roliach nezávislej kontroly Časti I (návrh poslaný autorovi).
+
+## [2026-11-18] kontrola | Časť I – šesť kontrol, opravy
+- Štyri kontroly prerušil limit; po obnovení dobehli všetky (fakty, jazyk, kryptológia, objektivita, čitateľ, štruktúra a sadzba). Správy v wiki/kontroly/, zlúčený prehľad poslaný autorovi.
+- Autor: B všetko okrem 22 a 25 (vysvetlené, čakajú) a 32 (drift.md – dohodnúť, pozor na tiky).
+- Urobené: vecné opravy (skytalé, nomenklátor, Knightley, Double Cross, Taxis, Stimson…), vyváženosť (Kadéš len z egyptskej strany, Arminius, Scipio, Bothwell, anglickí katolíci, Walsinghamovi obhajcovia, ŠtB, Snowden), prestavba „Prvé šifry“, Bagdad, koniec kap. 3, úloha 3.1 obrátená (čitateľ šifruje dovetok), Viedeň s ľuďmi a prípadom Carlson (Behre 1963), Kossuthov rámček vypustený, Histiaiov koniec, nové nadpisy, ~60 jazykových opráv.
+- Sadzba: nedeliteľné úlohy a rámčeky, zoznamy v Obsahu, číslo strany v zoznamoch, delenie slov, CSL (Prel., vyd., cit.). Kniha 75 strán, bez varovaní.
+- wiki: jazyk.md (vzorce z kontroly), rozhodnutia.md, pramene (Behre, SEB), stránky kapitol, index.
+- Ďalej: rozhodnúť body 22, 25, dohodnúť drift.md; potom technická kapitola 26 (Ucho v stene).
