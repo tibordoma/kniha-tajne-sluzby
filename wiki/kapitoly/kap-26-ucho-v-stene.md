@@ -27,7 +27,7 @@ Prvky: časová os (studená vojna + digitálny vek), karta prístroja, osobnos�
 | 26-10-erb-ai.jpg | pionieri odovzdávajú erb Harrimanovi (1945) | prijaté |
 | 26-11-objavenie-ai.jpg | objavenie 1952 | **pregenerovať** – ploštica bola v erbe, nie v stene; z okna Spaso House nevidno Kremeľ (nový prompt poslaný autorovi 2026-11-18) |
 | 26-12-watergate-ai.jpg | Frank Wills a páska na zámke | prijaté |
-| 26-13-termen-ai.jpg | Termen v šarage | prijaté (Termen v skutočnosti bez fúzov – nevadí pri „ako to mohlo vyzerať“) |
+| 26-13-termen-ai.jpg | Termen v šarage | prijaté (na fotografii z roku 1928 má Termen tiež fúzy – sedí) |
 
 ## Ako je napísaná (2026-11-18)
 Podkapitoly: Dar od pionierov · Hudobník v šarage · Mikrofón, energia, cesta von · Budova, ktorá počúvala · Páska na dverách · Lúč na okne a žiarovka · Proti uchu · Steny majú uši.
