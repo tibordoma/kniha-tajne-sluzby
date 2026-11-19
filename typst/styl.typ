@@ -322,7 +322,7 @@
 // ---------------------------------------------------------------------
 #let farba-filmu = rgb("#A23B72")      // slivkovo-purpurová -- film
 #let farba-knihy = rgb("#2C3E73")      // atramentová modrá -- román
-#let _fikcia-box(ikona, farba, nadpis, body) = grid(
+#let _fikcia-box(ikona, farba, nadpis, body) = block(breakable: false, width: 100%, grid(
   columns: (auto, 1fr),
   column-gutter: 0.75em,
   align: top + left,
@@ -337,7 +337,7 @@
     #block(below: 0.6em, sticky: true, text(weight: "bold", fill: farba.darken(15%), nadpis))
     #bez-prvej-zarazky(body)
   ],
-)
+))
 #let film-box(film, body) = _fikcia-box(_klapka(farba-filmu), farba-filmu, [Film a skutočnosť: #film], body)
 #let kniha-box(kniha, body) = _fikcia-box(_kniha(farba-knihy), farba-knihy, [Kniha a skutočnosť: #kniha], body)
 
@@ -415,7 +415,7 @@
 
 // Čo sa v tom istom čase dialo u nás (Uhorsko, Československo,
 // Slovensko) -- patrí skôr do bežného textu, rámček len výnimočne
-#let medzitym(body) = context ram(title: "Medzitým u nás", color: states.colors.get().primary)[#body]
+#let medzitym(body) = context block(breakable: false, width: 100%, ram(title: "Medzitým u nás", color: states.colors.get().primary)[#body])
 
 // Zhrnutie kapitoly
 // Zhrnutie sa nedelí cez stranu, aby sa čítalo naraz.
@@ -545,6 +545,9 @@
     "precestoval": "pre-ces-to-val", "odcestoval": "od-ces-to-val", "pricestoval": "pri-ces-to-val",
     "prelistovať": "pre-lis-to-vať", "pozostalých": "po-zo-sta-lých", "pozostalí": "po-zo-sta-lí",
     "roztiahnutými": "roz-tiah-nu-tý-mi", "roztiahnutý": "roz-tiah-nu-tý", "roztiahnuté": "roz-tiah-nu-té",
+    // kontrola Časti II
+    "Petrohrade": "Pe-tro-hra-de", "Petrohrad": "Pe-tro-hrad", "Petrohradu": "Pe-tro-hra-du",
+    "najúčinnejším": "naj-účin-nej-ším", "najúčinnejší": "naj-účin-nej-ší",
     // kontrola Časti I
     ..("ý", "á", "é", "ého", "ej", "om", "ú", "ých", "ým", "ými", "ému").map(k => (
       ("takzvan" + k, "tak-zva-n" + k),
@@ -554,7 +557,7 @@
   )
   show regex("\\b(" + delenie.keys().join("|") + ")\\b"): it => text(hyphenate: false,
     delenie.at(it.text).replace("-", "\u{00AD}"))
-  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs|Harriman|Averell|Weizmann|OpenStreetMap|Bezjian|Lipset|Termen|Theremin|Selectric)\\w*"): it => text(hyphenate: false, it.text)
+  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs|Harriman|Averell|Weizmann|OpenStreetMap|Bezjian|Lipset|Termen|Theremin|Selectric|Pinkerton|Warne|Račkovsk|Malinovsk|Bernstorff|Thomson|Masaryk|Frederick|Philadelph|Montgomer|Schulmeister|Tallmadge|Woodhull|Townsend|Zimmermann)\\w*"): it => text(hyphenate: false, it.text)
   // Sun-c' sa nesmie rozdeliť na spojovníku.
   show regex("Sun-c\\b"): it => box(it.text)
   body
