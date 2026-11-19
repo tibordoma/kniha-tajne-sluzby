@@ -1,0 +1,44 @@
+{{Short description|British military equipment factory}}
+{{for|Station IX of [[Stations of the Cross]] in Jerusalem|Via Dolorosa}}
+{{Use British English|date=September 2026}}
+{{Use dmy dates|date=April 2022}}
+'''Station IX''' (formerly known as the '''Inter-Services Research Bureau''') was a secret British [[Special Operations Executive]] factory making special weapons and equipment during [[World War II]].
+
+The small [[Welbike]] paratrooper's motorcycle and the [[Welrod]] assassination weapon were both products of the station.
+
+==Overview==
+Station IX was responsible for the development and production of weapons for the SOE, which supported agents and cells of resistance throughout occupied Europe. It was one of [[List of SOE establishments|several similar workshops and laboratories]] throughout England. Under its commanding officer Lt. Colonel [[John Dolphin]], and Chief of Scientific Research, Professor [[Dudley Maurice Newitt|D.M. Newitt]], secret research included military vehicles and equipment, explosives and technical sabotage, [[camouflage]], [[Biological warfare|biological]] and [[chemical warfare]].
+
+It was situated at a mansion called "[[The Frythe]]" about an hour's drive north from London near the village of [[Welwyn]]. This had been an exclusive hotel but was commandeered in August 1939 by the British [[Directorate of Military Intelligence (United Kingdom)|Directorate of Military Intelligence]]. In the grounds, small cabins and barracks functioned as laboratories and workshops.<ref name="Timelapse">{{cite web |url=http://www.timelapse.dk/soe.php |title=S.O.E. |website=Timelapse |access-date=2009-04-25}}</ref> Heavily guarded, the personnel included civilian scientists and craftsmen, (who like Dolphin received "war service" military rank) and military personnel from all three services, who all wore their own regimental badges and uniform.<ref name="Bowman">{{cite web |url=http://www.bbc.co.uk/ww2peopleswar/stories/14/a2096714.shtml |title=The War Years: Memories of Inter Services Research Bureau |date=1 December 2003 |website=BBC People's War |access-date=2009-04-25 |url-status=dead |archive-url=https://web.archive.org/web/20110211235543/http://www.bbc.co.uk/ww2peopleswar/stories/14/a2096714.shtml |archive-date=2011-02-11}}</ref>
+
+==Inventions==
+All machines developed for the SOE by Station IX at Welwyn were given prefix "Wel-".<ref>{{cite web |url=http://home.earthlink.net/~flyboyken/id15.html |title=WWII Welbikes |website=Fly Boy Ken |access-date=2009-04-26 |archive-date=6 June 2017 |archive-url=https://web.archive.org/web/20170606032444/http://home.earthlink.net/~flyboyken/id15.html |url-status=dead}}</ref> Dolphin was responsible for the [[Welbike]] and [[Welman submarine]] and led the development of the [[Welfreighter]]. One of the most productive and creative engineers attached to Station IX was [[Hugh Reeves|Major H. Q. A. Reeves]] who invented both the [[Welrod]] and the Sleevegun. He was also, among others, behind the silencer for the [[Sten gun]], fluorescent night sights, the Welgun and the Welbum. This was made clear in a document that was produced at the end of the war to ensure that the correct people were credited for their inventions.<ref>{{cite book |last1=Boyce |first1=Fredric |last2=Everett |first2=Douglas |name-list-style=amp |date=2003 |title=SOE: The Scientific Secrets |publisher=[[Sutton Publishing]] |isbn=978-0-75093-165-6}}</ref>
+
+* [[Welrod]] – a simplified pistol with a built-in [[suppressor|silencer]], designed as an assassination weapon for use by [[Irregular military|irregular]] forces and [[Resistance movement|resistance]] groups.<ref name=Flutter>{{cite journal |last=Flutter |first=Mark Murray |title=The Welrod .32 silent pistol |journal=Arms & Armour |volume=19 |issue=1 |date=30 May 2022 |issn=1741-6124 |doi=10.1080/17416124.2022.2063625 |pages=92–115 |url=https://www.tandfonline.com/doi/full/10.1080/17416124.2022.2063625 |access-date=5 February 2026|url-access=subscription }}</ref>
+* [[Welwand sleeve gun]] - a device attached to the forearm concealing a small firearm under a long-sleeved coat or jacket.<ref name=Flutter>{{cite journal |last=Flutter |first=Mark Murray |title=The Welrod .32 silent pistol |journal=Arms & Armour |volume=19 |issue=1 |date=30 May 2022 |issn=1741-6124 |doi=10.1080/17416124.2022.2063625 |pages=92–115 |url=https://www.tandfonline.com/doi/full/10.1080/17416124.2022.2063625 |access-date=5 February 2026|url-access=subscription }}</ref>
+* [[BSA Welgun|Welgun]] – a basic [[submachine gun]] designed to be simple and cost-effective
+* Normgun – the predecessor of the Welgun, rejected as being too expensive for mass-production 
+* [[Welbike]] – a small single-seat [[motorcycle]] designed to be air-dropped for use by paratroops
+* [[Motorised Submersible Canoe]] - an open submersible enabling a single [[frogman]] to carry out [[Clandestine operation|clandestine]] [[reconnaissance]] or [[sabotage]] missions
+* [[Welman submarine]] – a one-man British [[midget submarine]] designed for [[Military strike|attacks]] against enemy vessels. 
+* [[Welfreighter]] - a [[midget submarine]] developed for the purpose of landing and supplying agents behind enemy lines. 
+* Welbum - a device to provide motive power for parachutists who were dropped into water. It consisted of a streamlined metal container with an electric motor and battery inside which was harnessed to the back of the swimmer. Driven by a screw, it would travel silently for 2 miles at 2 knots.<ref>{{cite web |url=http://www.nationalarchives.gov.uk/documents/new_releases_feb2002_SOE_recs.pdf |title= Special Operations Executive Records Release |date=8 February 2002 |website=[[The National Archives (United Kingdom)|The National Archives]] |url-status=dead |archive-url=https://web.archive.org/web/20051025020900/http://www.nationalarchives.gov.uk/documents/new_releases_feb2002_SOE_recs.pdf |archive-date=2005-10-25}}</ref>
+
+==See also== 
+* [[Directorate of Miscellaneous Weapons Development]]
+* [[MD1]]
+
+==References==
+{{Reflist}}
+
+== External links ==
+* {{cite web |url=http://dudleynewitt.weebly.com |title=Biography of Professor Dudley Maurice Newitt, 1894-1980 |website=dudleynewitt.weebly.com}} Director of Scientific Research, SOE.
+
+{{Station IX devices}}
+
+{{coord|51|49|12|N|0|13|24|W|region:GB|display=title}}
+
+[[Category:Military history of Hertfordshire]]
+[[Category:Military research establishments of the United Kingdom]]
+[[Category:Research institutes in Hertfordshire]]
+[[Category:Special Operations Executive]]

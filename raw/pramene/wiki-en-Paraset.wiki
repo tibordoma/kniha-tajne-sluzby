@@ -1,0 +1,57 @@
+{{Short description|WW2 morse code transceiver radio system}}
+{{about|the British WW2 air-inserted clandestine radio|the Belgian cold war "Paraset"|RST-101}}
+{{Use dmy dates|date=September 2019}}
+[[File:Radiozenderontvanger van Groep Packard (coll. nr. 85559) Museon-Omniversum.jpg|thumb|right|250px|Paraset Mk.7 main components]]
+
+The '''Paraset''' was a small, low-power, [[vacuum tube|thermionic valve]], [[Continuous wave|CW]]-only [[radio]] [[transmitter]]-[[Receiver (radio)|receiver]] supplied to the [[Resistance movement|resistance]] groups in [[France]], [[Belgium]] and the [[Netherlands]] during [[World War II]].<ref>Armement Clandestin, France 1941-1944 by Pierre Lorain, 180 pages, Publication date: 01/01/1972.</ref>
+
+==History==
+The Paraset was one of the first successful miniaturized radio sets for [[United Kingdom|Britain]]'s [[Special Operations Executive]] which conducted [[espionage]] and other underground activities behind [[Germany|German]] lines during World War II.<ref>The Paraset Radio The story of a WWII Spy-Radio and How to Build a Working Replica By Hiroki Kato, AH6CY, {{ISBN|9781910193952}}</ref>
+
+The set, known as the '''Whaddon Mark VII''', was used for clandestine radio communication primarily in [[Norway]] and [[Europe]], developed at the [[Royal Signals]] Special Communications Unit workshops at [[Little Horwood]] and the workshops of [[Whaddon, Buckinghamshire|Whaddon Hall, Buckinghamshire]] under advice from Lieutenant Colonel Frederick W. Nicholls (SOE Director of Signals) in the early stages of World War II. The equipment is known as the "Paraset" because it was dropped by parachute insertion for field agents and resistance cells.<ref name="IWM">{{cite web|title=Transceiver Mk VII Paraset, British|url=http://www.iwm.org.uk/collections/item/object/30005321|publisher=UK Imperial War Museum|accessdate=5 July 2016}}</ref><ref name="Jensen2013">{{cite book|author=Peter R. Jensen|title=Wireless at War|url=https://books.google.com/books?id=9YFRAQAAQBAJ&pg=PT228|date=1 September 2013|publisher=Rosenberg Publishing|isbn=978-1-922013-84-2|pages=228–}}</ref><ref name="theparasetclub.co.uk">{{cite web|author1=G4GDR|author2=G3EFY|website=theparasetclub.co.uk|publisher=The Paraset Club|accessdate=5 July 2016|title=The Paraset Club|url=http://www.theparasetclub.co.uk|archiveurl=https://web.archive.org/web/20081011095739/http://www.theparasetclub.co.uk/|archivedate=2008-10-11}}</ref>
+
+A number of [[amateur radio]] operators build and operate replicas of the Paraset.<ref name="ARRL">{{cite web|last1=Arnold|first1=Richard|title=The First QRP* Ops|url=http://www.arrl.org/news/features/2007/12/18/1/?nc=1|website=[[ARRL]]|publisher=American Radio Relay League, Inc|accessdate=5 July 2016|archiveurl=https://web.archive.org/web/20090210175249/http://www.arrl.org/news/features/2007/12/18/1/?nc=1|archivedate=2009-02-10}}</ref><ref name="W7EKB">{{cite web|last1=Gordon|first1=Kenneth G.|title=The "Paraset" Suitcase Spy Transceiver of WWII|url=http://www.mines.uidaho.edu/~glowbugs/paraset.htm|website=Glowbugs|publisher=W7EKB|accessdate=5 July 2016|archiveurl=https://web.archive.org/web/20060830142514/http://www.mines.uidaho.edu/~glowbugs/paraset.htm|archivedate=2006-08-30}}</ref>
+
+==Users==
+*{{flagcountry|Belgium}}: [[Belgian Resistance]]
+*{{flagcountry|France}}: [[French Resistance]]
+*{{flagcountry|Netherlands}}: [[Dutch Resistance]] Ordedienst (OD) / Dutch [[stay-behind]] (Cold War)
+*{{flagcountry|Norway}}: [[Norwegian Resistance]]
+*{{flagcountry|United Kingdom}}: [[Special Operations Executive]] (SIS, MI6)
+
+==See also==
+*[[Amateur radio homebrew]]
+*[[List of amateur radio transceivers]]
+*[[QRP operation]]
+*[[Vintage amateur radio]]
+*[[Military Wireless Museum in the Midlands]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commonscat|Paraset}}
+*[https://www.iwm.org.uk/collections/item/object/30005321 Wireless Equipment, Transceiver Mk VII Paraset, British]
+*[https://www.facebook.com/groups/old.radio.group/posts/1852451285228738/ Whaddon Mk VII Paraset radio set used in WWII]
+*[https://www.radiomuseum.org/r/mil_gb_whaddon_radio_set_mk_vii_paraset.html Whaddon Radio Set Mk VII Paraset]
+*[https://www.radiomilitari.com/paraset.html RADIO SET Mk. VII "Paraset" year 1941]
+*[https://www.hamradiostore.co.uk/blog/unveiling-the-secrets-of-the-paraset-spy-radio Unveiling the Secrets of the Paraset Spy Radio]
+*[http://www.qsl.net/g4bxd/waddenmk7.jpg G4BXD ''Original Paraset photo'']
+*[http://www.qsl.net/ik0moz/paraset_eng.htm IK0MOZ ''Italian Paraset Project'']
+*[http://www.paraset.nl/ Paraset.nl Paraset project and info from The Netherlands]
+*[https://www.knightlites.org/projects/paraset/index.htm AE4IC PARASET - World War II Spy Transceiver]
+*[https://www.scribd.com/document/820255105/paraset-110910 WW2 Paraset Transceiver Project Guide]
+*[https://www.youtube.com/watch?v=1_9mBe76JW4 Paraset WW2 SPY Tranceiver]
+
+{{Amateur radio topics}}
+{{Clandestine radio topics}}
+{{Morse code}}
+
+[[Category:Amateur radio transceivers]]
+[[Category:Military radio systems]]
+[[Category:Special Operations Executive]]
+[[Category:Saboteurs]]
+[[Category:Guerrilla warfare]]
+[[Category:Clandestine radios]]
+[[Category:World War II British electronics]]
+[[Category:British military radio]]
