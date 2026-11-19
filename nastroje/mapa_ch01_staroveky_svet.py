@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from mapy import Mapa, CERVENA, TMAVA, KOREN
 
 m = Mapa("+proj=robin +lon_0=62 +datum=WGS84", (-6, 13, 126, 58), velkost=(16, 7.6))
-m.podklad()
+m.podklad(hranice=False)
 
 body = [
     # (lon, lat, popis, dx, dy, ha)
@@ -20,6 +20,6 @@ body = [
 for lon, lat, txt, dx, dy, ha in body:
     m.bod(lon, lat, txt, dx=dx, dy=dy, ha=ha, velky=True)
 
-m.nazov(64, 18, "Arabské more", velkost=6, voda=True)
+m.nazov(64, 18, "Arabské more", velkost=7, voda=True)
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch01", "01-01-mapa-staroveky-svet.svg"))
 print("ok")

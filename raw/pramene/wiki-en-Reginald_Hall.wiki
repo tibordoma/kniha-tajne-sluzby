@@ -1,0 +1,169 @@
+{{Short description|Royal Navy Admiral; Director of Naval Intelligence, and politician (1870–1943)}}
+{{For|the British endocrinologist|Reginald Hall (endocrinologist)}}
+{{Other people|William Hall}}
+{{Use dmy dates|date=March 2021}}
+{{Infobox military person
+| honorific_prefix = [[Admiral (Royal Navy)|Admiral]]
+| name             = Sir Reginald Hall
+| honorific_suffix = {{post-nominals|country=GBR|size=100%|KCMG|CB}}
+| image            = Admiral Reginald Hall, 1919.jpg
+| caption          = Admiral Hall in 1919
+| birth_date       = 28 June 1870
+| death_date       = 22 October 1943 (aged 73)
+| birth_place      = [[Britford]], Wiltshire
+| death_place      =
+| nickname         = Blinker
+| allegiance       = {{flag|United Kingdom}} / [[British Empire]]
+| branch           = {{navy|United Kingdom}}
+| service_years    = 1884–1919
+| rank             = 
+| units            = 
+| commands         = 
+| battles          = [[World War I]]
+| awards           = [[Knight Commander of the Order of St Michael and St George]] <br />[[Companion of the Order of the Bath]]<br />[[Order of the Rising Sun|Order of the Rising Sun, Gold and Silver Star]]
+| relatives        =  
+}}
+
+[[Admiral (United Kingdom)|Admiral]] '''Sir William Reginald Hall''' {{Post-nominals|country=GBR|size=100%|KCMG|CB}} (28 June 1870&nbsp;– 22 October 1943), known as '''Blinker Hall''', was the British [[Naval Intelligence Division (UK)|Director of Naval Intelligence]] from 1914 to 1919. Together with [[Alfred Ewing|Sir Alfred Ewing]], he was responsible for the establishment of the [[Royal Navy]]'s [[codebreaking]] operation, [[Room 40]], which decoded the [[Zimmermann telegram]], a major factor in the entry of the United States into World War I.
+
+== Early life ==
+Reginald Hall was born at [[Britford]], near Salisbury in Wiltshire, on 28 June 1870.<ref name=":0" /> He was the eldest son of [[Captain (Royal Navy)|Captain]] [[William Henry Hall]], the first head of Naval Intelligence, who had married the daughter of the Reverend George Armfield from Armley, Leeds.<ref name=":0" /> Hall decided on a naval career for himself when taken on a cruise on board {{HMS|Flamingo|1876|6}} by his father.<ref name=":0" />
+
+==Royal Navy career==
+Hall joined the training ship [[Britannia Royal Naval College|HMS ''Britannia'']] in 1884 and two years later was appointed to the armoured cruiser [[HMS Northampton (1876)|''Northampton'']]. After a year he was transferred to the ironclad battleship [[HMS Bellerophon (1865)|''Bellerophon'']] which was part of the [[North America and West Indies Station|North American Station]]. In 1889 he became acting sub-lieutenant before attending courses for his Lieutenant's examinations at Greenwich, the gunnery school and torpedo school, where he achieved first class grades in all five of the subjects. Now as Lieutenant he was posted to the [[China Station]] where he served on the flagship, the armoured cruiser [[HMS Imperieuse (1883)|''Imperieuse'']]. In 1892 he was recommended to train as a gunnery officer, which involved a course in mathematics at the [[Royal Naval College, Greenwich]], followed by a year's course at the gunnery school at [[HMS Excellent (shore establishment)|HMS ''Excellent'']], a shore establishment at [[Whale Island, Hampshire|Whale Island]], Portsmouth. Having qualified, he remained for a year on the staff.<ref name=":0">James pp. 2–5</ref>
+
+In 1894 Hall married Ethel Wootton de Wiveslie Abney, daughter of Sir William.<ref>{{cite book|last=James|first=William Milbourne|title=The code breakers of Room 40: the story of Admiral Sir William Hall, genius of British counter-intelligence|year=1956|publisher=St. Martin's Press|pages=5|url=https://books.google.com/books?id=Vc4DAAAAMAAJ&q=Ethel+de+Wiveslie|edition=Reprint|author-link=William Milbourne James|accessdate=30 January 2013}}</ref> The engagement had begun when he was aged 19, five years before, but at the time this was considered a young age for a naval officer to get married. In 1895 he was appointed as gunnery lieutenant on the cruiser [[HMS Australia (1886)|''Australia'']] where he served for two years before being appointed to the senior staff at Whale Island. He was promoted to [[Commander (Royal Navy)|commander]] 1 January 1901, in recognition of services with naval forces in South Africa,<ref>{{London Gazette |issue=27263 |date=4 January 1901 |page=82 }}</ref> and later served on the battleship [[HMS Magnificent (1894)|''Magnificent'']], flagship of the second in command of the [[Channel Fleet]].<ref>James p. 5</ref>
+
+In 1904 he became commander of the [[Pre-dreadnought battleship|pre-dreadnought]] battleship [[HMS Cornwallis (1901)|''Cornwallis'']] which was commissioning with a new crew to operate in the Mediterranean. Hall had a reputation as a strict disciplinarian with an ability to get the best out of a crew, so he was given some of the worst sailors to bring up to scratch. A trick of disaffected sailors was to remove gunsights and throw them overboard, and indeed this happened. Hall instructed the master at arms to look out for two sailors who had previously been friends but who now avoided each other. He took one, told him that the other had confessed they had removed the sights, and the sailor duly confessed. Behaviour on board improved. Although Hall imposed discipline strictly, he also showed concern for the men he commanded and for their welfare, which was unusual for that time. He took particular care for the boys and junior seamen.<ref>James pp. 5–6</ref>
+
+In December 1905 he was promoted to captain and appointed by the First Sea Lord, Sir [[John Fisher, 1st Baron Fisher|John Fisher]], as Inspecting Captain of the new Mechanical Training Establishments, which Fisher had established to give engineering training to ordinary sailors (1906–7). He was next appointed captain of the cadet training ship [[HMS Wellesley (1815)|HMS ''Cornwall'']]. Although not a conventional warship, this now involved Hall in intelligence work. The ship visited foreign ports, particularly in Germany which was now seen as the navy's greatest potential enemy. In the summer of 1909, Hall started a tour of the [[Baltic Sea]] with a long list of places to investigate.<ref name="b226">{{cite journal | last=Nudd | first=Derek | title=Training, Diplomacy and Espionage: The curious cruise of HMS Cornwall, 1909 | journal=The Mariner's Mirror | volume=111 | issue=4 | date=2025-10-02 | issn=0025-3359 | doi=10.1080/00253359.2025.2578097 | pages=441–451 | url=https://www.tandfonline.com/doi/full/10.1080/00253359.2025.2578097 | access-date=2026-04-23| url-access=subscription }}</ref> The cruise involved entertaining and welcoming on board royalty and other officials, including Kaiser [[Wilhelm II]], Queen [[Maud of Wales]] and [[Princess Margaret of Connaught]].<ref name="b226"/> However, naval officers onboard also engaged in the covert reporting of fortifications and beaches for amphibious landing.<ref name="b226"/> In Kiel he was tasked with discovering how many slips had been constructed for building large vessels. To do this he devised a ruse with the help of the Duke of Westminster, who was visiting the port and agreed to lend his motor boat for the task. Hall and a couple of officers dressed down as sailors and took the yacht on a full speed circuit of the harbour, pretending to break down by the naval dockyard. A concealed camera was then used to take photographs of the installations. More information was discovered by careful questions ashore.<ref>James pp. 7–8</ref>
+
+In 1910 two officers, Lieutenant Brandon and Captain [[Bernard Frederick Trench]], who had been part of Hall's crew gathering intelligence, were sent on a 'holiday' in Germany to collect information about coastal defences by Captain Regnart of the intelligence division. The two were captured and served two-and-a-half years of a four-year sentence, before being pardoned in May 1913 as part of a visit by King [[George V]] to Germany. The admiralty then denied any responsibility for what had happened to the pair and their considerable financial loss as a result. When appointed director of intelligence, Hall arranged for them to be compensated.<ref>James p. 8</ref>
+
+Hall was appointed to the armoured cruiser ''[[HMS Natal (1905)|Natal]]'' following the death of her captain, F.C.A. Ogilvy. Ogilvy had obtained a high reputation for his ship which had beaten all records at gunnery but Hall managed to step into Ogilvy's place, retaining the confidence of the crew and bettering the gunnery record the following year. His reputation for unorthodox treatment of his men continued to grow, making it his business to reform recalcitrant sailors rather than simply punishing them. He had the knack of threatening men with punishments he could not deliver (such as dismissal from the service) if they did not reform, and succeeded. ''Natal'' was called upon to assist a sailing ship, the ''Celtic Race'', which had lost most of her sails in a storm and was in danger of sinking. Despite the risk to his own ship, he escorted ''Celtic Race'' into Milford Haven. He was rewarded by the owners and underwriters, being presented with a silver table centrepiece by the Lord Mayor of Liverpool on their behalf.<ref>James pp. 10–14</ref>
+
+From 1911 to 1913 he served as assistant to the [[Third Sea Lord|Controller]] of the Royal Navy.
+
+In 1913 he became captain of the [[battlecruiser]] ''[[HMS Queen Mary|Queen Mary]]''. When he took over he was asked to take part in an experiment by the Admiralty to dispense with ships' police, transferring their duties to petty officers. He also introduced an innovation of his own, to divide the ship's crew into three watches rather than the customary two. Hall believed that in the war with Germany which he expected, it would be impossible to run a ship continuously with just two watches. The change attracted much ridicule but when war came it was adopted on all large ships. A religious man, he arranged that a chapel was provided on board the ship, and this innovation too was adopted generally. He felt it important that the authority of petty officers should be boosted, and he did this by improving their quarters. He arranged for washing machines on board, for the convenience of the officers who no longer had to pay for laundry ashore, and to the benefit of sailors who were 'tipped' to carry out the washing. He introduced a bookshop on board, and the navy's first shipboard cinema. Inadequacies in the water supply meant that it took an hour for all the stokers to finish washing after duty: Hall insisted that his engineers find a solution to provide enough hot water that they could all wash in 15 minutes, giving them more free time. These changes too became standard. Hall was criticised for being too soft with his crews, but his requirements for discipline were not relaxed. Rather, he believed that reward was necessary as well as punishment. Living conditions in society were improving generally and he believed the Navy must keep pace with standards ashore.<ref>James pp. 14–18</ref>
+
+''Queen Mary'' took part in the battlecruiser squadron's visit to [[Kronstadt]], where the fleet officers and sailors were entertained by the Russian royal family, and a lavish ball was held on board ship as the culmination of the visit. It was the last such visit before World War I commenced and the battlecruisers transferred to their initial wartime base at [[Scapa Flow]]. Ships spent long periods at sea, before the strategic situation became clearer and the fear of immediate German raids diminished. ''Queen Mary'' took part in the [[Battle of Heligoland (1914)|Battle of Heligoland Bight]], where the battlecruisers were called upon to support a raid by destroyers and cruisers against German patrol ships operating off Heligoland. The raid was hailed as a British success, although behind the scenes it was marred by poor communications between the British forces involved.<ref>James p. 20</ref>
+
+Hall's health had deteriorated under the stress of continuous sea service, and after three months matters had reached the point where he was obliged to request posting away from the ship.
+
+==Director of the Intelligence Divisions==
+His seagoing career cut short by ill-health, Hall was appointed [[Naval Intelligence Division (United Kingdom)|Director of the Intelligence Division]] (DID) by the [[British Admiralty|Admiralty]] in October 1914, replacing Captain [[Henry Oliver]]. According to Oliver, Hall's wife wrote to him on behalf of her husband requesting that he replace Oliver in the Intelligence Division.<ref>{{cite book |title=Room 40 |last=Beesly |page=36 }}</ref> Hall served as DID (the title eventually reverted to the pre-1911 "DNI") until January 1919, when he retired from active duty. It turned out to be a fortunate appointment, for he was responsible for building up the naval intelligence organization during the war, encouraged codebreaking and radio-intercept efforts, and provided the fleet with good intelligence, making the division the pre-eminent British intelligence agency during the war. He also encouraged cooperation with other British intelligence organizations, such as [[MI5]] (under [[Vernon Kell]]), [[MI6]] (under [[Mansfield Smith-Cumming]]) and the [[Special Branch (Metropolitan Police)|Special Branch]] of [[Scotland Yard]] (under [[Basil Thomson]]).
+
+===Ireland===
+
+====Easter Rising====
+Thanks to intercepts from Room 40, Hall was instrumental in the interception of the steamer ''[[SS Libau|Aud]]'', which was carrying German arms to Ireland, on 21 April 1916 by [[HMS Bluebell (1915)|HMS ''Bluebell'']].  That morning the man who had organised the arms shipment, Sir [[Roger Casement]], was arrested in [[Tralee Bay]] after disembarking from a German U-Boat. Hall was aware that the [[Easter Rising]] was to take place in [[Dublin]], but refused to reveal his sources, so that when information of the rising reached the government its authenticity was questioned. Hall interrogated Casement and allegedly refused him the opportunity to make a public demand for the cancellation of the uprising.<ref>{{cite book |title=Her Majesty's Secret Service |last=Andrew |page=247}}</ref>
+
+===='German Plot'====
+When the United States broke off diplomatic relations with Germany, intercepted traffic between the US German legation and Berlin dried up as a key source of British intelligence. Less reliable information was used by intelligence chiefs including Admiral Hall, such as 'spy-obsessed loyalist residents in Ireland'. The mass arrests of known [[Sinn Féin]] activists, following the discovery of a spurious [[German Plot (Ireland, May 1918)|'German Plot']] in Ireland has been interpreted as:
+<blockquote>
+a striking illustration of the apparent manipulation of intelligence in order to prod the Irish authorities into more forceful action...when the British Government was unable to provide convincing evidence of a 'German Plot', nationalist Ireland concluded that it had been invented as retribution for the defeat of conscription.'
+</blockquote>
+In that analysis, Irish public opinion was wrong. Based on the faulty intelligence information made available to them, 'British ministers sincerely believed the threat was real'.<ref>{{cite book|last=McMahon|first=Paul|title=British spies and Irish rebels: British intelligence and Ireland, 1916–1945 |publisher=Boydell Press|year=2008|volume=1 History of British intelligence |pages=23–24|isbn=978-1-84383-376-5|url=https://books.google.com/books?id=vAF8TMJhyKsC&q=%22Hall+and+Thomson+first+persuaded+the+British+cabinet%22&pg=PA24}}</ref>
+
+===German counter-intelligence===
+Room 40's decryptions also led to the capture of Captain [[Franz von Rintelen]], a veteran [[field agent]] in the  [[Nachrichten-Abteilung|intelligence wing]] of the [[German Imperial Navy]], who had operated covertly in the still neutral United States and, among many other things, had financed and encouraged strikes by anti-war [[labor union]]s, attempted a [[hostile takeover]] of the [[DuPont|Du Pont]] corporation, and firebombed munitions ships and armaments factories.
+
+In 1917, Hall was awarded the Japanese [[Order of the Rising Sun|Order of the Rising Sun, Gold and Silver Star]], which represents the second highest of eight classes associated with the award.<ref>Order of the Rising Sun, conferred 1917 -- {{London Gazette|issue=30363|supp=y|page=11322|date=30 October 1917}}</ref> In that same year, he was promoted to [[rear-admiral]].  He was knighted in 1918 and was promoted to [[vice-admiral]] in 1922 and to full [[admiral]] in 1926, both on the retired list.
+
+==Political career==
+
+Upon retirement Hall served as a [[Conservative Party (UK)|Conservative]] [[Member of Parliament (United Kingdom)|Member of Parliament]] (MP) for [[Liverpool West Derby (UK Parliament constituency)|Liverpool West Derby]] from 1919 to 1923, then for [[Eastbourne (UK Parliament constituency)|Eastbourne]] 1925–1929. As an MP, in 1919 he and a group of industrialists founded a group to counter subversive actions against free enterprise known as National Propaganda, which was later renamed the [[Economic League (UK)|Economic League]]. Even in the [[British House of Commons|House of Commons]] he was still said to be involved in the [[Zinoviev letter]] affair in 1924, which led to the victory of the Conservatives in the [[1924 United Kingdom general election|general election of that year]]. In the 1920s and 1930s he travelled extensively in the United States to give lectures on intelligence gathering matters.
+
+== Later life ==
+Too old to return to active service on the outbreak of World War II, Hall nevertheless served in the [[British Home Guard|Home Guard]] until his death.
+
+Despite his retirement from military and political life, Hall by the late 1930s had been identified as an important target person by the National Socialist police apparatus: in early 1940 the [[Reichssicherheitshauptamt]] in Berlin, the headquarters of the intelligence service of the SS, added his name to the [[Sonderfahndungsliste G.B.]], a list of people residing in Britain, whom the Nazi leadership and/or its intelligence service regarded as particularly important or (from their point of view) dangerous and who for that reason were slated to be tracked down and apprehended with heightened priority by special task forces of the SS, that were to follow on the heels of the occupying forces in case of a successful invasion of the British islands by the Wehrmacht.<ref>[https://www.forces-war-records.co.uk/hitlers-black-book/person/1296/sir-reginald-hall/ Entry on William Reginald Hall on the Sonderfahndungsliste G.B. (reproduced on the website of the Imperial War Museums in London)].</ref>
+
+Hall was described by the U.S. Ambassador to the [[Court of St. James's]] [[Walter Hines Page|Walter Page]] as a "clear case of genius", while American attaché Edward Bell described him as "a perfectly marvelous person but the coldest-hearted proposition that ever was – he'd eat a man's heart and hand it back to him."
+
+== Personal life ==
+Hall was known as "Blinker" on account of a chronic facial twitch,<ref>James p.xxiv</ref> which caused one of his eyes to "flash like a Navy signal lamp". Such a twitch is thought to be symptomatic of a mild form of [[dyspraxia]].
+
+==Honours and awards==
+* [[Knight Commander of the Order of St Michael and St George]]
+* [[Companion of the Order of the Bath]]
+* [[Order of the Rising Sun|Order of the Rising Sun, Gold and Silver Star]] (Japan)
+* Commander of the [[Order of St. Maurice and St. Lazarus]] (Italy)<ref name=nhlg>{{cite web | last = Smith
+ | first = Gordon
+ | title = FOREIGN DECORATIONS AWARDED TO ROYAL NAVY, London Gazette editions January 1918-December 1920
+ | work = Naval-History.Net
+ | date = 29 December 2010
+ | url = http://www.naval-history.net/WW1NavyBritishLGDecorations1918Foreign.htm
+ | accessdate =1 July 2011 }}
+</ref>
+* Commander of the [[Legion of Honour]] (France)<ref name=nhlg />
+* [[Navy Distinguished Service Medal]] (USA)<ref name=nhlg />
+* Grand Officer of the [[Order of the Crown of Italy]]<ref name=nhlg />
+
+==Notes==
+{{Reflist}}
+
+==References==
+*{{cite book |last=Andrew |first=Christopher |author-link=Christopher Andrew (historian) |title=Her Majesty's Secret Service: The Making of the British Intelligence Community |year=1986 |publisher=Viking |location=New York |isbn=0-670-80941-1 |url-access=registration |url=https://archive.org/details/hermajestyssecre00andr }}
+*{{cite book |last=Beesly |first=Patrick |title=Room 40: British Naval Intelligence 1914–1918 |year=1982 |publisher=Oxford University Press |location=London |isbn=0-19-281468-0 }}
+*{{cite book |last=James |first=Admiral Sir William |title=The Eyes of the Navy: A Biographical Study of Admiral Sir Reginald Hall |url=https://archive.org/details/eyesofnavybiogra0000jame |url-access=registration |year=1955 |publisher=Methuen & Co. |location=London |via=Internet Archive}}
+*{{cite book |last=Ramsay |first=David |title='Blinker' Hall: Spymaster: The Man who Brought America into World War I |year=2008 |publisher=The History Press |location=Stroud |isbn=978-1-86227-465-5 |url-access=registration |url=https://archive.org/details/blinkerhallspyma0000rams }}
+*{{cite book|title=A Clear Case of Genius: Admiral Sir Reginald 'Blinker' Hall's Autobiography'|year=2017|publisher=The History Press|location=Stroud}}
+
+==External links==
+*[https://archivesearch.lib.cam.ac.uk/repositories/9/resources/1602 The Papers of William Reginald Hall] are held at [[Churchill Archives Centre]] in Cambridge and are accessible to the public.
+* {{DP-xlink|http://dreadnoughtproject.org/tfs/index.php/William_Reginald_Hall}}
+*[http://www.firstworldwar.com/bio/hall.htm First World War.com - ''Who's Who'' entry]
+* {{Hansard-contribs | admiral-sir-william-hall | Sir William Hall }}
+* {{Rayment-hc|external links=y|date=March 2012}}
+
+{{s-start}}
+{{s-mil}}
+{{s-bef|before=[[Henry Oliver]]}}
+{{s-ttl|title=[[Naval Intelligence Division (United Kingdom)|Director of Naval Intelligence]]|years=1914–1919}}
+{{s-aft|after=[[Hugh Sinclair]]}}
+|-
+{{s-par|uk}}
+{{succession box
+  | title  = [[Member of Parliament (United Kingdom)|Member of Parliament]] for [[Liverpool West Derby (UK Parliament constituency)|Liverpool West Derby]]
+  | years  = [[1919 Liverpool West Derby by-election|1919]]–[[1923 United Kingdom general election|1923]]
+  | before = Sir [[F. E. Smith, 1st Earl of Birkenhead|F. E. Smith]]
+  | after  = [[Sydney Jones (businessman)|Sydney Jones]]
+}}
+{{succession box
+  | title  = [[Member of Parliament (United Kingdom)|Member of Parliament]] for [[Eastbourne (UK Parliament constituency)|Eastbourne]]
+  | years  = [[1925 Eastbourne by-election|1925]]–[[1929 United Kingdom general election|1929]]
+  | before = Sir [[George Lloyd, 1st Baron Lloyd|George Lloyd]]
+  | after  = [[Edward Marjoribanks (Conservative politician)|Edward Marjoribanks]]
+}}
+{{s-ppo}}
+{{succession box|title=Principal Agent of the [[Conservative Party (UK)|Conservative Party]]|years=1923 – 1924|before=[[Sir Malcolm Fraser, 1st Baronet|Sir Malcolm Fraser]]|after=[[Herbert Blain]]}}
+{{s-end}}
+{{Directors of Naval Intelligence}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Hall, Reginald}}
+[[Category:1870 births]]
+[[Category:1943 deaths]]
+[[Category:Graduates of the Royal Naval College, Greenwich]]
+[[Category:19th-century Royal Navy personnel]]
+[[Category:British anti-communists]]
+[[Category:Military personnel from Salisbury]]
+[[Category:Royal Navy admirals of World War I]]
+[[Category:Directors of Naval Intelligence]]
+[[Category:Conservative Party (UK) MPs for English constituencies]]
+[[Category:UK MPs 1918–1922]]
+[[Category:UK MPs 1922–1923]]
+[[Category:UK MPs 1924–1929]]
+[[Category:British Home Guard officers]]
+[[Category:Knights Commander of the Order of St Michael and St George]]
+[[Category:Companions of the Order of the Bath]]
+[[Category:Recipients of the Order of the Rising Sun, 2nd class]]
+[[Category:Commanders of the Order of Saints Maurice and Lazarus]]
+[[Category:Commanders of the Legion of Honour]]
+[[Category:Recipients of the Navy Distinguished Service Medal]]
+[[Category:Members of the Parliament of the United Kingdom for Liverpool constituencies]]
+[[Category:Foreign recipients of the Distinguished Service Medal (United States)]]
+[[Category:People of the Easter Rising]]
+[[Category:World War I spies for the United Kingdom]]

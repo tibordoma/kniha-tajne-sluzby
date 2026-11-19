@@ -79,16 +79,46 @@ class Mapa:
             x, y = poly.exterior.xy
             self.ax.fill(x, y, **kw)
 
-    def podklad(self, zvyraznit=(), zvyraznenie=None):
+    def podklad(self, zvyraznit=(), zvyraznenie=None, hranice=True):
+        """hranice=False: bez dnešných štátnych hraníc (staroveké mapy)."""
         k = krajiny()
         for kod, g in k.items():
-            self._polygon(g, facecolor=SUS, edgecolor=SUS_HRANICA, linewidth=0.35, zorder=1)
+            self._polygon(g, facecolor=SUS, edgecolor=SUS_HRANICA if hranice else SUS, linewidth=0.35, zorder=1)
         if zvyraznit:
             spolu = unary_union([k[c] for c in zvyraznit if c in k])
             self._polygon(spolu, facecolor=zvyraznenie or ZVYRAZNENIE, edgecolor=TMAVA,
                           linewidth=0.8, zorder=2)
         for f in nacitaj("ne_50m_lakes"):
             self._polygon(shape(f["geometry"]), facecolor=VODA, edgecolor="none", zorder=3)
+
+    def podklad_10m(self):
+        """Podrobná súš (Natural Earth 1:10m) bez hraníc -- pre malé výrezy (pobrežia, zálivy)."""
+        for f in nacitaj("ne_10m_land"):
+            self._polygon(shape(f["geometry"]), facecolor=SUS, edgecolor=SUS_HRANICA, linewidth=0.35, zorder=1)
+
+    def rieky(self, nazvy, mierka="50m", sirka=0.9):
+        """Vybrané rieky podľa anglického názvu (Natural Earth name)."""
+        for f in nacitaj("ne_%s_rivers_lake_centerlines" % mierka):
+            if f["properties"].get("name") not in nazvy:
+                continue
+            g = shape(f["geometry"]).intersection(self.orez)
+            for ln in getattr(g, "geoms", [g]):
+                if ln.geom_type != "LineString" or ln.is_empty:
+                    continue
+                xs, ys = zip(*[self.p(x, y) for x, y in ln.coords])
+                self.ax.plot(xs, ys, color="#B9CBD8", linewidth=sirka, zorder=3, solid_capstyle="round")
+
+    def hranice_statov(self, krajina="USA", sirka=0.6):
+        """Hranice štátov či provincií (ne_50m_admin_1_states_provinces_lines) – tenká prerušovaná čiara."""
+        for f in nacitaj("ne_50m_admin_1_states_provinces_lines"):
+            if f["properties"].get("ADM0_A3") != krajina:
+                continue
+            g = shape(f["geometry"]).intersection(self.orez)
+            for ln in getattr(g, "geoms", [g]):
+                if ln.geom_type != "LineString" or ln.is_empty:
+                    continue
+                xs, ys = zip(*[self.p(x, y) for x, y in ln.coords])
+                self.ax.plot(xs, ys, color="#A89F92", linewidth=sirka, linestyle=(0, (3, 2)), zorder=2)
 
     def trasa(self, body, farba=CERVENA, sirka=1.6, styl="-", sipka=True, zorder=6):
         """body: zoznam (lon, lat); kreslí sa po hlavnej kružnici medzi bodmi."""
@@ -229,7 +259,7 @@ class PlanMesta(Mapa):
         for xx in (x, x + metrov):
             self.ax.plot([xx, xx], [y - 25, y + 25], color=TEXT, linewidth=0.8, zorder=10)
         popis = f"{metrov} m" if metrov < 1000 else f"{metrov // 1000} km"
-        self.ax.text(x + metrov / 2, y + 45, popis, ha="center", va="bottom", fontsize=7, color=TEXT, zorder=10)
+        self.ax.text(x + metrov / 2, y + 45, popis, ha="center", va="bottom", fontsize=7.5, color=TEXT, zorder=10)
 
     def popis_ulice(self, lon, lat, text, uhol=0, velkost=6.5):
         x, y = self.p(lon, lat)

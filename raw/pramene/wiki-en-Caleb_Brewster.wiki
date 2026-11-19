@@ -1,0 +1,95 @@
+{{short description|American Revolutionary War spy}}
+{{Infobox spy
+| name = Caleb Brewster
+| nickname = 
+| image = 
+| caption = 
+| allegiance = United States
+| service_branch = [[Continental Army]] <br /> [[United States Revenue Cutter Service|U.S. Revenue-Marine]]
+| service_years  = 
+| code_name1 =725
+| birth_name = Caleb Brewster
+| birth_date = {{Birth date|1747|09|12}}
+| birth_place = [[Setauket, New York]]{{sfnp|''Caleb Brewster Papers, 1755–1976''}}
+| death_date = {{Death date and age|1827|02|13|1747|09|12}}
+| death_place = [[Black Rock, Connecticut]]{{sfnp|''Caleb Brewster Papers, 1755–1976''}}
+| death_cause = 
+| burial_place = Fairfield Cemetery, Fairfield, Connecticut
+| nationality = 
+| religion = 
+| residence = 
+| parents = 
+| spouse = Anne Lewis
+| children = 8
+}}
+'''Caleb Brewster''' (September 12, 1747 – February 13, 1827) was an officer in the Continental Army and member of the [[Culper Ring|Culper spy ring]] during the [[American Revolutionary War]], reporting to General [[George Washington]] through Major [[Benjamin Tallmadge]]. He carried messages across [[Long Island Sound]] between Major Tallmadge and the ring's main spies on [[Long Island, New York]], and in [[New York City]]. He also made direct reports to Washington concerning naval activities in the New York City area.{{sfnp|Pennypacker|1939|pp=191–193}}
+
+==Personal life==
+Brewster was born in [[Setauket, New York]],{{sfnp|''Caleb Brewster Papers, 1755–1976''}} a hamlet of [[Brookhaven, New York|Brookhaven]].{{sfnp|Mather|1913|pp=278&ndash;279}} After the Revolutionary War, he was a blacksmith, an officer in the [[United States Revenue Cutter Service]] for 20 years, and a farmer.  He was a descendant of Francis Brewster II, [[barber-surgeon]] of Castle Bristol, who died, presumably, on the Phantom Ship in 1646-1647 and was the son of Francis Brewster I of [[Wrentham Hall]] in [[Wrentham, Suffolk|Wrentham]], [[Suffolk]], [[yeoman]], who died 1632 in [[Bristol]], [[Kingdom of England|England]]. Additionally, he was a descendant of [[William Brewster (Mayflower passenger)|William Brewster]] who arrived on the [[Mayflower]] in 1620.{{sfnp|Pennypacker|1939|p=285}}
+
+==Culper Ring==
+{{Main|Culper Ring}}
+Major [[Benjamin Tallmadge]] convinced [[General George Washington]] on August 25, 1778, that [[Abraham Woodhull]] of Setauket, Long Island, would make a good agent to gather intelligence in New York City, the British Army's headquarters and base of operations during the American Revolutionary War.{{sfnp|Rose|2007|p=75}}  Woodhull and [[Robert Townsend (spy)|Robert Townsend]] were the main agents in the Ring, alias "Samuel Culper, Sr." and "Samuel Culper, Jr." respectively.{{sfnp|Rose|2007|p=75}} Brewster was recruited to carry messages between Woodhull and Tallmadge,{{sfnp|Rose|2007|p=101}} running regular trips in [[Whaleboat War|whaleboats]] across the Sound on a variety of smuggling and military missions.
+
+Brewster agreed to command the boat service only under the condition that he be allowed to select his own boat crews.<ref>{{Cite book |last=Baker |first=Wesley L. |title=Dickerson and Dickinson descendants of Philemon Dickerson of Southold, Long Island |publisher=Adams Press |year=1978 |location=Chicago |publication-date=1978 |pages=594}}</ref> He chose several men from eastern Long island, including half-brothers David and Benjamin Dickerson who were on active duty in another command within the Continental Army. At one point, the Dickersons, along with several others of Brewster’s crew, were suddenly recalled to their original commands. General Washington stepped in personally to retrieve them via a personal note that highlights the importance of the operation: “To Brigadier General James Clinton, Headquarters, Nov 8, 1778, Dear Sir: I am informed by General Scott that some boatmen belonging to your brigade who were employed by Lt. Brewster in navigating from the main to L I have been remanded to their regiments, in consequence of which a service of a particular nature is very much impeded if not entirely stopped. The names of the men Gen. Scott tells me are David Dickinson, Focanah Hawkins, Benja. Dickinson, Jonathan Kinner & Joshua Davis. I beg that you will order them back to their late duty under a careful & attentive sergeant.”<ref>{{Cite book |last=Fitzpatrick |first=John C. |title=Writings of George Washington, Vol 13, p 216 cited in Baker, W. p. 610. |date= |year=1936}}</ref>
+
+[[Anna Strong (spy)|Anna Strong]]'s role in the Ring was to signal Brewster that a message was ready, according to widely accepted local and family tradition. She did this by hanging a black petticoat on her clothesline at Strong Point in Setauket, which Brewster could see from a boat in the Sound and Woodhull could see from his nearby farm.{{sfnmp|Baker|2014|1p=124|Nelson|2011b|2p=763|Naylor|2012|3p=[https://books.google.com/books?id=VQsKfBQhSpcC&pg=PA38 38]}} She would add several handkerchiefs for one of six coves where Brewster would bring his boat and Woodhull would meet him.{{sfnmp|Hunter|2013|1p=42|Owen|2002|2p=21|Brady|2013|3p=172}}
+
+In February 1778, Brewster sent a message of his own through the Culper channel that described flat-bottomed boats being built in New York that could be used to ferry troops, and [[Loyalist (American Revolution)|Loyalist]] privateers being outfitted.{{sfnp|Rose|2007|p=103}} On another trip, he was waiting for Woodhull in Anna Strong's back garden{{sfnp|Phelps|2013|p=529}}{{sfnp|Rose|2007|p=234}} when he surprised a passing British lieutenant. Brewster pulled him off his horse and had the opportunity to capture or kill him,{{sfnp|Rose|2007|p=234}} but he refrained from doing either to avoid drawing suspicion on Anna as a member of the Ring, and instead pretended that he and his men were thieves.{{sfnp|Phelps|2013|p=529}}{{sfnp|Rose|2007|p=234}}
+
+== Other Military Service During the War ==
+Brewster also participated in several military actions as a [[Continental Army]] officer serving under [[Benjamin Tallmadge|Tallmadge]]. In November 1780, Brewster secured vital intelligence from [[Abraham Woodhull|Woodhull]] detailing the limited provisions available to the Loyalist forces inside the Fort St. George, which guarded southern [[Long Island]]. On his way back to [[Connecticut]] to deliver the intelligence, Brewster captured a [[Loyalist (American Revolution)|Loyalist]] ship and crew, delivering them under guard to [[New Haven, Connecticut|New Haven]].{{sfnp|Pennypacker|1939|pp=191–193}} On November 23, Brewster took part in the successful [[Battle of Fort St. George]], leading one of three assault forces under [[Benjamin Tallmadge|Tallmadge's]] command.{{sfnp|Pennypacker|1939|pp=191–193}}
+
+In February 1781, while on patrol off the coast of [[Connecticut]], Brewster captured a [[Loyalist (American Revolution)|Loyalist]] boat and its crew, which included several men who had previously been convicted by Patriot civil authorities for illegal trade with the British in [[New York City]]. Brewster noted that they had been sentenced to serve hard labor in the mines of Connecticut, but had escaped.{{sfnp|Pennypacker|1939|pp=273–274}}
+
+In December 1782, Brewster led a naval engagement against a group of armed British barges in [[Long Island Sound]]. Known as the "Spy Boat Fight," both sides engaged in hand-to-hand combat, and, in the course of the fighting, Brewster was shot in the chest. His wounds ended his active military service, and Brewster formally retired from military service in 1783. Years later, he applied to the federal government for pension relief, based on these injuries he sustained during the war.<ref>{{Cite web |last=Weaver |first=Philip D. |date=2023-11-30 |title=Caleb Brewster's Spy Boat Boys |url=https://allthingsliberty.com/2023/11/caleb-brewsters-spy-boat-boys/ |access-date=2026-02-06 |website=Journal of the American Revolution |language=en-US}}</ref>
+
+In March 1783, despite his previously sustained wound, Brewster engaged the British ship ''Fox'' and captured the ship and crew without losing a man. The Captain of the ''Fox'' along with two other men died during the short battle.{{sfnp|Mather|1913|p=219}}
+
+==Revenue-Marine Service==
+In 1793, he joined the [[United States Revenue Cutter Service]], predecessor of the [[United States Coast Guard]].{{sfnp|Rose|2007|p=278}} He took three years off from the service because he disagreed with policies of President [[John Adams]], and he commanded the revenue cutter [[USRC Active (1812)|USRC ''Active'' (1812)]] from 1812 to 1816 during the [[War of 1812]].{{sfnp|Rose|2007|p=278}} He retired to his farm in [[Black Rock, Connecticut]].{{sfnp|Rose|2007|p=278}}
+
+==After the war==
+Brewster married Anne Lewis in 1783  of [[Fairfield, Connecticut]], after the war and moved to Fairfield with her,{{sfnp|Rose|2007|p=273}} where he set up a blacksmith business.{{sfnp|Rose|2007|p=278}} The couple had eight surviving children.{{sfnp|Rose|2007|p=278}}
+
+Brewster served as Sheriff of [[Suffolk County, New York|Suffolk County]] New York in 1810 and from 1812 to 1814.{{sfnp|Mather|1913|p=278}}
+
+Brewster died February 13, 1827, aged 79, and is buried in Fairfield Cemetery.{{sfnp|Rose|2007|p=278}}
+
+==In popular culture==
+Caleb Brewster is played by [[Daniel Henshall]] in the TV series ''[[Turn: Washington's Spies]]'', on [[AMC (TV channel)|AMC]].
+
+==See also==
+*[[Intelligence in the American Revolutionary War]]
+
+==Citations==
+{{Reflist}}
+
+==References==
+* {{cite book |last=Baker |first=Mark Allen |url=https://books.google.com/books?id=9gB3CQAAQBAJ |title=Spies of Revolutionary Connecticut: From Benedict Arnold to Nathan Hale |location=Charleston, South Carolina |publisher=The History Press |date=2014 |isbn=978-1-62619-407-6 }}
+* {{cite book |last=Brady |first=Kevin M. |chapter=Culper Spy Ring |editor-last=Frank |editor-first=Lisa Tendrich |url=https://books.google.com/books?id=nn7Dj6qUn6kC&pg=PA172 |title=An Encyclopedia of American Women at War: From the Home Front to the Battlefields |location=Santa Barbara, California |publisher=ABC-CLIO |date=2013 |isbn=978-1-59884-444-3 }}
+* {{cite web |last=Brewster |first=Caleb |url=http://www.fairfieldhistory.org/wp-content/uploads/Brewster-Caleb-MS-33.html |title=Caleb Brewster Papers, 1755–1976 |id=MS 33 |publisher=Fairfield Museum and History Center |access-date=March 17, 2013 |ref={{sfnRef|''Caleb Brewster Papers, 1755–1976''}} }}
+* {{cite book |last=Hunter |first=Ryan Ann |date=2013 |title=In Disguise!: Undercover with Real Women Spies |url=https://books.google.com/books?id=7QKfiabBlO8C |location=New York |publisher=Simon and Schuster |isbn=9781442467262}}
+* {{cite book |last=Mather |first=Frederic Gregory |url=https://archive.org/details/refugeesof1776fr00mathuoft |title=The Refugees of 1776 from Long Island to Connecticut |location=Albany, New York |publisher=J. B. Lyon |date=1913}} Reprinted 1972 as {{isbn|978-1-55613-342-8}}.
+* {{cite book |last=Naylor |first=Natalie A. |author1-link=Natalie Naylor |url=https://books.google.com/books?id=VQsKfBQhSpcC&pg=PA38 |title=Women in Long Island's Past: A History of Eminent Ladies and Everyday Lives |location=Charleston, South Carolina |publisher=The History Press |date=2012 |isbn=978-1-60949-499-5 }}
+* {{cite book |last=Nelson |first=David Paul |chapter=Culper Ring |editor-last=Hastedt |editor-first=Glenn P. |url=https://books.google.com/books?id=91FyAJDjAvQC&pg=PA217 |title=Spies, Wiretaps, and Secret Operations |volume=A-J |location=Santa Barbara, California |publisher=ABC-CLIO |date=2011a |isbn=978-1-85109-807-1 }}
+* {{cite book |last=Nelson |first=David Paul |chapter=Robert Townsend |editor-last=Hastedt |editor-first=Glenn P. |url=https://books.google.com/books?id=91FyAJDjAvQC&pg=PA763 |title=Spies, Wiretaps, and Secret Operations |volume=A-J |location=Santa Barbara, California |publisher=ABC-CLIO |date=2011b |isbn=978-1-85109-807-1 }}
+* {{cite book |last=Owen |first=David |url=https://books.google.com/books?id=0uATOFjtKcMC&pg=PA21 |title=Hidden Secrets |location=Toronto |publisher=Firefly Books |date=2002 |isbn=978-1-55297-564-0 }}
+* {{cite book |last=Pennypacker |first=Morton |title=General Washington's Spies on Long Island and New York |publisher=Long Island Historical Society |year=1939 |url=https://archive.org/details/generalwashingto0000mort/page/10/mode/2up?q=brewster}}
+* {{cite book |last=Phelps |first=Mark Anthony |chapter=355 |editor-last=Frank |editor-first=Lisa Tendrich |url=https://books.google.com/books?id=nn7Dj6qUn6kC&pg=PA529 |title=An Encyclopedia of American Women at War: From the Home Front to the Battlefields |location=Santa Barbara, California |publisher=ABC-CLIO |date=2013 |isbn=978-1-59884-444-3 }}
+* {{cite book |last=Rose |first=Alexander |author-link=Alexander Rose (author) |title=Washington's Spies: The Story of America's First Spy Ring |location=New York |publisher=Bantam Dell |date=2007 |orig-year=2006 |isbn=978-0-553-38329-4 }}
+* {{cite book |last=Welch |first=Richard F. |url=https://books.google.com/books?id=0yYXAwAAQBAJ&pg=PA37 |title=General Washington's Commando: Benjamin Tallmadge in the Revolutionary War |location=Jefferson, North Carolina |publisher=McFarland |date=2014 |isbn=978-0-7864-7963-4 }}
+
+==External links==
+*[http://www.blackrockhistory.org/ The Caleb Brewster letter correspondence including with George Washington]
+
+{{New York in the American Revolutionary War}}
+{{Authority control}}
+
+{{DEFAULTSORT:Brewster, Caleb}}
+[[Category:United States Coast Guard officers]]
+[[Category:People of New York (state) in the American Revolution]]
+[[Category:People from Setauket, New York]]
+[[Category:American spies during the American Revolution]]
+[[Category:1747 births]]
+[[Category:1827 deaths]]

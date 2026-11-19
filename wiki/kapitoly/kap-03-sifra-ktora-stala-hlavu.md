@@ -36,3 +36,6 @@ Overené (Wikipédia a citovaní Read, Pollen, Hutchinson; raw/pramene/wiki-*.ht
 
 ## Pôvodný zoznam na overenie
 Chartley (od decembra 1585), sládok z Burtonu, Gifford (príchod december 1585), Babingtonov list 6. 7. 1586, Máriina odpoveď 17. 7. 1586, šibenica na liste, dovetok (kto ho napísal), Nau a Curll (tajomníci), zatknutie Babingtona (august), poprava sprisahancov 20. – 21. 9. 1586, súd vo Fotheringhay (október), poprava 8. 2. 1587; Walsingham (1532 – 1590), štátny tajomník 1573; Throckmorton 1583, vyhostenie Mendozu; Phelippes – opis, jazyky; Máriin nomenklátor – počet znakov, nuly.
+
+## Kontrola Časti I (2026-11-18)
+Prešla šiestimi nezávislými kontrolami; jasné opravy a schválené body B urobené. Pozri [[kontroly/cast-1-prehlad]].

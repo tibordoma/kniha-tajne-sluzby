@@ -6,25 +6,25 @@
 
 = Predhovor
 
-Špionážne romány majú zvláštnu moc. Kto raz čítal Forsytha, le Carrého, Ludluma alebo Clancyho, ten sa pri správach o vyhostených diplomatoch či otrávených prebehlíkoch neubráni otázke, ako to v skutočnosti funguje. Odpoveď býva prekvapivá v oboch smeroch. Skutočná špionáž je často nudnejšia, než ju opisujú romány: roky trpezlivého sledovania, stohy hlásení a čakanie na jedinú vetu, ktorá niečo znamená. Zároveň je však neraz bláznivejšia než akákoľvek fikcia. Nijaký spisovateľ by si netrúfol vymyslieť drevený erb, ktorý sedem rokov odpočúval amerického veľvyslanca bez batérie a bez drôtov, ani mačku, do ktorej vedci operovali mikrofón, aby počúvala rozhovory na lavičke v parku. Táto kniha vznikla zo zvedavosti, ako to bolo naozaj. Je písaná na čítanie v pokoji, kapitolu za kapitolou, a pokojne aj pred spaním.
+Špionážne romány majú zvláštnu moc. Kto raz čítal Forsytha, le Carrého, Ludluma alebo Clancyho, ten sa pri správach o vyhostených diplomatoch či otrávených prebehlíkoch neubráni otázke, ako to v skutočnosti funguje. Odpoveď býva prekvapivá v oboch smeroch. Skutočná špionáž je často nudnejšia, než ju opisujú romány: roky trpezlivého sledovania, stohy hlásení a čakanie na jedinú vetu, ktorá niečo znamená. Zároveň je však neraz bláznivejšia než akákoľvek fikcia. Nijaký spisovateľ by si netrúfol vymyslieť drevený erb, ktorý bez batérie a bez drôtov sedem rokov odpočúval amerického veľvyslanca, ani mačku, ktorej vedci voperovali mikrofón, aby počúvala rozhovory na lavičke v parku. Táto kniha vznikla zo zvedavosti, ako to bolo naozaj. Je písaná na čítanie v pokoji, kapitolu za kapitolou, hoci aj pred spaním.
 
 Rozpráva dejiny tajných služieb od vyzvedačov, ktorí oklamali egyptského faraóna pri Kadéši, až po mobilné telefóny, ktoré dnes vedia o svojich majiteľoch viac než ktorýkoľvek agent. Rovnako ju však zaujímajú postupy a vynálezy, o ktorých bežný človek nemá ani tušenia: ako sa ukrýva správa, ako sa prelamuje šifra, ako sa dá počúvať rozhovor cez okennú tabuľu a ako sa agent v cudzom meste zbaví sledovania. Nejde v nej o návod. Ide o porozumenie tomu, prečo štáty vždy chceli vedieť viac, než im ostatní boli ochotní povedať, a čo to stálo ľudí, ktorí sa ocitli medzi nimi.
 
 == Ako je kniha postavená
 
-Jej tridsaťosem kapitol tvorí šesť častí. Prvé tri idú chronologicky: staroveký svet a čierne komory panovníkov, vek revolúcií a telegrafu až po prvú svetovú vojnu a napokon vojna mozgov rokov 1918 až 1945, od Enigmy po operácie, ktoré zmiatli Hitlera. Štvrtá časť patrí ľuďom a službám studenej vojny, od atómových špiónov a Cambridgeskej päťky po Stasi, Mossad a krtkov v CIA a FBI. Piata sa už nedrží letopočtov, ale remesla: ako sa verbuje, ako sa sleduje, ako sa posielajú správy, ako sa odpočúva a ako sa špehovalo z oblohy aj z morského dna. Postupy studenej vojny sa totiž ťahajú cez desaťročia a v chronologickom rozprávaní by sa rozsypali. Posledná časť sa venuje súčasnosti a končí sa na jeseň roku 2026.
+Jej tridsaťosem kapitol tvorí šesť častí. Prvé tri idú chronologicky: staroveký svet a čierne komory panovníkov, vek revolúcií a telegrafu až po prvú svetovú vojnu a napokon vojna mozgov v rokoch 1918 až 1945, od Enigmy po operácie, ktoré zmiatli Hitlera. Štvrtá časť patrí ľuďom a službám studenej vojny, od atómových špiónov a Cambridgeskej päťky po Stasi, Mossad a krtkov v CIA a FBI. Piata sa už nedrží letopočtov, ale remesla: ako sa verbuje, ako sa sleduje, ako sa posielajú správy, ako sa odpočúva a ako sa špehovalo z oblohy aj z morského dna. Postupy studenej vojny sa totiž ťahajú cez desaťročia a v chronologickom rozprávaní by sa rozsypali. Posledná časť sa venuje súčasnosti a končí sa na jeseň roku 2026.
 
-Československo a Slovensko nemajú vlastný rámček na okraji. Sú súčasťou výkladu tam, kde do príbehu patria: pri parašutistoch, ktorí v Prahe zabili Heydricha, pri Štátnej bezpečnosti a jej falošnej hranici aj pri udalostiach slovenských tajných služieb po roku 1989.
+Československu a Slovensku sa kniha venuje všade, kde do príbehu patria: pri parašutistoch, ktorí v Prahe zabili Heydricha, pri Štátnej bezpečnosti a jej falošnej hranici aj pri udalostiach slovenských tajných služieb po roku 1989.
 
 == Ako túto knihu čítať
 
-Každá kapitola sa začína krátkou scénou -- skutočnou udalosťou, ktorá do témy uvedie skôr, než príde súvislý výklad. Scény sú vysádzané kurzívou a od ostatného textu ich oddeľuje tenká čiara:
+Každá kapitola sa začína krátkou scénou, ktorá do témy uvedie skôr, než príde súvislý výklad. Je to skutočná udalosť alebo obraz toho, ako to naozaj chodilo. Scény sú vysádzané kurzívou a od ostatného textu ich oddeľuje tenká čiara:
 
 #uvodna-scena[
   Dvadsiateho šiesteho mája 1960 vystúpil americký veľvyslanec Henry Cabot Lodge pred Bezpečnostnou radou OSN s dreveným erbom Spojených štátov v rukách. Sovieti práve celému svetu ukazovali trosky amerického špionážneho lietadla. Lodge otvoril orla a ukázal, čo bolo ukryté pod jeho zobákom.
 ]
 
-Výklad dopĺňajú farebné rámčeky. Najčastejšie z nich vysvetľujú, ako niečo funguje, a odkiaľ to vlastne vieme:
+Výklad dopĺňajú farebné rámčeky. Najčastejšie z nich vysvetľujú, ako niečo funguje a odkiaľ to vlastne vieme:
 
 #ako-to-fungovalo[
   Ako fungoval prístroj, šifra alebo postup -- krok za krokom, s číslami a so schémou.
@@ -34,7 +34,7 @@ Výklad dopĺňajú farebné rámčeky. Najčastejšie z nich vysvetľujú, ako 
   Z čoho sa poznatky skladajú: z odtajnených dokumentov, súdnych spisov, archívov, výpovedí prebehlíkov alebo rozboru fotografií.
 ]
 
-Dva rámčeky patria len tejto knihe. Porovnávajú skutočnosť so špionážnymi filmami a románmi, od Jamesa Bonda po Deň Šakala:
+Dva rámčeky patria len tejto knihe. Porovnávajú skutočnosť s filmami a románmi, od Jamesa Bonda po _Deň šakala_:
 
 #kniha-box("autor a názov románu")[
   Čo zo špionážnych románov zodpovedá skutočnosti a čo si autor vymyslel. Filmy majú podobný rámček s filmovou klapkou.
@@ -48,10 +48,10 @@ Kniha o tajných službách má jeden problém, ktorý iné knihy o dejinách ne
 
 == Mená, prepis a letopočty
 
-Mená z jazykov, ktoré nepoužívajú latinku, píšeme tak, aby ich slovenský čitateľ vyslovil čo najsprávnejšie: ruské v slovenskej transkripcii (Gordijevskij, Penkovskij), čínske tiež, pri prvej zmienke aj s pinyinom. Kde sa ustálil slovenský tvar, má prednosť. Krycie mená ľudí sú v úvodzovkách (agent „Garbo“), názvy operácií a projektov bez nich (operácia Mincemeat). Skratky služieb ako KGB, CIA či ŠtB vysvetľujeme pri prvom výskyte a nájdete ich aj v Slovníku špióna. Letopočty uvádzame s označením _pred~n.~l._ a _n.~l._, to druhé vynechávame všade, kde je z kontextu zrejmé.
+Mená z jazykov, ktoré nepoužívajú latinku, píšeme tak, aby ich slovenský čitateľ vyslovil čo najsprávnejšie: ruské v slovenskej transkripcii (Gordijevskij, Penkovskij), čínske tiež, pri menách osôb pri prvej zmienke aj s pinyinom. Kde sa ustálil slovenský tvar, má prednosť. Krycie mená ľudí sú v úvodzovkách (agent „Garbo“), názvy operácií a projektov bez nich (operácia Mincemeat). Skratky služieb ako KGB, CIA či ŠtB vysvetľujeme pri prvom výskyte a nájdete ich aj v Slovníku špióna. Letopočty uvádzame s označením _pred~n.~l._ a _n.~l._, to druhé vynechávame všade, kde je z kontextu zrejmé.
 
 == Ako kniha vznikla
 
-Text vznikal s pomocou nástrojov umelej inteligencie, ktoré pomáhali pri rešerši, pri písaní aj pri kreslení máp a schém. Po dopísaní každej časti prešiel text nezávislou kontrolou z viacerých strán -- historickou, jazykovou, čitateľskou a technickou. Fotografie pochádzajú prevažne z Wikimedia Commons a z archívov amerických úradov, ktorých diela sú voľné, a ich popis uvádza autora a licenciu. Mapy sú nakreslené z voľných údajov Natural Earth a OpenStreetMap. Ilustrácie, ktoré vytvorila umelá inteligencia, sú tak označené a ukazujú, ako to mohlo vyzerať, nie ako to naozaj vyzeralo.
+Text vznikal s pomocou nástrojov umelej inteligencie, ktoré pomáhali pri rešerši, pri písaní aj pri kreslení máp a schém. Po dopísaní každej časti prešiel text nezávislou kontrolou z viacerých strán, od faktov a jazyka po vyváženosť výkladu a sadzbu. Fotografie pochádzajú prevažne z Wikimedia Commons a z archívov amerických úradov, ktorých diela sú voľné, a ich popis uvádza autora a licenciu. Mapy sú nakreslené z voľných údajov Natural Earth a OpenStreetMap. Ilustrácie, ktoré vytvorila umelá inteligencia, sú tak označené a ukazujú, ako to mohlo vyzerať, nie ako to naozaj vyzeralo.
 
 Dátumy, mená a čísla sa overovali v prameňoch a v odbornej literatúre, no pri téme, ktorá sa celé storočia skrývala, platí viac ako inde, že posledné slovo ešte nepadlo. Každé nové odtajnenie môže niečo opraviť -- a práve to je na dejinách špionáže to najzaujímavejšie.

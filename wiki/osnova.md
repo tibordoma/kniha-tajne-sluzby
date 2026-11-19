@@ -10,13 +10,13 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 1. Kráľove oči a uši – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím) ✔ napísaná, etalón
 2. Tajné písmo – od vytetovanej hlavy po frekvenčnú analýzu (Histiaios, Caesar, al-Kindí) ✔ napísaná
 3. Šifra, ktorá stála hlavu – Walsingham a Mária Stuartovna ✔ napísaná
-4. Čierne komory – keď štát čítal cudzie listy (Viedeň, Paríž, Londýn)
+4. Čierne komory – keď štát čítal cudzie listy (Viedeň, Paríž, Londýn) ✔ napísaná – Časť I hotová
 
 ## Časť II – Vek telegrafu a revolúcií (1775 – 1918)
-5. Neviditeľný atrament – Washingtonovi špióni a Napoleonov Schulmeister
-6. Tajná polícia a súkromní detektívi – Fouché, cárska Ochrana, Pinkerton ★
-7. ★ Plukovník Redl – špión, ktorý predal monarchiu (Viedeň 1913)
-8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách
+5. Neviditeľný atrament – Washingtonovi špióni a Napoleonov Schulmeister ✔ napísaná
+6. Tajná polícia a súkromní detektívi – Fouché, cárska Ochrana, Pinkerton ★ ✔ napísaná
+7. ★ Plukovník Redl – špión, ktorý predal monarchiu (Viedeň 1913) ✔ napísaná
+8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách ✔ napísaná – Časť II hotová
 
 ## Časť III – Vojna mozgov (1918 – 1945)
 9. Enigma – Poliaci, Bletchley Park a Turing
@@ -40,7 +40,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 23. ★ Moskovské pravidlá – sledovanie a ako sa mu vyhnúť
 24. Spojenie – mŕtve schránky, mikrobodky, dutá minca, číselné stanice ★, jednorazové heslá
 25. ★ Masky a pasy – Tony Mendez, prestrojenie, Argo, falošné doklady (📖 Forsyth: Deň Šakala)
-26. Ucho v stene – erb s plošticou, prešpikovaná budova veľvyslanectva, Watergate ★, laser na okne a žiarovka
+26. Ucho v stene – erb s plošticou, prešpikovaná budova veľvyslanectva, Watergate ★, laser na okne a žiarovka ✔ napísaná mimo poradia (technický etalón po kontrole)
 27. Oči na oblohe – U-2, Corona, Kubánska kríza
 28. Pod hladinou – SOSUS ★, Ivy Bells, projekt Azorian (📖 Clancy: Hon na Červený október)
 29. Čudné projekty – MKUltra, Stargate, detektor lži ★, zvieratá v službách: holuby, delfíny, mačka, beluga Hvaldimir ★ (📖 Ludlum: Bourne)

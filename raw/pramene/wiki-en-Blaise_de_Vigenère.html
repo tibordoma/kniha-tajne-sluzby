@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard skin-underline-clientpref-browser" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Blaise de Vigenère - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"6e8227c2-9b59-4efb-8e55-e8ce61ffd779","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Blaise_de_Vigenère","wgTitle":"Blaise de Vigenère","wgCurRevisionId":1359321551,"wgRevisionId":1359321551,"wgArticleId":468925,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description is different from Wikidata","Articles with hCards","Pages with French IPA","CS1 errors: ISBN date","CS1 Italian-language sources (it)","CS1 French-language sources (fr)","Webarchive template wayback links","Articles with Project Gutenberg links","1523 births","1596 deaths","16th-century French diplomats","16th-century French translators","16th-century cryptographers","French alchemists","Deaths from esophageal cancer in France","French cryptographers","16th-century alchemists","People from the Bourbonnais","Christian Hebraists","Christian Kabbalists"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Blaise_de_Vigenère","wgRelevantArticleId":468925,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}},"namespaces":[0,4]},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditForceShowCaptcha":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgMediaViewerDesktopVue":false,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en","editCheckSuggestionsAvailable":false},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":20000,"wgParsoidHtmlVersion":"2.8.0","parsermigration-parsoid":true,"wgPageAssessments":{"Biography":{"class":"Start","importance":""},"Cryptography":{"class":"Start","importance":"Unknown"},"Cryptography/WikiProject Computer science":{"class":"Start","importance":"Unknown"},"France":{"class":"Start","importance":"Unknown"},"Project-independent assessment":{"class":"Start","importance":""}},"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]},"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true,"wgWikibaseItemId":"Q262880","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgCheckUserClientHintsInEditRequest":true,"wgPersonalDashboardMenuVisible":false};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.cite.parsoid.styles":"ready","ext.cite.styles":"ready","ext.wikimediamessages.styles":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","jquery.makeCollapsible.styles":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready","ext.readingLists.bookmark.icons":"ready","ext.readingLists.bookmark.styles":"ready"};RLPAGEMODULES=["ext.cite.ux-enhancements","site","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","ext.testKitchen","ext.wikimediaCustomizations.donorAccountCreation","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.readerExperiments/preferredSources","ext.readingLists.bookmark.anonymous"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});mw.user.options.set({"usecodemirror":1});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.parsoid.styles%7Cext.cite.styles%7Cext.readingLists.bookmark.icons%2Cstyles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cjquery.makeCollapsible.styles%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.48.0-wmf.4">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/9d/Vigenere.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail_unscaled">
+<meta property="og:image:width" content="929">
+<meta property="og:image:height" content="1200">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Blaise de Vigenère - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//thumb.wikimedia.org">
+<link rel="discord:component-embed" type="application/json" href="https://en.wikipedia.org/w/rest.php/discord/v0-internal/discord-preview?title=Blaise+de+Vigen%C3%A8re&amp;db=enwiki&amp;lang=en">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt action-view skin-vector-2022 ns-0 ns-subject mw-editable page-Blaise_de_Vigenère rootpage-Blaise_de_Vigenère skin--responsive skin-vector skin-vector-search-vue">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"   >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin" aria-label="Move Main menu to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin" aria-label="Hide Main menu">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search cdx-button__icon"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"   >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Blaise+de+Vigen%C3%A8re" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Blaise+de+Vigen%C3%A8re" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out vector-user-links-dropdown--collapsible"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"   >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" data-mw-donate-attempt="top_link" class=""><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart cdx-button__icon"></span>
+
+<span>Donate</span></a>
+</li>
+<li id="pt-createaccount" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Blaise+de+Vigen%C3%A8re" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span class="vector-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar cdx-button__icon"></span>
+
+<span>Create account</span></a>
+</li>
+<li id="pt-login" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Blaise+de+Vigen%C3%A8re" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn cdx-button__icon"></span>
+
+<span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin" aria-label="Move Contents to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin" aria-label="Hide Contents">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Biography"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Biography">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Biography</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Biography-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Vigenère_cipher"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Vigenère_cipher">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Vigenère cipher</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Vigenère_cipher-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Works"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Works">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Works</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Works-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-See_also"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#See_also">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>See also</span>
+			</div>
+		</a>
+		
+		<ul id="toc-See_also-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-References"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#References">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>References</span>
+			</div>
+		</a>
+		
+		<ul id="toc-References-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Sources"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Sources">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>Sources</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Sources-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"   >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><span lang="en" dir="ltr"><span class="mw-page-title-main">Blaise de Vigenère</span></span></h1>
+			
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector"  aria-label="24 languages" aria-description="Go to an article in another language. Available in 24 languages"  >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-24" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">24 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-ar mw-list-item"><a href="https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D9%8A%D8%B2_%D8%AF%D9%88_%D9%81%D9%8A%D8%AC%D9%86%D9%8A%D8%B1" title="بليز دو فيجنير – Arabic" lang="ar" hreflang="ar" data-title="بليز دو فيجنير" data-language-autonym="العربية" data-language-local-name="Arabic" class="interlanguage-link-target"><span>العربية</span></a></li><li class="interlanguage-link interwiki-bg mw-list-item"><a href="https://bg.wikipedia.org/wiki/%D0%91%D0%BB%D0%B5%D0%B7_%D0%B4%D1%8C%D0%BE_%D0%92%D0%B8%D0%B6%D0%B5%D0%BD%D0%B5%D1%80" title="Блез дьо Виженер – Bulgarian" lang="bg" hreflang="bg" data-title="Блез дьо Виженер" data-language-autonym="Български" data-language-local-name="Bulgarian" class="interlanguage-link-target"><span>Български</span></a></li><li class="interlanguage-link interwiki-cs mw-list-item"><a href="https://cs.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Czech" lang="cs" hreflang="cs" data-title="Blaise de Vigenère" data-language-autonym="Čeština" data-language-local-name="Czech" class="interlanguage-link-target"><span>Čeština</span></a></li><li class="interlanguage-link interwiki-de mw-list-item"><a href="https://de.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – German" lang="de" hreflang="de" data-title="Blaise de Vigenère" data-language-autonym="Deutsch" data-language-local-name="German" class="interlanguage-link-target"><span>Deutsch</span></a></li><li class="interlanguage-link interwiki-es mw-list-item"><a href="https://es.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Spanish" lang="es" hreflang="es" data-title="Blaise de Vigenère" data-language-autonym="Español" data-language-local-name="Spanish" class="interlanguage-link-target"><span>Español</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – French" lang="fr" hreflang="fr" data-title="Blaise de Vigenère" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-he mw-list-item"><a href="https://he.wikipedia.org/wiki/%D7%91%D7%9C%D7%96_%D7%93%D7%94_%D7%95%D7%99%D7%96%27%D7%A0%D7%A8" title="בלז דה ויז&#039;נר – Hebrew" lang="he" hreflang="he" data-title="בלז דה ויז&#039;נר" data-language-autonym="עברית" data-language-local-name="Hebrew" class="interlanguage-link-target"><span>עברית</span></a></li><li class="interlanguage-link interwiki-hr mw-list-item"><a href="https://hr.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Croatian" lang="hr" hreflang="hr" data-title="Blaise de Vigenère" data-language-autonym="Hrvatski" data-language-local-name="Croatian" class="interlanguage-link-target"><span>Hrvatski</span></a></li><li class="interlanguage-link interwiki-hu mw-list-item"><a href="https://hu.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Hungarian" lang="hu" hreflang="hu" data-title="Blaise de Vigenère" data-language-autonym="Magyar" data-language-local-name="Hungarian" class="interlanguage-link-target"><span>Magyar</span></a></li><li class="interlanguage-link interwiki-hy mw-list-item"><a href="https://hy.wikipedia.org/wiki/%D4%B2%D5%AC%D5%A5%D5%A6_%D5%A4%D5%A8_%D5%8E%D5%AB%D5%AA%D5%A5%D5%B6%D5%A5%D6%80" title="Բլեզ դը Վիժեներ – Armenian" lang="hy" hreflang="hy" data-title="Բլեզ դը Վիժեներ" data-language-autonym="Հայերեն" data-language-local-name="Armenian" class="interlanguage-link-target"><span>Հայերեն</span></a></li><li class="interlanguage-link interwiki-it mw-list-item"><a href="https://it.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Italian" lang="it" hreflang="it" data-title="Blaise de Vigenère" data-language-autonym="Italiano" data-language-local-name="Italian" class="interlanguage-link-target"><span>Italiano</span></a></li><li class="interlanguage-link interwiki-ka mw-list-item"><a href="https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%9A%E1%83%94%E1%83%96_%E1%83%93%E1%83%94_%E1%83%95%E1%83%98%E1%83%9F%E1%83%9C%E1%83%94%E1%83%A0%E1%83%98" title="ბლეზ დე ვიჟნერი – Georgian" lang="ka" hreflang="ka" data-title="ბლეზ დე ვიჟნერი" data-language-autonym="ქართული" data-language-local-name="Georgian" class="interlanguage-link-target"><span>ქართული</span></a></li><li class="interlanguage-link interwiki-nl mw-list-item"><a href="https://nl.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Dutch" lang="nl" hreflang="nl" data-title="Blaise de Vigenère" data-language-autonym="Nederlands" data-language-local-name="Dutch" class="interlanguage-link-target"><span>Nederlands</span></a></li><li class="interlanguage-link interwiki-no mw-list-item"><a href="https://no.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Norwegian Bokmål" lang="nb" hreflang="nb" data-title="Blaise de Vigenère" data-language-autonym="Norsk bokmål" data-language-local-name="Norwegian Bokmål" class="interlanguage-link-target"><span>Norsk bokmål</span></a></li><li class="interlanguage-link interwiki-pl mw-list-item"><a href="https://pl.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Polish" lang="pl" hreflang="pl" data-title="Blaise de Vigenère" data-language-autonym="Polski" data-language-local-name="Polish" class="interlanguage-link-target"><span>Polski</span></a></li><li class="interlanguage-link interwiki-pms mw-list-item"><a href="https://pms.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Piedmontese" lang="pms" hreflang="pms" data-title="Blaise de Vigenère" data-language-autonym="Piemontèis" data-language-local-name="Piedmontese" class="interlanguage-link-target"><span>Piemontèis</span></a></li><li class="interlanguage-link interwiki-pt mw-list-item"><a href="https://pt.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Portuguese" lang="pt" hreflang="pt" data-title="Blaise de Vigenère" data-language-autonym="Português" data-language-local-name="Portuguese" class="interlanguage-link-target"><span>Português</span></a></li><li class="interlanguage-link interwiki-ru mw-list-item"><a href="https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B6%D0%B5%D0%BD%D0%B5%D1%80,_%D0%91%D0%BB%D0%B5%D0%B7_%D0%B4%D0%B5" title="Виженер, Блез де – Russian" lang="ru" hreflang="ru" data-title="Виженер, Блез де" data-language-autonym="Русский" data-language-local-name="Russian" class="interlanguage-link-target"><span>Русский</span></a></li><li class="interlanguage-link interwiki-sl mw-list-item"><a href="https://sl.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Slovenian" lang="sl" hreflang="sl" data-title="Blaise de Vigenère" data-language-autonym="Slovenščina" data-language-local-name="Slovenian" class="interlanguage-link-target"><span>Slovenščina</span></a></li><li class="interlanguage-link interwiki-sr mw-list-item"><a href="https://sr.wikipedia.org/wiki/%D0%91%D0%BB%D0%B5%D0%B7_%D0%B4%D0%B5_%D0%92%D0%B8%D0%B6%D0%BD%D0%B5%D1%80" title="Блез де Вижнер – Serbian" lang="sr" hreflang="sr" data-title="Блез де Вижнер" data-language-autonym="Српски / srpski" data-language-local-name="Serbian" class="interlanguage-link-target"><span>Српски / srpski</span></a></li><li class="interlanguage-link interwiki-sv mw-list-item"><a href="https://sv.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Swedish" lang="sv" hreflang="sv" data-title="Blaise de Vigenère" data-language-autonym="Svenska" data-language-local-name="Swedish" class="interlanguage-link-target"><span>Svenska</span></a></li><li class="interlanguage-link interwiki-tr mw-list-item"><a href="https://tr.wikipedia.org/wiki/Blaise_de_Vigen%C3%A8re" title="Blaise de Vigenère – Turkish" lang="tr" hreflang="tr" data-title="Blaise de Vigenère" data-language-autonym="Türkçe" data-language-local-name="Turkish" class="interlanguage-link-target"><span>Türkçe</span></a></li><li class="interlanguage-link interwiki-uk mw-list-item"><a href="https://uk.wikipedia.org/wiki/%D0%91%D0%BB%D0%B5%D0%B7_%D0%B4%D0%B5_%D0%92%D1%96%D0%B6%D0%B5%D0%BD%D0%B5%D1%80" title="Блез де Віженер – Ukrainian" lang="uk" hreflang="uk" data-title="Блез де Віженер" data-language-autonym="Українська" data-language-local-name="Ukrainian" class="interlanguage-link-target"><span>Українська</span></a></li><li class="interlanguage-link interwiki-zh mw-list-item"><a href="https://zh.wikipedia.org/wiki/%E5%B8%83%E8%8E%B1%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E7%BB%B4%E5%90%89%E5%B0%BC%E4%BA%9A" title="布莱斯·德·维吉尼亚 – Chinese" lang="zh" hreflang="zh" data-title="布莱斯·德·维吉尼亚" data-language-autonym="中文" data-language-local-name="Chinese" class="interlanguage-link-target"><span>中文</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q262880#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-nstab-main" class="selected mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Blaise_de_Vigen%C3%A8re" title="View the content page [c]" accesskey="c" class=""><span>Article</span></a>
+</li>
+<li id="ca-talk" class="mw-list-item vector-tab-noicon"><a data-mw-interface  href="/wiki/Talk:Blaise_de_Vigen%C3%A8re" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t" class=""><span>Talk</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"    >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+			    
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view" class="selected mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/wiki/Blaise_de_Vigen%C3%A8re" class=""><span>Read</span></a>
+</li>
+<li id="ca-edit" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit" title="Edit the source code of this page [e]" accesskey="e" class=""><span>Edit</span></a>
+</li>
+<li id="ca-history" class="mw-list-item vector-menu-item--collapsible vector-tab-noicon"><a data-mw-interface  href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span>View history</span></a>
+</li>
+<li id="ca-bookmark" class="mw-list-item vector-menu-item--collapsible"><a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only reading-lists-bookmark" id="" title="Add this page to your saved items"><span class="vector-icon mw-ui-icon-bookmarkOutline mw-ui-icon-wikimedia-bookmarkOutline cdx-button__icon"></span>
+
+<span>Save</span>
+</a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+			</nav>
+
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"   >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-verticalEllipsis mw-ui-icon-wikimedia-verticalEllipsis cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin" aria-label="Move Tools to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin" aria-label="Hide Tools">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet vector-has-collapsible-items"  >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="ca-view-more" class="selected mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/wiki/Blaise_de_Vigen%C3%A8re" class=""><span class="vector-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye cdx-button__icon"></span>
+
+<span>Read</span></a>
+</li>
+<li id="ca-edit-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit" title="Edit the source code of this page [e]" accesskey="e" class=""><span class="vector-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit cdx-button__icon"></span>
+
+<span>Edit</span></a>
+</li>
+<li id="ca-history-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=history" title="Past revisions of this page [h]" accesskey="h" class=""><span class="vector-icon mw-ui-icon-history mw-ui-icon-wikimedia-history cdx-button__icon"></span>
+
+<span>View history</span></a>
+</li>
+<li id="ca-bookmark-more" class="mw-list-item vector-menu-item--collapsible"><a data-mw-interface  href="#" class="reading-lists-bookmark" title="Add this page to your saved items"><span class="vector-icon mw-ui-icon-bookmarkOutline mw-ui-icon-wikimedia-bookmarkOutline cdx-button__icon"></span>
+
+<span>Save</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Blaise_de_Vigen%C3%A8re" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Blaise_de_Vigen%C3%A8re" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;oldid=1359321551" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Blaise_de_Vigen%C3%A8re&amp;id=1359321551&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBlaise_de_Vigen%25C3%25A8re"><span>Get shortened URL</span></a></li><li id="parsermigration-switch-to-legacy" class="mw-list-item"><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;useparsoid=0"><span>Switch to legacy parser</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Blaise_de_Vigen%C3%A8re&amp;action=show-download-screen" title="Download this page as a PDF file"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="javascript:print();" rel="alternate" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li class="wb-otherproject-link wb-otherproject-commons mw-list-item"><a href="https://commons.wikimedia.org/wiki/Category:Blaise_de_Vigen%C3%A8re" hreflang="en"><span>Wikimedia Commons</span></a></li><li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q262880" title="Structured data on this page hosted by Wikidata [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin" aria-label="Move Appearance to sidebar">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin" aria-label="Hide Appearance">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikipedia, the free encyclopedia</div>
+						<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+						
+					</div>
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.25.0.0-alpha1" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div class="shortdescription nomobile noexcerpt noprint searchaux" style="display:none" about="#mwt1" typeof="mw:Transclusion" id="mwAg" data-mw='{"parts":[{"template":{"target":{"wt":"short description","href":"./Template:Short_description"},"params":{"1":{"wt":"French cryptographer"}},"i":0}}]}'>French cryptographer</div><span class="mw-empty-elt" about="#mwt1"><link rel="mw:PageProp/Category" href="./Category:Articles_with_short_description"/><link rel="mw:PageProp/Category" href="./Category:Short_description_is_different_from_Wikidata"/></span>
+<span class="mw-empty-elt" about="#mwt2" typeof="mw:Transclusion" id="mwAw" data-mw='{"parts":[{"template":{"target":{"wt":"Infobox person\n   ","href":"./Template:Infobox_person"},"params":{"name":{"wt":"Blaise de Vigenère"},"image":{"wt":"Vigenere.png"},"image_size":{"wt":"200px"},"caption":{"wt":""},"birth_date":{"wt":"5 April 1523"},"birth_place":{"wt":"[[Saint-Pourçain-sur-Sioule]], [[Kingdom of France]]"},"death_date":{"wt":"{{death date and age|1596|2|19|1523|4|5|df=y}}"},"death_place":{"wt":"[[Paris]], [[Kingdom of France]]"},"occupation":{"wt":"Diplomat, cryptographer, alchemist"},"known_for":{"wt":"[[Vigenère cipher]]"}},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r1385617415" typeof="mw:Extension/templatestyles" about="#mwt3" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Infobox/styles.css"},"body":{"extsrc":""}}'>@media(min-width:640px){.mw-parser-output .infobox{margin-left:1em;float:right;clear:right;width:22em}}.mw-parser-output .infobox-subbox{padding:0;border:none;margin:-3px;width:auto;min-width:100%;font-size:100%;clear:none;float:none;background-color:transparent;color:inherit}.mw-parser-output .infobox-3cols-child{margin:-3px}.mw-parser-output .infobox .navbar{font-size:100%}.mw-parser-output .infobox-hiddenrow,body.skin--responsive.skin--responsive .mw-parser-output .infobox .infobox-hiddenrow{display:none}@media screen{html.skin-theme-clientpref-night .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:var(--color-base)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .infobox-full-data:not(.notheme)>div:not(.notheme)[style]{background:#1f1f23!important;color:var(--color-base)}}@media(min-width:640px){body.skin--responsive .mw-parser-output .infobox-table{display:table!important}body.skin--responsive .mw-parser-output .infobox-table>caption{display:table-caption!important}body.skin--responsive .mw-parser-output .infobox-table>tbody{display:table-row-group}body.skin--responsive .mw-parser-output .infobox-table th,body.skin--responsive .mw-parser-output .infobox-table td{padding-left:inherit;padding-right:inherit}}</style></span><table class="infobox biography vcard" about="#mwt2"><tbody><tr><th colspan="2" class="infobox-above"><div class="fn">Blaise de Vigenère</div></th></tr><tr><td colspan="2" class="infobox-image"><span typeof="mw:File"><a href="https://en.wikipedia.org/wiki/File:Vigenere.png" class="mw-file-description"><img resource="https://en.wikipedia.org/wiki/File:Vigenere.png" src="//thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Vigenere.png/250px-Vigenere.png?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" srcset="//upload.wikimedia.org/wikipedia/commons/9/9d/Vigenere.png?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled 2x" data-file-width="428" data-file-height="553" data-file-type="bitmap" height="258" width="200" class="mw-file-element"/></a></span></td></tr><tr><th scope="row" class="infobox-label">Born</th><td class="infobox-data">5 April 1523<br/><div style="display:inline" class="birthplace"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Saint-Pourçain-sur-Sioule" title="Saint-Pourçain-sur-Sioule">Saint-Pourçain-sur-Sioule</a>, <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Kingdom_of_France" title="Kingdom of France">Kingdom of France</a></div><span style="display:none" data-plural="1"></span></td></tr><tr><th scope="row" class="infobox-label">Died</th><td class="infobox-data">19 February 1596<span style="display:none">(1596-02-19)</span> (aged<span typeof="mw:Entity"> </span>72)<br/><div style="display:inline" class="deathplace"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Paris" title="Paris">Paris</a>, <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Kingdom_of_France" title="Kingdom of France">Kingdom of France</a></div><span style="display:none" data-plural="1"></span></td></tr><tr><th scope="row" class="infobox-label">Occupations</th><td class="infobox-data role">Diplomat, cryptographer, alchemist</td></tr><tr><th scope="row" class="infobox-label">Known<span typeof="mw:Entity"> </span>for</th><td class="infobox-data"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Vigenère_cipher" title="Vigenère cipher">Vigenère cipher</a></td></tr></tbody></table><span class="mw-empty-elt" about="#mwt2"><link rel="mw:PageProp/Category" href="./Category:Articles_with_hCards"/></span>
+
+<p id="mwBA"><b id="mwBQ">Blaise de Vigenère</b> (<style data-mw-deduplicate="TemplateStyles:r1177148991" typeof="mw:Extension/templatestyles mw:Transclusion" about="#mwt4" id="mwBg" data-mw='{"name":"templatestyles","attrs":{"src":"Module:IPA/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"IPA","href":"./Template:IPA"},"params":{"1":{"wt":"fr"},"2":{"wt":"viʒnɛːʁ"},"3":{"wt":"lang"}},"i":0}}]}'>.mw-parser-output .IPA-label-small{font-size:85%}.mw-parser-output .references .IPA-label-small,.mw-parser-output .infobox .IPA-label-small,.mw-parser-output .navbox .IPA-label-small{font-size:100%}</style><span class="IPA-label IPA-label-small" about="#mwt4">French:</span><span about="#mwt4"> </span><span class="IPA nowrap" lang="fr-Latn-fonipa" about="#mwt4"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Help:IPA/French" title="Help:IPA/French"><span typeof="mw:Entity">[</span>viʒnɛːʁ<span typeof="mw:Entity">]</span></a></span><link rel="mw:PageProp/Category" href="./Category:Pages_with_French_IPA" about="#mwt4" id="mwBw"/>; 5 April 1523 <span typeof="mw:Entity" id="mwCA">–</span> 19 February 1596)<sup about="#mwt6" class="mw-ref reference" id="cite_ref-1" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-1"}}'><a href="#cite_note-1" id="mwCQ"><span class="mw-reflink-text" id="mwCg"><span class="cite-bracket" id="mwCw">[</span>1<span class="cite-bracket" id="mwDA">]</span></span></a></sup> was a French <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Diplomat" title="Diplomat" id="mwDQ">diplomat</a>, <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Cryptographer" title="Cryptographer" class="mw-redirect" id="mwDg">cryptographer</a>, <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Translator" title="Translator" class="mw-redirect" id="mwDw">translator</a> and <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Alchemy" title="Alchemy" id="mwEA">alchemist</a>.</p>
+
+<meta property="mw:PageProp/toc" id="mwEQ" data-mw='{"autoGenerated":true}'/></section><section data-mw-section-id="1" id="mwEg" aria-labelledby="Biography"><div class="mw-heading mw-heading2"><h2 id="Biography">Biography</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit&amp;section=1" title="Edit section: Biography"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+
+<p id="mwEw">Vigenère was born into a respectable family in the village of <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Saint-Pourçain-sur-Sioule" title="Saint-Pourçain-sur-Sioule" id="mwFA">Saint-Pourçain</a> in <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Bourbonnais" title="Bourbonnais" id="mwFQ">Bourbonnais</a>. When he was 12, his father, Jehan (modern spelling <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Jean_(male_given_name)" title="Jean (male given name)" id="mwFg">Jean</a>) de Vigenère, arranged for him to have a classical education in Paris. Registered at the university at 14, he quit after three years without a known degree.<sup about="#mwt7" class="mw-ref reference" id="cite_ref-Sarazin1997p18_2-0" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"Sarazin1997p18"},"body":{"id":"mw-reference-text-cite_note-Sarazin1997p18-2"}}'><a href="#cite_note-Sarazin1997p18-2" id="mwFw"><span class="mw-reflink-text" id="mwGA"><span class="cite-bracket" id="mwGQ">[</span>2<span class="cite-bracket" id="mwGg">]</span></span></a></sup></p>
+
+<p id="mwGw">From 1539 to around 1545, he worked under Gilbert Bayard, a first secretary to <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/King_Francis_I" title="King Francis I" class="mw-redirect" id="mwHA">King Francis I</a>, who had fiefs in Bourbonnais.<sup about="#mwt8" class="mw-ref reference" id="cite_ref-Sarazin1997p18_2-1" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"Sarazin1997p18"}}'><a href="#cite_note-Sarazin1997p18-2" id="mwHQ"><span class="mw-reflink-text" id="mwHg"><span class="cite-bracket" id="mwHw">[</span>2<span class="cite-bracket" id="mwIA">]</span></span></a></sup></p>
+
+<p id="mwIQ">In 1545, he accompanied the French envoy Louis Adhémar de Monteil, Count of Grignan, to the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Diet_of_Worms" title="Diet of Worms" id="mwIg">Diet of Worms</a> as a junior secretary.<sup about="#mwt9" class="mw-ref reference" id="cite_ref-3" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-3"}}'><a href="#cite_note-3" id="mwIw"><span class="mw-reflink-text" id="mwJA"><span class="cite-bracket" id="mwJQ">[</span>3<span class="cite-bracket" id="mwJg">]</span></span></a></sup><sup about="#mwt10" class="mw-ref reference" id="cite_ref-4" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-4"}}'><a href="#cite_note-4" id="mwJw"><span class="mw-reflink-text" id="mwKA"><span class="cite-bracket" id="mwKQ">[</span>4<span class="cite-bracket" id="mwKg">]</span></span></a></sup> After the diet's rupture, he traveled in Europe.<sup about="#mwt11" class="mw-ref reference" id="cite_ref-Moreri_5-0" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"Moreri"},"body":{"id":"mw-reference-text-cite_note-Moreri-5"}}'><a href="#cite_note-Moreri-5" id="mwKw"><span class="mw-reflink-text" id="mwLA"><span class="cite-bracket" id="mwLQ">[</span>5<span class="cite-bracket" id="mwLg">]</span></span></a></sup></p>
+
+<p id="mwLw">In 1547, he quit the court and entered the service of the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Counts_and_dukes_of_Nevers" title="Counts and dukes of Nevers" id="mwMA">House of Nevers</a>. He would remain associated with it until at least a year before his death in 1596. At first he was secretary to <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/François_I,_Duke_of_Nevers" title="François I, Duke of Nevers" id="mwMQ">François I, Duke of Nevers</a>, a position he held until the deaths of the duke and <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/François_II,_Duke_of_Nevers" title="François II, Duke of Nevers" id="mwMg">his son</a> in 1562. A letter of July 1593 reveals he was also secretary to <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Louis_de_Gonzague,_Duke_of_Nevers" title="Louis de Gonzague, Duke of Nevers" id="mwMw">Louis de Gonzague</a> (who became Duke of Nevers by his marriage to François I's daughter <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Henriette_of_Cleves" title="Henriette of Cleves" id="mwNA">Henriette of Cleves</a> in 1565) and tutored <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Charles_I_Gonzaga,_Duke_of_Mantua" title="Charles I Gonzaga, Duke of Mantua" class="mw-redirect" id="mwNQ">Louis' son</a> (born 1580).<sup about="#mwt12" class="mw-ref reference" id="cite_ref-6" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-6"}}'><a href="#cite_note-6" id="mwNg"><span class="mw-reflink-text" id="mwNw"><span class="cite-bracket" id="mwOA">[</span>6<span class="cite-bracket" id="mwOQ">]</span></span></a></sup></p>
+
+<p id="mwOg">In 1549, he took his first trip to Italy, in particular to Rome. It is not known who his protector was on the trip,<sup about="#mwt13" class="mw-ref reference" id="cite_ref-7" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-7"}}'><a href="#cite_note-7" id="mwOw"><span class="mw-reflink-text" id="mwPA"><span class="cite-bracket" id="mwPQ">[</span>7<span class="cite-bracket" id="mwPg">]</span></span></a></sup> which lasted for three to four years,<sup about="#mwt14" class="mw-ref reference" id="cite_ref-McGowan2000p107_8-0" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"McGowan2000p107"},"body":{"id":"mw-reference-text-cite_note-McGowan2000p107-8"}}'><a href="#cite_note-McGowan2000p107-8" id="mwPw"><span class="mw-reflink-text" id="mwQA"><span class="cite-bracket" id="mwQQ">[</span>8<span class="cite-bracket" id="mwQg">]</span></span></a></sup> but one of his biographers, Maurice Sarazin, has suggested it may have been <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Cardinal_Tournon" title="Cardinal Tournon" class="mw-redirect" id="mwQw">Cardinal Tournon</a>, a celebrated diplomat and friend of the arts.<sup about="#mwt15" class="mw-ref reference" id="cite_ref-9" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-9"}}'><a href="#cite_note-9" id="mwRA"><span class="mw-reflink-text" id="mwRQ"><span class="cite-bracket" id="mwRg">[</span>9<span class="cite-bracket" id="mwRw">]</span></span></a></sup> He would return to Rome again in 1566 for another three years. During his stays, he examined all the ancient buildings and expanded his knowledge of antiquity.<sup about="#mwt16" class="mw-ref reference" id="cite_ref-McGowan2000p107_8-1" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"McGowan2000p107"}}'><a href="#cite_note-McGowan2000p107-8" id="mwSA"><span class="mw-reflink-text" id="mwSQ"><span class="cite-bracket" id="mwSg">[</span>8<span class="cite-bracket" id="mwSw">]</span></span></a></sup> In his 1586 book, <i id="mwTA">Traicté des chiffres ou secretes manières d'escrire</i>, he wrote:</p>
+
+<blockquote id="mwTQ">
+<p id="mwTg">in Rome, I did all that was possible — talking to learned men versed in Roman antiquity, visiting and revisiting the marble reliefs, bronzes, medals and ancient cameos from which one might draw knowledge and instruction — but I couldn't restore anything.
+<sup about="#mwt17" class="mw-ref reference" id="cite_ref-10" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-10"}}'><a href="#cite_note-10" id="mwTw"><span class="mw-reflink-text" id="mwUA"><span class="cite-bracket" id="mwUQ">[</span>10<span class="cite-bracket" id="mwUg">]</span></span></a></sup></p>
+</blockquote>
+
+<p id="mwUw">After the death of <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/François_II,_Duke_of_Nevers" title="François II, Duke of Nevers" id="mwVA">François II, Duke of Nevers</a>, in 1562, Vigenère resumed his studies. He received lessons from <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Adrianus_Turnebus" title="Adrianus Turnebus" id="mwVQ">Adrianus Turnebus</a> and <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Jean_Daurat" title="Jean Daurat" id="mwVg">Jean Dorat</a> and learned Greek and Hebrew.<sup about="#mwt18" class="mw-ref reference" id="cite_ref-Moreri_5-1" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"Moreri"}}'><a href="#cite_note-Moreri-5" id="mwVw"><span class="mw-reflink-text" id="mwWA"><span class="cite-bracket" id="mwWQ">[</span>5<span class="cite-bracket" id="mwWg">]</span></span></a></sup></p>
+
+<p id="mwWw">In 1566, the queen mother, <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Catherine_de_Médicis" title="Catherine de Médicis" class="mw-redirect" id="mwXA">Catherine de Médicis</a>, sent Vigenère to Rome,<sup about="#mwt19" class="mw-ref reference" id="cite_ref-Sarazin1997p24_11-0" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"Sarazin1997p24"},"body":{"id":"mw-reference-text-cite_note-Sarazin1997p24-11"}}'><a href="#cite_note-Sarazin1997p24-11" id="mwXQ"><span class="mw-reflink-text" id="mwXg"><span class="cite-bracket" id="mwXw">[</span>11<span class="cite-bracket" id="mwYA">]</span></span></a></sup> where he was secretary under Juste de Tournon, the ambassador of her son <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Charles_IX_of_France" title="Charles IX of France" id="mwYQ">King Charles IX</a>.<sup about="#mwt20" class="mw-ref reference" id="cite_ref-McGowan2000p107_8-2" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"McGowan2000p107"}}'><a href="#cite_note-McGowan2000p107-8" id="mwYg"><span class="mw-reflink-text" id="mwYw"><span class="cite-bracket" id="mwZA">[</span>8<span class="cite-bracket" id="mwZQ">]</span></span></a></sup> In December of that year she sent a letter to Tournon, requesting that Vigenère respond to an overture made by the secretary of the elderly king of Poland, <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Sigismond_Auguste_Jagellon" title="Sigismond Auguste Jagellon" class="mw-redirect" id="mwZg">Sigismond Auguste Jagellon</a>, who had no children. Apparently the secretary had proposed the Polish king name her son Henri (the Duke of Anjou and future <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/King_Henry_III_of_France" title="King Henry III of France" class="mw-redirect" id="mwZw">King Henry III of France</a>), as his successor. She specified Vigenère should interview the Polish diplomat verbally, verifying the proposal's authenticity, then facilitate the idea, all without revealing he had been authorized to do so by her.<sup about="#mwt21" class="mw-ref reference" id="cite_ref-12" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-12"}}'><a href="#cite_note-12" id="mwaA"><span class="mw-reflink-text" id="mwaQ"><span class="cite-bracket" id="mwag">[</span>12<span class="cite-bracket" id="mwaw">]</span></span></a></sup> Nine years later, Vigenère wrote in detail about this incident in his book <i id="mwbA">La description du Royaume de Poloigne</i>, without naming himself or revealing that he could have held secrets.<sup about="#mwt22" class="mw-ref reference" id="cite_ref-13" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-13"}}'><a href="#cite_note-13" id="mwbQ"><span class="mw-reflink-text" id="mwbg"><span class="cite-bracket" id="mwbw">[</span>13<span class="cite-bracket" id="mwcA">]</span></span></a></sup></p>
+
+<p id="mwcQ">During this later stay in Italy, Vigenère also visited other Italian cities, notably <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Venice" title="Venice" id="mwcg">Venice</a> and <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Florence" title="Florence" id="mwcw">Florence</a>.<sup about="#mwt23" class="mw-ref reference" id="cite_ref-Sarazin1997p24_11-1" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"Sarazin1997p24"}}'><a href="#cite_note-Sarazin1997p24-11" id="mwdA"><span class="mw-reflink-text" id="mwdQ"><span class="cite-bracket" id="mwdg">[</span>11<span class="cite-bracket" id="mwdw">]</span></span></a></sup></p>
+
+<p id="mweA">In 1570, at age 47, Vigenère retired from traveling and settled in Paris to devote himself to writing.<sup about="#mwt24" class="mw-ref reference" id="cite_ref-McGowan2000p107_8-3" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{"name":"McGowan2000p107"}}'><a href="#cite_note-McGowan2000p107-8" id="mweQ"><span class="mw-reflink-text" id="mweg"><span class="cite-bracket" id="mwew">[</span>8<span class="cite-bracket" id="mwfA">]</span></span></a></sup> He donated his 1,000 livres a year income to the poor in <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Paris" title="Paris" id="mwfQ">Paris</a>. He married Marie Varé on 24 July 1570.<sup about="#mwt25" class="mw-ref reference" id="cite_ref-14" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-14"}}'><a href="#cite_note-14" id="mwfg"><span class="mw-reflink-text" id="mwfw"><span class="cite-bracket" id="mwgA">[</span>14<span class="cite-bracket" id="mwgQ">]</span></span></a></sup></p>
+
+<p id="mwgg">Vigenère was a <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Christian_Kabbalah" title="Christian Kabbalah" id="mwgw">Christian Kabbalist</a> who studied Hebrew.<sup about="#mwt28" class="mw-ref reference" id="cite_ref-15" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-15"}}'><a href="#cite_note-15" id="mwhA"><span class="mw-reflink-text" id="mwhQ"><span class="cite-bracket" id="mwhg">[</span>15<span class="cite-bracket" id="mwhw">]</span></span></a></sup><sup about="#mwt31" class="mw-ref reference" id="cite_ref-16" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-16"}}'><a href="#cite_note-16" id="mwiA"><span class="mw-reflink-text" id="mwiQ"><span class="cite-bracket" id="mwig">[</span>16<span class="cite-bracket" id="mwiw">]</span></span></a></sup> He was a student of well-known <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Christian_Hebraist" title="Christian Hebraist" id="mwjA">Christian Hebraists</a> <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Gilbert_Génébrard" title="Gilbert Génébrard" id="mwjQ">Gilbert Génébrard</a> and <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Guy_Lefèvre_de_la_Boderie" title="Guy Lefèvre de la Boderie" id="mwjg">Guy Le Fèvre de la Boderie</a>.<sup about="#mwt34" class="mw-ref reference" id="cite_ref-17" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-17"}}'><a href="#cite_note-17" id="mwjw"><span class="mw-reflink-text" id="mwkA"><span class="cite-bracket" id="mwkQ">[</span>17<span class="cite-bracket" id="mwkg">]</span></span></a></sup><sup about="#mwt38" class="mw-ref reference" id="cite_ref-18" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-18"}}'><a href="#cite_note-18" id="mwkw"><span class="mw-reflink-text" id="mwlA"><span class="cite-bracket" id="mwlQ">[</span>18<span class="cite-bracket" id="mwlg">]</span></span></a></sup><sup about="#mwt41" class="mw-ref reference" id="cite_ref-19" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-19"}}'><a href="#cite_note-19" id="mwlw"><span class="mw-reflink-text" id="mwmA"><span class="cite-bracket" id="mwmQ">[</span>19<span class="cite-bracket" id="mwmg">]</span></span></a></sup></p>
+
+<p id="mwmw">He died of throat cancer in 1596 and is buried in the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Saint-Étienne-du-Mont" title="Saint-Étienne-du-Mont" id="mwnA">Saint-Étienne-du-Mont</a> church.<sup about="#mwt42" class="mw-ref reference" id="cite_ref-20" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-20"}}'><a href="#cite_note-20" id="mwnQ"><span class="mw-reflink-text" id="mwng"><span class="cite-bracket" id="mwnw">[</span>20<span class="cite-bracket" id="mwoA">]</span></span></a></sup></p>
+
+</section><section data-mw-section-id="2" id="mwoQ" aria-labelledby="Vigenère_cipher"><div class="mw-heading mw-heading2"><h2 id="Vigenère_cipher"><span id="Vigen.C3.A8re_cipher" typeof="mw:FallbackId"></span>Vigenère cipher</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit&amp;section=2" title="Edit section: Vigenère cipher"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<span class="mw-empty-elt" about="#mwt43" typeof="mw:Transclusion" id="mwog" data-mw='{"parts":[{"template":{"target":{"wt":"Main","href":"./Template:Main"},"params":{"1":{"wt":"Vigenère cipher"}},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r1368532237" typeof="mw:Extension/templatestyles" about="#mwt44" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Hatnote/styles.css"},"body":{"extsrc":""}}'>.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+.mw-empty-elt+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}</style></span><div role="note" class="hatnote navigation-not-searchable" about="#mwt43" id="mwow">Main article: <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Vigenère_cipher" title="Vigenère cipher">Vigenère cipher</a></div>
+<p id="mwpA">On Vigenère's trips to Italy he read books about cryptography and came in contact with cryptologists. <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Giovan_Battista_Bellaso" title="Giovan Battista Bellaso" id="mwpQ">Giovan Battista Bellaso</a> described a method of encryption in his 1553 book <i id="mwpg">La cifra del. Sig. Giovan Battista Belaso</i>, published in Venice in 1553,<sup about="#mwt47" class="mw-ref reference" id="cite_ref-21" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-21"}}'><a href="#cite_note-21" id="mwpw"><span class="mw-reflink-text" id="mwqA"><span class="cite-bracket" id="mwqQ">[</span>21<span class="cite-bracket" id="mwqg">]</span></span></a></sup> which in the 19th century was misattributed to Vigenère and became widely known as the "<a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Vigenère_cipher" title="Vigenère cipher" id="mwqw">Vigenère cipher</a>".<sup about="#mwt50" class="mw-ref reference" id="cite_ref-22" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-22"}}'><a href="#cite_note-22" id="mwrA"><span class="mw-reflink-text" id="mwrQ"><span class="cite-bracket" id="mwrg">[</span>22<span class="cite-bracket" id="mwrw">]</span></span></a></sup>  In 1567 and 1568, Vigenère created a different, stronger <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Autokey_cipher" title="Autokey cipher" id="mwsA">autokey cipher</a>, which he published in 1586 in his book <i id="mwsQ">Traicté des chiffres ou secrètes manières d'escrire</i> (<i id="mwsg">Treatise on Ciphers or Secret Ways of Writing</i>).<sup about="#mwt51" class="mw-ref reference" id="cite_ref-23" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-23"}}'><a href="#cite_note-23" id="mwsw"><span class="mw-reflink-text" id="mwtA"><span class="cite-bracket" id="mwtQ">[</span>23<span class="cite-bracket" id="mwtg">]</span></span></a></sup><sup about="#mwt52" class="mw-ref reference" id="cite_ref-24" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-24"}}'><a href="#cite_note-24" id="mwtw"><span class="mw-reflink-text" id="mwuA"><span class="cite-bracket" id="mwuQ">[</span>24<span class="cite-bracket" id="mwug">]</span></span></a></sup>  It differs from Bellaso's in several ways:  </p>
+<ul id="mwuw"><li id="mwvA">Bellaso used a "reciprocal table" of five alphabets; Vigenère used ten;</li>
+<li id="mwvQ">Bellaso's cipher was based on the first letter of the word; Vigenère used a letter agreed upon before communication.</li></ul>
+
+</section><section data-mw-section-id="3" id="mwvg" aria-labelledby="Works"><div class="mw-heading mw-heading2"><h2 id="Works">Works</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit&amp;section=3" title="Edit section: Works"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+
+<p id="mwvw">After his retirement, Vigenère composed and translated over 20 books, including:</p>
+<ul id="mwwA"><li id="mwwQ">1573: <i id="mwwg">Les Chroniques et annales de Poloigne</i>. Paris: Jean Richer. Available on <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Gallica" title="Gallica" class="mw-redirect" id="mwww">Gallica</a>.</li>
+<li id="mwxA">1573: <i id="mwxQ">La description du royaume de Poloigne, &amp; pays adjacens<span typeof="mw:DisplaySpace" id="mwxg"> </span>: avec les statuts, constitutions, mœurs, &amp; façon de faire d'iceux</i>. Paris: Jean Richer. <a rel="mw:ExtLink nofollow" href="https://dspace.library.uu.nl/handle/1874/421850" class="external text" id="mwxw">Digital copy</a> available at <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Utrecht_University" title="Utrecht University" id="mwyA">Utrecht University</a>.</li>
+<li id="mwyQ">1576: <i id="mwyg"><a rel="mw:ExtLink nofollow" href="http://architectura.cesr.univ-tours.fr/Traite/Images/INHA-8R531Index.asp" class="external text" id="mwyw">La somptueuse et magnifique entrée du roi Henri III en la cité de Mantoue</a></i>. Paris: Nicolas Chesneau. (Includes a description of contemporary <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Mantua" title="Mantua" id="mwzA">Mantua</a>.)</li>
+<li id="mwzQ">1578: <i id="mwzg">Traicté des Cometes ou estoilles chevelues, apparoissantes extraordinairement au ciel, avec leurs causes et effects, par Bl. de Vigere</i>. Available on Gallica.<sup about="#mwt55" class="mw-ref reference" id="cite_ref-25" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-25"}}'><a href="#cite_note-25" id="mwzw"><span class="mw-reflink-text" id="mw0A"><span class="cite-bracket" id="mw0Q">[</span>25<span class="cite-bracket" id="mw0g">]</span></span></a></sup></li>
+<li id="mw0w">1582: <i id="mw1A">Les Commentaires de César, des guerres de la Gaule. Mis en françois par Blaise de Vigenère, Secretaire de la Chambre du Roy. Avec quelques annotations dessus</i>.</li>
+<li id="mw1Q">1583: <i id="mw1g">Les <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Ab_Urbe_condita_libri" title="Ab Urbe condita libri" class="mw-redirect" id="mw1w">Décades qui se trouvent de Tite-Live</a>, mises en langue francoise avec des annotations &amp; figures pour l'intelligence de l'antiquité romaine, plus une description particulière des lieux<span typeof="mw:DisplaySpace" id="mw2A"> </span>: &amp; une chronologie generale des principaux potentats de la terre</i>. Paris: Abel L'Angelier, 1583 and 1606.</li>
+<li id="mw2Q">1584: <i id="mw2g">Les commentaires de Cesar, des Guerres de la Gaule. Mise en francois par Blaise de Vigenere. Bourbonnois<span typeof="mw:DisplaySpace" id="mw2w"> </span>: revues et corrigez par luy-mesme en cette derniere edition. Avec quelques annotations dessus</i>. 1584.</li>
+<li id="mw3A">1585: <i id="mw3Q">L'histoire de Geoffroy de Villehardouyn, mareschal de Champagne &amp; de Romenie<span typeof="mw:DisplaySpace" id="mw3g"> </span>: de la conqueste de Constantinople par les barons Franc̦ois associez aux Venitiens, l'an 1204 d'vn costé en son vieil langage, &amp; de l'autre en vn plus moderne &amp; intelligible</i>. Paris: Abel Langelier, 1585. Translation of <i id="mw3w"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/De_la_Conquête_de_Constantinople" title="De la Conquête de Constantinople" id="mw4A">De la Conquête de Constantinople</a></i> from the original old French.</li>
+<li id="mw4Q">1586: <i id="mw4g">Traicté des chiffres ou secrètes manières d'escrire</i>. Available on <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Gallica" title="Gallica" class="mw-redirect" id="mw4w">Gallica</a>.<sup about="#mwt58" class="mw-ref reference" id="cite_ref-26" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-26"}}'><a href="#cite_note-26" id="mw5A"><span class="mw-reflink-text" id="mw5Q"><span class="cite-bracket" id="mw5g">[</span>26<span class="cite-bracket" id="mw5w">]</span></span></a></sup></li>
+<li id="mw6A">1588: <i id="mw6Q"><a rel="mw:ExtLink nofollow" href="http://mediatheques.agglo-moulins.fr/agglo-moulins.fr/recherche/viewnotice/clef/LEPSAULTIERDEDAVIDTORNEENPROSE--BLAISEDEVIGENERE--ALANGELIER-1588-100#/page/7" class="external text" id="mw6g">Le psaultier de David torne en prose mesuree, ou vers libres. Par Blaise de Vigenère, Bourbonnois</a> <a rel="mw:ExtLink nofollow" href="https://web.archive.org/web/20160307114611/http://mediatheques.agglo-moulins.fr/agglo-moulins.fr/recherche/viewnotice/clef/lepsaultierdedavidtorneenprose--blaisedevigenere--alangelier-1588-100#/page/7" about="#mwt59" typeof="mw:Transclusion" class="external text" id="mw6w" data-mw='{"parts":[{"template":{"target":{"wt":"Webarchive","href":"./Template:Webarchive"},"params":{"url":{"wt":"https://web.archive.org/web/20160307114611/http://mediatheques.agglo-moulins.fr/agglo-moulins.fr/recherche/viewnotice/clef/lepsaultierdedavidtorneenprose--blaisedevigenere--alangelier-1588-100#/page/7"},"date":{"wt":"2016-03-07"}},"i":0}}]}'>Archived</a><span about="#mwt59"> 2016-03-07 at the </span><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Wayback_Machine" title="Wayback Machine" about="#mwt59">Wayback Machine</a><link rel="mw:PageProp/Category" href="./Category:Webarchive_template_wayback_links" about="#mwt59" id="mw7A"/></i>. Paris: Abel L'Angelier.
+<ul id="mw7Q"><li id="mw7g">Le psaultier de David: torné en prose mesurée ou vers libres, <span about="#mwt60" typeof="mw:Transclusion" id="mw7w" data-mw='{"parts":[{"template":{"target":{"wt":"vol.","href":"./Template:Vol."},"params":{"1":{"wt":"2"}},"i":0}}]}'>vol.</span><span typeof="mw:Entity" about="#mwt60"> </span><span about="#mwt60">2</span> de Le psaultier de David: torne en prose mesurée ou vers libres, édition de 1588, Pascale Blum-Cuny, ed., Le Miroir volant, 1991.</li></ul></li>
+<li id="mw8A">1597: <i id="mw8Q">Les images, ou Tableaux de platte peinture de Philostrate Lemnien ,... mis en françois par Blaise de Vigénère,... avec des arguments et annotations sur chacun d'iceux... Edition nouvelle reveue corrigee et augmentee de beaucoup par le traslateur</i>. Paris: Abel Langelier, 1597; Tournon: Claude Michel, 1611. Translation of a work by <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Philostratus_of_Lemnos" title="Philostratus of Lemnos" id="mw8g">Philostratus of Lemnos</a>; available on <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Gallica" title="Gallica" class="mw-redirect" id="mw8w">Gallica</a>.</li>
+<li id="mw9A">1618: <i id="mw9Q">Traicté du Feu et du Sel. Excellent et rare opuscule du sieur Blaise de Vigenère Bourbonnois, trouvé parmy ses papiers après son decés</i>. First ed., 1608. Paris: Abel Langelier, 1618. Rouen: Jacques Calloué, 1642. A book on alchemy; available on <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Gallica" title="Gallica" class="mw-redirect" id="mw9g">Gallica</a>.</li></ul>
+
+</section><section data-mw-section-id="4" id="mw9w" aria-labelledby="See_also"><div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit&amp;section=4" title="Edit section: See also"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul id="mw-A"><li id="mw-Q"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Vigenère_cipher" title="Vigenère cipher" id="mw-g">Vigenère cipher</a></li>
+<li id="mw-w"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Wild_Fields" title="Wild Fields" id="mw_A">Wild Fields</a></li></ul>
+
+</section><section data-mw-section-id="5" id="mw_Q" aria-labelledby="References"><div class="mw-heading mw-heading2"><h2 id="References">References</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit&amp;section=5" title="Edit section: References"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<span class="mw-empty-elt" about="#mwt61" typeof="mw:Transclusion" id="mw_g" data-mw='{"parts":[{"template":{"target":{"wt":"Reflist","href":"./Template:Reflist"},"params":{},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r1327269900" typeof="mw:Extension/templatestyles" about="#mwt62" data-mw='{"name":"templatestyles","attrs":{"src":"Reflist/styles.css"}}'>.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}</style></span><div about="#mwt61" id="mw_w">
+<div class="mw-references-wrap mw-references-columns" typeof="mw:Extension/references" about="#mwt63" id="mwAQA" data-mw='{"name":"references","attrs":{"group":"","responsive":"1"},"body":{"extsrc":""}}'><ol class="mw-references references" id="mwAQE"><li about="#cite_note-1" id="cite_note-1" data-mw-footnote-number="1"><span class="mw-cite-backlink" id="mwAQI"><a href="#cite_ref-1" rel="mw:referencedBy" id="mwAQM"><span class="mw-linkback-text" id="mwAQQ">↑</span></a></span> <span id="mw-reference-text-cite_note-1" class="mw-reference-text reference-text">Date of birth: Métral 1939, p. 6, citing Bouchard 1861, <a rel="mw:ExtLink nofollow" href="https://gallica.bnf.fr/ark:/12148/bpt6k2153846/f196.item" class="external text" id="mwAQU">p. 196</a>. Date of death: Métral 1939, pp. 29–30, citing Moreri 1759 vol. 10, p. 606 (<a rel="mw:ExtLink nofollow" href="https://gallica.bnf.fr/ark:/12148/bpt6k39196w/f612.item" class="external text" id="mwAQY">"Vigenere, Blaise de")</a>.</span></li>
+<li about="#cite_note-Sarazin1997p18-2" id="cite_note-Sarazin1997p18-2" data-mw-footnote-number="2"><span rel="mw:referencedBy" class="mw-cite-backlink" id="mwAQc"><a href="#cite_ref-Sarazin1997p18_2-0" id="mwAQg"><span class="mw-linkback-text" id="mwAQk">1</span></a> <a href="#cite_ref-Sarazin1997p18_2-1" id="mwAQo"><span class="mw-linkback-text" id="mwAQs">2</span></a></span> <span id="mw-reference-text-cite_note-Sarazin1997p18-2" class="mw-reference-text reference-text">Sarazin 1997, p. 18.</span></li>
+<li about="#cite_note-3" id="cite_note-3" data-mw-footnote-number="3"><span class="mw-cite-backlink" id="mwAQw"><a href="#cite_ref-3" rel="mw:referencedBy" id="mwAQ0"><span class="mw-linkback-text" id="mwAQ4">↑</span></a></span> <span id="mw-reference-text-cite_note-3" class="mw-reference-text reference-text">Métral 1939, p. 11.</span></li>
+<li about="#cite_note-4" id="cite_note-4" data-mw-footnote-number="4"><span class="mw-cite-backlink" id="mwAQ8"><a href="#cite_ref-4" rel="mw:referencedBy" id="mwARA"><span class="mw-linkback-text" id="mwARE">↑</span></a></span> <span id="mw-reference-text-cite_note-4" class="mw-reference-text reference-text">Sarazin 1997, pp. 18–19.</span></li>
+<li about="#cite_note-Moreri-5" id="cite_note-Moreri-5" data-mw-footnote-number="5"><span rel="mw:referencedBy" class="mw-cite-backlink" id="mwARI"><a href="#cite_ref-Moreri_5-0" id="mwARM"><span class="mw-linkback-text" id="mwARQ">1</span></a> <a href="#cite_ref-Moreri_5-1" id="mwARU"><span class="mw-linkback-text" id="mwARY">2</span></a></span> <span id="mw-reference-text-cite_note-Moreri-5" class="mw-reference-text reference-text">Moreri 1759, <a rel="mw:ExtLink nofollow" href="https://gallica.bnf.fr/ark:/12148/bpt6k39196w/f612.item" class="external text" id="mwARc">vol. 10, p. 606 ("Vigenere, Blaise de")</a>.</span></li>
+<li about="#cite_note-6" id="cite_note-6" data-mw-footnote-number="6"><span class="mw-cite-backlink" id="mwARg"><a href="#cite_ref-6" rel="mw:referencedBy" id="mwARk"><span class="mw-linkback-text" id="mwARo">↑</span></a></span> <span id="mw-reference-text-cite_note-6" class="mw-reference-text reference-text">Métral 1939, p. 26.</span></li>
+<li about="#cite_note-7" id="cite_note-7" data-mw-footnote-number="7"><span class="mw-cite-backlink" id="mwARs"><a href="#cite_ref-7" rel="mw:referencedBy" id="mwARw"><span class="mw-linkback-text" id="mwAR0">↑</span></a></span> <span id="mw-reference-text-cite_note-7" class="mw-reference-text reference-text">Métral 1939, pp. 13–14.</span></li>
+<li about="#cite_note-McGowan2000p107-8" id="cite_note-McGowan2000p107-8" data-mw-footnote-number="8"><span rel="mw:referencedBy" class="mw-cite-backlink" id="mwAR4"><a href="#cite_ref-McGowan2000p107_8-0" id="mwAR8"><span class="mw-linkback-text" id="mwASA">1</span></a> <a href="#cite_ref-McGowan2000p107_8-1" id="mwASE"><span class="mw-linkback-text" id="mwASI">2</span></a> <a href="#cite_ref-McGowan2000p107_8-2" id="mwASM"><span class="mw-linkback-text" id="mwASQ">3</span></a> <a href="#cite_ref-McGowan2000p107_8-3" id="mwASU"><span class="mw-linkback-text" id="mwASY">4</span></a></span> <span id="mw-reference-text-cite_note-McGowan2000p107-8" class="mw-reference-text reference-text">McGowan 2000, p. 107.</span></li>
+<li about="#cite_note-9" id="cite_note-9" data-mw-footnote-number="9"><span class="mw-cite-backlink" id="mwASc"><a href="#cite_ref-9" rel="mw:referencedBy" id="mwASg"><span class="mw-linkback-text" id="mwASk">↑</span></a></span> <span id="mw-reference-text-cite_note-9" class="mw-reference-text reference-text">Sarazin 1997, p. 19.</span></li>
+<li about="#cite_note-10" id="cite_note-10" data-mw-footnote-number="10"><span class="mw-cite-backlink" id="mwASo"><a href="#cite_ref-10" rel="mw:referencedBy" id="mwASs"><span class="mw-linkback-text" id="mwASw">↑</span></a></span> <span id="mw-reference-text-cite_note-10" class="mw-reference-text reference-text">Translated by McGowan 2000, p. 107: "à Rome, j'ay faict autrefois tout e qui m'a esté possible, et par la communication des gens doctes les plus versés en l'antiquité Romaine, et en revisitant tous les marbres, bronzes, medalles, et amaieux antiques, dont l'on en peult tirer quelquecognoissance et instruction, mais j'en ay peu rien redresser."</span></li>
+<li about="#cite_note-Sarazin1997p24-11" id="cite_note-Sarazin1997p24-11" data-mw-footnote-number="11"><span rel="mw:referencedBy" class="mw-cite-backlink" id="mwAS0"><a href="#cite_ref-Sarazin1997p24_11-0" id="mwAS4"><span class="mw-linkback-text" id="mwAS8">1</span></a> <a href="#cite_ref-Sarazin1997p24_11-1" id="mwATA"><span class="mw-linkback-text" id="mwATE">2</span></a></span> <span id="mw-reference-text-cite_note-Sarazin1997p24-11" class="mw-reference-text reference-text">Sarazin 1997, p. 24.</span></li>
+<li about="#cite_note-12" id="cite_note-12" data-mw-footnote-number="12"><span class="mw-cite-backlink" id="mwATI"><a href="#cite_ref-12" rel="mw:referencedBy" id="mwATM"><span class="mw-linkback-text" id="mwATQ">↑</span></a></span> <span id="mw-reference-text-cite_note-12" class="mw-reference-text reference-text">Métral 1939, p. 23; Sarazin 1997, p. 28; letter published by La Ferrière 1880–1943, <a rel="mw:ExtLink nofollow" href="https://gallica.bnf.fr/ark:/12148/bpt6k6228061d/f534.item" class="external text" id="mwATU">vol. 2 (1885), p. 404</a>.</span></li>
+<li about="#cite_note-13" id="cite_note-13" data-mw-footnote-number="13"><span class="mw-cite-backlink" id="mwATY"><a href="#cite_ref-13" rel="mw:referencedBy" id="mwATc"><span class="mw-linkback-text" id="mwATg">↑</span></a></span> <span id="mw-reference-text-cite_note-13" class="mw-reference-text reference-text">Métral 1939, p. 23, citing Vigenère 1573, p. VIII.</span></li>
+<li about="#cite_note-14" id="cite_note-14" data-mw-footnote-number="14"><span class="mw-cite-backlink" id="mwATk"><a href="#cite_ref-14" rel="mw:referencedBy" id="mwATo"><span class="mw-linkback-text" id="mwATs">↑</span></a></span> <span id="mw-reference-text-cite_note-14" class="mw-reference-text reference-text">Métral 1939, p. 25.</span></li>
+<li about="#cite_note-15" id="cite_note-15" data-mw-footnote-number="15"><span class="mw-cite-backlink" id="mwATw"><a href="#cite_ref-15" rel="mw:referencedBy" id="mwAT0"><span class="mw-linkback-text" id="mwAT4">↑</span></a></span> <span id="mw-reference-text-cite_note-15" class="mw-reference-text reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106" typeof="mw:Extension/templatestyles mw:Transclusion" about="#mwt26" id="mwAT8" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"Cite book ","href":"./Template:Cite_book"},"params":{"last":{"wt":"Jütte (Jutte)"},"first":{"wt":"Daniel"},"url":{"wt":"https://books.google.com/books?id=yy_CCAAAQBAJ"},"title":{"wt":"The Age of Secrecy: Jews, Christians, and the Economy of Secrets, 1400–1800"},"date":{"wt":"2015-05-26"},"publisher":{"wt":"Yale University Press"},"isbn":{"wt":"978-0-300-21342-3"},"language":{"wt":"en"}},"i":0}}]}'>.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("//upload.wikimedia.org/wikipedia/commons/6/65/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("//upload.wikimedia.org/wikipedia/commons/d/d6/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("//upload.wikimedia.org/wikipedia/commons/a/aa/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("//upload.wikimedia.org/wikipedia/commons/4/4c/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}</style><cite id="CITEREFJütte_(Jutte)2015" class="citation book cs1" about="#mwt26">Jütte (Jutte), Daniel (2015-05-26). <a rel="mw:ExtLink nofollow" href="https://books.google.com/books?id=yy_CCAAAQBAJ" class="external text" id="mwAUA"><i id="mwAUE">The Age of Secrecy: Jews, Christians, and the Economy of Secrets, 1400–1800</i></a>. Yale University Press. <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier)" class="mw-redirect" id="mwAUI">ISBN</a><span typeof="mw:Entity" id="mwAUM"> </span><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Special:BookSources/978-0-300-21342-3" title="Special:BookSources/978-0-300-21342-3" id="mwAUQ"><bdi id="mwAUU">978-0-300-21342-3</bdi></a>.</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+Age+of+Secrecy%3A+Jews%2C+Christians%2C+and+the+Economy+of+Secrets%2C+1400%E2%80%931800&amp;rft.pub=Yale+University+Press&amp;rft.date=2015-05-26&amp;rft.isbn=978-0-300-21342-3&amp;rft.aulast=J%C3%BCtte+%28Jutte%29&amp;rft.aufirst=Daniel&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3Dyy_CCAAAQBAJ&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt26" id="mwAUY"></span></span></li>
+<li about="#cite_note-16" id="cite_note-16" data-mw-footnote-number="16"><span class="mw-cite-backlink" id="mwAUc"><a href="#cite_ref-16" rel="mw:referencedBy" id="mwAUg"><span class="mw-linkback-text" id="mwAUk">↑</span></a></span> <span id="mw-reference-text-cite_note-16" class="mw-reference-text reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt29" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAUo" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"Cite book ","href":"./Template:Cite_book"},"params":{"last":{"wt":"Roth"},"first":{"wt":"Cecil"},"url":{"wt":"https://books.google.com/books?id=DPApAQAAMAAJ&amp;q=vigenere+kabbalist"},"title":{"wt":"Encyclopaedia Judaica"},"date":{"wt":"1971"},"publisher":{"wt":"Encyclopaedia Judaica"},"language":{"wt":"en"}},"i":0}}]}'/><cite id="CITEREFRoth1971" class="citation book cs1" about="#mwt29">Roth, Cecil (1971). <a rel="mw:ExtLink nofollow" href="https://books.google.com/books?id=DPApAQAAMAAJ&amp;q=vigenere+kabbalist" class="external text" id="mwAUs"><i id="mwAUw">Encyclopaedia Judaica</i></a>. Encyclopaedia Judaica.</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Encyclopaedia+Judaica&amp;rft.pub=Encyclopaedia+Judaica&amp;rft.date=1971&amp;rft.aulast=Roth&amp;rft.aufirst=Cecil&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DDPApAQAAMAAJ%26q%3Dvigenere%2Bkabbalist&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt29" id="mwAU0"></span></span></li>
+<li about="#cite_note-17" id="cite_note-17" data-mw-footnote-number="17"><span class="mw-cite-backlink" id="mwAU4"><a href="#cite_ref-17" rel="mw:referencedBy" id="mwAU8"><span class="mw-linkback-text" id="mwAVA">↑</span></a></span> <span id="mw-reference-text-cite_note-17" class="mw-reference-text reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt32" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAVE" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"Cite web ","href":"./Template:Cite_web"},"params":{"title":{"wt":"Vigenère, Blaise de° {{!}} Encyclopedia.com"},"url":{"wt":"https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/vigenere-blaise-dedeg"},"access-date":{"wt":"2025-05-24"},"website":{"wt":"www.encyclopedia.com"}},"i":0}}]}'/><cite class="citation web cs1" about="#mwt32" id="mwAVI"><a rel="mw:ExtLink nofollow" href="https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/vigenere-blaise-dedeg" class="external text" id="mwAVM">"Vigenère, Blaise de° | Encyclopedia.com"</a>. <i id="mwAVQ">www.encyclopedia.com</i><span class="reference-accessdate" id="mwAVU">. Retrieved <span class="nowrap" id="mwAVY">2025-05-24</span></span>.</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.encyclopedia.com&amp;rft.atitle=Vigen%C3%A8re%2C+Blaise+de%C2%B0+%7C+Encyclopedia.com&amp;rft_id=https%3A%2F%2Fwww.encyclopedia.com%2Freligion%2Fencyclopedias-almanacs-transcripts-and-maps%2Fvigenere-blaise-dedeg&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt32" id="mwAVc"></span></span></li>
+<li about="#cite_note-18" id="cite_note-18" data-mw-footnote-number="18"><span class="mw-cite-backlink" id="mwAVg"><a href="#cite_ref-18" rel="mw:referencedBy" id="mwAVk"><span class="mw-linkback-text" id="mwAVo">↑</span></a></span> <span id="mw-reference-text-cite_note-18" class="mw-reference-text reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt35" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAVs" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"Cite book ","href":"./Template:Cite_book"},"params":{"last":{"wt":"Baron"},"first":{"wt":"Salo Wittmayer"},"url":{"wt":"https://books.google.com/books?id=BNKd2nSyxPAC&amp;dq=vigenere+kabbalist&amp;pg=PA405"},"title":{"wt":"A Social and Religious History of the Jews: Late Middle Ages and the era of European expansion, 1200-1650"},"date":{"wt":"1952"},"publisher":{"wt":"Columbia University Press"},"isbn":{"wt":"978-0-231-08850-3"},"language":{"wt":"en"}},"i":0}}]}'/><cite id="CITEREFBaron1952" class="citation book cs1" about="#mwt35">Baron, Salo Wittmayer (1952). <a rel="mw:ExtLink nofollow" href="https://books.google.com/books?id=BNKd2nSyxPAC&amp;dq=vigenere+kabbalist&amp;pg=PA405" class="external text" id="mwAVw"><i id="mwAV0">A Social and Religious History of the Jews: Late Middle Ages and the era of European expansion, 1200-1650</i></a>. Columbia University Press. <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier)" class="mw-redirect" id="mwAV4">ISBN</a><span typeof="mw:Entity" id="mwAV8"> </span><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Special:BookSources/978-0-231-08850-3" title="Special:BookSources/978-0-231-08850-3" id="mwAWA"><bdi id="mwAWE">978-0-231-08850-3</bdi></a>.</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=A+Social+and+Religious+History+of+the+Jews%3A+Late+Middle+Ages+and+the+era+of+European+expansion%2C+1200-1650&amp;rft.pub=Columbia+University+Press&amp;rft.date=1952&amp;rft.isbn=978-0-231-08850-3&amp;rft.aulast=Baron&amp;rft.aufirst=Salo+Wittmayer&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DBNKd2nSyxPAC%26dq%3Dvigenere%2Bkabbalist%26pg%3DPA405&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt35" id="mwAWI"></span><span about="#mwt35" id="mwAWM"> </span><span class="cs1-hidden-error citation-comment" about="#mwt35" id="mwAWQ"><code class="cs1-code" id="mwAWU">{{<a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Template:Cite_book" title="Template:Cite book" id="mwAWY">cite book</a>}}</code>: </span><span class="cs1-hidden-error citation-comment" about="#mwt35" id="mwAWc">ISBN / Date incompatibility (<a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Help:CS1_errors#invalid_isbn_date" title="Help:CS1 errors" id="mwAWg">help</a>)</span><link rel="mw:PageProp/Category" href="./Category:CS1_errors:_ISBN_date" about="#mwt35" id="mwAWk"/></span></li>
+<li about="#cite_note-19" id="cite_note-19" data-mw-footnote-number="19"><span class="mw-cite-backlink" id="mwAWo"><a href="#cite_ref-19" rel="mw:referencedBy" id="mwAWs"><span class="mw-linkback-text" id="mwAWw">↑</span></a></span> <span id="mw-reference-text-cite_note-19" class="mw-reference-text reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt39" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAW0" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"Cite book ","href":"./Template:Cite_book"},"params":{"last1":{"wt":"Wilkinson"},"first1":{"wt":"Robert John"},"url":{"wt":"https://books.google.com/books?id=VB6Omc51-1UC"},"title":{"wt":"The Kabbalistic Scholars of the Antwerp Polyglot Bible"},"date":{"wt":"2007"},"publisher":{"wt":"BRILL"},"isbn":{"wt":"978-90-04-16251-8"},"language":{"wt":"en"}},"i":0}}]}'/><cite id="CITEREFWilkinson2007" class="citation book cs1" about="#mwt39">Wilkinson, Robert John (2007). <a rel="mw:ExtLink nofollow" href="https://books.google.com/books?id=VB6Omc51-1UC" class="external text" id="mwAW4"><i id="mwAW8">The Kabbalistic Scholars of the Antwerp Polyglot Bible</i></a>. BRILL. <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier)" class="mw-redirect" id="mwAXA">ISBN</a><span typeof="mw:Entity" id="mwAXE"> </span><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Special:BookSources/978-90-04-16251-8" title="Special:BookSources/978-90-04-16251-8" id="mwAXI"><bdi id="mwAXM">978-90-04-16251-8</bdi></a>.</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+Kabbalistic+Scholars+of+the+Antwerp+Polyglot+Bible&amp;rft.pub=BRILL&amp;rft.date=2007&amp;rft.isbn=978-90-04-16251-8&amp;rft.aulast=Wilkinson&amp;rft.aufirst=Robert+John&amp;rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DVB6Omc51-1UC&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt39" id="mwAXQ"></span></span></li>
+<li about="#cite_note-20" id="cite_note-20" data-mw-footnote-number="20"><span class="mw-cite-backlink" id="mwAXU"><a href="#cite_ref-20" rel="mw:referencedBy" id="mwAXY"><span class="mw-linkback-text" id="mwAXc">↑</span></a></span> <span id="mw-reference-text-cite_note-20" class="mw-reference-text reference-text">Métral 1939, pp. 29–30, citing Moreri 1759 vol. 10, p. 606 (<a rel="mw:ExtLink nofollow" href="https://gallica.bnf.fr/ark:/12148/bpt6k39196w/f612.item" class="external text" id="mwAXg">"Vigenere, Blaise de")</a>.</span></li>
+<li about="#cite_note-21" id="cite_note-21" data-mw-footnote-number="21"><span class="mw-cite-backlink" id="mwAXk"><a href="#cite_ref-21" rel="mw:referencedBy" id="mwAXo"><span class="mw-linkback-text" id="mwAXs">↑</span></a></span> <span id="mw-reference-text-cite_note-21" class="mw-reference-text reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt45" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAXw" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"cite book","href":"./Template:Cite_book"},"params":{"last1":{"wt":"Bellaso"},"first1":{"wt":"Giovan Battista"},"title":{"wt":"La Cifra del Sig. Giovan Battista Belaso …"},"url":{"wt":"https://gutenberg.beic.it/webclient/DeliveryManager?pid=11404213&amp;custom_att_2=simple_viewer"},"date":{"wt":"1553"},"location":{"wt":"Venice, Italy"},"language":{"wt":"it"}},"i":0}}]}'/><cite id="CITEREFBellaso1553" class="citation book cs1 cs1-prop-foreign-lang-source" about="#mwt45">Bellaso, Giovan Battista (1553). <a rel="mw:ExtLink nofollow" href="https://gutenberg.beic.it/webclient/DeliveryManager?pid=11404213&amp;custom_att_2=simple_viewer" class="external text" id="mwAX0"><i id="mwAX4">La Cifra del Sig. Giovan Battista Belaso …</i></a> (in Italian). Venice, Italy.</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=La+Cifra+del+Sig.+Giovan+Battista+Belaso+%E2%80%A6&amp;rft.place=Venice%2C+Italy&amp;rft.date=1553&amp;rft.aulast=Bellaso&amp;rft.aufirst=Giovan+Battista&amp;rft_id=https%3A%2F%2Fgutenberg.beic.it%2Fwebclient%2FDeliveryManager%3Fpid%3D11404213%26custom_att_2%3Dsimple_viewer&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt45" id="mwAX8"></span><link rel="mw:PageProp/Category" href="./Category:CS1_Italian-language_sources_(it)" about="#mwt45" id="mwAYA"/> <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/File:Bellaso,_Giovanni_Battista_–_Cifra,_1553_–_BEIC_11404213.jpg" title="File:Bellaso, Giovanni Battista – Cifra, 1553 – BEIC 11404213.jpg" id="mwAYE">Frontispiece of Bellaso's book</a> at Commons.</span></li>
+<li about="#cite_note-22" id="cite_note-22" data-mw-footnote-number="22"><span class="mw-cite-backlink" id="mwAYI"><a href="#cite_ref-22" rel="mw:referencedBy" id="mwAYM"><span class="mw-linkback-text" id="mwAYQ">↑</span></a></span> <span id="mw-reference-text-cite_note-22" class="mw-reference-text reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt48" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAYU" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"Cite web","href":"./Template:Cite_web"},"params":{"url":{"wt":"http://crypto.interactive-maths.com/vigenegravere-cipher.html"},"title":{"wt":"Vigenère Cipher"},"website":{"wt":"Crypto Corner"},"language":{"wt":"en"},"access-date":{"wt":"2023-02-16"}},"i":0}}]}'/><cite class="citation web cs1" about="#mwt48" id="mwAYY"><a rel="mw:ExtLink nofollow" href="http://crypto.interactive-maths.com/vigenegravere-cipher.html" class="external text" id="mwAYc">"Vigenère Cipher"</a>. <i id="mwAYg">Crypto Corner</i><span class="reference-accessdate" id="mwAYk">. Retrieved <span class="nowrap" id="mwAYo">2023-02-16</span></span>.</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Crypto+Corner&amp;rft.atitle=Vigen%C3%A8re+Cipher&amp;rft_id=http%3A%2F%2Fcrypto.interactive-maths.com%2Fvigenegravere-cipher.html&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt48" id="mwAYs"></span></span></li>
+<li about="#cite_note-23" id="cite_note-23" data-mw-footnote-number="23"><span class="mw-cite-backlink" id="mwAYw"><a href="#cite_ref-23" rel="mw:referencedBy" id="mwAY0"><span class="mw-linkback-text" id="mwAY4">↑</span></a></span> <span id="mw-reference-text-cite_note-23" class="mw-reference-text reference-text">Métral 1939, p. 57.</span></li>
+<li about="#cite_note-24" id="cite_note-24" data-mw-footnote-number="24"><span class="mw-cite-backlink" id="mwAY8"><a href="#cite_ref-24" rel="mw:referencedBy" id="mwAZA"><span class="mw-linkback-text" id="mwAZE">↑</span></a></span> <span id="mw-reference-text-cite_note-24" class="mw-reference-text reference-text">Holden 2017, pp. 43, 159.</span></li>
+<li about="#cite_note-25" id="cite_note-25" data-mw-footnote-number="25"><span class="mw-cite-backlink" id="mwAZI"><a href="#cite_ref-25" rel="mw:referencedBy" id="mwAZM"><span class="mw-linkback-text" id="mwAZQ">↑</span></a></span> <span id="mw-reference-text-cite_note-25" class="mw-reference-text reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt53" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAZU" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"Cite book","href":"./Template:Cite_book"},"params":{"last":{"wt":"Vigenère"},"first":{"wt":"Blaise de"},"url":{"wt":"https://gallica.bnf.fr/ark:/12148/bpt6k1520509c"},"title":{"wt":"Traicté des comètes, ou estoilles chevelues, apparoissantes extraordinairement au ciel, avec leurs causes et effects"},"date":{"wt":"1578"},"language":{"wt":"fr"}},"i":0}}]}'/><cite id="CITEREFVigenère1578" class="citation book cs1 cs1-prop-foreign-lang-source" about="#mwt53">Vigenère, Blaise de (1578). <a rel="mw:ExtLink nofollow" href="https://gallica.bnf.fr/ark:/12148/bpt6k1520509c" class="external text" id="mwAZY"><i id="mwAZc">Traicté des comètes, ou estoilles chevelues, apparoissantes extraordinairement au ciel, avec leurs causes et effects</i></a> (in French).</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Traict%C3%A9+des+com%C3%A8tes%2C+ou+estoilles+chevelues%2C+apparoissantes+extraordinairement+au+ciel%2C+avec+leurs+causes+et+effects&amp;rft.date=1578&amp;rft.aulast=Vigen%C3%A8re&amp;rft.aufirst=Blaise+de&amp;rft_id=https%3A%2F%2Fgallica.bnf.fr%2Fark%3A%2F12148%2Fbpt6k1520509c&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt53" id="mwAZg"></span><link rel="mw:PageProp/Category" href="./Category:CS1_French-language_sources_(fr)" about="#mwt53" id="mwAZk"/></span></li>
+<li about="#cite_note-26" id="cite_note-26" data-mw-footnote-number="26"><span class="mw-cite-backlink" id="mwAZo"><a href="#cite_ref-26" rel="mw:referencedBy" id="mwAZs"><span class="mw-linkback-text" id="mwAZw">↑</span></a></span> <span id="mw-reference-text-cite_note-26" class="mw-reference-text reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt56" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAZ0" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"Cite book","href":"./Template:Cite_book"},"params":{"last":{"wt":"Vigenère"},"first":{"wt":"Blaise de"},"url":{"wt":"https://gallica.bnf.fr/ark:/12148/bpt6k73371g"},"title":{"wt":"Traicté des chiffres, ou Secrètes manières d&apos;escrire"},"date":{"wt":"1586"},"language":{"wt":"fr"}},"i":0}}]}'/><cite id="CITEREFVigenère1586" class="citation book cs1 cs1-prop-foreign-lang-source" about="#mwt56">Vigenère, Blaise de (1586). <a rel="mw:ExtLink nofollow" href="https://gallica.bnf.fr/ark:/12148/bpt6k73371g" class="external text" id="mwAZ4"><i id="mwAZ8">Traicté des chiffres, ou Secrètes manières d'escrire</i></a> (in French).</cite><span title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Traict%C3%A9+des+chiffres%2C+ou+Secr%C3%A8tes+mani%C3%A8res+d%27escrire&amp;rft.date=1586&amp;rft.aulast=Vigen%C3%A8re&amp;rft.aufirst=Blaise+de&amp;rft_id=https%3A%2F%2Fgallica.bnf.fr%2Fark%3A%2F12148%2Fbpt6k73371g&amp;rfr_id=info%3Asid%2Fen.wikipedia.org%3ABlaise+de+Vigen%C3%A8re" class="Z3988" about="#mwt56" id="mwAaA"></span><link rel="mw:PageProp/Category" href="./Category:CS1_French-language_sources_(fr)" about="#mwt56" id="mwAaE"/></span></li>
+</ol></div></div>
+
+</section><section data-mw-section-id="6" id="mwAaI" aria-labelledby="Sources"><div class="mw-heading mw-heading2"><h2 id="Sources">Sources</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit&amp;section=6" title="Edit section: Sources"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul id="mwAaM"><li id="mwAaQ">Bouchard, Ernst (1861). <a rel="mw:ExtLink nofollow" href="https://gallica.bnf.fr/ark:/12148/bpt6k2153846/f196.item" class="external text" id="mwAaU">"Notice biographique sur Blaise de Vigenère"</a> (available at Gallica), <i id="mwAaY">Bulletin de la Société d'émulation du département de l'Allier: sciences, arts et belles-lettres</i>, vol. 8, pp.<span typeof="mw:Entity" id="mwAac"> </span>196–210.</li>
+<li id="mwAag"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Fumaroli,_Marc" title="Fumaroli, Marc" class="mw-redirect" id="mwAak">Fumaroli, Marc</a>, editor (1994). <i id="mwAao">Blaise de Vigenère poète &amp; mythographe au temps de Henri III</i>, Cahiers V.L. Saulnier, no. 11, Paris: Éditions Rue d'Ulm.</li>
+<li id="mwAas">Holden, Joshua (2017). <i id="mwAaw">The Mathematics of Secrets: Cryptography from Caesar Ciphers to Digital Encryption</i>. Princeton and Oxford: Princeton University Press. <link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt64" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAa0" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"ISBN","href":"./Template:ISBN"},"params":{"1":{"wt":"9780691141756"}},"i":0}}]}'/><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier)" about="#mwt64" class="mw-redirect">ISBN</a><span typeof="mw:Entity" about="#mwt64"> </span><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Special:BookSources/9780691141756" title="Special:BookSources/9780691141756" about="#mwt64" id="mwAa4"><bdi>9780691141756</bdi></a>.</li>
+<li id="mwAa8">La Ferrière, Hector de, et al., editors (1880–1943). <i id="mwAbA">Lettres de Catherine de Médicis</i>, eleven volumes. Paris: Imprimerie nationale. <a rel="mw:ExtLink nofollow" href="https://catalogue.bnf.fr/ark:/12148/cb37565442p" class="external text" id="mwAbE">Digital copies at the BnF</a>.</li>
+<li id="mwAbI"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/McGowan,_Margaret_M." title="McGowan, Margaret M." class="mw-redirect" id="mwAbM">McGowan, Margaret M.</a> (2000). <i id="mwAbQ">The Vision of Rome in Late Renaissance France</i>. New haven and London: Yale University Press. <link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt66" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAbU" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"ISBN","href":"./Template:ISBN"},"params":{"1":{"wt":"0300085354"}},"i":0}}]}'/><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier)" about="#mwt66" class="mw-redirect">ISBN</a><span typeof="mw:Entity" about="#mwt66"> </span><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Special:BookSources/0300085354" title="Special:BookSources/0300085354" about="#mwt66" id="mwAbY"><bdi>0300085354</bdi></a>.</li>
+<li id="mwAbc">Métral, Denyse (1939). <i id="mwAbg">Blaise de Vigenère archéologue et critique d'art</i>. Paris: E. Droz. <link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt68" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAbk" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"OCLC","href":"./Template:OCLC"},"params":{"1":{"wt":"1068404824"}},"i":0}}]}'/><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/OCLC_(identifier)" title="OCLC (identifier)" about="#mwt68" class="mw-redirect">OCLC</a><span typeof="mw:Entity" about="#mwt68"> </span><a rel="mw:ExtLink nofollow" href="https://www.worldcat.org/oclc/1068404824" about="#mwt68" class="external text">1068404824</a>.</li>
+<li id="mwAbo">Moreri, Louis et al., editors (1759). <i id="mwAbs">Le grand dictionnaire historique</i>, ten volumes, new [and last] edition of 1759. Paris: Librairies associés. <a rel="mw:ExtLink nofollow" href="https://catalogue.bnf.fr/ark:/12148/cb37480120k" class="external text" id="mwAbw">Digital copies of the 1995 Slatkine reprints are available at the BnF</a>.</li>
+<li id="mwAb0">Sarazin, Maurice (1997). <i id="mwAb4">Blaise de Vigenère, Bourbonnais 1523-1596. Introduction à la vie et à l'œuvre d'un écrivain de la Renaissance</i>, preface by <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Marc_Fumaroli" title="Marc Fumaroli" id="mwAb8">Marc Fumaroli</a>. Charroux-en-Bourbonnais: Éditions des Cahiers Bourbonnais. <link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" about="#mwt70" typeof="mw:Extension/templatestyles mw:Transclusion" id="mwAcA" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Citation/CS1/styles.css"},"body":{"extsrc":""},"parts":[{"template":{"target":{"wt":"ISBN","href":"./Template:ISBN"},"params":{"1":{"wt":"9782853701488"}},"i":0}}]}'/><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/ISBN_(identifier)" title="ISBN (identifier)" about="#mwt70" class="mw-redirect">ISBN</a><span typeof="mw:Entity" about="#mwt70"> </span><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Special:BookSources/9782853701488" title="Special:BookSources/9782853701488" about="#mwt70" id="mwAcE"><bdi>9782853701488</bdi></a>.</li></ul>
+
+</section><section data-mw-section-id="7" id="mwAcI" aria-labelledby="External_links"><div class="mw-heading mw-heading2"><h2 id="External_links">External links</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;action=edit&amp;section=7" title="Edit section: External links"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul id="mwAcM"><li id="mwAcQ"><a rel="mw:ExtLink nofollow" href="https://www.gutenberg.org/ebooks/author/44279" about="#mwt72" typeof="mw:Transclusion" class="external text" id="mwAcU" data-mw='{"parts":[{"template":{"target":{"wt":"Gutenberg author","href":"./Template:Gutenberg_author"},"params":{"id":{"wt":"44279"}},"i":0}}]}'>Works by Blaise de Vigenère</a><span about="#mwt72"> at </span><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Project_Gutenberg" title="Project Gutenberg" about="#mwt72">Project Gutenberg</a><link rel="mw:PageProp/Category" href="./Category:Articles_with_Project_Gutenberg_links" about="#mwt72" id="mwAcY"/></li></ul>
+
+<div class="navbox-styles" about="#mwt73" typeof="mw:Transclusion" id="mwAcc" data-mw='{"parts":[{"template":{"target":{"wt":"Authority control","href":"./Template:Authority_control"},"params":{},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r1374427404" typeof="mw:Extension/templatestyles" about="#mwt74" data-mw='{"name":"templatestyles","attrs":{"src":"Hlist/styles.css"},"body":{"extsrc":""}}'>.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}</style><style data-mw-deduplicate="TemplateStyles:r1385431018" typeof="mw:Extension/templatestyles" about="#mwt75" data-mw='{"name":"templatestyles","attrs":{"src":"Module:Navbox/styles.css"},"body":{"extsrc":""}}'>.mw-parser-output .navbox{box-sizing:border-box;border:1px solid var(--border-color-base,#a2a9b1);width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox-styles+.navbox,.mw-parser-output .navbox+span.mw-empty-elt+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media screen{html.skin-theme-clientpref-night .mw-parser-output .navbox-list,html.skin-theme-clientpref-night .mw-parser-output tr+tr>.navbox-abovebelow,html.skin-theme-clientpref-night .mw-parser-output tr+tr>.navbox-group,html.skin-theme-clientpref-night .mw-parser-output tr+tr>.navbox-image,html.skin-theme-clientpref-night .mw-parser-output tr+tr>.navbox-list{border-left-color:var(--border-color-subtle);border-right-color:var(--border-color-subtle);border-top-color:var(--border-color-subtle);border-bottom-color:var(--border-color-subtle)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbox-list,html.skin-theme-clientpref-os .mw-parser-output tr+tr>.navbox-abovebelow,html.skin-theme-clientpref-os .mw-parser-output tr+tr>.navbox-group,html.skin-theme-clientpref-os .mw-parser-output tr+tr>.navbox-image,html.skin-theme-clientpref-os .mw-parser-output tr+tr>.navbox-list{border-left-color:var(--border-color-subtle);border-right-color:var(--border-color-subtle);border-top-color:var(--border-color-subtle);border-bottom-color:var(--border-color-subtle)}}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}</style><style data-mw-deduplicate="TemplateStyles:r1038841319" typeof="mw:Extension/templatestyles" about="#mwt76" data-mw='{"name":"templatestyles","attrs":{"src":"Template:Tooltip/styles.css"}}'>.mw-parser-output .tooltip-dotted{border-bottom:1px dotted;cursor:help}</style><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1038841319" about="#mwt77" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"Template:Tooltip/styles.css"}}'/></div><div role="navigation" class="navbox authority-control" aria-labelledby="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q262880#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata2683" style="padding:3px" about="#mwt73" id="mwAcg"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th scope="col" class="navbox-title" colspan="2"><div id="Authority_control_databases_frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit_this_at_Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q262880#identifiers&amp;#124;class=noprint&amp;#124;Edit_this_at_Wikidata2683" style="font-size:114%;margin:0 4em"><a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Help:Authority_control" title="Help:Authority control">Authority control databases</a> <span class="mw-valign-text-top noprint" typeof="mw:File/Frameless" data-mw='{"caption":"Edit this at Wikidata"}'><a href="https://www.wikidata.org/wiki/Q262880#identifiers" title="Edit this at Wikidata"><img resource="https://en.wikipedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg" src="//thumb.wikimedia.org/wikipedia/en/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" alt="Edit this at Wikidata" data-file-width="20" data-file-height="20" data-file-type="drawing" height="10" width="10" class="mw-file-element"/></a></span></div></th></tr><tr><th scope="row" class="navbox-group" style="width:1%">International</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://isni.org/isni/0000000121244539" class="external text">ISNI</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://viaf.org/viaf/24609043" class="external text">VIAF</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://d-nb.info/gnd/119173883" class="external text">GND</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://id.worldcat.org/fast/111232" class="external text">FAST</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://id.oclc.org/worldcat/entity/E39PBJdcDjVJvmc9gwV9JxRHYP" class="external text">WorldCat</a></span></li></ul></div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">National</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://id.loc.gov/authorities/n83048127" class="external text">United States</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://catalogue.bnf.fr/ark:/12148/cb11928282x" class="external text">France</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://data.bnf.fr/ark:/12148/cb11928282x" class="external text">BnF data</a></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted " title="Vigenère, Blaise : de &lt;1523-1596>" about="#mwt78" typeof="mw:ExpandedAttrs" data-mw='{"attribs":[[{"txt":"title"},{"html":"&lt;span typeof=\"mw:Nowiki\" id=\"mwAck\">Vigenère, Blaise&lt;span typeof=\"mw:DisplaySpace\" id=\"mwAco\"> &lt;/span>: de &amp;lt;1523-1596>&lt;/span>"}]]}'><a rel="mw:ExtLink nofollow" href="https://opac.sbn.it/nome/RMLV031476" class="external text">Italy</a></span></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://aleph.nkp.cz/F/?func=find-c&amp;local_base=aut&amp;ccl_term=ica=ola2013767187&amp;CON_LNG=ENG" class="external text">Czech Republic</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="http://data.bibliotheken.nl/id/thes/p068574606" class="external text">Netherlands</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://catalogue.nlg.gr/cgi-bin/koha/opac-authoritiesdetail.pl?authid=140905" class="external text">Greece</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://libris.kb.se/20dgk4dl5dshzbh" class="external text">Sweden</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://dbn.bn.org.pl/descriptor-details/9810604733205606" class="external text">Poland</a></span></li><li><span class="uid"><span class="rt-commentedText tooltip tooltip-dotted " title="Vigenère, Blaise de, 1523-1596" about="#mwt79" typeof="mw:ExpandedAttrs" data-mw='{"attribs":[[{"txt":"title"},{"html":"&lt;span typeof=\"mw:Nowiki\" id=\"mwAcs\">Vigenère, Blaise de, 1523-1596&lt;/span>"}]]}'><a rel="mw:ExtLink" href="https://wikidata-externalid-url.toolforge.org/?p=8034&amp;url_prefix=https://opac.vatlib.it/auth/detail/&amp;id=495/45086" class="external text">Vatican</a></span></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://www.nli.org.il/en/authorities/987007269674405171" class="external text">Israel</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://opac.kbr.be/LIBRARY/doc/AUTHORITY/14738924" class="external text">Belgium</a></span></li></ul></div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">People</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://www.deutsche-biographie.de/119173883.html?language=en" class="external text">Deutsche Biographie</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://www.deutsche-digitale-bibliothek.de/person/gnd/119173883" class="external text">DDB</a></span></li></ul></div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Other</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://www.idref.fr/027184927" class="external text">IdRef</a></span></li><li><span class="uid"><a rel="mw:ExtLink nofollow" href="https://openlibrary.org/works/OL336361A?mode=all" class="external text">Open Library</a></span></li></ul></div></td></tr></tbody></table></div>
+
+<span about="#mwt80" typeof="mw:Transclusion" id="mwAcw" data-mw='{"parts":[{"template":{"target":{"wt":"DEFAULTSORT:Vigenere, Blaise De","function":"defaultsort"},"params":{},"i":0}}]}'></span>
+<link rel="mw:PageProp/Category" href="./Category:1523_births" id="mwAc0"/>
+<link rel="mw:PageProp/Category" href="./Category:1596_deaths" id="mwAc4"/>
+<link rel="mw:PageProp/Category" href="./Category:16th-century_French_diplomats" id="mwAc8"/>
+<link rel="mw:PageProp/Category" href="./Category:16th-century_French_translators" id="mwAdA"/>
+<link rel="mw:PageProp/Category" href="./Category:16th-century_cryptographers" id="mwAdE"/>
+<link rel="mw:PageProp/Category" href="./Category:French_alchemists" id="mwAdI"/>
+<link rel="mw:PageProp/Category" href="./Category:Deaths_from_esophageal_cancer_in_France" id="mwAdM"/>
+<link rel="mw:PageProp/Category" href="./Category:French_cryptographers" id="mwAdQ"/>
+<link rel="mw:PageProp/Category" href="./Category:16th-century_alchemists" id="mwAdU"/>
+<link rel="mw:PageProp/Category" href="./Category:People_from_the_Bourbonnais" id="mwAdY"/>
+<link rel="mw:PageProp/Category" href="./Category:Christian_Hebraists" id="mwAdc"/>
+<link rel="mw:PageProp/Category" href="./Category:Christian_Kabbalists" id="mwAdg"/></section>
+<!-- 
+NewPP limit report
+Parsed by mw‐web.codfw.main‐7b6d9d8f9‐xmdhw
+Cached time: 20261117194355
+Cache expiry: 18000
+Cache expiry source: Module:Age (os.date *t .day)
+Reduced expiry: true
+Complications: [vary‐revision‐sha1, show‐toc, use‐parsoid]
+CPU time usage: 0.908 seconds
+Real time usage: 1.027 seconds
+Preprocessor visited node count: 2413/1000000
+Revision size: 15483/2097152 bytes
+Post‐expand include size: 34726/2097152 bytes
+Template argument size: 2637/2097152 bytes
+Highest expansion depth: 13/100
+Expensive parser function count: 2/500
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 39715/5000000 bytes
+Lua time usage: 0.352/10.000 seconds
+Lua memory usage: 20196663/52428800 bytes
+Number of Wikibase entities loaded: 1/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  779.348      1 -total
+ 20.92%  163.076      1 Template:IPA
+ 16.15%  125.829      1 Template:Infobox_person
+ 12.12%   94.436      7 Template:Cite_book
+  8.14%   63.410      1 Template:Short_description
+  7.18%   55.928      1 Template:Authority_control
+  4.69%   36.532      2 Template:Pagetype
+  4.48%   34.927     21 Template:Pluralize_from_text
+  4.45%   34.645     19 Template:Main_other
+  3.40%   26.507      4 Template:Br-separated_entries
+-->
+
+<!-- Render ID 391c93e5-e2bf-11f1-8e29-e78b249082e4 -->
+
+<!-- Saved in parser cache with key enwiki:parsoid-pcache:468925:|#|:idhash:useParsoid=1 and timestamp 20261117194355 and revision id 1359321551. Rendering was triggered because: page_view
+ -->
+
+<!-- Parsoid 0.25.0.0-alpha1 -->
+</div><!--
+Post‐processing cache key enwiki:postproc‐parsoid‐pcache:468925:|#|:idhash:injectTOC=0!postproc=1!skin=vector‐2022!useParsoid=1!visibleLinks=single, generated at 20261117194356
+--><noscript><img src="https://en.wikipedia.org/wiki/Special:CentralAutoLogin/start?useformat=desktop&amp;type=1x1&amp;usesul3=1" alt="" width="1" height="1" style="border: none; position: absolute;"></noscript>
+<div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://en.wikipedia.org/w/index.php?title=Blaise_de_Vigenère&amp;oldid=1359321551">https://en.wikipedia.org/w/index.php?title=Blaise_de_Vigenère&amp;oldid=1359321551</a>"</div></div>
+					<div id="catlinks" class="catlinks" data-mw-interface=""><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Help:Category" title="Help:Category">Categories</a>: <ul><li><a href="/wiki/Category:1523_births" title="Category:1523 births">1523 births</a></li><li><a href="/wiki/Category:1596_deaths" title="Category:1596 deaths">1596 deaths</a></li><li><a href="/wiki/Category:16th-century_French_diplomats" title="Category:16th-century French diplomats">16th-century French diplomats</a></li><li><a href="/wiki/Category:16th-century_French_translators" title="Category:16th-century French translators">16th-century French translators</a></li><li><a href="/wiki/Category:16th-century_cryptographers" title="Category:16th-century cryptographers">16th-century cryptographers</a></li><li><a href="/wiki/Category:French_alchemists" title="Category:French alchemists">French alchemists</a></li><li><a href="/wiki/Category:Deaths_from_esophageal_cancer_in_France" title="Category:Deaths from esophageal cancer in France">Deaths from esophageal cancer in France</a></li><li><a href="/wiki/Category:French_cryptographers" title="Category:French cryptographers">French cryptographers</a></li><li><a href="/wiki/Category:16th-century_alchemists" title="Category:16th-century alchemists">16th-century alchemists</a></li><li><a href="/wiki/Category:People_from_the_Bourbonnais" title="Category:People from the Bourbonnais">People from the Bourbonnais</a></li><li><a href="/wiki/Category:Christian_Hebraists" title="Category:Christian Hebraists">Christian Hebraists</a></li><li><a href="/wiki/Category:Christian_Kabbalists" title="Category:Christian Kabbalists">Christian Kabbalists</a></li></ul></div><div id="mw-hidden-catlinks" class="mw-hidden-catlinks mw-hidden-cats-hidden">Hidden categories: <ul><li><a href="/wiki/Category:Articles_with_short_description" title="Category:Articles with short description">Articles with short description</a></li><li><a href="/wiki/Category:Short_description_is_different_from_Wikidata" title="Category:Short description is different from Wikidata">Short description is different from Wikidata</a></li><li><a href="/wiki/Category:Articles_with_hCards" title="Category:Articles with hCards">Articles with hCards</a></li><li><a href="/wiki/Category:Pages_with_French_IPA" title="Category:Pages with French IPA">Pages with French IPA</a></li><li><a href="/wiki/Category:CS1_errors:_ISBN_date" title="Category:CS1 errors: ISBN date">CS1 errors: ISBN date</a></li><li><a href="/wiki/Category:CS1_Italian-language_sources_(it)" title="Category:CS1 Italian-language sources (it)">CS1 Italian-language sources (it)</a></li><li><a href="/wiki/Category:CS1_French-language_sources_(fr)" title="Category:CS1 French-language sources (fr)">CS1 French-language sources (fr)</a></li><li><a href="/wiki/Category:Webarchive_template_wayback_links" title="Category:Webarchive template wayback links">Webarchive template wayback links</a></li><li><a href="/wiki/Category:Articles_with_Project_Gutenberg_links" title="Category:Articles with Project Gutenberg links">Articles with Project Gutenberg links</a></li></ul></div></div>
+				</div>
+			</main>
+			
+		</div>
+		<div class="mw-footer-container">
+			<footer id="footer" class="mw-footer" >
+				<ul id="footer-info" class="mw-portlet mw-portlet-footer-info">
+	<li id="footer-info-lastmod"> This page was last edited on 14 June 2026, at 16:20<span class="anonymous-show">&#160;(UTC)</span>.</li>
+	<li id="footer-info-renderedwith">Page was rendered with <a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid" class="extiw" title="mw:Special:MyLanguage/Parsoid">Parsoid</a>.</li>
+	<li id="footer-info-copyright">Text is available under the <a href="/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License" title="Wikipedia:Text of the Creative Commons Attribution-ShareAlike 4.0 International License">Creative Commons Attribution-ShareAlike 4.0 License</a>;
+additional terms may apply. By using this site, you agree to the <a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use" class="extiw" title="foundation:Special:MyLanguage/Policy:Terms of Use">Terms of Use</a> and <a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy" class="extiw" title="foundation:Special:MyLanguage/Policy:Privacy policy">Privacy Policy</a>. Wikipedia® is a registered trademark of the <a rel="nofollow" class="external text" href="https://wikimediafoundation.org/">Wikimedia Foundation, Inc.</a>, a non-profit organization.</li>
+</ul>
+
+				<ul id="footer-places" class="mw-portlet mw-portlet-footer-places">
+	<li id="footer-places-privacy"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy">Privacy policy</a></li>
+	<li id="footer-places-about"><a href="/wiki/Wikipedia:About">About Wikipedia</a></li>
+	<li id="footer-places-disclaimers"><a href="/wiki/Wikipedia:General_disclaimer">Disclaimers</a></li>
+	<li id="footer-places-contact"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a></li>
+	<li id="footer-places-legal-safety-contacts"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information">Legal &amp; safety contacts</a></li>
+	<li id="footer-places-wm-codeofconduct"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct">Code of Conduct</a></li>
+	<li id="footer-places-developers"><a href="https://developer.wikimedia.org">Developers</a></li>
+	<li id="footer-places-statslink"><a href="https://stats.wikimedia.org/#/en.wikipedia.org">Statistics</a></li>
+	<li id="footer-places-cookiestatement"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement">Cookie statement</a></li>
+	<li id="footer-places-mobileview"><a href="//en.wikipedia.org/w/index.php?title=Blaise_de_Vigen%C3%A8re&amp;mobileaction=toggle_view_mobile" class="noprint stopMobileRedirectToggle">Mobile view</a></li>
+</ul>
+
+				<ul id="footer-icons" class="mw-portlet mw-portlet-footer-icons noprint">
+	<li id="footer-copyrightico"><a href="https://www.wikimedia.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="/static/images/footer/wikimedia-button.svg" width="84" height="29"><img src="/static/images/footer/wikimedia.svg" width="25" height="25" alt="Wikimedia Foundation" lang="en" loading="lazy"></picture></a></li>
+	<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="/w/resources/assets/poweredby_mediawiki.svg" width="88" height="31"><img src="/w/resources/assets/mediawiki_compact.svg" alt="Powered by MediaWiki" lang="en" width="25" height="25" loading="lazy"></picture></a></li>
+</ul>
+
+			</footer>
+		</div>
+	</div> 
+</div> 
+<div class="vector-header-container vector-sticky-header-container no-font-mode-scale">
+	<div id="vector-sticky-header" class="vector-sticky-header">
+		<div class="vector-sticky-header-start">
+			<div class="vector-sticky-header-icon-start vector-button-flush-left" aria-hidden="true">
+				<button class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-sticky-header-search-toggle" tabindex="-1" data-event-name="ui.vector-sticky-search-form.icon"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search cdx-button__icon"></span>
+
+<span>Search</span>
+			</button>
+		</div>
+			
+		<div role="search" class="vector-search-box-vue  vector-search-box-show-thumbnail vector-search-box">
+			<div class="vector-typeahead-search-container">
+				<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail">
+					<form action="/w/index.php" id="vector-sticky-search-form" class="cdx-search-input cdx-search-input--has-end-button">
+						<div  class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+							<div class="cdx-text-input cdx-text-input--has-start-icon">
+								<input
+									class="cdx-text-input__input mw-searchInput" autocomplete="off"
+									
+									type="search" name="search" placeholder="Search Wikipedia">
+								<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+							</div>
+							<input type="hidden" name="title" value="Special:Search">
+						</div>
+						<button class="cdx-button cdx-search-input__end-button">Search</button>
+					</form>
+				</div>
+			</div>
+		</div>
+		<div class="vector-sticky-header-context-bar">
+				<nav aria-label="Contents" class="vector-toc-landmark">
+						
+					<div id="vector-sticky-header-toc" class="vector-dropdown mw-portlet mw-portlet-sticky-header-toc vector-sticky-header-toc vector-button-flush-left"  >
+						<input type="checkbox" id="vector-sticky-header-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-sticky-header-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"   >
+						<label id="vector-sticky-header-toc-label" for="vector-sticky-header-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet cdx-button__icon"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+						</label>
+						<div class="vector-dropdown-content">
+					
+						<div id="vector-sticky-header-toc-unpinned-container" class="vector-unpinned-container">
+						</div>
+					
+						</div>
+					</div>
+			</nav>
+				<div class="vector-sticky-header-context-bar-primary" aria-hidden="true" ><span lang="en" dir="ltr"><span class="mw-page-title-main">Blaise de Vigenère</span></span></div>
+			</div>
+		</div>
+		<div class="vector-sticky-header-end" aria-hidden="true">
+			<div class="vector-sticky-header-icons">
+				<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-talk-sticky-header" tabindex="-1" data-event-name="talk-sticky-header"><span class="vector-icon mw-ui-icon-speechBubbles mw-ui-icon-wikimedia-speechBubbles cdx-button__icon"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-subject-sticky-header" tabindex="-1" data-event-name="subject-sticky-header"><span class="vector-icon mw-ui-icon-article mw-ui-icon-wikimedia-article cdx-button__icon"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-history-sticky-header" tabindex="-1" data-event-name="history-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-history mw-ui-icon-wikimedia-wikimedia-history cdx-button__icon"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only mw-watchlink" id="ca-watchstar-sticky-header" tabindex="-1" data-event-name="watch-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-star mw-ui-icon-wikimedia-wikimedia-star cdx-button__icon"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-edit-sticky-header" tabindex="-1" data-event-name="wikitext-edit-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-wikiText mw-ui-icon-wikimedia-wikimedia-wikiText cdx-button__icon"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-ve-edit-sticky-header" tabindex="-1" data-event-name="ve-edit-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-edit mw-ui-icon-wikimedia-wikimedia-edit cdx-button__icon"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-viewsource-sticky-header" tabindex="-1" data-event-name="ve-edit-protected-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-editLock mw-ui-icon-wikimedia-wikimedia-editLock cdx-button__icon"></span>
+
+<span></span>
+			</a>
+		</div>
+			<div class="vector-sticky-header-buttons">
+				<button class="cdx-button cdx-button--weight-quiet mw-interlanguage-selector" id="p-lang-btn-sticky-header" tabindex="-1" data-event-name="ui.dropdown-p-lang-btn-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-language mw-ui-icon-wikimedia-wikimedia-language cdx-button__icon"></span>
+
+<span>24 languages</span>
+			</button>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive" id="ca-addsection-sticky-header" tabindex="-1" data-event-name="addsection-sticky-header"><span class="vector-icon mw-ui-icon-speechBubbleAdd-progressive mw-ui-icon-wikimedia-speechBubbleAdd-progressive cdx-button__icon"></span>
+
+<span>Add topic</span>
+			</a>
+		</div>
+			<div class="vector-sticky-header-icon-end">
+				<div class="vector-user-links">
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="mw-portlet mw-portlet-dock-bottom emptyPortlet" id="p-dock-bottom">
+	<ul>
+		
+	</ul>
+</div>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"mw-web.codfw.main-7b6d9d8f9-xmdhw","wgBackendResponseTime":1322,"wgPageParseReport":{"limitreport":{"cputime":"0.908","walltime":"1.027","ppvisitednodes":{"value":2413,"limit":1000000},"revisionsize":{"value":15483,"limit":2097152},"postexpandincludesize":{"value":34726,"limit":2097152},"templateargumentsize":{"value":2637,"limit":2097152},"expansiondepth":{"value":13,"limit":100},"expensivefunctioncount":{"value":2,"limit":500},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":39715,"limit":5000000},"entityaccesscount":{"value":1,"limit":500},"timingprofile":["100.00%  779.348      1 -total"," 20.92%  163.076      1 Template:IPA"," 16.15%  125.829      1 Template:Infobox_person"," 12.12%   94.436      7 Template:Cite_book","  8.14%   63.410      1 Template:Short_description","  7.18%   55.928      1 Template:Authority_control","  4.69%   36.532      2 Template:Pagetype","  4.48%   34.927     21 Template:Pluralize_from_text","  4.45%   34.645     19 Template:Main_other","  3.40%   26.507      4 Template:Br-separated_entries"]},"scribunto":{"limitreport-timeusage":{"value":"0.352","limit":"10.000"},"limitreport-memusage":{"value":20196663,"limit":52428800}},"cachereport":{"origin":"mw-web.codfw.main-7b6d9d8f9-xmdhw","timestamp":"20261117194355","ttl":18000,"transientcontent":true,"expiry-source":"Module:Age (os.date *t .day)"}}});});</script>
+<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"Article","name":"Blaise de Vigen\u00e8re","url":"https:\/\/en.wikipedia.org\/wiki\/Blaise_de_Vigen%C3%A8re","sameAs":"http:\/\/www.wikidata.org\/entity\/Q262880","mainEntity":"http:\/\/www.wikidata.org\/entity\/Q262880","author":{"@type":"Organization","name":"Contributors to Wikimedia projects"},"publisher":{"@type":"Organization","name":"Wikimedia Foundation, Inc.","logo":{"@type":"ImageObject","url":"https:\/\/www.wikimedia.org\/static\/images\/wmf-hor-googpub.png"}},"datePublished":"2004-02-14T14:42:22Z","dateModified":"2026-06-14T16:20:20Z","image":"https:\/\/upload.wikimedia.org\/wikipedia\/commons\/9\/9d\/Vigenere.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original","headline":"French cryptographer (1523-1596)"}</script>
+</body>
+</html>

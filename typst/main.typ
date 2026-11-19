@@ -81,6 +81,20 @@
 #include "kapitoly/ch01.typ"      // Kráľove oči a uši: vyzvedači staroveku
 #include "kapitoly/ch02.typ"      // Tajné písmo: od vytetovanej hlavy po frekvenčnú analýzu
 #include "kapitoly/ch03.typ"      // Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
+#include "kapitoly/ch04.typ"      // Čierne komory: keď štát čítal cudzie listy
+
+#part[Vek telegrafu a revolúcií]
+#include "kapitoly/ch05.typ"      // Neviditeľný atrament: Washingtonovi špióni a Napoleonov Schulmeister
+#include "kapitoly/ch06.typ"      // Tajná polícia a súkromní detektívi
+#include "kapitoly/ch07.typ"      // Plukovník Redl: špión, ktorý predal monarchiu
+#include "kapitoly/ch08.typ"      // Veľká vojna: Miestnosť 40, Zimmermannov telegram, Mata Hari, Maugham
+
+// Časti II -- IV sa ešte píšu (Časť II je hotová). Kapitola 26 (technický etalón) vznikla mimo
+// poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
+#counter("part").update(4)
+#part[Remeslo a technika]
+#counter(heading).update(25)
+#include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
 
 #show: appendix
 
@@ -92,6 +106,10 @@
 
 // Štýl iso-690-numeric vysádza „(prel..)“ a „…?.“ – opraví sa to tu.
 #show bibliography: it => {
+  // Adresy sa nedelia so spojovníkom (spojovník v URL by zavádzal).
+  // Slovenské pravidlo opakuje spojovník na začiatku riadka – v adrese by
+  // zavádzal, preto sa adresy sádzajú ako „anglický“ text bez delenia.
+  show link: set text(hyphenate: false, lang: "en")
   show "..)": ".)"
   show "?.": "?"
   it
@@ -103,6 +121,8 @@
   style: "iso690-numeric-kniha.csl",
 )
 
+// Zoznamy máp, obrázkov a tabuliek patria aj do Obsahu.
+#show outline: set heading(outlined: true)
 #zoznam-map
 #listoffigures
 #listoftables

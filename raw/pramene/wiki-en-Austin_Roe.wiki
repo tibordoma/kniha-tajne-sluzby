@@ -1,0 +1,68 @@
+{{short description|American Revolutionary War spy (1748–1830)}}
+{{Infobox spy
+| name = Austin Roe
+| image = Austin Roe.jpg
+| caption = Artistic depiction of Roe
+| allegiance = {{flag|United States|1771}}
+| operation = [[Culper Ring]]
+| code_name1 = Agent 724
+| birth_date = {{birth date|1748|03|02}}
+| birth_place = [[Setauket, New York|Setauket]], [[Province of New York]], [[British America]]
+| death_date = {{death date and age|1830|11|28|1748|03|02}}
+| death_place = [[Patchogue, New York]], United States
+| burial_place = Cedar Grove Cemetery, Patchogue
+| children = 8
+| occupation = {{flatlist|
+* Woodworker
+}}
+}}
+
+'''Austin Roe''' (March 2, 1748 – November 28, 1830) was a member of the [[Culper Ring]], a spy network during the [[American Revolutionary War]] that was organized in 1778 by [[George Washington]].
+
+==Early life==
+Austin Roe was born March 2, 1748, in [[Port Jefferson, New York]]. He married Catherine Jones, and the couple had eight children.<ref name="LI"/>  His great-grandson, Justus Roe, was the inventor of the modern day retractable [[Tape measure|carpenter's tape measure]].<ref>NOTE: Justus Roe and Sons Co. produced the 'Roe Electric Reel Tape Measures' during the 1890s and early 1900s when they started marking increments and numbers on the tapes. See U.S. Patent number 387541, 8/7/1888, ''reel for tape measure''.</ref>
+
+==Career==
+Roe was a woodworker by trade, referred to as a "joiner" or "cabinetmaker" on legal documents he attested to. Surviving references to his work in account books and on receipts, provide evidence that he built various wood products, like window sashes, chairs, tables, and coffins.<ref name="Sternberg">{{cite web |last=Sternberg |first=Mark |date=September 2025 |title=Culper Spy Austin Roe . . . the Joiner? |url=https://allthingsliberty.com/2025/09/culper-spy-austin-roe-the-joiner/ |website=Journal of the American Revolution |access-date=May 10, 2026 |archive-url=https://web.archive.org/web/20260123025333/https://allthingsliberty.com/2025/09/culper-spy-austin-roe-the-joiner/ |archive-date=January 23, 2026 |url-status=live}}</ref>
+
+Though once thought to be the owner of a tavern in [[Setauket, New York|East Setauket]], no primary sources support this fact.<ref name="Sternberg"/> President [[George Washington]] stayed overnight during his 1790 tour of Long Island and was explicit that it was not a tavern in his description of it.<ref name="Sternberg"/>
+
+==Culper ring==
+===Background===
+In December 1778, General George Washington's chief of intelligence—and Culper Ring spymaster Major [[Benjamin Tallmadge]]—recruited [[Jonas Hawkins]] as a [[courier|clandestine courier]] to bring messages to Setauket from [[New York City]], where the group's leader, [[Abraham Woodhull]] was gathering information.  From there, the coded correspondence could be relatively easily forwarded to Tallmadge.<ref name="Rose"/>   At first, the ring employed just Hawkins in the role, but by early summer, Roe had joined the group as an alternate rider, who would take messages the {{Convert|55|mi|km|}} between the group's two major centers of operation, [[Setauket, New York]], and New York City.<ref name="LI"/>  At the time, both cities were occupied by the British.  
+
+===Work as spy ===
+Roe and Hawkins passed the messages from New York City to operative [[Caleb Brewster]] on Long Island.<ref name="Rose"/>  Brewster would take them across the [[Long Island Sound|Sound]] to Tallmadge at [[Fairfield, Connecticut]].  From there, Tallmadge forwarded the messages to Washington.<ref name="Nelson">Nelson, David Paul. ''Culper Ring'' in Hastedt, Glenn, P., ed. [https://books.google.com/books?id=91FyAJDjAvQC&pg=PA217 ''Spies, Wiretaps, and Secret Operations: A-J'']. Santa Barbara, CA: ABC-CLIO, 2011. {{ISBN|978-1-85109-807-1}}. p. 217.</ref>
+
+Roe served the Culper spy ring as a courier by secretly relaying its messages beginning in early 1779.  He claimed to be conducting business as a merchant in order to avoid suspicion and pass through the British checkpoints.<ref name="Rose">[[Alexander Rose (author)|Rose, Alexander]]; ''Washington's Spies: The Story of America's First Spy Ring''; New York: Bantam Dell, a division of Random House; (20067); {{ISBN|978-0-553-38329-4}}; Pp. 172</ref>   Roe became the sole dispatch carrier for the ring after July 1779, when Tallmadge gave Roe–but not Hawkins–a code number in his code index.<ref name="Rose"/>  Hawkins increasing paranoia had led him to abandon the mission at that time.<ref name="Rose"/>
+
+===In historical records===
+Because Roe traveled over 1000 miles on horseback performing his missions during the war, he has been called the "Paul Revere of Long Island."{{citation needed|date=May 2020}}  In 2015, a letter written by loyalist soldier Nehemiah Marks to [[Adjutant General]] [[Oliver De Lancey (British Army officer, died 1822)|Oliver De Lancey]], head of British Army Intelligence following Major [[John Andre]]’s capture and execution, was uncovered.<ref>[https://newyorkalmanack.com/2018/08/long-islands-austin-roe-american-spy/ ''Long Island's Austin Roe, American Spy'']; New York Almanac online; accessed May 2020</ref>  The document contained information that brothers Nathaniel and Philip Roe were part of the "Long Island spy network," but the allegations were neither investigated nor acted upon.<ref name="LI">[https://www.longislandadvance.net/2492/A-letter-of-significance Leuzzi, Linda ''A Letter of Significance''] {{Webarchive|url=https://web.archive.org/web/20151120015755/https://www.longislandadvance.net/2492/A-letter-of-significance |date=2015-11-20 }}; Long Island Advance, accessed October 22, 2015</ref>
+
+
+==Later life==
+After the war, Roe continued to live in Setauket.<ref name="LI"/>  He became a captain in Lieutenant Colonel David Pierson's New York [[militia]] regiment in [[Suffolk County, New York]],<ref>[https://books.google.com/books?id=LKIlAQAAIAAJ&pg=PA84 ''Documents of the Senate of the State of New York'']; compiled and edited by Hastings, Hugh; state historian; New York State; Military Minutes of the Council of Appointment of the State or New York, 1783–1821 (Volume 9); Albany: James B. Lyon, State Printer; (1901); p. 84.</ref> in 1787.<ref name="LI"/>  He and his family settled the area which would become the town of [[Patchogue]] on [[South Shore (Long Island)|Long Island's south shore]] in 1798.<ref name="LI"/> Specifically, he settled on the area known as Pine Neck within [[East Patchogue]] and operated a farm there.<ref name="Sternberg"/>
+
+Roe died in Suffolk County in 1830 at the age of 82;<ref name="LI"/> and was buried in the family graveyard.  His body was eventually re-interred in the Cedar Grove Cemetery, in Patchogue, after the town was founded by a descendant.<ref name="Sternberg"/>
+
+==References==
+{{Reflist}}
+
+==Further reading==
+* [[Alexander Rose (author)|Rose, Alexander]]. ''Washington's Spies: The Story of America's First Spy Ring''. New York: Bantam Dell, a division of Random House, 2007. First published in hardcover in 2006. {{ISBN|978-0-553-38329-4}}.
+* {{cite web |last=Sternberg |first=Mark |date=September 2025 |title=Culper Spy Austin Roe . . . the Joiner? |url=https://allthingsliberty.com/2025/09/culper-spy-austin-roe-the-joiner/ |website=Journal of the American Revolution |archive-url=https://web.archive.org/web/20260123025333/https://allthingsliberty.com/2025/09/culper-spy-austin-roe-the-joiner/ |archive-date=January 23, 2026 |url-status=live}}
+
+==External links==
+*{{cite web |url=https://tbrnewsmedia.com/your-turn-rediscovering-100-year-old-views-of-roe-tavern/ |last=TBR Media |date=December 19, 2019 |title=Your Turn: Rediscovering 100-year-old views of Roe Tavern |publisher=TBR Newsmedia |access-date=2022-10-05 |website=TBR Newsmedia}}
+*{{cite web |url=https://www.findagrave.com/memorial/47954832| title=Capt Austin Roe (1748 – 1830) – Find A Grave Memorial| publisher=findagrave.com| access-date=2014-06-05}}
+
+{{DEFAULTSORT:Roe, Austin}}
+[[Category:1748 births]]
+[[Category:1830 deaths]]
+[[Category:American innkeepers]]
+[[Category:People from Port Jefferson, New York]]
+[[Category:People from East Setauket, New York]]
+[[Category:People from Patchogue, New York]]
+[[Category:People of New York (state) in the American Revolution]]
+[[Category:18th-century American businesspeople]]
+[[Category:American spies during the American Revolution]]

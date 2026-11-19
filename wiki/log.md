@@ -66,3 +66,83 @@
 - Rešerš z Wikipédie (Babington Plot, Phelippes, Gifford, Walsingham, Chartley…); Wikimedia veľmi obmedzovala (429), sťahovanie na pozadí s dlhými prestávkami.
 - typst: ch03.typ (~4 000 slov), karta osobnosti Walsingham, spis operácie Pivný sud, stav spisu „sporné“, schéma cesty listov, úloha 3.1 (nomenklátor), film-box, kniha-box, mapa Anglicka 1586.
 - Plán kap. 4 (Čierne komory) poslaný → [[kapitoly/kap-04-cierne-komory]].
+
+## [2026-11-17] kapitola | Kap. 4 napísaná – Časť I hotová
+- Autor poslal 3 AI ilustrácie a „pokračuj“, s pokynom zastaviť sa pred kontrolou Časti I a dohodnúť roly kontrolórov.
+- Rešerš: Wikipédia (en, de) – Geheime Kabinettskanzlei, Cabinet noir, Rossignol, Great Cipher, Bazeries, Iron Mask, Willes, Mazzini, Alberti, Vigenère, Kasiski. Wikimedia trvalo 429 → Albertiho kotúč nakreslený vlastným skriptom.
+- typst: ch04.typ, Vigenèrova tabuľka v Typste, úloha 4.1. Kniha 73 strán.
+- Ďalší krok: dohoda o roliach nezávislej kontroly Časti I (návrh poslaný autorovi).
+
+## [2026-11-18] kontrola | Časť I – šesť kontrol, opravy
+- Štyri kontroly prerušil limit; po obnovení dobehli všetky (fakty, jazyk, kryptológia, objektivita, čitateľ, štruktúra a sadzba). Správy v wiki/kontroly/, zlúčený prehľad poslaný autorovi.
+- Autor: B všetko okrem 22 a 25 (vysvetlené, čakajú) a 32 (drift.md – dohodnúť, pozor na tiky).
+- Urobené: vecné opravy (skytalé, nomenklátor, Knightley, Double Cross, Taxis, Stimson…), vyváženosť (Kadéš len z egyptskej strany, Arminius, Scipio, Bothwell, anglickí katolíci, Walsinghamovi obhajcovia, ŠtB, Snowden), prestavba „Prvé šifry“, Bagdad, koniec kap. 3, úloha 3.1 obrátená (čitateľ šifruje dovetok), Viedeň s ľuďmi a prípadom Carlson (Behre 1963), Kossuthov rámček vypustený, Histiaiov koniec, nové nadpisy, ~60 jazykových opráv.
+- Sadzba: nedeliteľné úlohy a rámčeky, zoznamy v Obsahu, číslo strany v zoznamoch, delenie slov, CSL (Prel., vyd., cit.). Kniha 75 strán, bez varovaní.
+- wiki: jazyk.md (vzorce z kontroly), rozhodnutia.md, pramene (Behre, SEB), stránky kapitol, index.
+- Ďalej: rozhodnúť body 22, 25, dohodnúť drift.md; potom technická kapitola 26 (Ucho v stene).
+
+## [2026-11-18] rozhodnutie | Body 22, 25, drift.md
+- Autor: predhovor ostáva pred Obsahom; „s filmami a románmi“; kontroly v predhovore nerátať; drift.md len 4 podstatné príznaky bez vzorových viet, číta sa až po napísaní (CLAUDE.md krok 4 a 5 upravené).
+- typst: predhovor.typ. Ďalej: plán kapitoly 26 (Ucho v stene).
+
+## [2026-11-18] kapitola | Kap. 26 Ucho v stene (mimo poradia)
+- Autor poslal 4 AI ilustrácie („skontroluj, pokračuj“): erb, Watergate, Termen prijaté; objavenie 1952 treba pregenerovať (ploštica bola v erbe, nie v stene; z okna Spaso House nevidno Kremeľ) – nový prompt poslaný.
+- Rešerš: Wikipédia (Thing, Termen, GUNMAN, veľvyslanectvo, Spaso, Watergate, Wills, Church, FISA, SCIF, Rozhovor, laser), Crypto Museum (Thing, Selectric), MIT 2014, Lamphone 2020, Hochman (Post45) – olivka v martini, Echo24 (Kaiser) – Havel a ploštice. Pramene v raw/pramene, wiki: kap26-pramene, osoby/lev-termen, pripady (erb, gunman, watergate), technika/odpocuvanie.
+- typst: ch26.typ, ch26-schemy.typ (rezonátor, laser), mapa 26.1 (nastroje/mapa_ch26_moskva.py), 4 fotky z Commons; main.typ – Časť V a počítadlá (kap. 26), styl.typ – záhlavie párnych strán berie číslo z počítadla nadpisov; bib – 7 položiek.
+- Kniha 95 strán, bez varovaní. Kontrola proti drift.md urobená.
+
+## [2026-11-18] obrázok | 26-11 objavenie erbu – 2. verzia prijatá (sneh a smer antény sú drobnosti, sneh zavinil môj prompt).
+
+## [2026-11-18] kontrola | Kap. 26 – sedem kontrol spustených (6 rolí + nová rola schémy a mapy aj pre Časť I).
+
+## [2026-11-18] kontrola | Kap. 26 + schémy Časti I – opravy
+- Sedem kontrol (aj nová rola schémy a mapy); prehľad wiki/kontroly/kap26-prehlad.md. Autor: B všetko podľa návrhu, AI obrázky kap. 26 ostávajú 3 : 2.
+- Kap. 26 prepracovaná: erb podľa FBI, rezonátor laicky, rámec pri každom prípade, budova podľa Seattle Times a CSM, Easy Chair, presuny (Church/FISA, mýtus), jazyk (~100 opráv), nová schéma Selectricu, rezonátor so správnou geometriou.
+- Časť I: mapy (názvy vôd 7 – 7,5 pt, rieka Moskva vo vode, mapa 1.1 bez dnešných hraníc, mapa 3.1 s Rye a menším výrezom), Albertiho kotúč (čitateľné písmená, 7,7 pt), cesta listov (Walsingham ako bočná vetva odpisu), Kautilja (rozvetvenie), Caesar, Vigenère 8 pt, graf 7,5 pt, úloha 3.1 s náhodnou abecedou (RXNKJGSBFQTAWVIUPDHOYMZCEL).
+- styl.typ: záhlavie prílohy (A.), osobnosť nedeliteľná, delenie; main.typ: adresy v literatúre bez opakovaného spojovníka; bib: 4 nové pramene, opravené formáty.
+- Kniha 97 strán, bez varovaní.
+
+## [2026-11-18] rozhodnutie | Etalóny definitívne (kap. 1 a 26); štyri „úderné“ vety v kap. 26 prepísané, nový príznak 5 v drift.md. Ďalej: plán kap. 5 (Časť II).
+## [2026-11-18] plán | Kap. 5 Neviditeľný atrament – plán a 3 prompty (16 : 9) poslané autorovi.
+
+## [2026-11-18] kapitola | Kap. 5 Neviditeľný atrament
+- Autor poslal 3 AI ilustrácie (16 : 9) a „pokračuj“ → plán schválený. Drobnosti v ilustráciách hlásené autorovi (obálka, veža dómu v Ulme).
+- Rešerš: CIA Intelligence in the War of Independence (PDF), Wikipédia (Culper, Hale, André, Arnold, Shippen, Agent 355, Roe, Townsend, Jay, atrament, knižná šifra, Ulm, Prešporský mier, Schulmeister en/de, Savary, Cooper, TURN), ADB 1891 a Fondation Napoléon (Schulmeister). Mount Vernon a Clements Library odmietajú automatické sťahovanie. wiki: pramene/kap05, pripady/culperov-kruzok-1778, pripady/arnold-andre-1780, osoby/schulmeister, osoby/nathan-hale.
+- typst: ch05.typ, main.typ (Časť II), bib (3 položky), 4 fotky z Commons, 2 mapy (mapy.py: podklad_10m, rieky; Natural Earth 1:10m v raw/mapy).
+- Kniha 119 strán, bez varovaní. Kontrola proti drift.md a na opakovania urobená.
+## [2026-11-18] plán | Kap. 6 Tajná polícia a súkromní detektívi – plán a 4 prompty (16 : 9) poslané autorovi.
+
+## [2026-11-18] kapitola | Kap. 6 Tajná polícia a súkromní detektívi
+- Autor poslal 4 AI ilustrácie a „pokračuj“ → plán schválený (Azef na ilustrácii s bradou – drobnosť).
+- Rešerš: Wikipédia (Saint-Nicaise, Fouché, Vidocq, Javert, Pinkerton, agentúra, Kate Warne, Baltimore Plot, Okhrana, Azef, Malinovskij, Bogrov, Burcev, Rachkovskij, Protokoly, nihilistická šifra, McParland, Údolie strachu, ru Perljustracija), CIA Fischer 1997 (Ochrana v Paríži), Izmozik 2000 (čierny kabinet v Rusku). Smithsonian odmieta automatické sťahovanie. wiki: pramene/kap06, pripady/saint-nicaise-1800, osoby/fouche-vidocq, osoby/pinkerton-warne, osoby/azef-malinovskij, pojmy/perlustracia.
+- typst: ch06.typ, main.typ, bib (2 položky), mapa 6.1 (Lincoln), fotky z Commons; nastroje/wikimedia.py – štandardná šírka náhľadu 1280 px (neštandardných 1000 px Wikimedia blokovala chybou 429).
+- Medzitým u nás vypustené (bez doloženého prepojenia), ťukací kód nahradený nihilistickou šifrou (ťukanie už je v kap. 2).
+- Tri obrázky (Fouché, Antietam, Volck) dodal autor – Commons sťahovanie blokovalo. Kniha 137 strán, bez varovaní. Rámček Kniha a skutočnosť zostáva deliteľný (nedeliteľný spôsoboval nekonvergenciu sadzby).
+## [2026-11-18] plán | Kap. 7 Plukovník Redl – plán a 3 prompty (16 : 9) poslané autorovi.
+
+## [2026-11-19] kapitola | Kap. 7 Plukovník Redl
+- Autor poslal 3 AI ilustrácie a „pokračuj“ → plán schválený.
+- Rešerš: Wikipédia de/en (Redl, Evidenzbüro, Ronge, Kisch, Nicolai, film Oberst Redl). „Opernball 13“ sa v prameňoch nenašlo – adresát Nikon Nizetas. wiki: pramene/kap07, osoby/redl.
+- typst: ch07.typ, main.typ; plán Viedne z OSM (raw/mapy/osm/wien-centrum.geojson, Wien.osm.pbf z BBBike).
+## [2026-11-19] plán | Kap. 7 – autor dodal portrét Redla a Le Petit Journal (zaradené). Kap. 8 Veľká vojna – plán a 4 prompty (16 : 9) poslané autorovi.
+
+## [2026-11-19] kapitola | Kap. 8 Veľká vojna – Časť II hotová
+- Autor poslal 4 AI ilustrácie a „pokračuj“ → plán schválený.
+- Rešerš: Wikipédia en (Room 40, Zimmermann telegram, Hall, de Grey, Montgomery, Magdeburg, Mata Hari, film 1931, Ashenden, Voska, Maffia, Dumba, ADFGVX, Painvin). wiki: pramene/kap08.
+- typst: ch08.typ, main.typ; mapa 8.1 (cesty telegramu). Kniha 163 strán, bez varovaní.
+- Ďalej: nezávislá kontrola Časti II (kap. 5 – 8) siedmimi rolami – na pokyn autora.
+
+## [2026-11-19] kontrola | Časť II – nezávislá kontrola siedmimi rolami
+- Správy: wiki/kontroly/cast-2-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba, schemy-mapy-cast2; prehľad cast-2-prehlad (A/B).
+- Mapy: 1805 (pochod okolo Ulmu, Rýn, Muratov klam), telegram (Western Union cez Galveston), Viedeň (poloha pošty), popisy NY a Lincoln; časová os a mierka plánov aspoň 7 pt.
+- A: všetky jasné opravy v ch05 – ch08 (kód 0075/13040, Painvin, Ochrana, McCarthy, Philby, čierna komora, prešmyk, skratky, slovník, jazyk, sadzba). Kniha 165 strán, bez varovaní.
+- Ďalej: rozhodnutia autora k 35 bodom B.
+
+## [2026-11-19] kontrola | Časť II – body B
+- Autor schválil B okrem B23 (mená → návrh tabuľky „Ľudia Ochrany“) a drift.md (návrhy bodov 6 – 9 poslané na posúdenie).
+- Rešerš: raw/pramene wiki-en Armistead, Greenhow, Molly Maguires, Thalerhof, Pokorny, Tannenberg, Cavell, Schragmüller, Casement, Stolypin, Maugham, Jutland, Carranza, Paulding, Operation Gneisenau, telegraf, Morse, wiki-de Mata Hari → wiki/pramene/kap05 – kap08 (doplnky).
+- typst: ch05 – ch08, styl.typ (karta agenta: pole Povolanie), literatura.bib (ronge1930, kisch1924), mapa 6.1 s hranicami štátov (raw/mapy/ne_50m_admin_1_states_provinces_lines), úloha 8.1 MUNICIA V NOCI. Licencia 08-03: File:Mata-Hari 1915.jpg. wiki/styl/jazyk.md: konvencie z Časti II. Kniha 167 strán, bez varovaní.
+
+## [2026-11-19] kontrola | Časť II – posledné rozhodnutia autora
+- Tabuľka 6.1 „Ľudia Ochrany“ (Račkovskij, Harting, Zubatov, Gapon, Azef, Malinovskij, Bogrov); vypustené mená Andrejuškin, Gordijevskij, Kalugin (kap. 6) a Scott (kap. 5). Pramene: wiki-en Rachkovsky, Zubatov, Gapon; CIA Fischer (Harting).
+- drift.md: body 6 – 9 a doplnky 3 – 5; rozhodnutia.md: tri záznamy z 2026-11-19.

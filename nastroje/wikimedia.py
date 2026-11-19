@@ -32,7 +32,7 @@ def cisti(t):
     return html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
 
 
-def info(nazov, sirka=1000):
+def info(nazov, sirka=1280):  # štandardná šírka náhľadu Commons (neštandardné šírky Wikimedia obmedzuje – 429)
     d = api(action="query", titles=nazov, prop="imageinfo",
             iiprop="url|size|extmetadata|mime", iiurlwidth=sirka)
     p = next(iter(d["query"]["pages"].values()))

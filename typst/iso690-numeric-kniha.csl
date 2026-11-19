@@ -195,7 +195,17 @@
     </choose>
   </macro>
   <macro name="edition">
-    <text variable="edition" form="long"/>
+    <text variable="edition" form="long" suffix=". vyd"/>
+  </macro>
+  <!-- Prekladateľ za názvom, keď dielo má autora (inak stojí na mieste autora). -->
+  <macro name="prekladatel">
+    <choose>
+      <if variable="author">
+        <names variable="translator" prefix="Prel. ">
+          <name and="text" delimiter=", " delimiter-precedes-last="never"/>
+        </names>
+      </if>
+    </choose>
   </macro>
   <macro name="publisher-group">
     <group delimiter="&#160;: ">
@@ -225,11 +235,11 @@
     <choose>
       <if variable="URL">
         <group prefix=" [" suffix="]">
-          <text term="accessed" text-case="capitalize-first"/>
-          <date variable="accessed">
-            <date-part name="day" prefix="&#160;"/>
-            <date-part name="month" prefix="&#160;"/>
-            <date-part name="year" prefix="&#160;"/>
+          <text value="cit.&#160;"/>
+          <date variable="accessed" delimiter="-">
+            <date-part name="year"/>
+            <date-part name="month" form="numeric-leading-zeros"/>
+            <date-part name="day" form="numeric-leading-zeros"/>
           </date>
         </group>
       </if>
@@ -266,8 +276,7 @@
         <choose>
           <if variable="URL">
             <group>
-              <text term="retrieved" suffix=" " text-case="capitalize-first"/>
-              <text term="from" suffix=": "/>
+              <text value="Dostupné na: "/>
               <text variable="URL"/>
             </group>
           </if>
@@ -322,6 +331,7 @@
           <group display="right-inline">
             <text macro="responsability" suffix=". "/>
             <text macro="title" suffix=". "/>
+            <text macro="prekladatel" suffix=". "/>
             <text macro="genre" suffix=". "/>
             <text macro="edition" suffix=". "/>
             <text macro="publisher-group" suffix=", "/>
@@ -434,6 +444,7 @@
           <group display="right-inline">
             <text macro="responsability" suffix=". "/>
             <text macro="title" suffix=". "/>
+            <text macro="prekladatel" suffix=". "/>
             <text macro="genre" suffix=". "/>
             <text macro="edition" suffix=". "/>
             <text macro="publisher-group" suffix=", "/>
@@ -447,6 +458,7 @@
           <group display="right-inline">
             <text macro="responsability" suffix=". "/>
             <text macro="title" suffix=". "/>
+            <text macro="prekladatel" suffix=". "/>
             <text macro="genre" suffix=". "/>
             <text macro="edition" suffix=". "/>
             <text macro="publisher-group" suffix=", "/>

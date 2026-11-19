@@ -1,0 +1,2 @@
+# Pekelný stroj na ulici Saint-Nicaise (24. 12. 1800)
+Pramene: [[pramene/kap06-pramene]]. Sud s prachom na vozíku s kobylou, výbuch o pár sekúnd neskoro; Bonaparte na ceste do opery. Obete: 14-ročná Marianne Peusolová a ďalší (počty 2 – 12 mŕtvych). Bonaparte vinil jakobínov, Fouché roajalistov (chouanov). Prefekt Dubois a Fouché: zvyšky kobyly, obchodníci s koňmi, kováč → Carbon (8. 1. 1801), Saint-Régeant, Limoëlan. Napriek dôkazom 130 jakobínov deportovaných bez súdu, Chevalier a Metge popravení. Pointa: polícia pracovala dôkazmi, vládca ich použil na čistku protivníkov.

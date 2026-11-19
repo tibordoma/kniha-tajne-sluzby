@@ -66,7 +66,16 @@
       let strana = if vzor == none { str(counter(page).at(ciel).first()) } else { numbering(vzor, ..counter(page).at(ciel)) }
       block(above: 1.25em, below: 0em)
       v(0.25em)
-      link(ciel, [#text(it.prefix(), fill: colors.primary)#h(0.6em)#it.body() #box(width: 1fr, it.fill) #strana])
+      // Mriežka: popis sa láme vo svojom stĺpci, číslo strany ostáva
+      // vpravo na poslednom riadku a nikdy neodpadne na nový riadok.
+      link(ciel, grid(
+        columns: (auto, 1fr, auto),
+        column-gutter: 0.6em,
+        align: (left + top, left + top, right + bottom),
+        text(it.prefix(), fill: colors.primary),
+        [#it.body() #box(width: 1fr, it.fill)],
+        strana,
+      ))
     }
   }
   body
@@ -116,7 +125,10 @@
     } else {
       align(left)[#hydra(1, display: (_, it) => {
         let head = if it.numbering != none {
-          counter(heading.where(level: 1)).display() + " " + it.body
+          // Číslo kapitoly z počítadla nadpisov (funguje aj pri kapitole
+          // vysádzanej mimo poradia s nastaveným počítadlom).
+          // V prílohe sa číslo vysádza písmenom (A. Slovník špióna).
+          numbering(it.numbering, counter(heading).at(it.location()).first()).trim(".") + ". " + it.body
         } else { it.body }
         grid(columns: (auto, 1fr), column-gutter: 0.5em, align: horizon,
           align(left)[#head], ciara(rtl))
@@ -194,13 +206,13 @@
 // ---------------------------------------------------------------------
 // Rámčeky s piktogramom (farby a ikony z bookly ostávajú).
 // Téma modern pri týchto rámčekoch nadpis nezobrazuje, preto ho
-// vkladáme tučne do prvého riadka obsahu. Dajú sa zalomiť cez stranu,
-// no aj tak patria do nich krátke texty (zhruba do pol strany).
+// vkladáme tučne do prvého riadka obsahu. Rámček sa nedelí cez stranu
+// (kontrola Časti I), preto doň patria len krátke texty, zhruba do pol strany.
 // ---------------------------------------------------------------------
-#let ikonovy-box(nazov, icon: "info", color: rgb(29, 144, 208)) = body => custom-box(icon: icon, color: color)[
+#let ikonovy-box(nazov, icon: "info", color: rgb(29, 144, 208)) = body => block(breakable: false, width: 100%, custom-box(icon: icon, color: color)[
   #block(below: 0.6em, sticky: true, text(weight: "bold", fill: color.darken(20%), nazov))
   #bez-prvej-zarazky(body)
-]
+])
 
 // Zaujímavosť, ktorá spestrí výklad
 #let vedeli-ste = ikonovy-box("Vedeli ste, že…?")
@@ -246,7 +258,7 @@
     let lab = "riesenie-" + str(kap) + "-" + str(n)
     [#metadata((id: id, lab: lab, riesenie: riesenie))<uloha-zadanie>]
     let ciel = query(label(lab))
-    custom-box(icon: "question", color: purple)[
+    block(breakable: false, width: 100%, custom-box(icon: "question", color: purple)[
       #block(below: 0.6em, sticky: true, text(weight: "bold", fill: purple.darken(20%))[Vyskúšajte si #id])
       #bez-prvej-zarazky(zadanie)
       #if ciel.len() > 0 {
@@ -255,7 +267,7 @@
         align(right, text(size: 0.85em, style: "italic", fill: purple.darken(20%),
           link(loc)[Riešenie je v prílohe na strane #strana.]))
       }
-    ]
+    ])
   }
 }
 
@@ -280,11 +292,11 @@
 //   #z-archivu[CIA, hlásenie z 8. mája 1952][...]       -- odtajnený spis
 //   #slovami-svedka[Oleg Gordijevskij, spomienky][...]  -- aktér, svedok
 // ---------------------------------------------------------------------
-#let _ukazka(nadpis, zdroj, body) = custom-box(icon: "report", color: eastern)[
+#let _ukazka(nadpis, zdroj, body) = block(breakable: false, width: 100%, custom-box(icon: "report", color: eastern)[
   #block(below: 0.6em, sticky: true, text(weight: "bold", fill: eastern.darken(20%), nadpis))
   #bez-prvej-zarazky(emph(body))
   #align(right, text(size: 0.9em)[-- #zdroj])
-]
+])
 #let z-pramena(zdroj, body) = _ukazka("Z prameňa", zdroj, body)
 #let z-archivu(zdroj, body) = _ukazka("Z odtajneného spisu", zdroj, body)
 #let slovami-svedka(zdroj, body) = _ukazka("Slovami svedka", zdroj, body)
@@ -395,14 +407,15 @@
 }
 
 // Krátky portrét vedľajšej postavy: #osobnost("Lev Termen (1896 – 1993)")[...]
-#let osobnost(meno, body) = ram(title: "Osobnosť: " + meno, color: farba-osobnosti)[#body]
+// Rámček sa nedelí (inak doň môže vbehnúť plávajúci obrázok); patrí doň do pol strany textu.
+#let osobnost(meno, body) = block(breakable: false, width: 100%, ram(title: "Osobnosť: " + meno, color: farba-osobnosti)[#body])
 
 // Otázka na zamyslenie (bez číslovania a bez odpovedí v prílohe)
 #let na-zamyslenie = ram.with(title: "Na zamyslenie", color: farba-zamyslenia)
 
 // Čo sa v tom istom čase dialo u nás (Uhorsko, Československo,
 // Slovensko) -- patrí skôr do bežného textu, rámček len výnimočne
-#let medzitym(body) = context ram(title: "Medzitým u nás", color: states.colors.get().primary)[#body]
+#let medzitym(body) = context block(breakable: false, width: 100%, ram(title: "Medzitým u nás", color: states.colors.get().primary)[#body])
 
 // Zhrnutie kapitoly
 // Zhrnutie sa nedelí cez stranu, aby sa čítalo naraz.
@@ -465,7 +478,10 @@
   },
 )
 
-#let zoznam-map = outline(title: [Zoznam máp], target: figure.where(kind: "mapa"))
+#let zoznam-map = {
+  set par(first-line-indent: 0pt)
+  outline(title: [Zoznam máp], target: figure.where(kind: "mapa"))
+}
 
 // ---------------------------------------------------------------------
 // Číslovanie máp v tvare <kapitola>.<poradie> + reset na
@@ -528,10 +544,22 @@
     "prostriedok": "pro-strie-dok", "nezakrýva": "ne-za-krý-va",
     "precestoval": "pre-ces-to-val", "odcestoval": "od-ces-to-val", "pricestoval": "pri-ces-to-val",
     "prelistovať": "pre-lis-to-vať", "pozostalých": "po-zo-sta-lých", "pozostalí": "po-zo-sta-lí",
+    "roztiahnutými": "roz-tiah-nu-tý-mi", "roztiahnutý": "roz-tiah-nu-tý", "roztiahnuté": "roz-tiah-nu-té",
+    // kontrola Časti II
+    "Petrohrade": "Pe-tro-hra-de", "Petrohrad": "Pe-tro-hrad", "Petrohradu": "Pe-tro-hra-du",
+    "najúčinnejším": "naj-účin-nej-ším", "najúčinnejší": "naj-účin-nej-ší",
+    // kontrola Časti I
+    ..("ý", "á", "é", "ého", "ej", "om", "ú", "ých", "ým", "ými", "ému").map(k => (
+      ("takzvan" + k, "tak-zva-n" + k),
+      ("podvrhnut" + k, "pod-vrh-nu-t" + k),
+      ("dvojit" + k, "dvo-ji-t" + k),
+    )).flatten().chunks(2).to-dict(),
   )
   show regex("\\b(" + delenie.keys().join("|") + ")\\b"): it => text(hyphenate: false,
     delenie.at(it.text).replace("-", "\u{00AD}"))
-  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley)\\w*"): it => text(hyphenate: false, it.text)
+  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs|Harriman|Averell|Weizmann|OpenStreetMap|Bezjian|Lipset|Termen|Theremin|Selectric|Pinkerton|Warne|Račkovsk|Malinovsk|Bernstorff|Thomson|Masaryk|Frederick|Philadelph|Montgomer|Schulmeister|Tallmadge|Woodhull|Townsend|Zimmermann)\\w*"): it => text(hyphenate: false, it.text)
+  // Sun-c' sa nesmie rozdeliť na spojovníku.
+  show regex("Sun-c\\b"): it => box(it.text)
   body
 }
 
@@ -562,8 +590,8 @@
     set par(first-line-indent: 0pt, justify: false)
     grid(
       columns: (1fr, auto),
-      text(size: 6.5pt, weight: "bold", fill: p.darken(30%), tracking: 0.06em, upper[Kde sme v čase]),
-      text(size: 6pt, style: "italic", fill: p.darken(30%))[obdobia dejín spravodajstva],
+      text(size: 7.5pt, weight: "bold", fill: p.darken(30%), tracking: 0.06em, upper[Kde sme v čase]),
+      text(size: 7pt, style: "italic", fill: p.darken(30%))[obdobia dejín spravodajstva],
     )
     v(-0.5em)
     grid(
@@ -576,7 +604,7 @@
           align(center + horizon, text(size: 7pt, weight: if ano { "bold" } else { "regular" },
             fill: if ano { white } else { p.darken(45%) }, hyphenate: false, nazov)))
       })),
-      ..(_obdobia.map(((nazov, od)) => text(size: 5.8pt, fill: p.darken(35%), od))),
+      ..(_obdobia.map(((nazov, od)) => text(size: 7pt, fill: p.darken(35%), od))),
     )
   })
 }
@@ -642,15 +670,15 @@
 // Karta agenta -- hlavná postava kapitoly, ktorá pracovala v utajení
 // (Redl, Philby, Penkovskij, Ames). Vedľajšie postavy majú #osobnost.
 //   #karta-agenta([Kim Philby], skutocne-meno: [...], krycie-meno: [...],
-//     zil: [...], sluzba: [...], pracoval-pre: [...], motiv: [...],
+//     zil: [...], sluzba: [...] alebo povolanie: [...], pracoval-pre: [...], motiv: [...],
 //     ako-ho-odhalili: [...], koniec: [...])
 #let karta-agenta(meno, skutocne-meno: none, krycie-meno: none, zil: none, sluzba: none,
-  pracoval-pre: none, motiv: none, ako-ho-odhalili: none, koniec: none, obrazok: none,
+  povolanie: none, pracoval-pre: none, motiv: none, ako-ho-odhalili: none, koniec: none, obrazok: none,
   zena: false, ..telo) = karta(
   meno, druh: "Karta agenta", ikona: _postava, obrazok: obrazok, telo: _telo(telo), polia: (
     ("Skutočné meno", skutocne-meno), ("Krycie meno", krycie-meno),
     (if zena { "Žila" } else { "Žil" }, zil),
-    (if zena { "Oficiálne slúžila" } else { "Oficiálne slúžil" }, sluzba),
+    (if zena { "Oficiálne slúžila" } else { "Oficiálne slúžil" }, sluzba), ("Povolanie", povolanie),
     (if zena { "Pracovala pre" } else { "Pracoval pre" }, pracoval-pre), ("Motív", motiv),
     (if zena { "Ako ju odhalili" } else { "Ako ho odhalili" }, ako-ho-odhalili),
     (if zena { "Ako skončila" } else { "Ako skončil" }, koniec),

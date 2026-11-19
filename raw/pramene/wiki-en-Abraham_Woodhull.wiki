@@ -1,0 +1,97 @@
+{{short description|American Revolutionary War spy (1750-1826)}}
+{{Infobox spy
+| name           = Abraham Woodhull
+| nickname       = 
+| image          = 
+| caption        = Abraham Woodhull with fellow Culper Ring spy [[Caleb Brewster]], as depicted in a 1952 mural
+| allegiance     = [[United States]]
+| service_branch = [[Continental Army]]
+| service_years  = <nowiki>Late 1778–1783</nowiki>
+| rank           = 
+| operation      = [[Culper Ring]]
+| code_name      = "Samuel Culper" and then "Samuel Culper Sr."
+| other          = 
+| birth_name     = 
+| birth_date     = {{Birth date|1750|10|07}}
+| birth_place    = [[Setauket, New York|Setauket]], [[Province of New York]], [[British America]]
+| death_date     = {{Death date and age|1826|1|23|1750|10|07}}
+| death_place    = [[Setauket, New York]], [[United States]]
+| death_cause    = 
+| burial_place   = 
+| religion       = 
+| residence      = 
+| parents        = Richard and Mary Woodhull (née Smith)
+| spouse         = {{Unbulleted list|{{marriage|Mary Smith|1781|1806|reason=her death}}|{{marriage|Lydia Terry|1824}}}}
+| children       = Jesse Smith Woodhull, Mary Woodhull, Elizabeth Woodhull
+| occupation     = [[Magistrate]]
+| alma_mater     = 
+| signature      = 
+}}
+'''Abraham Woodhull''' (October 7, 1750{{spaced ndash}}January 23, 1826) was a leading member of the [[Culper Spy Ring]] in [[New York City]] and [[Setauket, New York]], during the [[American Revolutionary War]]. He used the alias "Samuel Culper" (later "Samuel Culper Sr."), which was a play on [[Culpeper County, Virginia]], and was suggested by [[George Washington]].
+
+The Culper Ring was a successful operation that provided Washington with valuable information on the British Army headquartered in New York from October 1778 to the end of the war. After the [[United States]] gained independence, Woodhull served as a magistrate, as had his father before him, and served as a judge in [[Suffolk County, New York]].
+
+== Background ==
+Woodhull was a descendant of Richard Lawrence Woodhull, a wealthy settler of Setauket,{{sfn|Rose|2006|page=79}} and was also related to New York militia Brigadier General [[Nathaniel Woodhull]].{{sfn|Rose|2006|pages=84–87}} His parents were Judge Richard Woodhull and Mary Woodhull (née Smith).{{sfn|Browning|1891|page=6}}
+
+Woodhull served as a lieutenant in the Suffolk County, New York, militia in the fall of 1775 but resigned after a few months.{{sfn|Rose|2006|page=84}} He was motivated by the murder of his cousin Brigadier General Nathaniel Woodhull of the New York militia, who was wounded by sword and bayonet cuts after he had been captured on August 29, 1776.{{sfn|Rose|2006|page=85}} According to some reports, he had been deprived of medical care and food and suffered an agonizing death on September 20, 1776,{{sfn|Rose|2006|pages=84–87}} and Abraham Woodhull was inflamed against the British by that event. He did not immediately take up arms or begin spying, however, and was more placid than some of his friends, who joined the [[Continental Army]] at the outset of the war.
+
+He was the only surviving son of aging parents, and he stayed on the family farm to attend to his family and their property.{{sfn|Rose|2006|page=84}}
+
+== Spy ring ==
+Continental Army Major [[Benjamin Tallmadge]] was Woodhull's neighbor in Setauket and approached Woodhull in August 1778 about gathering [[intelligence in the American Revolutionary War|intelligence]] for the [[Patriot (American Revolution)|Patriot]] cause during the [[American Revolutionary War]].{{Sfn|Sharp|2012|p=240}} Woodhull had been caught smuggling contraband across [[Long Island Sound]], and Tallmadge spoke with Connecticut Governor [[Jonathan Trumbull]] and got him released.{{sfn|Rose|2006|page=74}} Tallmadge then set up a spy network in New York, with Woodhull as the lead agent.
+
+Woodhull began spying in October 1778 and sent his first "Samuel Culper" letter on October 29, 1778, after he had sworn an oath of loyalty to the Crown as cover.{{sfn|Rose|2006|page=87}} He planned to travel to [[Manhattan]], ostensibly to visit his married sister, Mary Underhill, and her husband, Amos, at their boarding house. In Manhattan, he collected information from various sources, including British officers staying at the Underhill boarding house, and then returned to Setauket, where he passed the information to the Continental Army lieutenant and whaleboat operator [[Caleb Brewster]] to take across Long Island Sound to Tallmadge.
+
+Tallmadge then sent the information to General [[George Washington]]. [[Austin Roe]] became the main courier for the ring after Woodhull stopped going to New York City to gather intelligence personally. He delivered messages via [[dead drop]], burying them in a box in a pasture that he rented on Woodhull's property.{{sfn|Mahoney|Mahoney|1999|page=309}}<ref name="ThreeVill" />
+
+==Later life==
+[[File:Coat of Arms of Richard Woodhull.svg|150px|thumb|Coat of Arms of Abraham Woodhull]]
+Woodhull married his friend Mary Smith in 1781 and had three children with her.{{sfn|Rose|2006|page=278}} He held a few minor political appointments, including magistrate in [[Suffolk County, New York]], from 1799 to 1810.{{sfn|Rose|2006|page=278}}{{sfn|Mahoney|Mahoney|1999|page=313}} Mary died in 1806,{{sfn|Rose|2006|page=278}} and he married Lydia Terry in 1824.{{sfn|Rose|2006|page=278}}
+
+He died in Setauket on January 23, 1826, and is buried in the [[Setauket Presbyterian Church and Burial Ground]].{{sfn|Rose|2006|page=278}}<ref name="WB-Setauket" />
+
+== In popular culture ==
+Warren Walker suggested in 1956 that [[James Fenimore Cooper]]'s character [[The Spy (Cooper)|Harvey Birch]] had been based upon the work of "Samuel Culper" as a spy. That would include both Woodhull as "Culper Sr." and [[Robert Townsend (spy)|Robert Townsend]], who used the alias "Samuel Culper Jr."{{sfn|Walker|1956|pages=399–413}}
+
+Woodhull was portrayed from 2014 to 2017 by [[Jamie Bell]] in [[AMC (TV channel)|AMC]]'s spy thriller and historical drama series ''[[Turn: Washington's Spies]]'', which was based on ''[[Washington's Spies: The Story of America's First Spy Ring]]'' (2007) by [[Alexander Rose (author)|Alexander Rose]].<ref name="Deadline" /><ref name="Turn-Pop" /> Other people from Woodhull's life, such as his father and wife, are portrayed in the show as well.
+
+== See also ==
+{{Portal|Biography}}
+*[[Intelligence operations in the American Revolutionary War]]
+
+== References ==
+{{reflist|1=30em|refs=
+<ref name="Deadline">{{cite web | last=Andreeva| first=Nellie| title=TCA: AMC Picks Up 'Halt & Catch Fire' & 'Turn' To Series| date=July 26, 2013| url=https://deadline.com/2013/07/tca-amc-picks-up-halt-catch-fire-turn-to-series-550123/| website=[[Deadline Hollywood]]| publisher=[[Penske Media Corporation]]| location=United States| access-date=August 7, 2013}}</ref>
+<ref name="ThreeVill">{{cite web| url=http://www.threevillagehistoricalsociety.org/18thcent.html| archive-url=https://web.archive.org/web/20070827193122/http://www.threevillagehistoricalsociety.org/18thcent.html| title=The Setauket Spies| publisher=The Three Village Historical Society| work=Local 18th Century History| first=Beverly| last=Tyler| archive-date=2007-08-27| access-date=2011-01-10|url-status = dead}}</ref>
+<ref name="WB-Setauket">{{cite web|archive-url=https://web.archive.org/web/20041207053736/http://setauket.presbychurch.org/churchyard.html#w|url=http://www.setauket.presbychurch.org/churchyard.html#w|title=Grave Stones and Epitaphs from the Churchyard|archive-date=2004-12-07|date=28 December 1999|access-date=2008-03-21|url-status = live}}</ref>
+<ref name="Turn-Pop">{{cite news| work=PopWatch| url=http://popwatch.ew.com/2014/04/20/turn-react-episode-3/| title='Turn' react: It's Jamie Bell's show after all| author=Labrecque, Jeff| date=April 20, 2014| archive-url=https://web.archive.org/web/20140424040420/http://popwatch.ew.com/2014/04/20/turn-react-episode-3/| archive-date=April 24, 2014| access-date=April 24, 2014| url-status=dead}}</ref>
+}}
+
+=== Sources ===
+{{refbegin|35em}}
+* {{cite book|last=Browning|first=Charles Henry|url=https://books.google.com/books?id=dIUaAAAAYAAJ&pg=PA6|title=Americans of Royal Descent: A Collection of Genealogies of American Families Whose Lineage is Traced to the Legitimate Issue of Kings|location=[[Philadelphia]]|publisher=Porter & Coates|year=1891|oclc=1723326|asin=B000884OTM|edition=4th|page=6}}
+* {{cite book|last=Welch|first=Richard F.|title=General Washington's Commando: Benjamin Tallmadge in the Revolutionary War|publisher=[[McFarland & Company]]|location=[[New York City]]|year=2014|page=58|isbn=978-0786479634}}
+* {{cite book|last1=Mahoney|first1=Henry Thayer|first2=Marjorie Locke|last2=Mahoney|title=Gallantry in Action: A Biographic Dictionary of Espionage in the American Revolutionary War|location=[[Lanham, Maryland]]|publisher=[[University Press of America]]|year=1999|edition=1st|isbn=978-0-7618-1479-5|pages=119; 309; 313}}
+* {{cite book|last=Phelps|first=Mark Anthony|url=https://books.google.com/books?id=nn7Dj6qUn6kC&pg=PA529|title=An Encyclopedia of American Women at War: From the Home Front to the Battlefields|location=[[Santa Barbara, California]]|publisher=[[ABC-CLIO]]|year=2013|isbn=978-1-59884-444-3|page=529}}
+* {{cite book|authorlink=Alexander Rose (author)|last=Rose|first=Alexander|title=Washington's Spies: The Story of America's First Spy Ring|url=https://archive.org/details/washingtonsspies00alex|url-access=registration|location=[[New York City]]|publisher=[[Bantam Books]]|year=2006|edition=1st|isbn=978-0-553-38329-4|pages=74; 79; 84–87; 173; 278}}
+* {{cite book|last=Sharp|first=Arthur G.|url=https://books.google.com/books?id=jKIlU3YRLPsC&pg=PA240|title=Not Your Father's Founders: An "Amended" Look at America's First Patriots|location=[[Avon, Massachusetts]]|publisher=[[Simon & Schuster#Imprints|Adams Media]]|year=2012|isbn=978-1-4405-4011-0|page=240}}
+* {{cite journal|last=Walker|first=Warren S.|url=http://external.oneonta.edu/cooper/articles/nyhistory/1956nyhistory-walker.html|title=The Prototype of Harvey Birch|journal=[[State University of New York at Oneonta]]|location=[[Oneonta, New York]]|date=October 1956|access-date=April 27, 2014|pages=399–413|publisher=[[New York State Historical Association]]|volume=XXVII|issue=3|archive-date=January 19, 2015|archive-url=https://web.archive.org/web/20150119064847/http://external.oneonta.edu/cooper/articles/nyhistory/1956nyhistory-walker.html|url-status=dead}}
+{{refend}}
+
+== Further reading ==
+* {{cite book|authorlink1=Brian Kilmeade|last1=Kilmeade|first1=Brian|authorlink2=Don Yaeger|last2=Yaeger|first2=Don|title=George Washington's Secret Six: The Spy Ring That Saved the American Revolution|location=[[New York City]]|publisher=[[Sentinel (publisher)|Sentinel]]|year=2013|edition=1st|isbn=978-1-59523-103-1}}
+* {{cite book|last=Hastedt|first=Glenn P.|url=https://books.google.com/books?id=91FyAJDjAvQC&pg=PA216|title=Spies, Wiretaps, and Secret Operations: A-J|location=[[Santa Barbara, California]]|publisher=[[ABC-CLIO]]|year=2010|isbn=978-1-85109-807-1|page=216}}
+
+== External links ==
+* {{cite web | archive-url=https://web.archive.org/web/20110818004737/http://homework.northport.k12.ny.us/ocean/mdavidson/est572/spy.htm|url=http://homework.northport.k12.ny.us/ocean/mdavidson/est572/spy.htm|title=The Setauket Spy Ring|archive-date=18 August 2011|date=2008}}
+* {{cite web | archive-url=https://web.archive.org/web/20120317010718/http://aphdigital.org/projects/culperspyring/woodhull |url=http://aphdigital.org/projects/culperspyring/woodhull|work=The Culper Spy Ring and Benedict Arnold| title=Abraham Woodhull| archive-date=17 March 2012| date=2011| first=Andrea |last=Meyer}}
+
+{{DEFAULTSORT:Woodhull, Abraham}}
+[[Category:1750 births]]
+[[Category:1826 deaths]]
+[[Category:American magistrates]]
+[[Category:American spies during the American Revolution]]
+[[Category:People from Setauket, New York]]
+[[Category:People of New York (state) in the American Revolution]]
+[[Category:Woodhull family|Abraham]]

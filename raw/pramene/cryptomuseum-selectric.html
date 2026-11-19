@@ -1,0 +1,3209 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+  <head>
+    <link rel="stylesheet" type="text/css" href="https://www.cryptomuseum.com/balloon.css" />
+    <title>Selectric bug</title>
+    <style type="text/css">
+    a {text-decoration:none}
+    a:hover {color:#123A99; text-decoration:underline}
+    sup {font-size: smaller; vertical-align: baseline; position: relative; bottom: 0.33em}
+    sub {font-size: smaller; vertical-align: baseline; position: relative; bottom: -0.25em}
+    pre {font-size: 13px; padding: 0px; margin: 0px;}
+    td.but1 a {color: black;}
+    td.but2 a {color: white;}
+    table.fixed {table-layout: fixed;}
+    table.fixed td {overflow: hidden; white-space: nowrap; text-overflow: ellipsis;}
+    body, table {
+      font-family: "Lucida Sans Unicode", "Lucida Grande", Helvetica, Arial, Verdana, sans-serif;
+      font-size: 12px;
+      line-height: 1.235;
+    }
+    
+    h4 {
+      font-size: 32px;
+      margin: 0px;
+      padding: 0px;
+    }
+    
+    div.quote {
+      font-family: monospace;
+      font-size: 13px;
+      color: #D60;
+      padding-left: 40px;
+      margin-bottom: 16px;
+    }
+    
+    div.censor {
+      position: relative;
+      display: inline;
+      color: green;
+      background-color: #ddd;
+    }
+    
+    div.key {
+      display: inline;
+      padding: 3px;
+      padding-left: 12px;
+      padding-right: 12px;
+      margin: 0px;
+      margin-right: 6px;
+      margin-bottom: 13px;
+      background: #ededed;
+      color: #aaa;
+      font-size: 12px;
+    
+      -webkit-border-radius: 4px;
+      -moz-border-radius: 4px;
+      -ms-border-radius: 4px;
+      -o-border-radius: 4px;
+      border-radius: 4px;
+    
+    }
+    
+    div.key:hover {
+      background: #60aaff;
+      color: white;
+    }
+    
+    a.key:hover {
+      text-decoration: none;
+    }
+    
+    div.button {
+      display: inline;
+      padding: 3px;
+      padding-left: 12px;
+      padding-right: 12px;
+      margin: 0px;
+      margin-right: 6px;
+      margin-bottom: 0px;
+      background: #60aaff;
+      color: #aaa;
+      color: white;
+      top: 0px;
+    
+      -webkit-border-radius: 4px;
+      -moz-border-radius: 4px;
+      -ms-border-radius: 4px;
+      -o-border-radius: 4px;
+      border-radius: 4px;
+    
+    }
+    
+    /* CSS hack to resize the container to the height of its children */
+    
+    .clear_float {
+      clear: both;
+      margin: 0;
+      padding: 0;
+      font-size: 0;
+      line-height: 0;
+    }
+    
+    div.right {
+      float: right;
+      margin-right: 0px;
+      margin-left: 6px;
+      margin-top: -3px;
+    }
+    
+    div.widget {
+      display: inline;
+      background: #eee;
+      padding-left: 4px;
+      padding-right: 4px;
+    
+      -webkit-border-radius: 3px;
+      -moz-border-radius: 3px;
+      -ms-border-radius: 3px;
+      -o-border-radius: 3px;
+      border-radius: 3px;
+    }
+    
+    /* Buttons at left hand side */
+    
+    div.menu {
+      width: 100%;
+      padding-left: 22px;
+      padding-top: 8px;
+    }
+    
+    div.menu a {
+      color: inherit;
+      text-decoration: none;
+    }
+    
+    div.menu a:hover {
+      underline: none;
+      text-decoration: none;
+    }
+    
+    div.menu div.but {
+      width: 134px;
+      height: 23px;
+      margin-bottom: 4px;
+      color: black;
+      background: #FFDE38;
+      text-align: center;
+      line-height: 23px;
+      cursor: pointer;
+    
+      -webkit-border-radius: 4px;
+      -moz-border-radius: 4px;
+      -ms-border-radius: 4px;
+      -o-border-radius: 4px;
+      border-radius: 4px;
+    }
+    
+    div.menu div.sub {
+      color: white;
+      background: #78C7FF;
+    }
+    
+    div.menu div.first {
+      font-weight: bold;
+      color: black;
+    }
+    
+    div.menu div.sel {
+      font-weight: bold;
+      background: #0D8FE6;
+      color: white;
+    }
+    
+    div.menu div.spacer {
+      height: 8px;
+      width: 100%;
+      padding: 0px;
+      margin: 0px;
+    }
+    
+    div.menu div.hidden {
+      display: none;
+    }
+    
+    div.menu div.submenu {
+      width: 134px;
+    }
+    
+    div.menu div.submenu:hover .hidden {
+      display: block;
+    }
+    
+    div.menu div.alt {
+      background: #ffaaaa;
+    }
+    
+    div.short {
+      color: #338833;
+      color: #aa66aa;
+      display: inline;
+      text-align: center;
+    }
+    
+    div.short:hover {
+      color: red;
+    }
+    
+    span.short {
+      color: #338833;
+      color: #aa66aa;
+      text-align: center;
+    }
+    
+    span.short:hover {
+      color: red;
+    }
+    
+    div.paper {
+      padding: 6px;
+      padding-bottom: 10px;
+      margin: 0px;
+      border-left: 8px solid #ddd;
+      margin-top: 8px;
+      margin-bottom: 22px;
+      padding-left: 10px;
+      font-size: 13px;
+      color: #666;
+    }
+    
+    div.paper div.title {
+      font-size: 15px;
+      min-height: 28px;
+      margin-bottom: 4px;
+      margin-top: 4px;
+      color: black;
+    }
+    
+    div.paper:hover {
+      border-left: 8px solid #fb0;
+      background-color: #fffcf8;
+    }
+    
+    div.paper:hover .pkey {
+      background-color: #ffcc88;
+      color: #886644;
+    }
+    
+    div.paper div.author {
+      margin-top: 8px;
+    }
+    
+    div.paper div.author ol,
+    div.paper div.author ul {
+      margin-top: 4px;
+      margin-bottom: 0px;
+    }
+    
+    div.paper div.hist {
+      margin-top: 8px;
+    }
+    
+    div.paper div.hist ul {
+      margin-top: 4px;
+      margin-bottom: 0px;
+      font-size: 11px;
+    }
+    
+    div.paper div.abstract {
+      font-size: 11px;
+      margin-left: 20px;
+    }
+    
+    div.paper div.quotation {
+      margin-left: 20px;
+    }
+    
+    div.paper div.spacer {
+      height: 8px;
+    }
+    
+    .ekey {
+    //  background-color: #eee;
+    //  border-color: #888;
+      color: #ddbb66;
+      font-size: 10px;
+      padding: 2px;
+      padding-left: 6px;
+      padding-right: 6px;
+    
+      -webkit-border-radius: 2px;
+      -moz-border-radius: 2px;
+      -ms-border-radius: 2px;
+      -o-border-radius: 2px;
+      border-radius: 2px;
+    }
+    
+    div.paper:hover .ekey {
+      color: #cc8844;;
+    }
+    
+    .hkey {
+      color: #67c;
+      font-size: 10px;
+      padding: 2px;
+      padding-left: 6px;
+      padding-right: 6px;
+    
+      -webkit-border-radius: 3px;
+      -moz-border-radius: 3px;
+      -ms-border-radius: 3px;
+      -o-border-radius: 3px;
+      border-radius: 3px;
+    }
+    
+    div.paper:hover .hkey {
+      color: #cc8844;
+    }
+    
+    .hkey:hover {
+      background-color: #efe8df;
+    }
+    
+    div.pkey {
+      display: inline;
+      padding: 3px;
+      padding-left: 12px;
+      padding-right: 12px;
+      margin: 0px;
+      margin-right: 0px;
+      margin-left: 6px;
+      margin-bottom: 4px;
+      background: #e0e0e0;
+      color: #777;
+      font-size: 12px;
+      top: -2px;
+    
+      -webkit-border-radius: 4px;
+      -moz-border-radius: 4px;
+      -ms-border-radius: 4px;
+      -o-border-radius: 4px;
+      border-radius: 4px;
+    
+    }
+    
+    div.pkey:hover,
+    div.paper:hover div.pkey:hover {
+      background: #60aaff;
+      color: white;
+    }
+    
+    a.pkey:hover {
+      text-decoration: none;
+    }
+    
+    div.legend {
+      display: inline-block;
+      text-align: center;
+      -webkit-border-radius: 4px;
+      -moz-border-radius: 4px;
+      -ms-border-radius: 4px;
+      -o-border-radius: 4px;
+      border-radius: 4px;
+      position: relative;
+      bottom: -1px;
+    }
+    
+    div.remark, div.red, div.blue, div.grey, div.green {
+      background-color: #ffe8e8;
+      color: #ff4444;
+      -webkit-border-radius: 3px;
+      -moz-border-radius: 3px;
+      -ms-border-radius: 3px;
+      -o-border-radius: 3px;
+      border-radius: 3px;
+      position: relative;
+      margin-top: 5px;
+      padding: 4px;
+      padding-bottom: 7px;
+      padding-left: 8px;
+      font-size: 11px;
+    }
+    
+    div.blue {
+      background-color: #e0f0ff;
+      color: #8090b0;
+    }
+    
+    div.grey {
+      background-color: #f0f0f0;
+      color: #777777;
+    }
+    
+    div.green {
+      background-color: #e0f0e0;
+      color: #558855;
+    }
+    
+    div.tred {
+      color: red;
+    }
+    
+    /* Vertical text in tables */
+    
+    table.table td.vert,
+    table.table tr.vert td {
+      width: 20px;
+      height: 120px;
+    }
+    
+    div.vert {
+      -webkit-transform: rotate(270deg);
+      -moz-transform: rotate(270deg);
+      -ms-transform: rotate(270deg);
+      -o-transform: rotate(270deg);
+      transform: rotate(270deg);
+      width: 100px;
+      height: 20px;
+      position: relative;
+      left: 22px;
+      bottom: 4px;
+      -webkit-transform-origin: left bottom 0;
+      transform-origin: left bottom 0;
+      text-align: left;
+    }
+    
+    
+    /* CSS code for slideshow */
+    
+    .slide {
+      display: none;
+      position: fixed;
+      z-index: 1;
+      padding-top: 100px;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: black;
+      background: rgba(0, 0, 0, 0.5);
+    }
+    
+    .slide_content {
+      position: relative;
+      background-color: #fefefe;
+      margin: auto;
+      margin-bottom: 200px;
+      padding: 0;
+      width: 90%;
+      max-width: 1000px;
+      align: center;
+    
+      border: 12px solid white;
+    
+      -webkit-box-shadow: 0px 20px 28px rgba(0, 0, 0, 0.6);
+      -moz-box-shadow: 0px 20px 28px rgba(0, 0, 0, 0.6);
+      -ms-box-shadow: 0px 20px 28px rgba(0, 0, 0, 0.6);
+      -o-box-shadow: 0px 20px 28px rgba(0, 0, 0, 0.6);
+      box-shadow: 0px 20px 28px rgba(0, 0, 0, 0.6);
+    }
+    
+    .slide_img {
+    }
+    
+    .slide_close,
+    .slide_close_left {
+      color: white;
+      position: absolute;
+      top: 10px;
+      right: 25px;
+      font-size: 35px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    
+    .slide_close_left {
+      left: 25px;
+    }
+    
+    .slide_close:hover,
+    .slide_close:focus,
+    .slide_close_left:hover,
+    .slide_close_left:focus {
+      color: #999;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    
+    .slide_main {
+      display: none;
+    }
+    
+    .slide_small {
+      max-width: 500px;
+      align: center;
+      border: 1px dotted red;
+    }
+    
+    .slide_next,
+    .slide_prev {
+      cursor: pointer;
+      background: rgba(128, 128, 128, 0.5);
+      position: absolute;
+      top: 50%;
+      width: auto;
+      padding: 16px;
+      margin-top: -50px;
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+      transition: 0.6s ease;
+      border-radius: 0 3px 3px 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    
+    .slide_next {
+      right: 0;
+      border-radius: 3px 0 0 3px;
+    }
+    
+    .slide_next:hover,
+    .slide_prev:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+      text-decoration: none;
+      color: white;
+    }
+    
+    .slide_number {
+      color: #f2f2f2;
+      font-size: 20px;
+      padding: 8px 12px;
+      position: absolute;
+      top: -60px;
+      left: -20px;
+    }
+    
+    .slide_group {
+      color: #9f9f9f;
+      font-size: 32px;
+      display: inline;
+      margin-right: 6px;
+    }
+    
+    .slide_index {
+      color: #e0e0e0;
+      font-size: 32px;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      margin-left: 330px;
+      margin-top: -20px;
+      cursor: pointer;
+    }
+    
+    .slide_caption {
+      text-align: center;
+      background-color: white;
+      color: #666;
+      font-size: 18px;
+      padding: 0px;
+    }
+    
+    .slide_demo {
+      opacity: 0.6;
+    }
+    
+    /* Special ticks in lists */
+    
+    ul.tick {
+      list-style: none;
+      padding: 0px;
+      padding-left: 13px;
+    }
+    
+    ul.tick li:before {
+      content: '\2022';
+      margin: 10px;
+    }
+    
+    ul.tick li.tick:before {
+      content: '\2714';
+      margin: 0;
+      padding-left: 9px;
+      padding-right: 7px;
+      color: #22aa22;
+    }
+    
+    ul.tick li.cross:before {
+      content: '\2718';
+      margin: 0;
+      padding-left: 9px;
+      padding-right: 9px;
+      color: #ff2222;
+    }
+    
+    /* Lists with prefixed counter */
+    
+    div.counter {
+      counter-increment: number;
+      counter-reset: subnum;
+    }
+    
+    ol.counter, {
+      counter-reset: number;
+      counter-reset: subnum;
+      list-style-position: outside;
+    }
+    
+    ol.counter li {
+      list-style: none;
+      counter-increment: subnum;
+    }
+    
+    ol.counter li:before {
+      content: counter(number) "." counter(subnum);
+      position: relative;
+      left: -15px;
+    }
+    
+    ol.counter_UL li:before {
+      content: counter(number, upper-latin) "." counter(subnum);
+    }
+    
+    ol.counter_LL li:before {
+      content: counter(number, lower-latin) "." counter(subnum);
+    }
+    
+    ol.counter_UR li:before {
+      content: counter(number, upper-roman) "." counter(subnum);
+    }
+    
+    ol.counter_LR li:before {
+      content: counter(number, lower-roman) "." counter(subnum);
+    }
+    
+    .tooltip-red {
+      --balloon-color: #cc0000;
+    }
+    
+    /* Tour icon with text */
+    
+    .tour:hover {
+      animation: tour 10s infinite linear;
+    }
+    
+    @keyframes tour {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(359deg);
+      }
+    }
+    
+    </style>
+    <link rel="icon" href="https://www.cryptomuseum.com/img/favicon.ico" type="image/ico" />
+    <link rel="shortcut icon" href="https://www.cryptomuseum.com//img/favicon.ico" />
+    <meta name="Keywords" content="gunman project ibm selectric bug russian ussr usa moscow st. petersburg typewriter">
+    <script language="JavaScript">
+    
+    function slideOpen(slidename) {
+      document.getElementById(slidename).style.display = "block";
+    }
+    
+    function slideClose(slidename) {
+      document.getElementById(slidename).style.display = "none";
+    }
+    
+    var slideIndex = 1;
+    //slideShow(slideIndex);
+    
+    function slideNext(slidename, n) {
+      slideShow(slidename, slideIndex += n);
+      event.cancelBubble=true;
+    }
+    
+    function slideCurrent(slidename, n) {
+      slideShow(slidename, slideIndex = n);
+      event.cancelBubble=true;
+    }
+    
+    function slideShow(slidename, n) {
+    
+      var i;
+      var slideId = document.getElementById(slidename);
+      var slides = slideId.getElementsByClassName("slide_main");
+      var alts = slideId.getElementsByClassName("slide_img");
+      var captionText = slideId.getElementsByClassName("dummy_caption");
+    
+      if (n > slides.length) {slideIndex = 1}
+      if (n < 1) {slideIndex = slides.length}
+    
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+    
+      slides[slideIndex-1].style.display = "block";
+      captionText[0].innerHTML = alts[slideIndex-1].alt;
+    
+    }
+    
+    function slideCloseAll() {
+    
+      var i;
+      var slideId;
+      var slides = document.getElementsByClassName("slide");
+    
+      if (slides.length) {
+        for (i = 0; i < slides.length; i++) {
+          slideId = slides[i].id;
+          slideClose(slideId);
+        }
+      }
+    
+    }
+    
+    function getOpenSlide() {
+    
+      var open = 0;
+      var i;
+      var j;
+      var sub;
+      var slideId;
+      var slides = document.getElementsByClassName("slide");
+    
+      if (slides.length) {
+        for (i = 0; i < slides.length; i++) {
+          slideId = slides[i].id;
+          if (document.getElementById(slideId).style.display == "block") open = slideId;
+        }
+      }
+      return open;
+    
+    }
+    
+    
+    /*
+       This function handles key presses in the entire document and
+       is called from the onKeyDown handler of the <body> element.
+    */
+    
+    function slideKey(e) {
+    
+      var open = getOpenSlide();
+      var key = e.keyCode;
+    
+      if (open) {
+        if (key == 27) {slideCloseAll()};
+        if (key == 39) {slideNext(open, 1)};
+        if (key == 37) {slideNext(open, -1)};
+      }
+    
+    }
+    
+    </script>
+    <script language="JavaScript">
+    
+      function toggle_search() {
+      
+        var x = document.getElementById("search");
+        ios = /ipad|iphone|ipod/i.test(navigator.userAgent.toLowerCase());
+        frm = document.getElementById("searchForm");
+    
+        if (!ios) frm.target = '_blank';
+    
+        if (x.style.display == "none") {
+          x.style.display = "inline";
+          x = document.getElementById("q");
+          x.value = '';
+          x.focus();
+        } else {
+          x.style.display = "none";
+        }
+      
+      }
+    
+    </script>
+  </head>
+<body background="../../../" bgcolor="#FFFFFF" text="#000000" link="#123A99" vlink="#3659AD" onKeyDown="slideKey(event);">    <table border=0 cellspacing=0 cellpadding=0 width=100%><tr><td width=100% align=center>
+    <table  width=800 border=0 cellspacing=0 cellpadding=0>
+    <a name=top_of_page></a>
+      <tr>
+      </tr>
+    </table>
+    <table width=800 border=0 cellpadding=0 cellspacing=0>
+      <tr><td valign=top>
+      <table width=180 border=0 cellpadding=0 cellspacing=0>
+        <tr><td valign="top" align="center"><div data-balloon-pos="left" aria-label="Click for homepage"><a href="../../../index.htm"><img src="../../../svg/logo/wheel.svg" align="center" border="0" /></a></div></td></tr>
+        <tr><td><div class="menu">
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Click here to return to the homepage" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../index.htm';" >Homepage</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Cipher machines and other cryptographic items" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../crypto/index.htm';" >Crypto</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Clandestine agent radio sets" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../spy/index.htm';" >Spy radio</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="High-speed data transmitters" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../burst/index.htm';" >Burst encoders</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Intercept, direction finding, TSCM, wire-tapping, etc." data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../df/index.htm';" >Intercept</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Under-cover related items" data-balloon-length="medium">
+          <div class="but sub first" onClick="location.href='../../../covert/index.htm';" >Covert</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Alphabetic index of covert-related items" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/list.htm';" >Index</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Frequently used expressions and abbreviations" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/glossary.htm';" >Glossary</div>
+</div>
+          <div class="spacer"></div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Covert listening devices" data-balloon-length="medium">
+          <div class="but sel sub" onClick="location.href='../../../covert/bugs/index.htm';" >Bugs</div>
+</div>
+          <div class="but sub" onClick="location.href='../../../covert/camera/index.htm';" >Cameras</div>
+          <div class="but sub" onClick="location.href='../../../covert/rec/index.htm';" >Recorders</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Concealed radios" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/radio/index.htm';" >Radio</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Tracking beacons" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/beacons/index.htm';" >Beacons</div>
+</div>
+          <div class="but sub" onClick="location.href='../../../covert/mic/index.htm';" >Microphones</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Covert wired and wireless earphones" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/ear/index.htm';" >Earpieces</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Free Space Optics and optoelectronics" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/opto/index.htm';" >Optics</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Concealment devices and microcaches" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/conceal/index.htm';" >Concealments</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Dead letter boxes" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/deaddrop/index.htm';" >Dead drops</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Tools used in the espionage trade" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/tools/index.htm';" >Tools</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Spy-related stories and covert operations" data-balloon-length="medium">
+          <div class="but sub" onClick="location.href='../../../covert/cases/index.htm';" >Stories</div>
+</div>
+          <div class="but sub" onClick="location.href='../../../covert/sw/index.htm';" >Software</div>
+          <div class="spacer"></div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Military radios and radio-related subjects" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../radio/index.htm';" >Radio</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Personal Computers" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../pc/index.htm';" >PC</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Digital telegraphy" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../telex/index.htm';" >Telex</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Regular, special, fixed and mobile telephone sets" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../phone/index.htm';" >Telephones</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Index of people mentioned on this website" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../people/index.htm';" >People</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Index of intelligence, security and law-enforcement agencies" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../intel/index.htm';" >Agencies</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Index of manufacturers" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../manuf/index.htm';" >Manufacturers</div>
+</div>
+          <div class="spacer"></div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="If you like the information presented on this website, please consider making a donation" data-balloon-length="medium">
+          <div class="but alt" onClick="location.href='../../../donate.htm';" >DONATE</div>
+</div>
+          <div class="spacer"></div>
+          <div class="but" onClick="location.href='../../../pub/index.htm';" >Publications</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Standard and reference documents" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../ref/index.htm';" >Standards</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Items of which we have more than one, or that do not fit in the collection" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../sale/index.htm';" >For sale</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Self-build kits for electronics enthusiasts" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../kits/index.htm';" >Kits</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Items that can be ordered via regular mail" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../shop/index.htm';" >Shop</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Latest news about cryptography, espionage, covert operations, book releases, etc." data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../news/index.htm';" >News</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Scheduled events in which Crypto Museum is involved" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../events/index.htm';" >Events</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Items that are still missing in our collection" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../wanted/index.htm';" >Wanted</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="How to contact us" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../contact/index.htm';" >Contact</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Our mission statement -- Why we do this" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../mission.htm';" >About us</div>
+</div>
+          <div style="width: 134px; text-align: center;"  data-balloon-pos="left" aria-label="Links to related websites that you might find interesting" data-balloon-length="medium">
+          <div class="but" onClick="location.href='../../../links/index.htm';" >Links</div>
+</div>
+        </div>
+</td></tr>
+        <tr><td align="center">
+</td></tr>
+        <tr><td>
+        </td></tr>
+      </table>
+      </td><td valign=top>
+      <table width=100% border=0 cellpadding=0 cellspacing=0>
+        <tr><td><table border="0" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td align="left" valign="bottom">
+<a href="https://www.twitter.com/cryptomuseum" target="_blank"><div style="display: inline-block; text-align: center;"  data-balloon-pos="down" aria-label="Follow cryptomuseum on X (formerly known as Twitter)" data-balloon-length="medium"><img src="../../../svg/x_logo.svg" border="0" style="width: 20px; margin-bottom: 3px; margin-right: 2px;" /></div></a>&nbsp;<a href="https://cryptomuseum.bsky.social" target="_blank"><div style="display: inline-block; text-align: center;"  data-balloon-pos="down" aria-label="Follow us on Bluesky" data-balloon-length="medium"><img src="../../../svg/bluesky_logo.svg" border="0" style="width: 20px; margin-bottom: 3px; margin-right: 2px;" /></div></a>&nbsp;<a href="https://www.youtube.com/user/cryptomuseum" target="_blank"><div style="display: inline-block; text-align: center;"  data-balloon-pos="down" aria-label="Watch cryptomuseum on YouTube" data-balloon-length="medium"><img src="../../../img/sm/youtube_play_24.png" border="0" style="margin-bottom: 3px;"></div></a>&nbsp;<div style="display: inline-block; text-align: center;"  data-balloon-pos="down" aria-label="Click to search this site" data-balloon-length="medium"><img src="../../../svg/search.svg" border="0" style="position: relative; bottom: 2px; left: 2px;" onClick="toggle_search()" /></div>
+        &nbsp;<div id="search" style="display:none; position:absolute;  width: 250px;">
+
+        <form id="searchForm" action="https://www.google.com/search" method="get" style="display:inline; width:220px;">
+
+        <input type="hidden" name="sitesearch" value="https://www.cryptomuseum.com" />
+        <input id="q" type="text" name="q" size="32" style="width: 192px;" placeholder="Enter your text and press Enter"/>
+        <div style="display:inline; position:relative; left: -20px;" onClick="document.getElementById('q').value = ''; document.getElementById('q').focus();" onMouseOver="this.style.cursor='pointer'">×</div>
+        <input type="submit" value="Search" name="submit" style="display:none;" />
+        </form>
+
+        </div>
+
+        </td>
+        <td align=right valign=bottom width=1>
+        <a href="../../../index.htm"><img src="../../../svg/logo/word.svg" align=right alt="Click for homepage" border=0></a>
+        </td>
+        </tr></table></td></tr>
+        <tr><td colspan=0>
+        <div style="width: 100%; height: 2px; background: #FFBB00; margin-top: 2px; margin-bottom: 2px;"></div>
+        </td></tr>
+        <tr><td colspan=0 height=14>
+        <img src="../../../img/blank.gif" width=1 height=14>
+        </td></tr>
+        <tr><td>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>IBM Selectric Bug</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<b>Operation GUNMAN - how the Soviets bugged IBM typewriters</b>
+<br />
+<br />
+The <b>Selectric Bug</b> was a sophisticated digital
+<a href="../index.htm"><span data-balloon-pos="up" aria-label="More about: eavesdropping device">eavesdropping device</span></a>, developed in the mid-1970s
+by the <a href="../../../spy/glossary.htm#ussr"><span data-balloon-pos="up" aria-label="More about: Soviet Union (USSR)">Soviet Union (USSR)</span></a>.
+It was built inside <b>IBM Selectric II and III typewriters</b>
+<a href="#ref_4">[4]</a>
+and was virtually invisible and undetectable.
+A total of 16 devices were found inside typewriters that were in use during
+at least 8 years at the US Embassy in Moscow and the US Consulate
+in Leningrad. <sup><font color="#FF8800">1</font></sup>
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The advanced digital bugging device was built inside a hollowed-out metal
+supporting bar that runs from left to right inside the
+<a href="#ibm"><span data-balloon-pos="up" aria-label="Jump to: IBM typewriter">IBM typewriter</span></a>.
+It registered the movements of the <a href="img/302227/046/full.jpg"><span data-balloon-pos="up" aria-label="More about: print head (ball)">print head (ball)</span></a>,
+by measuring small magnetic disturbances caused by the arms
+that control the rotation and elevation of the print ball.
+A typical <a href="#ibm"><span data-balloon-pos="up" aria-label="Jump to: IBM Selectric II typewriter">IBM Selectric II typewriter</span></a> is shown in the image on the right.
+<br />
+<br />
+At least <a href="#ver"><span data-balloon-pos="up" aria-label="Jump to: five different versions">five different versions</span></a>, or <i>generations</i>,
+of the bug were discovered by the Americans, some of which were powered
+by a <span class="short tooltip-red" data-balloon-pos="up" aria-label="Direct Current">DC</span> battery voltage. Others were powered by the <span class="short tooltip-red" data-balloon-pos="up" aria-label="Alternating Current">AC</span> mains or both.
+          </font></td>
+          <td>&nbsp;&nbsp;</td>
+          <td align=center valign=top width=100>
+          <table 
+           border="0" cellpadding="0" cellspacing="0" ><tr><td align="center" valign=top>
+<a href="img/302227/058/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="IBM Selectric II">
+<a href="img/302227/058/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="IBM Selectric II">
+            <img src="img/302227/058/small.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="left"
+             vspace="4"
+             alt="IBM Selectric II"
+             border=0
+             width=298 height=200
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+          </td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+Furthermore, the devices were remote controlled by the Soviets from
+outside the building. When the typewriter was turned ON, <u>and</u> the
+bug was activated remotely, it sent its data <a href="#tv"><span data-balloon-pos="up" aria-label="Jump to: via radio">via radio</span></a> in short
+<i>bursts</i> <sup><font color="#FF8800">2</font></sup> to a nearby listening post. Although there was some
+ambiguity in the intercepted data, the Soviets were then able to recover
+the typed plaintext by using the <a href="#missing"><span data-balloon-pos="up" aria-label="Jump to: laws of probability">laws of probability</span></a>.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The first Selectric bug was found after a tip from the French,
+who found a similar implant inside an embassy teleprinter <a href="#ref_8">[8]</a>.
+As the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> considered themselves a high-profile target,
+the Americans launched the covert
+<a href="#gunman"><span data-balloon-pos="up" aria-label="Jump to: ..."><b>GUNMAN project</b></span></a>,
+with the aim to find any implants and respond to them.
+<br />
+<br />
+11 tons of equipment was seized from the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> embassy in
+Moscow and shipped back to the US for analysis by the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span>. Eventually,
+the implants were found in 16 <span class="short tooltip-red" data-balloon-pos="up" aria-label="International Business Machines (US company)">IBM</span> Selectric typewriters that were used at
+the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> Embassy in Moscow and the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> Consulate in Leningrad <sup><font color="#FF8800">1</font></sup> from 1976
+to 1984.
+          </font></td>
+          <td>&nbsp;&nbsp;</td>
+          <td align=center valign=top width=100>
+          <table 
+           border="0" cellpadding="0" cellspacing="0" ><tr><td align="center" valign=top>
+<a href="img/US_Moscow.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="The US embassy in Moscow">
+<a href="img/US_Moscow.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="The US embassy in Moscow">
+            <img src="img/US_Moscow_small.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="left"
+             vspace="4"
+             alt="The US embassy in Moscow"
+             border=0
+             width=298 height=200
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+          </td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+The bug was fairly large and consisted of state-of-the-art integrated
+circuits and single-bit core memory. It was completely hidden inside
+a hollow support bracket at the bottom of the keyboard mechanism,
+and was invisible to the naked eye, but also to the detection equipment
+of the era. Only an <a href="img/xray_neg.jpg"><span data-balloon-pos="up" aria-label="More about: X-ray scan">X-ray scan</span></a> could reveal the presence
+of the device, which is shown in the image below.
+It contains special components to hide its
+presence even from
+<a href="../../../df/tscm.htm#nljd"><span data-balloon-pos="up" aria-label="More about: non-linear junction detectors ...">non-linear junction detectors (NLJD)</span></a>.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+<a href="img/bug_full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="The actual bug, mounted inside one of the hollow supporting brackets." data-balloon-length="large">
+<a href="img/bug_full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="The actual bug, mounted inside one of the hollow supporting brackets." data-balloon-length="large">
+            <img src="img/bug_wide.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             alt="The actual bug, mounted inside one of the hollow supporting brackets."
+             border=0
+             width=618 height=69
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The Selectric Bug can be seen as one of the world's first
+<font color=#F52E00>keystroke loggers</font>.
+It is the first known attack by the Soviets, that targeted a plaintext device
+rather than a <a href="../../../crypto/index.htm"><span data-balloon-pos="up" aria-label="More about: cipher machine">cipher machine</span></a>.
+Modern key&shy;stroke loggers exist as software &ndash; similar to
+a computer virus &ndash; and <font color=#F52E00>hardware</font>.
+In the latter case it is often a small device that is installed between a
+computer and the keyboard.
+Both variants are used extensively today by criminals as well as by
+law enforcement agencies.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width="50" cellspacing="0" cellpadding="0"><tr>
+        <td style="border-top: 1px solid #aaa;"><img src="../img/blank.gif" width="1" height="5"/></td>
+        </tr></table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr><td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#888888><small>
+          <ol>
+          <li style="margin-bottom: 6px;">
+<b>Leningrad</b> is known today as <b>St. Petersburg</b>.
+          </li>
+          <li style="margin-bottom: 6px;">
+In order to avoid detection, the data was first stored in a buffer and
+  then sent in short high-speed data bursts in the 30, 60 or 90 MHz
+  radio band. The frequency was chosen close to that of a TV station.
+          </ol>
+          </small></font></td></tr>
+        </table>
+<div style="height: 20px;"></div><div style="position: relative;">        <div style="width: 100%; height: 2px; background: #FFBB00; margin-top: 2px; margin-bottom: 2px;"></div>
+        <table width="1" border="0" cellspacing="0" cellpadding="0" width=74 height=50>
+          <tr><td width=1 height=4><img src="../../../img/blank.gif" width=1 height=1></td></tr>
+          <tr>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II with dust cover">          <img src="img/302227/065/thumbnail.jpg"
+           alt="IBM Selectric II with dust cover"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_1'); slideCurrent('slide_1', 1);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/065"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II">          <img src="img/302227/058/thumbnail.jpg"
+           alt="IBM Selectric II"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_1'); slideCurrent('slide_1', 2);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/058"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II with transparent top cover">          <img src="img/302227/064/thumbnail.jpg"
+           alt="IBM Selectric II with transparent top cover"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_1'); slideCurrent('slide_1', 3);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/064"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II front view">          <img src="img/302227/059/thumbnail.jpg"
+           alt="IBM Selectric II front view"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_1'); slideCurrent('slide_1', 4);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/059"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM ball-type print head (golf ball)">          <img src="img/302227/002/thumbnail.jpg"
+           alt="IBM ball-type print head (golf ball)"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_1'); slideCurrent('slide_1', 5);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/002"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Ball-type print head">          <img src="img/302227/046/thumbnail.jpg"
+           alt="Ball-type print head"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_1'); slideCurrent('slide_1', 6);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/046"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Various typefaces and fonts">          <img src="img/302227/054/thumbnail.jpg"
+           alt="Various typefaces and fonts"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_1'); slideCurrent('slide_1', 7);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/054"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II interior">          <img src="img/302227/000/thumbnail.jpg"
+           alt="IBM Selectric II interior"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_1'); slideCurrent('slide_1', 8);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/000"
+           /></div>
+          </td>
+          </tr>
+          <tr><td width=1 height=4><img src="../../../img/blank.gif" width=1 height=1></td></tr>
+        </table>
+        <div style="width: 100%; height: 2px; background: #FFBB00; margin-top: 2px; margin-bottom: 2px;"></div>
+<div class="slide_index" title="Click here to start slide show 'A'" onClick="slideOpen('slide_1'); slideCurrent('slide_1', 1);"><span data-balloon-pos="right" aria-label="Click here to start slide show">A</span></div></div><div style="height: 40px;"></div>
+<div id="slide_1" class="slide" onClick="slideClose('slide_1')"><span class="slide_close_left" onClick="slideClose('slide_1')">&times;</span>
+<div class="slide_content" onClick="slideNext('slide_1', -1)">
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">A</div> 1 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_1', 1);" src="img/302227/065/full.jpg" alt="IBM Selectric II with dust cover">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">A</div> 2 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_1', 1);" src="img/302227/058/full.jpg" alt="IBM Selectric II">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">A</div> 3 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_1', 1);" src="img/302227/064/full.jpg" alt="IBM Selectric II with transparent top cover">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">A</div> 4 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_1', 1);" src="img/302227/059/full.jpg" alt="IBM Selectric II front view">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">A</div> 5 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_1', 1);" src="img/302227/002/full.jpg" alt="IBM ball-type print head (golf ball)">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">A</div> 6 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_1', 1);" src="img/302227/046/full.jpg" alt="Ball-type print head">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">A</div> 7 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_1', 1);" src="img/302227/054/full.jpg" alt="Various typefaces and fonts">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">A</div> 8 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_1', 1);" src="img/302227/000/full.jpg" alt="IBM Selectric II interior">
+</div>
+<a class="slide_prev" onClick="slideNext('slide_1', -1)">&#10094;</a>
+<a class="slide_next" onClick="slideNext('slide_1', 1)">&#10095;</a>
+<div class="slide_caption">
+<p class="dummy_caption"></p>
+</div>
+</div>
+</div>
+        <a name=gunman></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>The GUNMAN Project</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The existence of sophisticated Soviet bugs was brought to the attention
+of the Americans <sup><font color="#FF8800">1</font></sup> by the French intelligence service,
+who found a similar one inside one of the
+<a href="../../../telex/index.htm"><span data-balloon-pos="up" aria-label="More about: teleprinters">teleprinters</span></a>
+at their Moscow embassy in January 1983 <a href="#ref_8">[8]</a>.
+After learning about the bug,
+LtG. Lincoln Faurer, the Director of the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> (DIRNSA),
+sent analysts to examine the implant. The analysts found that
+the bug represented a major technological improvement over the Soviet's
+previous efforts. Due to their professional nature and the choice of
+components, it was thought that there should be more of them around.
+<br />
+<br />
+As the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> trusted neither the State Department nor the <span class="short" aria-label="Central Intelligence Agency (USA)" data-balloon-pos="up"><a href="../../../intel/cia/index.htm" class="short" >CIA</a></span> to handle
+the matter appropriately, they developed a plan over the next few months,
+to remove, replace and examine all information processing
+and telecommunications equipment at the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> embassy in Moscow.
+The highly secret GUNMAN project was approved by President Ronald Reagan
+in record time in February 1984 <a href="#ref_2">[2]</a>.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+During the following months, a list was made of all embassy equipment
+that had to be replaced. In the meantime, procedures were started
+for procuring the equipment as fast as possible, without attracting
+too much attention. About 40% of the equipment was purchased from the
+original manufacturers, whilst approx. 60% was found at the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> itself
+and with other agencies.
+<br />
+<br />
+The <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> was able to obtain just 50 <a href="#ibm"><span data-balloon-pos="up" aria-label="Jump to: IBM Selectric typewriters">IBM Selectric typewriters</span></a>
+of the 250 that were needed. <span class="short tooltip-red" data-balloon-pos="up" aria-label="International Business Machines (US company)">IBM</span> had limited stock and 220V
+models <sup><font color="#FF8800">2</font></sup> were not available from any European distributor either.
+          </font></td>
+          <td>&nbsp;&nbsp;</td>
+          <td align=center valign=top width=100>
+          <table 
+           border="0" cellpadding="0" cellspacing="0" ><tr><td align="center" valign=top>
+<a href="img/US_Moscow.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="The US embassy in Moscow">
+<a href="img/US_Moscow.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="The US embassy in Moscow">
+            <img src="img/US_Moscow_small.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="left"
+             vspace="4"
+             alt="The US embassy in Moscow"
+             border=0
+             width=298 height=200
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+          </td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+As a result it was decided to replace only the typewriters
+that were used in the most sensitive areas of the embassy.
+All equipment was tested prior to shipment and both the devices
+and their packaging were provided with tamper-evident measures,
+to ensure that they were not examined or modified by anyone while on route.
+During the transport to Moscow, via Dover Air Force Base and a
+warehouse in Frankfurt (Germany),
+the shipment was constantly guarded by <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> personnel.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The entire operation was carried out with the utmost secrecy,
+to avoid alarming the Russians. Even at the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> itself, it was
+only known to the people that were directly involved.
+The cargo was delivered in batches to the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> embassy in Moscow
+in the spring, which was not unusual.
+<br />
+<br />
+At the embassy, all equipment had to be carried up to the attic
+by hand, as the Russians had shut down the elevator after the first
+day of the arrival of the equipment, for 'preventive maintenance'. <sup><font color="#FF8800">3</font></sup>
+This involved carrying 10 tons of equipment into the building
+as well as 11 tons out of it. From the attic is was then distributed
+over the various offices over the course of the next 10 days.
+The image on the right shows the rear side of the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> embassy in
+Moscow at the time of the GUNMAN Project. From here the equipment
+was unloaded.
+<br />
+<br />
+After the equipment, that was seized from the embassy, had been delivered
+back at the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> &ndash; again shipped in tamper-evident packaging &ndash; the
+long and tedious process of examining each individual
+piece of equipment was started. All accountable equipment was
+searched for bugs with the highest priority in a separate building.
+          </font></td>
+          <td>&nbsp;&nbsp;</td>
+          <td align=center valign=top width=100>
+          <table 
+           border="0" cellpadding="0" cellspacing="0" ><tr><td align="center" valign=top>
+<a href="img/moscow.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Rear view of the US embassy in Moscow at the time of the GUNMAN project [1]." data-balloon-length="large">
+<a href="img/moscow.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Rear view of the US embassy in Moscow at the time of the GUNMAN project [1]." data-balloon-length="large">
+            <img src="img/moscow_small.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="left"
+             vspace="4"
+             alt="Rear view of the US embassy in Moscow at the time of the GUNMAN project [1]."
+             border=0
+             width=298 height=406
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+          </td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+Examples of accountable items are the
+<a href="../../../crypto/usa/index.htm"><span data-balloon-pos="up" aria-label="More about: cipher machines">cipher machines</span></a> that were used
+for highly confidential and top secret communication between the embassy
+and the State Department back in the US. Such machines were normally
+placed inside a shielded room that was heavily guarded by US Marines.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+Although it was unlikely that the accountable
+<a href="../../../crypto/usa/index.htm"><span data-balloon-pos="up" aria-label="More about: cipher machines">cipher machines</span></a> had been bugged
+by the Soviets, they were put under scrutiny and every single circuit
+board was removed and x-rayed. The image on the right shows one of the
+x-ray machines that were used for this job. At the far right, an American
+<a href="../../../crypto/usa/kw7/index.htm"><span data-balloon-pos="up" aria-label="More about: KW-7 cipher machine">KW-7 cipher machine</span></a>
+is just visible and one of its circuit boards
+(with the red and yellow parts) is currently under the camera.
+<br />
+<br />
+The non-accountable items were handled by a separate team with less priority.
+Again, each item was x-rayed and the resulting images were compared with known
+standards. As an incentive - probably demonstrating his own impatience -
+the leader of the team, Walter Deely, offered a US$ 5,000 bonus for the
+first person to find an eavesdropping device. Then, on the evening of
+<b>Monday 23 July 1984</b>, technician Michael (Mike) Arneson
+noticed an anomaly in the power switch of an IBM Selectric typewriter
+and decided to x-ray the whole machine from top to bottom <a href="#ref_3">[3]</a>.
+          </font></td>
+          <td>&nbsp;&nbsp;</td>
+          <td align=center valign=top width=100>
+          <table 
+           border="0" cellpadding="0" cellspacing="0" ><tr><td align="center" valign=top>
+<a href="img/xraying.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+<a href="img/xraying.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+            <img src="img/xraying_small.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="left"
+             vspace="4"
+             alt="Click to see more"
+             border=0
+             width=298 height=345
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+          </td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+To his great surprise, he noticed a large number of electronic circuits
+around the keyboard area and immediately knew he had stumbled upon a bug.
+But he had to wait until the next day, before this could be confirmed
+by his colleagues. Consequently, the $5,000 bonus was his.
+The image below shows part of the original x-ray that showed the bug
+inside the aluminium support bar.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;" data-balloon-pos="up" aria-label="part of an original x-ray of the bug, made by the NSA." data-balloon-length="large" class="tooltip-red">
+            <div style="position: relative;" data-balloon-pos="up" aria-label="part of an original x-ray of the bug, made by the NSA." data-balloon-length="large" class="tooltip-red">
+            <img src="img/xray_pos.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             alt="part of an original x-ray of the bug, made by the NSA."
+             border=0
+             width=618 height=125
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The six black dots at the lower right in the x-ray, are the magnetometers
+that picked up the movements of the six modified <i>latch interposers</i>
+of the keyboard. A full description of how this worked is given <a href="#opr"><span data-balloon-pos="up" aria-label="Jump to: below">below</span></a>.
+The black rectangle at the far right is probably the input filter at which
+the power is fed to the device, via an isolated mounting screw entering
+the device from the right.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The power for the device (approx. 12V DC) was <i>bleeded</i> from
+the <span class="short tooltip-red" data-balloon-pos="up" aria-label="Alternating Current">AC</span> mains power line, through a <i>bleeding unit</i> that was
+built inside the existing power switch. This was the anomaly that
+Mike Arneson described as a 'ghostly grey' item and that had
+triggered him to further x-ray the rest of the machine.
+The image on the right shows a cut-away version of the modified
+power switch.
+<br />
+<br />
+The actual <i>bleeding unit</i> is a small foil capacitor which the
+Russians made especially for this case. This solution is used today to avoid
+the use of transformers in low-cost domestic equipment. <sup><font color="#FF8800">4</font></sup>
+          </font></td>
+          <td>&nbsp;&nbsp;</td>
+          <td align=center valign=top width=100>
+          <table 
+           border="0" cellpadding="0" cellspacing="0" ><tr><td align="center" valign=top>
+<a href="img/switch.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Cut-away of the original modified switch [2]. Original NSA image digitally enhanced by Crypto Museum." data-balloon-length="large">
+<a href="img/switch.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Cut-away of the original modified switch [2]. Original NSA image digitally enhanced by Crypto Museum." data-balloon-length="large">
+            <img src="img/switch_small.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="left"
+             vspace="4"
+             alt="Cut-away of the original modified switch [2]. Original NSA image digitally enhanced by Crypto Museum."
+             border=0
+             width=298 height=200
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+          </td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+After the discovery, the other IBM Selectric
+typewriters were checked with the highest priority.
+Of the 44 machines that had been returned from the embassy in Moscow,
+6 contained implants.
+The bugs were subsequently reverse-engineered by the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span>, and the personnel
+of other agencies was trained on how to recognize the bugs in the field.
+As a result, 7 more typewriters in the embassy in Moscow and 3 in
+the consulate in Leningrad appered to have implants.
+In total, 16 Soviet bugs were discovered in twelve <b>IBM Selectric II</b>
+and four <b>IBM Selectric III</b> typewriters in 1984 <a href="#ref_2">[2]</a>.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width="50" cellspacing="0" cellpadding="0"><tr>
+        <td style="border-top: 1px solid #aaa;"><img src="../img/blank.gif" width="1" height="5"/></td>
+        </tr></table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr><td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#888888><small>
+          <ol>
+          <li style="margin-bottom: 6px;">
+The <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> report <a href="#ref_1">[1]</a><a href="#ref_2">[2]</a> does not disclose the foreign ally who found the
+  initial bug, nor in what kind of device it was found. It only states
+  that it was not found inside a typewriter. Alexander Korolkov states
+  in <a href="#ref_8">[8]</a> that it was found by the French inside a teleprinter at their
+  Moscow embassy.
+          </li>
+          <li style="margin-bottom: 6px;">
+As the <span class="short tooltip-red" data-balloon-pos="up" aria-label="Alternating Current">AC</span> mains voltage in the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> (110V/60Hz) is different from the
+  voltage used in the Soviet Union and in the rest of Europe (220V/50Hz),
+  <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> distributors generally only had 110V/60Hz models in stock.
+          </li>
+          <li style="margin-bottom: 6px;">
+Due to the adversarial nature of the relationship between the US and the
+  Soviet Union, the Soviets often played games with the Americans by
+  shutting down utilities such as water or electricity.
+          </li>
+          <li style="margin-bottom: 6px;">
+Bleeding circuits are commonly used today in low-cost domestic appliances,
+  such as coffee machines and toasters, to avoid the use of expensive
+  transformers. They drive a microcontroller directly from the mains.
+          </ol>
+          </small></font></td></tr>
+        </table>
+<div style="height: 20px;"></div>        <a name=opr></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>How it works</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+When the operator presses a key, the <a href="img/302227/046/full.jpg"><span data-balloon-pos="up" aria-label="More about: print head">print head</span></a>
+of the <a href="#ibm"><span data-balloon-pos="up" aria-label="Jump to: IBM Selectric">IBM Selectric</span></a> is rotated and tilted in such a way that the
+correct letter <a href="img/302227/002/full.jpg"><span data-balloon-pos="up" aria-label="More about: appears on the paper">appears on the paper</span></a>.
+The golf-ball-shaped head
+has four rows of 22 characters each (or 24 on the later Selectric III).
+The combination of elevation and rotation angle is unique for each letter on
+the print head.
+One half of the type ball is used for the lower case characters,
+whilst the other half contains the upper case or <i>shifted</i> characters,
+as shown here:
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;">
+            <div style="position: relative;">
+            <img src="svg/head_top.svg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The system has 4 possible tilt levels; one for each row of 22 characters
+on the print head. When in <i>shift</i> mode, the print head is rotated by
+180&#176;, so that the other hemisphere is in front. For the character immediately
+in front of the platen, the head does not have to rotate. For the remaining
+10 characters, the print head has to rotate between 1 and 5 steps in the
+positive direction or in the negative direction.
+Tilt and rotation are controlled by
+<a href="#bin"><span data-balloon-pos="up" aria-label="Jump to: digitally encoded mechanical arms">digitally encoded mechanical arms</span></a>.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;">
+            <div style="position: relative;">
+            <img src="img/interposer.png"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The diagram above shows how this works. When a key (blue) is pushed down,
+its keylever (yellow) pushes down a so-called
+<a href="#bin"><span data-balloon-pos="up" aria-label="Jump to: ..."><i>interposer</i> (orange)</span></a>
+that is coded with a unique set of 7 lugs (or gaps) at the bottom.
+The interposers are different for each key.
+Once the key is down, the interposer is pushed forward and each lug (when
+present) pushes one of the 7 <i>selector bails</i> (violet) forward.
+Six of the bails directly control the movement of the print head. The 7th
+bail is for special features, such as Shift, Carriage Return and Backspace.
+It is not intercepted by the Soviet bug.
+<br />
+<br />
+Each of the 6 activated selector bails then moves its corresponding
+<i>latch interposer</i> (red) forward as well, which has a direct effect
+on the tilt or rotation of the print head. The latch interposers
+were replaced by the Soviets by identically shaped ones that were made
+of non-magnetizable metal, with a very strong magnet
+in the font tip (green). The Soviets replaced the <i>comb support bar</i>
+by a modified one which housed the bug.
+Working through the aluminium casing of the modified support bar,
+these magnetic tips actuated the 6 <i>magnetometers</i> <sup><font color="#FF8800">1</font></sup> inside the bug.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;">
+            <div style="position: relative;">
+            <img src="svg/block.svg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The data from the 6 magnetometers (i.e. 6 bits) was somehow
+<a href="#missing"><span data-balloon-pos="up" aria-label="Jump to: digitally compressed">digitally compressed</span></a>
+<sup><font color="#FF8800">2</font></sup> into 4-bit words and then stored in a magnetic-core buffer
+that could hold up to 8 such 4-bit data words. Once the buffer was full,
+the data was sent by a low-power transmitter at high speed (burst)
+to a nearby listening post. The simplified block diagram above is an
+educated guess of how the bug might have worked, based on the rather
+limited descriptions found in the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> report <a href="#ref_2">[2]</a>.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width="50" cellspacing="0" cellpadding="0"><tr>
+        <td style="border-top: 1px solid #aaa;"><img src="../img/blank.gif" width="1" height="5"/></td>
+        </tr></table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr><td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#888888><small>
+          <ol>
+          <li style="margin-bottom: 6px;">
+It is currently unknown what kind of magnetometer was used in the Soviet
+  bug. Although it is entirely possible that a semiconductor HALL element
+  was used, it is more likely that a fluxgate-type magnetometer was used,
+  constructed from small ferro-magnetic coils <a href="#ref_5">[5]</a>.
+          </li>
+          <li style="margin-bottom: 6px;">
+It is unknown why and how the data was compressed from 6 to 4 bits,
+  and the NSA report <a href="#ref_2">[2]</a> is very vague on this point. It is possible
+  that the Soviets used 4-bit logic and had to spread the 6-bit data over
+  more than one 4-bit data word, but it is more likely that they used
+  frequency analysis (<a href="#missing"><span data-balloon-pos="up" aria-label="Jump to: see below">see below</span></a>).
+          </ol>
+          </small></font></td></tr>
+        </table>
+<div style="height: 20px;"></div>        <a name=bin></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Key interposer
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+As explained above, the tilt and rotation of the print head (ball) is
+controlled by the presence or absence of the lugs on the interposer that
+is mounted below each key of the keyboard. Although there are 8 possible
+lugs on the interposer, only 6 are used to control the position of the
+print head: T1, T2, R1, R2, R2A and R5. The 6 lugs control the position
+of 6 bails, which in turn control the position of the 6 <i>latch
+interposers</i>. The position of these <i>latch interposers</i> directly
+controls the tilt and rotation of the print head. Their position is also
+monitored by the Soviet implant.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;">
+            <div style="position: relative;">
+            <img src="svg/selector.svg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The rearmost lug (CK) is reserved for special applications of the
+typewriter, which leaves us with 6 lugs that control the movement
+of the print head. Five lugs (T1, T2, R1, R2 and R2A) use
+<i>negative logic</i>, whilt the remaining one (R5) uses
+<i>positive logic</i>.
+Lugs T1 and T2 control the <i>tilt</i>,
+allowing 4 different vertical positions by using the
+binary combinations (00, 01, 10 and 11), like this:
+          </font>
+          </td></tr>
+        </table>
+<br />        <table border="0" width="100%" cellpadding="0" cellspacing="0"><tr><td>
+        <table width=100% cellspacing=0 cellpadding=0>
+          <tr>
+          <td width=100%>
+          <table
+           class="table"
+           width=100% border=0 cellspacing=1 cellpadding=2 bgcolor=#FFFFFF>
+            <tr>
+<td bgcolor="#E0E0E0" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Lugs</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Tilt</font></td></b><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>&#160;</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Lugs</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Tilt</font></td></b>            </tr>
+            <tr>
+            <td bgcolor=#FFFFFF colspan=5><font size=-1>
+            </font></td>
+            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>-</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>3</font></td><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>&#160;</font></td><td bgcolor="#F4F4F4" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>T2</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>1</font></td>            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>T1</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>2</font></td><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>&#160;</font></td><td bgcolor="#F4F4F4" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>T1 + T2</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>0</font></td>            </tr>
+          </table>
+        </td>
+        </tr></table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+Rotation of the print head is slightly more complex and is
+controlled by the leftmost four lugs: R1, R2, R2A and R5.
+R1 rotates the head by 1 step in the positive direction. R2 and R2A
+each rotate the head by 2 steps, whilst R5
+rotates it 5 steps in the negative direction (i.e. -5).
+          </font>
+          </td></tr>
+        </table>
+<br />        <table border="0" width="100%" cellpadding="0" cellspacing="0"><tr><td>
+        <table width=100% cellspacing=0 cellpadding=0>
+          <tr>
+          <td width=100%>
+          <table
+           class="table"
+           width=100% border=0 cellspacing=1 cellpadding=2 bgcolor=#FFFFFF>
+            <tr>
+<td bgcolor="#E0E0E0" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Lugs</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Rotation</font></td></b><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>&#160;</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Lugs</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Rotation</font></td></b>            </tr>
+            <tr>
+            <td bgcolor=#FFFFFF colspan=4><font size=-1>
+            </font></td>
+            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>-</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>+5</font></td><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>&#160;</font></td><td bgcolor="#FFDDDD" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><strike>&nbsp;R5&nbsp;</strike></font></td><td bgcolor="#FFDDDD" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><strike>&nbsp;0&nbsp;</strike> <sup><font color="#FF8800">1</font></sup></font></td>            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R1</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>+4</font></td><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>&#160;</font></td><td bgcolor="#F4F4F4" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R1 + R5</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>-1</font></td>            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R2</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>+3</font></td><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>&#160;</font></td><td bgcolor="#F4F4F4" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R2 + R5</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>-2</font></td>            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R1 + R2</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>+2</font></td><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>&#160;</font></td><td bgcolor="#F4F4F4" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R1 + R2 + R5</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>-3</font></td>            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R2 + R2A</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>+1</font></td><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>&#160;</font></td><td bgcolor="#F4F4F4" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R2 + R2A + R5</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>-4</font></td>            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="center" valign="center" width="200"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R1 + R2 + R2A</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>0</font></td><td bgcolor="#FFFFFF" align="center" valign="center" width="10"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>&#160;</font></td><td bgcolor="#F4F4F4" align="center" valign="center"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>R1 + R2 + R2A + R5</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="100"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>-5</font></td>            </tr>
+          </table>
+<div style="height: 8px;"></div>        </td>
+        </tr></table>
+        <table width="50" cellspacing="0" cellpadding="0"><tr>
+        <td style="border-top: 1px solid #aaa;"><img src="../img/blank.gif" width="1" height="5"/></td>
+        </tr></table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr><td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#888888><small>
+          <ol>
+          <li>
+This combination is redundant (i.e. the same as the one at the bottom left).
+  Lug R5 is never used on its own.
+          </ol>
+          </small></font></td></tr>
+        </table>
+<div style="height: 20px;"></div>        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          </td></tr>
+        </table>
+<br />        <a name=missing></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Missing characters
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+Note that the bug can only record a character when at least one of the 6 bits
+is true. As a result, the implant can not read the character with binary code
+000000. Furthermore, the bug can not 'see' any of the special
+keys, like Shift, Space, Backspace, Tab and Carriage Return.
+Note that the home position of the 6 latch interposers does not
+correspond to the home position of the print head, as 5 of the 6 interposers
+use <i>negative logic</i>. As a result, the hyphen (-) can
+not be sensed.
+<br />
+<br />
+As it doesn't know when <i>Shift</i>
+is depressed, the characters at the <i>upper case
+hemisphere</i> of the print head will be mapped onto those of the <i>lower
+case hemisphere</i>. Luckily, the upper case characters are at the same relative
+position on the print head as the lower case ones, just rotated by 180&#176;.
+Although this will produce some ambiguity in the output,
+the text will still be readable.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;">
+            <div style="position: relative;">
+            <img src="svg/mapping.svg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The complete letter mapping is shown above. Note that the <i>hyphen</i> and
+<i>underscore</i> <sup><font color="#FF8800">1</font></sup> will be omitted as these correspond to the default position
+of the interposers. In practice this means that all text will be in lower case,
+that the <i>hyphen</i> is missing, that interpunction characters may be different
+and that all special functions, such as <i>space</i> and <i>backspace</i>,
+are omitted. An example:
+<br />
+<pre>
+<center>
+<b>Meeting with "Jerry" at Tulip Hotel (room A-23) on 24 November at 10:00</b>
+&darr;
+<font color=#F52E00>meetingwith'jerry'attuliphotel8rooma239on24novemberat10/00</font>
+</center>
+</pre>
+This is not the whole story however. According to the NSA report, the
+Russians compressed the 6-bit data into a 4-bit <i>frequency select word</i>.
+Although the report doesn't explain what they mean by this, we can make a few
+educated guesses. The reason for compressing it into 4-bits, was probably
+the fact that the Russians only had access to 4-bit digital technology
+at the time.
+The problem with 4 bits however, is that each data word
+has just 16 possible combinations (2<sup>4).</sup>
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;">
+            <div style="position: relative;">
+            <img src="svg/hist.svg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+By examining the frequency of letters in the English language,
+we see that some letters are used more often than others.
+If we assign a unique binary combination to the 9 most frequently used
+letters, and group the others, e.g. as shown in the rightmost histogram above,
+we need just 15 binary combinations, leaving one for the joint use of
+interpunction characters. If numbers are also needed, more characters
+could be grouped to free up additional binary combinations,
+or they could be mapped on top of the letters. In the example below,
+we have only used letters:
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;">
+            <div style="position: relative;">
+            <img src="svg/prob.svg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+Although this method of <i>grouping</i> will lead to ambiguity
+in the recovered data, it will generally be possible to 'guess' which
+character of a particular group was used, based on probability theory.
+For example: in the intercept above, the bigram <b>CU</b> (1) is more likely to
+occur than <b>UC</b>. Likewise, the bigram <b>TU</b> (2) is more common than <b>TC</b>,
+leaving us with positions (3) and (4) to try manually.
+In practice this might have been implemented as a manual or a (partially)
+automated process.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width="50" cellspacing="0" cellpadding="0"><tr>
+        <td style="border-top: 1px solid #aaa;"><img src="../img/blank.gif" width="1" height="5"/></td>
+        </tr></table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr><td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#888888><small>
+          <ol>
+          <li style="margin-bottom: 6px;">
+Although, the head has to rotate 180&#176; from its home position to print
+  the underscore '_' (which is opposite the hyphen '-'), this is regarded as 'no
+  movement', as the tilt and rotate interposers do not move.
+  The 180&#176; rotation, caused by pressing the <i>Shift</i> key, is
+  controlled by a separate bail that is not monitored by the bug.
+          </ol>
+          </small></font></td></tr>
+        </table>
+<div style="height: 20px;"></div>        <a name=pos></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Position of the bug
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The IBM Selectric is built on a sturdy die-cast aluminium frame. The
+image below shows the bottom of the machine with the frame clearly
+visible at the lower half.
+Towards the front is the keyboard, mounted in between two side panels.
+As part of the structure, an aluminium support bar is mounted between
+the two side panels. It holds the guide combs for the key interposers.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+<a href="img/302227/004/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+<a href="img/302227/004/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+            <img src="img/bottom.png"
+             style="
+            "
+             align="center"
+             width="610px"
+             vspace="4"
+             alt="Click to see more"
+             border=0
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+In the image above, the key interposers are clearly visible, running
+vertically in the keyboard section. At the left half of the keyboard section
+are the 6 latch interposers that form the binary representation of
+the pressed key. The latch interposers control the arms of a so-called
+Wiffletree mechanism <a href="#ref_6">[6]</a>,
+which in turn controls the rotation and tilt of the print head.
+The front tips of the 6 <i>latch interposers</i> are supported by a
+black <i>guide</i> mounted on the support bar, as shown here:
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+<a href="img/302227/018/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+<a href="img/302227/018/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+            <img src="img/latch.png"
+             style="
+            "
+             align="center"
+             width="618px"
+             vspace="4"
+             alt="Click to see more"
+             border=0
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The Russians replaced the short black support comb (mounted on the aluminium
+bar) by a non-magnetizable one. They also replaced the 6 latch interposers
+by identical ones that had a highly magnetized tip that protrudes the guide
+comb. The aluminium support bar, on which the various combs are mounted, was
+replaced by the Russians by a hollowed-out one that contains the bug.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+<a href="img/bug_full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="The actual bug, mounted inside one of the hollow supporting brackets." data-balloon-length="large">
+<a href="img/bug_full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="The actual bug, mounted inside one of the hollow supporting brackets." data-balloon-length="large">
+            <img src="img/bug_wide.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             alt="The actual bug, mounted inside one of the hollow supporting brackets."
+             border=0
+             width=618 height=69
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+<a href="img/xray_neg.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+<a href="img/xray_neg.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+            <img src="img/xray_right.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="right"
+             vspace="4"
+             alt="Click to see more"
+             border=0
+             width=385 height=81
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The images above show the actual bug, mounted inside the hollowed-out support
+bar made by the Russians, plus a partial x-ray of the device, made by by
+the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> when it was discovered. The six circular spots at the lower
+edge of the x-ray are the magnetometers which are precisely aligned
+with the magnetic tips of the latch interposers. The transmitter is
+probably at the far left.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+<a href="img/302227/013/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+<a href="img/302227/013/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Click to see more">
+            <img src="img/pos.png"
+             style="
+            "
+             align="center"
+             width="618px"
+             vspace="4"
+             alt="Click to see more"
+             border=0
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The image above shows the the 6 latch interposers with the x-ray
+superimposed over the left side of the aluminium support bar. It clearly
+shows the position of the 6 magnetometers close to the magnetized tips of the
+latch interposers. As the black support comb was also replaced -
+by an aluminium one -
+the magnetometers could 'see' the magnetized tips through the aluminium.
+As soon as <a href="img/302227/016/full.jpg"><span data-balloon-pos="up" aria-label="More about: a latch interposer is activated">a latch interposer is activated</span></a>,
+it engages the associated (invisible) magnetometer.
+<br />
+<br />
+The Russians must have put a lot of work into producing these bugs.
+The modified support bar could not be distinguised from the original one,
+not even by a trained <span class="short tooltip-red" data-balloon-pos="up" aria-label="International Business Machines (US company)">IBM</span> service engineer, and the bug consists of
+custom-made integrated circuits (ICs) that were sophisticated for the era <a href="#ref_2">[2]</a>.
+This means that it is very likely that they were also planted inside the
+IBM Selectric typewriters used by other embassies, although so far we
+have not seen any evidence to support this.
+          </font>
+          </td></tr>
+        </table>
+<br /><div style="position: relative;">        <div style="width: 100%; height: 2px; background: #FFBB00; margin-top: 2px; margin-bottom: 2px;"></div>
+        <table width="1" border="0" cellspacing="0" cellpadding="0" width=74 height=50>
+          <tr><td width=1 height=4><img src="../../../img/blank.gif" width=1 height=1></td></tr>
+          <tr>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II interior">          <img src="img/302227/000/thumbnail.jpg"
+           alt="IBM Selectric II interior"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_2'); slideCurrent('slide_2', 1);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/000"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Interior - front view">          <img src="img/302227/003/thumbnail.jpg"
+           alt="Interior - front view"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_2'); slideCurrent('slide_2', 2);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/003"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Interior - bottom view">          <img src="img/302227/004/thumbnail.jpg"
+           alt="Interior - bottom view"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_2'); slideCurrent('slide_2', 3);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/004"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Close-up bottom view of the keyboard section">          <img src="img/302227/008/thumbnail.jpg"
+           alt="Close-up bottom view of the keyboard section"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_2'); slideCurrent('slide_2', 4);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/008"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Close-up of the latch interposers">          <img src="img/302227/018/thumbnail.jpg"
+           alt="Close-up of the latch interposers"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_2'); slideCurrent('slide_2', 5);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/018"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="One of the latch interposers engaged">          <img src="img/302227/016/thumbnail.jpg"
+           alt="One of the latch interposers engaged"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_2'); slideCurrent('slide_2', 6);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/016"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Left side mounting of the bar">          <img src="img/302227/020/thumbnail.jpg"
+           alt="Left side mounting of the bar"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_2'); slideCurrent('slide_2', 7);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/020"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Right side mounting of the bar">          <img src="img/302227/022/thumbnail.jpg"
+           alt="Right side mounting of the bar"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_2'); slideCurrent('slide_2', 8);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/022"
+           /></div>
+          </td>
+          </tr>
+          <tr><td width=1 height=4><img src="../../../img/blank.gif" width=1 height=1></td></tr>
+        </table>
+        <div style="width: 100%; height: 2px; background: #FFBB00; margin-top: 2px; margin-bottom: 2px;"></div>
+<div class="slide_index" title="Click here to start slide show 'B'" onClick="slideOpen('slide_2'); slideCurrent('slide_2', 1);"><span data-balloon-pos="right" aria-label="Click here to start slide show">B</span></div></div><div style="height: 40px;"></div>
+<div id="slide_2" class="slide" onClick="slideClose('slide_2')"><span class="slide_close_left" onClick="slideClose('slide_2')">&times;</span>
+<div class="slide_content" onClick="slideNext('slide_2', -1)">
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">B</div> 1 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_2', 1);" src="img/302227/000/full.jpg" alt="IBM Selectric II interior">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">B</div> 2 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_2', 1);" src="img/302227/003/full.jpg" alt="Interior - front view">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">B</div> 3 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_2', 1);" src="img/302227/004/full.jpg" alt="Interior - bottom view">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">B</div> 4 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_2', 1);" src="img/302227/008/full.jpg" alt="Close-up bottom view of the keyboard section">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">B</div> 5 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_2', 1);" src="img/302227/018/full.jpg" alt="Close-up of the latch interposers">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">B</div> 6 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_2', 1);" src="img/302227/016/full.jpg" alt="One of the latch interposers engaged">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">B</div> 7 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_2', 1);" src="img/302227/020/full.jpg" alt="Left side mounting of the bar">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">B</div> 8 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_2', 1);" src="img/302227/022/full.jpg" alt="Right side mounting of the bar">
+</div>
+<a class="slide_prev" onClick="slideNext('slide_2', -1)">&#10094;</a>
+<a class="slide_next" onClick="slideNext('slide_2', 1)">&#10095;</a>
+<div class="slide_caption">
+<p class="dummy_caption"></p>
+</div>
+</div>
+</div>
+        <a name=mods></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Modifications
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The Russians made the following modifications to the IBM Selectric typewriters:
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellspacing=0 cellpadding=4>
+          <tr>
+          <td valign="">
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+          <ul>
+            <li>Modified aluminium comb support bar with bug.            <li>6 latch interposers replaced by non-magnetizable ones with strong magnet in the tip.            <li>Modified power switch (on some versions).            <li>Additional spring lug and screw (left side).            <li>Coaxial screw (on some versions).          </ul>
+</font></td></tr></table><div style="height: 14px;"></div>        <a name=planting></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Planting the bug
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The bugs were probably planted inside the <span class="short tooltip-red" data-balloon-pos="up" aria-label="International Business Machines (US company)">IBM</span> Selectric typewriters when
+the machines were in transit (perhaps in Poland or Moscow itself)
+awaiting customs inspection prior to their delivery to the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> embassy
+in Moscow.
+As a general rule, equipment for handling classified information
+had to be shipped through special courier channels, but some
+unaccountable equipment, such as the typewriters, were sent via
+regular channels in a batch of office furniture.
+The <span class="short" aria-label="Committee for State Security (USSR)" data-balloon-pos="up"><a href="../../../intel/kgb/index.htm" class="short" >KGB</a></span> could easily have identified candidate typewriters by finding
+those with Tempest modifications <a href="#ref_3">[3]</a>.
+<br />
+<br />
+It would have taken a trained technician approx. 30 minutes to modify the
+machine. Including unpacking and repacking, it would have taken them
+less than one hour, which is not unrealistic.
+According to <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> and <span class="short" aria-label="Federal Bureau of Investigation (USA)" data-balloon-pos="up"><a href="../../../intel/fbi/index.htm" class="short" >FBI</a></span> reports <a href="#ref_2">[2]</a>, the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> had taken no precautions
+against this, such as the use of tamper-evident packaging,
+nor could they produce the full (service) history of each device,
+as such records were destroyed routinely after 2 years.
+<br />
+<br />
+The bugs went undetected for several reasons. First of all, because they
+transmitted their data in very short bursts, which could hardly be
+picked up. Secondly, because their <a href="#tv"><span data-balloon-pos="up" aria-label="Jump to: radio frequency">radio frequency</span></a> was very close to
+that of a local TV station. The most important reason however, was the fact
+that the Americans were using outdated
+<a href="../../../df/tscm.htm"><span data-balloon-pos="up" aria-label="More about: TSCM equipment">TSCM equipment</span></a> <sup><font color="#FF8800">1</font></sup>
+from the 1950s,
+which was known to the Russians.
+Although the Americans did use a
+<a href="../../../df/tscm.htm#nljd"><span data-balloon-pos="up" aria-label="More about: ..."><i>non-linear junction detector</i> (NLJD)</span></a>,
+which is capable of finding electronic circuits even if
+they are not switched on, the Russians knew this as well, and had taken
+extra measures to hide the Selectric Bug from NLJDs like the British
+<a href="../../../df/scanlock/broom/index.htm"><span data-balloon-pos="up" aria-label="More about: Audiotel Broom">Audiotel Broom</span></a>.
+<br />
+<br />
+Around the time the bugs were discovered, in 1985, stories surfaced in the
+press that the signals from the typewriter bugs were picked up by antennas
+hidden inside the embassy walls, or that they used the machine's power cord
+to send the data to the <span class="short" aria-label="Committee for State Security (USSR)" data-balloon-pos="up"><a href="../../../intel/kgb/index.htm" class="short" >KGB</a></span> via the mains network.
+Although the <span class="short" aria-label="National Security Agency (USA)" data-balloon-pos="up"><a href="../../../intel/nsa/index.htm" class="short" >NSA</a></span> report <a href="#ref_2">[2]</a>
+does not state how  and where the signals were picked up, these theories
+seem highly unlikely as the building was thoroughly inspected and the mains
+lines were filtered.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width="50" cellspacing="0" cellpadding="0"><tr>
+        <td style="border-top: 1px solid #aaa;"><img src="../img/blank.gif" width="1" height="5"/></td>
+        </tr></table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr><td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#888888><small>
+          <ol>
+          <li>
+TSCM &equals; Technical Surveillance and Counter Measures.
+          </ol>
+          </small></font></td></tr>
+        </table>
+<div style="height: 20px;"></div>        <a name=tv></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Radio frequency
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+Depending on the <a href="#ver"><span data-balloon-pos="up" aria-label="Jump to: version of the bug">version of the bug</span></a>, it used radio frequencies in
+the 30, 60 or 90 MHz band. In all cases it operated in the same frequency
+band as a local <span class="short tooltip-red" data-balloon-pos="up" aria-label="Television">TV</span> station, using a frequency very close to the actual
+(strong) <span class="short tooltip-red" data-balloon-pos="up" aria-label="Television">TV</span> signal, so that it was hardly detectable by someone monitoring
+the spectrum. The diagram below shows how this might have been done.
+The signal is on the air very briefly and can barely be distinguised
+from the TV-signal's Frequency Modulated (FM) carrier.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;">
+            <div style="position: relative;">
+            <img src="svg/spectrum1.svg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+          </font>
+          </td></tr>
+        </table>
+<br />        <a name=missed></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Missed clues
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+Since some of the bugs were <span class="short tooltip-red" data-balloon-pos="up" aria-label="Direct Current">DC</span> powered, and the Russians wanted to avoid
+their detection, a low-power burst transmitter was used. Although part of
+the typewriter's linkage was used as an antenna, the transmitting range
+was limited by the fact that the entire machine is housed inside a heavy
+die-cast aluminium enclosure. This means that the listening post must have
+been in the immediate vicinity of the embassy or, in fact, near the
+room in which the typewriter was located.
+<br />
+<br />
+It is likely that the earlier versions of the bug had an even shorter range,
+which might account for the (passive) antenna system that was found in one
+of the chimneys in the south wing of the <span class="short tooltip-red" data-balloon-pos="up" aria-label="United States of America">US</span> embassy in Moscow in 1978 <a href="#ref_3">[3]</a>.
+The antenna was cut for 60 and 90 MHz but appeared to have no function.
+It should have caused all alarm bells to go off at the time, but was
+misinterpreted.
+<br />
+<br />
+The batteries inside the earlier <span class="short tooltip-red" data-balloon-pos="up" aria-label="Direct Current">DC</span> powered bugs, were dated  1976 and 1979,
+indicating that they probably used the passive antenna system in the chimney,
+to relay the signal to the nearby Soviet listening post. It is possible
+that the output power of the later <span class="short tooltip-red" data-balloon-pos="up" aria-label="Alternating Current">AC</span>-versions was improved
+so that data was delivered directly at the listening post
+without the need for additional antennas.
+<br />
+<br />
+In 1978, the typewriters at the embassy in Moscow were examined by a <span class="short" aria-label="Technical Surveillance and Counter-Measures" data-balloon-pos="up"><a href="../../../df/tscm.htm" class="short" >TSCM</a></span>
+technician, but as he assumed any bugs to be linked to the power line, he
+only x-rayed the power structure of the machines (i.e. the power cord, the
+power switch and the start capacitor). As at that time the bugs were still
+<span class="short tooltip-red" data-balloon-pos="up" aria-label="Direct Current">DC</span>-powered, the power switch wasn't modified and the technician found
+nothing <a href="#ref_2">[2]</a>.
+<br />
+<br />
+          </font>
+          </td></tr>
+        </table>
+<br />        <a name=ver></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>Versions</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+The Russians kept improving and upgrading their implants throughout the years.
+After reverse-engineering the implants, the NSA was able to identify five
+different <i>versions</i> or <i>generations</i> of the bug <a href="#ref_2">[2]</a>. Three types
+were powered by batteries (DC) and contained 8, 9 or 10 mercury cells.
+The image below shows an early type of the bug,
+with the batteries clearly visible at the top right.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+            <div style="position: relative;" data-balloon-pos="up" aria-label="Early DC-powered version of the bug" class="tooltip-red">
+            <div style="position: relative;" data-balloon-pos="up" aria-label="Early DC-powered version of the bug" class="tooltip-red">
+            <img src="img/bug1.png"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             alt="Early DC-powered version of the bug"
+             border=0
+            
+             />
+            </div>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The two other types were powered from the AC mains and had sensors to determine
+whether the typewriter was turned ON or OFF. Some of the units also had a
+modified ON/OFF switch with a separate transformer that powered the implant
+directly. Other implants had a special coaxial screw with a spring and lug,
+allowing another metal part of the typewriter to be used as antenna.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+<a href="img/bug_full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Later AC-powered version of the bug">
+<a href="img/bug_full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="Later AC-powered version of the bug">
+            <img src="img/bug_wide.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             alt="Later AC-powered version of the bug"
+             border=0
+             width=618 height=69
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+Later battery-powered versions had a test point underneath an end screw at
+one of the side panels.
+After removing the screw and inserting an isolated probe, it was possible
+to measure the battery voltage and determine whether the the device still
+had sufficient power for operation.
+<br />
+<br />
+Depending on the version, the devices worked in the 30, 60 or 90 MHz
+frequency band, with their frequency always chosen to be close to an
+existing (strong) TV station. As a result, the short weak data burst
+was hardly noticable in the 'noise' of the FM modulated SECAM TV carrier,
+and would certainly be missed by the spectrum analyzers that were used
+by the Americans at the time.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Moscow
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table border="0" width="100%" cellpadding="0" cellspacing="0"><tr><td>
+        <table width=100% cellspacing=0 cellpadding=0>
+          <tr>
+          <td width=100%>
+          <table
+           class="table"
+           width=100% border=0 cellspacing=1 cellpadding=2 bgcolor=#FFFFFF>
+            <tr>
+<td bgcolor="#E0E0E0" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Supply date</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Qty</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Selectric</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Version</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Power</font></td></b><td bgcolor="#E0E0E0" align="left" valign="center" style=" padding-left: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Remark</font></td></b>            </tr>
+            <tr>
+            <td bgcolor=#FFFFFF colspan=6><font size=-1>
+            </font></td>
+            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>October 1976</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>1</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>II</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>1</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>DC</font></td>            <td bgcolor=#F4F4F4>&nbsp;</td>
+            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>April 1977</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>2</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>II</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>1</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>DC</font></td>            <td bgcolor=#F4F4F4>&nbsp;</td>
+            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>November 1977</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>1</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>II</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>2</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>AC</font></td>            <td bgcolor=#F4F4F4>&nbsp;</td>
+            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>February 1982</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>5</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>II</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>3</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>AC</font></td><td bgcolor="#F4F4F4" align="left" valign="center" style=" padding-left: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>more advanced</font></td>            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>January 1984</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>4</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>III</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>5</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>AC</font></td><td bgcolor="#F4F4F4" align="left" valign="center" style=" padding-left: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>more advanced</font></td>            </tr>
+          </table>
+<div style="height: 20px;"></div>        </td>
+        </tr></table>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+0" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          Leningrad
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table border="0" width="100%" cellpadding="0" cellspacing="0"><tr><td>
+        <table width=100% cellspacing=0 cellpadding=0>
+          <tr>
+          <td width=100%>
+          <table
+           class="table"
+           width=100% border=0 cellspacing=1 cellpadding=2 bgcolor=#FFFFFF>
+            <tr>
+<td bgcolor="#E0E0E0" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Supply date</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Qty</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Selectric</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Version</font></td></b><td bgcolor="#E0E0E0" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Power</font></td></b><td bgcolor="#E0E0E0" align="left" valign="center" style=" padding-left: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555><b>Remark</font></td></b>            </tr>
+            <tr>
+            <td bgcolor=#FFFFFF colspan=6><font size=-1>
+            </font></td>
+            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>April 1977</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>2</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>II</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>1</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>DC</font></td>            <td bgcolor=#F4F4F4>&nbsp;</td>
+            </tr>
+            <tr>
+<td bgcolor="#F4F4F4" align="right" valign="center" width="120" style=" padding-right: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>March 1982</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="50"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>1</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>II</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>4</font></td><td bgcolor="#F4F4F4" align="center" valign="center" width="70"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>DC</font></td><td bgcolor="#F4F4F4" align="left" valign="center" style=" padding-left: 4px;"><font size=-1 size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>more advanced</font></td>            </tr>
+          </table>
+<div style="height: 32px;"></div>        </td>
+        </tr></table>
+        <a name=ibm></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>IBM Selectric</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+Although electric typewriters were already being built before WWII,
+it was only from the early 1960s onwards that they became mainstream
+in offices.
+The IBM Selectric typewriter <a href="#ref_4">[4]</a> was invented in 1961 and dominated the
+professional office market for the next 20 years. It used a novel principle
+with a removable print head (the 'ball') that allowed the use of various
+typefaces.
+<br />
+          <br />
+          <table 
+           border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td align="center" valign=top>
+<a href="img/302227/059/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="IBM Selectric II (1971-1981)">
+<a href="img/302227/059/full.jpg">            <div style="position: relative;" data-balloon-pos="up" aria-label="IBM Selectric II (1971-1981)">
+            <img src="img/selectric2_wide.jpg"
+             style="
+             max-width: 618px;
+            "
+             align="center"
+             vspace="4"
+             alt="IBM Selectric II (1971-1981)"
+             border=0
+             width=581 height=377
+             />
+            </div>
+            </a>
+            </td></tr><tr><td align=center>
+          </td></tr></table>
+<br />
+The first <b>IBM Selectric</b> was introduced on 31 July 1961 and used a type ball
+with 88 characters divided over 4 rows. It was followed in 1971
+by the improved <b>Selectric II</b>, shown in the image above.
+After this, the old Selectric was commonly called <b>Selectric I</b>.
+ It used the
+same 88 character print head. The Selectric II was followed in 1973 by the
+Correcting Selectric II which, as the name suggests, had a text correction
+facility. In the early 1980s, it was succeeded by the <b>Selectric III</b>,
+which featured a 96 character print head. This was the last machine with
+a <i>golf ball</i> made by IBM.
+          </font>
+          </td></tr>
+        </table>
+<br /><div style="position: relative;">        <div style="width: 100%; height: 2px; background: #FFBB00; margin-top: 2px; margin-bottom: 2px;"></div>
+        <table width="1" border="0" cellspacing="0" cellpadding="0" width=74 height=50>
+          <tr><td width=1 height=4><img src="../../../img/blank.gif" width=1 height=1></td></tr>
+          <tr>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II with dust cover">          <img src="img/302227/065/thumbnail.jpg"
+           alt="IBM Selectric II with dust cover"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_3'); slideCurrent('slide_3', 1);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/065"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II">          <img src="img/302227/058/thumbnail.jpg"
+           alt="IBM Selectric II"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_3'); slideCurrent('slide_3', 2);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/058"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II with transparent top cover">          <img src="img/302227/064/thumbnail.jpg"
+           alt="IBM Selectric II with transparent top cover"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_3'); slideCurrent('slide_3', 3);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/064"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II front view">          <img src="img/302227/059/thumbnail.jpg"
+           alt="IBM Selectric II front view"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_3'); slideCurrent('slide_3', 4);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/059"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM ball-type print head (golf ball)">          <img src="img/302227/002/thumbnail.jpg"
+           alt="IBM ball-type print head (golf ball)"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_3'); slideCurrent('slide_3', 5);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/002"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Ball-type print head">          <img src="img/302227/046/thumbnail.jpg"
+           alt="Ball-type print head"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_3'); slideCurrent('slide_3', 6);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/046"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="Various typefaces and fonts">          <img src="img/302227/054/thumbnail.jpg"
+           alt="Various typefaces and fonts"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_3'); slideCurrent('slide_3', 7);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/054"
+           /></div>
+          </td>
+          <td width=4><img src="../../../img/blank.gif" width=4 height=1></td>
+          <td align=center valign=top>
+<div  data-balloon-pos="up" aria-label="IBM Selectric II interior">          <img src="img/302227/000/thumbnail.jpg"
+           alt="IBM Selectric II interior"
+           border="0" width=74 height=50
+           onClick="slideOpen('slide_3'); slideCurrent('slide_3', 8);"
+           style="
+           cursor: pointer;"
+           max-width: 618px;
+          "
+           title="image # 302227/000"
+           /></div>
+          </td>
+          </tr>
+          <tr><td width=1 height=4><img src="../../../img/blank.gif" width=1 height=1></td></tr>
+        </table>
+        <div style="width: 100%; height: 2px; background: #FFBB00; margin-top: 2px; margin-bottom: 2px;"></div>
+<div class="slide_index" title="Click here to start slide show 'C'" onClick="slideOpen('slide_3'); slideCurrent('slide_3', 1);"><span data-balloon-pos="right" aria-label="Click here to start slide show">C</span></div></div><div style="height: 40px;"></div>
+<div id="slide_3" class="slide" onClick="slideClose('slide_3')"><span class="slide_close_left" onClick="slideClose('slide_3')">&times;</span>
+<div class="slide_content" onClick="slideNext('slide_3', -1)">
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">C</div> 1 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_3', 1);" src="img/302227/065/full.jpg" alt="IBM Selectric II with dust cover">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">C</div> 2 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_3', 1);" src="img/302227/058/full.jpg" alt="IBM Selectric II">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">C</div> 3 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_3', 1);" src="img/302227/064/full.jpg" alt="IBM Selectric II with transparent top cover">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">C</div> 4 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_3', 1);" src="img/302227/059/full.jpg" alt="IBM Selectric II front view">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">C</div> 5 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_3', 1);" src="img/302227/002/full.jpg" alt="IBM ball-type print head (golf ball)">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">C</div> 6 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_3', 1);" src="img/302227/046/full.jpg" alt="Ball-type print head">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">C</div> 7 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_3', 1);" src="img/302227/054/full.jpg" alt="Various typefaces and fonts">
+</div>
+<div class="slide_main">
+<div class="slide_number"><div class="slide_group">C</div> 8 / 8</div>
+<img class="slide_img" style="width: 100%;" onCLick="slideNext('slide_3', 1);" src="img/302227/000/full.jpg" alt="IBM Selectric II interior">
+</div>
+<a class="slide_prev" onClick="slideNext('slide_3', -1)">&#10094;</a>
+<a class="slide_next" onClick="slideNext('slide_3', 1)">&#10095;</a>
+<div class="slide_caption">
+<p class="dummy_caption"></p>
+</div>
+</div>
+</div>
+        <a name=video></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>Instructional videos</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+Below are a couple of videos that may help to get a better understanding
+of how the IBM Selectric works. The first video demonstrates how
+<i>Whiffletree mechanisms</i> (also known as <b>Wippletree</b>) <a href="#ref_6">[6]</a>
+are used to rotate and tilt the ball-type print head
+by means of mechanically binary coded bits.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+        <td align="center"
+        >
+        <iframe width="620" height="380" src="https://www.youtube.com/embed/bRCNenhcvpw" frameborder="0" allowfullscreen></iframe>
+        </td>
+        </tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+The next video is rather slow pace and is part of a series of training
+videos that were issued by IBM in the late 1970s.
+They were used by service personnel and repairmen to get a proper
+under&shy;standing of this highly complex electromechanical machine
+and its systems of interposers <a href="#ref_9">[9]</a>.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+        <td align="center"
+        >
+        <iframe width="620" height="380" src="https://www.youtube.com/embed/uTjxwVfx8GA" frameborder="0" allowfullscreen></iframe>
+        </td>
+        </tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+For those of you who own an IBM Selectric and want to know how to
+quikly diassemble it, here is a step-by-step guide on how to take
+it apart, made by Fran Blance, who also gives some useful tips on
+proper maintenance and restoration of the machine <a href="#ref_10">[10]</a>.
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+        <td align="center"
+        >
+        <iframe width="620" height="380" src="https://www.youtube.com/embed/uB3sM2cA6Wk" frameborder="0" allowfullscreen></iframe>
+        </td>
+        </tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr>
+          <td valign=top align=left>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+<br />
+<br />
+          </font>
+          </td></tr>
+        </table>
+<br />        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>Other websites on this subject</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=4>
+          <tr>
+          <td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+          <ul>
+            <li><a href="http://rijmenants.blogspot.nl/2012/11/the-gunman-project.html" target="_blank">Dirk Rijmenants, The GUNMAN Project</a><br />
+13 November 2012.
+            <p />
+            <li><a href="http://arstechnica.com/security/2015/10/how-soviets-used-ibm-selectric-keyloggers-to-spy-on-us-diplomats" target="_blank">Dan Goodin, <i>How Soviets used IBM Selectric keyloggers to spy on US diplomats</i></a><br />
+Ars Technica (website). 13 October 2015.
+            <p />
+            <li><a href="http://www.schneier.com/blog/archives/2015/10/soviet_spying_o.html" target="_blank">Bruce Schneier, <i>Soviet Spying on US Selectric Typewriters</i></a><br />
+Schneier on Security (website). 12 October 2015.
+            <p />
+            <li><a href="http://www.qccglobal.com/news/first-keystroke-logger.php" target="_blank">QCC Interscan, <i>Soviet Spies Bugged World's First Electronic Typewriters</i></a><br />
+2015 (exact date unknown). Retrieved October 2015.
+            <p />
+            <li><a href="http://www.magicmargin.net/2012/12/silencing-chatty-selectrics-operation.html" target="_blank">Margic Margin, Silencing Chatty Selectrics: Operation GUNMAN</a><br />
+7 December 2012.
+          </ul>
+        </font></td></tr></table>
+<div style="height: 14px;"></div>        <a name=doc></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>Documentation</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=4>
+          <tr>
+          <td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+          <ol type=A>
+            <a name="doc_1"></a>
+            <li><a href="files/selectric3_manual.pdf">IBM, <i>Correcting Selectric III and Selectric III Typewriters Operating Instructions</i></a><br />
+&#169; Copyright IBM, 1979, 1985.
+            <p />
+            <a name="doc_2"></a>
+            <li><a href="http://www.textfiles.com/bitsavers/pdf/ibm/typewriter/selectric/CE_instructionManual.pdf">IBM, Customer Engineering Manual of Instruction</a><br />
+Selectric I/O Keyboard Printer. 1964. More useful documentation and manuals <a href="http://www.textfiles.com/bitsavers/pdf/ibm/typewriter/selectric/">here...</a>
+            <p />
+            <a name="doc_3"></a>
+            <li><a href="http://www.textfiles.com/bitsavers/pdf/ibm/typewriter/selectric/Troubleshooting_The_IBM_Selectric_Typewriter.pdf">R.L. Summers, <i>Troubleshooting the IBM Selectric Typewriter</i></a><br />
+Santa Ana. California, USA. 1976, revision 1981.
+          </ol type=A>
+        </font></td></tr></table>
+<div style="height: 14px;"></div>        <a name=ref></a>
+        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>References</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=4>
+          <tr>
+          <td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+          <ol>
+            <a name="ref_1"></a>
+            <li><a href="http://www.nsa.gov/about/_files/cryptologic_heritage/center_crypt_history/publications/learning_from_the_enemy_the_gunman_project.pdf" target="_blank">Sharon A. Maneki, <i>Learning from the Enemy: The GUNMAN Project</i></a><br />
+National Security Agency (NSA), 2012. Retrieved October 2015.
+            <p />
+            <a name="ref_2"></a>
+            <li><a href="http://www.nsa.gov/public_info/_files/cryptologic_histories/Learning_from_the_Enemy.pdf" target="_blank">Sharon A. Maneki, <i>Learning from the Enemy: The GUNMAN Project</i></a><br />
+United States Cryptologic History, Series VI, Volume 13.
+NSA, 8 January 2007. <sup><font color="#FF8800">1</font></sup>
+            <p />
+            <a name="ref_3"></a>
+            <li><a href="http://www.nsa.gov/public_info/_files/cryptologic_histories/cold_war_iv.pdf" target="_blank">Thomas R. Johnson, <i>American Cryptology during the Cold War, 1945-1989, Volume IV</i></a><br />
+NSA. Book IV: Cryptologic Rebirth, 1981-1989. 24 February 1998. pp. 402-406. <sup><font color="#FF8800">2</font></sup>
+            <p />
+            <a name="ref_4"></a>
+            <li><a href="http://en.wikipedia.org/wiki/IBM_Selectric_typewriter" target="_blank">Wikipedia, <i>IBM Selectric typewriter</i></a><br />
+Retrieved October 2015.
+            <p />
+            <a name="ref_5"></a>
+            <li><a href="http://en.wikipedia.org/wiki/Magnetometer" target="_blank">Wikipedia, <i>Magnetometer</i></a><br />
+Retrieved October 2015.
+            <p />
+            <a name="ref_6"></a>
+            <li><a href="http://en.wikipedia.org/wiki/Whippletree_(mechanism)" target="_blank">Wikipedia, <i>Whippletree (mechanism)</i></a><br />
+Also known as 'Whiffletree'. Retrieved October 2015.
+            <p />
+            <a name="ref_7"></a>
+            <li><a href="http://en.wikipedia.org/wiki/Letter_frequency" target="_blank">Wikipedia, <i>Letter frequency</i></a><br />
+Retrieved October 2015.
+            <p />
+            <a name="ref_8"></a>
+            <li><a href="http://rbth.com/defence/2015/01/30/the_big_ears_of_the_ussr_the_top_5_soviet_wiretaps_during_the_cold_wa_43305.html" target="_blank">Alexander Korolkov, <i>Big ears of the USSR: The top 5 Soviet wiretaps during the Cold War</i></a><br />
+Russia Beyond the Headlines (website). 30 January 2015. Retrieved October 2015.
+            <p />
+            <a name="ref_9"></a>
+            <li><a href="img/exhibit.jpg">User 'Daderot', <i>Image of IBM Selectric II and photograph of bug</i></a><br />
+Via Wikipedia. Retrieved October 2015.
+            <p />
+            <a name="ref_10"></a>
+            <li><a href="http://www.youtube.com/watch?v=uTjxwVfx8GA" target="_blank">Joachim Doebers, <i>Selectric Repair 10 3A Input: Keyboard</i></a><br />
+Los Angeles (CA, USA), 1978. Via YouTube user 'Brian Brumfield'. Retrieved October 2015.
+            <p />
+            <a name="ref_11"></a>
+            <li><a href="http://www.youtube.com/watch?v=uB3sM2cA6Wk" target="_blank">Fran Blance, <i>How to take apart and service the IBM Selectric II Typewriter</i></a><br />
+Via YouTube. Retrieved October 2015.
+          </ol>
+        </font></td></tr></table>
+<div style="height: 14px;"></div>        <table width="50" cellspacing="0" cellpadding="0"><tr>
+        <td style="border-top: 1px solid #aaa;"><img src="../img/blank.gif" width="1" height="5"/></td>
+        </tr></table>
+        <table width=100% border=0 cellspacing=0 cellpadding=0>
+          <tr><td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#888888><small>
+          <ol>
+          <li>
+Partly declassified by NSA on 12 January 2011 (EO 13526).
+          </li>
+          <li>
+Approved for release by NSA on 14 January 2011, FIOA Case #54492.
+          </ol>
+          </small></font></td></tr>
+        </table>
+<div style="height: 20px;"></div>        <table width=100% border=0 cellpadding=0 cellspacing=0>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+          <tr>
+          <td align="left" valign="center">
+          <font size="+1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#F52E00>
+          <b>Further information</b>
+          </font>
+          </td>
+          </tr>
+          <tr><td colspan=2 height=1><img src=../../../img/blank.gif width=1 height=1></td></tr>
+          <tr><td height=4><img src="../../../img/blank.gif" width=1 height=4></td></tr>
+        </table>
+        <table width=100% border=0 cellspacing=0 cellpadding=4>
+          <tr>
+          <td>
+          <font size="-1" face="Lucida Grande,Arial,Verdana,sans-serif" color=#555555>
+          <ul>
+            <li><a href="../thing/index.htm">The Thing, an earlier Soviet bug</a><br />
+            <li><a href="../index.htm">Other bugs</a><br />
+            <li><a href="../../index.htm">Other covert devices</a><br />
+            <li><a href="../../cases/index.htm">Other spy cases</a><br />
+          </ul>
+        </font></td></tr></table>
+<div style="height: 14px;"></div>        </td></tr>
+      </table>
+      <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tr><td colspan=3 width=100%>
+        <div style="width: 100%; height: 2px; background: #FFBB00; margin-top: 2px; margin-bottom: 2px;"></div>
+        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tr><td><img src="../img/blank.gif" width="1" height="4" /></td></tr>
+        </table>
+        </td></tr>
+        <tr>
+        <td align=center width=100%>
+        <font size="-2" face="Lucida Grande,Arial,Verdana,sans-serif" color="#777777">
+        Any links shown in <font color=#F52E00>red</font> are currently unavailable. 
+        If you like the information on this website, why not make a <a href="http://www.cryptomuseum.com/donate.htm"><span data-balloon-pos="up" aria-label="www.cryptomuseum.com (off-site)">donation</span></a>?<br /> 
+         
+        © Crypto Museum. Created: Wednesday 14 October 2015. Last changed: Friday, 08 April 2022 - 17:16 CET.
+        <br />
+        </font
+        </td>
+        </tr>
+        <tr><td><img src="../img/blank.gif" width="1" height="4" /></td></tr>
+        <tr><td align=center>
+        <a href="../../../index.htm"><img src=../../../svg/logo/wheel_small.svg align=center alt="Click for homepage" vspace=4 border=0></a>
+        </td></tr>
+      </table>
+      </td></tr>
+    </table>
+    </font>
+  </td>
+  </tr></table>
+  </body>
+</html>

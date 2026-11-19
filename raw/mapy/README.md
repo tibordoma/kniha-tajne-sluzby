@@ -1,6 +1,7 @@
 # Mapové podklady
 
 Natural Earth 1:50m (ne_50m_*.geojson), verzia z repozitára nvkelso/natural-earth-vector, stiahnuté 2026-11-17.
+Natural Earth 1:10m (ne_10m_land, ne_10m_rivers_lake_centerlines) z toho istého repozitára, stiahnuté 2026-11-18 – pre malé výrezy (kap. 5).
 Licencia: voľné dielo (public domain), https://www.naturalearthdata.com/about/terms-of-use/ – uvádzať „Podklad: Natural Earth“.
 Hranice sú dnešné; pri historických mapách (ZSSR, Československo, NDR) sa štáty zlučujú v skripte.
 
@@ -12,3 +13,5 @@ Licencia: © prispievatelia OpenStreetMap, ODbL 1.0 – v popise mapy „Podklad
 Server Overpass je z cloudového prostredia nedostupný; BBBike funguje.
 
 - `osm/moskva-centrum.geojson` – Moscow.osm.pbf zo 15. 11. 2026 (md5 2c37dfaa58051f023e1823142fec386e), výrez 37.560–37.660 E, 55.738–55.772 N.
+- `osm/wien-centrum.geojson` – Wien.osm.pbf z BBBike, stiahnuté 19. 11. 2026 (md5 0d7e8b2c1c48de7d6c37ea91081240fa), výrez 16.352–16.388 E, 48.198–48.219 N.
+- `ne_50m_admin_1_states_provinces_lines.geojson` – Natural Earth 1:50m, hranice štátov a provincií, z nvkelso/natural-earth-vector, stiahnuté 19. 11. 2026 (mapa 6.1).

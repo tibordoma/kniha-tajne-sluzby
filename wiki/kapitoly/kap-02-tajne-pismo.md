@@ -40,3 +40,6 @@ Overené: Herodotos 5, 35 a 7, 239; Aineias 31; Plutarchos Lys. 19; Polybios 10,
 
 ## Pôvodný zoznam na overenie
 Herodotos 5, 35 a 7, 239; Aineias Taktikos 31; Plínius (mlieko rastliny ako atrament); Suetonius Iul. 56, Aug. 88; Plutarchos, Lysandros 19; Polybios 10, 45 – 47; Chnumhotep II. a mezopotámska tabuľka (Kahn); Jeremiáš 25, 26 a 51, 41; Kámasútra (64 umení); al-Kindí – názov spisu, nález rukopisu (Istanbul, Süleymaniye), vydanie 1987; Ibn ad-Durajhim, al-Kalkašandí (Subh al-aša, 1412).
+
+## Kontrola Časti I (2026-11-18)
+Prešla šiestimi nezávislými kontrolami; jasné opravy a schválené body B urobené. Pozri [[kontroly/cast-1-prehlad]].

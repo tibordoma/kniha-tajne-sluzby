@@ -1,0 +1,3 @@
+# Nathan Hale (1755 – 1776)
+Pramene: CIA, Wikipédia – [[pramene/kap05-pramene]].
+Učiteľ, Yale 1773 (spolužiak Tallmadgea), kapitán. 8. 9. 1776 jediný dobrovoľník, 12. 9. prevezený na Long Island (Huntington); krytie holandský učiteľ, ale pod vlastným menom s diplomom. Zrejme ho odhalil Robert Rogers. 22. 9. 1776 obesený v Manhattane, 21 r., telo sa nenašlo. Veta „Ľutujem len, že mám len jeden život, ktorý môžem dať za vlasť“ – podľa Montresora cez Hullove pamäti, parafráza Addisonovho Cata; dobové správy ju uvádzajú v rôznych podobách. CIA: „najznámejší, ale najmenej úspešný americký agent“ – bez výcviku, kontaktov, spojenia, krycej historky. Socha pred CIA v Langley.

@@ -1,0 +1,101 @@
+{{Short description|1915 Sherlock Holmes novel by Arthur Conan Doyle}}
+{{for multi|the 1916 film|The Valley of Fear (film)|the noise album|Valley of Fear (album)}}
+{{Use British English|date=September 2024}}
+{{Use dmy dates|date=September 2024}}
+
+{{Infobox book <!-- See [[Wikipedia:WikiProject Novels]] or [[Wikipedia:WikiProject Books]]  -->
+| name          = The Valley of Fear
+| image         = Image:Valley of fear.jpg
+| caption       = First edition (US)
+| author        = [[Arthur Conan Doyle]]
+| publication_place = United States
+| language      = English
+| series        = [[Sherlock Holmes]]
+| genre         = [[Detective novel|Detective]]
+| publisher     = [[George H. Doran Company]]
+| publication_date = 1915
+| preceded_by   = [[The Return of Sherlock Holmes]]
+| followed_by   = [[His Last Bow]]
+| wikisource    = The Valley of Fear
+}}
+
+'''''The Valley of Fear''''' is the fourth and final [[Sherlock Holmes]] novel by British writer [[Arthur Conan Doyle]]. The backstory is loosely based on the [[Molly Maguires]] and [[Pinkerton National Detective Agency|Pinkerton]] agent [[James McParland]].<ref>Klinger, Leslie (ed.). ''The New Annotated Sherlock Holmes, Volume III'' (New York: W. W. Norton, 2006). p. 631. {{ISBN|978-0393058000}}</ref> The story was first published in the ''[[Strand Magazine]]'' between September 1914 and May 1915. The first book edition was copyrighted in 1914, and it was first published by George H. Doran Company in New York on 27 February 1915, and illustrated by [[Arthur I. Keller]].<ref name=Omnibus>{{cite book|last=Doyle|first=Arthur Conan|title=The Sherlock Holmes Omnibus|date=October 1979|publisher=Murray |isbn=978-0719536915|edition=2nd Illustrated|editor=John Murray}}</ref>
+
+==Plot==
+[[Sherlock Holmes]] receives a [[cipher]] message from Fred Porlock, a pseudonymous double agent of [[Professor Moriarty]]. Holmes deciphers the message as a warning of a nefarious plot against a man surnamed Douglas, a country gentleman residing at Birlstone House. Some minutes later, Inspector MacDonald arrives at [[221B Baker Street]] with news that Douglas was murdered the night before. MacDonald, Holmes, and [[Dr. Watson]] travel to Birlstone House to investigate. 
+[[File:The Valley of Fear 08.jpg|thumb|upright|Holmes studies the window sill as MacDonald, White Mason, and Watson observe (''Strand'', 1914)]]
+Birlstone House is surrounded by a shallow moat, which the murderer appears to have crossed as they fled the crime scene. After interviewing Cecil Barker, a frequent guest at Birlstone House who discovered the body, they agree that suicide is out of the question and that someone from outside the house committed the murder. Barker explains that Douglas married after arriving in England five years earlier. Barker believes a [[secret society]] of men pursued Douglas, and that he retreated to rural England out of fear for his life. Mrs. Douglas said her husband mentioned something called "The Valley of Fear". Holmes learns that the housekeeper heard a sound, as if of a door slamming, half an hour before the alarm; Holmes believes that this sound was the fatal shot. 
+
+Local detective White Mason and Inspector MacDonald track a bicycle found on the grounds of the house to an American staying at a guest house. The American appears to be the murderer, but there is no sign of him. Holmes asks MacDonald to write to Barker, telling him that the police intend to search the moat the next day. That night, they lie in wait outside Birlstone Manor and see Barker fish the clothes of the missing American out of the moat. Barker refuses to explain the situation. At that moment, Douglas appears, alive and well. He hands Watson a written account called "The Valley of Fear", which explains why he feared for his life. 
+[[File:The Valley of Fear 31.jpg|thumb|left|upright|Barker informs Holmes about Douglas's fate (''Strand'', 1915)]]
+Douglas explains that he had spotted an enemy of his, Ted Baldwin, in the area and expected an attack. When Baldwin attempted to shoot Douglas in his study, Douglas grabbed hold of Baldwin's shotgun; in the struggle, Baldwin was shot in the face. With Barker's help, Douglas dressed the man in his clothes to confuse his enemies. He then hid himself in the old [[priest hole]] at Birlstone.
+
+The main narrative pauses to explain Douglas' past in America. Douglas' real name was Birdy Edwards and he had been a [[Pinkerton (detective agency)|Pinkerton]] detective in [[Chicago]]. Working undercover for the Pinkertons, Edwards had travelled to Vermissa Valley (the titular Valley of Fear) under the name 'Jack McMurdo' to infiltrate a corrupt coal miners' [[masonic lodge]], secretly a cover for a murderous gang of [[protection racket]]eers known as the Scowrers. After Edwards brought the gang to justice, the surviving criminals attempted to kill him. Edwards changed his name to Douglas and fled to England.
+
+Holmes urges Douglas to leave England. Douglas takes this advice, but, shortly after, Holmes learns from Barker that Douglas was lost overboard on the ship to Africa. Holmes believes Moriarty was responsible for ending Douglas' life and he swears to bring Moriarty down.
+
+==Publication history==
+''The Valley of Fear'' was first serialised in ''[[The Strand Magazine]]'' from September 1914 to May 1915.<ref>{{cite book |last=Smith |first=Daniel |title=The Sherlock Holmes Companion: An Elementary Guide |publisher=Aurum Press |year=2014 |edition=Updated |orig-year=2009 |isbn=978-1-78131-404-3 |page=158}}</ref> In the ''Strand'', it was published with thirty-one illustrations by Frank Wiles. In the United States, the novel was serialized from September to November 1914 in Associated Sunday Magazine supplements to various newspapers around the country.
+
+''The Valley of Fear'' was first published in book form by [[George H. Doran Company]] in New York on 27 February 1915, after the serialisation was completed in the United States but before it had finished in the ''Strand''. The first British book edition was published by [[Smith, Elder & Co.]] on 3 June 1915. Like the first Holmes novel ''[[A Study in Scarlet]]'', ''The Valley of Fear'' has two parts. The first part is titled "The Tragedy of Birlstone", and the second is titled "The Scowrers".<ref>{{cite book |title=A Brief History of Sherlock Holmes |last=Cawthorne |first=Nigel |author-link=Nigel Cawthorne |publisher=Running Press |year=2011 |isbn=978-0762444083 |pages=101, 107}}</ref> The novel concludes with a short epilogue.
+
+==Structure and themes==
+Doyle crafted ''The Valley of Fear'' as "two parts and a coda". The novel has a number of major themes, including "problems of ethical ambiguity", and attempts to comment seriously on terrorist activity as profiled by American union struggles. Critics have shown how the American union struggles deal with similar issues in the contemporary political situation in Ireland.<ref name=":0">{{Cite journal|title=The Oxford Sherlock Holmes: A Review Essay|url=https://muse.jhu.edu/journals/english_literature_in_transition/v037/37.4.lauterbach.html|journal=English Literature in Transition, 1880–1920|date=1 January 1994|issn=1559-2715|pages=502–508|volume=37|issue=4|first=Edward S.|last=Lauterbach}}</ref>
+
+==Adaptations==
+
+===Film===
+Several films have adapted the book, among them:
+* ''[[The Valley of Fear (1916 film)|The Valley of Fear]]'' (1916), a silent film starring [[H.A. Saintsbury]] and [[Booth Conway]].<ref>{{cite book |last=Eyles|first=Alan|title=Sherlock Holmes: A Centenary Celebration |url=https://archive.org/details/sherlockholmesce0000eyle|url-access=registration|year=1986 |publisher=Harper & Row |page=[https://archive.org/details/sherlockholmesce0000eyle/page/130 130] |isbn=0-06-015620-1}}</ref>
+*  ''[[The Triumph of Sherlock Holmes]]'' (1935), a British film starring [[Arthur Wontner]] as Holmes and [[Ian Fleming (actor)|Ian Fleming]] as Watson.<ref>{{cite book |last=Eyles|first=Alan|title=Sherlock Holmes: A Centenary Celebration |url=https://archive.org/details/sherlockholmesce0000eyle|url-access=registration|year=1986 |publisher=Harper & Row |page=[https://archive.org/details/sherlockholmesce0000eyle/page/133 133] |isbn=0-06-015620-1}}</ref>
+* ''[[Sherlock Holmes and the Deadly Necklace]]'' (1962), although intended to be an adaptation of ''The Valley of Fear'', only minor elements of the story remained in the final film. 
+* ''[[Sherlock Holmes and the Valley of Fear]]'' (1983), an animated film starring [[Peter O'Toole]] as the voice of Holmes.
+
+===Television===
+*"The Case of the Pennsylvania Gun" (1954), an episode of the television series ''[[Sherlock Holmes (1954 TV series)|Sherlock Holmes]]'' (1954–1955) starring [[Ronald Howard (British actor)|Ronald Howard]] as Holmes and [[Howard Marion-Crawford]] as Watson.
+*"La valle della paura", episodes 1-2-3 of the Italian television series ''[[Sherlock Holmes (1968 TV series)|Sherlock Holmes]]'' (1968) starring [[Nando Gazzolo]] as Holmes and [[Gianni Bonagura]] as Watson.
+*"The Crime Machine", an episode of the animated series ''[[Sherlock Holmes in the 22nd Century]]'' (1999–2001), with [[Jason Gray-Stanford]] voicing Holmes and [[John Payne (voice actor)|John Payne]] voicing Watson. Despite the opening credits saying the episode is inspired by ''The Valley of Fear'', there is actually no connection between the two.{{citation needed|date=October 2016}}
+*An episode of the puppetry television series ''[[Sherlock Holmes (2014 TV series)|Sherlock Holmes]]'' was loosely based on the story.
+*"[[The Final Problem (Sherlock)|The Final Problem]]" (2017), the final episode of the 4th series of the BBC series ''[[Sherlock (TV series)|Sherlock]]'', makes a reference to Moriarty's brother being a station master, albeit switching the original role of [[Station master|railway station master]] for a [[Radio station|broadcast station]] master.
+
+===Radio===
+''The Valley of Fear'' was the only Sherlock Holmes story not adapted for the 1930s radio series ''[[The Adventures of Sherlock Holmes (1930 radio series)|The Adventures of Sherlock Holmes]]'', and was not adapted for radio until 1960.<ref>{{cite book |last=Dickerson |first=Ian |author-link=Ian Dickerson |title=Sherlock Holmes and His Adventures on American Radio |publisher=BearManor Media |year=2019 |isbn=978-1629335087 |page=49}}</ref> Radio adaptations of the story include:
+* A 1960 [[BBC Home Service]] adaptation, dramatised by [[Michael Hardwick]] as part of the [[Sherlock Holmes (1952 radio series)|1952–1969 radio series]], starring [[Carleton Hobbs]] and [[Norman Shelley]], and featuring [[Garard Green]] as Inspector Mason.<ref>{{cite book |last=De Waal |first=Ronald Burt |title=The World Bibliography of Sherlock Holmes |year=1974 |publisher=Bramhall House |page=[https://archive.org/details/worldbibliograph00dewa/page/388 388] |isbn=0-517-217597 |url=https://archive.org/details/worldbibliograph00dewa|url-access=registration}}</ref>
+* A 1986 [[BBC Radio 4]] adaptation starring [[Tim Pigott-Smith]] as Holmes and [[Andrew Hilton]] as Watson, with [[James Aubrey (actor)|James Aubrey]] as Douglas and [[Edward de Souza]] as White Mason. [[Roy Apps]] adapted the story.<ref>{{cite web |url=https://genome.ch.bbc.co.uk/1913d6239ac84fec9124521fe35c53de |archive-url=https://web.archive.org/web/20200621214838/https://genome.ch.bbc.co.uk/1913d6239ac84fec9124521fe35c53de |url-status=dead |archive-date=21 June 2020 |website=BBC Genome: Radio Times |publisher=BBC |year=2020 |access-date=19 June 2020|title=Murder for Christmas: The Valley of Fear}}</ref>
+* A 1997 BBC adaptation by [[Bert Coules]] as part of the [[List of BBC Radio Sherlock Holmes dramatisations|1989–1998 radio series]], starring [[Clive Merrison]] as Holmes and [[Michael Williams (actor)|Michael Williams]] as Watson, and featuring [[Iain Glen]] as John Douglas/McMurdo, and [[Ronald Pickup]] as the narrator.<ref>{{cite web|url=http://merrisonholmes.com/valley.php|title=The Valley of Fear|access-date=12 December 2016|website=The BBC complete audio Sherlock Holmes|author=Bert Coules}}</ref>
+* A 2015 radio adaptation by M. J. Elliott in the American series ''[[The Classic Adventures of Sherlock Holmes]]'', starring [[John Patrick Lowrie]] and Lawrence Albert, with [[Jeff Steitzer]] as Cecil Barker.<ref>{{cite web |url=https://harrynile.com/product/the-valley-of-fear-part-one/ |website=Imagination Theatre |title=58A. The Valley of Fear, Part One |year=2020 |access-date=19 June 2020}} (Roles specified in the end credits.)</ref>
+
+===Stage===
+*''The Valley of Fear'', a 2004<ref>{{cite web |title=Oxford Playscripts: The Valley of Fear |url=https://global.oup.com/education/product/9780198320852;jsessionid=210B2530F15DD06854E279086465B714?region=international |website=Oxford University Press |access-date=28 September 2018}}</ref> popular stage adaptation by Adrian Flynn for the Oxford Playscripts series, for amateur productions.<ref>{{cite book|title=''Adrian Flynn adaptation of'' The Valley of Fear|publisher= Oxford University Press|date= 2004|isbn= 978-0-19-832085-2}}</ref>
+*''The Valley of Fear'', a 2022 stage adaptation by the Blackeyed Theatre Company.<ref>{{cite web |website=Blackeyed Theatre |title=The Valley of Fear |url=https://blackeyedtheatre.co.uk/shows-2/shows/sherlock-holmes-the-valley-of-fear/ |year=2022}}</ref><ref>{{cite web |website=Guardian |title=Sherlock Holmes: The Valley of Fear review – an elegant last adventure |url=https://www.theguardian.com/stage/2022/nov/03/sherlock-holmes-the-valley-of-fear-review-an-elegant-last-adventure |year=2022}}</ref>
+
+==References==
+{{Reflist}}
+
+==Further reading==
+* {{Cite book|publisher = Palgrave Macmillan UK|date=1 January 2007|isbn=9781349540891|pages=[https://archive.org/details/beyondsovereignt00tren_227/page/n177 169]–90|doi=10.1057/9780230626522_9|first=Robert|last=Gregg|editor-first=Kevin|editor-last=Grant|editor-first2=Philippa|editor-last2=Levine|editor-first3=Frank|editor-last3=Trentmann|title = Beyond sovereignty|url = https://archive.org/details/beyondsovereignt00tren_227|url-access = limited|chapter = Valleys of fear: Policing terror in an imperial age, 1865–1925}}
+*{{cite book|first=Catherine|last=Wynne|title=The Colonial Conan Doyle: British Imperialism, Irish Nationalism, and the Gothic|url=https://books.google.com/books?id=V8jJyz6lS-sC|year=2002|publisher=Greenwood Press|isbn=978-0-313-32005-7}}
+*{{cite book|first=Joseph A.|last=Kestner|title=Sherlock's Men: Masculinity, Conan Doyle, and Cultural History|url=https://books.google.com/books?id=E-8NAQAAMAAJ|year=1997|publisher=Ashgate|isbn=978-1-85928-394-3}}
+
+==External links==
+*{{wikisource-inline|The Valley of Fear|''The Valley of Fear''}}
+*{{Commons category-inline|The Valley of Fear|''The Valley of Fear''}}
+* {{StandardEbooks|Standard Ebooks URL=https://standardebooks.org/ebooks/arthur-conan-doyle/the-valley-of-fear}}
+* {{gutenberg|no=3289|name=The Valley of Fear}}
+* {{librivox book|title=The Valley of Fear|author=Sir Arthur Conan Doyle}}
+
+{{HolmesNovels|state=expanded}}
+{{Arthur Conan Doyle}}
+{{Authority control}}
+
+{{DEFAULTSORT:Valley of Fear, The}}
+[[Category:Sherlock Holmes novels by Arthur Conan Doyle]]
+[[Category:1915 British novels]]
+[[Category:1915 English-language novels]]
+[[Category:Novels set in 1875]]
+[[Category:Freemasonry in fiction]]
+[[Category:British novels adapted into films]]
+[[Category:British detective novels]]
+[[Category:Detective novels]]
+[[Category:Works originally published in The Strand Magazine]]
+[[Category:George H. Doran Company books]]
