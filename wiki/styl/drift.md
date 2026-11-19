@@ -20,14 +20,38 @@ Kde to funguje: kap. 1, koniec časti o Ríme („Tajná polícia sa dá zruši�
 ## 3. Tá istá morálka v texte, rámčeku aj zhrnutí
 Úryvok (kap. 3, pôvodný koniec): hranica medzi odhalením a provokáciou zaznela v rámčeku stav spisu, v texte, v otázke Na zamyslenie aj v zhrnutí.
 Čo sa pokazilo: čitateľ počuje štyrikrát to isté a rámček Na zamyslenie sa pýta na otázku, na ktorú text už odpovedal.
+Ďalší úryvok (kap. 8, pôvodné znenie): Mata Hari ako „obetný baránok“ v texte („prišla vláde vhod“), v mýte („potrebovala vinníka“), vo filmovom rámčeku („jedna z nich obetovala“) aj v zhrnutí. Patrí sem aj karta agenta, ktorá zopakuje odsek tesne pred ňou (kap. 5, Arnold) alebo prezradí odhalenie skôr ako text (kap. 6, Azef).
 Kde to funguje: kap. 1 – myšlienka o Ramessovi a Varovi zaznie raz, naplno v texte („Teutoburský les je zrkadlovým obrazom Kadéša“); Na zamyslenie sa pýta na niečo iné (skúšky vernosti).
 
 ## 4. Text zopakuje úvodnú scénu
 Úryvok (kap. 4, pôvodná podkapitola o Viedni): scéna opíše siedmu hodinu ráno, pečate a odpisovačov a o dve strany ďalej text: „Pošta… prichádzala do kancelárie o siedmej ráno… Jedni roztápali pečate, iní odpisovali…“
 Čo sa pokazilo: výklad prerozpráva to, čo čitateľ práve zažil v scéne, namiesto toho, aby pridal, čo scéna nepovedala.
+Ďalší úryvok (kap. 7, pôvodné znenie): „Keď si prišiel po druhú, už ho čakali. Detektívi sedeli pri prepážke celé týždne…“ – prerozprávanie scény na pošte.
 Kde to funguje: kap. 1, odsek hneď po scéne („Ramesses bitku prežil, no len o vlások…“).
 
 ## 5. Úderná veta odtrhnutá od rozprávania
 Úryvok (kap. 26, pôvodné znenie): „Prvé podozrenie neprišlo od Američanov.“ / „Na pohľad nebolo čo obdivovať.“ / „Pomôže obyčajná fľaša.“ / „Nápoveď prišla od spojenca.“
 Čo sa pokazilo: krátka efektná veta na začiatku odseku znie ako upútavka; predbieha fakt, ktorý príde hneď potom, a vytrhne čitateľa z plynulého rozprávania (pripomienka autora 2026-11-18).
+Ďalšie úryvky (Časť II, pôvodné znenie): „Prvým bola zrada. Druhým bol súd.“ / „Tak sa začala jeho kariéra.“ / „Stačilo ich zachytiť a prečítať.“ / „Hall medzitým vymyslel krytie.“
 Kde to funguje: kap. 1 – odseky sa začínajú faktom alebo otázkou, ktorú si kladie aj čitateľ („Prečo Ramesses beduínom uveril?“), a prirovnanie je súčasťou vety, nie samostatné heslo.
+
+## 6. Osoba nastúpi encyklopedickým heslom
+Úryvok (Časť II, pôvodné znenie, osemkrát): „Jevno Azef sa narodil v roku 1869 v chudobnej rodine krajčíra…“ / „Margaretha Geertruida Zelleová sa narodila v roku 1876 v holandskom Leeuwardene.“
+Čo sa pokazilo: postava vstúpi dátumom a miestom narodenia ako heslo v slovníku; čitateľ ešte nevie, prečo by ho mala zaujímať, a text na chvíľu prestane rozprávať.
+Kde to funguje: kap. 1 – Arminius vstúpi ako Varov dôverník, Sun-c' cez anekdotu s cvičením žien; životopis sa dopovie, keď už má čitateľ dôvod ho počúvať.
+
+## 7. Neistota ako formulka
+Úryvok (Časť II, pôvodné znenie, asi desaťkrát): „Komu bol naozaj verný, sa nevie dodnes.“ / „Prečo to urobil, sa historici dohadujú dodnes. Isté je len to, že…“ / „Ako veľmi Redlova zrada uškodila, je dodnes sporné.“
+Čo sa pokazilo: pochybnosť sa vyslovuje stále tým istým tvarom vety, takže ju čitateľ začne počuť ako tik a súhrnne to pôsobí, že „nič nevieme“.
+Kde to funguje: kap. 1 – pochybnosť zaznie raz, s menom a dôvodom („celý príbeh poznáme len z egyptskej strany“, Kenyonová pri Jerichu), a text ide ďalej.
+
+## 8. Výklad v číslovanej osnove
+Úryvok (kap. 6, pôvodné znenie): „Najstaršou metódou Ochrany bola perlustrácia… Druhou metódou boli informátori… Treťou metódou, najtemnejšou, boli provokatéri.“
+Čo sa pokazilo: kapitola sa zmení na učebnicový zoznam; odseky sa začínajú poradovým číslom namiesto príbehu a mená, ktoré nesú, sa čitateľovi zlejú.
+Kde to funguje: kap. 1 – systém nesie jeden živý obraz (falošný askéta v Arthašástre) a zatriedenie patrí do tabuľky (Sun-c'ovi vyzvedači); v kap. 6 teraz tabuľka „Ľudia Ochrany“.
+
+## 9. Rámčeky za mostom
+Úryvok (kap. 5 a 7, pôvodný koniec): za vetou „…bude nasledujúca kapitola“ ešte rámček Kniha či Film, Na cestách, Na zamyslenie a zhrnutie.
+Čo sa pokazilo: most do ďalšej kapitoly zapadne pod štyri rámčeky a stratí silu poslednej vety.
+Kde to funguje: kap. 1 – za mostom nasleduje len Na zamyslenie a zhrnutie; rámčeky o knihách a filmoch patria k miestu v texte, ku ktorému sa viažu.
+
