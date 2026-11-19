@@ -19,7 +19,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách ✔ napísaná – Časť II hotová
 
 ## Časť III – Vojna mozgov (1918 – 1945)
-9. Enigma – Poliaci, Bletchley Park a Turing
+9. Enigma – Poliaci, Bletchley Park a Turing ✔ napísaná
 10. Umenie klamu – Mincemeat, Garbo a Double Cross, Armáda duchov, falošné libry operácie Bernhard ★ (📖 Fleming)
 11. Dielne pána Q a ženy v teréne – vynálezy SOE a OSS, Virginia Hallová, Noor Inayat Khanová ★
 12. ★ Československý odboj – agent A-54, Moravcova rozviedka, Anthropoid

@@ -1,6 +1,6 @@
 # Kapitola 9 – Enigma: Poliaci, Bletchley Park a Turing
 
-**Stav:** plán schválený 2026-11-19 (autor poslal 5 AI ilustrácií a „pokračuj“).
+**Stav:** plán schválený 2026-11-19 (autor poslal 5 AI ilustrácií a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie.
 **Súbor:** typst/kapitoly/ch09.typ
 **Časť:** III – Vojna mozgov (1918 – 1945), prvá kapitola časti
 **Most dnu (z kap. 8):** Nemci chceli šifru, ktorú „neprelomí nijaký profesor“; Enigma a poľskí matematici.
@@ -24,3 +24,11 @@ Poznámky k AI: v Pyrach je skôr britská bomba (poľská bola menšia) – v p
 
 ## Overiť pri rešerši
 Pyry – dátum, kto bol prítomný (Denniston, Knox, Sandwith; Bertrand, Braquenié), čo dostali; Knoxove slová; Schmidt – stretnutia, dokumenty, koniec 1943; Rejewski a december 1932, čo mal k dispozícii; bomba 1938, rotory IV a V; útek a Cadix, Różycki († 1942, Lamoricière); britská bomba (Turing, Welchman, prvá 1940), počty ľudí a žien; Matapan; U-110 (9. 5. 1941, Balme), U-559 (30. 10. 1942); Shark (február – december 1942); 1974 Winterbotham, Bertrand 1973; Turing; počet nastavení Enigmy.
+
+## Ako je napísaná (2026-11-19)
+Podkapitoly: Stroj na tajomstvá · Traja matematici z Poznane · Útek s tajomstvom · Bletchley Park · Ponorky v Atlantiku · Tajomstvo, ktoré prežilo vojnu. Okolo 5 300 slov.
+Prvky: časová os, mapa 9.1 (nastroje/mapa_ch09_utek.py), fotografie (Enigma – Miláno, Cadix – bridž, Bletchley, replika bomby), schéma cesty prúdu (ch09-schemy.typ, písmená zo simulácie skutočnej Enigmy I), ako to funguje (Enigma), karta prístroja (Enigma I), karta agenta (Schmidt), osobnosť (Turing), z prameňa (Welchman), Vyskúšajte si 9.1 (jasle WETTERBERICHT, simulácia: rotory IV V I, poloha SRF, krúžky AAA, 10 prepojení – jediné možné miesto je 4.), mýtus (Turing sám, U-571), film-box (Kód Enigmy), na cestách, na zamyslenie, zhrnutie. Do slovníka: rotor, jasle (crib), Ultra.
+Zmeny oproti plánu: podkapitola Pyry prerobená na „Útek s tajomstvom“ (scéna Pyry je v úvode); Zygalského listy bez fotografie (Commons 429 – File:Zygalski sheets (perforated sheets).jpg, CC BY-SA 2.0, Toby Oxborrow); scéna v Pyroch bez plachiet a bunkra (v prameňoch nie sú).
+Overené a vypustené: Knoxovo „Nous marchons ensemble“, presný dátum 8. 11. 1931 (pramene sa rozchádzajú, v texte „v novembri 1931“), predaj Enigiem po vojne, rodiny Fassona a Graziera.
+**Most von → kap. 10:** Knox prelomil Enigmu Abwehru (1941), Briti vedeli, že Abwehr verí ich dvojitým agentom.
+Kontrola proti drift.md: úderné vety zlúčené („Potom prišiel 15. december“, „Jasle dodávali Nemci sami.“ a ďalšie), „neskôr“ zredukované, za mostom len Na cestách, Na zamyslenie, Zhrnutie.

@@ -146,3 +146,8 @@
 ## [2026-11-19] kontrola | Časť II – posledné rozhodnutia autora
 - Tabuľka 6.1 „Ľudia Ochrany“ (Račkovskij, Harting, Zubatov, Gapon, Azef, Malinovskij, Bogrov); vypustené mená Andrejuškin, Gordijevskij, Kalugin (kap. 6) a Scott (kap. 5). Pramene: wiki-en Rachkovsky, Zubatov, Gapon; CIA Fischer (Harting).
 - drift.md: body 6 – 9 a doplnky 3 – 5; rozhodnutia.md: tri záznamy z 2026-11-19.
+
+## [2026-11-19] kapitola | Kap. 9 Enigma – začiatok Časti III
+- Autor poslal 5 AI ilustrácií a „pokračuj“; schválil tretí typ etalónu (dokumentárny 20. storočia, kandidát kap. 7 po schválení) – rozhodnutia.md, CLAUDE.md.
+- Rešerš: Wikipédia en (Enigma, Rejewski, Różycki, Zygalski, Biuro Szyfrów, Schmidt + de/fr, Bertrand, Cryptanalysis of the Enigma, bomba, listy, Bletchley, Bombe, Turing, Welchman, Knox, Batey, Matapan, U-110, U-559, Ultra, Scherbius, PC Bruno, filmy, Centrum Enigmy), web (Verviers). wiki: pramene/kap09, osoby, pripady/pyry-1939, technika/enigma.
+- typst: ch09.typ, ch09-schemy.typ, main.typ (#part Vojna mozgov); mapa 9.1, fotky z Commons (licencie v raw/licencie), simulácia Enigmy pre schému a úlohu 9.1. Kniha 189 strán, bez varovaní.

@@ -89,7 +89,10 @@
 #include "kapitoly/ch07.typ"      // Plukovník Redl: špión, ktorý predal monarchiu
 #include "kapitoly/ch08.typ"      // Veľká vojna: Miestnosť 40, Zimmermannov telegram, Mata Hari, Maugham
 
-// Časti II -- IV sa ešte píšu (Časť II je hotová). Kapitola 26 (technický etalón) vznikla mimo
+#part[Vojna mozgov]
+#include "kapitoly/ch09.typ"      // Enigma: Poliaci, Bletchley Park a Turing
+
+// Časti III -- IV sa ešte píšu (Časť II je hotová, Časť III sa začala). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
 #counter("part").update(4)
 #part[Remeslo a technika]

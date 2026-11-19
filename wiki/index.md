@@ -8,6 +8,7 @@
 - [[osnova]] – štruktúra knihy (verzia 3, 38 kapitol, rozsah schválený).
 
 ## Kontroly
+- [[kontroly/cast-2-prehlad]] – zlúčený prehľad kontroly Časti II a rozhodnutia autora.
 - [[kontroly/cast-1-prehlad]] – zlúčený prehľad kontroly Časti I a autorove rozhodnutia; plné správy cast-1-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba.
 
 ## Štýl
@@ -31,20 +32,22 @@
 - [[kapitoly/kap-06-tajna-policia]] – Tajná polícia a súkromní detektívi (Fouché, Vidocq, Pinkerton, Ochrana, Azef); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-07-redl]] – Plukovník Redl (Nikon Nizetas, hotel Klomser, Kisch); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-08-velka-vojna]] – Veľká vojna (Room 40, Zimmermannov telegram, Mata Hari, Maugham, Painvin); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-09-enigma]] – Enigma (Pyry, Rejewski, Schmidt, Bletchley Park, Turing, U-110, U-559); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
-- [[osoby/redl]] · [[osoby/fouche-vidocq]] · [[osoby/pinkerton-warne]] · [[osoby/azef-malinovskij]] · [[osoby/schulmeister]] · [[osoby/nathan-hale]] · [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
+- [[osoby/rejewski-rozycki-zygalski]] · [[osoby/turing]] · [[osoby/redl]] · [[osoby/fouche-vidocq]] · [[osoby/pinkerton-warne]] · [[osoby/azef-malinovskij]] · [[osoby/schulmeister]] · [[osoby/nathan-hale]] · [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
 
 ## Prípady
-- [[pripady/saint-nicaise-1800]] · [[pripady/culperov-kruzok-1778]] · [[pripady/arnold-andre-1780]] · [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
+- [[pripady/pyry-1939]] · [[pripady/saint-nicaise-1800]] · [[pripady/culperov-kruzok-1778]] · [[pripady/arnold-andre-1780]] · [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
 
 ## Pojmy
 - [[pojmy/perlustracia]] · [[pojmy/cierna-komora]] · [[pojmy/mnohoabecedna-sifra]] · [[pojmy/nomenklator]] · [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
 
 ## Technika
 - [[technika/odpocuvanie]] – princípy ploštíc, bočné kanály, obrana.
+- [[technika/enigma]] – ako funguje Enigma, slabiny, počet nastavení.
 
 ## Pramene
-- [[pramene/kap08-pramene]] · [[pramene/kap07-pramene]] · [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
+- [[pramene/kap09-pramene]] · [[pramene/kap08-pramene]] · [[pramene/kap07-pramene]] · [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
 - Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.
