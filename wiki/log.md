@@ -124,3 +124,4 @@
 - Autor poslal 3 AI ilustrácie a „pokračuj“ → plán schválený.
 - Rešerš: Wikipédia de/en (Redl, Evidenzbüro, Ronge, Kisch, Nicolai, film Oberst Redl). „Opernball 13“ sa v prameňoch nenašlo – adresát Nikon Nizetas. wiki: pramene/kap07, osoby/redl.
 - typst: ch07.typ, main.typ; plán Viedne z OSM (raw/mapy/osm/wien-centrum.geojson, Wien.osm.pbf z BBBike).
+## [2026-11-19] plán | Kap. 7 – autor dodal portrét Redla a Le Petit Journal (zaradené). Kap. 8 Veľká vojna – plán a 4 prompty (16 : 9) poslané autorovi.

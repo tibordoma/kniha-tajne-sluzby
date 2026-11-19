@@ -30,6 +30,7 @@
 - [[kapitoly/kap-05-neviditelny-atrament]] – Neviditeľný atrament (Hale, Culperov krúžok, Arnold a André, Schulmeister, Prešporský mier); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-06-tajna-policia]] – Tajná polícia a súkromní detektívi (Fouché, Vidocq, Pinkerton, Ochrana, Azef); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-07-redl]] – Plukovník Redl (Nikon Nizetas, hotel Klomser, Kisch); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-08-velka-vojna]] – Veľká vojna (Room 40, Zimmermannov telegram, Mata Hari, Maugham); plán poslaný, čaká na schválenie.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
