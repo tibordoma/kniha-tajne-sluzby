@@ -1,6 +1,6 @@
 # Kapitola 8 – Veľká vojna: Room 40, Zimmermannov telegram, Mata Hari a Somerset Maugham v službách
 
-**Stav:** plán schválený 2026-11-19 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie.
+**Stav:** plán schválený 2026-11-19 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
 **Súbor:** typst/kapitoly/ch08.typ
 **Časť:** II – Vek telegrafu a revolúcií (posledná kapitola časti)
 **Most dnu (z kap. 7):** Sarajevo; tajomstvá už neputujú v obálkach, ale vzduchom a po kábloch.
@@ -30,3 +30,7 @@ Overené a vypustené: Dumba a Voska (nedoložené), Maughamove výroky a spále
 AI: 08-10 Miestnosť 40, 08-11 káble, 08-12 Mata Hari (za oknom Júlový stĺp – drobnosť), 08-13 Maugham (Ženevské jazero vyzerá ako Lucernské – drobnosť).
 **Most von → kap. 9:** GC&CS, Denniston, Bletchley; Nemci a Enigma.
 Kontrola proti drift.md: na zamyslenie sa nepýta na to isté ako záver podkapitoly o Hallovi; úderné vety zlúčené.
+
+
+## Po kontrole Časti II (2026-11-19)
+Opravy A a B zapracované: kód 0075/13040, rámček o telegrafe a rádiu (zameriavanie), Magdeburg ako scéna, Jutsko a volací znak DK, Casementove denníky, Mexiko (Carranzova komisia), švédska cesta cez Buenos Aires, Tannenberg a Pokorny, Mata Hari a konzul Cramer, Cavellová a Schragmüllerová v texte (namiesto štvrtého rámčeka za sebou), Maugham v Ženeve (Wallinger, Caroline, Chattopadhyaya, Wiseman), Painvinova metóda a Matz, úloha 8.1 MUNICIA V NOCI.

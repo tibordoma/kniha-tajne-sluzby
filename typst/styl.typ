@@ -322,7 +322,7 @@
 // ---------------------------------------------------------------------
 #let farba-filmu = rgb("#A23B72")      // slivkovo-purpurová -- film
 #let farba-knihy = rgb("#2C3E73")      // atramentová modrá -- román
-#let _fikcia-box(ikona, farba, nadpis, body) = block(breakable: false, width: 100%, grid(
+#let _fikcia-box(ikona, farba, nadpis, body) = grid(
   columns: (auto, 1fr),
   column-gutter: 0.75em,
   align: top + left,
@@ -337,7 +337,7 @@
     #block(below: 0.6em, sticky: true, text(weight: "bold", fill: farba.darken(15%), nadpis))
     #bez-prvej-zarazky(body)
   ],
-))
+)
 #let film-box(film, body) = _fikcia-box(_klapka(farba-filmu), farba-filmu, [Film a skutočnosť: #film], body)
 #let kniha-box(kniha, body) = _fikcia-box(_kniha(farba-knihy), farba-knihy, [Kniha a skutočnosť: #kniha], body)
 
@@ -670,15 +670,15 @@
 // Karta agenta -- hlavná postava kapitoly, ktorá pracovala v utajení
 // (Redl, Philby, Penkovskij, Ames). Vedľajšie postavy majú #osobnost.
 //   #karta-agenta([Kim Philby], skutocne-meno: [...], krycie-meno: [...],
-//     zil: [...], sluzba: [...], pracoval-pre: [...], motiv: [...],
+//     zil: [...], sluzba: [...] alebo povolanie: [...], pracoval-pre: [...], motiv: [...],
 //     ako-ho-odhalili: [...], koniec: [...])
 #let karta-agenta(meno, skutocne-meno: none, krycie-meno: none, zil: none, sluzba: none,
-  pracoval-pre: none, motiv: none, ako-ho-odhalili: none, koniec: none, obrazok: none,
+  povolanie: none, pracoval-pre: none, motiv: none, ako-ho-odhalili: none, koniec: none, obrazok: none,
   zena: false, ..telo) = karta(
   meno, druh: "Karta agenta", ikona: _postava, obrazok: obrazok, telo: _telo(telo), polia: (
     ("Skutočné meno", skutocne-meno), ("Krycie meno", krycie-meno),
     (if zena { "Žila" } else { "Žil" }, zil),
-    (if zena { "Oficiálne slúžila" } else { "Oficiálne slúžil" }, sluzba),
+    (if zena { "Oficiálne slúžila" } else { "Oficiálne slúžil" }, sluzba), ("Povolanie", povolanie),
     (if zena { "Pracovala pre" } else { "Pracoval pre" }, pracoval-pre), ("Motív", motiv),
     (if zena { "Ako ju odhalili" } else { "Ako ho odhalili" }, ako-ho-odhalili),
     (if zena { "Ako skončila" } else { "Ako skončil" }, koniec),

@@ -1,6 +1,6 @@
 # Kapitola 6 – Tajná polícia a súkromní detektívi: Fouché, Vidocq, Pinkerton a cárska Ochrana
 
-**Stav:** plán schválený 2026-11-18 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie.
+**Stav:** plán schválený 2026-11-18 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
 **Súbor:** typst/kapitoly/ch06.typ
 **Časť:** II – Vek telegrafu a revolúcií
 **Most dnu (z kap. 5):** Savary a Fouché, polícia obracia remeslo dovnútra; v Amerike súkromní detektívi.
@@ -31,3 +31,7 @@ AI: 06-10 Saint-Nicaise, 06-11 Vidocq, 06-12 Lincoln (Warneová, Pinkerton), 06-
 Overené a vypustené: Fouché a Robespierre v Arrase, počty Pinkertonovho nadsadzovania („dvakrát až trikrát“), rezervácia lôžok Warneovou, ikony v Gaponovom sprievode, pôvod Krivoša, osud ulice Saint-Nicaise, súd nad Azefom.
 **Most dnu:** z kap. 5 (Savary, Fouché). **Most von → kap. 7:** dve obálky s peniazmi na viedenskej pošte (1913).
 Kontrola proti drift.md: formulka „skoro všetko, o čom bude reč“ (ozvena kap. 1) prepísaná; koniec časti o Bogrovovi dotiahnutý pointou; úderné vety zlúčené („Spisovatelia ho milovali“, „Lincoln to neskôr ľutoval“, „Azef nebol jediný“).
+
+
+## Po kontrole Časti II (2026-11-19)
+Opravy A a B zapracované: Ochrana po 1905 (Stolypinove súdy, vyhnanstvo bez súdu), dohľad nad službami až v 70. – 80. rokoch, Greenhowová, Molly Maguires (Gowen, Kehoe 1979), odseky bez osnovy „druhou metódou“, Azef začína listom z roku 1893, karta s poľom Povolanie, rámček Na cestách vypustený, obrázok Vidocqa na spodok strany (rámček Bedári sa delí). Mená bez úlohy (Andrejuškin, Gordijevskij, Kalugin) a tabuľka „Ľudia Ochrany“ čakajú na rozhodnutie autora.

@@ -11,3 +11,10 @@ Stiahnuté 2026-11-19 do raw/pramene/.
 | wiki-de-Egon_Erwin_Kisch.wiki | 1885 – 1948 Praha; Bohemia; priateľ Hašeka; Redl – notica (podľa článku 28. 5.), kniha 1924 | ISTÉ (dátum notice sa líši: 26. alebo 28. 5.) |
 | wiki-en-Colonel_Redl.wiki | Szabó 1985, Brandauer; voľne podľa Osborna; Cena poroty v Cannes 1985, nominácia na Oscara; filmový Redl je syn rusínskeho roľníka, ožení sa – vymyslené | ISTÉ |
 NEPOUŽIŤ: „Opernball 13“ (v prameňoch nie je; adresát Nikon Nizetas), adresa hotela Klomser (číslo), presné časy.
+
+## Doplnky po kontrole Časti II (body B, 2026-11-19)
+| prameň | čo z neho | spoľahlivosť |
+|---|---|---|
+| wiki-en-Thalerhof_internment_camp.wiki | internačný tábor pri Grazi 1914 – 1917 pre „rusofilov“ z Haliče (Rusíni, Lemkovia); spolu vyše 20 000 zatknutých; v zime 1914/15 zomrela na týfus asi tretina zo 7 000 väznených, za prvých 18 mesiacov 3 000 mŕtvych; zrušil ho cisár Karol I. | ISTÉ |
+| wiki-en-Alfred_Redl.wiki, wiki-de | technika kontrarozviedky len jednou vetou (fotoaparáty, primitívne prístroje na záznam zvuku, kartotéka odtlačkov) – na rozvinutie nestačí; Redl dokumenty fotografoval a sám vyvolával | ISTÉ, ale skúpe |
+| Marquette Univ., McCarthy, Wheeling 1952 (výťah) | Redl ako „klasický prípad“ v správe Senátu 1950; McCarthy ju citoval 1952 | ISTÉ |

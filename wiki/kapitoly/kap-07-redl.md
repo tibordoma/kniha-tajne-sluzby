@@ -1,6 +1,6 @@
 # Kapitola 7 – Plukovník Redl: špión, ktorý predal monarchiu (Viedeň 1913)
 
-**Stav:** plán schválený 2026-11-19 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie.
+**Stav:** plán schválený 2026-11-19 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
 **Súbor:** typst/kapitoly/ch07.typ
 **Časť:** II – Vek telegrafu a revolúcií
 **Most dnu (z kap. 6):** dve obálky s peniazmi na viedenskej pošte (1913), kontrarozviedka čaká, kto si po ne príde.
@@ -32,3 +32,7 @@ AI: 07-10 pošta, 07-11 Klomser, 07-12 pražský byt (bankovky vyzerajú ako dol
 Overené a vypustené: dĺžka čakania (pramene: 2 týždne až vyše mesiaca → „celé týždne“), čas vyzdvihnutia, mužstvo prehralo, čo presne našli v byte, čakanie dôstojníkov na ulici, Rongeovo porovnávanie rukopisu.
 **Most dnu:** z kap. 6 (obálky na viedenskej pošte). **Most von → kap. 8:** Sarajevo, tajomstvá vzduchom a po kábloch.
 Kontrola proti drift.md: konce podkapitol (dedičstvo, fotoaparát) dotiahnuté pointou; úderné začiatky zlúčené.
+
+
+## Po kontrole Časti II (2026-11-19)
+Opravy A a B zapracované: karta Redla vypustená, film-box za mýtom, nadpis „Krtko v kontrarozviedke“, Talerhof a Srbi, Medzitým bez Kafku, literatúra Ronge 1930 a Kisch 1924. Redlova technika kontrarozviedky nerozvinutá – pramene majú len jednu vetu.

@@ -30,3 +30,18 @@ Opakujúce sa chyby, na ktoré si dať pozor. Nie sú to štýlové pravidlá, l
 - „akoby“ v prirovnaní spolu.
 - Arabské mená bez znakov vedeckej transliterácie (Ishák, nie Isḥák); Sparťan, kuriér.
 - „takzvaný“ nespájať s úvodzovkami.
+
+## Z kontroly Časti II (autor schválil 2026-11-19)
+- Krycie meno v podobe celého mena je tiež v úvodzovkách: „Samuel Culper“, „John Bolton“. Falošné meno na doklade či obálke (John Anderson, Nikon Nizetas) bez úvodzoviek. Prezývky v úvodzovkách („Plch“, „Blinker“).
+- Príčinné „kvôli“ → „pre“ (pre zákazku ho zmeškal, pre Redla); účelové „kvôli“ ostáva (kvôli kariére, kvôli tajomstvám).
+- Vlastné názvy zákonodarných zborov veľkým písmenom: Ríšska rada, Ríšsky snem, Duma.
+- Mená s nevyslovovaným koncovým -e ho pri skloňovaní zachovávajú: Halea, Burgoynea, Georgea Fitzmauricea, Mauricea Jolyho.
+- Ruské mená v slovenskej transkripcii: Račkovskij, Pleve (nie Rachkovskij, Plehve).
+- Opakujúce sa chyby:
+  - kondicionál aj v hlavnej vete súvetia s „keby / aj keby“ („keby…, Briti by mohli“);
+  - zmena podmetu v druhej časti súvetia bez nového podmetu („Zvláštny vlak odviezol Lincolna do Philadelphie a tam Lincoln nastúpil“);
+  - viacnásobný podmet chce prísudok v pluráli aj vtedy, keď prísudok stojí pred ním („identifikovali predavač aj kováč“);
+  - vokalizácia predložiek: vo štvrtej, vo FBI;
+  - „O tom, prečo…, sa historici sporia“ – s predložkovou väzbou;
+  - termíny zavedené v Časti I sa držia: čierna komora (nie čierny kabinet), prešmyk, _poste restante_;
+  - skratky služieb pri prvom výskyte v knihe vysvetliť (CIA – kap. 5, KGB – kap. 6, FBI – kap. 7, GCHQ – kap. 8).

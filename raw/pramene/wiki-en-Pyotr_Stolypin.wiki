@@ -1,0 +1,202 @@
+{{Short description|Prime Minister of the Russian Empire from 1906 to 1911}}
+{{Redirect|Stolypin|}}
+{{family name hatnote|Arkadyevich|Stolypin|lang=Eastern Slavic}}
+{{use dmy dates|date=December 2020}}
+{{Infobox officeholder
+| name            = Pyotr Stolypin
+| native_name     = {{nobold|{{lang|ru|Пётр Столыпин}}}}
+| image           = Pyotr Stolypin LOC 07327 (cropped).jpg
+| caption         = Stolypin in the 1900s
+| order           = 3rd
+| office          = Prime Minister of Russia
+| monarch         = [[Nicholas II of Russia|Nicholas II]]
+| term_start      = 21 July 1906
+| term_end        = 18 September 1911
+| predecessor     = [[Ivan Goremykin]]
+| successor       = [[Vladimir Kokovtsov]]
+| order2          = [[Minister of Internal Affairs (Russia)|Minister of Internal Affairs of Russia]]
+| prime_minister2 = [[Ivan Goremykin]]<br>Himself
+| term_start2     = 26 April 1906
+| term_end2       = 18 September 1911
+| predecessor2    = [[Pyotr Nikolayevich Durnovo|Pyotr Durnovo]]
+| successor2      = [[Alexander Alexandrovich Makarov|Alexander Makarov]]
+| birth_name      = Pyotr Arkadyevich Stolypin
+| birth_date      = {{birth date|1862|04|14|df=y}}
+| birth_place     = [[Dresden]], [[Kingdom of Saxony]], [[German Confederation]]
+| death_date      = {{death date and age|1911|09|18|1862|04|14|df=y}}
+| death_place     = [[Kiev]], [[Kiev Governorate]], [[Southwestern Krai]], [[Russian Empire]]
+| death_cause     = [[#Assassination|Assassination]]
+| resting_place   = [[Kyiv Pechersk Lavra]], Ukraine
+| spouse          = Olga Borisovna von [[:File:Neidhart Siebmacher209 - Ulm.jpg|Neidhardt]]
+| party           =
+| president       =  
+}}
+{{Conservatism in Russia}}
+
+'''Pyotr Arkadyevich Stolypin''' ({{lang-rus|Пётр Арка́дьевич Столы́пин|p=pʲɵtr ɐrˈkadʲjɪvʲɪtɕ stɐˈlɨpʲɪn}}; {{Gregorian to Julian|14 April 1862}} – {{Gregorian to Julian|18 September 1911}}) was a Russian statesman who served as the third [[Prime Minister of Russia|prime minister]] and the [[Ministry of Internal Affairs of the Russian Empire|interior minister]] of the [[Russian Empire]] from 1906 until his assassination in 1911. Known as a reformer of Russian society and the economy, he initiated reforms which were halted by his assassination.
+
+Born in [[Dresden]], in the [[Kingdom of Saxony]], to a prominent Russian aristocratic family, Stolypin became involved in government from his early 20s. His successes in public service led to rapid promotions, culminating in his appointment as interior minister under prime minister [[Ivan Goremykin]] in April 1906. In July, Goremykin resigned and was succeeded as prime minister by Stolypin.
+
+As prime minister, Stolypin initiated major [[agrarian reform]]s, known as the [[Stolypin reform]], that granted the right of private land ownership to the peasantry. His tenure was also marked by increased revolutionary unrest, to which he responded with a new system of [[martial law]] that allowed for the arrest, speedy trial, and execution of accused offenders. After numerous assassination attempts, Stolypin was fatally shot in September 1911 by revolutionary [[Dmitrii Bogrov]] in [[Kyiv|Kiev]].
+
+Stolypin was a monarchist and hoped to strengthen the throne by modernizing the rural Russian economy. Modernity and efficiency, rather than democracy, were his goals. He argued that the land question could be resolved and revolution averted only when the [[Obshchina|peasant commune]] was abolished and a stable landowning class of peasants, the [[kulak]]s, had a stake in the ''status quo''. His successes and failures have been the subject of controversy among scholars, who agree that he was one of the last major statesmen of Imperial Russia with cogent and forceful public reform policies.{{sfn|Ascher|2001|p={{page needed|date=September 2024}}}}
+
+==Early life and career==
+
+Stolypin was born at [[Dresden]] in the [[Kingdom of Saxony]], on 14 April 1862, and was baptized on 24 May in the [[St. Simeon of the Wonderful Mountain Church|Russian Orthodox Church]] in that city.<ref>{{Cite web |title=Столыпин Петр Аркадьевич|url=http://www.serednikovo.com/history/stolypin_p_a/stolypin_p_a.html |website=www.webcitation.org |access-date=2016-01-12 |url-status=dead |archive-url=https://web.archive.org/web/20090112225701/http://www.serednikovo.com/history/stolypin_p_a/stolypin_p_a.html |archive-date=12 January 2009}}</ref> His father, Arkady Dmitrievich Stolypin (1821–99), was a Russian envoy at the time.
+
+Stolypin's family was prominent in the [[Russian aristocracy]], his forebears having served the tsars since the 16th century, and as a reward for their service had accumulated huge estates in several provinces. His father was a general in the Russian artillery, the governor of [[Eastern Rumelia]] and commandant of the [[Kremlin]] Palace guard.{{citation needed|date=September 2019}} He was married twice. His second wife, Natalia Mikhailovna Stolypina (''née'' [[Gorchakov]]a; 1827–89), was the daughter of Prince [[Mikhail Dmitrievich Gorchakov]], the Commanding general of the Russian infantry during the [[Crimean War]] and later the [[Namiestnik of Poland|viceroy]] of [[Congress Poland]].{{citation needed|date=September 2019}}
+
+Pyotr grew up on the family estate ''Serednikovo'' ({{langx|ru|Середниково}}) in [[Solnechnogorsky District]], once inhabited by [[Mikhail Lermontov]], near [[Moscow Governorate]]. In 1879 the family moved to [[Oryol]]. Stolypin and his brother Aleksandr studied at the Oryol Boys College where he was described by his teacher, B. Fedorova, as 'standing out among his peers for his rationalism and character.'<ref>{{Cite book|title = 'I believe in Russia': a Biography of Petr Stolypin|last = Fedorovo|first = B.G.|publisher = Limbus Press|year = 2002}}</ref>
+[[File:Serednikovo - main house (August, 2012) by shakko 01.jpg|thumb|Serednikovo]]
+[[File:Stolypin 1876.jpg|thumb|upright=1|Photo of 14-year-old Stolypin]]
+In 1881 Stolypin studied agriculture at [[St. Petersburg University]] where one of his teachers was [[Dmitri Mendeleev]].<ref name=":0">{{Cite book|title = Vospominaniya o moem otse P.A. Stolypina|last = Bok|first = M.P.|publisher = New York: Chekhov publishers|year = 1953}}</ref> He entered government service upon graduating in 1885, writing his thesis on tobacco growing in the south of Russia. It is unclear if he joined the [[Ministry of State Property]] or Internal Affairs.
+
+In 1884, Stolypin married Olga Borisovna von [[:File:Neidhart Siebmacher209 - Ulm.jpg|Neidhart]] whose family was of a similar standing to Stolypin's.<ref>{{Cite web |url=http://www.serednikovo.com/history/stolypin_p_a/stolypin_p_a.html |title=Stolypin, Pyotr Aleksandrovich |access-date=2016-01-12 |url-status=dead |archive-url=https://web.archive.org/web/20090112225701/http://www.serednikovo.com/history/stolypin_p_a/stolypin_p_a.html |archive-date=12 January 2009}}</ref> They married whilst Stolypin was still a student, an uncommon occurrence at the time. The marriage began in tragic circumstances: Olga had been engaged to Stolypin's brother, Mikhail, who died in a duel. The marriage was a happy one, devoid of scandal. The couple had five daughters and one son.<ref>Blumberg, Arnold. ''Great Leaders, Great Tyrants?: Contemporary Views of World Rulers Who Made History'', p. 302. Greenwood Press, 1995, {{ISBN|0-313-28751-1}}.</ref>
+
+===Lithuania===
+Stolypin spent much of his life and career in [[Lithuania]], then administratively known as [[Northwestern Krai]] of the Russian Empire.
+
+[[File:Kalnaberžės Dvaras.jpg|thumb|left|Stolypin's favourite manor house in Kalnaberžė]] From 1869, Stolypin spent his childhood years in [[:lt:Kalnaberžė|Kalnaberžė]] manor (now [[Kėdainiai district]] of [[Lithuania]]), built by his father, a place that remained his favorite residence for the rest of life.<ref>{{cite web|url=http://www.kolos.lt/index.php?Itemid=28&id=202&option=com_content&task=view|title=kolos.lt – Reliģija un reliģiskie uzskati|access-date=12 March 2017}}</ref> In 1876, the Stolypin family moved to [[Vilnius|Vilna]] (now Vilnius), where he attended the [[Vilnius Gymnasiums#1st Gymnasium|1st Gymnasium]] from 2nd to 6th grade.
+
+Stolypin served as marshal of the [[Kovno Governorate]] (now [[Kaunas]], Lithuania) between 1889 and 1902. This public service gave him an inside view of local needs and allowed him to develop administrative skills.<ref>{{Cite book|title = A People's Tragedy: The Russian Revolution.|last = Figes |first = Orlando |publisher = The Bodley Head |year = 2017|isbn = 978-1-847-92451-3 |pages = 223}}</ref> His thinking was influenced by the single-family farmstead system of the Northwestern Krai, and he later sought to introduce the land reform based on private ownership throughout the Russian Empire.<ref>{{cite web|url=https://kultura.lrytas.lt/-12614956691260089535-vilniuje-%C4%AFam%C5%BEintas-rus%C5%B3-reformatoriaus-p-stolypino-atminimas.htm|title=Vilniuje įamžintas rusų reformatoriaus P.Stolypino atminimas|publisher=[[Lrytas.lt]]|access-date=22 January 2018}}</ref>
+
+Stolypin's service in Kovno was deemed a success by the Russian government. He was promoted seven times, culminating in his promotion to the rank of [[State Council (Russian Empire)|state councilor]] in 1901. Four of his daughters were also born during this period; his daughter Maria recalled: "this was the most calm period [of] his life".<ref name=":0" />
+
+In May 1902 Stolypin was appointed governor in [[Grodno Governorate]], where he was the youngest person ever appointed to this position.
+
+==Governor of Saratov==
+[[File:Stolypin by Repin.jpg|thumb|upright=1|Stolypin by [[Ilya Repin]]]]
+
+In February 1903, he became governor of [[Saratov Governorate|Saratov]]. Stolypin is known for suppressing strikers and peasant unrest in January 1905. According to [[Orlando Figes]], its peasants were among the poorest and most rebellious in the whole of the country.<ref name="O. Figes 1996 p. 223">O. Figes (1996) ''A People's Tragedy. The Russian Revolution 1891–1924'', p. 223. {{ISBN?}}</ref> It seems he cooperated with the [[zemstvo]]s, the local government. He gained a reputation as the only governor able to keep a firm hold on his province during the [[Revolution of 1905]], a period of widespread revolt. The roots of unrest lay partly in the [[Emancipation Reform of 1861]], which had given land to the [[Obshchina]], instead of individually to the newly freed [[serfs]].<ref>[http://www.factmonster.com/encyclopedia/people/stolypin-piotr-arkadevich.html PyotrArkadevich Stolypin] © 2000–2013 Pearson Education, publishing as Fact Monster. 20 May. 2014</ref> Stolypin was the first governor to use effective police methods. Some sources suggest that he had a police record on every adult male in his province.<ref>{{cite web|url=http://www.historylearningsite.co.uk/peter_stolypin.htm|title=Peter Stolypin – History Learning Site|access-date=12 March 2017}}</ref>
+
+==Interior minister and prime minister==
+{{see also|Pyotr Stolypin's Cabinet}}
+Stolypin's successes as provincial governor led to his appointment as interior minister under [[Ivan Goremykin]] in April 1906. He advocated for a new track of the [[Trans-Siberian Railway]] along the Russian side of the [[Amur]] river.
+
+The absent-minded Goremykin had been described by his predecessor [[Sergei Witte]] as a bureaucratic nonentity. After two months, [[Dmitri Feodorovich Trepov]] suggested Goremykin step down and conducted secret negotiations with [[Pavel Milyukov]], who proposed a cabinet of only [[Kadet]]s, which Trepov believed would fall afoul of Tsar [[Nicholas II of Russia|Nicholas II]]. Trepov opposed Stolypin, who promoted a [[coalition cabinet]].<ref>{{cite web|url=https://archive.org/details/recollectionsofa008591mbp|title=Recollections of a Foreign Minister|last=Charles Louis Seeger|date=1921|publisher=Doubleday Page & Co.|access-date=12 March 2017|via=Internet Archive}}</ref> [[Georgy Lvov]] and [[Alexander Guchkov]] tried to convince the Tsar to accept liberals in the new government.
+
+When Goremykin resigned on {{Gregorian to Julian|21 July 1906}}, Nicholas II appointed Stolypin as Prime Minister, who also remained Minister of the Interior. He dissolved the [[State Duma (Russian Empire)|Duma]], despite the reluctance of some of its more radical members, to clear the field for cooperation with the new government. In response, 120 Kadet and 80 [[Trudoviks|Trudovik]] and [[Russian Social Democratic Labour Party|Social Democrat]] deputies went to [[Vyborg]] (then under the autonomous [[Grand Duchy of Finland]], beyond the reach of Russian police) and responded with the [[Vyborg Manifesto]] (or the "Vyborg Appeal"), written by Pavel Milyukov. Stolypin allowed the signers to return to the capital unmolested.{{citation needed|date=September 2019}}
+
+[[File:Stolypin's villa after the attempted assassination.jpg|thumb|upright=1|Stolypin's wooden villa after the August 1906 attempted assassination. One third was blown to pieces.]]
+[[File:Bundesarchiv Bild 183-R04510, Russland, Attentat auf Stolypin.jpg|thumb|upright=1|The aftermath of the attempted assassination of Stolypin.]]
+
+On 25 August 1906, three assassins from the [[Union of Socialists-Revolutionaries Maximalists]], wearing military uniforms, bombed a public reception Stolypin was holding at his [[dacha]] on [[Aptekarsky Island]]. Stolypin was only slightly injured by flying splinters, but 28 others were killed. Two of Stolypin’s daughters were badly wounded in the bombing, one of them so seriously that doctors initially believed that both of her legs might have to be amputated, while his son was slightly wounded.<ref name="Ascher1992">{{cite book |last=Ascher |first=Abraham |title=The Revolution of 1905: Authority Restored |publisher=Stanford University Press |location=Stanford, California |year=1992 |pages=243–244 |isbn=978-0-8047-2328-2}}</ref> An early report in [[The New York Times]] claimed that Stolypin’s daughter Natalia had died from her wounds.<ref name="NYT1906">{{cite news |title=Bomb Kills 28 – Hurts Stolypin|url=https://timesmachine.nytimes.com/timesmachine/1906/08/26/101714707.pdf|work=The New York Times |date=26 August 1906 |access-date=9 September 2026}}</ref> However, this report was subsequently corrected.<ref name="Russell2014">{{cite book |last=Russell |first=Gareth |title=The Emperors: How Europe's Rulers Were Destroyed by the First World War |publisher=Amberley Publishing |location=Stroud, Gloucestershire |year=2014 |at=chapter 1, note 11 |isbn=978-1-4456-3433-3}}</ref> Natalia survived the bombing, remaining under medical treatment for two years and retaining both legs.<ref name="Bok1953">{{cite book |last=Bok |first=Maria Petrovna |script-title=ru:Воспоминания о моем отце П. А. Столыпине |trans-title=Memoirs of My Father P. A. Stolypin |language=ru |location=New York |publisher=Издательство имени Чехова |year=1953 |pages=185–186}}</ref><ref name="PRLibNatalia">{{cite web |title=Family |url=https://www.prlib.ru/en/section/675494|website=Presidential Library |publisher=Boris Yeltsin Presidential Library |access-date=9 September 2026}}</ref> Stolypin moved into the [[Winter Palace]].<ref>{{cite book|url=https://books.google.com/books?id=ljZhTg79ZocC&q=Rasputin+Stolypin+august+1906&pg=PA41|title=Rasputin: The Untold Story|first=Joseph T.|last=Fuhrmann|date= 2012|publisher=Wiley|isbn=9781118226933}}</ref> On 9 November an imperial decree made far-reaching changes in land tenure law, disrupting in one sweep the communal and the household (family) property systems.<ref>Lazar Volin (1970) ''A century of Russian agriculture. From Alexander II to Khrushchev'', pp. 103–104. {{ISBN?}}</ref>
+
+Stolypin changed the rules of the First Duma to attempt to make it more amenable to government proposals.<ref>Orlando Figes, ''A People's Tragedy. The Russian Revolution 1891–1924'', p. 225 {{ISBN?}}</ref><ref name=Oxley>{{cite book |last= Oxley |first= Peter|title= Russia, 1855–1991: from tsars to commissars |publisher= [[Oxford University Press]] |year= 2001 |isbn= 0-19-913418-9}}</ref> On 8 June 1907, Stolypin [[Coup of June 1907|dissolved the Second Duma]], and 15 Kadets who had associated with terrorists were arrested; he also changed the weight of votes in favor of the nobility and wealthy, reducing the value of lower-class votes.<ref name=Oxley/> The leading Kadets were ineligible. This affected the elections to the Third Duma, which returned much more conservative members eager to cooperate with the government.<ref>Lazar Volin (1970) A century of Russian agriculture. From Alexander II to Khrushchev, p. 101. Harvard University Press</ref> This changed Georgy Lvov from a moderate liberal into a radical.<ref>O. Figes (1996) ''A People's Tragedy. The Russian Revolution 1891–1924,'' p. 220</ref>
+
+[[File:Distribution of newly formed farms in Grodno governorate.jpeg|thumb|upright=1|Distribution of newly formed farms in Grodno Governorate (1909)]]
+
+As governor in Saratov, Stolypin had become convinced that the [[open field system]] had to be abolished; communal [[land tenure]] had to go. The chief obstacle appeared to be the [[Mir (commune)]], so its dissolution and the individualization of peasant land ownership became the leading objectives of his agrarian policy.<ref>Lazar Volin (1970) A century of Russian agriculture. From Alexander II to Khrushchev, p. 102.</ref> He introduced Denmark-style land reforms to allay peasant grievances and soothe dissent. Stolypin proposed his own landlord-sided reform in opposition to the previous democratic proposals which led to the dissolution of the first two Russian parliaments.<ref>Lazar Volin (1970) ''A century of Russian agriculture. From Alexander II to Khrushchev'', p. 106</ref> [[Stolypin Reform|Stolypin's reforms]] aimed to stem peasant unrest by creating a class of market-oriented [[smallholding|smallholders]] who would support the social order.<ref>{{cite web|url=http://www.factmonster.com/ce6/people/A0846802.html|title=Stolypin, Piotr Arkadevich|access-date=12 March 2017}}</ref> He was assisted by [[Alexander Krivoshein]], who in 1908 became Minister of Agriculture. In June 1908 Stolypin lived in a wing of the [[Yelagin Palace]]<ref>[https://archive.org/details/kinohistoryofrus0000leyd/page/32 <!-- quote=yelagin palace stolypin. --> Kino: A History of the Russian and Soviet Film, With a New Postscript by Jay Leyda, p. 32]</ref> where the [[council of Ministers of Russia|Council of Ministers]] convened.<ref>{{cite book|author=Aleksandr Solzhenitsyn|author-link=Aleksandr Solzhenitsyn|title=August 1914: A Novel: The Red Wheel I|url=https://books.google.com/books?id=MT3RAwAAQBAJ&pg=PP21|year=2014|publisher=Farrar, Straus and Giroux|isbn=978-0-374-71212-9|page=601}}</ref>
+
+Supported by the [[Peasants' Land Bank]], [[credit cooperative]]s proliferated from 1908, and Russian industry was booming.<ref>Lazar Volin (1970) ''A century of Russian agriculture. From Alexander II to Khrushchev'', pp. 112–114.</ref> Stolypin tried to improve the lives of urban laborers and worked towards increasing the power of [[zemstvos|local governments]], but the zemstvos adopted an attitude hostile to the government.
+
+[[Leo Tolstoy]] was particularly indignant, writing to Stolypin: "Stop your horrible activity! Enough of looking up to Europe, it is high time Russia knew its own mind!" Tolstoy had argued similarly to [[Dostoyevsky]], who was in favor of private ownership of land and wrote: "If you want to transform humanity for the better, to turn almost beasts into humans, give them land and you will reach your goal."<ref name="Angelfire2">{{cite web |title=ROYAL RUSSIA NEWS. THE ROMANOV DYNASTY & THEIR LEGACY, MONARCHY, HISTORY OF IMPERIAL & HOLY RUSSIA |url=http://www.angelfire.com/pa/ImperialRussian/blog/index.blog?topic_id=1069120 |archive-url=https://web.archive.org/web/20110716072043/http://www.angelfire.com/pa/ImperialRussian/blog/index.blog?topic_id=1069120 |url-status=dead |archive-date=16 July 2011 |access-date=12 March 2017}}</ref><!-- [[File:Памятник Петру Столыпину (Москва, октябрь 2013).jpg|thumb|Monument for Памятник Петру Столыпину in Moscow (2013)]] -->
+
+In 1910, Stolypin's brother-in-law [[Sergey Sazonov]] became [[Ministry of Foreign Affairs of the Russian Empire|Minister of Foreign Affairs]], replacing Count [[Alexander Izvolsky]]. Around 1910 the press started a campaign against Rasputin, accusing him of improper sexual relations. Stolypin wanted to ban Rasputin from the capital and threatened to prosecute him as a sectarian.<ref name="Ascher2001-1">{{Cite book |last=Ascher |first=Abraham |title=P.A. Stolypin: the search for stability in late Imperial Russia |date=2001 |publisher=Stanford University Press |isbn=978-0-8047-3977-1 |location=Stanford, CA}}</ref> Rasputin decamped to Jerusalem, returning to St. Petersburg only after Stolypin's death.
+
+On 14 June 1910, Stolypin's land reforms came before the Duma as a formal law,<ref>Lazar Volin (1970) ''A century of Russian agriculture. From Alexander II to Khrushchev'', p. 103.</ref> including a proposal to spread the [[zemstvo]] system to the southwestern provinces of [[Asian Russia]]. Though the law seemed likely to pass, Stolypin's political opponents narrowly defeated it. In March 1911 Stolypin resigned from the fractious and chaotic Duma after the failure of his land-reform bill.<ref>{{cite web|url=https://souloftheeast.org/2011/09/07/solzhenitsyn-stolypins-murder/|title=Solzhenitsyn: Stolypin's Murder|first=Mark|last=Hackard|date=7 September 2011|access-date=12 March 2017}}</ref> Tsar Nicholas II decided to look for a successor to Stolypin and considered [[Sergei Witte]], [[Vladimir Kokovtsov]] and [[Alexei Khvostov]].<ref name="Ascher2001-1" /> [[The Moscow Times]] has summarized his career:
+
+{{blockquote|Pyotr Stolypin's reforms produced astounding results within a few years. Between 1906 and 1915, thanks to the efforts of Stolypin's farmers, the productivity of crops nationwide grew by 14 percent, in Siberia by 25 percent. In 1912, Russia's grain exports exceeded by 30 percent those of Argentina, the United States and Canada combined.<ref>{{cite web|url=http://old.themoscowtimes.com/news/article/tmt/334012.html|title=Pioneering Land Reform - News|access-date=12 March 2017}}</ref>}}
+
+==Assassination==
+
+[[File:P1390961-1.JPG|right|upright=1|thumb|[[Kiev Opera House]] where Stolypin was assassinated]]
+[[File:Stolypin's burial.jpg|thumb|upright=1|Stolypin's burial.]]
+
+Stolypin traveled to Kiev despite police warnings of an assassination plot, as there had already been 10 attempts to kill him. On {{Gregorian to Julian|14 September 1911}}, Stolypin attended a performance of [[Rimsky-Korsakov]]'s [[The Tale of Tsar Saltan (opera)|''The Tale of Tsar Saltan'']] at the [[National Opera of Ukraine|Kiev Opera]] in the presence of the tsar and his eldest daughters, grand duchesses [[Grand Duchess Olga Nikolaevna of Russia|Olga]] and [[Grand Duchess Tatiana Nikolaevna of Russia|Tatiana]]. The theater was guarded by 90 men inside the building.<ref>{{cite web|url=http://www.alexanderpalace.org/palace/stolypin-murder-1911-kiev.html|title=Murder of Prime Minister Stolypin in Kiev 1911 – Blog & Alexander Palace Time Machine|first=Pallasart Web|last=Design|access-date=12 March 2017}}</ref> According to [[Alexander Spiridovich]], after the second act "Stolypin was standing in front of the ramp separating the parterre from the orchestra, his back to the stage. On his right were Baron [[Vladimir Freedericksz|Freedericksz]] and Gen. [[Vladimir Sukhomlinov|Sukhomlinov]]." His personal bodyguard had stepped out to smoke. Stolypin was shot twice, once in the arm and once in the chest, by [[Dmitry Bogrov]], a Jewish leftist revolutionary. Bogrov ran to one of the entrances and was caught. Stolypin rose from his chair, removed his gloves and unbuttoned his jacket, exposing a blood-soaked waistcoat. He gestured to the tsar to go back and made the sign of the cross. He remained conscious, but his condition deteriorated. He died four days later.<ref>Quotes from General Alexander Spiridovitch, "Murder of Prime Minister Stolypin in Kiev 1911" (1929) [http://www.alexanderpalace.org/palace/stolypin-murder-1911-kiev.html translated by Rob Moshein]</ref>
+
+Bogrov was hanged 10 days after the assassination. The judicial investigation was halted by order of the tsar, giving rise to suggestions that the assassination was planned not by leftists, but by conservative monarchists opposed to Stolypin's reforms and his influence on the tsar. However, this has never been proven. On his request, Stolypin was buried in the city where he was murdered.<ref name="O. Figes 1996 p. 223"/>
+
+==Legacy==
+{{see also|1905 Russian Revolution|October Manifesto|State Duma (Russian Empire)}}
+[[File:Kyiv-stolypin-statue.jpg|thumb|right|upright=1|A statue of Pyotr Stolypin near the [[Kyiv City Duma building]], removed after the [[February Revolution]].]]
+[[File:Pyotr Stolypin 2018 Столыпин, Пётр Аркадьевич_Vadim Chuprina.jpg|thumb|right|upright=1|Stolypin's grave in the [[Pechersk Monastery]] (Lavra) in [[Kyiv]].]]
+
+Since 1905 Russia had been plagued by widespread political dissatisfaction and revolutionary unrest. With broad support, leftist organizations waged a violent campaign against the autocracy; throughout Russia, many police officials and bureaucrats were assassinated. "Stolypin inspected rebellious areas unarmed and without bodyguards. During one of these trips, somebody dropped a bomb under his feet. There were casualties, but Stolypin survived."<ref name="Angelfire">{{cite web|url=http://www.angelfire.com/pa/ImperialRussian/blog/index.blog?topic_id=1069120|archive-url=https://web.archive.org/web/20110716072043/http://www.angelfire.com/pa/ImperialRussian/blog/index.blog?topic_id=1069120|url-status=dead|archive-date=16 July 2011|title=ROYAL RUSSIA NEWS. THE ROMANOV DYNASTY & THEIR LEGACY, MONARCHY, HISTORY OF IMPERIAL & HOLY RUSSIA|access-date=12 March 2017}}</ref> To respond to these attacks, Stolypin introduced a new court system of [[martial law]], that allowed for the arrest and speedy trial of accused offenders. Over 3,000 (possibly 5,500) suspects were convicted and executed by these special courts between 1906 and 1909.{{citation needed|date=September 2019}} In a Duma session on 17 November 1907, [[Kadet]] party member [[Fyodor Rodichev]] referred to the gallows as "Stolypin's efficient black Monday necktie". Outraged, Stolypin challenged Rodichev to a duel, but Rodichev apologized to avert it. Nevertheless, the expression became popular.{{sfn|Ascher|2001|p={{page needed|date=September 2024}}}} The capacious railroad cars used for Siberian resettlement were named [[Stolypin car]]s.{{citation needed|date=September 2019}}
+
+There remains doubt whether, even without the disruption of Stolypin's murder and the [[First World War]], his agricultural policy could have succeeded. The deep conservatism of the mass of peasants made them slow to respond. In 1914 the [[Open field system|strip system]] was still widespread, with only around 10% of the land having been consolidated into farms.<ref name="Lynch">Lynch, Michael ''From Autocracy to Communism: Russia 1894–1941'' p. 42 {{ISBN|978-0-340-96590-0}}</ref> Most peasants were unwilling to leave the security of the commune for the uncertainty of individual farming. Furthermore, by 1913, the government's Ministry of Agriculture had itself begun to lose confidence in the policy.<ref name="Lynch" /> Nevertheless, Krivoshein became the most powerful figure in the Imperial government.
+
+Lenin in the Paris newspaper "Social-Democrat" on 31 October 1911, wrote "Stolypin and the Revolution", calling for the "mortification of the uber-lyncher",<ref>[https://leninism.su/books/4051-lenin-vo-franczii.html?start=19 Lenin in France – Stolypin and the Revolution (Ленин во Франции – Столыпин и революция)]. leninism.su</ref> saying: ″Stolypin tried to pour new wine into old bottles, to reshape the old autocracy into a bourgeois monarchy; and the failure of Stolypin's policy is the failure of tsarism on this last, the last conceivable, road for tsarism."<ref>{{Cite web|url=https://www.marxists.org/archive/lenin/works/1911/oct/18.htm|title=Lenin: Stolypin and the Revolution|website=www.marxists.org}}</ref>
+
+In "[[Name of Russia (Russia TV)|Name of Russia]]", a 2008 television poll to select "the greatest Russian", Stolypin placed second, behind [[Alexander Nevsky]] and followed by [[Joseph Stalin]].<ref>[http://news.bbc.co.uk/2/hi/europe/7802485.stm Stalin voted third-best Russian] BBC</ref> He is seen by his admirers as the greatest statesman Russia ever had, the one who could have saved the country from revolution and the civil war.<ref>O. Figes (1996) A People's Tragedy. The Russian Revolution 1891–1924, p. 221.</ref>  The [[Stolypin Medal]] was introduced by the [[Federal Government of Russia|Government of the Russian Federation]] in 2008, for "achievements in addressing strategic socioeconomic development objectives, including the implementation of long-term projects of the Government of the Russian Federation in industry, agriculture, construction, transport, science, education, healthcare, culture, and other areas."<ref name="minobrnauki">{{cite web|url=https://www.minobrnauki.gov.ru/action/awardpolicy/government/|title=Медаль Столыпина П.А., Почетная грамота Правительства Российской Федерации и Благодарность Правительства Российской Федерации|publisher=[[Ministry of Education and Science (Russia)]]|accessdate=11 January 2026|language=Russian}}</ref>
+
+On 27 December 2012, a monument to Pyotr Stolypin was unveiled in Moscow to mark the 150th anniversary of his birth. The monument, designed by [[Andrei Korobtsov]] is situated near the [[Russian White House]], seat of the [[Government of Russia]].<ref>{{Cite web|last=|first=|title=Monument to P.A. Stolypin {{!}} Sculptor Andrey Korobtsov|url=https://korobtsov.com/en/works/monuments/monument-to-p.a.-stolypin|access-date=2021-12-09|website=korobtsov.com|date=9 November 2017}}</ref> At the foot of the pedestal, a bronze plaque quotes Stolypin: ''"We must all unite in defense of Russia, coordinate our efforts, our duties and our rights in order to maintain one of Russia's historic supreme rights – to be strong."''
+
+==Screen portrayals==
+
+Stolypin is portrayed by [[Eric Porter]] in the opening scenes of the 1971 British film ''[[Nicholas and Alexandra]]'', fictitiously taking part in the Romanov dynasty tercentenary celebrations of 1913 before being assassinated later in the film, two years after his actual assassination.
+
+Stolypin is portrayed by [[Frank Middlemass]] in episode 9 of the 1974 British miniseries ''[[Fall of Eagles]]'', ''Dress Rehearsal.''
+
+==See also==
+* [[Coup of June 1907]]
+* [[Stolypin reform]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+* {{cite book |title=P. A. Stolypin: The Search for Stability in Late Imperial Russia |first=Abraham |last=Ascher |publisher=Stanford University Press |year=2001 |isbn=0-8047-3977-3 }}
+* Conroy, M.S. (1976), ''Peter Arkadʹevich Stolypin: Practical Politics in Late Tsarist Russia'', Westview Press, (Boulder), 1976. {{ISBN|0-8915-8143-X}}
+* Fuhrmann, Joseph T. (2013). Rasputin, the untold story (illustrated ed.). Hoboken, New Jersey: John Wiley & Sons, Inc. p.&nbsp;314. {{ISBN|978-1-118-17276-6}}.
+* {{cite journal |last=Kotsonis |first=Yanni |title=The problem of the individual in the Stolypin reforms |journal=Kritika: Explorations in Russian and Eurasian History |volume=12 |issue=1 |year=2011 |pages=25–52 |doi=10.1353/kri.2011.a411659 |s2cid=153249001 }}
+* Lieven, Dominic, ed. ''The Cambridge History of Russia: Volume 2, Imperial Russia, 1689–1917'' (2015)
+* {{cite journal |last=Macey |first=David |title=Reflections on peasant adaptation in rural Russia at the beginning of the twentieth century: the Stolypin agrarian reforms |journal=Journal of Peasant Studies |volume=31 |issue=3–4 |year=2004 |pages=400–426 |doi=10.1080/0306615042000262634 |s2cid=154275204 }}
+* {{cite book |title=United Government and Foreign Policy in Russia, 1900–1914 |first=David MacLaren |last=McDonald |location=Cambridge, Mass. |publisher=Harvard University Press |year=1992 |isbn=978-0674922396 }}
+* {{cite book |last=Pallot |first=Judith |title=Land reform in Russia, 1906–1917: peasant responses to Stolypin's project of rural transformation |date=1999 |url=https://www.questia.com/read/13733923/land-reform-in-russia-1906-1917-peasant-responses |archive-url=https://web.archive.org/web/20190705045411/https://www.questia.com/read/13733923/land-reform-in-russia-1906-1917-peasant-responses |archive-date=5 July 2019 |via=[[Questia]] |url-status=dead |url-access=subscription }}
+* Pares, Bernard. ''A History of Russia'' (1926) pp.&nbsp;495–506. [https://archive.org/details/in.ernet.dli.2015.174320/page/n7 Online]
+* Pares, Bernard. '' The Fall of the Russian Monarchy'' (1939) pp.&nbsp;94–143. [https://archive.org/details/in.ernet.dli.2015.89642 Online]
+* {{cite journal |last=Shelokhaev |first=Valentin V. |title=The Stolypin Variant of Russian Modernization |journal=Russian Social Science Review |volume=57 |issue=5 |year=2016 |pages=350–377 |doi=10.1080/10611428.2016.1229962 |s2cid=141548699 }}
+
+==External links==
+* {{wikiquote-inline}}
+* {{commons category-inline}}
+* [https://web.archive.org/web/20161114235423/http://getrussia.com/articles/stolypin_and_russian_agrarian_miracle/ Stolypin and the Russian Agrarian Miracle]
+* [http://www.russia-today.narod.ru/past/gen/stolyp_petr_ark.htm The ancestors of Pyotr Stolypin]{{in lang|ru}}
+* {{PM20|FID=pe/017198}}
+* [https://www.rbth.com/arts/2013/12/07/stolypin_reformist_ahead_of_his_time_32375.html Stolypin: Reformist ahead of his time]
+
+{{s-start}}
+{{s-off}}
+{{succession box | before=[[Pyotr Nikolayevich Durnovo]]
+|title=[[List of Ministers of Interior of Imperial Russia|Minister of Interior]]
+|years=26 April 1906 – 18 September 1911|after=[[Aleksandr Aleksandrovich Makarov]]}}
+{{succession box | before = [[Ivan Goremykin]] | title = [[Prime Minister of Russia]] | years = 21 July 1906 – 18 September 1911 | after = [[Vladimir Kokovtsov]]}}
+{{s-end}}
+{{Prime Ministers of Russia}}
+{{Ministers of Internal Affairs (Russia)}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Stolypin, Petr}}
+[[Category:1862 births]]
+[[Category:1911 deaths]]
+[[Category:People from Dresden]]
+[[Category:Stolypin family]]
+[[Category:Untitled nobility from the Russian Empire]]
+[[Category:Active State Councillors]]
+[[Category:Monarchists from the Russian Empire]]
+[[Category:Heads of government of the Russian Empire]]
+[[Category:Interior ministers of the Russian Empire]]
+[[Category:Members of the State Council (Russian Empire)]]
+[[Category:Marshals of nobility]]
+[[Category:Governors of Grodno Governorate]]
+[[Category:Governors of Saratov Governorate]]
+[[Category:Critics of Freemasonry]]
+[[Category:Anti-Masonry in Russia]]
+[[Category:Recipients of the Order of Saint Alexander Nevsky]]
+[[Category:Recipients of the Order of the White Eagle (Russia)]]
+[[Category:Recipients of the Order of St. Vladimir, 3rd class]]
+[[Category:Recipients of the Order of St. Anna, 1st class]]
+[[Category:Recipients of the Order of St. Anna, 2nd class]]
+[[Category:Recipients of the Order of St. Anna, 3rd class]]
+[[Category:Honorary Knights Grand Cross of the Royal Victorian Order]]
+[[Category:Recipients of the Order of the Rising Sun with Paulownia Flowers]]
+[[Category:Knights Grand Cross of the Order of Saints Maurice and Lazarus]]
+[[Category:Assassinated politicians from the Russian Empire]]
+[[Category:Assassinated prime ministers]]
+[[Category:People murdered in 1911]]
+[[Category:People murdered in the Russian Empire]]
+[[Category:Burials at the Refectory Church, Kyiv Pechersk Lavra]]
+[[Category:Antisemitism in the Russian Empire]]

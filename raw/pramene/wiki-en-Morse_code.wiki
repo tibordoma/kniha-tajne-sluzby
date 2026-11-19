@@ -1,0 +1,1405 @@
+{{short description|Transmission of language with brief pulses}}
+{{Other uses|Morse Code (disambiguation)}}
+{{pp-move-indef}}
+{{use dmy dates|date=May 2021}}
+{{Infobox
+| bodyclass  = technical-spec
+| title      = Morse Code
+| image      = [[File:Morsetaste.jpg|thumb]]
+| caption    = This Morse key was originally used by [[Gotthard railway#The Gotthard railway telegraph network|Gotthard railway]], later by a [[shortwave radio]] amateur.
+
+| header1    = Technical Specifications
+
+| label2     = Classification
+| data2      = [[Character encoding]] / [[Line code]]
+
+| label3     = Primary Medium
+| data3      = [[Telegraphy]], radio ([[Continuous wave]]), heliograph, sound, visible light
+
+| label4     = Basic Units
+| data4      = Dit (1 unit)<br />Dah (3 units)<br />Element space (1 unit)<br />Letter space (3 units)<br />Word space (7 units)
+
+| label5     = Code Type
+| data5      = Variable-length binary sequence (using duration modulation)
+
+| label6     = Signaling Rate
+
+| data6      = Measured in [[Words per minute|WPM]] or [[Baud]] (typically 5 to 40+ WPM manual)
+
+| label7     = Bandwidth
+| data7      = Ultra-narrowband (~50 Hz to 150 Hz standard RF bandwidth)
+
+| label8     = Standardized By
+
+| data8      = [[International Telecommunication Union|ITU]] (Recommendation ITU-R M.1677-1)
+
+| header9    = Historical Overview
+
+| label10    = Inventors
+| data10     = [[Samuel Morse]]<br />[[Alfred Vail]]<br />[[Friedrich Clemens Gerke]] (International version)
+
+| label11    = Inception
+| data11     = 1837 (American Morse)<br />1848 (Gerke variant)<br />1865 (International standard)
+
+| label12    = Current Status
+
+| data12     = Obsolete for commercial/military use<br />Active in [[Amateur radio]] (CW mode) and aviation ([[Non-directional beacon|NDB]]/[[VOR]] identification)
+}}
+
+[[File:International Morse Code.svg|class=skin-invert-image|thumb|upright=1.2|Chart of the Morse code 26&nbsp;letters and 10&nbsp;numerals<ref name=ITU-R-M-1677/>]]
+{{anchor|MorseKey}}
+'''Morse code''' is a [[telecommunications]] method which [[Character encoding|encodes]] [[Written language|text]] characters as standardized sequences of two different signal durations, called ''dots'' and ''dashes'', or ''dits'' and ''dahs''.<ref name=Beechey-1876/><ref name=Camm-1941/> It is named after [[Samuel Morse]], one of several developers of the system. Morse's preliminary proposal for a [[electrical telegraph|telegraph]] code was replaced by an alphabet-based code developed by [[Alfred Vail]], the engineer working with Morse. Vail's version was used for [[American Morse code|commercial telegraphy in North America]]. [[Friedrich Clemens Gerke|Friedrich Gerke]] simplified Vail's code to produce the code adopted in Europe, and most of the alphabetic part of the ([[ITU]]) "Morse" is copied from Gerke's revision.
+
+The ITU '''International Morse code''' encodes the 26&nbsp;[[ISO basic Latin alphabet|basic Latin letters]] {{code|A}} to {{code|Z}}, one [[accented]] Latin letter {{code|É}}, the [[Arabic numerals|Indo-Arabic numerals]] {{code|0}} to {{code|9}}, and some punctuation and messaging procedural signals ([[prosigns for Morse code|prosigns]]). There is no distinction between upper and lower case letters.<ref name=ITU-R-M-1677/> Each code symbol is formed by a sequence of ''dits'' and ''dahs''. The ''dit'' duration can vary for signal clarity and operator skill, but for any one message, once the [[rhythm]] is established, a [[beat (music)|half-beat]] is the basic unit of time measurement. The duration of a ''dah'' is three times the duration of a ''dit''. Each ''dit'' or ''dah'' within an encoded character is followed by a period of signal absence, called a ''space'', equal to the ''dit'' duration. The letters of a word are [[delimiter|separated by]] a space of duration equal to three ''dits'', and words are separated by a space equal to seven ''dits''.<ref name=ITU-R-M-1677/><ref name=TR-Paris-1949>{{cite report |title=Telegraph Regulations |orig-year=1947 |year=1949 |series=ITU History |place=Geneva, CH |publisher=[[International Telecommunication Union]] |url=https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.36.48.en.100.pdf |page=42 |quote=the space between two words is equal to seven dots;}} — Annexed to the ''International Telecommunication Convention'', Atlantic City, 1947; revised Paris, 1949.</ref>{{efn|
+Until 1949, words were separated by a space equal to five ''dits''.<ref name=TR-Cairo-1938>{{cite report |title=Telegraph Regulations |orig-year=1932 |year=1938 |series=ITU History |place=Geneva, CH |publisher=[[International Telecommunication Union]] |url=https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.35.48.en.100.pdf#search=morse%201938 |page=39 |quote=The space between two words is equal to five dots. |archive-date=11 November 2022 |access-date=26 June 2022 |archive-url=https://web.archive.org/web/20221111200449/https://search.itu.int/history/HistoryDigitalCollectionDocLibrary/1.35.48.en.100.pdf#search=morse%201938 |url-status=live }} — Annexed to the ''International Telecommunication Convention'', Madrid, 1932; revised Cairo, 1938.</ref>
+}}
+
+Morse code can be memorized and sent in a form perceptible to the human senses, e.g. via [[sound waves]] or [[Visible light communication|visible light]], so that it can be directly interpreted by persons trained in it.<ref name="Army-1968-TM-11-459" /><ref name="Navy-1957-RM32-10228B" /> Morse code is usually transmitted by [[on-off keying]] of an information-carrying medium such as electric current, radio waves, visible light, or sound waves.<ref name="Preece-Sivewright-1891" /><ref name="Army-1939-FM-24-5" /> The current or wave is present during the time period of the ''dit'' or ''dah'' and absent during the time between ''dits'' and ''dahs''.<ref name=Everitt-1937/><ref name=Radio-mag-Handbook-1940/> Since many natural languages use more than the 26&nbsp;letters of the [[Latin alphabet]], [[Morse code for non-Latin alphabets|Morse alphabets]] have been developed for those, largely by transliteration of existing codes.<ref name=War-1943-TM-11-459/>
+
+To increase transmission efficiency, Vail designed the [[American Morse code|original alphabetic code]] so the duration of each symbol was approximately [[Entropy coding|inverse to the frequency]] that the character it represents occurs in English text. After revisions that led to ITU Morse code, the assignment of codes to characters in a few cases became non-optimal, although many encodings are. For instance, the most common letter in English, {{code|E}}, has the shortest code{{snd}} a single ''dit''. Because code elements are specified relatively, by proportion, rather than fixed duration, the code is usually sent at the highest rate the receiver is capable of decoding.
+
+==Development and history==
+===Pre-Morse telegraphs and codes===
+[[File:Single needle telegraph (Rankin Kennedy, Electrical Installations, Vol V, 1903).jpg|thumb|200px|left|Single needle telegraph instrument]]
+Early in the nineteenth century, European experimenters made progress with electrical signalling systems, using a variety of techniques including [[static electricity]] and electricity from [[Voltaic pile]]s producing [[electrochemical]] and [[electromagnetic]] changes. These experimental designs were precursors to practical telegraphic applications.<ref name=Fahie-1884/>
+[[File:Telegraph key and sounder, L.C.T. (L. C. Tillotson) and Co., 8 Dey Street, NY - Bennington Museum - Bennington, VT - DSC08636.JPG|thumb|250px|right|[[Telegraph key]] and [[Telegraph sounder|sounder]]; the signal is "on" when the knob is pressed, and "off" when it is released, length and timing of the ''dits'' and ''dahs'' are entirely controlled by the [[telegraphist]]]]
+Following the discovery of [[electromagnetism]] by [[Hans Christian Ørsted]] in 1820 and the invention of the [[electromagnet]] by [[William Sturgeon]] in 1824, there were developments in [[Electrical telegraph|electromagnetic telegraphy]] in Europe and America. Pulses of [[electric current]] were sent along wires to control an electromagnet in the receiving instrument. Many of the earliest telegraph systems used a single-needle system which gave a very simple and robust instrument. However, it was slow because the receiving operator had to alternate between looking at the needle and writing down the message. In Morse code, a deflection of the needle to the left corresponded to a ''dit'' and a deflection to the right to a ''dah''.<ref name=UK-Engr-1919-1938/> The needle clicked each time it moved to the right or left. By making the two clicks sound different (by installing one ivory and one metal stop), transmissions on the single needle device became audible as well as visible, which led in turn to the ''Double Plate [[Telegraph sounder|Sounder]]'' System.<ref name=Freebody-1959/>
+
+[[William Fothergill Cooke|William Cooke]] and [[Charles Wheatstone]] in [[United Kingdom|Britain]] developed an electrical telegraph that used electromagnets in its receivers. They obtained an English patent in June&nbsp;1837 and demonstrated it on the London and Birmingham Railway, making it the first commercial telegraph. [[Carl Friedrich Gauss]] and [[Wilhelm Eduard Weber]] (1833) as well as [[Carl August von Steinheil]] (1837) used codes with varying word lengths for their telegraph systems.<ref name=Smithsonian-Report-1879/> In 1841, Cooke and Wheatstone built a telegraph that printed the letters from a wheel of typefaces struck by a hammer.<ref name=Burns-2004/>{{rp|page=79}}
+
+{{clear left}}
+
+=== Samuel Morse and Alfred Vail ===
+[[File:Morse Code Receiver.jpg|thumb|Morse code receiver that records on paper tape]]
+
+The American artist [[Samuel Morse]], the American [[physicist]] [[Joseph Henry]], and mechanical engineer [[Alfred Vail]] developed an [[electrical telegraph]] system. The simple "on or off" nature of its signals made it desirable to find a method of transmitting natural language using only electrical pulses and the silence between them. Around 1837, Morse therefore developed such a method, an early forerunner to the modern International Morse code.<ref name=Burns-2004/>{{rp|page=79}}
+
+The Morse system for [[telegraphy]] was designed to make indentations on a paper tape when electric currents were received.<ref>{{cite web |author=André Twigt and Henny de Boer |date=19 August 2025 |title=Materieel van toen: de seinsleutel |url=https://magazines.defensie.nl/materieelgezien/2025/06/materieel-van-toen-seinsleutel |website=Materieelgezien |publisher=Defensie.nl |language=Dutch}}</ref> Morse's original telegraph receiver used a mechanical clockwork to move a paper tape. When an electrical current was received, an electromagnet engaged an armature that pushed a stylus onto the moving paper tape, making an indentation on the tape. When the current was interrupted, a spring retracted the stylus and that portion of the moving tape remained unmarked. 
+
+In his earliest design for a code, Morse had planned to transmit only numerals, and to use a codebook to look up each word according to the number which had been sent. However, the code was soon expanded by [[Alfred Vail]] in 1840 to include letters and special characters, so it could be used more generally. Vail estimated the English language [[letter frequency]] by counting the [[movable type]] he found in the [[Type case|type cases]] of a local newspaper in [[Morristown, New Jersey]].<ref name=Burns-2004/>{{rp|page=84}} The shorter marks were called "dots" and the longer ones "dashes", and the letters most commonly used were assigned the shortest sequences of dots and dashes. This code, first used in 1844, was what later became known as Morse landline code, [[American Morse code]], or Railroad Morse; railroads in the U.S. had largely phased out Morse telegraphy by the mid-1950s, although a few lines remained in use while trained operators were still available.<ref>{{cite book |last=Coe |first=Lewis |url=https://archive.org/details/telegraphhistory0000coel_d7a6 |title=The Telegraph: A History of Morse's Invention and Its Predecessors in the United States |publisher=McFarland |year=1993 |isbn=0-89950-736-0 |location=Jefferson, N.C. |pages=67, 135}}</ref>
+
+===Operator-led change from graphical to audible code===
+In the original Morse telegraph system, the receiver's armature made a clicking noise as it moved in and out of position to mark the paper tape. Early telegraph operators soon learned that they could translate the clicks directly into dots and dashes, and write these down by hand, thus making the paper tape unnecessary. When Morse code was adapted to [[radio communication]], the dots and dashes were sent as short and long tone pulses.<ref>{{Cite web |title=Invention of the Telegraph {{!}} Collection Highlights {{!}} Articles and Essays {{!}} Samuel F. B. Morse Papers at the Library of Congress, 1793 to 1919 {{!}} Digital Collections {{!}} Library of Congress |url=https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/collection-highlights/invention-of-the-telegraph/ |access-date=2026-07-10 |website=Library of Congress, Washington, D.C. 20540 USA}}</ref>
+
+Later telegraphy training found that people become more proficient at receiving Morse code when it is taught "like a language", with each code perceived as a whole "word" instead of a sequence of separate dots and dashes, such as might be shown on a page.<ref name=ARRL-Learning-Morse/>
+
+With the advent of tones produced by radiotelegraph receivers, the operators began to vocalize a dot as ''dit'', and a dash as ''dah'', to reflect the sounds of Morse code they heard. To conform to normal sending speed, ''dits'' which are not the last element of a code became voiced as ''di''. For example, the {{nobr|letter {{code|L}}}}, {{morse|dot|dash|dot|dot}}, is voiced as {{nowrap| ''di dah di dit''}}.<ref name=Carron-1986/><ref name=Eckersley-1985/> Morse code was sometimes facetiously known as "iddy-umpty", a ''dit'' lampooned as "iddy" and a ''dah'' as "umpty", leading to the word "[[umpteen]]".<ref name=OED-iddy-umpty/>
+
+===Gerke's refinement of Morse's code <span class="anchor" id="Gerke code"></span>===
+[[File:Morse comparison.svg|class=skin-invert-image|thumb|upright=1.4|{{anchor|American Morse anchor}}Comparison of historical versions of Morse code with the current standard. ''Left'':&nbsp;Later [[American Morse code]] from 1844.<ref name=Smithsonian-Report-1879/> ''Center'':&nbsp;The modified and rationalized version used by [[Friedrich Clemens Gerke|Friedrich Gerke]] on German railways. ''Right'':&nbsp;Current [[ITU]] standard.]]
+{{anchor|Hamburg}}The Morse code, as specified in the current international standard, ''International Morse Code Recommendation'', [[ITU-R]]&nbsp;M.1677-1,<ref name=ITU-R-M-1677/> was derived from a much-improved proposal by [[Friedrich Clemens Gerke|Friedrich Gerke]] in 1848 that became known as the "Hamburg alphabet", its only real defect being the use of an excessively long code ({{morse|dot|dash|dot|dot|dot}} and later the equal duration code {{morse|dash|dash|dash}}) for the frequently used vowel {{code|O}}.
+
+Gerke changed many of the codepoints, in the process doing away with the different length dashes and different inter-element spaces of [[American Morse]], leaving only two coding elements, the dot and the dash. Codes for [[German language|German]] [[Umlaut (linguistics)|umlaut]]ed vowels and {{resize|CH}} were introduced. Gerke's code was adopted in Germany and Austria in 1851.<ref name="Deutsch-Österreich-Telegr-1851"/>
+
+This finally led to the International Morse code in 1865. The International Morse code adopted most of Gerke's codepoints. The codes for {{resize|O}} and {{resize|P}} were taken from a code system developed by Steinheil. A new codepoint was added for {{resize|J}} since Gerke did not distinguish between {{resize|I}} and {{resize|J}}. Changes were also made to {{resize|X}}, {{resize|Y}}, and {{resize|Z}}. The codes for the digits {{code|0}}{{ndash}}{{code|9}} in International Morse were completely revised from both Vail's original and Gerke's revised encodings. This left only four codes identical to the original Morse code, namely {{resize|E}}, {{resize|H}}, {{resize|K}}, and {{resize|N}}; and {{resize|K}} and {{resize|N}} had their original short ''dahs'' extended to full length.<ref name=Smithsonian-Report-1879/>
+
+===Radiotelegraphy and aviation===
+In the 1890s, Morse code began to be used extensively for early [[radio]] communication before it was possible to transmit voice. In the late 19th and early 20th&nbsp;centuries, most high-speed international communication used Morse code on telegraph lines, undersea cables, and radio circuits.<ref>{{Cite book |last=Huurdeman |first=Anton A. |title=The Worldwide History of Telecommunications |publisher=John Wiley & Sons |year=2003 |isbn=0-471-20505-2 |publication-place=Hoboken, New Jersey |pages=205-208}}</ref><ref>{{Cite book |last=Huurdeman |first=Anton A. |title=The Worldwide History of Telecommunications |publisher=John Wiley & Sons |year=2003 |isbn=0-471-20505-2 |publication-place=Hoboken, New Jersey |pages=141-145}}</ref>
+
+Although previous transmitters were bulky and the [[Spark-gap transmitter|spark gap system of transmission]] was dangerous and difficult to use, there had been some early attempts: In 1910, the U.S. Navy experimented with sending Morse from an airplane.<ref name="Howeth-1963" /> However the first regular aviation radiotelegraphy was on [[airship]]s, which had space to accommodate the large, heavy radio equipment then in use. The same year, 1910, a radio on the airship [[America (airship)|''America'']] was instrumental in coordinating the rescue of its crew.<ref name="K2TQN-blog" />
+
+During [[World War I|World War&nbsp;I]], [[Zeppelin|Zeppelin airships]] equipped with radio were used for bombing and naval scouting,<ref name=Pop-Sci-1918-04-Zeppelin/> and ground-based radio direction finders were used for airship navigation.<ref name=Pop-Sci-1918-04-Zeppelin/> Allied airships and military aircraft also made some use of radiotelegraphy.
+
+However, there was little aeronautical radio in general use during [[World War I]], and in the 1920s, there was no radio system used by such important flights as that of [[Charles Lindbergh]] from [[New York City|New York]] to [[Paris]] in 1927. Once he and the ''[[Spirit of St. Louis]]'' were off the ground, Lindbergh was truly incommunicado and alone. Morse code in aviation began regular use in the mid-1920s. By 1928, when the first airplane flight was made by the [[Southern Cross (aircraft)|''Southern Cross'']] from California to Australia, one of its four crewmen was a radio operator who communicated with ground stations via [[radio telegraph]].<ref>{{Cite book |last=Lindbergh |first=Charles A. |title=The Spirit of St. Louis |publisher=Charles Scribner’s Sons |date=1953 }} (reprint {{isbn|0-684-85277-2}})</ref>
+
+Beginning in the 1930s, both civilian and military pilots were required to be able to use Morse code, both for use with early communications systems and for identification of navigational beacons that transmitted continuous two- or three-letter identifiers in Morse code. [[Aeronautical chart]]s show the identifier of each navigational aid next to its location on the map.
+
+In addition, rapidly moving field armies could not have fought effectively without radiotelegraphy; they moved more quickly than their communications services could put up new telegraph and telephone lines. This was seen especially in the [[blitzkrieg]] offensives of the [[Nazi German]] [[Wehrmacht]] in [[Poland]], [[Belgium]], [[France]] (in 1940), the [[Soviet Union]], and in [[North Africa]]; by the [[British Army]] in [[North Africa]], [[Italy]], and the [[Netherlands]]; and by the [[U.S. Army]] in France and Belgium (in 1944), and in southern Germany in 1945.
+
+=== Maritime flash telegraphy and radio telegraphy ===
+[[File:U.S. Navy 151103-N-XX082-001 Morse Code training 2015.jpg|thumb|A U.S. Navy Morse code training class in 2015. The sailors will use their new skills to collect [[signals intelligence]].]]
+
+Navies have used [[signal lamp]]s to communicate for more than 200 years. The advent of radio offered longer range, but allowed ships to be detected and tracked by [[radio direction finding]]. Even in the twenty-first century, signal lamps were used in special circumstances, such as [[replenishment at sea]] while maintaining [[radio silence]]. As of 2017, the U.S. Navy was experimenting with automated signalling with lights.<ref>{{cite web|url=https://news.usni.org/2017/07/19/office-of-naval-research-project-set-to-give-21st-century-relevance-to-the-200-year-old-signal-lamp|title=Office of Naval Research Set to Upgrade the 200-Year-Old Signal Lamp for Modern Stealth Communication|author=Sam Lagrone|date=July 20, 2017|access-date=June 18, 2026|publisher=U.S. Naval Institute}}</ref>
+Radiotelegraphy using Morse code was vital during [[World War II]], especially in carrying messages between the [[warship]]s and the [[naval base]]s of the belligerents. Long-range ship-to-ship communication was by radio telegraphy, using [[encrypted]] messages because the voice radio systems on ships then were quite limited in both their range and their security. Radiotelegraphy was also extensively used by [[warplane]]s, especially by long-range [[scout plane|patrol planes]] that were sent out by navies to scout for enemy warships, cargo ships, and troop ships.
+
+Morse code was used as an international standard for maritime distress until 1999 when it was replaced by the [[Global Maritime Distress and Safety System]]. When the [[French Navy]] ceased using Morse code on 31&nbsp;January 1997, the final message transmitted was ''"Calling all. This is our last call before our eternal silence."''<ref name=Economist-1999-01-23/>
+
+===Demise of commercial telegraphy===
+In the United States the final commercial Morse code transmission was on 12&nbsp;July 1999, signing off with Samuel Morse's original 1844 message, [[wikt:what hath God wrought|{{resize|{{allcaps|What hath God wrought}}}}]], and the [[prosign]] {{resize|{{overline|SK}}}} ("end of contact").<ref name=Maritime-Radio-Hist-Soc-pab1_7/>
+
+===Continuing use of Morse code===
+[[File:Seaman send Morse code signals.jpg|thumb|upright|A U.S. Navy [[Signalman (rank)|signalman]] sends Morse code signals in 2005.]]
+{{as of|2015}}, the [[United States Air Force]] was still training ten people a year in Morse.<ref name=Swling-2015-12-10/> {{As of|2025|12|31|alt=As of the end of 2025}}, the [[Australian Defence Force]] was similarly continuing to teach Morse.<ref name="abc 2026-01-01">{{cite news |last1=Perez |first1=Philippe |title=Morse code lovers and navy trainers help skill live on in a world of digital technology |url=https://www.abc.net.au/news/2026-01-01/morse-code-navy-telegraph-station-amateur-radio/106141386 |access-date=1 January 2026 |work=[[ABC News (Australia)]] |date=31 December 2025 |language=en-AU |archive-date=31 December 2025 |archive-url=https://web.archive.org/web/20251231205428/https://www.abc.net.au/news/2026-01-01/morse-code-navy-telegraph-station-amateur-radio/106141386 |url-status=live }}</ref> In the [[Royal Australian Navy]], Morse was still regarded as crucial, for example during very close quarters replenishment at sea, when it is transmitted by signal flags so as to avoid the use of radio transmitters while fuel is being transferred between ships.<ref name="abc 2026-01-01"/>
+
+The [[United States Coast Guard]] has ceased all use of Morse code on the radio, and no longer monitors any [[radio frequencies]] for Morse code transmissions, including the international [[medium frequency]] (MF) distress frequency of {{nobr|[[500 kHz]].<ref name=USCG-2011-Circ-1367-Amd/>}} However, the [[Federal Communications Commission]] still grants commercial radiotelegraph operator licenses to applicants who pass its code and written tests.<ref name=FCC-radiotelegraph/>
+
+Meanwhile, licensees have reactivated the old California coastal Morse station [[KPH (radio)|KPH]] and regularly transmit from the site under either that [[call sign]] or as KSM. Similarly, a few U.S. [[museum ship]] stations are operated by Morse enthusiasts.<ref name=Maritime-Radio-Hist-Soc-main/>
+
+Internationally, [[The CW Operators' Club]] (CWops), has been established for [[amateur radio]] operators who use Morse code. At the end of 2025, the club's ambassador for Oceania estimated that the 12,000 amateur radio users in Australia included 700 practitioners of Morse, with 300 of them being regular users of the code. He said that a user committed to regular practice could become reasonably competent in Morse within about three to four months.<ref name="abc 2026-01-01"/>
+
+== Operator proficiency ==
+[[File:Bencher paddle.jpg|thumb|A commercially manufactured [[Telegraph key#Electronic keyers and paddle keys|iambic paddle]] used in conjunction with an electronic [[keyer]] to generate high-speed Morse code, the timing of which is controlled by the keyer.]]
+
+Morse code speed is measured in [[words per minute]] (WPM) or characters per minute (CPM). Characters have differing lengths because they contain differing numbers of ''dits'' and ''dahs''. Consequently, words also have different lengths in terms of dot duration, even when they contain the same number of characters. For this reason, some standard word is adopted for measuring operators' transmission speeds: Two such standard words in common use are {{resize|PARIS}} and {{resize|CODEX}}.<ref name=Perera-W1TP-Teleg-Mus/> Operators skilled in Morse code can often understand ("copy") code in their minds at rates in excess of 40&nbsp;WPM.
+
+In addition to copying letters, numbers, and punctuation at high speeds, proficient operators must also interpret [[Prosigns for Morse code|Morse code prosigns]], which convey procedural information during communication.
+
+International contests in code copying are still occasionally held. In July&nbsp;1939 at a contest in [[Asheville, North Carolina]] in the United States, Theodore Roosevelt McElroy ({{resize|W1JYN}}) set a still-standing record for Morse copying, 75.2&nbsp;WPM.<ref name=Pierpont-N0HFF-2004/> Pierpont (2004) also notes that some operators may have passed 100&nbsp;WPM.<ref name=Pierpont-N0HFF-2004/> By this time, they are "hearing" phrases and sentences rather than words. The fastest speed ever sent by a straight key was achieved in 1942 by Harry Turner ([[call sign|{{resize|W9YZE}}]]) (d. 1992) who reached 35&nbsp;WPM in a demonstration at a U.S. Army base. To accurately compare code copying speed records of different eras it is useful to keep in mind that different standard words (50&nbsp;dit durations versus 60&nbsp;dit durations) and different interword gaps (5&nbsp;dit durations versus 7&nbsp;dit durations) may have been used when determining such speed records. For example, speeds run with the {{resize|CODEX}} standard word and the {{resize|PARIS}} standard may differ by up to 20%.
+
+Today among amateur operators there are several organizations that recognize high-speed code ability, one group consisting of those who can copy Morse at 60&nbsp;WPM.<ref name=Morsecode-NL-EHSC/> Also, Certificates of Code Proficiency are issued by several amateur radio societies, including the [[American Radio Relay League]]. Their basic award starts at 10&nbsp;WPM with endorsements as high as 40&nbsp;WPM, and are available to anyone who can copy the transmitted text. Members of the [[Boy Scouts of America]] may put a Morse interpreter's strip on their uniforms if they meet the standards for translating code at 5&nbsp;WPM.
+
+Through May&nbsp;2013, the First, Second, and Third Class (commercial) Radiotelegraph Licenses using code tests based upon the {{resize|CODEX}} standard word were still being issued in the United States by the Federal Communications Commission. The First Class license required 20&nbsp;WPM code group and 25&nbsp;WPM text code proficiency, the others 16&nbsp;WPM code group test (five letter blocks sent as simulation of receiving encrypted text) and 20&nbsp;WPM code text (plain language) test. It was also necessary to pass written tests on operating practice and electronics theory. A unique additional demand for the First Class was a requirement of a year of experience for operators of shipboard and coast stations using Morse. This allowed the holder to be chief operator on board a passenger ship. However, since 1999 the use of satellite and very high-frequency maritime communications systems ([[GMDSS]]) has made them obsolete. (By that point meeting experience requirement for the First was very difficult.)
+
+Currently, only one class of license, the Radiotelegraph Operator License, is issued. This is granted either when the tests are passed or as the Second and First are renewed and become this lifetime license. For new applicants, it requires passing a written examination on electronic theory and radiotelegraphy practices, as well as 16&nbsp;WPM code-group and 20&nbsp;WPM text tests. However, the code exams are currently waived for holders of [[Amateur Extra Class]] licenses who obtained their operating privileges under the old 20&nbsp;WPM test requirement.
+
+== International Morse code ==
+Morse codes of one version or another have been in use for more than 160&nbsp;years — longer than any other [[electrical]] message encoding system. What is today called "Morse code" is different from what was originally actually developed by Vail and Morse. The Modern International Morse code, or ''continental code'', was created by [[Friedrich Clemens Gerke]] in 1848 and initially used for telegraphy between [[Hamburg]] and [[Cuxhaven]] in Germany. Gerke changed nearly half of the alphabet and all of the [[Numerical digit|numerals]], providing the foundation for the modern form of the code. After some minor changes to the letters and a complete revision of the numerals, International Morse code was standardized by the International Telegraph Convention on the third and final session of the conference that took place on 17 May 1865 in Paris.<ref>{{Cite web|url=https://www.itu.int/en/history/Pages/ITUBorn1865.aspx|title=The 1865 International Telegraph Conference|website=ITU}}</ref> This formed the International Telegraph Union – the precursor of today’s ([[International Telecommunication Union]]) ITU, which still maintains it as the international standard. Morse and Vail's final code specification, however, was only really used for land-line telegraphy in the United States and Canada, with the International code used everywhere else, including all ships at sea and sailing in North American waters. Vail's version became known as ''[[American Morse code]]'' or ''railroad code'', and is now almost never used, with the possible exception of historical re-enactments.
+
+===Aviation===
+[[File:VFR Chart Cayo Largo Del Sur VOR-DME.png|thumb|Cayo Largo del Sur VOR-DME]]
+In [[aviation]], pilots use [[radio navigation]] aids. To allow pilots to ensure that the stations they intend to use are serviceable, the stations transmit a set of identification letters (usually a two-to-five-letter version of the station name) in Morse code. Station identification letters are shown on air navigation charts. For example, the [[VHF omnidirectional range|VOR-DME]] based at [[Vilo Acuña Airport]] in [[Cayo Largo del Sur|Cayo Largo del Sur, Cuba]] is identified by "[[call sign|UCL]]", and Morse code {{resize|UCL}} is repeatedly transmitted on its radio frequency.
+
+In some countries, during periods of maintenance, the facility may instead transmit the signal {{nobr|{{resize|TEST}}}} ({{nobr|{{Morse|dash}} {{Morse|dot}}{{Morse|dot|dot|dot}}{{Morse|dash}}}}), or the [[call sign|identification]] may be removed, which tells [[pilots]] and [[navigator]]s that the station is unreliable. In Canada, the identification is removed entirely to signify the navigation aid is not to be used.<ref name=FAA-2015-Air-Nav/><ref name=Canada-AIM-2003-COM-3-2/>
+
+In the aviation service, Morse is typically sent at a very slow speed of about 5&nbsp;WPM. In the U.S., pilots do not actually have to know Morse to identify the transmitter because the dot/dash sequence is written out next to the transmitter's symbol on aeronautical charts. Some modern navigation receivers automatically translate the code into displayed letters.[[File:NonDirectional Beacon WG.ogg|thumb|right|The sound of non-directional beacon {{resize|WG}}, on 248&nbsp;kHz, located at 49.8992&nbsp;North, 97.349197&nbsp;West,<ref name=Pilotnav-sps-10404/> near [[Winnipeg James Armstrong Richardson International Airport|Winnipeg's main airport]]]]
+
+===Amateur radio===
+[[File:VibroplexBug.jpg|thumb|right|[[Vibroplex]] brand semiautomatic key (informally called a "bug")<ref>{{cite magazine |title=Vibroplex—The Company and its Classic Key|first=John |last=Ceccherelli |magazine=[[QST]]|date=January 2003}}</ref> ]]
+International Morse code today is most popular among [[amateur radio]] operators, in "[[continuous wave]]" mode (distinguished from the older and now-banned [[spark gap]] mode). Other, faster keying methods are available in radio telegraphy, such as [[frequency-shift keying]] (FSK).
+
+The original amateur radio operators used Morse code exclusively since voice-capable radio transmitters did not become commonly available until around 1920. Until 2003, the [[International Telecommunication Union]] mandated Morse code proficiency as part of the amateur radio licensing procedure worldwide. However, the [[World Radiocommunication Conference]] of 2003 made the Morse code requirement for amateur radio licensing optional.<ref name=IARU-2003-07-03/> Many countries subsequently removed the Morse requirement from their license requirements.<ref name=ARRL-Letter-2005-08-12/>
+[[File:2022-11-06 0204 40 Meter CW.ogg|thumb|Morse code recorded on the [[40-meter band|40&nbsp;meter ham radio band]] (31&nbsp;sec)]]
+Until 1991, a demonstration of the ability to send and receive Morse code at a minimum of 5&nbsp;WPM was required to receive an amateur radio license for use in the United States from the [[Federal Communications Commission]]. Demonstration of this ability was still required for the privilege to use the [[shortwave|shortwave bands]]. Until 2000, proficiency at the 20&nbsp;WPM level was required to receive the highest level of amateur license (Amateur Extra Class); effective April 15, 2000, the FCC reduced the Extra Class requirement to 5&nbsp;WPM.<ref name=ARRL-2000-Part-97-amended/> Finally, effective on February 23, 2007, the FCC eliminated the Morse code proficiency requirements from all amateur radio licenses.
+
+While voice and data transmissions are limited to specific amateur radio bands under U.S. rules, Morse code is permitted on all amateur bands: [[2200-meter band|LF]], [[630-meter band|MF low]], [[160-meter band|MF high]], [[High frequency|HF]], [[VHF]], and [[UHF]]. In some countries, certain portions of the amateur radio bands are reserved for transmission of Morse code signals only.
+
+Because Morse code transmissions employ an [[on-off keying|on-off keyed]] radio signal, it requires less complex equipment than other [[List of amateur radio modes|radio transmission modes]]. Morse code also uses less [[signal bandwidth|bandwidth]] (typically only 100–150&nbsp;[[Hz]] wide, although only for a slow data rate) than voice communication (roughly 2,400~2,800&nbsp;Hz used by [[single-sideband modulation|SSB voice]]).
+
+Morse code is usually received as a high-pitched audio tone, so transmissions are easier to copy than voice through the noise on congested frequencies, and it can be used in very high noise / low signal environments. The fact that the transmitted power is concentrated into a very limited bandwidth makes it possible to use narrow receiver filters, which suppress or eliminate interference on nearby frequencies. The narrow signal bandwidth also takes advantage of the natural aural selectivity of the human brain, further enhancing weak signal readability.{{citation needed|date=December 2020}} This efficiency makes CW extremely useful for [[DXing|DX (long distance) transmissions]], as well as for low-power transmissions (commonly called "[[QRP operation]]", from the [[Q-code]] for "reduce power"). There are several amateur clubs that require solid high speed copy, the highest of these has a standard of 60&nbsp;WPM. The [[American Radio Relay League]] offers a code proficiency certification program that starts at 10&nbsp;WPM.
+
+The relatively limited speed at which Morse code can be sent led to the development of an extensive number of abbreviations to speed communication. These include prosigns, [[Q code]]s, and a set of [[Morse code abbreviations]] for typical message components. For example, {{resize|CQ}} is broadcast to be interpreted as "seek you" (I'd like to converse with anyone who can hear my signal). The abbreviations {{resize|OM}} (old man), {{resize|YL}} (young lady), and {{resize|XYL}} ("ex-young lady" – wife) are common. {{resize|YL}} or {{resize|OM}} is used by an operator when referring to the other operator (regardless of their actual age), and {{resize|XYL}} or {{resize|OM}} (rather than the expected {{resize|XYM}}) is used by an operator when referring to his or her spouse. {{resize|QTH}} is "transmitting location" (spoken "my Q.T.H." is "my location"). The use of abbreviations for common terms permits conversation even when the operators speak different languages.
+
+Although the traditional [[telegraph key]] (straight key) is still used by some amateurs, the use of mechanical semi-automatic [[keyer]]s (informally called "bugs"), and of fully automatic electronic [[keyer]]s (called "single paddle" and either "double-paddle" or "iambic" keys) is prevalent today. [[Software]] is also frequently employed to produce and decode Morse code radio signals. The [[ARRL]] has a readability standard for robot encoders called ''ARRL Farnsworth spacing''<ref name=ARRL-x9004008-Farnsw/> that is supposed to have higher readability for both robot and human decoders.
+
+===Other uses===
+Radio navigation aids such as [[VHF omnidirectional range|VOR]]s and [[Non-directional beacon|NDB]]s for aeronautical use broadcast identifying information in the form of Morse code, though many [[VHF omnidirectional range|VOR]] stations now also provide voice identification.<ref name=FCC-AIM-ch-1/> Warships, including those of the [[U.S. Navy]], have long used [[signal lamp]]s to exchange messages in Morse code. Modern use continues, in part, as a way to communicate while maintaining [[radio silence]].
+
+[[Automatic Transmitter Identification System (television)|Automatic Transmitter Identification System]] (ATIS) uses Morse code to identify uplink sources of analog [[satellite]] transmissions.
+{{clear}}
+
+Many [[amateur radio repeater]]s identify with Morse, even though they are used for voice communications.
+
+===Applications for the general public===
+[[File:SOS.svg|class=skin-invert-image|thumb|left|250px|Representation of Morse code {{overline|SOS}}]]
+An important application is signalling for help through [[SOS]], "{{morse|dot|dot|dot|dash|dash|dash|dot|dot|dot}}". This can be sent many ways: keying a radio on and off, flashing a mirror, toggling a flashlight, and similar methods. The [[SOS]] signal is not sent as three separate characters; rather, it is a [[prosign]] {{resize|{{overline|SOS}}}}, and is keyed without gaps between characters.<ref name=QSL-Prosigns/> The specific meaning of the {{resize|{{overline|SOS}}}} prosign is equivalent to "This is the start of a distress message" (all other transmissions to go silent for the duration of the message).
+
+===Morse code as an assistive technology===
+Morse code has been employed as an [[assistive technology]], helping people with a variety of [[disabilities]] to communicate.<ref>{{cite book |first=Thomas W. |last=King |title=Modern Morse code in rehabilitation and education: New applications in assistive technology |publisher=Allyn & Bacon |date=2000 |isbn=9780205287512 |oclc=41070880 |url=https://archive.org/details/modernmorsecodei0000king/page/n8/mode/2up}}</ref><ref>{{cite web |first=Jim |last=Lubin |title=Morse Codes for Computer Access |date=2020 |publisher= |url=https://www.makoa.org/jlubin/morsecode.htm}}</ref><ref>{{cite web |title=Morse Code |date=2020 |publisher=Ace Centre (UK ACC Charity) |url=https://acecentre.org.uk/projects/morse-code}}</ref> For example, the Android operating system versions&nbsp;5.0 and higher allow users to input text using Morse code as an alternative to a keypad or [[handwriting recognition]].<ref name=Google-android-9011881/> These devices may to some degree need to be adapted to specific mobility capabilities.
+
+{{blockquote|For people with severe disabilities, both one- and two-switch Morse can be difficult because both depend, to some extent, on timing. ... access products can also offer "three-switch Morse". In three-switch Morse code, one switch signals dit, while another signals dah, just like two-switch Morse. But a third switch is used to indicate that the letter is complete. This removes the necessity of timing to send Morse code.
+|D.K. Anson (2018)<ref name=Anson-2018/>}} 
+
+Morse can be sent by persons with severe motion disabilities, as long as they have some minimal motor control. An original solution to the problem that caretakers have to learn to decode has been an [[electronic typewriter]] with the codes written on the keys. Codes were sung by users; see the voice typewriter employing Morse or votem.<ref name=Newell-Nabarro-1968/>
+
+Morse code can also be translated by computer and used in a speaking communication aid. In some cases, this means alternately blowing into and sucking on a plastic tube ("[[sip-and-puff]]" interface). An important advantage of Morse code over [[Switch access scanning|row column scanning]] is that once learned, it does not require looking at a display. Also, it appears faster than scanning.
+
+In one case reported in the radio amateur magazine ''[[QST]]'',<ref name=Ross-1992-03/> an old shipboard radio operator who had a [[stroke]] and lost the ability to speak or write could communicate with his physician (a radio amateur) by blinking his eyes in Morse. Two examples of communication in intensive care units were also published in ''[[QST magazine]]''.<ref name=Curt-1990-07/><ref name=Burch-1990-07/> Another example occurred in 1966 when [[prisoner of war]] [[Jeremiah Denton]], brought on television by his [[North Vietnam]]ese captors, Morse-blinked the word {{resize|TORTURE}}. In these two cases, interpreters were available to understand those series of eye-blinks.
+
+==Representation, timing, and speeds==
+{{Listen|filename=Wikipedia-Morse.ogg|title=A sample Morse code transmission|description=The text "Welcome to Wikipedia, the free encyclopedia that anyone can edit." sent as Morse code at 13&nbsp;WPM.|format=[[Ogg]]}}
+
+{{Listen |filename=A through Z in Morse code.ogg |title=Morse code {{resize|A}}–{{resize|Z}} |description={{resize|A B C D E F G H I J K L M N O P Q R S T U V W X Y Z}} in Morse code at 8&nbsp;WPM. |format=[[Ogg]]}}
+{{Inline audio|section}}
+International Morse code is composed of five elements:<ref name=ITU-R-M-1677/>{{rp|at=§3}}
+
+# short mark, dot or ''dit'' ({{morse|dot}}): "dit duration" is one time unit long
+# long mark, dash or ''dah'' ({{morse|dash}}): three time units long
+# inter-element gap between the ''dits'' or ''dahs'' within a single character: one dit duration silence, one unit long
+# short gap (between letters): one dah duration silence, three time units long
+# medium gap (between words): a long silence, duration the same as two (silent) dahs sent with a normal one dit gap, seven time units (formerly five<ref name=TR-Cairo-1938/>)
+
+Note that the two mark signals, the ''dit'' and ''dah'', are an [[odd number]] of ''dits'' long (1 or 3), and the gaps or spaces that always follow them are also odd numbers of ''dits'' (1, 3, or 7). Because of that, any code in ITU International Morse always comes out to an [[even number]] of ''dits'' when both the mark and space timing of the whole symbol are counted. That makes ITU Morse have a two-''dit''-long [[staccato]] beat, which helps telegraphers keep their transmit rate steady.
+
+===Transmission===
+Morse code can be transmitted in a number of ways: Originally as electrical pulses along a [[telegraph]] wire, but later extended to an audio tone, a radio signal with short and long tones, or high and low tones, or as a mechanical, audible, or visual signal (e.g. a flashing light) using devices like an [[Aldis lamp]] or a [[heliograph]], a common flashlight, or even a car horn. Some mine rescues have used pulling on a rope - a short pull for a dot and a long pull for a ''dah''. Ground forces send messages to aircraft with panel signalling, where a horizontal panel is a dah and a vertical panel a dit.<ref>{{cite AV media |title=NATO phonetic alphabet, codes & signals |medium=poster |date=11 January 2018 |series=Communications Services, Public Diplomacy Division |publisher=[[NATO Headquarters]] |place=Brussels, Belgium |url=https://www.nato.int/nato_static_fl2014/assets/pdf/pdf_2018_01/20180111_nato-alphabet-sign-signal.pdf |via=nato.int |url-status=live |access-date=2025-08-24 |archive-date=25 September 2019 |archive-url=https://web.archive.org/web/20190925211313/https://www.nato.int/nato_static_fl2014/assets/pdf/pdf_2018_01/20180111_nato-alphabet-sign-signal.pdf }}</ref>
+
+Morse messages are generally transmitted by a hand-operated device such as a [[telegraph key]], so there are variations introduced by the skill of the sender and receiver — more experienced operators can send and receive at faster speeds. In addition, individual operators differ slightly, for example, using slightly longer or shorter ''dahs'' or gaps, perhaps only for particular characters. This is called their "fist", and experienced operators can recognize specific individuals by it alone. A good operator who sends clearly and is easy to copy is said to have a "good fist". A "poor fist" is a characteristic of sloppy or hard to copy Morse code.
+
+==== Digital storage ====
+Morse code is transmitted using just two states (on and off). Morse code may be represented as a binary code, and that is what telegraph operators do when transmitting messages. Working from the above ITU definition and further defining a [[bit]] as a dot time, a Morse code sequence may be crudely represented a combination of the following five bit-strings:
+
+# short mark, dot or ''dit'' ({{morse|dot}}): '1'b
+# longer mark, dash or ''dah'' ({{morse|dash}}): '111'b
+# intra-character gap (between the ''dits'' and ''dahs'' within a character): 0
+# short gap (between letters): '000'b
+# medium gap (between words): '0000000'b
+
+The marks and gaps alternate: ''Dits'' and ''dahs'' are always separated by one of the gaps, and that the gaps are always separated by a ''dit'' or a ''dah''.
+
+A more efficient binary encoding uses only two-bits for each ''dit'' or ''dah'' element, with the 1&nbsp;''dit''-length pause that must follow after each automatically included for every 2&nbsp;bit code. One possible coding is by number value for the length of signal tone sent one could use '01'b for a ''dit'' and the automatic single-dit pause after it, and '11'b for a ''dah'' and the automatic single-''dit'' following pause, and '00'b for the ''extra'' pause between letters (in effect, an end-of-letter mark). That leaves the code '10'b available for some other purpose, such as an escape character, or to more compactly represent the ''extra'' space between words (an end-of-word mark) instead of {{nobr|'00 00 00'b}} (only 6&nbsp;''dit'' lengths, since the 7th is automatically inserted as part of the prior ''dit'' or ''dah'').
+
+Although the ''dit'' and inter-letter pauses work out to be the same, for any letter containing a ''dah'', the two-bit encoding uses digital memory more compactly than the direct-conversion bit strings mentioned above. Including the letter-separating spaces, all International Morse letter codes pack into 12&nbsp;bits or less (5&nbsp;symbols), and most fit into 10&nbsp;bits or less (4&nbsp;symbols); most of the [[prosigns for Morse code|procedural signs]] fit into 14&nbsp;bits, with a few only needing 12&nbsp;bits (5&nbsp;symbols); and all digits require exactly 12&nbsp;bits.
+
+For example, Morse {{resize|g}} ({{morse|dash|dash|dot}} + 2&nbsp;''extra'' empty dits for "end of letter") would binary-encode as '11'b, '11'b, '01'b, '00'b; when packed it is {{nobr|'1111 0100'b}} = 'F4'x, which stores into only one [[byte]] (two [[nibble]]s) (as does every three-element code). The bit encoding for the longer method mentioned earlier the same letter would encode as '1110'b, '1110'b, '1000'b = {{nobr|'1110 1110 1000'b}} = 'EE8'x, or one-and-a-half bytes (three nibbles). The space saving allows small devices, like portable memory keyers, to have more and longer International Morse code sequences in small, conventional device-driver [[microprocessor]]s' [[RAM]] chips.
+
+===Cable code===
+The very long [[time constant]]s of 19th and early 20th&nbsp;century [[submarine communications cable]]s required a different form of Morse signalling. Instead of keying a voltage on and off for varying times, the dits and dahs were represented by two polarities of voltage impressed on the cable, for a uniform time.<ref name=Beauchamp-2001/>
+
+===Timing===
+Below is an illustration of timing conventions. The phrase {{resize|MORSE CODE}}, in Morse code format, would normally be written something like this, where {{morse|dash}} represents ''dahs'' and {{morse|dot}} represents ''dits'':
+
+:{| style="text-align:center;"
+|-
+| {{resize|M}} || {{resize|O}} || {{resize|R}} || {{resize|S}} || {{resize|E}}
+| {{spaces|5}} || {{resize|C}} || {{resize|O}} || {{resize|D }}|| {{resize|E}}
+|-
+| {{morse|dash|dash}} || {{morse|dash|dash|dash}} || {{morse|dot|dash|dot}} || {{morse|dot|dot|dot}} || {{morse|dot}}
+|  || {{morse|dash|dot|dash|dot}} || {{morse|dash|dash|dash}} || {{morse|dash|dot|dot}} || {{morse|dot}}
+|}
+
+Next is the exact conventional timing for this phrase, with {{code|▓}} representing "signal on", and {{code|˽}} representing "signal off", each for the time length of exactly one dit:
+:{| style="text-align:center;"
+|-
+| {{resize|M}} || || {{resize|O}} || || {{resize|R}} || || {{resize|S}} || || {{resize|E}}
+| {{spaces|5}} || {{resize|C}} || || {{resize|O}} || || {{resize|D }}|| || {{resize|E}}
+|-
+|{{tt|▓▓▓˽▓▓▓}}||{{tt|˽˽˽}}||{{tt|▓▓▓˽▓▓▓˽▓▓▓}}||{{tt|˽˽˽}}||{{tt|▓˽▓▓▓˽▓}}||{{tt|˽˽˽}}||{{tt|▓˽▓˽▓}}||{{tt|˽˽˽}}||{{tt|▓}}||{{tt|˽˽˽˽˽˽˽}}||{{tt|▓▓▓˽▓˽▓▓▓˽▓}}||{{tt|˽˽˽}}||{{tt|▓▓▓˽▓▓▓˽▓▓▓}}||{{tt|˽˽˽}}||{{tt|▓▓▓˽▓˽▓}}||{{tt|˽˽˽}}||{{tt|▓}}
+|-
+| {{big|↑}} || || {{right|{{big|↑}} }} || || {{left|{{big|↑}}}} ||colspan="3"| {{left| {{big|↑}}}} || || {{big|↑}} || || || || || || ||
+|- 
+| {{sub|symbol}} || || {{right|{{sub|dah}} }} || || {{left|{{sub|dit}}}} ||colspan="3;"| {{left|{{sub|letter}}}} || || {{sub|word}}  || || || || || || || 
+|- 
+| {{sup|space}} ||  ||                     || ||              ||colspan="3;"| {{left|{{sup|space}}}} ||  || {{sup|space}} || || || || || || ||
+|}
+
+===Spoken representation===
+Morse code is often spoken or written with ''dah'' for dashes, ''dit'' for dots located at the end of a character, and ''di'' for dots located at the beginning or internally within the character. Thus, the following Morse code sequence:
+:{| style="text-align:center;"
+|-
+| {{morse|dash|dash}} || {{morse|dash|dash|dash}} || {{morse|dot|dash|dot}} || {{morse|dot|dot|dot}} || {{morse|dot}}
+|  || {{morse|dash|dot|dash|dot}} || {{morse|dash|dash|dash}} || {{morse|dash|dot|dot}} || {{morse|dot}}
+|-
+| {{resize|M}} || {{resize|O}} || {{resize|R}} || {{resize|S}} || {{resize|E}}
+| {{spaces|5}} || {{resize|C}} || {{resize|O}} || {{resize|D }}|| {{resize|E}}
+|}
+is spoken (or sung):
+:{| style="text-align:center;"
+|-  style="font-size:85%"
+| ''{{nobr|dah dah}}'' &hairsp; || &hairsp; ''{{nobr|dah dah dah}}'' &hairsp; || &hairsp; ''{{nobr|di dah dit}}'' &hairsp; || &hairsp; ''{{nobr|di di dit}}'' &hairsp; || &hairsp; ''{{nobr|dit}}'' &emsp;
+| &hairsp; {{spaces|3}} &hairsp; || &hairsp; ''{{nobr|dah di dah dit}}'' &hairsp; || &hairsp; ''{{nobr|dah dah dah}}'' &hairsp; || &hairsp; ''{{nobr|dah di dit}}'' &hairsp; || &hairsp; ''{{nobr|dit}}'' &emsp;
+|-
+| {{morse|dash|dash}} || {{morse|dash|dash|dash}} || {{morse|dot|dash|dot}} || {{morse|dot|dot|dot}} || {{morse|dot}}
+|  || {{morse|dash|dot|dash|dot}} || {{morse|dash|dash|dash}} || {{morse|dash|dot|dot}} || {{morse|dot}}
+|-
+| {{resize|M}} || {{resize|O}} || {{resize|R}} || {{resize|S}} || {{resize|E}}
+|  || {{resize|C}} || {{resize|O}} || {{resize|D }}|| {{resize|E}}
+|}
+
+For use on radio, there is little point in learning to read Morse ''written'' in dashes and dots, as above; rather, the ''sounds'' of all of the letters and symbols need to be learned, for both sending and receiving.
+
+===Speed in words per minute===
+All Morse code elements depend on the dot / ''dit'' length. A ''dah'' is the length of 3&nbsp;dits (with no gaps between), and spacings are specified in number of ''dit'' lengths. An unambiguous method of specifying the transmission speed is to specify the ''dit'' duration as, for example, {{val|50|ul=milliseconds}}.
+
+Specifying the ''dit'' duration is, however, not the common practice. Morse code transmission rate is typically specified in ''groups per minute'', commonly referred to as ''words per minute''. The time needed to transmit the word {{allcaps|{{resize|paris}}}} is typically the standard "word" for calculating the "word per minute" rate. Standards using other "words" such as {{allcaps|{{resize|codex}}}} are also seen occasionally, so a reported rate may be ambiguous if this is not specified.<ref name=Army-1968-TM-11-459/>
+
+{{resize|PARIS}} mimics a word rate that is typical of natural language words and reflects the benefits of Morse code's shorter code durations for common characters such as {{resize|E}} and {{resize|T}}. {{resize|CODEX}} offers a word rate that is typical of 5&nbsp;letter code groups (sequences of random letters). Using the word {{resize|PARIS}} as a standard, the number of ''dit'' units is 50 and a simple calculation shows that the ''dit'' length at 20&nbsp;WPM is {{val|60|u=milliseconds}}. Using the word {{resize|CODEX}} with 60&nbsp;dit units, the ''dit'' length at 20&nbsp;WPM is {{val|50|u=milliseconds}}.
+
+Because Morse code is usually sent by hand, it is unlikely that an operator could be that precise with the ''dit'' length, and the individual characteristics and preferences of the operators usually override the standards.
+
+For commercial radiotelegraph licenses in the United States, the Federal Communications Commission specifies tests for Morse code proficiency in words per minute and in code groups per minute.<ref name=US-CFR-Title-47/>{{rp|at=§13.207(c), §13.209(d)}} The [[FCC]] specifies that a "word" is 5&nbsp;characters long. The Commission specifies Morse code test elements at 16&nbsp;code groups per minute, 20&nbsp;words per minute, 20&nbsp;code groups per minute, and 25&nbsp;words per minute.<ref name=US-CFR-Title-47/>{{rp|at=§13.203(b)}} The word per minute rate would be close to the {{resize|PARIS}} standard, and the code groups per minute would be close to the {{resize|CODEX}} standard.
+
+While the Federal Communications Commission no longer requires Morse code for amateur radio licenses, the old requirements were similar to the requirements for commercial radiotelegraph licenses.<ref name=US-CFR-Title-47/>{{rp|at=§97.503, 1996}}
+
+A difference between amateur radio licenses and commercial radiotelegraph licenses is that commercial operators must be able to receive code groups of random characters along with plain language text. For each class of license, the code group speed requirement is slower than the plain language text requirement. For example, for the Radiotelegraph Operator License, the examinee must pass a 20&nbsp;word per minute plain text test and a 16&nbsp;word per minute code group test.<ref name=FCC-radiotelegraph/>
+
+Based upon a 50&nbsp;dit duration standard word such as {{resize|PARIS}}, the time for one ''dit'' duration or one unit can be computed by the formula:
+
+:{{math|''T'' {{=}} {{sfrac| &hairsp; {{val|1200|fmt=gap}} &hairsp;| ''W'' }} }}
+
+where: &thinsp;{{mvar|T}}&thinsp; is the unit time, or ''dit'' duration in milliseconds, and &thinsp;{{mvar|W}}&thinsp; is the speed in [[Words per minute|WPM]].
+
+[[High-speed telegraphy]] contests are held; according to the ''[[Guinness Book of Records]]'' in June&nbsp;2005 at the [[International Amateur Radio Union]]'s 6th&nbsp;World Championship in High Speed Telegraphy in [[Primorsko]], Bulgaria, Andrei Bindasov of [[Belarus]] transmitted 230&nbsp;Morse code marks of mixed text in one minute.<ref name=Guinness-records-Morse/>
+
+===Farnsworth speed===
+Sometimes, especially while teaching Morse code, the timing rules above are changed so two different speeds are used: A character speed and a text speed. The character speed is how fast each individual letter is sent. The text speed is how fast the entire message is sent. For example, individual characters may be sent at a 13&nbsp;words-per-minute rate, but the intercharacter and interword gaps may be lengthened so the word rate is only 5&nbsp;WPM.
+
+Using different character and text speeds is, in fact, a common practice, and is used in the Farnsworth method of [[#Learning methods|learning Morse code]].
+
+===Alternative display of common characters in International Morse code===
+{{See also|Huffman coding}}
+Some methods of teaching Morse code use a [[dichotomic search]] table.
+[[File:Morse code tree3.png|thumb|center|upright=3.5|International Morse code [[binary search]] tree: The graph branches left for each ''dit'' and right for each ''dah'' until the character representation is reached. Official [[ITU]] codes are shown as black letters on dark grey, and are complete, including punctuation; a few non-ITU extensions are shown in outline-font on light grey, but many others are left out. ITU [[Prosigns for Morse code|prosigns]] are circled in red with red text and are complete; unofficial prosigns are orange and are mostly complete.]]
+
+== Learning methods ==
+People learning Morse code using the ''Farnsworth method'' are taught to send and receive letters and other symbols at their full target speed, that is with normal relative timing of the ''dits'', ''dahs'', and spaces within each symbol for that speed. The Farnsworth method is named for Donald R. "Russ" Farnsworth, also known by his [[call sign]], {{resize|W6TTB}}. However, initially exaggerated spaces between symbols and words are used, to give "thinking time" to make the sound "shape" of the letters and symbols easier to learn. The spacing can then be reduced with practice and familiarity.
+
+Another popular teaching method is the '''Koch method''', published in 1936 by the German engineer and former [[Sturmabteilung|Nazi stormtrooper]] Ludwig Koch,<ref>{{cite thesis |first=Ludwig |last=Koch |title=Arbeitspsychologische Untersuchung der Tätigkeit bei der Aufnahme von Morsezeichen |date=1936 |type=Dissertation |publisher=Technische Hochschule Carolo-Wilhelmina |url=https://www.qrpforum.de/index.php?attachment/23748-kochdissertation-pdf/ |id=10247-549-4}}</ref> which uses the full target speed from the outset but begins with just two characters. Once strings containing those two characters can be copied with 90% accuracy, an additional character is added, and so on until the full character set is mastered.
+
+In North America, many thousands of individuals have increased their code recognition speed (after initial memorization of the characters) by listening to the regularly scheduled code practice transmissions broadcast by {{resize|[[W1AW]]}}, the station at the [[American Radio Relay League]]'s headquarters<ref>{{cite web |title=W1AW code practice schedule |website=ARRL (arrl.org) |publisher=[[American Radio Relay League]] |url=http://www.arrl.org/w1aw-operating-schedule |access-date=3 June 2022 |archive-date=3 June 2022 |archive-url=https://web.archive.org/web/20220603044608/http://www.arrl.org/w1aw-operating-schedule |url-status=live }}</ref> or by listening to the archived recordings available at its website.<ref>{{cite web |title=W1AW code practice MP3 files |website=ARRL (arrl.org) |publisher=[[American Radio Relay League]] |url=http://www.arrl.org/code-practice-files |access-date=25 September 2025 }}</ref> {{As of|2015|post=,}} the United States military taught Morse code as an 81&nbsp;day self-paced course, having phased out more traditional classes.<ref>{{cite news |last=Linton |first=Tanja |date=30 April 2015 |title=Fort Huachuca bids farewell to Morse code training |series=[[Army News Service]] (ARNEWS) |publisher=[[United States Army]] |url=https://www.army.mil/article/147247/fort_huachuca_bids_farewell_to_morse_code_training |via=army.mil/article |access-date=2021-05-29 |archive-date=17 June 2021 |archive-url=https://web.archive.org/web/20210617041630/https://www.army.mil/article/147247/Fort_Huachuca_bids_farewell_to_Morse_code_training/ |url-status=live }}</ref>
+
+=== Mnemonics ===
+{{main|Morse code mnemonics}}
+[[File:Morse Code Mnemonic chart from Girl Guides handbook 1916.jpg|thumb|right|[[Scouting|Scout]] movement founder [[Robert Baden-Powell, 1st Baron Baden-Powell|Baden-Powell's]] mnemonic chart from 1918]]
+Visual mnemonic charts have been devised over the ages. [[Baden-Powell]] included one in the [[Girl Guides]] handbook<ref name=Baden-Powell-1938/> in 1918.
+
+In the United Kingdom, many people learned the Morse code by means of a series of words or phrases that have the same rhythm as a Morse character. For instance, {{resize|Q}} in Morse is {{nobr| ''dah dah di dah'' ,}} which can be memorized by the phrase "[[God Save the Queen]]", and the Morse for {{resize|F}} is {{nobr| ''di di dah dit'' ,}} which can be memorized as "Did she like it?"
+
+A well-known Morse code rhythm from the Second World War period derives from [[Beethoven]]'s [[Symphony No. 5 (Beethoven)|Fifth Symphony]], the opening phrase of which was regularly played at the beginning of BBC broadcasts. The timing of the notes corresponds to the Morse for {{resize|V}}, {{nobr| ''di di di dah'' }} ({{morse|dot|dot|dot|dash}}), promoted by [[Prime Minister of the United Kingdom|prime minister]] [[Churchill]] as ''"'V' for Victory"''.<ref name=Stanley-2000/><ref name=Studwell-1997/>
+
+{{clear left}}
+
+==Characters and prosigns==
+
+Nonstandard punctuation, characters with diacritics, and non-Latin letters are not present in either [[ITU-R]]&nbsp;M.1172<ref name=ITU-R-M-1172/> or [[ITU-R]]&nbsp;M.1677-1,<ref name=ITU-R-M-1677/> except for {{char|Ę, ę}}.
+
+{| class="wikitable sortable"
+|- valign="top"
+! Category || Character || Code
+|- valign="top"
+| rowspan="26" | Letters || [[A|A, a]]  || {{audio|A morse code.ogg|{{morse|dot|dash}}}}
+|- valign="top"
+| [[B|B, b]]  || {{audio|B morse code.ogg|{{morse|dash|dot|dot|dot}}}}
+|- valign="top"
+| [[C|C, c]]  || {{audio|C morse code.ogg|{{morse|dash|dot|dash|dot}}}}
+|- valign="top"
+| [[D|D, d]]  || {{audio|D morse code.ogg|{{morse|dash|dot|dot}}}}
+|- valign="top"
+| [[E|E, e]]  || {{audio|E morse code.ogg|{{morse|dot}}}}
+|- valign="top"
+| [[F|F, f]]  || {{audio|F morse code.ogg|{{morse|dot|dot|dash|dot}}}}
+|- valign="top"
+| [[G|G, g]]  || {{audio|G morse code.ogg|{{morse|dash|dash|dot}}}}
+|- valign="top"
+| [[H|H, h]]  || {{audio|H morse code.ogg|{{morse|dot|dot|dot|dot}}}}
+|- valign="top"
+| [[I|I, i]]  || {{audio|I morse code.ogg|{{morse|dot|dot}}}}
+|- valign="top"
+| [[J|J, j]]  || {{audio|J morse code.ogg|{{morse|dot|dash|dash|dash}}}}
+|- valign="top"
+| [[K|K, k]]  <br />[[Prosign]] for general ''invitation to transmit'' || {{audio|K morse code.ogg|{{morse|dash|dot|dash}}}}
+|- valign="top"
+| [[L|L, l]]  || {{audio|L morse code.ogg|{{morse|dot|dash|dot|dot}}}}
+|- valign="top"
+| [[M|M, m]]  || {{audio|M morse code.ogg|{{morse|dash|dash}}}}
+|- valign="top"
+| [[N|N, n]]  || {{audio|N morse code.ogg|{{morse|dash|dot}}}}
+|- valign="top"
+| [[O|O, o]]  || {{audio|O morse code.ogg|{{morse|dash|dash|dash}}}}
+|- valign="top"
+| [[P|P, p]]  || {{audio|P morse code.ogg|{{morse|dot|dash|dash|dot}}}}
+|- valign="top"
+| [[Q|Q, q]]  || {{audio|Q morse code.ogg|{{morse|dash|dash|dot|dash}}}}
+|- valign="top"
+| [[R|R, r]]  || {{audio|R morse code.ogg|{{morse|dot|dash|dot}}}}
+|- valign="top"
+| [[S|S, s]]  || {{audio|S morse code.ogg|{{morse|dot|dot|dot}}}}
+|- valign="top"
+| [[T|T, t]]  || {{audio|T morse code.ogg|{{morse|dash}}}}
+|- valign="top"
+| [[U|U, u]]  || {{audio|U morse code.ogg|{{morse|dot|dot|dash}}}}
+|- valign="top"
+| [[V|V, v]]  || {{audio|V morse code.ogg|{{morse|dot|dot|dot|dash}}}}
+|- valign="top"
+| [[W|W, w]]  || {{audio|W morse code.ogg|{{morse|dot|dash|dash}}}}
+|- valign="top"
+| [[X|X, x]]  || {{audio|X morse code.ogg|{{morse|dash|dot|dot|dash}}}}
+|- valign="top"
+| [[Y|Y, y]]  || {{audio|Y morse code.ogg|{{morse|dash|dot|dash|dash}}}}
+|- valign="top"
+| [[Z|Z, z]]  || {{audio|Z morse code.ogg|{{morse|dash|dash|dot|dot}}}}
+|- valign="top"
+| rowspan="10" | Numbers || [[0]]  || {{audio|0 number morse code.ogg|{{morse|dash|dash|dash|dash|dash}}}}
+|- valign="top"
+| [[1]]  || {{audio|1 number morse code.ogg|{{morse|dot|dash|dash|dash|dash}}}}
+|- valign="top"
+| [[2]]  || {{audio|2 number morse code.ogg|{{morse|dot|dot|dash|dash|dash}}}}
+|- valign="top"
+| [[3]]  || {{audio|3 number morse code.ogg|{{morse|dot|dot|dot|dash|dash}}}}
+|- valign="top"
+| [[4]]  || {{audio|4 number morse code.ogg|{{morse|dot|dot|dot|dot|dash}}}}
+|- valign="top"
+| [[5]]  || {{audio|5 number morse code.ogg|{{morse|dot|dot|dot|dot|dot}}}}
+|- valign="top"
+| [[6]]  || {{audio|6 number morse code.ogg|{{morse|dash|dot|dot|dot|dot}}}}
+|- valign="top"
+| [[7]]  || {{audio|7 number morse code.ogg|{{morse|dash|dash|dot|dot|dot}}}}
+|- valign="top"
+| [[8]]  || {{audio|8 number morse code.ogg|{{morse|dash|dash|dash|dot|dot}}}}
+|- valign="top"
+| [[9]]  || {{audio|9 number morse code.ogg|{{morse|dash|dash|dash|dash|dot}}}}
+|- valign="top"
+| rowspan="13" | Punctuation || [[Full stop|Period]] [ . ] <br /> {{resize|{{overline|RK}}}} [[digraph (orthography)|digraph]] || {{audio|Morse Code - Period.ogg|{{morse|dot|dash|dot|dash|dot|dash}}}}
+|- valign="top"
+| [[Comma]]  [ , ] <br /> {{resize|{{overline|GW}}}} [[digraph (orthography)|digraph]] || {{audio|Morse Code - Comma.ogg|{{morse|dash|dash|dot|dot|dash|dash}}}}
+|- valign="top"
+| [[Question mark]] [ ? ] <br /> {{resize|{{overline|UD}}}} [[digraph (orthography)|digraph]] || {{audio|Morse Code - Question Mark.ogg|{{morse|dot|dot|dash|dash|dot|dot}}}}
+|- valign="top"
+| [[Apostrophe]] [ ' ], also used for minutes of arc and doubled for seconds of arc (<nowiki>''</nowiki>) <br /> {{resize|{{overline|WG}}}} [[digraph (orthography)|digraph]] || {{audio|Morse Code - Apostrope.ogg|{{morse|dot|dash|dash|dash|dash|dot}}}}
+|- valign="top"
+| [[Slash (punctuation)|Slash]] or [[Fraction (mathematics)|fraction bar]] {{nobr|[ ''/'' ]}} <br /> {{resize|{{overline|DN}}}} [[Digraph (orthography)|digraph]]|| {{audio|Morse Code - Slash.ogg|{{morse|dash|dot|dot|dash|dot}}}}
+|- valign="top"
+| [[Open parenthesis]]  [ ( ] <br /> {{resize|{{overline|KN}}}} [[Digraph (orthography)|digraph]]; unofficial [[prosign]] for ''exclusive invitation to transmit'' || {{audio|Morse Code - Parenthesis (Open).ogg|{{morse|dash|dot|dash|dash|dot}}}}
+|- valign="top"
+| [[Close parenthesis]] [ ) ] <br /> {{resize|{{overline|KK}}}} [[Digraph (orthography)|digraph]] || {{audio|Morse Code - Parenthesis (Close).ogg|{{morse|dash|dot|dash|dash|dot|dash}}}}
+|- valign="top"
+| [[Colon (punctuation)| Colon]]  [ : ] <br /> {{resize|{{overline|OS}}}} [[Digraph (orthography)|digraph]] || {{audio|Morse Code - Colon.ogg|{{morse|dash|dash|dash|dot|dot|dot}}}}
+|- valign="top"
+| [[Equal sign|Double dash]] [ = ] <br /> {{resize|{{overline|BT}}}} [[Digraph (orthography)|digraph]]; [[prosign]] for ''new section'' or ''new paragraph''|| {{audio|Morse Code - Equals.ogg|{{morse|dash|dot|dot|dot|dash}}}}
+|- valign="top"
+| [[Plus and minus signs| Plus sign]] [ + ] <br /> {{resize|{{overline|RN}}}} [[Digraph (orthography)|digraph]]; [[prosign]] for ''new message'' or ''new page''|| {{audio|Morse Code - Plus.ogg|{{morse|dot|dash|dot|dash|dot}}}}
+|- valign="top"
+| [[Hyphen]] or [[Plus and minus signs| Minus sign]] [ − ] <br /> {{resize|{{overline|DU}}}}  || {{audio|Morse Code - Hyphen, Minus.ogg|{{morse|dash|dot|dot|dot|dot|dash}}}}
+|- valign="top"
+| [[Quotation mark]] [ " ] <br /> {{resize|{{overline|RR}}}}  || {{audio|Morse Code - Quotation_Mark.ogg|{{morse|dot|dash|dot|dot|dash|dot}}}}
+|- valign="top"
+| [[At sign]] [ @ ] <br /> {{resize|{{overline|AC}}}} [[Digraph (orthography)|digraph]]|| {{audio|Morse Code - At (Commercial At).ogg|{{morse|dot|dash|dash|dot|dash|dot}}}}
+|- valign="top"
+| rowspan="5" | Nonstandard punctuation || [[Exclamation mark]], {{nobr|[ ! ]}} <br /> {{resize|{{overline|KW}}}} [[Digraph (orthography)|digraph]], {{nobr|alt.  {{resize|{{overline|MN}}}} }}|| {{audio|Morse Code - Exclamation Point.ogg|{{morse|dash|dot|dash|dot|dash|dash}}}} <br /> {{nobr|alt.  {{audio|Ö, Ø, Ó Morse Code.oga|{{morse|dash|dash|dash|dot}}}} }}
+|- valign="top"
+| [[Ampersand]] [ & ]<br /> {{resize|{{overline|AS}}}} [[Digraph (orthography)|digraph]]; [[prosign]] for ''wait''|| {{audio|Morse Code - Ampersand.ogg|{{morse|dot|dash|dot|dot|dot}}}}
+|- valign="top"
+| [[Semicolon]] [ ; ] <br /> {{resize|{{overline|KR}}}} || {{audio|Morse Code - Semicolon.ogg|{{morse|dash|dot|dash|dot|dash|dot}}}}
+|- valign="top"
+| [[Underscore]] [ {{big|_}} ] <br /> {{resize|{{overline|UK}}}} || {{audio|Morse Code - Underscore.ogg|{{morse|dot|dot|dash|dash|dot|dash}}}}
+|- valign="top"
+| [[Dollar sign]] [ $ ] <br /> {{resize|{{overline|SX}}}} [[Digraph (orthography)|digraph]]|| {{audio|Morse Code - Dollar Sign.ogg|{{morse|dot|dot|dot|dash|dot|dot|dash}}}}
+|- valign="top"
+| rowspan="7" | [[Prosigns for Morse code|Prosigns]] || ''End of work'' <br /> {{resize|{{overline|SK}}}} [[Digraph (orthography)|digraph]]|| {{audio|Morse Prosign - End of Work.oga|{{morse|dot|dot|dot|dash|dot|dash}}}}
+|- valign="top"
+| ''Error'' <br /> {{resize|{{overline|HH}}}} [[Digraph (orthography)|digraph]] || {{audio|Morse Prosign - Error.oga|{{morse|dot|dot|dot|dot|dot|dot|dot|dot}}}}
+|- valign="top"
+| ''General invitation to transmit'' <br /> Also used for letter&nbsp;'K' || {{audio|Morse Prosign - Invitation to Transmit.oga|{{morse|dash|dot|dash}}}}
+|- valign="top"
+| ''Transmission start signal'' <br /> {{resize|{{overline|CT}}}} [[Digraph (orthography)|digraph]] || {{audio|Morse Prosign - Starting Signal.oga|{{morse|dash|dot|dash|dot|dash}}}}
+|- valign="top"
+| ''Next message follows'' <br /> {{resize|{{overline|RN}}}} [[Digraph (orthography)|digraph]]; message or page separator. Sometimes represented as {{char|+}} in a single-line decoding display. || {{audio|Morse Code - Plus.ogg|{{morse|dot|dash|dot|dash|dot}}}}
+|- valign="top"
+| ''Verified'' <br /> {{resize|{{overline|SN}}}} [[Digraph (orthography)|digraph]]; also used for letter&nbsp;[[Ŝ]] || {{audio|Morse Prosign - Understood.oga|{{morse|dot|dot|dot|dash|dot}}}}
+|- valign="top"
+| ''Wait'' <br /> {{resize|{{overline|AS}}}} [[Digraph (orthography)|digraph]]; proposed for use as {{nobr|[[ampersand]] [ & ]}} || {{audio|Morse Prosign - Wait.oga|{{morse|dot|dash|dot|dot|dot}}}}
+|- valign="top"
+| rowspan="31" | Diacritics and non-Latin<br />extensions || [[À|À, à]] <br /> Code shared with Å || {{audio|À, Å morse code.oga|{{morse|dot|dash|dash|dot|dash}}}}
+|- valign="top"
+| [[Ä|Ä, ä]] <br /> Code shared with Æ, Ą || {{audio|Ä, Æ, Ą morse code.oga|{{morse|dot|dash|dot|dash}}}}
+|- valign="top"
+| [[Å|Å, å]] <br /> Code shared with À || {{audio|À, Å morse code.oga|{{morse|dot|dash|dash|dot|dash}}}}
+|- valign="top"
+| [[Ą|Ą, ą]] <br /> Code shared with Ä, Æ || {{audio|Ä, Æ, Ą morse code.oga|{{morse|dot|dash|dot|dash}}}}
+|- valign="top"
+| [[Æ|Æ, æ]] <br /> Code shared with Ä, Ą || {{audio|Ä, Æ, Ą morse code.oga|{{morse|dot|dash|dot|dash}}}}
+|- valign="top"
+| [[Ć|Ć, ć]] <br /> Code shared with Ĉ, Ç || {{audio|Ç,Ĉ,Ć Morse Code.oga|{{morse|dash|dot|dash|dot|dot}}}}
+|- valign="top"
+| [[Ĉ|Ĉ, ĉ]] <br /> Code shared with Ć, Ç || {{audio|Ç,Ĉ,Ć Morse Code.oga|{{morse|dash|dot|dash|dot|dot}}}}
+|- valign="top"
+| [[Ç|Ç, ç]] <br /> Code shared with Ć, Ĉ || {{audio|Ç,Ĉ,Ć Morse Code.oga|{{morse|dash|dot|dash|dot|dot}}}}
+|- valign="top"
+| [[Ch (digraph)|CH, ch]] <br /> Code shared with Ĥ, Š || {{audio|CH, Ĥ, Š Morse Code.oga|{{morse|dash|dash|dash|dash}}}}
+|- valign="top"
+| [[Đ|Đ, đ]] ([[D with stroke]]) <br /> Code shared with [[É]], [[Ę]]; distinct from ''[[eth]]'' (Ð, ð) || {{audio|É, đ, Ę Morse Code.oga|{{morse|dot|dot|dash|dot|dot}}}}
+|- valign="top"
+| [[Ð|Ð, ð]] ( [[Eth|''Edh'' or ''eth'']]) <br /> Distinct from [[D with stroke]] ( Đ, đ) || {{audio|Ð Morse Code.oga|{{morse|dot|dot|dash|dash|dot}}}}
+|- valign="top"
+| [[É|É, é]] <br /> Code shared with Đ ,Ę || {{audio|É, đ, Ę Morse Code.oga|{{morse|dot|dot|dash|dot|dot}}}}
+|- valign="top"
+| [[È|È, è]] <br /> Code shared with Ł || {{audio|È, Ł Morse Code.oga|{{morse|dot|dash|dot|dot|dash}}}}
+|- valign="top"
+| [[Ę|Ę, ę]] <br /> Code shared with Đ, É || {{audio|É, đ, Ę Morse Code.oga|{{morse|dot|dot|dash|dot|dot}}}}
+|- valign="top"
+| [[Ĝ|Ĝ, ĝ]] || {{audio|Ĝ Morse Code.oga|{{morse|dash|dash|dot|dash|dot}}}}
+|- valign="top"
+| [[Ĥ|Ĥ, ĥ]] <br /> Code shared with CH, Š || {{audio|CH, Ĥ, Š Morse Code.oga|{{morse|dash|dash|dash|dash}}}}
+|- valign="top"
+| [[Ĵ|Ĵ, ĵ]] || {{audio|Ĵ Morse Code.oga|{{morse|dot|dash|dash|dash|dot}}}}
+|- valign="top"
+| [[Ł|Ł, ł]] <br /> Code shared with È || {{audio|È, Ł Morse Code.oga|{{morse|dot|dash|dot|dot|dash}}}}
+|- valign="top"
+| [[Ń|Ń, ń]] <br /> Code shared with Ñ || {{audio|Ñ, Ń Morse Code.oga|{{morse|dash|dash|dot|dash|dash}}}}
+|- valign="top"
+| [[Ñ|Ñ, ñ]] <br /> Code shared with Ń || {{audio|Ñ, Ń Morse Code.oga|{{morse|dash|dash|dot|dash|dash}}}}
+|- valign="top"
+| [[Ó|Ó, ó]] <br /> Code shared with Ö, [[Ø]], [ ! ] || {{audio|Ö, Ø, Ó Morse Code.oga|{{morse|dash|dash|dash|dot}}}}
+|- valign="top"
+| [[Ö|Ö, ö]] <br /> Code shared with Ó, [[Ø]], [ ! ] || {{audio|Ö, Ø, Ó Morse Code.oga|{{morse|dash|dash|dash|dot}}}}
+|- valign="top"
+| [[Ø|Ø, ø]] <br /> Code shared with Ó, Ö, [ ! ] || {{audio|Ö, Ø, Ó Morse Code.oga|{{morse|dash|dash|dash|dot}}}}
+|- valign="top"
+| [[Ś|Ś, ś]] || {{audio|Ś Morse Code.oga|{{morse|dot|dot|dot|dash|dot|dot|dot}}}}
+|- valign="top"
+| [[Ŝ|Ŝ, ŝ]] <br /> [[Prosign]] for ''verified'' || {{audio|Ŝ Morse Code.oga|{{morse|dot|dot|dot|dash|dot}}}}
+|- valign="top"
+| [[Š|Š, š]] <br /> Code shared with CH, Ĥ || {{audio|CH, Ĥ, Š Morse Code.oga|{{morse|dash|dash|dash|dash}}}}
+|- valign="top"
+| [[Þ|Þ, þ]] || {{audio|Þ Morse Code.oga|{{morse|dot|dash|dash|dot|dot}}}}
+|- valign="top"
+| [[Ü|Ü, ü]] <br /> Code shared with Ŭ || {{audio|Ü, Ŭ Morse Code.oga|{{morse|dot|dot|dash|dash}}}}
+|- valign="top"
+| [[Ŭ|Ŭ, ŭ]] <br /> Code shared with Ü || {{audio|Ü, Ŭ Morse Code.oga|{{morse|dot|dot|dash|dash}}}}
+|- valign="top"
+| [[Ź|Ź, ź]] || {{audio|Ź Morse Code.oga|{{morse|dash|dash|dot|dot|dash|dot}}}}
+|- valign="top"
+| [[Ż|Ż, ż]] || {{audio|Ż Morse Code.oga|{{morse|dash|dash|dot|dot|dash}}}}
+|}
+=== Cut numbers ===
+Since the 1870s,<ref>{{Cite book |last=India |first=United Service Institution of |url=https://www.google.ge/books/edition/Journal_of_the_United_Service_Institutio/8sUxAQAAMAAJ?hl=ru&gbpv=1&dq=abbreviated%20figures&pg=RA9-PA20&printsec=frontcover |title=Journal of the United Service Institution of India |date=1872 |language=en}}</ref> most numbers have an unofficial short-form, given in the table below. They are only used when both the sender and the receiver understand that numbers, and not letters, are intended;<ref>{{Cite web | url=https://apps.dtic.mil/sti/html/tr/ADA138947/ | title=Preliminary Analysis of Automatic Morse Code Transcribers for Use in U.S. Coast Guard Operations | website=apps.dtic.mil}}</ref> for example, one often sees the most common [[R-S-T system|R-S-T signal report]] rendered as {{nobr|{{small|5}}&hairsp;{{resize|N}}&hairsp;{{resize|N}} &thinsp;}}[[#double_dagger_anchor|{{sup|&hairsp;[‡]}}]] instead of {{nobr|{{small|5}}&hairsp;{{small|9}}&hairsp;{{small|9}}}}.<ref>{{Cite web |title=February and March ARRL DX Contest Weekends Loom |url=http://www.arrl.org/news/view/february-and-march-arrl-dx-contest-weekends-loom |access-date=2026-08-02 |website=www.arrl.org |language=en}}</ref>
+
+Cut numbers are made by reducing multiple ''dahs'' in the standard Morse number codes to only one ''dah'', but keeping all the ''dits'' as-is. This leaves the codes for {{char|4}} and {{char|6}} unchanged.
+
+:{| class="wikitable"
+|+ {{big| Cut (abbreviated) numbers}}
+|-
+! Intended<br />digit 
+! "Cut"&nbsp;number<br />code
+! Same as code<br />in Intl. Morse 
+! Normal code<br />(long form)
+|-
+!  0
+|  {{morse|dash}}
+|style="text-align:center;"|  {{resize|T}}
+|    {{morse|dash|dash|dash|dash|dash}}
+|-
+!  1
+|  {{morse|dot|dash}}
+|style="text-align:center;"|  {{resize|A}}
+|    {{morse|dot|dash|dash|dash|dash}}
+|-
+!  2
+|  {{morse|dot|dot|dash}}
+|style="text-align:center;"|  {{resize|U}}
+|    {{morse|dot|dot|dash|dash|dash}}
+|-
+!  3
+| {{morse|dot|dot|dot|dash}}
+|style="text-align:center;"|  {{resize|V}}
+| {{morse|dot|dot|dot|dash|dash}}
+|-
+!  4
+|  {{morse|dot|dot|dot|dot|dash}}
+|style="text-align:center;"| 4
+| {{morse|dot|dot|dot|dot|dash}}
+|-
+!  5
+|  {{morse|dot}} or {{morse|dot|dot|dot|dot|dot}}{{efn-lr|Some operators just send the standard code for {{char|5}}, even when using other cut numbers, since five ''dits'' are still fairly short (shorter than {{char|4}} and {{char|6}}; same duration as {{char|3}} and {{char|7}}, and one might imagine a single ''dit'' possibly being misinterpreted as either a mistaken {{char|1}} or cut decimal point.){{citation needed|date=October 2023}}}}
+|style="text-align:center;"|  e or 5
+|  {{morse|dot|dot|dot|dot|dot}}
+|-
+!  6
+|  {{morse|dash|dot|dot|dot|dot}}
+|style="text-align:center;"| 6
+|  {{morse|dash|dot|dot|dot|dot}}
+|-
+!  7 
+|  {{morse|dash|dot|dot|dot}}
+|style="text-align:center;"|  {{resize|B}}
+|    {{morse|dash|dash|dot|dot|dot}}
+|-
+!  8
+|  {{morse|dash|dot|dot}}
+|style="text-align:center;"|  {{resize|D}}
+|    {{morse|dash|dash|dash|dot|dot}}
+|-
+!  9
+|  {{morse|dash|dot}}
+|style="text-align:center;"|  {{resize|N}}
+|    {{morse|dash|dash|dash|dash|dot}}
+|-
+!  {{big|.}}
+|  {{morse|dash|dot|dash}}
+|style="text-align:center;"| {{resize|K}}
+|    {{morse|dot|dash|dot|dash|dot|dash}}
+|}
+
+{{notelist-lr}}
+
+=== Prosigns ===
+{{main|Prosigns for Morse code}}
+[[Prosigns for Morse code]] are special (usually) unwritten procedural signals or symbols that are used to indicate changes in [[communications protocol]] status or [[white space (visual arts)|white space]] text formatting actions. Almost all prosigns are also used to encode special characters, such as {{code|+}}, {{code|1==}}, or {{code|;}}; the receiving telegrapher must distinguish the character-meaning from the prosign-meaning by context.
+
+=== Symbol representations ===
+The symbols {{code|!}}, {{code|$}}, and {{code|&}} are not defined inside the official [[ITU-R]] ''International Morse Code Recommendation'',<ref name=ITU-R-M-1677/> but informal conventions for them exist. (The {{code|@}} symbol was formally added in 2004. The {{code|%}} and {{code|‰}} symbols both have recommended multi-character encodings (see [[#percent_and_permille_anchor|below]]).<ref name=ITU-R-M-1677/>)
+
+; Exclamation mark : There is no standard representation for the [[exclamation mark]] {{code|!}}, although the {{resize|{{overline|KW}}}} [[Digraph (orthography)|digraph]] ({{morse|dash|dot|dash|dot|dash|dash}}) was proposed in the 1980s by the [[Heathkit]] Company. While Morse code translation software prefers the Heathkit version, on-air use is not yet universal, as some amateur radio operators in North America and the Caribbean continue to use the older {{resize|{{overline|MN}}}} digraph ({{morse|dash|dash|dash|dot}}) copied over from [[American Morse code|American Morse landline code]]. {{resize|{{overline|MN}}}} or {{resize|{{overline|OE}}}}, {{morse|dash|dash|dash|dot}}, which some telegraphers unofficially use for an exclamation mark {{code|!}}, is shared with unofficial letters {{resize|Ö}}, {{resize|Ó}}, and {{resize|Ø}} used in some non-Latin alphabets. 
+; Currency symbols : The ITU has never formally codified any [[currency symbol]]s into Morse code: The unambiguous [[ISO 4217]] currency codes are preferred for transmission (e.g. [[CNY]], [[EUR]], [[GBP]], [[JPY]], [[South Korean won|KRW]], [[USD]], etc.). The [[dollar sign]]{{nbsp}}($) was represented in the [[Phillips Code]] collection of abbreviations as two characters "{{resize|SX}}". Eventually operators dropped the intervening space and merged the two letter code or abbreviation into the single unofficial punctuation encoding {{resize|{{overline|SX}}}} ({{morse|dot|dot|dot|dash|dot|dot|dash}}).
+; Ampersand ( & ) : The suggested unofficial encoding of the [[ampersand]] {{code|&}} sign listed above, often shown as {{resize|{{overline|AS}}}}, is also the official Morse [[prosign]] for ''wait''. In addition, the [[American Morse code|American Morse encoding]] for an ampersand ({{morse|dot|aspace|dot|dot|dot}}) was similar to {{resize|ES}} ({{morse|dot}}{{morse|dot|dot|dot}}), adapted from the code for [[ampersand]] in [[Railroad Morse]]. [[Amateur radio operators|Hams]] have nearly universally carried over this use as an abbreviation for "and" (e.g. {{resize|WX HR COLD ES RAINY}} "the weather here is cold and rainy"). Since {{resize|ES}} is well established and slightly quicker than {{resize|{{overline|AS}}}}, there is no motive for replacing it.
+; Keyboard "at" sign ( @ ) : On 24&nbsp;May 2004{{mdash}}the 160th&nbsp;anniversary of the first public Morse telegraph transmission{{mdash}}the Radiocommunication Bureau of the International Telecommunication Union ([[ITU-R]]) formally added the {{code|@}} ("[[commercial at]]" or "commat") character to the official Morse character set, using the sequence denoted by the {{resize|{{overline|AC}}}} digraph: {{morse|dot|dash|dash|dot|dash|dot}}&nbsp;.<ref name=ITU-R-M-1677/><ref name=ARRL-News-2003-12-10/>
+: This sequence was reported to have been chosen to represent "A[t] C[ommercial]", or a {{nobr|letter 'a'}} inside a swirl represented by a {{nobr|letter 'C'.}} The new character facilitates sending [[email|e‑mail]] addresses by Morse code, and is notable since it is the first official addition to the Morse set of characters since [[World War I]].<ref name=ARRL-News-2003-12-10/>
+; Percent ( % ) and permille ( ‰ ) signs{{anchor|percent_and_permille_anchor}}
+: [[Percent sign|Percent]] and [[permille]] signs should be encoded with zeroes separated by a slash, joined to the preceding number by a dash; so e.g. "4%" would be sent as "{{code|4-0/0}}", and "5‰" as "{{code|5-0/00}}", and "6.7%" as "{{code|6.7-0/0}}".<ref name=ITU-R-M-1677/>
+; Underscore
+: The underscore code is unofficial. Typically, when a whole word is meant to be underlined, the word begins with an underscore mark, followed by a letter space and the first letter of the word, and ends with the last letter of the word, followed by a letter space and another underscore mark. For example, read _{{resize|MORSE}}_ as "{{underline|Morse}}". Telegraphers may improvise other forms of use as needed (for example, for an underscore character embedded in a computer software keyword).{{facts|date=March 2026}}
+
+===Diacritics and non-Latin extensions <span class="anchor" id="Non-Latin extensions"></span>===
+{{Main|Morse code for non-Latin alphabets}}
+
+{{char|É é}} is the only accented character that is encoded in the [[ITU-R]] Morse code standard.<ref name=ITU-R-M-1677/>
+
+The typical tactic for creating Morse codes for other Latin characters with [[diacritic]]s and non-[[Latin alphabet|Latin]] alphabetic scripts has been to begin by simply re-using the International Morse codes already used for letters whose sound matches the sound of the local alphabet. [[Gerke code]] (the predecessor to International Morse) was in official use in central Europe<ref name="Deutsch-Österreich-Telegr-1851"/> and included four characters not included in the International Morse standard: {{resize|Ä}}, {{resize|Ö}}, {{resize|Ü}}, and {{resize|CH}}. These four have served as a starting point for other languages that use an [[alphabet]]ic script, but require codes for letters not accommodated by International Morse.
+
+The usual method has been to first transliterate the sounds represented by the International code and the four unique Gerke codes into the local alphabet, hence [[Morse code for non-Latin alphabets|Greek, Hebrew]], [[Russian Morse code|Russian, and Ukrainian]] Morse codes. If more codes are needed, one can either invent a new code or convert an otherwise unused code from either code set to the non-Latin letter. For example:
+* [[Spanish language|Spanish]] letter {{char|[[Ñ]]}} in Spanish Morse is {{morse|dash|dash|dot|dash|dash}}; it is a unique code specific to the Spanish language (although also used elsewhere for equivalent {{char|[[Ń]]}}), and is not used in either International Morse nor in Gerke Morse.
+* For the [[Greek letter]] {{char|[[Ψ]]}}, [[Morse code for non-Latin alphabets|Greek Morse code]] uses the International Morse code for {{resize|[[Q]]}}, {{morse|dash|dash|dot|dash}}, which has no corresponding letter in modern Greek. Except for the code being otherwise unused, the choice is arbitrary: {{char|[[Ψ]]}} and {{char|[[Q]]}} have no historical, phonetic, or shape relationship.
+
+For [[Russian language|Russian]] and [[Bulgarian language|Bulgarian]], [[Russian Morse code]] maps the [[Cyrillic characters]] to four-element codes. Many of those characters are encoded the same as their [[Latin alphabet]] look-alikes or sound-alikes ({{resize|A}}, {{resize|O}}, {{resize|E}}, {{resize|I}}, {{resize|T}}, {{resize|M}}, {{resize|N}}, {{resize|R}}, {{resize|K}}, etc.). The [[Bulgarian alphabet]] contains 30&nbsp;characters, which exactly matches the number of all possible [[permutation]]s of 1, 2, 3, and 4&nbsp;''dits'' and ''dahs'' (Russian {{resize|Ы}} is used as Bulgarian {{resize|Ь}}, Russian {{resize|Ь}} is used as Bulgarian {{resize|Ъ}}). Russian requires two more codes, for the letters {{resize|[[Э]]}} and {{resize|[[Ъ]]}} which are each encoded with 5&nbsp;elements.
+
+Non-[[alphabet]]ic scripts require more radical adaptation. Japanese Morse code ([[Wabun code]]) has a separate encoding for [[kana]] script; although many of the codes are used for International Morse, the sounds they represent are mostly unrelated. The Japanese / [[Wabun code|Wabun]] code includes special [[Prosigns for Morse code|prosigns]] for switching back-and-forth from International Morse: {{morse|dash|dot|dot|dash|dash|dash}} signals a switch from International Morse to [[Wabun code|Wabun]], and {{morse|dot|dot|dot|dash|dot}} to return from [[Wabun code|Wabun]] to International Morse.
+
+For [[Chinese language|Chinese]], [[Chinese telegraph code]] is used to map [[Chinese characters]] to four-digit codes and send these digits out using standard Morse code. Korean Morse code uses the SKATS mapping, originally developed to allow Korean to be typed on western typewriters. SKATS maps [[hangul]] characters to arbitrary letters of the [[Latin script]] and has no relationship to pronunciation in [[Korean language|Korean]].
+
+=== Unusual variants ===
+During early World War&nbsp;I (1914–1916), Germany briefly experimented with 'dotty' and 'dashy' Morse, in essence adding a dot or a dash at the end of each Morse symbol. Each one was quickly broken by Allied SIGINT, and standard Morse was resumed by Spring&nbsp;1916. Only a small percentage of Western Front ([[North Atlantic]] and [[Mediterranean Sea]]) traffic was in 'dotty' or 'dashy' Morse during the entire war. In popular culture, this is mostly remembered in the book ''[[The Codebreakers]]'' by [[David Kahn (writer)|David Kahn]] and in the national archives of the UK and Australia (whose [[SIGINT]] operators copied most of this Morse variant). Kahn's cited sources come from the popular press and wireless magazines of the time.<ref name=Wythoff-2014/>
+
+Other variations include forms of "fractional Morse" or "fractionated Morse", which recombine the characters of the Morse code{{endash}}encoded message and then encrypt them using a cipher in order to disguise the text.<ref name=Quadibloc-pp1323/>
+
+==See also==
+{{columns-list|colwidth=30em|
+* {{anl|ACP 131}}
+* {{anl|The CW Operators' Club}}
+* {{anl|Guglielmo Marconi}}
+* {{anl|High-speed telegraphy}}
+* {{anl|Hog-Morse}}
+* {{anl|Instructograph}}
+* {{anl|Keyer}}
+* {{anl|Morse code abbreviations}}
+* {{anl|Morse code mnemonics}}
+* {{anl|NATO phonetic alphabet}}
+* {{anl|QRP operation}}
+* {{anl|Radio code}}
+* {{anl|Tap code}}
+* {{anl|Telegraph key}}
+* {{anl|Wabun code}}
+* {{anl|Wireless telegraphy}}
+}}
+
+==Notes==
+{{notelist|128em}}
+
+==References==
+{{reflist|25em|refs=
+
+<ref name=Anson-2018>
+{{cite book
+ |first=Denis K. |last=Anson
+ |year=2018
+ |chapter=Chapter&nbsp;5. Input strategies: Morse strategies
+ |chapter-url={{GBurl|WAVnDwAAQBAJ|p=74}}
+ |title=Assitive Technology for People with Disabilies
+ |publisher=ABC-CLIO
+ |isbn=978-1-4408-3512-4
+ |page=74
+}}
+</ref>
+
+<ref name=Army-1939-FM-24-5>
+{{cite book
+ |publisher=U.S. Army
+ |department=Signal Corps
+ |year=1939
+ |title=Signal Communication
+ |id=FM 24-5
+ |pages=83, 101–108, 227
+ |url=https://archive.org/details/Fm24-5-nsia/page/n1
+}}
+</ref>
+
+<ref name=Army-1968-TM-11-459>
+{{cite book
+ |title= TM 11-459. International Morse Code (Instructions)
+ |year=1968
+ |pages=6–7
+ |place=Washington, DC
+ |publisher=Department of the Army / U.S. Government Printing Office
+ |url=https://archive.org/details/us-army-11-459/page/n3
+}}
+</ref>
+
+<ref name=ARRL-2000-Part-97-amended>
+{{cite web
+ | title=Amendment of Part&nbsp;97 of the Commission's Amateur Service Rules
+ | series=1998 Biennial Regulatory Review
+ | year= c. 2000
+ | url=http://www.arrl.org/announce/regulatory/wt98-143ro.pdf
+ | access-date=December 4, 2005
+ |archive-url = https://web.archive.org/web/20051031180705/http://www.arrl.org/announce/regulatory/wt98-143ro.pdf <!-- Bot retrieved archive -->
+ |archive-date = October 31, 2005
+}}
+</ref>
+
+<ref name=ARRL-Learning-Morse>
+{{cite web
+ |title=Learning Morse code
+ |website=Arrl.org
+ |place=Newington, CT
+ |publisher=[[American Radio Relay League]]
+ |url=http://www.arrl.org/learning-morse-code
+ |access-date=1 December 2017  |url-status=live
+ |archive-url=https://web.archive.org/web/20170920205038/http://www.arrl.org/Learning-Morse-Code
+ |archive-date=20 September 2017
+}}
+</ref>
+
+<ref name=ARRL-Letter-2005-08-12>
+{{cite news
+ | title = Italy joins no-code ranks as FCC revives Morse debate in the U.S.
+ | date = August 12, 2005
+ | periodical = The ARRL Letter
+ | volume = 24  | number = 31
+ | url = http://www.arrl.org/arrlletter?issue=2005-08-12
+ | access-date = 2012-04-02 | url-status=live
+ | archive-url = https://web.archive.org/web/20111105103738/http://www.arrl.org/arrlletter?issue=2005-08-12
+ | archive-date = November 5, 2011
+}}
+</ref>
+
+<ref name=ARRL-News-2003-12-10>
+{{cite news
+ | title = International Morse code gets a new ITU home, new character
+ | date = 2003-12-10
+ | website = ARRL.org/news
+ | place = Newington, CT
+ | publisher = [[American Radio Relay League]]
+ | url = http://www.arrl.org/news/stories/2003/12/10/2/?nc=1
+ | access-date = 2007-02-27
+ | archive-url = https://web.archive.org/web/20070930203318/http://www.arrl.org/news/stories/2003/12/10/2/?nc=1 <!-- Bot retrieved archive -->
+ | archive-date = 2007-09-30
+}}
+</ref>
+
+<ref name=ARRL-x9004008-Farnsw>
+{{cite web
+ |title=A standard for Morse timing using the Farnsworth technique
+ |website=ARRL.org
+ |url=http://www.arrl.org/files/file/Technology/x9004008.pdf
+ |access-date=1 December 2017  |url-status=live
+ |archive-url=https://web.archive.org/web/20180125150630/http://www.arrl.org/files/file/Technology/x9004008.pdf
+ |archive-date=25 January 2018
+}}
+</ref>
+
+<ref name=Baden-Powell-1938>
+{{cite web
+ |first=Robert |last=Baden-Powell |author-link=Robert Baden-Powell, 1st Baron Baden-Powell
+ |date=1938
+ |title=Girl Guiding
+ |publisher=Pearson
+ |page=61
+ |url=http://oldscoutbooks.com/girlguiding.pdf
+ |url-status=live  |access-date=2015-09-06
+ |archive-url=https://web.archive.org/web/20151006042341/http://oldscoutbooks.com/girlguiding.pdf
+ |archive-date=2015-10-06
+ |quote=Some people find it easier to remember the [dots] and dashes by picturing them as forming the letters&nbsp;...{{rp|style=ama|at=page 61}}
+}}
+</ref>
+
+<ref name=Beauchamp-2001>
+{{cite book
+ |first=Ken  |last=Beauchamp
+ |year=2001
+ |title=History of Telegraphy
+ |publisher=Institution of Electrical Engineers IET
+ |isbn=0852967926
+ |page=150
+}}
+</ref>
+
+<ref name=Beechey-1876>
+{{cite book
+ |first=F.S. |last=Beechey
+ |year=1876
+ |title=Electro-Telegraphy
+ |page=71
+ |place=London, UK
+ |publisher=E. & F.N. Spon
+ |url=https://archive.org/details/electrotelegrap00beecgoog/page/n74
+ |via=Archive.org
+}}
+</ref>
+
+<ref name=Burch-1990-07>
+{{cite magazine
+ |first=Donna |last=Burch
+ |date=July 1990
+ |title=Morse code from the heart
+ |magazine=[[QST magazine]]
+ |page=45
+}}
+</ref>
+
+<ref name=Burns-2004>
+{{cite book
+ |first=R.W. |last=Burns
+ |year=2004
+ |title=Communications: An international history of the formative years
+ |pages=79, 84
+ |publisher=Institution of Electrical Engineers
+ |isbn=0-86341-327-7
+}}
+</ref>
+
+<ref name=Camm-1941>
+{{cite book
+ |first=F.J. |last=Camm
+ |year=1941
+ |title=Radio Engineers' Pocket Book
+ |edition=2nd  |page=72
+ |publisher=Chemical Publishing Co.
+ |url=https://archive.org/details/RadioEngineersPocketBook/page/n71
+ |via=Archive.org
+}}
+</ref>
+
+<ref name=Canada-AIM-2003-COM-3-2>
+{{cite web
+ |title=COM&nbsp;3.2
+ |series=Canadian AIM
+ |year=2003
+ |url=http://www.tc.gc.ca/media/documents/ca-publications/COM-AIM-2013-2_ENG-3.pdf
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20131122080042/http://www.tc.gc.ca/media/documents/ca-publications/COM-AIM-2013-2_ENG-3.pdf
+ |archive-date=November 22, 2013
+}}
+</ref>
+
+<ref name=Carron-1986>
+{{cite book
+ |first=L. Peter |last=Carron
+ |year=1986
+ |title=Morse Code: The essential language
+ |series=Radio amateur's library  |volume=69
+ |publisher=[[American Radio Relay League]]
+ |isbn=0-87259-035-6
+}}
+</ref>
+
+<ref name=Curt-1990-07>
+{{cite magazine
+ |first=Ronald J. |last=Curt
+ |date=July 1990
+ |title=In the blink of an eye
+ |magazine=[[QST magazine]]
+ |page=44
+}}
+</ref>
+
+<ref name="Deutsch-Österreich-Telegr-1851">
+{{cite report
+ |title=[No title cited]
+ |publisher=Deutsch-Österreichischer Telegraphenverein (German-Austrian Telegraph Union)
+ |year=1851
+ |lang=DE
+ |quote=The Deutsch-Österreichischer Telegraphenverein officially adopted Gerke's redaction / revision of Morse code in 1851.
+}}{{full citation needed|date=May 2021}}
+</ref>
+
+<ref name=Eckersley-1985>
+{{cite book
+ |editor-first=R.J. |editor-last=Eckersley
+ |year=1985
+ |title=Amateur Radio Operating Manual
+ |publisher=[[Radio Society of Great Britain]]
+ |isbn=0-900612-69-X
+}}
+</ref>
+
+<ref name=Economist-1999-01-23>
+{{cite magazine
+ |title=An obituary for Morse code
+ |date=23 January 1999
+ |magazine=[[The Economist]]
+ |url=https://www.economist.com/science-and-technology/1999/01/21/------sos-rip
+ |url-status=live
+ |archive-url=https://web.archive.org/web/20170330221624/https://www.economist.com/node/183572
+ |archive-date=2017-03-30
+}}
+</ref>
+
+<ref name=Everitt-1937>
+{{cite book
+ |first=W.L. |last=Everitt
+ |year=1937
+ |title=Communication Engineering
+ |edition=2nd  |page=6
+ |place=New York, NY
+ |publisher=McGraw-Hill
+ |url=https://archive.org/details/communicationeng00ever/page/n7/mode/2up
+}}
+</ref>
+
+<ref name=FAA-2015-Air-Nav>
+{{cite web
+ |title=Chapter&nbsp;1. Air Navigation
+ |work=faa.gov
+ |date=3 January 2015
+ |url=http://www.faa.gov/air_traffic/publications/atpubs/aim/aim0101.html
+ |access-date=January 21, 2015  |url-status=dead
+ |archive-url=https://web.archive.org/web/20141201115959/http://www.faa.gov/air_traffic/publications/atpubs/aim/aim0101.html
+ |archive-date=December 1, 2014
+}}
+</ref>
+
+<ref name=FCC-AIM-ch-1>
+{{cite book
+ |chapter=Chapter&nbsp;1
+ |title=Aeronautical Information Manual (AIM)
+ |publisher=U.S. [[Federal Aviation Administration]]
+ |chapter-url=http://www.faa.gov/air_traffic/publications/ATpubs/AIM/Chap1/aim0101.html
+ |access-date=2007-12-10 |url-status=dead
+ |archive-url=https://web.archive.org/web/20090904034127/http://www.faa.gov/air_traffic/publications/ATpubs/AIM/Chap1/aim0101.html
+ |archive-date=September 4, 2009
+}}
+</ref>
+
+<ref name=Fahie-1884>
+{{cite book
+ |last=Fahie |first=John Joseph
+ |year=1884
+ |title=A History of Electric Telegraphy, to the Year 1837
+ |publisher=E. & F.N. Spon
+ |url=https://www.princeton.edu/ssp/joseph-henry-project/telegraph/A_history_of_electric_telegraphy_to_the.pdf
+ |access-date=21 November 2017  |url-status=live
+ |archive-url=https://web.archive.org/web/20170715230109/http://www.princeton.edu/ssp/joseph-henry-project/telegraph/A_history_of_electric_telegraphy_to_the.pdf
+ |archive-date=15 July 2017
+}}
+</ref>
+
+<ref name=FCC-radiotelegraph>
+{{cite web
+ |title=Radiotelegraph Operator License (T)
+ |website=fcc.gov
+ |publisher=[[Federal Communications Commission]]
+ |url=http://wireless.fcc.gov/commoperators/index.htm?job=tn
+ |access-date=January 21, 2015 |url-status=live
+ |archive-url=https://web.archive.org/web/20150113043918/http://wireless.fcc.gov/commoperators/index.htm?job=tn
+ |archive-date=January 13, 2015
+}}
+</ref>
+
+<ref name=Freebody-1959>
+{{cite book
+ |last=Freebody |first=J.W.
+ |year=1959
+ |chapter=Historical survey of telegraphy
+ |title=Telegraphy
+ |pages=28–29
+ |place=London, UK
+ |publisher=Sir Isaac Pitman & Sons, Ltd.
+}}
+</ref>
+
+<ref name=Google-android-9011881>
+{{cite web
+ |title=Android accessibility help: Use Morse code
+ |date=2018
+ |website=Google support
+ |access-date=21 December 2018
+ |url=https://support.google.com/accessibility/android/answer/9011881?co=GENIE.Platform%3DAndroid
+}}
+</ref>
+
+<ref name=Guinness-records-Morse>
+{{cite web
+ |title=Fastest speed for a Morse code transmission
+ |website=Guinnessworldrecords.com
+ |url=http://www.guinnessworldrecords.com/world-records/fastest-speed-for-a-morse-code-transmission/
+ |access-date=1 December 2017 |url-status=live
+ |archive-url=https://web.archive.org/web/20170703145315/http://www.guinnessworldrecords.com/world-records/fastest-speed-for-a-morse-code-transmission/
+ |archive-date=3 July 2017
+}}
+</ref>
+
+<ref name=Howeth-1963>{{cite book
+ |first=Linwood S.
+ |last=Howeth
+ |year=1963
+ |title=History of Communications-Electronics in the United States: Early Navy efforts to develop aircraft radio
+ |publisher=For sale by the Superintendent of Documents, U. S. Govt. Print. Off.
+ |url=https://babel.hathitrust.org/cgi/pt?id=mdp.39015002078809;view=1up;seq=221
+ |archive-date=24 September 2020
+ |access-date=4 March 2018
+ |archive-url=https://web.archive.org/web/20200924223052/https://babel.hathitrust.org/cgi/pt?id=mdp.39015002078809;view=1up;seq=221
+ |url-status=live
+ }}</ref>
+
+<ref name=IARU-2003-07-03>
+{{cite press release
+ |title=rel 2003-07-03 att-2
+ |publisher=The International Amateur Radio Union
+ |website=IARU web (iaru.org)
+ |url=http://www.iaru.org/rel030703att2.html
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20120906050331/http://www.iaru.org/rel030703att2.html
+ |archive-date=September 6, 2012
+}}
+</ref>
+
+<ref name=ITU-R-M-1172>
+{{cite report
+ |title=Miscellaneous abbreviations and signals to be used for radiocommunications in the maritime mobile service
+ |series=ITU Recommendation
+ |id=ITU-R M.1172
+ |website=ITU.int
+ |location=Geneva, CH
+ |publisher=[[International Telecommunication Union]]
+ |department=[[ITU-R|Radiocommunication Sector]]
+ |url=https://www.itu.int/rec/R-REC-M.1172/en  |lang=en
+}}
+</ref>
+
+<ref name=ITU-R-M-1677>
+{{cite report
+ |title=International Morse Code Recommendation
+ |date=October 2009
+ |series=ITU Recommendation
+ |id=ITU-R M.1677-1
+ |website=itu.int
+ |publisher=[[International Telecommunication Union]]
+ |department=[[ITU-R|Radiocommunication Sector]]
+ |url=http://www.itu.int/rec/R-REC-M.1677-1-200910-I/
+ |access-date=23 December 2011  |url-status=live
+ |archive-url=https://web.archive.org/web/20121106142719/http://www.itu.int/rec/R-REC-M.1677-1-200910-I/
+ |archive-date=6 November 2012
+}}
+</ref>
+
+<ref name=K2TQN-blog>
+{{cite web
+ |title=K2TQN vintage radio column
+ |website=K2tqn.com
+ |type=blog
+ |url=http://www.k2tqn.com/
+ |access-date=1 December 2017 |url-status=live
+ |archive-url=https://web.archive.org/web/20170911235907/http://k2tqn.com/
+ |archive-date=11 September 2017
+}}
+</ref>
+
+<ref name=Maritime-Radio-Hist-Soc-main>
+{{cite web
+ |title=Maritime Radio Historical Society
+ |website=radiomarine.org
+ |url=http://radiomarine.org/
+ |access-date=1 December 2017 |url-status=live
+ |archive-url=https://web.archive.org/web/20171009162131/http://www.radiomarine.org/
+ |archive-date=9 October 2017
+}}
+</ref>
+
+<ref name=Maritime-Radio-Hist-Soc-pab1_7>
+{{cite web
+ |title=Maritime Radio Historical Society
+ |website=radiomarine.org
+ |url=http://radiomarine.org/gallery/show?keyword=eom&panel=pab1_7#pab1_7undefined
+ |access-date=1 December 2017  |url-status=live
+ |archive-url=https://web.archive.org/web/20180125150630/http://radiomarine.org/gallery/show?keyword=eom&panel=pab1_7#pab1_7undefined
+ |archive-date=25 January 2018
+}}
+</ref>
+
+<ref name=Morsecode-NL-EHSC>
+{{cite web
+ |title=Extremely High Speed Club official web page
+ |website=Morsecode.nl
+ |url=http://www.morsecode.nl/ehsc%20club.html
+ |access-date=1 December 2017  |url-status=live
+ |archive-url=https://web.archive.org/web/20170628155518/http://morsecode.nl/ehsc%20club.html
+ |archive-date=28 June 2017
+}}
+</ref>
+
+<ref name=Navy-1957-RM32-10228B>{{cite book
+ |department=Bureau of Naval Personnel, U.S. Navy
+ |year=1957
+ |title=Radioman 3 & 2
+ |id=RM32-10228B
+ |place=Washington, DC
+ |publisher=U.S. Government Printing Office
+ |pages=105–111
+ |url=http://www.navy-radio.com/manuals/rm32-10228B-1957.pdf
+ |archive-date=24 October 2018
+ |access-date=13 November 2018
+ |archive-url=https://web.archive.org/web/20181024232247/http://www.navy-radio.com/manuals/rm32-10228B-1957.pdf
+ |url-status=live
+ }}</ref>
+
+<ref name=Newell-Nabarro-1968>
+{{cite journal |first1=A.F. |last1=Newell and |first2=C.D. |last2=Nabavi |title=VOTEM: the voice operated typewriter employing Morse code |journal=J. Phys. E: Sci. Instrum. |volume=2 |issue=8 |pages=655–657  |date=1969 |doi=10.1088/0022-3735/2/8/314 |pmid=5807885}}
+</ref>
+
+<ref name=OED-iddy-umpty>
+{{cite dictionary
+ |title=Iddy-umpty
+ |dictionary=Oxford English Dictionary
+ |url=http://www.oed.com/view/Entry/90951
+ |access-date=22 October 2016  |url-access=subscription
+}}
+</ref>
+
+<ref name=Perera-W1TP-Teleg-Mus>
+{{cite web
+ |last=Perera  |first=Tom
+ |title=The "Morse" code and the continental code
+ |website=W1TP Telegraph & Scientific Instruments Museums
+ |url=http://w1tp.com/percode.htm
+ |access-date=23 December 2011  |url-status=dead
+ |archive-url=https://web.archive.org/web/20111209133401/http://w1tp.com/percode.htm
+ |archive-date=9 December 2011
+}}
+</ref>
+
+<ref name=Pierpont-N0HFF-2004>
+{{cite book
+ | last=Pierpont  | first=William G.
+ | date=2004-05-13
+ | orig-year=2002
+ | title=The Art & Skill of Radio Telegraphy
+ | url=http://www.pcpractice.com/CW/The%20Art%20&%20Skill%20of%20Radio%20Telegraphy%20-%203rd%20edition.pdf
+ | access-date=2013-06-14
+ | via=pcpractice.com
+ | url-status=live
+ | archive-url=https://web.archive.org/web/20120226193434/http://www.pcpractice.com/CW/The%20Art%20%26%20Skill%20of%20Radio%20Telegraphy%20-%203rd%20edition.pdf
+ | archive-date=2012-02-26
+}}
+</ref>
+
+<ref name=Pilotnav-sps-10404>
+{{cite web
+ |title=WG - Winnipeg
+ |website=Pilotnav.com
+ |url=http://www.pilotnav.com/navaid/sps-10404
+ |access-date=1 December 2017  |url-status=live
+ |archive-url=https://web.archive.org/web/20171202053301/http://www.pilotnav.com/navaid/sps-10404
+ |archive-date=2 December 2017
+}}
+</ref>
+
+<ref name=Pop-Sci-1918-04-Zeppelin>{{cite magazine
+ |title=How the Zeppelin raiders are guided by radio signals
+ |date=April 1918
+ |magazine=[[Popular Science Monthly]]
+ |pages=632–634
+ |url=https://babel.hathitrust.org/cgi/pt?id=uc1.a0005885587;view=1up;seq=652
+ |access-date=March 4, 2018
+ |archive-date=25 September 2020
+ |archive-url=https://web.archive.org/web/20200925160640/https://babel.hathitrust.org/cgi/pt?id=uc1.a0005885587;view=1up;seq=652
+ |url-status=live
+ }}</ref>
+
+<ref name=Preece-Sivewright-1891>
+{{cite book
+ |first1=W.H. |last1=Preece
+ |first2=J.   |last2=Sivewright
+ |year=1891
+ |title=Telegraphy
+ |page=40
+ |place=London, UK
+ |publisher=Longmans, Green, and Co.
+ |url=https://archive.org/details/telegraphy07sivegoog/page/n56
+}}
+</ref>
+
+<ref name=QSL-Prosigns>
+{{cite web
+ |title=Prosigns
+ |publisher=QTH.Com
+ |url=http://www.qsl.net/w8rit/prosigns.htm
+ |access-date=January 21, 2015  |url-status=live
+ |via=QSL.net
+ |archive-url=https://web.archive.org/web/20150924105824/http://www.qsl.net/w8rit/prosigns.htm
+ |archive-date=September 24, 2015
+}}
+</ref>
+
+<ref name=Quadibloc-pp1323>
+{{cite web
+ |title=Fractionated Morse, and other oddities
+ |series=Crypto
+ |website=Quadibloc.com
+ |url=http://www.quadibloc.com/crypto/pp1323.htm
+ |access-date=2013-11-21
+}}
+</ref>
+
+<ref name=Radio-mag-Handbook-1940>
+{{cite book
+ |editor1-first=W.W.   |editor1-last=Smith
+ |editor2-first=Ray L. |editor2-last=Dawley
+ |editor3-first=E.H.   |editor3-last=Conklin
+ |collaboration=Editors of ''Radio'' magazine
+ |display-editors=2
+ |year=1940
+ |title=The "Radio" Handbook
+ |page=178
+ |edition=7th
+ |place=Santa Barbara, CA
+ |publisher=Editors and Engineers Ltd.
+ |url=https://archive.org/details/The_Radio_Handbook_7th_Edition_1948/page/178/mode/1up?view=theater
+ |access-date=2022-07-18
+}}
+</ref>
+
+<ref name=Ross-1992-03>
+{{cite magazine
+ |first=Dennis W. |last=Ross
+ |date=March 1992
+ |title=Morse code: A place in the mind
+ |magazine=[[QST magazine]]
+ |page=51
+}}
+</ref>
+
+<ref name=Smithsonian-Report-1879>
+{{cite report
+ |title=Annual Report of the Board of Regents of the Smithsonian Institution for the Year 1878
+ |year=1879
+ |pages=358–360
+ |place=Washington, DC
+ |publisher=Smithsonian Institution
+ |via=Archive.org
+ |url=https://archive.org/details/annualreportofbo1878smit/page/358/mode/2up
+ |access-date=2021-03-17
+}}
+</ref>
+
+<ref name=Stanley-2000>
+{{cite book
+ |first=Glenn |last=Stanley
+ |series=[[Cambridge Companions to Music]]
+ |title=The Cambridge Companion to Beethoven
+ |page=269
+ |place=Cambridge, UK
+ |publisher=Cambridge University Press
+ |year=2000
+ |isbn=0-521-58934-7
+}}
+</ref>
+
+<ref name=Studwell-1997>
+{{cite book
+ |first=William Emmett |last=Studwell
+ |year=1997
+ |title=The Americana Song Reader
+ |page=62
+ |publisher=Routledge
+ |isbn=0-7890-0150-0
+}}
+</ref>
+
+<ref name=Swling-2015-12-10>
+{{cite web
+ |title=Morse code training in the Air Force
+ |date=10 December 2015
+ |website=Swling.com
+ |url=http://swling.com/blog/2015/12/morse-code-training-in-the-air-force/
+ |access-date=1 December 2017 |url-status=live
+ |archive-url=https://web.archive.org/web/20170702064540/http://swling.com/blog/2015/12/morse-code-training-in-the-air-force/
+ |archive-date=2 July 2017
+}}
+</ref>
+
+<ref name=UK-Engr-1919-1938>
+{{cite report
+ |author=Engineer-in-Chief's Office
+ |orig-year=1919 |year=1938
+ |title=Elementary Principles of Telegraphy and Systems up to Morse Duplex
+ |page=6
+ |series=Technical Pamphlets for Workmen
+ |place=London, UK
+ |publisher=His Majesty's Stationery Office
+}}
+</ref>
+
+<ref name=USCG-2011-Circ-1367-Amd>{{cite web
+ |title=Amendments to the International Aeronautical and Maritime Search and Rescue (IAMSAR) Manual
+ |id=Circ&nbsp;1367, Amd
+ |year=2011
+ |website=USCG.mil
+ |url=http://www.uscg.mil/hq/cg5/cg534/nsarc/MSC.1%20Circ%201367%20Amd%202011.pdf
+ |access-date=1 December 2017
+ |archive-date=25 February 2017
+ |archive-url=https://web.archive.org/web/20170225033704/http://www.uscg.mil/hq/cg5/cg534/nsarc/MSC.1%20Circ%201367%20Amd%202011.pdf
+ |url-status=live
+ }}</ref>
+
+<ref name=US-CFR-Title-47>
+United States Code of Federal Regulations
+Title&nbsp;47
+§13.207(c), §13.209(d), §97.503&nbsp;[1996]
+</ref>
+
+<ref name=War-1943-TM-11-459>
+{{cite book
+ |publisher=War Department
+ |year=1943
+ |title=Instructions for Learning International Morse Characters
+ |id=TM 11-459
+ |pages=52, 68–72
+ |url=https://archive.org/details/Tm11-459_676-nsia/page/n67
+}}
+</ref>
+
+<ref name=Wythoff-2014>
+{{cite periodical
+ |last=Wythoff |first=Grant
+ |date=July 2014
+ |title=The Invention of Wireless Cryptography
+ |periodical=The Appendix: Futures of the Past
+ |volume=2 |issue=3
+ |url=http://theappendix.net/issues/2014/7/the-invention-of-wireless-cryptography
+ |access-date=2015-01-28  |url-status=live
+ |archive-url=https://web.archive.org/web/20141208040245/http://theappendix.net/issues/2014/7/the-invention-of-wireless-cryptography
+ |archive-date=2014-12-08
+}}
+</ref>
+
+}} <!-- End of "refs=" -->
+
+==External links==
+{{Commons}}
+* {{cite encyclopedia
+ |url=https://www.britannica.com/topic/Morse-Code
+ |encyclopedia=Encyclopædia Britannica
+ |title=Morse code
+|date=16 October 2023
+ }}
+* {{cite web
+ |title=Morse code
+ |department=Radio Amateur
+ |series=Recreation
+ |website=[[Curlie]].org
+ |url=https://curlie.org/Recreation/Radio/Amateur/Morse_Code/
+}}
+* {{cite web
+ |title=Morse Code resources
+ |website=DXZone.com
+ |url=http://www.dxzone.com/catalog/Operating_Modes/Morse_code/
+}}
+* {{cite web
+ |title=Morse code MP3 practice files
+ |website=starling.us
+ |url=http://starling.us/free/morse
+}} — 200&nbsp;hours of at increasing speeds plus an ASCII-to-CW file generator program.
+* {{cite AV media
+ |title= International Morse code, hand sending
+ |year=1966
+ |publisher=[[U.S. Army]]
+ |medium=training film
+ |website=YouTube
+ |url=https://www.youtube.com/watch?v=R-petiNdCIY
+}} Archived at [https://ghostarchive.org/varchive/youtube/20211211/R-petiNdCIY Ghostarchive]{{cbignore}} and the [https://web.archive.org/web/20120707064749/https://www.youtube.com/watch?v=R-petiNdCIY Wayback Machine]{{cbignore}}:
+* {{cite AV media
+ |title=Technique of hand sending
+ |year=1944
+ |series=Morse code radio operator training
+ |publisher=[[U.S. Navy]]
+ |medium=training film
+ |website=YouTube
+ |url=https://www.youtube.com/watch?v=iC5RQNSSZH0
+| archive-url=https://web.archive.org/web/20120707064836/https://www.youtube.com/watch?v=iC5RQNSSZH0| archive-date=2012-07-07 | url-status=dead}}
+* {{cite web
+ |title=Codes of the World
+ |website=nonstopsystems.com
+ |url=http://www.nonstopsystems.com/radio/pdf-hell/article-hell-codw-sowp.pdf
+}}
+
+{{Morse code}}
+{{Telecommunications}}
+{{character encoding}}
+{{list of writing systems}}
+{{Authority control}}
+
+{{DEFAULTSORT:Morse Code}}
+[[Category:Morse code| ]]
+[[Category:American inventions]]
+[[Category:Latin-script representations]]
+[[Category:1848 introductions]]
+[[Category:Scoutcraft]]
+[[Category:Amateur radio]]

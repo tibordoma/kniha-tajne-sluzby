@@ -17,3 +17,11 @@ Stiahnuté 2026-11-18 do raw/pramene/. Mount Vernon a Clementsova knižnica (Spy
 | wiki-en-Ulm_campaign.wiki | Mack ~72 000 pri Ulme, Napoleon 210 000; Mack sa rozhodol zostať v Ulme, keď sa dozvedel o pochode Bernadotta cez pruský Ansbach; 17. 10. dohoda (Ségur), 20. 10. kapitulácia (pôvodne do 25. 10.), v ten deň Trafalgar | ISTÉ |
 | wiki-en-Peace_of_Pressburg_(1805).wiki, wiki-en-Primate's_Palace,_Bratislava.wiki | 26. 12. 1805, Zrkadlová sieň Primaciálneho paláca; Liechtenstein, Gyulay, Talleyrand; Slavkov 2. 12.; 40 mil. frankov; koniec Svätej ríše rímskej | ISTÉ |
 | wiki-en-The_Spy_(Cooper_novel).wiki, wiki-en-Turn:_Washington's_Spies.wiki | Cooper 1821, Harvey Birch; TURN (AMC 2014 – 2017) podľa Rose 2007 | ISTÉ |
+
+## Doplnky po kontrole Časti II (body B, 2026-11-19)
+| prameň | čo z neho | spoľahlivosť |
+|---|---|---|
+| wiki-en-John_Paulding.wiki | traja milicionári dostali od Kongresu medaily a federálnu penziu 200 dolárov ročne, od štátu New York pôdu; Tallmadge ako poslanec v roku 1817 v Kongrese vystúpil proti zvýšeniu Pauldingovej penzie a spochybňoval ich motívy a dôveryhodnosť; André tvrdil, že im išlo o korisť; Paulding mal hesenský kabát (André si ho mohol pomýliť s lojalistickými „Cowboys“ z De Lanceyho oddielu) | ISTÉ |
+| wiki-en-Benedict_Arnold.wiki | otvorený list „To the Inhabitants of America“ (október 1780) – zdôvodnenie zrady; Briti mu vyplatili 6 315 libier a ročnú penziu | ISTÉ (obsah listu – odpor k spojenectvu s Francúzskom – zo štandardnej literatúry) |
+| wiki-en-James_Armistead_Lafayette.wiki | zotročený muž z Virgínie (majiteľ William Armistead); dvojitý agent pre Lafayetta: u Britov kuriér, správy o Arnoldovi a Cornwallisovi pred Yorktownom; zákon z 1783 oslobodil len tých, čo nosili zbraň – on nie; petícia s Lafayettovým svedectvom (1784), slobodu podpísal guvernér 9. 1. 1787; potom si pridal meno Lafayette | ISTÉ |
+| wiki-en-Invisible_ink.wiki | Plínius: „mlieko“ rastlín (mliečna šťava, tithymalus), Ovídius: mlieko | ISTÉ |

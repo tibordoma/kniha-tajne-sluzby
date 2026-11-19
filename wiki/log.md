@@ -137,3 +137,8 @@
 - Mapy: 1805 (pochod okolo Ulmu, Rýn, Muratov klam), telegram (Western Union cez Galveston), Viedeň (poloha pošty), popisy NY a Lincoln; časová os a mierka plánov aspoň 7 pt.
 - A: všetky jasné opravy v ch05 – ch08 (kód 0075/13040, Painvin, Ochrana, McCarthy, Philby, čierna komora, prešmyk, skratky, slovník, jazyk, sadzba). Kniha 165 strán, bez varovaní.
 - Ďalej: rozhodnutia autora k 35 bodom B.
+
+## [2026-11-19] kontrola | Časť II – body B
+- Autor schválil B okrem B23 (mená → návrh tabuľky „Ľudia Ochrany“) a drift.md (návrhy bodov 6 – 9 poslané na posúdenie).
+- Rešerš: raw/pramene wiki-en Armistead, Greenhow, Molly Maguires, Thalerhof, Pokorny, Tannenberg, Cavell, Schragmüller, Casement, Stolypin, Maugham, Jutland, Carranza, Paulding, Operation Gneisenau, telegraf, Morse, wiki-de Mata Hari → wiki/pramene/kap05 – kap08 (doplnky).
+- typst: ch05 – ch08, styl.typ (karta agenta: pole Povolanie), literatura.bib (ronge1930, kisch1924), mapa 6.1 s hranicami štátov (raw/mapy/ne_50m_admin_1_states_provinces_lines), úloha 8.1 MUNICIA V NOCI. Licencia 08-03: File:Mata-Hari 1915.jpg. wiki/styl/jazyk.md: konvencie z Časti II. Kniha 167 strán, bez varovaní.

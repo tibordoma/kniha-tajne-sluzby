@@ -71,7 +71,7 @@ Keď sa náčelník generálneho štábu Franz Conrad von Hötzendorf dozvedel, 
 
 Ešte v tú noc prišli do Redlovej izby v hoteli Klomser štyria muži: zástupca náčelníka generálneho štábu generálmajor Franz Höfer, šéf Evidenzbüra August Urbański, Maximilian Ronge a vojenský sudca Wenzel Vorlíček. Redl ich čakal a podľa ich svedectva sa už chystal na smrť (obrázok~@fig:klomser-ai).
 
-#slovami-svedka[Alfred Redl delegácii dôstojníkov v hoteli Klomser, noc z 24. na 25. mája 1913, vlastný preklad][
+#slovami-svedka[Alfred Redl delegácii dôstojníkov v hoteli Klomser, noc z 24. na 25. mája 1913, vlastný preklad, porovnaj @ronge1930][
   Viem, prečo páni prichádzajú. Som obeťou nešťastnej vášne. Viem, že som prepadol životom, a prosím o zbraň, aby som mohol svoju existenciu ukončiť.
 ]
 
@@ -95,7 +95,7 @@ Bolo to rýchle a pohodlné riešenie, no malo svoju cenu. Kontrarozviedka priš
 
 == Zámočník z futbalového klubu
 
-V nedeľu ráno odišla do Prahy rýchlikom komisia, ktorá mala prehľadať Redlov byt a zaistiť, čo v ňom zostalo. Redl mal zamknuté dvere, zásuvky aj skrinky a v nedeľu nebolo možné zohnať úradného zámočníka. Podľa toho, čo neskôr rozprával pražský novinár Egon Erwin Kisch, si preto komisia zavolala súkromného zámočníka. Ten mal v ten deň hrať za pražský futbalový klub Sturm dôležitý zápas a kvôli zákazke ho zmeškal (obrázok~@fig:praha-ai).
+V nedeľu ráno odišla do Prahy rýchlikom komisia, ktorá mala prehľadať Redlov byt a zaistiť, čo v ňom zostalo. Redl mal zamknuté dvere, zásuvky aj skrinky a v nedeľu nebolo možné zohnať úradného zámočníka. Podľa toho, čo neskôr rozprával pražský novinár Egon Erwin Kisch, si preto komisia zavolala súkromného zámočníka. Ten mal v ten deň hrať za pražský futbalový klub Sturm dôležitý zápas a pre zákazku ho zmeškal (obrázok~@fig:praha-ai).
 
 #figure(
   placement: auto,
@@ -105,7 +105,7 @@ V nedeľu ráno odišla do Prahy rýchlikom komisia, ktorá mala prehľadať Red
 
 Kisch bol vtedy dvadsaťosemročný reportér nemeckých pražských novín _Bohemia_ a čestný predseda klubu Sturm. Keď sa zámočníka spýtal, prečo zmeškal zápas, dozvedel sa, že musel otvárať byt nejakého dôstojníka, a z jeho rozprávania vyrozumel, že išlo o špionáž aj o súkromný život majiteľa bytu. Kisch si spomenul na krátku správu o plukovníkovi Redlovi, ktorý sa vo Viedni zastrelil, a zvyšok si domyslel. Problém bol v tom, že vojenská cenzúra by správu o zrade nikdy nepustila. Kisch ju preto napísal ako jej vyvrátenie a noviny ju hneď v pondelok uverejnili hrubým písmom na prvej strane.
 
-#z-pramena[Egon Erwin Kisch v pražských novinách _Bohemia_, máj 1913, vlastný preklad][
+#z-pramena[Egon Erwin Kisch v pražských novinách _Bohemia_, máj 1913, vlastný preklad, porovnaj @kisch1924][
   Z vysokého miesta sme boli požiadaní, aby sme vyvrátili chýry, ktoré sa objavili najmä vo vojenských kruhoch, že náčelník štábu pražského zboru plukovník Alfred Redl, ktorý predvčerom vo Viedni spáchal samovraždu, sa dopustil zrady vojenských tajomstiev a špehoval pre Rusko.
 ]
 
@@ -116,25 +116,14 @@ O tom, či sa to naozaj stalo tak, ako Kisch rozprával, sa dnes vedú spory. No
 Redla pochovali 29. mája 1913 na viedenskom Ústrednom cintoríne bez vojenských poct, bez sprievodu a bez jediného dôstojníka. Rakvu niesli zamestnanci mestskej pohrebnej služby a jeho hrob potom zneuctili rozhorčení občania. Komisia v Prahe pritom napriek všetkej dôkladnosti niečo prehliadla. Redlove veci sa po jeho smrti predávali a jeden mladík si kúpil jeho fotoaparát. Keď dal vyvolať film, ktorý v ňom zostal, objavili sa na snímkach prísne tajné vojenské dokumenty, a aj to sa dostalo do novín. Armáda, ktorá chcela zradu pochovať spolu so zradcom, ju nedokázala pochovať ani v jeho fotoaparáte.
 
 #medzitym[
-  Redlov príbeh sa z veľkej časti odohral v Brne a v Prahe. V Brne absolvoval kadetnú školu, v Prahe sídlil štáb VIII. zboru, ktorého náčelníkom bol v posledných mesiacoch života, a mal tam byt aj dom. Egon Erwin Kisch, ktorý prípad vyniesol na svetlo, sa narodil v roku 1885 v Prahe v nemecky hovoriacej židovskej rodine, poznal sa s Franzom Kafkom, priatelil sa s Jaroslavom Haškom a po prvej svetovej vojne sa stal československým občanom. Do dejín žurnalistiky sa zapísal ako „zúrivý reportér“, podľa názvu svojej knihy reportáží z roku 1925. Hašek po vojne opísal tú istú rakúsko-uhorskú armádu, ktorej generálny štáb sa toľko bál škandálu, v~_Osudoch dobrého vojaka Švejka_.
+  Redlov príbeh sa dotkol aj českých krajín. V Brne absolvoval kadetnú školu, v Prahe sídlil štáb VIII. zboru, ktorého náčelníkom bol v posledných mesiacoch života, a mal tam byt aj dom. Egon Erwin Kisch, ktorý prípad vyniesol na svetlo, sa narodil v roku 1885 v Prahe v nemecky hovoriacej židovskej rodine, priatelil sa s Jaroslavom Haškom a po prvej svetovej vojne sa stal československým občanom. Do dejín žurnalistiky sa zapísal ako „zúrivý reportér“, podľa názvu svojej knihy reportáží z roku 1925. Hašek po vojne opísal tú istú rakúsko-uhorskú armádu, ktorej generálny štáb sa toľko bál škandálu, v~_Osudoch dobrého vojaka Švejka_.
 ]
 
 == Čo predal
 
 Keď komisia prehľadala Redlove písomnosti a účty, zľakla sa. Medzi papiermi našla bojový poriadok armády pre vojnu, mobilizačné pokyny pre všetky prípady, opatrenia proti špionáži v Haliči, krycie adresy cudzích generálnych štábov a korešpondenciu so špiónmi. Na Redlovom účte v sporiteľni sa od roku 1905 nahromadilo vyše stošestnásťtisíc korún, a väčšina vkladov prišla od začiatku roka 1907. To nasvedčovalo, že Redl zradzoval dlhšie a vo väčšom, ako pred smrťou priznal.
 
-Rusom podľa všetkého predal takmer všetko, čo v armáde podliehalo utajeniu: mobilizačné plány, počty vojsk, správy z inšpekcií a plány pevností. Dokumenty fotografoval a sám vyvolával. Prezradil im aj rakúskych agentov v Rusku a generálnemu štábu zasa podstrkoval falošné ruské hlásenia, podľa ktorých bola ruská armáda slabšia a pomalšia, než v skutočnosti bola. Poslanec rakúskej ríšskej rady gróf Adalbert Sternberg po vojne tvrdil, že kvôli Redlovi Rakúšania a Nemci v roku 1914 nevedeli o sedemdesiatich piatich ruských divíziách. Podľa rakúskych vyšetrovateľov predával tajomstvá aj talianskej a francúzskej rozviedke.
-
-#karta-agenta(
-  [Alfred Redl],
-  krycie-meno: [Nikon Nizetas (adresát zásielok na pošte)],
-  zil: [1864 – 1913],
-  sluzba: [zástupca šéfa Evidenzbüra a šéf kontrarozviedky (1907 – 1912), potom náčelník štábu VIII. zboru v Prahe],
-  pracoval-pre: [ruskú vojenskú rozviedku, podľa vkladov na jeho účte najneskôr od roku 1905, podľa niektorých autorov už od roku 1903; podľa rakúskych vyšetrovateľov aj Taliansko a Francúzsko],
-  motiv: [peniaze na nákladný život; vydieranie pre homosexualitu, o ktorom sa dlho hovorilo, sa nepotvrdilo],
-  ako-ho-odhalili: [zásielka s peniazmi, ktorú si nevyzdvihol, sa vrátila do Nemecka, nemecká rozviedka upozornila Viedeň a polícia ho čakala na pošte],
-  koniec: [24. mája 1913 si vyzdvihol obálku, v noci sa v hoteli Klomser zastrelil pištoľou, ktorú mu nechali dôstojníci generálneho štábu],
-)
+Rusom podľa všetkého predal takmer všetko, čo v armáde podliehalo utajeniu: mobilizačné plány, počty vojsk, správy z inšpekcií a plány pevností. Dokumenty fotografoval a sám vyvolával. Prezradil im aj rakúskych agentov v Rusku a generálnemu štábu zasa podstrkoval falošné ruské hlásenia, podľa ktorých bola ruská armáda slabšia a pomalšia, než v skutočnosti bola. Poslanec rakúskej Ríšskej rady gróf Adalbert Sternberg po vojne tvrdil, že pre Redla Rakúšania a Nemci v roku 1914 nevedeli o sedemdesiatich piatich ruských divíziách. Podľa rakúskych vyšetrovateľov predával tajomstvá aj talianskej a francúzskej rozviedke.
 
 Ako veľmi Redlova zrada uškodila, je dodnes sporné. Mnohí historici, a z praktikov aj neskorší šéf CIA Allen Dulles, ho pokladali za „arcizradcu“, ktorý prispel k zdrvujúcim porážkam Rakúsko-Uhorska v prvých mesiacoch vojny. Proti tomu stojí niekoľko faktov. Generálny štáb po Redlovom odhalení mnohé plány prepracoval. Rusi aj bez neho dokázali z kapacity železníc odhadnúť, kde sa rakúska armáda zhromaždí. A keď v auguste 1914 rakúsko-uhorská armáda postupovala v Haliči o sto až dvesto kilometrov západnejšie, ako Rusi čakali, prekvapila ich a vyhrala prvé bitky pri Kraśniku a Komarówe. Rusi, zdá sa, verili kúpenému plánu viac, ako mali. Najnovšie štúdie preto Redlov vplyv na priebeh vojny skôr zmenšujú. Pre armádu, ktorá potom utrpela porážky z vlastných chýb, bol však zradca, na ktorého sa dalo všetko zvaliť, veľmi užitočný.
 
@@ -142,19 +131,19 @@ Ako veľmi Redlova zrada uškodila, je dodnes sporné. Mnohí historici, a z pra
   Najrozšírenejšie vysvetlenie Redlovej zrady znie takto: Rusi zistili, že je homosexuál, čo by v armáde aj v spoločnosti tých čias znamenalo koniec kariéry a súd, a vydierali ho. Tento príbeh sa opakoval desaťročia, no historici, ktorí študovali ruské archívy, preň nenašli nijaký doklad. Podľa všetkého sa Redl ponúkol sám, pretože potreboval peniaze, a Rusi o jeho súkromnom živote spočiatku možno ani nevedeli, pretože s ním boli dlho v styku len nepriamo. Mýtus o vydieranom homosexuálovi mal pritom dlhý a zlý život. V roku 1950 ho správa amerického Senátu o homosexuáloch vo vládnych službách uviedla ako „klasický prípad“ vydierania a senátor Joseph McCarthy ju v roku 1952 citoval v prejave proti homosexuálom na ministerstve zahraničia: Redlov prípad vraj dokazuje, že sú ľahkou korisťou vydieračov. Z prípadu zradcu, ktorý zradzoval pre peniaze, sa tak stal argument proti ľuďom, ktorí nezradili nikoho.
 ]
 
-== Strážca, ktorý zradil
-
-Redl nebol posledný šéf kontrarozviedky, ktorý pracoval pre protivníka. Kontrarozviedka je ideálne miesto pre krtka, ako sa v žargóne tajných služieb hovorí agentovi, ktorý roky pracuje vo vnútri cudzej služby. Vidí, koho jeho služba podozrieva, a môže podozrenie odviesť inam. Pozná vlastných agentov na strane protivníka a môže ich prezradiť. A keď sa niečo pokazí, vyšetruje to často on sám. O tridsať rokov neskôr sedel na podobnom mieste v britskej tajnej službe Kim Philby, v 80. rokoch v CIA Aldrich Ames a vo FBI (Federálnom úrade vyšetrovania) Robert Hanssen. Všetci traja mali na starosti práve to, čo zradzovali. O Philbym bude reč v kapitole o Cambridgeskej päťke, o Amesovi a Hanssenovi v kapitole o krtkoch. Z Redlovho prípadu si kontrarozviedky odniesli pravidlo, ktoré sa odvtedy opakuje v každej príručke a ktoré takmer nikto nedodrží: aj ten, kto stráži, musí byť strážený, a život nad pomery je varovanie, nie súkromná vec.
-
-#do-slovnika("krtko")[agent, ktorý roky pracuje vo vnútri cudzej služby, najlepšie na mieste, odkiaľ vidí do jej tajomstiev; často ho získajú až potom, ako do služby vstúpil.]
-
-Maximilian Ronge, ktorý Redla chytil, sa stal hrdinom a urobil kariéru. Za vojny viedol spravodajské oddelenie armádneho velenia a v posledných rokoch monarchie aj celé Evidenzbüro. Po porážkach v Haliči v rokoch 1914 a 1915 však armádu zachvátila špionážna hystéria a vojenské úrady, ktorým podozrenia dodávala aj Rongeova služba, prenasledovali skutočných aj domnelých nepriateľov štátu. Obeťami sa stali aj lojálni Rusíni v Haliči, ktorých podozrievali zo sympatií k Rusku. Na konci vojny dal Ronge zničiť desiatky debien s dokumentmi, a preto na mnohé otázky o jeho službe nikdy nedostaneme odpoveď. Muž, ktorý odhalil zradcu, aby chránil štát, sa stal strážcom štátu, ktorý svojich občanov nechránil.
-
-Rok po Redlovej smrti zastrelil v Sarajeve bosniansky Srb Gavrilo Princip, rakúsko-uhorský poddaný, následníka trónu Františka Ferdinanda a monarchia vyhlásila Srbsku vojnu. Rusko sa postavilo za Srbsko, Nemecko za Rakúsko, Francúzsko za Rusko a Británia po nemeckom vpáde do Belgicka, a do vojny vstúpila celá Európa. Vojna, na ktorú sa tajné služby celé roky pripravovali, prišla. Ukázalo sa v nej, že najväčšie tajomstvá už neputujú v obálkach na pošte, ale vzduchom a po kábloch, a že kto ich dokáže zachytiť a rozlúštiť, môže rozhodnúť viac ako celé armády. Prví to pochopili Briti, a to hneď v prvých hodinách vojny.
-
 #film-box("Plukovník Redl (1985)")[
   Maďarský režisér István Szabó natočil film o Redlovi s Klausom Mariom Brandauerom v hlavnej úlohe. Film získal Cenu poroty na festivale v Cannes a nomináciu na Oscara. S Redlovým skutočným životom však zaobchádza veľmi voľne a inšpiroval sa skôr divadelnou hrou Johna Osborna _Patriot pre mňa_ (1965). Filmový Redl je synom rusínskeho roľníka a za všetko vďačí cisárovi. Kvôli kariére sa ožení a stane sa obeťou intríg na dvore, ktoré ho napokon zničia. Skutočný Redl bol synom železničného úradníka, nikdy sa neoženil a zradil pre peniaze. Film je tak skôr obrazom monarchie, ktorá sa rozpadá na národy a závisť, než príbehom jedného špióna, a ako taký stojí za to.
 ]
+
+== Krtko v kontrarozviedke
+
+Redl nebol posledný šéf kontrarozviedky, ktorý pracoval pre protivníka. Kontrarozviedka je ideálne miesto pre krtka, ako sa v žargóne tajných služieb hovorí agentovi, ktorý roky pracuje vo vnútri cudzej služby. Vidí, koho jeho služba podozrieva, a môže podozrenie odviesť inam. Pozná vlastných agentov na strane protivníka a môže ich prezradiť. A keď sa niečo pokazí, vyšetruje to často on sám. O tridsať rokov neskôr sedel na podobnom mieste v britskej tajnej službe Kim Philby, v 80. rokoch v CIA Aldrich Ames a vo FBI (Federálnom úrade vyšetrovania) Robert Hanssen. Všetci traja mali na starosti práve to, čo zradzovali. O Philbym bude reč v kapitole o Cambridgeskej päťke, o Amesovi a Hanssenovi v kapitole o krtkoch. Z Redlovho prípadu si kontrarozviedky odniesli pravidlo, ktoré sa odvtedy opakuje v každej príručke a ktoré takmer nikto nedodrží: aj vlastných ľudí treba preverovať, a život nad pomery je varovanie, nie súkromná vec.
+
+#do-slovnika("krtko")[agent, ktorý roky pracuje vo vnútri cudzej služby, najlepšie na mieste, odkiaľ vidí do jej tajomstiev; často ho získajú až potom, ako do služby vstúpil.]
+
+Maximilian Ronge, ktorý Redla chytil, sa stal hrdinom a urobil kariéru. Za vojny viedol spravodajské oddelenie armádneho velenia a v posledných rokoch monarchie aj celé Evidenzbüro. Po porážkach v Haliči v rokoch 1914 a 1915 však armádu zachvátila špionážna hystéria a vojenské úrady, ktorým podozrenia dodávala aj Rongeova služba, prenasledovali skutočných aj domnelých nepriateľov štátu. Tisíce ľudí, najmä Rusínov z Haliče, ktorých podozrievali zo sympatií k Rusku, a podobne aj Srbov na juhu monarchie, posielali pred poľné súdy alebo do internačných táborov, často len pre jazyk či vierovyznanie. V tábore Talerhof pri Grazi, kde v rokoch 1914 – 1917 väznili vyše dvadsaťtisíc ľudí z Haliče, zomrela v prvej vojnovej zime na týfus asi tretina väzňov. Na konci vojny dal Ronge zničiť desiatky debien s dokumentmi, a preto na mnohé otázky o jeho službe nikdy nedostaneme odpoveď. Muž, ktorý chytil zradcu, aby chránil štát, napokon prenasledoval aj jeho verných občanov.
+
+Rok po Redlovej smrti zastrelil v Sarajeve bosniansky Srb Gavrilo Princip, rakúsko-uhorský poddaný, následníka trónu Františka Ferdinanda a monarchia vyhlásila Srbsku vojnu. Rusko sa postavilo za Srbsko, Nemecko za Rakúsko, Francúzsko za Rusko a Británia po nemeckom vpáde do Belgicka, a do vojny vstúpila celá Európa. Vojna, na ktorú sa tajné služby celé roky pripravovali, prišla. Ukázalo sa v nej, že najväčšie tajomstvá už neputujú v obálkach na pošte, ale vzduchom a po kábloch, a že kto ich dokáže zachytiť a rozlúštiť, môže rozhodnúť viac ako celé armády. Prví to pochopili Briti, a to hneď v prvých hodinách vojny.
 
 #na-cestach[
   Vo Viedni sa dá prejsť Redlova posledná cesta. Ulica Fleischmarkt leží neďaleko Dómu sv. Štefana a odtiaľ vedie cesta cez starú časť Vnútorného mesta do Herrengasse, kde stál hotel Klomser (mapa~@map:vieden). Redlov hrob na Ústrednom cintoríne už neexistuje. Náhrobok dali odstrániť nacisti v roku 1944 a hrob medzitým znova pridelili, hoci Redlovo telo vraj stále leží na tom istom mieste.

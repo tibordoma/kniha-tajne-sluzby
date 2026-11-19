@@ -20,3 +20,13 @@ Stiahnuté 2026-11-18 do raw/pramene/.
 | wiki-en-The_Protocols_of_the_Elders_of_Zion.wiki | falzifikát, 1903 (Znamja), plagiát Jolyho satiry (1864) a Goedscheho románu; Graves v Times 1921; Radziwiłłová 1921: Golovinskij na pokyn Rachkovského – podiel Ochrany je tvrdenie, nie dôkaz; Burcev svedkom v Berne | ISTÉ |
 | wiki-en-Nihilist_cipher.wiki | nihilistická šifra 80. rokov 19. stor.: Polybiov štvorec + kľúč sčítaný; slabina: čísla > 100; potomkovia u Sorgeho a Footea | ISTÉ (Wikipédia, málo odkazov) |
 | wiki-en-Tap_code.wiki | ťukací kód (už v kap. 2) – nepoužiť znova | – |
+
+## Doplnky po kontrole Časti II (body B, 2026-11-19)
+| prameň | čo z neho | spoľahlivosť |
+|---|---|---|
+| wiki-en-Pyotr_Stolypin.wiki | Stolypinove mimoriadne (poľné vojenské) súdy 1906 – 1909: vyše 3 000 (možno 5 500) popravených; 17. 11. 1907 poslanec Rodičev v Dume – šibenica „Stolypinova kravata“; rozpustil 2. Dumu (1907) a zmenil volebný zákon | ISTÉ |
+| wiki-en-Okhrana.wiki | Osobitná porada pri MVD (1881) – mimoriadne opatrenia, administratívne rozhodnutia (vyhnanstvo bez súdu – štandardná literatúra) | ISTÉ |
+| wiki-en-Rose_O'Neal_Greenhow.wiki | washingtonská spoločenská dáma, šéfka južanskej siete; 9. a 16. 7. 1861 správy Beauregardovi pred Bull Runom, Jefferson Davis jej pripísal zásluhu na víťazstve; Pinkerton ju 23. 8. 1861 zatkol a dal do domáceho väzenia v jej dome na 16. ulici; 1862 väzenie a vyhostenie na Juh | ISTÉ |
+| wiki-en-Molly_Maguires.wiki | obžalobu viedol aj Franklin Gowen (prezident železnice a uhoľnej spoločnosti), svedectvo McParlanda; 1876 – 1878 dvadsať popravených; 1979 guvernér Shapp posmrtne omilostil Johna Kehoea | ISTÉ |
+| wiki-en-Allan_Pinkerton.wiki | abolicionista; 11. 3. 1859 dal Johnovi Brownovi 500 dolárov a lístok do Detroitu | ISTÉ |
+| wiki-en-Plot_of_the_rue_Saint-Nicaise.wiki | „exclusifs“: chemik Chevalier (pokusy s výbušninami, podozrivý z „pekelného stroja“) a pamfletista Metge zatknutí 7. – 8. 11. 1800; Chevalier popravený 11. 1. 1801, hoci stroj nevyrobil; Metge a dvaja priatelia 20. 1. bez dôkazu; 130 jakobínov vyhnaných 4. 1. 1801 | ISTÉ |

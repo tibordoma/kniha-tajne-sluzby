@@ -108,6 +108,18 @@ class Mapa:
                 xs, ys = zip(*[self.p(x, y) for x, y in ln.coords])
                 self.ax.plot(xs, ys, color="#B9CBD8", linewidth=sirka, zorder=3, solid_capstyle="round")
 
+    def hranice_statov(self, krajina="USA", sirka=0.6):
+        """Hranice štátov či provincií (ne_50m_admin_1_states_provinces_lines) – tenká prerušovaná čiara."""
+        for f in nacitaj("ne_50m_admin_1_states_provinces_lines"):
+            if f["properties"].get("ADM0_A3") != krajina:
+                continue
+            g = shape(f["geometry"]).intersection(self.orez)
+            for ln in getattr(g, "geoms", [g]):
+                if ln.geom_type != "LineString" or ln.is_empty:
+                    continue
+                xs, ys = zip(*[self.p(x, y) for x, y in ln.coords])
+                self.ax.plot(xs, ys, color="#A89F92", linewidth=sirka, linestyle=(0, (3, 2)), zorder=2)
+
     def trasa(self, body, farba=CERVENA, sirka=1.6, styl="-", sipka=True, zorder=6):
         """body: zoznam (lon, lat); kreslí sa po hlavnej kružnici medzi bodmi."""
         from pyproj import Geod

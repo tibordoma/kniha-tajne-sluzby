@@ -5,6 +5,7 @@ from mapy import Mapa, CERVENA, TMAVA, TEXT, KOREN
 
 m = Mapa("+proj=tmerc +lon_0=-76.2 +lat_0=39.6 +k=0.9996 +datum=WGS84", (-78.2, 38.6, -73.9, 40.6), velkost=(13, 8.2))
 m.podklad_10m()
+m.hranice_statov("USA")
 m.rieky(["Susquehanna", "Potomac", "Delaware"], mierka="10m", sirka=1.0)
 # plánovaná trasa (Northern Central priamo do Baltimoru, cez deň 23. 2.)
 m.trasa([(-76.88, 40.26), (-76.75, 39.85), (-76.61, 39.30)], farba="#8A8A8A", sirka=1.3, styl="--", sipka=False)
@@ -23,6 +24,9 @@ for lon, lat, t, dx, dy, ha, v in body:
 m.nazov(-76.33, 39.12, "Chesapeake", velkost=7, voda=True)
 m.nazov(-77.35, 39.45, "Maryland", velkost=8, farba=TMAVA)
 m.nazov(-76.0, 40.45, "Pensylvánia", velkost=8, farba=TMAVA)
+m.nazov(-75.42, 38.82, "Delaware", velkost=7.5, farba=TMAVA)
+m.nazov(-74.45, 40.25, "New Jersey", velkost=7.5, farba=TMAVA)
+m.nazov(-77.75, 38.75, "Virgínia", velkost=7.5, farba=TMAVA)
 m.legenda([("skutočná nočná cesta", CERVENA, "-"), ("ohlásená trasa", "#8A8A8A", "--")], poloha="lower right")
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch06", "06-03-mapa-lincoln.svg"))
 print("ok")

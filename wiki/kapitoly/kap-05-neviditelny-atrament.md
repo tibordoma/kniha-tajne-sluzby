@@ -1,6 +1,6 @@
 # Kapitola 5 – Neviditeľný atrament: Washingtonovi špióni a Napoleonov Schulmeister
 
-**Stav:** plán schválený 2026-11-18 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie.
+**Stav:** plán schválený 2026-11-18 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
 **Súbor:** typst/kapitoly/ch05.typ
 **Časť:** II – Vek telegrafu a revolúcií (1775 – 1918), prvá kapitola časti
 **Most dnu (z kap. 4):** „…tajné písmo sa presťahovalo z kancelárií na bojiská… vyzvedači si posielali správy neviditeľným atramentom.“
@@ -34,3 +34,7 @@ AI: 05-10 Woodhull, 05-11 schránka (drobnosť: obálka s chlopňou je anachroni
 Overené a vypustené: podiel Culperovcov na odhalení Arnolda (nedoložené), citát 355 („outwit them all“ – pramene sa líšia), „cisár špiónov“ a „zlato, nie kríž“ (neoverené), detaily seriálu TURN, adresát Washingtonovho listu 1777 (Dayton – neoverené, v texte „jednému zo svojich dôstojníkov“).
 **Most dnu:** z kap. 4 (tajné písmo na bojiská, neviditeľný atrament). **Most von → kap. 6:** Savary a Fouché, polícia obracia remeslo dovnútra; v Amerike súkromní detektívi.
 Kontrola proti drift.md: konce podkapitol dotiahnuté (Schulmeister – Čestná légia, Culper – opatrnosť), Hale × André bez formulky z kap. 1 („závisí od toho, kto rozpráva“ nahradené pointou o zákonoch vojny), na zamyslenie sa pýta na iné ako text, úderné vety zlúčené.
+
+
+## Po kontrole Časti II (2026-11-19)
+Opravy A a B zapracované: milicionári a Tallmadge 1817, Arnoldov list Obyvateľom Ameriky, Hale bez súdu × André súd 14 generálov, James Armistead pred Yorktownom, Ulm skrátený (otázka hneď po scéne), Prešporok v texte namiesto rámčeka Medzitým, Cooper pred „Klam ako zbraň“, krycie mená Culperovcov v úvodzovkách. Scott (meno bez úlohy) čaká na rozhodnutie autora.
