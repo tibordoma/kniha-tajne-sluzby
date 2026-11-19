@@ -247,7 +247,7 @@ class PlanMesta(Mapa):
         for xx in (x, x + metrov):
             self.ax.plot([xx, xx], [y - 25, y + 25], color=TEXT, linewidth=0.8, zorder=10)
         popis = f"{metrov} m" if metrov < 1000 else f"{metrov // 1000} km"
-        self.ax.text(x + metrov / 2, y + 45, popis, ha="center", va="bottom", fontsize=7, color=TEXT, zorder=10)
+        self.ax.text(x + metrov / 2, y + 45, popis, ha="center", va="bottom", fontsize=7.5, color=TEXT, zorder=10)
 
     def popis_ulice(self, lon, lat, text, uhol=0, velkost=6.5):
         x, y = self.p(lon, lat)

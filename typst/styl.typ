@@ -587,8 +587,8 @@
     set par(first-line-indent: 0pt, justify: false)
     grid(
       columns: (1fr, auto),
-      text(size: 6.5pt, weight: "bold", fill: p.darken(30%), tracking: 0.06em, upper[Kde sme v čase]),
-      text(size: 6pt, style: "italic", fill: p.darken(30%))[obdobia dejín spravodajstva],
+      text(size: 7.5pt, weight: "bold", fill: p.darken(30%), tracking: 0.06em, upper[Kde sme v čase]),
+      text(size: 7pt, style: "italic", fill: p.darken(30%))[obdobia dejín spravodajstva],
     )
     v(-0.5em)
     grid(
@@ -601,7 +601,7 @@
           align(center + horizon, text(size: 7pt, weight: if ano { "bold" } else { "regular" },
             fill: if ano { white } else { p.darken(45%) }, hyphenate: false, nazov)))
       })),
-      ..(_obdobia.map(((nazov, od)) => text(size: 5.8pt, fill: p.darken(35%), od))),
+      ..(_obdobia.map(((nazov, od)) => text(size: 7pt, fill: p.darken(35%), od))),
     )
   })
 }

@@ -20,7 +20,7 @@ body = [
 ]
 for lon, lat, t, dx, dy, ha, v in body:
     m.bod(lon, lat, t, dx=dx, dy=dy, ha=ha, velky=v, tucne=v)
-m.nazov(-76.3, 38.85, "Chesapeake", velkost=7, voda=True)
+m.nazov(-76.33, 39.12, "Chesapeake", velkost=7, voda=True)
 m.nazov(-77.35, 39.45, "Maryland", velkost=8, farba=TMAVA)
 m.nazov(-76.0, 40.45, "Pensylvánia", velkost=8, farba=TMAVA)
 m.legenda([("skutočná nočná cesta", CERVENA, "-"), ("ohlásená trasa", "#8A8A8A", "--")], poloha="lower right")
