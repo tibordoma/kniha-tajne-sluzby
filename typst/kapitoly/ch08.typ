@@ -73,7 +73,13 @@ Najzaujímavejšie na telegrame nie je jeho obsah, ale cesta, ktorou putoval. Ne
 
 Nasledujúci deň mal de Grey telegram čiastočne rozlúštený. Nemecký diplomatický kód s číslom 13040 sa používal už roky a lúštitelia ho za ten čas zrekonštruovali do značnej miery. Hall však telegram tri týždne nikomu neukázal. Mal dva problémy. Keby ho zverejnil, Nemci by sa dozvedeli, že Briti čítajú ich kódy, a Američania by sa dozvedeli, že Briti čítajú aj ich vlastnú diplomatickú poštu. Prvého februára Nemecko vyhlásilo neobmedzenú ponorkovú vojnu a 3. februára Spojené štáty prerušili s Nemeckom diplomatické styky. Do vojny však ešte nevstúpili.
 
-Hall medzitým vymyslel krytie. Vedel, že nemecké veľvyslanectvo vo Washingtone poslalo telegram do Mexika obyčajnou obchodnou telegrafnou linkou a že v mexickej telegrafnej kancelárii musí zostať jeho kópia. Britský agent v Mexiku, ktorého pramene označujú len ako „pána H.“, podplatil úradníka a kópiu získal. Bola zašifrovaná starším kódom, ktorý Miestnosť 40 poznala dobre, a navyše ju bolo možné porovnať so záznamom americkej telegrafnej spoločnosti. Briti tak mohli Američanom dokázať pravosť telegramu a zároveň tvrdiť, že ho „kúpili v Mexiku“. Devätnásteho februára ukázal Hall telegram tajomníkovi amerického veľvyslanectva. Ten najprv neveril a pokladal ho za podvrh, potom sa rozzúril. Dvadsiateho tretieho februára odovzdal britský minister zahraničia Arthur Balfour americkému veľvyslancovi kódovaný text, nemecké znenie aj preklad.
+Hall medzitým vymyslel krytie. Vedel, že nemecké veľvyslanectvo vo Washingtone poslalo telegram do Mexika obyčajnou obchodnou telegrafnou linkou a že v mexickej telegrafnej kancelárii musí zostať jeho kópia. Britský agent v Mexiku, ktorého pramene označujú len ako „pána H.“, podplatil úradníka a kópiu získal (obrázok~@fig:telegram). Bola zašifrovaná starším kódom, ktorý Miestnosť 40 poznala dobre, a navyše ju bolo možné porovnať so záznamom americkej telegrafnej spoločnosti. Briti tak mohli Američanom dokázať pravosť telegramu a zároveň tvrdiť, že ho „kúpili v Mexiku“. Devätnásteho februára ukázal Hall telegram tajomníkovi amerického veľvyslanectva. Ten najprv neveril a pokladal ho za podvrh, potom sa rozzúril. Dvadsiateho tretieho februára odovzdal britský minister zahraničia Arthur Balfour americkému veľvyslancovi kódovaný text, nemecké znenie aj preklad.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch08/08-02-telegram.jpg", width: 70%),
+  caption: [Zimmermannov telegram tak, ako ho 19. januára 1917 poslalo nemecké veľvyslanectvo vo Washingtone obchodnou linkou Western Union cez Galveston do Mexika, podpísaný veľvyslancom Bernstorffom. Každé číslo zastupuje slovo alebo slabiku podľa starého kódu 13040. Práve takúto kópiu získal britský agent v Mexiku. Národný archív USA, voľné dielo],
+) <fig:telegram>
 
 Wilson zverejnil telegram 1. marca 1917. Mnohí Američania, najmä tí nemeckého a írskeho pôvodu, si mysleli, že ide o britský podvrh, ktorý má Ameriku zatiahnuť do cudzej vojny, a niektoré noviny to aj písali. Wilson nemohol dokázať opak bez toho, aby prezradil britských lúštiteľov. Problém mu vyriešil sám Zimmermann. Tretieho marca sa ho na tlačovej konferencii americký novinár spýtal, či je telegram pravý, a minister odpovedal: „Nemôžem to poprieť. Je to pravda.“ Neskôr to zopakoval aj v ríšskom sneme. Šiesteho apríla 1917 schválil americký Kongres vyhlásenie vojny Nemecku. Nemecké ministerstvo zahraničia medzitým poslalo svojho veľvyslanca v Mexiku hľadať zradcu medzi vlastnými úradníkmi. Nenašiel ho, pretože žiadny nebol. Myšlienka, že by mohli byť prelomené jeho kódy, Berlínu nenapadla.
 
@@ -84,6 +90,12 @@ Wilson zverejnil telegram 1. marca 1917. Mnohí Američania, najmä tí nemecké
 == Tanečnica, ktorá vraj zradila Francúzsko
 
 Margaretha Geertruida Zelleová sa narodila v roku 1876 v holandskom Leeuwardene. Ako osemnásťročná sa na novinový inzerát vydala za dôstojníka koloniálnej armády o dvadsať rokov staršieho a odišla s ním do Holandskej Východnej Indie, dnešnej Indonézie. Manželstvo bolo nešťastné. Manžel pil a bil ju a jej syn tam zomrel. V roku 1903 prišla sama do Paríža a o dva roky neskôr sa zo dňa na deň stala hviezdou. V Múzeu ázijského umenia Guimet vystúpila s „posvätnými chrámovými tancami“, ktoré si sama vymyslela, a vydávala sa za jávsku princeznú. Volala sa Mata Hari, čo v malajčine znamená „oko dňa“, slnko. Mala mnoho milencov a medzi nimi nechýbali dôstojníci ani bohatí priemyselníci.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch08/08-03-mata-hari.jpg", width: 45%),
+  caption: [Margaretha Zelleová-MacLeodová, Mata Hari, na fotografii z holandského cestovného pasu s jej podpisom a pečiatkou úradu v Haagu. Ako občianka neutrálneho Holandska mohla za vojny cestovať medzi bojujúcimi štátmi. Voľné dielo],
+) <fig:mata-hari>
 
 Keď vypukla vojna, mala Mata Hari takmer štyridsať rokov a jej sláva vyhasínala. Ako občianka neutrálneho Holandska mohla cestovať cez hranice, čo bolo podozrivé samo osebe, a veľa cestovala. Zamilovala sa do mladého ruského kapitána Vadima Maslova, ktorý bojoval vo Francúzsku a v roku 1916 prišiel o oko. Aby ho mohla navštíviť v nemocnici neďaleko frontu, potrebovala povolenie, a to jej sprostredkoval kapitán Georges Ladoux z francúzskej kontrarozviedky. Za povolenie chcel službu: mala sa stať francúzskou agentkou, zviesť nemeckého korunného princa a vyzvedieť od neho nemecké plány. Ponúkol jej za to milión frankov.
 
