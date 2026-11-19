@@ -1,0 +1,65 @@
+[[Datei:Enigma Verkehrshaus Luzern cropped.jpg|miniatur|Die deutsche Schlüsselmaschine Enigma]]
+[[Datei:Der Schlüssel M - Verfahren M Allgemein (MDvNr 32-1) booklet.jpg|miniatur|Schlüsselanleitung zur Enigma&nbsp;– Der [[Schlüssel M|Schlüssel&nbsp;M]]<ref>Oberkommando der Kriegsmarine: ''Der Schlüssel&nbsp;M&nbsp;– Verfahren&nbsp;M Allgemein''. Berlin 1940. Abgerufen: 4.&nbsp;Nov. 2013, S.&nbsp;23. [http://www.cdvandt.org/Marine%20Dv%2032-1.pdf PDF; 0,7&nbsp;MB]</ref>]]
+'''Hans-Thilo Schmidt''' (*&nbsp;[[13. Mai]] [[1888]]; †&nbsp;[[19. September]] [[1943]] in [[Berlin]]), [[Deckname]]n '''„HE“''', '''„Asché“''' und '''„Source D“''', war ein [[Spionage|Spion]], der während der 1930er-Jahre [[Geheimnis]]se über die deutsche [[Rotor-Chiffriermaschine|Schlüsselmaschine]] [[Enigma (Maschine)|Enigma]] an den französischen [[Nachrichtendienst|Geheimdienst]] verkaufte.
+
+== Leben ==
+Hans-Thilo Schmidt wurde als zweiter Sohn des Gymnasialdirektors Rudolf Schmidt und seiner Frau Johanna, geb. Baronin von Könitz, geboren. Er wurde wie sein älterer Bruder [[Rudolf Schmidt (General)|Rudolf]] Offizier. Er war als Offizier im [[Erster Weltkrieg|Ersten Weltkrieg]] im Fronteinsatz und musste die Armee wegen einer Verwundung während eines Gasangriffs verlassen. Hans-Thilo studierte nach dem Militärdienst Chemie, aber in den Jahren nach dem Ersten Weltkrieg war es schwierig, eine Anstellung in diesem Beruf zu finden. Sein Bruder Rudolf verschaffte ihm jedoch später einen zivilen Posten in der Chiffrierstelle des [[Reichswehrministerium]]s der [[Weimarer Republik]].<ref>Ernest R. May: ''Strange Victory: Hitler's Conquest of France'', Verlag	Hill and Wang 2000, ISBN 0809089068, S. 135</ref> 
+
+Dort hatte er Zugang zu geheimen Unterlagen, wie der Gebrauchsanleitung ([[Dienstvorschriften der Wehrmacht|H.Dv.]][[geheim|g.]]13&nbsp;= Heeres-Dienstvorschrift, geheim, Nr.&nbsp;13) und der Schlüsselanleitung (H.Dv.g.14) für die Enigma. Er entschloss sich Anfang 1931 aus finanziellen Gründen zur Kontaktaufnahme zum ''Service de Renseignement'', dem [[Nachrichtendienste Frankreichs|französischen Geheimdienst]]. Der Leiter dieser Stelle, die die Deckbezeichnung „Bolek“ trug, war der französische [[Dienstgrade der französischen Streitkräfte#Subalternoffiziere – Officiers subalternes|''Capitaine'']] (Hauptmann) und spätere [[Dienstgrade der französischen Streitkräfte#Generäle – Officiers généraux|''Général'']] [[Gustave Bertrand]]. Dieser war zunächst misstrauisch und befürchtete, dass Schmidt ein [[Doppelagent]] sein könnte. Dennoch ließ er den Kontakt zu Schmidt nicht abreißen, wobei dafür hauptsächlich einer seiner Mitarbeiter, der französische Agent [[Rodolphe Lemoine]] (1871–1946) mit dem Decknamen „Rex“, zuständig war. Rex [[Dolmetscher|dolmetschte]] auch zwischen Schmidt und Bertrand, weil Schmidt kein Französisch sprach.
+
+Schmidt erhielt die Tarnbezeichnung „HE“. Diese Buchstabenkombination ähnelt in französischer Aussprache dem Wort „''Asché''“, das zu Schmidts Decknamen wurde. Im Oktober 1931 lieferte er die Gebrauchsanleitung und die Schlüsselanleitung an die Franzosen. Darüber hinaus verriet er geheime Schlüsseltafeln, die die Walzenlage, Ringstellung und Steckerverbindungen für die Monate September und Oktober 1932 enthielten. Dies war besonders wertvoll, weil damit zwei [[Quartal]]e abgedeckt wurden. Zu dieser Zeit waren erst drei Walzen (I&nbsp;bis III) bei der Enigma im Einsatz und die Walzenlage wurde nur vierteljährlich gewechselt (dies geschah erst ab Oktober 1936 täglich).
+
+Der französische Geheimdienst leitete die Unterlagen an britische und polnische Stellen weiter. Während Franzosen und Briten nur wenig Nutzen aus diesen Unterlagen ziehen konnten, waren sie für die polnischen [[Kryptoanalytiker|Codeknacker]] um [[Marian Rejewski]] sehr wertvoll, um noch im Jahre 1932 wichtige Einbrüche in die Enigma-Verschlüsselung zu erzielen. So gelang es ihnen, im Nachhinein viele abgehörte verschlüsselte deutsche Funksprüche zu entschlüsseln und, was noch wichtiger war, damit die Verdrahtung der [[Enigma-Walzen|Schlüsselwalzen der Enigma]] zu erschließen.
+
+Schmidt war noch bis 1938 in der inzwischen in Reichskriegsministerium umbenannten Dienststelle tätig. Das von ihm übergebene Material ermöglichte es dem polnischen ''[[Biuro Szyfrów]]'' (deutsch: „Chiffrenbüro“), die erste Generation der Enigma-Maschinen zu [[brechen (Kryptologie)|brechen]]. Die polnische Arbeitsgruppe wurde nach dem Beginn des deutschen [[Überfall auf Polen]] im September 1939 nach Frankreich evakuiert. Ihr Beitrag legte den Grundstein zur [[Entzifferung]] der mit der Enigma verschlüsselten deutschen Funksprüche durch die Briten während des Zweiten Weltkriegs im englischen [[Bletchley Park]]. Schmidt wechselte zum 1. Oktober 1938 zum [[Forschungsamt]], wo er die Leitung der ''Forschungsstelle'' Templin, einer geheimen Funk-Überwachungsstelle, übernahm und weiter für den französischen Geheimdienst tätig war.<ref>[[Paul Paillole]]: ''The Spy in Hitler's Inner Circle: Hans-Thilo Schmidt and the Allied Intelligence Network that Decoded Germany's Enigma'', Casemate 2016, S. 134–135</ref>
+
+Schmidt wurde am 23.&nbsp;März 1943 von seinem Führungsoffizier Lemoine bei Verhören – unter Umständen unter Anwendung von Folter – an die [[Geheime Staatspolizei|Gestapo]] verraten. Lemoine verriet aber nicht, dass die Franzosen Schmidts Unterlagen an Engländer und Polen weitergegeben hatten. Schmidt verhaftete man am 1.&nbsp;April 1943 in Berlin. Er starb durch [[Suizid]] am 19.&nbsp;September 1943 in der Haft durch Gift, das seine Tochter Gisela ihm in die Zelle geschmuggelt hatte.
+
+Sein älterer Bruder [[Rudolf Schmidt (General)|Rudolf Schmidt]] war deutscher Offizier (zuletzt [[Generaloberst#NS-Deutschland bis 1945|Generaloberst]]). Er wurde im Zuge der Spionageaffäre am 10.&nbsp;April 1943 von seinem Kommando abgezogen und nach Deutschland beordert.
+
+== Literatur ==
+
+* [[Friedrich L. Bauer]]: ''Entzifferte Geheimnisse. Methoden und Maximen der Kryptologie.'' 3., überarbeitete und erweiterte Auflage. Springer, Berlin u. a. 2000, ISBN 3-540-67931-6.
+* Gustave Bertrand: ''Énigma ou la plus grande énigme de la guerre 1939-1945''. Librairie Plon, Paris 1973.
+* [[Rudolf Kippenhahn]]: ''Verschlüsselte Botschaften, Geheimschrift, Enigma und Chipkarte''. Rowohlt, Reinbek bei Hamburg 1999. ISBN 3-499-60807-3
+* [[Oberkommando der Wehrmacht]] (OKW):  ''Gebrauchsanleitung für die Chiffriermaschine Enigma''. [[Dienstvorschriften der Wehrmacht|H.Dv.]][[geheim|g.]] 13. Berlin 1937. ISBN 978-37526-6833-9
+* OKW: ''Schlüsselanleitung zur Schlüsselmaschine Enigma''. H.Dv.g. 14. Berlin 1940. ISBN 978-37504-2559-0
+* OKW: ''Allgemeine Schlüsselregeln für die Wehrmacht''. H.Dv.g. 7. Berlin 1944. ISBN 978-37431-9385-7
+* OKW: ''[[Funksignalschlüssel|Signalschlüssel für den Funksignaldienst (Funksignalschlüssel)]]''. M.Dv.Nr. 114. Berlin 1939. ISBN 978-37494-6791-4
+* [[Hugh Sebag-Montefiore]]: ''Enigma – The battle for the code''. Cassell Military Paperbacks, London 2004. ISBN 0-304-36662-5
+
+== Weblinks ==
+* [http://pippick.com/reviews/worldfaceoff/hans_thilo_schmidt.jpg Foto]
+* [http://www.cryptomuseum.com/crypto/enigma/files/schluessel_m.pdf Der Schlüssel&nbsp;M] (PDF; 3,3&nbsp;MB), Scan der Originalvorschrift von 1940
+* [http://wiesel.wlb-stuttgart.de/seekrieg/ultra/wicher.htm Geheimoperation Wicher]
+* [http://pippick.com/reviews/worldfaceoff/worldtimer_faceoff.htm Leben (auf Englisch)]
+* [http://pippick.com/reviews/worldfaceoff/worldtimer_faceoff2.htm Todesumstände (auf Englisch)]
+* <!-- Bitte diesen Link nicht löschen! Er ist zwar leider kommerziell orientiert und enthält bedauerlicherweise schwarze Balken, aber es ist die einzige Stelle, die ich kenne, die authentische Heeresdienstvorschriften als PDF-Dateien zeigt! OS 15.1.2008 --> [http://www.superborg.de/enigma001.htm Verzeichnis geheimer Vorschriften zur Enigma] <!-- Bitte diesen Link nicht löschen! Er ist zwar leider kommerziell orientiert und enthält bedauerlicherweise schwarze Balken, aber es ist die einzige Stelle, die ich kenne, die authentische Heeresdienstvorschriften als PDF-Dateien zeigt! OS 15.1.2008 -->
+* Martin Herzog: [https://www1.wdr.de/radio/wdr5/sendungen/zeitzeichen/hans-thilo-schmidt-100.html ''19.09.1943 - Todestag des Spions Hans Thilo Schmidt''] [[WDR]] [[ZeitZeichen (Hörfunksendung)|ZeitZeichen]] vom 19. September 2018. (Podcast)
+
+== Einzelnachweise ==
+<references />
+
+{{Normdaten|TYP=p|GND=118840096|LCCN=n/85/301614|VIAF=23594795}}
+
+{{DEFAULTSORT:Schmidt, Hansthilo}}
+[[Kategorie:Nachrichtendienstliche Person (Frankreich)]]
+[[Kategorie:Person in Deutschland mit Bezug zur Enigma-Maschine]]
+[[Kategorie:Agent (Nachrichtendienst)]]
+[[Kategorie:Person im Forschungsamt]]
+[[Kategorie:Nachrichtendienstliche Person im Zweiten Weltkrieg]]
+[[Kategorie:NS-Opfer]]
+[[Kategorie:Deutscher]]
+[[Kategorie:Geboren 1888]]
+[[Kategorie:Gestorben 1943]]
+[[Kategorie:Mann]]
+
+{{Personendaten
+|NAME=Schmidt, Hans-Thilo
+|ALTERNATIVNAMEN=
+|KURZBESCHREIBUNG=Spion, der Geheimnisse über die deutsche Enigma-Schlüsselmaschine verkaufte
+|GEBURTSDATUM=13. Mai 1888
+|GEBURTSORT=
+|STERBEDATUM=19. September 1943
+|STERBEORT=[[Berlin]]
+}}
