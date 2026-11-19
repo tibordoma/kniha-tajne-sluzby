@@ -51,6 +51,8 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-19 – drift.md rozšírený o body 6 – 9 (encyklopedické heslo, neistota ako formulka, číslovaná osnova, rámčeky za mostom) a doplnky k bodom 3 – 5; pravidlá zápisu ostávajú (príznak bez vzorovej vety, čítať až po koncepte). – Autor súhlasil.
 - 2026-11-19 – Mená, ktoré v texte nemajú úlohu, ale čitateľ by sa k nim mohol vracať, idú do tabuľky (kap. 6: „Ľudia Ochrany“); ostatné sa vynechajú. – Autor súhlasil.
 - 2026-11-19 – Etalóny podľa typu kapitoly, na kapitolu jeden až dva. Pribudne tretí typ, dokumentárny príbeh 20. storočia; kandidátom je kap. 7 (Redl), etalónom sa stane, keď ju autor prečíta a schváli. – Hlas od kap. 7 driftoval inak ako v staroveku; autor súhlasil s návrhom.
+- 2026-11-19 – Kap. 7 (Redl) je etalón tretieho typu (dokumentárny príbeh 20. storočia). – Autor ju schválil.
+- 2026-11-19 – Kap. 9 a 10 autor prijal; nezávislá kontrola (7 rolí) príde až po dokončení celej Časti III. – Ako pri Časti II.
 ## Obrázky
 - 2026-11-17 – Rastrové AI ilustrácie generuje autor iným modelom podľa promptu v angličtine, ktorý dodá Claude; AI obrázky od autora ostávajú v origináli. – Claude rastrové obrázky negeneruje.
 - 2026-11-17 – Fotografie z Wikimedie ukladať najviac 1000 px na šírku; štandardný náhľad Commons 1280 px je v poriadku a nezmenšuje sa (01-02, 01-05 už zmenšené ostávajú). – Veľkosť PDF; upresnené autorom.
