@@ -33,6 +33,7 @@
 - [[kapitoly/kap-07-redl]] – Plukovník Redl (Nikon Nizetas, hotel Klomser, Kisch); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-08-velka-vojna]] – Veľká vojna (Room 40, Zimmermannov telegram, Mata Hari, Maugham, Painvin); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-09-enigma]] – Enigma (Pyry, Rejewski, Schmidt, Bletchley Park, Turing, U-110, U-559); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-10-umenie-klamu]] – Umenie klamu (Mincemeat, Výbor dvadsiatich, Garbo, Fortitude a armáda duchov, operácia Bernhard, Adolf Burger); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
