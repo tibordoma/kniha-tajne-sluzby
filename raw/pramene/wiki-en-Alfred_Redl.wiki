@@ -1,0 +1,126 @@
+{{Short description|Austro-Hungarian army officer (1864–1913)}}
+{{Distinguish|Alfred Riedl}}
+{{For|the Austrian Olympic judoka|Alfred Redl (judoka)}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox military person
+| honorific_prefix    =
+| name                = Alfred Redl
+| honorific_suffix    = 
+| image               = Redl Alfred.jpg
+| image_size          = 
+| alt                 = 
+| caption             = 
+| native_name         = 
+| native_name_lang    = 
+| birth_name          = 
+| other_names         = 
+| nickname            = 
+| birth_date          = {{birth date|1864|3|14|df=y}}
+| birth_place         = [[Lemberg]], [[Kingdom of Galicia and Lodomeria|Galicia]], [[Austrian Empire]]
+| death_date          = {{Death date and age|1913|5|25|1864|3|14|df=y}}
+| death_place         = [[Vienna]], [[Austro-Hungarian Empire]]
+| burial_place        = 
+| burial_coordinates  = <!-- {{Coord|LAT|LONG|display=inline,title}} -->
+| allegiance          = {{flag|Austria-Hungary}}/{{flag|Russian Empire|Russia}}
+| branch              = {{army|Austria-Hungary}}
+| service_years       = 
+| service_years_label = 
+| rank                = Colonel
+| rank_label          = 
+| units               = 
+| commands            = [[Evidenzbureau]]
+| battles_label       = 
+| battles             = 
+| awards              = 
+| memorials           = 
+| spouse              = <!-- Add spouse if reliably sourced -->
+| relatives           = 
+| children            = 
+| other_work          = 
+| signature           = 
+| signature_size      = 
+| signature_alt       = 
+| module              =  
+}}
+'''Alfred Redl''' (14 March 1864 – 25 May 1913) was an [[Austria-Hungary|Austro-Hungarian]] military officer who rose to head the ''[[Evidenzbureau]]'', the [[counterintelligence]] wing of the [[Austro-Hungarian General Staff|General Staff]] of the [[Austro-Hungarian Army]]. He was one of the leading figures of pre-[[World War I]] [[espionage]]; his term in office was marked by radical innovations and the use of advanced technology to ensnare foreign spies.
+
+Due to the innovations he introduced, Redl's successor, Major [[Maximilian Ronge]], ultimately learned in 1913 that Redl himself was also a highly paid spy, working for the intelligence service of the [[Imperial Russian Army]]. Upon being exposed as a Russian spy, Redl committed [[suicide]].
+
+Redl's [[homosexuality]] was publicized during the investigation, and it has been debated whether his sexuality or the money he received was related to his decision to spy. He may have been  enticed by the material benefits.<ref>{{cite journal |last1=Schindler |first1=John R. |title=Redl—Spy of the Century? |journal=International Journal of Intelligence and CounterIntelligence |date=2005 |volume=18 |issue=3 |pages=483–507 |doi=10.1080/08850600590911981}}</ref> Redl's revelations did not have a significant effect on the course of the war, although the changes by [[Franz Conrad von Hötzendorf|Field Marshal Franz Conrad]] to the attack in August 1914 from eastern to western Galicia did have serious consequences, according to [[Prit Buttar]] and [[Hannes Leidinger]].<ref>{{cite book |last1=Leidinger |first1=Hannes |title=1914: Austria-Hungary, the Origins, and the First Year of World War I |date=2014 |publisher=University of New Orleans Press |isbn=978-1-60801-026-4 |pages=35–53 |chapter-url=https://www.jstor.org/stable/j.ctt1n2txft.5 |chapter=The Case of Alfred Redl and the Situation of Austro-Hungarian Military Intelligence on the Eve of World War I|volume=23 |doi=10.2307/j.ctt1n2txft.5 |jstor=j.ctt1n2txft.5 }}</ref><ref>{{cite web |title=Redl, Alfred {{!}} International Encyclopedia of the First World War (WW1) |url=https://encyclopedia.1914-1918-online.net/article/redl_alfred |website=encyclopedia.1914-1918-online.net |access-date=19 December 2022}}</ref><ref name="Buttar">{{cite book|first=Prit|last=Buttar|pages=79–82|title=Collision of Empires|date=17 June 2014|publisher=Bloomsbury USA |isbn=978-1-78200-648-0}}</ref>
+
+==Early career==
+Alfred Redl was born on 14 March 1864 in the city Lemberg, located in the [[Austrian Empire]] (now the Ukrainian city of [[Lviv]]). He came from a relatively poor family, his father was a railway clerk.
+
+At the age of fifteen Redl entered the Karthaus Military Academy in [[Brno]], as a cadet. In 1883 he graduated as a cadet officer, rated as having had a very good record. He then served with the Infantry Regiment No. 9 stationed in [[Lemberg]] reaching the rank of lieutenant.
+
+Despite lacking the advantages of wealth or family connections, Redl rose quickly within the officer ranks of the [[Austro-Hungarian Army]]. He attended the War School in [[Vienna]], which normally accepted only fifty entrants a year from about a thousand applicants. Acquiring a specialist interest in [[Russian Empire|Russian]] military issues, Redl joined the Intelligence Bureau of the [[Austro-Hungarian General Staff]], and was assigned to the Russian Section in 1900.
+
+==Counter-intelligence work==
+By 1907, Redl had become head of the [[counter-intelligence]] branch of the Intelligence Bureau. Promoted to the rank of colonel, he greatly improved the methods used by the Austro-Hungarian counter-intelligence service, introducing such technological innovations as the use of cameras and primitive recording devices, while creating a database of fingerprint records for [[person of interest|persons of interest]].<ref name="Buttar" /> However, at the same time, Redl himself became a spy for Russia and his subsequent exposure was largely due to the improvements he had developed himself.
+
+==Treason==
+Redl's motives for [[treason]] are still unclear. He may have been caught in a compromising position by Russian agents, because he was [[homosexual]]<ref name="insides">{{Cite book |title=Insides and Outsides: Jewish and Gentile Culture in Germany and Austria |first1=Dagmar C. G. |last1=Lorenz |first2=Gabriele| last2=Weinberger |publisher=Wayne State University Press |isbn=0-8143-2497-5 |page=264 |year=1994 }}</ref> and being exposed as such would have been fatal to his career prospects. In fact, Colonel Nikolai Batyushin of Russian military intelligence, based in [[Warsaw]] ([[Congress Poland]]) at the time, had discovered Redl's homosexuality as early as 1901, information that was used to [[blackmail]] him into revealing classified information. However it has been claimed that recent results from Russian archives do not support this.{{Citation needed|date=February 2025}}
+
+In 1902, Redl reportedly passed a copy of Austro-Hungarian war plans to the Russians. [[Arthur Giesl von Gieslingen|General von Gieslingen]], head of the Intelligence Bureau, delegated Redl himself to investigate the source of this leak. In consultation with his Russian contacts, Redl identified several low-level agents as Russian spies, thereby protecting himself and enhancing his reputation for efficiency.<ref name="Buttar" />
+
+Redl was paid well by the Russian government for his services, and acquired a lifestyle far beyond what his official salary could cover, explained by references to family/inheritance. He owned several expensive automobiles, several apartments in Vienna and a house in Prague. It would appear that there was also a strong element of vanity involved, as well as a taste for danger. A Russian report of 1907 describes Redl as "more sly and false than intelligent and talented", a cynic "who enjoys dissipation". Buttar writes: "It is estimated that the Russians alone paid Redl the equivalent of £2.4 million ($3.8 million) in today’s (2014) currencies, with additional funds from the French and Italians."<ref name="Buttar" />{{rp|p=81}}
+
+From 1903 to 1913, Redl was Russia's leading spy. Before [[World War I]], he provided the Russians with information of Plan III, the entire Austro-Hungarian invasion plan for [[Kingdom of Serbia|Serbia]]. The Russians then informed the Serbian military command about Plan III. As a result, when the Austro-Hungarian Army invaded Serbia, the Serbians were well prepared.<ref>[http://tx.essortment.com/colonelalfredr_rzry.htm Colonel Alfred Redl biography<!-- Bot generated title -->] {{webarchive|url=https://web.archive.org/web/20070630000942/http://tx.essortment.com/colonelalfredr_rzry.htm |date=2007-06-30 }}</ref> Redl not only provided many of his country's military secrets and plans, but he also supplied incorrect estimates of Russian military strength to his own military authorities.
+
+Redl is thought to have sold to Russia one of Austria-Hungary's principal attack plans, along with its [[order of battle]], its [[mobilization]] plans (at a time when mobilization was viewed as one of the critical keys to victory) and detailed plans of Austrian fortifications that were soon overrun by Russia. He is known beyond question to have sent Austro-Hungarian agents into Russia only to sell them out to protect himself. He also had Austro-Hungarian agents within the [[Stavka|Russian Imperial Staff]] but betrayed them too, to be hanged or to commit [[suicide]]. He is also believed to have informed on various Russian officers who contacted Austro-Hungarian intelligence.
+
+== Exposure ==
+In 1912, Redl became chief of staff of the VIII Corps under his old commander, [[Arthur Giesl von Gieslingen]]. When he left the counter-intelligence service, Redl was succeeded by Major [[Maximilian Ronge]], a man trained by Redl himself. Ronge instigated the practice of checking suspicious mail. One suspect envelope – a [[poste restante]] was discovered. It contained a significant amount of money and included references to several addresses known to be used for espionage activities.<ref>[[Janusz Piekalkiewicz]], ''World history of espionage: Agents, systems, operations''.  {{ISBN|978-3-517-00849-3}}</ref>
+
+On 9 May 1913, a duplicate letter with money was posted to the same cover name, "Nikon Nizetas". Police detectives were assigned to monitor the post office and follow whoever claimed it. When the letter was finally claimed on 24 May, police pursued, but lost contact when the person who had picked up the letter left in a taxi. But while the detectives stood wondering what to do, the taxi that the suspect had taken returned. The detectives took the taxi and asked to be driven to the address that the previous customer had been taken to, which turned out to be the Hotel Klomser. During the ride there, they found a pen-knife sheath. Arriving at the hotel, the detectives told the management to ask the guests if any of them had lost the sheath and then waited in the lobby. When a guest arrived to claim it, the detectives recognized their former boss, Colonel Alfred Redl.
+
+Redl was subsequently confronted in his apartment by a party of military officers. In the course of a brief interrogation he admitted selling military intelligence to a foreign power. Field Marshal [[Franz Conrad von Hötzendorf]], the army's Chief of Staff, ordered that Redl was to be left alone with a loaded [[revolver]]. Redl shot himself in the early morning of 25 May 1913.<ref name="MacMillan">{{cite book | url=https://books.google.com/books?id=ZZapAQAAQBAJ | title=The War That Ended Peace: The Road to 1914 | publisher=[[Random House]] | author=MacMillan, Margaret | author-link=Margaret MacMillan | year=2013 | location=[[New York City|New York]] | pages=253 | isbn=978-1-4000-6855-5}}</ref>
+
+== Legacy ==
+Redl's death was regretted both by Emperor [[Franz Josef]], who would have preferred that the colonel avoided dying in [[mortal sin]], and by the intelligence service, which would have preferred to interrogate him on the full extent of his disclosures to the Russians. In the political post-mortem one newspaper noted that "the Redl affair cannot be seen as a private matter. Redl is not an individual but a system. Whilst soldiers elsewhere are taught to love their homelands, lack of patriotism is held to be the greatest military virtue in this unfortunate monarchy. With us military education culminates in all national feeling being driven out of our soldiers&nbsp;... In the Redl affair this spirit has had its revenge. The Austrian and the Hungarian soldiers possess no fatherland; they only have a war lord." {{citation needed|date=August 2026}}
+
+In 1950, U.S. Senator [[Joseph McCarthy]] brought up the case of Alfred Redl in an influential speech at the outset of the [[Lavender Scare]], in which gay employees of the State Department were fired. McCarthy believed the Redl case illustrated that "the pervert is easy prey to the blackmailer", and that therefore homosexuals should be banned from working for the State Department. He claimed that "We're not disturbed about them because of their morals, but because they are dangerous to this country."<ref>{{Cite web |date=1952-02-09 |title=Homosexuals in State Department, 1952 |url=https://www.marquette.edu/library/archives/DC/JRM/JRM_1952_Wheeling_excpt.pdf |website=www.marquette.edu}}</ref>
+
+==In popular culture==
+* Historian [[Robert B. Asprey]] wrote ''The Panther's Feast'' about Redl.
+* [[John Osborne]]'s 1965 play ''[[A Patriot for Me]]'' is based on Redl's story.
+* A summary of Redl's career and its effect on the course of [[World War I]] is provided by [[Dennis Wheatley]] in his historical novel ''The Second Seal'' (1950). Redl's successor, Ronge, also appears as himself – chief of Austro-Hungarian Intelligence. He is trying to foil the attempts of British Intelligence to find out what Austria intends for Serbia in 1914.
+The discovery of Redl’s treason and his subsequent suicide are mentioned towards the end of ''The Strangler’s Waltz'' (2013). After the novel’s two star detectives believe they’ve cracked the case, having found the serial killer, Vienna’s frantic yellow press papers turn their focus to the Redl scandal to feed their readers’ appetite for sensationalist stories.
+* The sixth chapter of the video game ''[[Reverse: 1999]]'' mentions the Alfred Redl scandal
+
+===Films===
+* ''[[Colonel Redl (1925 film)|Colonel Redl]]'' (dir. [[Hans Otto Löwenstein|Hans Otto]], 1925)
+* ''[[The Affair of Colonel Redl]]'' (dir. [[Karl Anton]], 1931)
+* ''[[Espionage (1955 film)|Espionage]]'' (dir. [[Franz Antel]], 1955)
+* ''[[Colonel Redl]]'' (dir. [[István Szabó]], 1985)
+
+== Footnotes ==
+{{Reflist}}
+
+== References ==
+* Georg Markus, ''Der Fall Redl'', 1984. {{ISBN|3-85002-191-2}}
+* [[Robert B. Asprey]], ''The Panther's Feast'', 1959. (Jonathan Cape)
+
+== External links ==
+* [http://www.trivia-library.com/a/world-war-i-russian-spy-col-alfred-redl.htm Col. Alfred Redl]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Redl, Alfred}}
+[[Category:1864 births]]
+[[Category:1913 suicides]]
+[[Category:Military personnel from Lviv]]
+[[Category:Military personnel of the Kingdom of Galicia and Lodomeria]]
+[[Category:Austro-Hungarian Army officers]]
+[[Category:K.u.k. War College alumni]]
+[[Category:People of World War I from Austria-Hungary]]
+[[Category:Austrian gay men]]
+[[Category:Gay military personnel]]
+[[Category:Austrian military personnel who died by suicide]]
+[[Category:Secret service informants of the Russian Empire]]
+[[Category:1913 deaths]]
+[[Category:19th-century Austrian LGBTQ people]]
+[[Category:20th-century Austrian LGBTQ people]]
+[[Category:Suicides in Austria-Hungary]]
+[[Category:Suicides by firearm in Austria]]
+[[Category:Male suicides]]

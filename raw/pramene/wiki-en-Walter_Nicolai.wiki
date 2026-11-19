@@ -1,0 +1,105 @@
+{{Short description|Imperial German intelligence officer (1873–1947)}}
+{{Infobox spy
+| name           = Walter Nicolai
+| image          = Walter nicolai.png
+| caption        = 
+| allegiance     = {{flag| German Empire}}<br/>{{flag|Weimar Republic}}
+| service_branch = [[Abteilung IIIb]]
+| service_years  = 1906–1919
+| rank           = [[General]]
+| operation      = 
+| award          = 
+| code_name1     = 
+| code_name2     = 
+| code_name3     = 
+| code_name4     = 
+| code_name5     = 
+| codename6      = 
+| codename7      = 
+| codenam8       = 
+| codename9      = 
+| birth_name     = 
+| birth_date     = {{Birth date|df=y|1873|8|1}}
+| birth_place    = [[Braunschweig]], [[German Empire| Germany]]
+| death_date     = {{Death date and age|df= y|1947|5|4|1873|8|3}}
+| death_place    = [[Moscow]], [[Soviet Union]]
+| cause          = 
+| burial_place   = 
+| height         = 
+| religion       = 
+| residence      = 
+| parents        = 
+| spouse         = 
+| children       = 
+| occupation     = [[Intelligence officer]]
+}}
+
+General '''Walter Nicolai''' (August 1, 1873 &ndash; May 4, 1947) was the first senior IC{{cn|date=December 2021}} ([[espionage|intelligence]]) [[intelligence officer | officer]] in the [[Imperial German Army]]. He came to run the German [[military intelligence]] service, [[Abteilung IIIb]], and became an important pro-war propagandist in [[German Empire| Germany]] during the [[First World War]] of 1914–1918.<ref>see Höhne and Zolling, p. 286 onwards.</ref> According to Höhne and Zolling, he helped to found the [[German Fatherland Party]]<ref>
+{{cite book
+ |last1             = Zolling
+ |first1            = Hermann
+ |last2             = Höhne
+ |first2            = Heinz
+ |author-link2      = Heinz Höhne
+ |translator-last1  = 
+ |translator-first1 = 
+ |translator-link1  = 
+ |orig-date         = 1971
+ |title             = The general was a spy; the truth about General Gehlen and his spy ring
+ |year              = 1972
+ |url               = https://archive.org/details/generalwasspyth00zoll/page/n9/mode/2up?q=isbn
+ |location          = New York
+ |publisher         = Coward, McCann & Geoghegan
+ |publication-date  = 1972
+ |page              = 290
+ |lccn              = 71187140
+ |access-date       = 9 December 2021
+ |quote             = Wherever Nicolai saw morale threatened, wherever he sensed a desire for peace, he went into the attack. He was behind the formation of the Fatherland Party with its chauvinistic and reactionary programme of conquest [...].
+}} 
+</ref>
+in 1917.
+
+==Early life==
+Nicolai was the son of a [[Prussian Army]] captain and a farmer's daughter in [[Braunschweig]]. In 1893, he selected a military career. He studied from 1901 to 1904 at the War Academy in [[Berlin]]. Shortly before his appointment as Chief of the Intelligence Service of the German High Command, he is known to have taken trips to [[Russian Empire]] and spoke fluent [[Russian language|Russian]]. Nicolai was a [[German nationalist]] and a [[monarchist]], but otherwise considered to be [[apolitical]].<ref>Heinz Höhne: ''Canaris – Patriot im Zwielicht''. p. 149.</ref>
+
+In 1906, Nicolai began his career in [[Abteilung IIIb]] and took command over the [[East Prussia]]n news station in [[Königsberg]].<ref>Heinz Höhne: ''Canaris – Patriot im Zwielicht''. p. 150f.</ref> He built up the news station in Königsberg to a major centre for [[espionage]] against the [[Russian Empire]]. After two years of service in early 1913, he was named the head of [[Abteilung IIIb]], which helped to inform the [[Austro-Hungarian Army]] that Colonel and [[Evidenzbureau]] chief [[Alfred Redl]] was a Russian [[mole (espionage)|mole]].
+
+==First World War==
+Nicolai led the German secret service between 1913 and 1919 and directed Abteilung IIIb intensively during the [[First World War]]. He wrote, "Before each new acquisition, delivery pp. to ask the I.O., what benefits it brings for the war".<ref>Heinz Höhne: ''Canaris – Patriot im Zwielicht''. p. 150.</ref>
+
+Information about Nicolai's employment of [[Mata Hari]] (7 August 1876 – 15 October 1917) can to be found in the so-called [[Friedrich Gempp|Gempp]] Report, which became public only in the 1970s.<ref>A 14-part field report on the German military intelligence service in the First World War, written under the direction of Major General [[Friedrich Gempp]], which was first taken by the US occupying power to [[Washington, DC]], in the [[National Archives and Records Administration]] and was returned to Germany in the mid-1970s. It can be viewed in the Freiburg military archive as machine scripts and microfilms: Bundesarchiv, Abteilung Militärarchiv, https://www.bundesarchiv.de/DE/Navigation/Meta/Ueber-uns/Dienstorte/Freiburg-im-Breisgau/freiburg-im-breisgau.html.</ref> The papers also contain information from former officers of Abteilung III b about the "Agent H 21", who was Mata Hari. The papers prove that she had entered the service of the German Secret Service in late autumn 1915. In May 1916, IIIb chief Nicolai had her asked to come to [[Cologne]]. After a conversation there, he decided to have her trained as an agent and assigned Major Röpell as her [[handler (espionage)|handler]]. Röpell had taught her "on long walks on the outskirts of the city the basics of the agent's job", and an expert in cipher writing practiced "chemical writing" with her. The "training" took seven days. Mata Hari's mission was to reconnoiter the [[Third French Republic]] next offensive plans from Paris, travel through militarily interesting-areas of France and maintain contact with the Kriegsnachrichtenstelle (War Intelligence Office) West in [[Düsseldorf]], whose director was Major Röpell, and the agent headquarters in the German embassy in [[Madrid]], whose director was the [[military attaché]] Major Arnold Kalle. Mata Hari was later reassigned to Captain Hoffmann, who gave her the codename H 21.<ref> Hanne Hieber, "Mademoiselle Docteur", in Cees Wiebes, ''Intelligence and the War in Bosnia 1992–1995'' (Münster LIT 2003), pp. 91–95 (a report about details of [[Elsbeth Schragmüller]]'s agent activities in the Gempp Report).</ref>
+
+In January 1917, Major Kalle transmitted radio messages to Berlin that described the helpful activities of a German spy codenamed H-21, whose biography so closely matched Mata Hari's that it was patently obvious that she had to be the agent.<ref>Norman Polmar & Thomas Allen, ''The Spy Book'' (New York: Random House, 1998), p. 358.</ref> The [[Deuxième Bureau]] intercepted the messages and, from their content, identified H-21 as Mata Hari. The messages were in a code that German intelligence knew to have been broken by the French, which suggests that the messages were intended to cause Mata Hari to be arrested by the French military.<ref>Russel Warren Howe, ''Mata Hari: The True Story'' (New York: Dodd, Mead & Co, 1986), p. 143.</ref> In early 1917, Nicolai had grown very annoyed that Mata Hari had provided him with no intelligence worthy of the name but only Paris gossip about the sex lives of French politicians and generals. He allegedly decided to terminate her employment by covertly exposing her to the French.<ref>Norman Polmar & Thomas Allen, ''The Spy Book'' (New York: Random House, 1998), p. 394.</ref>
+
+Another famous female spy that Nicolai was assigned to was [[Elsbeth Schragmüller]]. For many years, she was invariably known as Mademoiselle Docteur or Fräulein Doktor, her actual name being revealed only in 1945 from German intelligence documents captured by the Allies after the Second World War. In 1915, Nicolai, assigned her as the chief of the ''Kriegsnachrichtenstelle Antwerpen''.<ref>Michael Epkenhans (ed.), ''Geheimdienst und Propaganda im Ersten Weltkrieg. Die Aufzeichnungen von Oberst Walter Nicolai 1914 bis 1918'' (Berlin: de Gruyter Oldenbourg, 2019), pp. 258–261. (In German.)</ref>
+
+When [[Erich Ludendorff]] became first quartermaster general at the end of August 1916, there was an expansion of military intelligence for the military police. Nicolai saw himself as having a relentless will to win and as being a military educator, a supervisor and an initiator of patriotic self-discipline. His officers took part in the promotional work for war bonds, and he helped to found the pro-war and [[militarist]] [[German Fatherland Party]].
+
+==Later life==
+After the end of [[World War I]], Nicolai retired as a colonel. His deputy and then successor in 1920 was Major Friedrich Gempp. Nicolai published two postwar books about his activities.
+
+He was contacted and summoned to Turkey by the [[Turkish Ministry of Foreign Affairs]] in 1925, helped founding of [[National Security Service (Turkey)|National Security Service]] in 1926 and lectured Turkish officers on intelligence.<ref>{{Cite web|url=https://www.mit.gov.tr/ikinci_bolum_A3.html#A3|title=MİLLÎ EMNİYET HİZMETİ RİYÂSETİ (M.E.H./MAH) (1925-1965)}}</ref>
+
+Under [[Nazi Germany]], he belonged to the expert advisory board of the Imperial Institute for the History of the New Germany.<ref>[[Ernst Klee]]: ''Das Kulturlexikon zum Dritten Reich. Wer war was vor und nach 1945''. Fischer, Frankfurt am Main 2007, p. 433.</ref>
+
+After the [[Second World War]], Nicolai was arrested by the Soviet [[SMERSH]] under the personal order of [[Joseph Stalin]],<ref>Official information from Russian government (see the Russian page for sources){{Full citation needed|date=December 2020}}</ref> deported from Germany and interrogated in [[Moscow]]. He died in custody on 4 May 1947 in the hospital of Moscow's [[Butyrka Prison]]. His body was cremated and buried at the necropolis of the [[Donskoy Monastery]] in a [[mass grave]]. It was only in 1999 that Russian military prosecutors formally exonerated Nicolai of all charges.<ref>Jürgen Schmidt: [http://www.tagesspiegel.de/politik/div/;art771,1972413 ''Spionage: Mata Haris erfolgloser Chef''], Tagesspiegel, 7. Oktober 2001</ref>
+
+== Citations ==
+{{reflist}}
+
+== General and cited references ==
+* {{Cite book |last1=Höhne |first1=Heinz |author1-link=Heinz Höhne |last2=Zolling |first2=Hermann |year=1972 |orig-year=1971 (German edition) |title=The General Was a Spy |url=https://archive.org/details/generalwasspyth00zoll |url-access=registration |translator=Martin Sicker and Warburg Limited |location=New York |publisher=Coward, McCann & Geoghegan}} (Published in Germany as ''Pullach Intern'', 1971, Hoffman and Campe Verlag, Hamburg.)
+
+{{Authority control}}
+
+{{DEFAULTSORT:Nicolai, Walter}}
+[[Category:1873 births]]
+[[Category:1947 deaths]]
+[[Category:German Army personnel of World War I]]
+[[Category:German Fatherland Party politicians]]
+[[Category:German people who died in Soviet detention]]
+[[Category:Military personnel from Braunschweig]]
+[[Category:People from the Duchy of Brunswick]]
+[[Category:Soviet rehabilitations]]
+[[Category:Spymasters]]
+[[Category:World War I spies for Germany]]

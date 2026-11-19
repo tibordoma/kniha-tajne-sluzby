@@ -15,7 +15,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 ## Časť II – Vek telegrafu a revolúcií (1775 – 1918)
 5. Neviditeľný atrament – Washingtonovi špióni a Napoleonov Schulmeister ✔ napísaná
 6. Tajná polícia a súkromní detektívi – Fouché, cárska Ochrana, Pinkerton ★ ✔ napísaná
-7. ★ Plukovník Redl – špión, ktorý predal monarchiu (Viedeň 1913)
+7. ★ Plukovník Redl – špión, ktorý predal monarchiu (Viedeň 1913) ✔ napísaná
 8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách
 
 ## Časť III – Vojna mozgov (1918 – 1945)

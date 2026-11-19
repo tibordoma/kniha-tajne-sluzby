@@ -1,6 +1,6 @@
 # Kapitola 7 – Plukovník Redl: špión, ktorý predal monarchiu (Viedeň 1913)
 
-**Stav:** plán poslaný autorovi 2026-11-18, čaká na schválenie.
+**Stav:** plán schválený 2026-11-19 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie.
 **Súbor:** typst/kapitoly/ch07.typ
 **Časť:** II – Vek telegrafu a revolúcií
 **Most dnu (z kap. 6):** dve obálky s peniazmi na viedenskej pošte (1913), kontrarozviedka čaká, kto si po ne príde.
@@ -23,3 +23,12 @@ AI (16 : 9): pošta 1913 s detektívmi, hotel Klomser v noci (dôstojníci a rev
 
 ## Overiť pri rešerši
 Dátumy (24./25. 5. 1913), kto bol na pošte, Nicolai a nemecká strana, presné obálky a sumy, Redlove funkcie a roky, jeho metódy, hotel Klomser (Herrengasse 19?), dôstojníci (Höfer, Urbański, Vorlíček?), samovražda, Kisch a zámočník Wagner (futbal, Sturm), čo naozaj predal (Plán III?), Rusko (Batiušin), pochybnosti historikov, film 1985.
+
+## Ako je napísaná (2026-11-19)
+Podkapitoly: Nikon Nizetas · Muž, ktorý chytal špiónov · Noc v hoteli Klomser · Zámočník z futbalového klubu · Čo predal · Strážca, ktorý zradil. Okolo 3 600 slov (kratšia – pramene o Redlovi sú skromnejšie a sporné veci sa nerozpisujú).
+Prvky: časová os, plán Viedne (OSM, nastroje/mapa_ch07_vieden.py), ako to fungovalo (poste restante a kontrola pošty), čo by ste usúdili vy (varovanie z Petrohradu 1909 – vyšetrovanie dostal Redl), slovami svedka (Redl v hoteli Klomser), z prameňa (Kischovo „vyvrátenie“), medzitým u nás (Brno, Praha, Kisch, Hašek), karta agenta, mýtus (vydieranie pre homosexualitu; McCarthy 1950), film-box Szabó 1985, na cestách, na zamyslenie (ututlať zradu?), zhrnutie. Do slovníka: poste restante.
+Zmeny oproti plánu: „Opernball 13“ vypustené (v prameňoch je adresát Nikon Nizetas); kniha-box nahradený rámčekom z prameňa (Kisch) a medzitým u nás.
+AI: 07-10 pošta, 07-11 Klomser, 07-12 pražský byt (bankovky vyzerajú ako doláre – drobnosť).
+Overené a vypustené: dĺžka čakania (pramene: 2 týždne až vyše mesiaca → „celé týždne“), čas vyzdvihnutia, mužstvo prehralo, čo presne našli v byte, čakanie dôstojníkov na ulici, Rongeovo porovnávanie rukopisu.
+**Most dnu:** z kap. 6 (obálky na viedenskej pošte). **Most von → kap. 8:** Sarajevo, tajomstvá vzduchom a po kábloch.
+Kontrola proti drift.md: konce podkapitol (dedičstvo, fotoaparát) dotiahnuté pointou; úderné začiatky zlúčené.

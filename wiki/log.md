@@ -119,3 +119,8 @@
 - Medzitým u nás vypustené (bez doloženého prepojenia), ťukací kód nahradený nihilistickou šifrou (ťukanie už je v kap. 2).
 - Tri obrázky (Fouché, Antietam, Volck) dodal autor – Commons sťahovanie blokovalo. Kniha 137 strán, bez varovaní. Rámček Kniha a skutočnosť zostáva deliteľný (nedeliteľný spôsoboval nekonvergenciu sadzby).
 ## [2026-11-18] plán | Kap. 7 Plukovník Redl – plán a 3 prompty (16 : 9) poslané autorovi.
+
+## [2026-11-19] kapitola | Kap. 7 Plukovník Redl
+- Autor poslal 3 AI ilustrácie a „pokračuj“ → plán schválený.
+- Rešerš: Wikipédia de/en (Redl, Evidenzbüro, Ronge, Kisch, Nicolai, film Oberst Redl). „Opernball 13“ sa v prameňoch nenašlo – adresát Nikon Nizetas. wiki: pramene/kap07, osoby/redl.
+- typst: ch07.typ, main.typ; plán Viedne z OSM (raw/mapy/osm/wien-centrum.geojson, Wien.osm.pbf z BBBike).
