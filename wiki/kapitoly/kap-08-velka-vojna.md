@@ -1,6 +1,6 @@
 # Kapitola 8 – Veľká vojna: Room 40, Zimmermannov telegram, Mata Hari a Somerset Maugham v službách
 
-**Stav:** plán poslaný autorovi 2026-11-19, čaká na schválenie.
+**Stav:** plán schválený 2026-11-19 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie.
 **Súbor:** typst/kapitoly/ch08.typ
 **Časť:** II – Vek telegrafu a revolúcií (posledná kapitola časti)
 **Most dnu (z kap. 7):** Sarajevo; tajomstvá už neputujú v obálkach, ale vzduchom a po kábloch.
@@ -22,3 +22,11 @@ Prvky: časová os (svetové vojny), mapa (prestrihnuté káble a cesty Zimmerma
 AI (16 : 9): miestnosť 40 v noci (1917), loď Alert pretína káble (1914), zatknutie Maty Hari v hoteli (1917), Maugham vo švajčiarskom hoteli.
 
 Po tejto kapitole: nezávislá kontrola Časti II všetkými siedmimi rolami (podľa rozhodnutí).
+
+## Ako je napísaná (2026-11-19)
+Podkapitoly: Prestrihnuté káble · Miestnosť 40 · Telegram do Mexika · Tanečnica, ktorá vraj zradila Francúzsko · Spisovateľ vo Švajčiarsku · Vojna lúštiteľov. Okolo 4 300 slov.
+Prvky: časová os (svetové vojny), mapa 8.1 cesty telegramu (nastroje/mapa_ch08_telegram.py), ako to fungovalo (kód s preklíčovaním), z prameňa (text telegramu), vedeli ste (strojopis 2005), karta agenta Mata Hari, mýtus (femme fatale), film-box Garbo 1931, medzitým u nás (Voska, Maffie), kniha-box Ashenden, Vyskúšajte si 8.1 (ADFGX, kľúč VLAK → UTOK RANO), na cestách, na zamyslenie (rozlúštená správa ako dôkaz na súde), zhrnutie. Do slovníka: rádiový odposluch (SIGINT), preklíčovanie.
+Overené a vypustené: Dumba a Voska (nedoložené), Maughamove výroky a spálené poviedky, Painvinova strata váhy, „Chcete priviesť Ameriku do vojny?“.
+AI: 08-10 Miestnosť 40, 08-11 káble, 08-12 Mata Hari (za oknom Júlový stĺp – drobnosť), 08-13 Maugham (Ženevské jazero vyzerá ako Lucernské – drobnosť).
+**Most von → kap. 9:** GC&CS, Denniston, Bletchley; Nemci a Enigma.
+Kontrola proti drift.md: na zamyslenie sa nepýta na to isté ako záver podkapitoly o Hallovi; úderné vety zlúčené.

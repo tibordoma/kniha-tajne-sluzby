@@ -1,0 +1,59 @@
+{{Short description|British Presbyterian minister and cryptographer (1871–1930)}}
+{{Use dmy dates|date=August 2022}}
+{{Infobox person
+| name          = William Montgomery
+| image         = 
+| alt           = 
+| caption       = 
+| birth_name    = 
+| birth_date    = 1871
+| birth_place   = [[Liverpool]]<ref name="Liz">{{cite book|author=Michael Mullin|title=Design By Motley|year=1996|url=https://books.google.com/books?id=cVqUizkMUrEC&pg=PA24|page=23|publisher=Associated University Presse |isbn=9780874135695}}</ref>
+| death_date    = {{Death date and given age|df=yes|1930|10|07|59}}<ref name="StJohns">{{cite web|url=https://www.joh.cam.ac.uk/sites/default/files/Eagle/Eagle%20Volumes/1930s/1931/Eagle_1930_Michaelmas.pdf|title=The Eagle|year=1930}}</ref>
+| death_place   = [[Chelsea, London|Chelsea]]<ref>{{Cite web|url=https://www.freebmd.org.uk/cgi/information.pl?cite=d5fmnk4E5DSGyLD262%2FSLA&scan=1|title=Index entry|accessdate=12 November 2020|work=FreeBMD|publisher=ONS}}</ref>
+| other_names   = 
+| occupation    = 
+| education = [[University of London]]<br>[[St John's College, Cambridge]]<ref name="Liz" /><ref name="StJohns" />
+| years_active  = 
+| known_for     = [[Zimmermann Telegram]]
+| notable_works = 
+| spouse = Marta Corbett<ref name="Liz" />
+| children = [[Elizabeth Montgomery (designer)|Elizabeth Montgomery]]<ref name="Liz" />
+}}
+
+'''Rev. William Montgomery''' (1871–1930) was a [[Presbyterian]] minister and a [[United Kingdom|British]] [[Cryptanalysis|codebreaker]] who worked in [[Room 40]] during [[World War I]].
+
+Montgomery and [[Nigel de Grey]] deciphered the [[Zimmermann Telegram]], which helped bring the [[United States|U.S.]] into World War I. At this time (1917), Montgomery was 45.
+
+He was an authority on [[Augustine of Hippo]] and a translator of [[theology|theological]] works from German. No work, it was said, had ever been so idiomatically and yet so faithfully rendered as his translation of [[Albert Schweitzer]]'s ''Quest of the Historical Jesus'', published in 1914.<ref>{{cite book
+|author=Tuchman, Barbara Wertheim
+|authorlink=Barbara W. Tuchman
+|title=The Zimmermann telegram
+|publisher=Ballantine Books
+|location=New York
+|year=1985
+|isbn=0-345-32425-0
+|url-access=registration
+|url=https://archive.org/details/zimmermanntelegr00barb_0
+}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Librivox author |id=6870}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Montgomery, William}}
+[[Category:British people of World War I]]
+[[Category:Signals intelligence of World War I]]
+[[Category:20th-century cryptographers]]
+[[Category:British cryptographers]]
+[[Category:20th-century British Presbyterian ministers]]
+[[Category:1871 births]]
+[[Category:1930 deaths]]
+[[Category:Alumni of St John's College, Cambridge]]
+
+{{Crypto-bio-stub}}
+{{UK-mil-bio-stub}}
+{{UK-scientist-stub}}

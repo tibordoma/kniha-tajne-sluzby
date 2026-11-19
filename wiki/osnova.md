@@ -16,7 +16,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 5. Neviditeľný atrament – Washingtonovi špióni a Napoleonov Schulmeister ✔ napísaná
 6. Tajná polícia a súkromní detektívi – Fouché, cárska Ochrana, Pinkerton ★ ✔ napísaná
 7. ★ Plukovník Redl – špión, ktorý predal monarchiu (Viedeň 1913) ✔ napísaná
-8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách
+8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách ✔ napísaná – Časť II hotová
 
 ## Časť III – Vojna mozgov (1918 – 1945)
 9. Enigma – Poliaci, Bletchley Park a Turing

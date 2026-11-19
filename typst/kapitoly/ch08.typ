@@ -1,0 +1,187 @@
+#import "@preview/bookly:5.3.0": *
+#import "../styl.typ": *
+
+= Veľká vojna: Miestnosť 40, Zimmermannov telegram, Mata Hari a Somerset Maugham
+
+#casova-os("svetové vojny")
+
+#uvodna-scena[
+  V stredu 17. januára 1917 ráno sa v starej budove britskej Admirality v Londýne, v kancelárii s oknami do uzavretého dvora, skláňali dvaja muži nad telegramom, ktorý nemal byť nikdy prečítaný. Na papieri boli len stĺpce čísel. Nigel de Grey, útly tridsaťročný vydavateľ, ktorému kolegovia hovorili plch, vypisoval nad čísla slová, ktoré už poznali. Reverend William Montgomery, presbyteriánsky duchovný a prekladateľ nemeckej teológie, listoval v ručne písanom slovníku, ktorý lúštitelia za dva roky zostavili z tisícok zachytených správ. Telegram poslal nemecký minister zahraničných vecí Arthur Zimmermann svojmu veľvyslancovi v Mexiku. Mnohé čísla zostávali prázdne, no slová, ktoré sa medzi nimi objavovali, stačili. Neobmedzená ponorková vojna. Spojenectvo. Mexiko. Texas, Nové Mexiko, Arizona. Japonsko. De Grey vstal, vzal papier a išiel za šéfom námornej rozviedky.
+]
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch08/08-10-room40-ai.jpg", width: 100%),
+  caption: [Ako to mohlo vyzerať: Nigel de Grey a reverend William Montgomery lúštia v Miestnosti 40 Zimmermannov telegram. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:room40-ai>
+
+Telegram, ktorý v to ráno začali skladať, dnes historici pokladajú za najväčší britský spravodajský úspech prvej svetovej vojny a za jeden z prvých prípadov, keď zachytená a rozlúštená správa zmenila dejiny sveta. O necelé tri mesiace neskôr vyhlásili Spojené štáty Nemecku vojnu. Nikto z dvoch mužov v kancelárii pritom nebol vyzvedač. Nikam sa neprezliekali, nikoho nepodplácali a za nepriateľské línie sa nedostali. Sedeli pri stole v Londýne a počúvali.
+
+Prvá svetová vojna bola vojnou, v ktorej sa tajomstvá prvý raz vo veľkom posielali vzduchom. Rádio umožnilo veliteľom hovoriť s loďami na mori a s armádami stovky kilometrov ďaleko, no každý, kto mal anténu, ich mohol počúvať tiež. Táto kapitola rozpráva o tom, ako sa z počúvania stala zbraň, o Britoch, ktorí prestrihli nepriateľovi káble a potom čítali jeho správy, a o telegrame, ktorý priviedol do vojny Ameriku (mapa~@map:telegram). Potom sa pozrieme na najslávnejšiu vyzvedačku vojny, o ktorej vieme oveľa menej, ako si myslíme, a na spisovateľa, ktorý zo svojej tajnej služby urobil literatúru. Skončíme pri francúzskom profesorovi, ktorý za dvadsaťšesť hodín zachránil Paríž.
+
+#mapa(
+  image("../obrazky/ch08/08-01-mapa-telegram.svg", width: 100%),
+  [Ako putoval Zimmermannov telegram v januári 1917 (zjednodušene). Všetky káblové cesty viedli cez britské uzly a končili v Miestnosti 40. Podklad: Natural Earth, voľné dielo],
+  placement: auto,
+) <map:telegram>
+
+#minitoc
+
+== Prestrihnuté káble
+
+Briti sa na vojnu s Nemeckom pripravovali roky a jeden z ich plánov bol nenápadný. V roku 1911 výbor pre obranu ríše rozhodol, že v prípade vojny sa nemecké podmorské telegrafné káble musia zničiť. Krátko po polnoci 5. augusta 1914, len pár hodín po tom, ako Británia vyhlásila Nemecku vojnu, vyplávala do Lamanšského prielivu britská káblová loď Alert. Jej posádka vyťahovala z morského dna jeden kábel za druhým a pretínala ich (obrázok~@fig:kable-ai). Do rána bolo prerušených všetkých päť nemeckých káblov, ktoré viedli cez Atlantik, a čoskoro aj šesť káblov medzi Britániou a Nemeckom.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch08/08-11-kable-ai.jpg", width: 100%),
+  caption: [Ako to mohlo vyzerať: posádka britskej káblovej lode Alert pretína v auguste 1914 nemecký podmorský kábel. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:kable-ai>
+
+Nemecko tým nestratilo spojenie so svetom, ale stratilo spojenie, ktoré mohlo považovať za vlastné. Správy do Ameriky, do kolónií, na veľvyslanectvá a lodiam na mori odteraz musel nemecký generálny štáb aj ministerstvo zahraničia posielať buď rádiom, ktoré mohol zachytiť ktokoľvek, alebo cez káble neutrálnych krajín, ktoré takmer všetky prechádzali cez britské územie. Briti tak nemuseli nič kradnúť. Nemecké tajomstvá im začali prichádzať samy. Stačilo ich zachytiť a prečítať.
+
+#do-slovnika("rádiový odposluch (SIGINT)")[získavanie informácií zachytávaním a lúštením cudzích rádiových, telegrafných a neskôr aj elektronických správ; anglická skratka znamená _signals intelligence_.]
+
+V prvých týždňoch to však nikto nevedel. Zachytené správy prichádzali na Admiralitu a nikto netušil, čo s nimi. Boli to rady písmen a čísel, kódované a navyše šifrované, a britské námorníctvo nemalo jediného človeka, ktorý by sa lúšteniu venoval. Takto sa začala jedna z najúspešnejších spravodajských služieb dejín: z bezradnosti a z náhody.
+
+== Miestnosť 40
+
+Šéf námornej rozviedky admirál Henry Oliver sa so zachytenými správami obrátil na priateľa, sira Alfreda Ewinga. Ewing bol riaditeľom námorného vzdelávania, bývalým profesorom inžinierstva, rozumel rádiu a zo záľuby si vymýšľal šifry. Vojna sa mala skončiť do Vianoc a vzdelávanie nebolo prioritou, takže mal čas. Do pomoci zavolal učiteľov z námorných kadetských škôl, ktorí mali práve prázdniny, a neskôr aj klasických filológov, jazykovedcov a ľudí, ktorí čosi vedeli o nemčine. Spočiatku sedeli v Ewingovej kancelárii, a keď prišla návšteva v bežných veciach, schovávali sa v izbe jeho sekretárky. Šiesteho novembra 1914 sa presťahovali do miestnosti číslo 40 v starej budove Admirality a podľa nej dostali meno, ktoré si ponechali aj vtedy, keď sa rozrástli do ďalších kancelárií.
+
+Prvý veľký prielom im nepriniesla matematika, ale ruskí spojenci. Dvadsiateho šiesteho augusta 1914 uviazol nemecký ľahký krížnik Magdeburg v hmle na plytčine pri ostrove Odensholm pri pobreží Estónska, ktoré vtedy patrilo Rusku. Posádka ho chcela vyhodiť do vzduchu, no hmla sa rozplynula a priblížili sa ruské krížniky. Rusi na palube našli tri zo štyroch výtlačkov signálnej knihy cisárskeho námorníctva, takzvanej SKM, aj mapu Baltu rozdelenú na kódované štvorce. Dva výtlačky si nechali a tretí, s číslom 151, poslali spojencom do Británie. V októbri prišla druhá kódová kniha, ktorú Austrálčania zabavili na nemeckom obchodnom parníku Hobart, a krátko nato tretia, ktorú vylovila z mora britská rybárska loď po potopení nemeckého torpédového člna pri holandskom ostrove Texel.
+
+#ako-to-fungovalo[
+  Nemecké námorníctvo nepoužívalo len kód, ale kód s preklíčovaním. Signálna kniha SKM obsahovala vyše tridsaťštyritisíc pokynov a viet, od „nepriateľ na dohľad“ po hlásenia o počasí, a každý mal svoju trojicu písmen. To bol kód, ktorý sme poznali už pri nomenklátoroch. Kto mal knihu, vedel ho prečítať. Nemci však skupiny písmen ešte raz zašifrovali podľa kľúča, ktorý sa pravidelne menil, napríklad zámenou písmen podľa tabuľky. Kódová kniha bez kľúča bola preto spočiatku takmer na nič. Briti z nej dostávali nezmysly, kým si neuvedomili, že správy sú ešte raz zašifrované. Kľúč potom prelomili zo série očíslovaných správ jednej nemeckej vysielačky a odvtedy dokázali nový kľúč odhaliť obyčajne za tri či štyri dni. Diplomatické kódy fungovali podobne, len namiesto písmen používali čísla: každé slovo alebo slabika mali svoje štvor- či päťmiestne číslo a tie sa dali ďalej šifrovať. Prednosťou takého systému je, že aj keď nepriateľ ukoristí knihu, bez kľúča mu nepomôže. Slabinou je, že kniha sa mení len zriedka, pretože jej vytlačenie a rozoslanie trvá mesiace, a lúštiteľ, ktorý ju raz má, potrebuje rozlúštiť už len kľúč.
+]
+
+#do-slovnika("preklíčovanie")[dodatočné zašifrovanie správy, ktorá už bola zakódovaná podľa kódovej knihy; aj nepriateľ, ktorý má knihu, ju bez kľúča neprečíta.]
+
+V novembri 1914 sa šéfom námornej rozviedky stal kapitán William Reginald Hall, syn prvého šéfa tej istej služby. Pre zdravie musel odísť z velenia na mori a z kancelárie urobil vlastnú bojovú loď. Kvôli tiku, pre ktorý často žmurkal, mu vraj hovorili „Blinker“, žmurkač. Americký veľvyslanec v Londýne o ňom písal, že je to „jasný prípad génia“, a jeho tajomník, že je to úžasný človek, ale „najchladnokrvnejší, akého kedy stretol: zjedol by vám srdce a vrátil vám ho“. Do Miestnosti 40 prichádzali ľudia, ktorí by inak nikdy nevkročili do budovy Admirality: profesori klasickej filológie, archeológovia, vydavatelia aj kňazi. Medzi nimi boli aj Alfred Dillwyn Knox a Alastair Denniston, o ktorých bude reč aj v ďalšej vojne.
+
+Miestnosť 40 podľa odhadov rozlúštila za vojny okolo pätnásťtisíc nemeckých správ. Vďaka nej britské loďstvo vedelo, keď nemecká flotila vyplávala na more, a stretlo sa s ňou v roku 1915 pri Dogger Banke a v roku 1916 pri Jutsku. Úspech mal však jednu slabinu, ktorú si Admiralita spôsobila sama. Lúštitelia smeli správy rozlúštiť, ale nesmeli ich vykladať, to bola výsada námorných dôstojníkov operačného oddelenia. Ľudia, ktorí vedeli o nemeckom námorníctve najviac, tak nesmeli povedať, čo si o tom myslia, a dôstojníci, ktorí rozhodovali, niekedy nerozumeli, čo čítajú. Správy sú len polovica spravodajstva. Druhou polovicou je človek, ktorý im porozumie, ako sme videli už pri Ramessovi v prvej kapitole.
+
+Hall vedel z rozlúštených správ aj to, čo sa netýkalo mora. V apríli 1916 sa z nemeckých telegramov dozvedel, že Nemci posielajú do Írska loď so zbraňami pre povstalcov a že sa chystá povstanie. Loď zadržali a írskeho vodcu Rogera Casementa zatkli, keď vystúpil z nemeckej ponorky na pobreží. O povstaní však Hall svojich nadriadených informoval tak, aby neprezradil, odkiaľ to vie, a keď sa správa dostala k vláde, nik jej celkom neveril. O niekoľko dní vypuklo v Dubline Veľkonočné povstanie. Hall už vtedy riešil otázku, ktorá sprevádza spravodajcov dodnes: čo má väčšiu cenu, informácia, alebo tajomstvo, že ju máme.
+
+== Telegram do Mexika
+
+Na začiatku roka 1917 sa nemecké velenie rozhodlo pre krok, o ktorom vedelo, že je riskantný. Od 1. februára chcelo vyhlásiť neobmedzenú ponorkovú vojnu a potápať bez varovania každú loď v okolí Británie, aj loď neutrálnych krajín. Rátalo s tým, že Británia, odrezaná od dovozu, sa do niekoľkých mesiacov vzdá. Rátalo aj s tým, že Spojené štáty, ktorých lode budú klesať ku dnu, pravdepodobne vstúpia do vojny. Zimmermann preto chcel Amerike pripraviť starosti na vlastnom prahu.
+
+#z-pramena[Telegram Arthura Zimmermanna nemeckému veľvyslancovi v Mexiku, 16. januára 1917, vlastný preklad][
+  Od 1. februára zamýšľame začať neobmedzenú ponorkovú vojnu. Napriek tomu sa pokúsime udržať Ameriku neutrálnu. Ak by sa to nepodarilo, navrhujeme Mexiku spojenectvo na tomto základe: spoločné vedenie vojny, spoločné uzavretie mieru, štedrá finančná podpora a náš súhlas s tým, aby Mexiko znova dobylo kedysi stratené územie v Texase, Novom Mexiku a Arizone. (…) Vaša Excelencia nech prednesie uvedené prezidentovi v najprísnejšej dôvernosti, len čo bude vypuknutie vojny so Spojenými štátmi isté, a pridá návrh, aby z vlastného podnetu vyzval Japonsko na okamžité pripojenie a zároveň sprostredkoval medzi nami a Japonskom.
+]
+
+Najzaujímavejšie na telegrame nie je jeho obsah, ale cesta, ktorou putoval. Nemecko po prerušení káblov požiadalo prezidenta Woodrowa Wilsona, aby smelo na diplomatickú korešpondenciu používať americké káblové spojenie. Wilson, ktorý chcel vojnu ukončiť vyjednávaním, súhlasil, pretože dúfal, že lepšie spojenie s Berlínom pomôže mieru. Nemci odovzdávali správy americkému veľvyslanectvu v Berlíne, odtiaľ šli do Kodane a ďalej americkými telegrafistami do Washingtonu, a pokladali túto cestu za bezpečnú. Zimmermannov telegram odišiel touto cestou 16. januára. Podľa tradičného výkladu ho Nemci poslali pre istotu aj cez švédske diplomatické spojenie zo Štokholmu do Buenos Aires a rádiom. Všetky káblové trasy však viedli cez Britániu a všetko, čo nimi prešlo, putovalo aj do Miestnosti 40.
+
+Nasledujúci deň mal de Grey telegram čiastočne rozlúštený. Nemecký diplomatický kód s číslom 13040 sa používal už roky a lúštitelia ho za ten čas zrekonštruovali do značnej miery. Hall však telegram tri týždne nikomu neukázal. Mal dva problémy. Keby ho zverejnil, Nemci by sa dozvedeli, že Briti čítajú ich kódy, a Američania by sa dozvedeli, že Briti čítajú aj ich vlastnú diplomatickú poštu. Prvého februára Nemecko vyhlásilo neobmedzenú ponorkovú vojnu a 3. februára Spojené štáty prerušili s Nemeckom diplomatické styky. Do vojny však ešte nevstúpili.
+
+Hall medzitým vymyslel krytie. Vedel, že nemecké veľvyslanectvo vo Washingtone poslalo telegram do Mexika obyčajnou obchodnou telegrafnou linkou a že v mexickej telegrafnej kancelárii musí zostať jeho kópia. Britský agent v Mexiku, ktorého pramene označujú len ako „pána H.“, podplatil úradníka a kópiu získal. Bola zašifrovaná starším kódom, ktorý Miestnosť 40 poznala dobre, a navyše ju bolo možné porovnať so záznamom americkej telegrafnej spoločnosti. Briti tak mohli Američanom dokázať pravosť telegramu a zároveň tvrdiť, že ho „kúpili v Mexiku“. Devätnásteho februára ukázal Hall telegram tajomníkovi amerického veľvyslanectva. Ten najprv neveril a pokladal ho za podvrh, potom sa rozzúril. Dvadsiateho tretieho februára odovzdal britský minister zahraničia Arthur Balfour americkému veľvyslancovi kódovaný text, nemecké znenie aj preklad.
+
+Wilson zverejnil telegram 1. marca 1917. Mnohí Američania, najmä tí nemeckého a írskeho pôvodu, si mysleli, že ide o britský podvrh, ktorý má Ameriku zatiahnuť do cudzej vojny, a niektoré noviny to aj písali. Wilson nemohol dokázať opak bez toho, aby prezradil britských lúštiteľov. Problém mu vyriešil sám Zimmermann. Tretieho marca sa ho na tlačovej konferencii americký novinár spýtal, či je telegram pravý, a minister odpovedal: „Nemôžem to poprieť. Je to pravda.“ Neskôr to zopakoval aj v ríšskom sneme. Šiesteho apríla 1917 schválil americký Kongres vyhlásenie vojny Nemecku. Nemecké ministerstvo zahraničia medzitým poslalo svojho veľvyslanca v Mexiku hľadať zradcu medzi vlastnými úradníkmi. Nenašiel ho, pretože žiadny nebol. Myšlienka, že by mohli byť prelomené jeho kódy, Berlínu nenapadla.
+
+#vedeli-ste[
+  Pôvodný strojopis rozlúšteného telegramu, ktorý v roku 1917 ukázali americkému veľvyslancovi, sa dlho pokladal za stratený, pretože väčšinu dokumentov z prípadu zničili. V roku 2005 ho však objavil historik pri práci na dejinách britskej spravodajskej služby GCHQ. V hornej časti je Hallovou rukou poznámka: „Toto je ten, ktorý dostal Dr. Page a ktorý zverejnil prezident.“ Niektoré spisy o telegrame v britskom Národnom archíve nie sú prístupné dodnes.
+]
+
+== Tanečnica, ktorá vraj zradila Francúzsko
+
+Margaretha Geertruida Zelleová sa narodila v roku 1876 v holandskom Leeuwardene. Ako osemnásťročná sa na novinový inzerát vydala za dôstojníka koloniálnej armády o dvadsať rokov staršieho a odišla s ním do Holandskej Východnej Indie, dnešnej Indonézie. Manželstvo bolo nešťastné. Manžel pil a bil ju a jej syn tam zomrel. V roku 1903 prišla sama do Paríža a o dva roky neskôr sa zo dňa na deň stala hviezdou. V Múzeu ázijského umenia Guimet vystúpila s „posvätnými chrámovými tancami“, ktoré si sama vymyslela, a vydávala sa za jávsku princeznú. Volala sa Mata Hari, čo v malajčine znamená „oko dňa“, slnko. Mala mnoho milencov a medzi nimi nechýbali dôstojníci ani bohatí priemyselníci.
+
+Keď vypukla vojna, mala Mata Hari takmer štyridsať rokov a jej sláva vyhasínala. Ako občianka neutrálneho Holandska mohla cestovať cez hranice, čo bolo podozrivé samo osebe, a veľa cestovala. Zamilovala sa do mladého ruského kapitána Vadima Maslova, ktorý bojoval vo Francúzsku a v roku 1916 prišiel o oko. Aby ho mohla navštíviť v nemocnici neďaleko frontu, potrebovala povolenie, a to jej sprostredkoval kapitán Georges Ladoux z francúzskej kontrarozviedky. Za povolenie chcel službu: mala sa stať francúzskou agentkou, zviesť nemeckého korunného princa a vyzvedieť od neho nemecké plány. Ponúkol jej za to milión frankov.
+
+Čo sa stalo potom, je dodnes predmetom sporov. V novembri 1916 ju na ceste zo Španielska zadržali v britskom prístave Falmouth a vypočúval ju šéf londýnskej kontrarozviedky Basil Thomson. Podľa neho mu priznala, že pracuje pre Francúzov. Potom odišla do Madridu, zoznámila sa s nemeckým vojenským atašé majorom Arnoldom Kallem a ponúkla mu, že mu za peniaze prezradí francúzske tajomstvá. Či to myslela vážne, alebo sa tým chcela dostať ku korunnému princovi, sa nevie. V januári 1917 poslal Kalle do Berlína rádiom niekoľko správ o nemeckej agentke s krycím označením H-21. Francúzska odposluchová služba ich zachytila a rozlúštila. Opis agentky sa tak presne zhodoval s Matou Hari, že nebolo pochýb, o koho ide. Správy však boli zašifrované kódom, o ktorom Nemci vedeli, že ho Francúzi prelomili. To naznačuje, že ich Kalle možno poslal zámerne, aby sa nepohodlnej dvojitej agentky zbavil rukami jej vlastných zamestnávateľov.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch08/08-12-mata-hari-ai.jpg", width: 100%),
+  caption: [Ako to mohlo vyzerať: francúzski policajti zatýkajú 13. februára 1917 Matu Hari v jej izbe v parížskom hoteli Élysée Palace. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:mata-hari-ai>
+
+Trinásteho februára 1917 ju zatkli v izbe hotela Élysée Palace na Champs-Élysées (obrázok~@fig:mata-hari-ai). Súdili ju 24. júla pred vojenským súdom a obžaloba tvrdila, že jej vyzvedanie stálo život najmenej päťdesiattisíc francúzskych vojakov. Dôkaz nepredložila nijaký. Mata Hari priznala, že od nemeckého diplomata, svojho bývalého milenca, dostala dvadsaťtisíc frankov, no tvrdila, že to bola náhrada za veci, ktoré jej na začiatku vojny zhabali v Nemecku. Jej obhajca nesmel vypočúvať svedkov obžaloby. Vyšetrovateľ použil ako dôkaz aj to, že je žena: podľa neho bola „bez škrupúľ, zvyknutá využívať mužov, typ ženy, ktorý sa narodil na to, aby bol špiónom“. Maslov, kvôli ktorému sa do celej veci zaplietla, odmietol za ňu svedčiť.
+
+Francúzsko bolo v tom roku na pokraji zrútenia. Jarná ofenzíva generála Nivella skončila krvavým neúspechom, vo vojsku sa vzbúrili celé pluky a v továrňach štrajkovali robotníci. Nemecká špiónka, na ktorú sa dalo zvaliť, čo sa nepodarilo, prišla vláde vhod a noviny z nej urobili najnebezpečnejšiu ženu Európy. Ráno 15. októbra 1917 ju v priekope zámku Vincennes zastrelila čata dvanástich vojakov. Podľa britského novinára, ktorý bol pri poprave, nebola zviazaná, odmietla si dať zaviazať oči a čate poslala bozk. Mala štyridsaťjeden rokov. Spis z jej procesu, tisícdvestosedemdesiatpäť strán, francúzska armáda odtajnila až v roku 2017, sto rokov po poprave.
+
+#karta-agenta(
+  [Mata Hari],
+  skutocne-meno: [Margaretha Geertruida Zelleová, vydatá MacLeodová],
+  krycie-meno: [H-21 (v nemeckých rádiogramoch z Madridu)],
+  zil: [1876 – 1917],
+  zena: true,
+  sluzba: [tanečnica a kurtizána, občianka neutrálneho Holandska],
+  pracoval-pre: [podľa obžaloby nemeckú rozviedku; súčasne dostala ponuku pracovať pre francúzsku kontrarozviedku],
+  motiv: [peniaze; možno aj snaha dostať sa ku korunnému princovi, ako jej uložili Francúzi],
+  ako-ho-odhalili: [Francúzi rozlúštili nemecké rádiogramy o agentke H-21, ktoré Nemci zrejme poslali kódom, o ktorom vedeli, že je prelomený],
+  koniec: [zatknutá 13. februára 1917, odsúdená vojenským súdom, zastrelená 15. októbra 1917 vo Vincennes],
+)
+
+#mytus[
+  Mata Hari je dodnes symbolom ženy, ktorá z mužov vymámi tajomstvá v posteli a pošle tisíce vojakov na smrť. Z prameňov, ktoré poznáme, však nevyplýva, že by Nemcom odovzdala čokoľvek, čo by stálo za zmienku. Francúzska ani britská služba proti nej nemali jednoznačný dôkaz, a obvinenie z päťdesiattisíc mŕtvych sa nikdy ničím nepodložilo. Väčšina dnešných životopiscov si myslí, že bola márnivá, zadlžená a neopatrná, že brala peniaze od oboch strán a že pre obe bola skôr na príťaž. Francúzska armáda potrebovala v roku 1917 vinníka a ona bola vinníkom, akého si nikto nemusel vymýšľať: cudzinka, tanečnica a žena s pochybnou povesťou. Sama na súde vraj povedala: „Kurtizána? Áno. Ale zradkyňa nikdy!“
+]
+
+#film-box("Mata Hari (1931)")[
+  Film režiséra Georgea Fitzmaurica s Gretou Garbo v hlavnej úlohe bol najúspešnejším filmom jej kariéry a vytvoril obraz Maty Hari, ktorý pretrval dodnes: chladná, nádherná a osudová žena, ktorá zvádza ruských dôstojníkov kvôli tajomstvám a napokon obetuje život z lásky. S Margarethou Zelleovou nemá filmová postava takmer nič spoločné okrem mena, tanca a popravy. Pre jej skutočný príbeh by Hollywood ťažko našiel hrdinku: stárnuca tanečnica bez peňazí, ktorú dve rozviedky použili a jedna z nich obetovala. Garbo však ukázala, prečo sa mýtus ujal. Na plátne aj v novinách bola femme fatale zaujímavejšia ako žena, ktorá sa zaplietla do niečoho, čomu nerozumela.
+]
+
+== Spisovateľ vo Švajčiarsku
+
+V tých istých rokoch, keď Francúzi chystali proces s Matou Hari, žil v neutrálnom Švajčiarsku britský spisovateľ, ktorého hry sa vtedy hrali v Londýne s veľkým úspechom. William Somerset Maugham bol v službách britskej tajnej služby. Pod rúškom spisovateľa, ktorý potrebuje pokoj na prácu, sa zúčastňoval na práci britskej spravodajskej siete, ktorá sledovala nemeckých agentov a indických nacionalistov podporovaných Nemcami, verboval informátorov a posielal hlásenia.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch08/08-13-maugham-ai.jpg", width: 100%),
+  caption: [Ako to mohlo vyzerať: Somerset Maugham píše vo švajčiarskom hoteli hlásenie pre britskú tajnú službu. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:maugham-ai>
+
+V roku 1917 dostal Maugham úlohu, ktorá bola všetko, len nie nudná. V Rusku padol cár a Dočasná vláda Alexandra Kerenského sa ťažko držala. Briti a Američania sa obávali, že Rusko uzavrie s Nemeckom samostatný mier a nemecké divízie z východného frontu sa presunú na západ. Maugham mal odcestovať do Petrohradu, podporovať Kerenského vládu a pomôcť udržať Rusko vo vojne. Sprevádzali ho štyria českí vlastenci, medzi nimi Emanuel Voska. Misia sa nepodarila, pretože boľševici v novembri 1917 prevzali moc a Rusko z vojny vystúpilo. Ani najlepší agent nezastaví revolúciu niekoľkými rozhovormi v salónoch.
+
+#medzitym[
+  Emanuel Voska sa narodil v roku 1875 v Kutnej Hore a ako mladík odišiel do Spojených štátov. Za vojny vybudoval medzi krajanmi v Amerike spravodajskú sieť, ktorá spolupracovala s Tomášom Garrigueom Masarykom a s britskou a americkou rozviedkou. Jeho ľudia sledovali nemeckých a rakúsko-uhorských diplomatov a agentov a podieľali sa na odhalení viacerých nemeckých sprisahaní v Amerike vrátane spolupráce s indickými nacionalistami. V roku 1917 odcestoval s Maughamom do Petrohradu. Doma v Čechách zatiaľ pôsobila tajná organizácia Maffie, ktorú v roku 1914 po Masarykovom odchode do emigrácie založil Edvard Beneš a ďalší českí politici. Mala vyše dvesto členov a udržiavala spojenie s Masarykom v zahraničí. Rakúska polícia ju v roku 1915 čiastočne odhalila a jej vodcov Karla Kramářa a Aloisa Rašína odsúdili na smrť, no cisár Karol~I. ich neskôr omilostil. Voskov koniec je smutnou poznámkou k tejto knihe: zomrel v roku 1960 vo väzení v pražskej Ruzyni, kam ho poslal komunistický režim.
+]
+
+#kniha-box("W. Somerset Maugham: Ashenden alebo Britský agent")[
+  Zbierka voľne prepojených poviedok o spisovateľovi Ashendenovi, ktorého plukovník britskej rozviedky známy len ako „R.“ vyšle do Švajčiarska, vychádza z Maughamových vlastných skúseností a postava je z veľkej časti autoportrétom. Ashenden nestrieľa, nenaháňa sa za nikým autom a nezvádza krásne ženy. Svoje úlohy plní presviedčaním, úplatkami, vydieraním a náhodou, a často sa ani nedozvie, či mali nejaký zmysel. V jednej poviedke donúti taliansku tanečnicu, aby vylákala svojho milenca, indického nacionalistu, cez hranicu do Francúzska, kde ho zatknú. Muž sa radšej zabije a tanečnica potom príde za Ashendenom vypýtať si späť hodinky, ktoré mu kedysi darovala. V záverečných poviedkach Ashenden cestuje do revolučného Petrohradu. Kniha vyšla koncom 20. rokov a jej Ashenden je prvým v dlhom rade literárnych špiónov, ktorí nie sú hrdinami, ale úradníkmi neistého remesla. Alfred Hitchcock podľa nej v roku 1936 natočil film _Tajný agent_.
+]
+
+== Vojna lúštiteľov
+
+Kým britská Miestnosť 40 čítala nemecké námorníctvo a diplomatov, francúzsky čierny kabinet, ktorý nadviazal na tradíciu z predchádzajúcich storočí, čítal nemeckú armádu. Jeho najlepším lúštiteľom bol Georges Painvin, profesor paleontológie z Banskej akadémie v Paríži a výborný violončelista, ktorý o kryptológii pred vojnou nevedel nič. Ako dôstojník štábu sa začal zaujímať o zachytené nemecké telegramy, a keď sa ukázalo, že ich vie lúštiť, preložili ho do kabinetu, kde zostal až do konca vojny.
+
+Na jar 1918 chystalo Nemecko poslednú veľkú ofenzívu na západe. Od 1. marca začali nemecké jednotky používať novú šifru, ktorú vymyslel poručík spojovacích vojsk Fritz Nebel a ktorú Nemci pokladali za neprelomiteľnú. Šifrový text sa skladal len z písmen A, D, F, G a X, ktoré sa v Morseovej abecede ťažko zamenia. Painvin ju prelomil 5. apríla. Prvého júna Nemci šifru zdokonalili a pridali šieste písmeno V, aby mohli šifrovať aj číslice. V ten deň zachytila francúzska odposluchová stanica na Eiffelovej veži správu, v ktorej sa prvý raz objavilo nové písmeno. Painvin nad ňou presedel dvadsaťšesť hodín, až do úplného vyčerpania, a 2. júna ju prečítal: „Urýchliť zásobovanie muníciou. Kde nie ste pozorovaní, aj cez deň.“ Správa podľa francúzskeho velenia prezradila, kde sa nemecké vojsko chystá zaútočiť, a Francúzi tam včas presunuli posily. Telegram vošiel do dejín ako „rádiogram víťazstva“.
+
+#vyskusajte-si[
+  Nemecká šifra ADFGX z jari 1918 mala dva kroky. Najprv sa každé písmeno nahradilo dvojicou písmen podľa štvorca, ktorý poznáme ako Polybiov, len riadky a stĺpce neboli očíslované, ale označené písmenami A, D, F, G, X (Nemci štvorec navyše vypĺňali premiešanou abecedou, my použijeme obyčajnú). Potom sa takto vzniknuté písmená zapísali po riadkoch pod kľúčové slovo a stĺpce sa prečítali v abecednom poradí písmen kľúča. Kľúčové slovo je VLAK.
+
+  #align(center, text(size: 0.92em, table(
+    columns: 6, inset: 3pt, stroke: 0.4pt + luma(170), align: center,
+    [], [*A*], [*D*], [*F*], [*G*], [*X*],
+    [*A*], [A], [B], [C], [D], [E],
+    [*D*], [F], [G], [H], [I/J], [K],
+    [*F*], [L], [M], [N], [O], [P],
+    [*G*], [Q], [R], [S], [T], [U],
+    [*X*], [V], [W], [X], [Y], [Z],
+  )))
+
+  #align(center, text(weight: "bold", tracking: 0.1em)[GDAF GXAG XGDF GFGF])
+
+  Rada: kľúč má štyri písmená, a teda štyri stĺpce. Prvá skupina je stĺpec pod písmenom A, druhá pod K, tretia pod L a štvrtá pod V. Stĺpce postavte vedľa seba v poradí V, L, A, K a čítajte po riadkoch.
+][
+  Stĺpce v poradí V, L, A, K sú GFGF, XGDF, GDAF a GXAG. Postavené vedľa seba dávajú riadky GXGG, FGDX, GDAA a FFFG, teda dokopy GX GG FG DX GD AA FF FG. Podľa štvorca je GX riadok G a stĺpec X, teda U, GG je T, FG je O, DX je K, GD je R, AA je A, FF je N a FG znova O. Správa znie *UTOK RANO*. Šifra ADFGX je silnejšia ako jednoduchá zámena, pretože presmykovanie rozdelí obe písmená každej dvojice do rôznych stĺpcov. Prelomiť ju dokázal len lúštiteľ, ktorý mal veľa správ zašifrovaných tým istým kľúčom, a Painvin ich za ofenzívy mal.
+]
+
+Keď sa vojna v novembri 1918 skončila, zostalo po nej poučenie, ktoré si tajné služby zapamätali lepšie ako politici. Vojnu nevyhrali vyzvedači v prestrojení ani zvodné tanečnice. Vyhrali ju v nemalej miere ľudia pri stoloch v Londýne a v Paríži, profesori, kňazi a vydavatelia, ktorí čítali nepriateľovi správy skôr, ako sa dostali k adresátovi. Briti zlúčili Miestnosť 40 s lúštiteľmi armády do jednej civilnej služby, ktorá mala lúštiť aj v mieri. Viedol ju Alastair Denniston a o dvadsať rokov neskôr sa presťahovala do viktoriánskeho zámočku Bletchley Park.
+
+Nemci si z porážky vzali opačné ponaučenie. Keď sa v 20. rokoch dozvedeli, ako dôkladne im Briti čítali poštu, rozhodli sa, že ľudská ruka a kódová kniha už nestačia. Potrebovali šifru, ktorú nedokáže prelomiť žiadny profesor, ani keby nad ňou sedel dvadsaťšesť hodín. Našli ju v stroji, ktorý pôvodne predávali bankám. Volal sa Enigma a o tom, ako ho prelomili poľskí matematici, sa začína tretia časť tejto knihy.
+
+#na-cestach[
+  Miestnosť 40 dodnes existuje v starej budove Admirality na Whitehalle v Londýne, na prvom poschodí s oknami do uzavretého dvora, hoci má dnes iné číslo. V holandskom Leeuwardene, rodisku Maty Hari, má Frízske múzeum miestnosť venovanú jej životu, s jej albumami a s kobercom vyšitým stopami jej tanca. Pri zámku Vincennes na okraji Paríža si možno prezrieť hradnú priekopu, kde ju zastrelili.
+]
+
+#na-zamyslenie[
+  Matu Hari odsúdili hlavne na základe nemeckých rádiogramov, ktoré mohol nepriateľ poslať práve preto, aby ich Francúzi rozlúštili. Rozlúštená správa sa nedá vypočuť ako svedok, nedá sa jej položiť otázka a obžalovaný nemôže overiť, odkiaľ pochádza. Môže byť zachytená a rozlúštená správa sama osebe dôkazom viny? A ako by sa mal súd brániť tomu, aby sa stal nástrojom cudzej rozviedky?
+]
+
+#zhrnutie[
+  - Briti 5. augusta 1914 prerušili nemecké podmorské káble a Nemecko muselo posielať správy *rádiom* a cez cudzie linky, ktoré viedli cez Britániu.
+  - *Miestnosť 40* na Admiralite, zložená z profesorov, kňazov a vydavateľov, rozlúštila za vojny okolo pätnásťtisíc nemeckých správ. Kľúčovú kódovú knihu získali Rusi z krížnika *Magdeburg*.
+  - *Zimmermannov telegram* (16. januára 1917) ponúkal Mexiku spojenectvo proti USA. Briti ho rozlúštili, zakryli zdroj a Zimmermann jeho pravosť sám priznal. USA vstúpili do vojny 6. apríla 1917.
+  - *Mata Hari* bola zastrelená 15. októbra 1917 vo Vincennes na základe nemeckých rádiogramov o agentke H-21. Dôkazy proti nej boli slabé a Francúzsku poslúžila ako obetný baránok.
+  - *Somerset Maugham* slúžil britskej rozviedke vo Švajčiarsku a v roku 1917 v Petrohrade. *Georges Painvin* prelomil nemeckú šifru *ADFGVX* a prečítal „rádiogram víťazstva“.
+]

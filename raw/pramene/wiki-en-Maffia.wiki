@@ -1,0 +1,69 @@
+{{Short description|Secret World War I organization}}
+{{About|the Czech secret political organisation|the organised crime syndicate|Mafia}}
+{{Redirect|The Maffia|the backing band of musician Mark Stewart|Mark Stewart (English musician)}}
+{{Multiple issues|
+{{One source|date=August 2024}}
+{{More footnotes needed|date=August 2024}}
+}}
+{{Use dmy dates|date=May 2025}}
+{{Infobox militant organization
+| name             = Maffia
+| native_name      = Maffie
+| native_name_lang = 
+| logo             = [[File:Znak odbojové organizace Maffie - verze 1918-1920.png|300px|frameless]]
+| logo_size        = 
+| logo_alt         = 
+| caption          = Logo of Maffia
+| other_name       = 
+| founder          = 
+| leader           = [[Tomáš Masaryk|Tomáš Garrigue Masaryk]]<br />[[Edvard Beneš]]<br />[[Karel Kramář]]<br />[[Milan Rastislav Štefánik]]
+| founding_leader  = 
+| military_leader  = 
+| political_leader = 
+| spokesperson     = 
+| founded          = 
+| dates_active     = 1914–1918
+| dissolved        = 
+| merger           = 
+| split_from       = 
+| merged_into      = 
+| split_to         = 
+| country          = 
+| allegiance       = 
+| clans            = 
+| headquarters     = Paris
+| newspaper        = 
+| active_regions   = {{flag|Bohemia}}<br />{{flag|Moravia}}<br />{{flag|Silesia}}<br />{{flag|Hungary}}<br />{{flag|Poland}}
+| ideology         = [[independence]], espionage, [[subversion]], [[separatism]]
+| position         = 
+| anthem           = 
+| status           = 
+| size             = over 200 members
+| revenue          = 
+| part_of          = 
+| war              = [[World War I]]
+| website          = 
+| preceded_by      = 
+| succeeded_by     = 
+| module           = 
+}}
+'''Maffia''' (''Maffie'' or ''Mafie'' in [[Czech language|Czech]]) was a [[secret organization]] acting during [[World War I]]. It was founded after the emigration of [[Tomáš Garrigue Masaryk]] in 1914 by Czech politician [[Edvard Beneš]], who later became the second president of Czechoslovakia, and other mainly anti-royalists ([[Karel Kramář]], [[Alois Rašín]], [[Josef Scheiner]] and [[Přemysl Šámal]]).
+
+Maffia was based on the principles of the [[Sicilian Mafia]] (name "Maffia"); it was a central part of the [[First Czechoslovak Resistance]] and its main objective was to overthrow the [[Emperor of Austria]] and to cause the disintegration of his country. The Maffia plot against [[Austria-Hungary]] and the [[Central Powers]] was uncovered by the police in 1915; some members of Maffia (Karel Kramář, Alois Rašín, Vincent Červinka and Josef Zamazal) were arrested and sentenced to death (they were later amnestied by [[Charles I of Austria|Emperor Charles I.]]); Edvard Beneš escaped from Austria-Hungary to Switzerland on 3 September 1915,<ref>Preclík, Vratislav. Masaryk a legie (Masaryk and legions), váz. kniha, 219 pages., vydalo nakladatelství Paris Karviná, Žižkova 2379 (734 01 Karviná, Czechia) ve spolupráci s Masarykovým demokratickým hnutím (Masaryk Democratic Movement, Prague), 2019, {{ISBN|978-80-87173-47-3}}, pages 10–44, 101–102, 124–125, 128, 129, 132, 140–148, 168–169, 184–190.</ref> but the subversive activities of Maffia continued, under the leadership of [[Přemysl Šámal]], until the end of the [[First World War]]. Maffia had over 200 members and was supported from abroad (US, Italy etc.).
+
+==References==
+{{Reflist}}
+
+{{Authority control}}
+
+[[Category:Czech nationalism]]
+[[Category:1910s in Austria-Hungary]]
+[[Category:20th century in Bohemia]]
+[[Category:Secret political societies]]
+[[Category:World War I]]
+[[Category:Political organizations established in 1914]]
+[[Category:Organizations disestablished in 1918]]
+[[Category:Tomáš Masaryk]]
+
+
+{{World-War-I-stub}}

@@ -87,8 +87,9 @@
 #include "kapitoly/ch05.typ"      // Neviditeľný atrament: Washingtonovi špióni a Napoleonov Schulmeister
 #include "kapitoly/ch06.typ"      // Tajná polícia a súkromní detektívi
 #include "kapitoly/ch07.typ"      // Plukovník Redl: špión, ktorý predal monarchiu
+#include "kapitoly/ch08.typ"      // Veľká vojna: Miestnosť 40, Zimmermannov telegram, Mata Hari, Maugham
 
-// Časti II -- IV sa ešte píšu (z Časti II sú hotové kap. 5 – 7). Kapitola 26 (technický etalón) vznikla mimo
+// Časti II -- IV sa ešte píšu (Časť II je hotová). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
 #counter("part").update(4)
 #part[Remeslo a technika]

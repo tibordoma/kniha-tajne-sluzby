@@ -1,0 +1,222 @@
+{{other ships|German ship Magdeburg}}
+{{Use shortened footnotes|date=October 2022}}
+{{Short description|Light cruiser of the German Imperial Navy}}
+{{Infobox ship
+|section1={{Infobox ship/image
+| image = Bundesarchiv Bild 146-2007-0221, Kleiner Kreuzer Magdeburg.jpg
+| image_caption={{lang|de|Magdeburg}} in 1911
+}}
+|section2={{Infobox ship/career
+| country=[[German Empire]]
+| flag={{shipboxflag|German Empire|naval}}
+| name={{lang|de|Magdeburg}}
+| namesake=[[Magdeburg]]
+| ordered=
+| builder=[[AG Weser]], [[Bremen]]
+| laid_down=1910
+| launched=13 May 1911
+| commissioned=20 August 1912
+| fate=Wrecked on 26 August 1914 in the [[Gulf of Finland]]
+}}
+|section3={{Infobox ship/characteristics
+| class={{sclass|Magdeburg|cruiser|1}}
+| displacement= 
+*[[Normal displacement|Normal]]: {{cvt|4535|MT|LT|lk=on}}
+*[[Full-load displacement|Full load]]: {{cvt|4570|t|LT}}
+| length= {{convert|138.7|m|ftin|abbr=on}}
+| beam= {{convert|13.5|m|ftin|abbr=on}}
+| draft= {{convert|4.4|m|ftin|abbr=on}}
+| power=
+*16 × [[water-tube boiler]]s
+*{{convert|25000|shp|abbr=on|lk=in}}
+| propulsion=
+*3 × [[steam turbines]]
+*3 × screw [[propeller]]s
+| speed= {{convert|27.6|kn|lk=in}}
+| range={{convert|5820|nmi|abbr=on|lk=in}} at {{convert|12|kn}}
+| complement=
+*18 officers
+*336 enlisted
+| armament=
+*12 × [[10.5 cm SK L/45 naval gun|{{cvt|10.5|cm}} SK L/45 guns]]
+*120 [[Naval mine|mine]]s
+*2 × {{convert|50|cm|abbr=on|1}} [[torpedo tube]]s
+| armor=
+*[[Belt armor|Belt]]: {{cvt|60|mm}}
+*[[Deck (ship)|Deck]]: 60&nbsp;mm
+*[[Conning tower]]: {{cvt|100|mm}}
+| notes=
+}}
+}}
+
+'''SMS {{lang|de|Magdeburg}}''' ("His Majesty's Ship {{lang|de|Magdeburg}}"){{efn|name=SMS|}} was the [[lead ship]] of the {{sclass|Magdeburg|cruiser|4}} of [[light cruiser]]s in the German {{lang|de|[[Kaiserliche Marine]]}} (Imperial Navy). Her class included three other ships: {{SMS|Breslau||2}}, {{SMS|Strassburg||2}}, and {{SMS|Stralsund||2}}. {{lang|de|Magdeburg}} was built at the [[AG Weser]] shipyard in [[Bremen]] from 1910 to August 1912, when she was commissioned into the [[High Seas Fleet]]. The ship was armed with a main battery of twelve [[10.5 cm SK L/45 naval gun|10.5&nbsp;cm SK L/45 guns]] and had a top speed of {{convert|27.5|kn}}. {{lang|de|Magdeburg}} was used as a torpedo test ship after her commissioning until the outbreak of [[World War I]] in August 1914, when she was brought to active service and deployed to the [[Baltic Sea|Baltic]].
+
+In the Baltic, {{lang|de|Magdeburg}} fired the first shots of the war against the Russians on 2 August, when she shelled the port of [[Liepāja|Libau]]. She participated in a series of bombardments of Russian positions until late August. On the 26th, she participated in a sweep of the entrance to the [[Gulf of Finland]]; while steaming off the Estonian coast, she ran aground off the island of [[Odensholm]] and could not be freed. A pair of Russian cruisers appeared and seized the ship. Fifteen crew members were killed in the brief engagement. They recovered three intact German [[codebook|code books]], one of which they passed to the British. The ability to decrypt German wireless signals provided the British with the ability to ambush German units on several occasions during the war, including the [[Battle of Jutland]]. The Russians partially scrapped {{lang|de|Magdeburg}} while she remained grounded before completely destroying the wreck.
+
+==Design==
+{{main|Magdeburg class cruiser|l1=''Magdeburg''-class cruiser}}
+[[File:Magdeburg-class plan and profile.png|thumb|left|Plan and profile of the ''Magdeburg'' class]]
+
+The {{sclass|Magdeburg|cruiser|1}}s were designed in response to the development of the British {{sclass|Invincible|battlecruiser}}s, which were faster than all existing German light cruisers. As a result, speed of the new ships had to be increased. To accomplish this, more powerful engines were fitted and their [[hull (watercraft)|hulls]] were lengthened to improve their hydrodynamic efficiency. These changes increased top speed from {{convert|25.5|to|27|kn|lk=in}} over the preceding {{sclass|Kolberg|cruiser|1}}s. To save weight, [[longitudinal framing]] was adopted for the first time in a major German warship design. In addition, the {{lang|de|Magdeburg}}s were the first cruisers to carry [[belt armor]], which was necessitated by the adoption of more powerful {{convert|6|in|adj=on}} guns in the latest British cruisers.{{sfn|Dodson & Nottelmann|pp=137–138}}
+
+[[File:SMS Stralsund Modell.jpg|thumb|left|Model of a {{lang|de|Magdeburg}}-class cruiser in the {{lang|de|Marinemuseum}} in [[Dänholm]]]]
+
+{{lang|de|Magdeburg}} was {{convert|138.7|m|ftin|sp=us}} [[length overall|long overall]] and had a [[beam (nautical)|beam]] of {{convert|13.5|m|ftin|abbr=on}} and a [[draft (hull)|draft]] of {{convert|4.4|m|ftin|abbr=on}} forward.{{sfn|Gröner|p=108}} She [[displacement (ship)|displaced]] {{cvt|4535|t|LT|lk=on}} normally and up to {{convert|4570|t|LT|abbr=on}} at [[full-load displacement|full load]].{{sfn|Campbell & Sieche|p=159}} The ship had a short [[forecastle]] deck and a minimal [[superstructure]] that consisted primarily of a [[conning tower]] located on the forecastle. She was fitted with two pole [[mast (sailing)|masts]] with platforms for [[searchlight]]s. {{lang|de|Magdeburg}} had a crew of 18 officers and 336 enlisted men.{{sfn|Gröner|pp=107–108}}
+
+Her propulsion system consisted of three sets of Bergmann [[steam turbine]]s driving three [[screw propeller]]s. They were designed to give {{convert|25000|shp|lk=in}}, but reached {{convert|29904|shp|abbr=on}} in service. These were powered by sixteen coal-fired Marine-type [[water-tube boiler]]s, although they were later altered to use [[fuel oil]] that was sprayed on the coal to increase its burn rate. The boilers were vented through four [[funnel (ship)|funnels]] located [[amidships]]. These gave the ship a top speed of {{convert|27.6|kn}}. {{lang|de|Magdeburg}} carried {{cvt|1200|t|LT|0}} of coal, and an additional {{cvt|106|t|LT}} of oil that gave her a range of approximately {{convert|5820|nmi|lk=in}} at {{convert|12|kn}}.{{sfn|Gröner|pp=107–108}}
+
+The ship was armed with a [[main battery]] of twelve [[10.5 cm SK L/45 naval gun|{{cvt|10.5|cm}} SK L/45 guns]] in single pedestal mounts. Two were placed side by side forward on the forecastle, eight were located on the [[broadside (naval)|broadside]], four on either side, and two were side by side aft. The guns had a maximum elevation of 30&nbsp;degrees, which allowed them to engage targets out to {{convert|12700|m|yd|abbr=on}}.{{sfn|Campbell & Sieche|pp=140, 159}} They were supplied with 1,800 rounds of ammunition, for 150 shells per gun. She was also equipped with a pair of {{convert|50|cm|abbr=on|1}} [[torpedo tube]]s with five [[torpedo]]es; the tubes were submerged in the hull on the broadside. She could also carry 120 [[naval mine|mines]].{{sfn|Gröner|p=107}}
+
+{{lang|de|Magdeburg}} was protected by a waterline [[armor belt]] and a curved armor deck. The deck was flat across most of the hull, but angled downward at the sides and connected to the bottom edge of the belt. The belt and deck were both {{convert|60|mm|abbr=on}} thick. The conning tower had {{convert|100|mm|abbr=on}} thick sides.{{sfn|Gröner|p=107}}{{sfn|Campbell & Sieche|p=159}}
+
+==Service history==
+[[File:SMS Magdeburg Dreblow.jpg|thumb|{{lang|de|Magdeburg}} in [[Swinemünde]] in 1912]]
+
+{{lang|de|Magdeburg}} was ordered under the contract name "{{lang|de|[[Ersatz]]}} {{SMS|Bussard||2}}";{{efn|German warships were ordered under provisional names. Additions to the fleet were given a single letter; ships intended to replace older or lost vessels were ordered as "{{lang|de|Ersatz}} (name of the ship to be replaced)".{{sfn|Dodson|pp=8–9}}}} the order was awarded to the [[AG Weser]] shipyard in Bremen in December 1909. She was [[keel laying|laid down]] in April 1910 and [[ceremonial ship launching|launched]] on 13 May 1911, and during the ceremony, she was christened by the mayor of her namesake city. After completing [[fitting-out]] work, she began a short period of builder's trials on 12 August 1912 before being [[ship commissioning|commissioned]] into the [[High Seas Fleet]] eight days later, under the command of {{lang|de|[[Fregattenkapitän]]}} (''FK''—Frigate Captain) [[Heinrich Rohardt]]. The ship conducted these initial tests without her forward funnel installed.{{sfn|Gröner|p=107}}{{sfn|Hildebrand, Röhr, & Steinmetz|pp=33–34}} After completing her initial [[sea trials]], {{lang|de|Magdeburg}} was used as a torpedo test ship on 1 December, replacing the light cruiser {{SMS|Augsburg||2}} in that role. Later that year, she embarked on a cruise in the [[Baltic Sea]] with other vessels organized into a training squadron.{{sfn|Hildebrand, Röhr, & Steinmetz|p=34}}
+
+Another such cruise took place in early April 1913, and in June, she joined the fleet for its annual cruise to Norwegian waters. In August, {{lang|de|Magdeburg}} went on another fleet cruise into the central Atlantic, steaming as far south as [[Tenerife]] in the [[Canary Islands]]. During the cruise, she participated in experiments with [[wireless telegraphy]]. Following the fleet's return to home waters, the annual large-scale fleet maneuvers took place in the [[North Sea]]. {{lang|de|Magdeburg}} thereafter went to [[Danzig]] for an overhaul that lasted from mid-September to late October. She resumed torpedo test duties on 26 October, but again joined the fleet for exercises in the [[Kattegat]] later that year, after which she went on another training cruise in the Baltic in December. The year 1914 began with exercises with the training squadron. As Europe drifted toward war during the [[July Crisis]], {{lang|de|Magdeburg}} was ordered to patrol the [[Bay of Kiel]] to help secure the port's defenses. During a patrol on 27 July, she encountered the French [[dreadnought battleship]]s {{ship|French battleship|France||2}} and {{ship|French battleship|Jean Bart|1911|2}}, which had taken the [[French President]] [[Raymond Poincaré]] on a visit to [[Russian Empire|Russia]].{{sfn|Hildebrand, Röhr, & Steinmetz|p=34}}
+
+===World War I===
+Following the outbreak of [[World War I]] at the end of July, she was assigned to the Coastal Defense Division in the Baltic Sea, under the command of Rear Admiral [[Robert Mischke]]. An {{lang|de|Offensiv Streitkraft}} (Offensive Force) was created with {{lang|de|Magdeburg}}, {{lang|de|Augsburg}}, and the [[torpedo boat]]s {{SMS|V25||2}}, {{SMS|V26||2}}, and {{SMS|V186||2}} for operations against Russian forces in the area. The ships were sent to [[Neufahrwassar]] on 30 July. {{lang|de|Magdeburg}} fired the first shots of the war with Russia on 2 August when she shelled the Russian port of [[Liepāja|Libau]] while {{lang|de|Augsburg}} laid a minefield outside what had been Russia's forward naval base. The Russians had in fact already left Libau, which was seized by the German Army. The minefield laid by {{lang|de|Augsburg}} was poorly marked and hindered German operations more than Russian efforts. From 6 to 8 August, {{lang|de|Magdeburg}} patrolled off the southern entrance to the [[Gulf of Riga]], to the north of Libau. She then joined the rest of the Coastal Defense Division, which was sent north to attack Russian positions in [[Grand Duchy of Finland|Finland]] that lasted from 9 to 15 August. During the attacks, {{lang|de|Magdeburg}} shelled the [[Ristna Lighthouse]] in [[Kalana, Hiiu County|Dagerort]]. She also attacked the [[Bengtskär Lighthouse]] and a signal station at [[Pistna]].{{sfn|Hildebrand, Röhr, & Steinmetz|p=34}}{{sfn|Halpern|p=184}}
+
+On 17 August, {{lang|de|Magdeburg}}, {{lang|de|Augsburg}}, and three torpedo boats, sortied to escort the [[minelayer]] {{SMS|Deutschland|1914|2}}, and the next day, they encountered a pair of powerful Russian [[armored cruiser]]s, {{ship|Russian cruiser|Admiral Makarov|1906|2}} and {{ship|Russian cruiser|Gromoboi||2}}. The Russian commander, under the mistaken assumption that the German armored cruisers {{SMS|Roon||2}} and {{SMS|Prinz Heinrich||2}} were present, did not attack and both forces and withdrew.{{sfn|Hildebrand, Röhr, & Steinmetz|p=34}}{{sfn|Halpern|p=184}} After arriving in Danzig on 20 August, the {{lang|de|Offensiv Streitkraft}} was reorganized as the {{lang|de|Verband des "Detachierten Admirals"}} (Unit of the Detached Admiral). [[Prince Henry of Prussia (1862–1929)|Prince Heinrich]], the overall commander of the Baltic naval forces, replaced Mischke with {{lang|de|[[Konteradmiral]]}} (Rear Admiral) [[Ehler Behring]]. The new commander immediately began planning to make a sortie toward [[Gotland]] to search for Russian vessels. Behring ordered the operation for 26 August to sweep for Russian reconnaissance forces in the entrance to the [[Gulf of Finland]]; {{lang|de|Magdeburg}} was also to bombard the signal station at [[Odensholm]] on the Estonian coast.{{sfn|Hildebrand, Röhr, & Steinmetz|pp=34–35}}
+
+[[File:Bundesarchiv Bild 134-B2501, Kleiner Kreuzer Magdeburg.jpg|thumb|{{lang|de|Magdeburg}} aground off [[Odensholm]]]]
+
+{{lang|de|Magdeburg}} got underway the previous day to arrive in the area at the prescribed time. She encountered heavy fog in the early hours of 26 August while steaming at a speed of {{convert|15|kn}}, and at 01:13, she ran aground near the lighthouse at Odensholm. The ship's [[double bottom]] was badly damaged and she was unable to free herself. The crew attempted to lighten the ship by throwing equipment overboard, but the vessel remained hard aground. The torpedo boat ''V26'' arrived at around 08:30 and attempted to pull her free but was unable to do so. She therefore began taking off part of {{lang|de|Magdeburg}}{{'}}s crew in preparation to abandon the wreck. Since the cruiser had gone ashore near the lighthouse, which was one of her targets for the planned bombardment, she destroyed it with gunfire in spite of her predicament.{{sfn|Hildebrand, Röhr, & Steinmetz|p=35}}
+
+While the evacuation was going on, the Russian cruisers {{ship|Russian cruiser|Bogatyr||2}} and {{ship|Russian cruiser|Pallada|1906|2}} appeared at around 09:00, having been alerted to the situation by the signal station that {{lang|de|Magdeburg}} had been unable to destroy. On reaching the area, they opened fire on the stranded cruiser. The Germans destroyed the forward section of the ship, but could not complete her destruction before the Russians reached the ship. Fifteen crew members from {{lang|de|Magdeburg}} were killed in the attack, and the ship's captain and his adjutant remained aboard and were captured by the Russians; they remained in a Russian prisoner of war camp until March 1918, when they were able to escape and return to Germany.{{sfn|Hildebrand, Röhr, & Steinmetz|p=35}}{{sfn|Halpern|pp=184–185}} The German code books were also not destroyed; the Russians were able to recover three of the books along with the current encryption key. They passed one copy to the British [[Royal Navy]] via a pair of Russian couriers on 13 October.{{sfn|Halpern|p=36}} The Russian Navy partially scrapped the ship [[in situ]] and eventually destroyed the wreck.{{sfn|Gröner|p=107}}
+
+The capture of the code books proved to provide a significant advantage for the Royal Navy. The [[British Admiralty|Admiralty]] had recently created a deciphering department known as [[Room 40]] to process intercepted German wireless signals. With the code books and cipher key, the British were able to track the movements of most German warships; this information could be passed on to Admiral [[John Jellicoe, 1st Earl Jellicoe|John Jellicoe]], the commander of the [[Grand Fleet]]. This allowed the British to ambush parts of or the entire German fleet on several occasions, most successfully at the Battles of [[Battle of Dogger Bank (1915)|Dogger Bank]] in January 1915 and [[Battle of Jutland|Jutland]] in May 1916.{{sfn|Herwig|pp=150–151, 178}}
+
+== Notes ==
+=== Footnotes ===
+{{notes
+| notes =
+
+{{efn
+| name = SMS
+| "SMS" stands for "{{lang|de|[[Seiner Majestät Schiff]]}}" ({{langx|de|link=no|His Majesty's Ship}}).
+}}
+
+}}
+
+=== Citations ===
+{{Reflist|colwidth=20em}}
+
+==References==
+* {{cite book
+  | last1 = Campbell
+  | first1 = N. J. M.
+  | last2 = Sieche
+  | first2 = Erwin
+  | chapter = Germany
+  | pages = 134–189
+  | editor1-last = Gardiner
+  | editor1-first = Robert
+  | editor2-last = Gray
+  | editor2-first = Randal
+  | year = 1986
+  | title = Conway's All the World's Fighting Ships 1906–1921
+  | publisher = Conway Maritime Press
+  | location = London
+  | isbn = 978-0-85177-245-5
+  | name-list-style=amp
+  | ref ={{sfnRef|Campbell & Sieche}}
+  | url=https://archive.org/details/conwaysallworlds0000unse_z3o0
+  }}
+* {{cite book
+  | last = Dodson
+  | first = Aidan
+  | author-link = Aidan Dodson
+  | year = 2016
+  | title = The Kaiser's Battlefleet: German Capital Ships 1871–1918
+  | publisher = Seaforth Publishing
+  | location = Barnsley
+  | isbn = 978-1-84832-229-5
+  | ref = {{sfnRef|Dodson}}
+  }}
+* {{cite book
+  | last1 = Dodson
+  | first1 = Aidan
+  | author-link1 = Aidan Dodson
+  | last2 = Nottelmann
+  | first2 = Dirk
+  | year = 2021
+  | title = The Kaiser's Cruisers 1871–1918
+  | publisher = Naval Institute Press
+  | location = Annapolis
+  | isbn = 978-1-68247-745-8
+  | ref = {{sfnRef|Dodson & Nottelmann}}
+  }}
+* {{cite book
+  | last = Gröner
+  | first = Erich
+  |author-link=Erich Gröner
+  | year = 1990
+  | title = German Warships: 1815–1945
+  | volume = I: Major Surface Vessels
+  | publisher = Naval Institute Press
+  | location = Annapolis
+  | isbn = 978-0-87021-790-6
+  | ref ={{sfnRef|Gröner}}
+  }}
+* {{cite book
+  |last=Halpern
+  |first=Paul G.
+  |title=A Naval History of World War I
+  |year=1995
+  |location=Annapolis
+  |publisher=Naval Institute Press
+  |isbn=978-1-55750-352-7
+  |ref={{sfnref|Halpern}}
+  }}
+* {{cite book
+  |last=Herwig
+  |first=Holger
+  |title="Luxury" Fleet: The Imperial German Navy 1888–1918
+  |year=1980
+  |location=Amherst
+  |publisher=Humanity Books
+  |isbn=978-1-57392-286-9
+  |ref={{sfnref|Herwig}}
+  }}
+* {{cite book
+  | last1 = Hildebrand
+  | first1 = Hans H.
+  | last2 = Röhr
+  | first2 = Albert
+  | last3 = Steinmetz
+  | first3 = Hans-Otto
+  | year = 1993
+  | title = Die Deutschen Kriegsschiffe: Biographien – ein Spiegel der Marinegeschichte von 1815 bis zur Gegenwart
+  | trans-title=The German Warships: Biographies − A Reflection of Naval History from 1815 to the Present
+  | volume = 6
+  | publisher = Mundus Verlag
+  | location = Ratingen
+  | isbn = 978-3-7822-0237-4
+  | language = de
+  | ref = {{sfnRef|Hildebrand, Röhr, & Steinmetz}}
+  |name-list-style=amp
+  }}
+
+==Further reading==
+{{Commons category}}
+*{{Cite book |last=Mäkelä|first=Matti E.|title=Das Geheimnis der "Magdeburg": die Geschichte des Kleinen Kreuzers und die Bedeutung seiner Signalbücher im Ersten Weltkrieg|trans-title=The Secret of the Magdeburg: The History of the Light Cruiser and the Significance of its Signal Book in World War I|year=1984|publisher=Bernard & Graefe Verlag|location=Koblenz|language=de}}
+* {{cite book|last=McLaughlin|first=Stephen|title=Warship 2026 |date=2026 |publisher=Osprey Publishing |isbn=978-1-4728-7259-3 |pages=144-155 |chapter='Sea-stained Priceless Documents: The Capture of ''Magdeburg''{{'}}s Codebooks|editor-last=Jordan|editor-first=John}}
+
+{{Magdeburg-class light cruisers}}
+{{August 1914 shipwrecks}}
+{{coord|59|18|N|23|21|E|display=title}}
+{{Good article}}
+
+{{DEFAULTSORT:Magdeburg}}
+[[Category:Magdeburg-class cruisers]]
+[[Category:Ships built in Bremen (state)]]
+[[Category:1911 ships]]
+[[Category:World War I cruisers of Germany]]
+[[Category:History of cryptography]]
+[[Category:World War I shipwrecks in the Baltic Sea]]
+[[Category:Maritime incidents in August 1914]]
+[[Category:Shipwrecks in the Gulf of Finland]]
+[[Category:Naval ships commissioned in 1912]]

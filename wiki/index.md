@@ -30,7 +30,7 @@
 - [[kapitoly/kap-05-neviditelny-atrament]] – Neviditeľný atrament (Hale, Culperov krúžok, Arnold a André, Schulmeister, Prešporský mier); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-06-tajna-policia]] – Tajná polícia a súkromní detektívi (Fouché, Vidocq, Pinkerton, Ochrana, Azef); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-07-redl]] – Plukovník Redl (Nikon Nizetas, hotel Klomser, Kisch); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-08-velka-vojna]] – Veľká vojna (Room 40, Zimmermannov telegram, Mata Hari, Maugham); plán poslaný, čaká na schválenie.
+- [[kapitoly/kap-08-velka-vojna]] – Veľká vojna (Room 40, Zimmermannov telegram, Mata Hari, Maugham, Painvin); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
@@ -46,5 +46,5 @@
 - [[technika/odpocuvanie]] – princípy ploštíc, bočné kanály, obrana.
 
 ## Pramene
-- [[pramene/kap07-pramene]] · [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
+- [[pramene/kap08-pramene]] · [[pramene/kap07-pramene]] · [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
 - Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.

@@ -1,0 +1,33 @@
+{{Short description|British codebreaker}}
+{{Use dmy dates|date=April 2022}}
+{{More footnotes|date=May 2017}}
+'''Nigel de Grey'''  {{post-nominals|country=GBR|CMG|OBE}} (27 March 1886 &ndash; 25 May 1951) was a British [[Cryptanalysis|codebreaker]]. Son of the rector of [[Copdock]], Suffolk, and grandson of the 5th [[Baron Walsingham|Lord Walsingham]] on his father's side and [[Spencer Ponsonby-Fane]] on his mother's, he was educated at [[Eton College]] and became fluent in French and German.   In 1907 he joined the publishing firm of [[William Heinemann]]. As he was shy and physically small, a colleague labelled him "the dormouse".
+
+==World War I==
+Nigel de Grey joined the [[Royal Naval Volunteer Reserve]] and served in [[Western Front (World War I)|Belgium]].  In September 1915 he was transferred to Naval Intelligence Division, [[Room 40]] codebreaking section.  He, [[Dilly Knox]] and Reverend [[William Montgomery (cryptographer)|William Montgomery]] decrypted the [[Zimmermann Telegram]] on 17 January 1917. The Zimmermann Telegram was from the [[Germany|German]] foreign secretary [[Arthur Zimmermann]] to the German ambassador [[Heinrich von Eckardt]] in [[Mexico]], telling him to offer the Mexican government the return of the states of Arizona, Texas and New Mexico as an inducement to Mexico to side with Germany against the United States.  The public disclosure of this secret Mexican-German pact brought the US into [[World War I]].  Later in 1917, de Grey was promoted, assigned to run the NID's Mediterranean section in Rome, to liaise with the director of Italian naval intelligence and to focus on Austrian cipher traffic.
+
+==World War II==
+In [[World War II]] Nigel de Grey was assigned to the [[Government Code and Cypher School]] (GC&CS) at [[Bletchley Park]], where he concentrated on German traffic encrypted on the [[Enigma machine|Enigma cipher machine]]. In September 1941 he provided a report to the [[Winston Churchill|Prime Minister]] with the first references from German authorities to their own police battalions [[Occupation of Poland (1939–1945)|systematically levelling villages and removing their populations]]. One signal boasted of 30,000 executions "in the central area". Following a warning made in a speech to parliament by Churchill, a German circular in October 1941 cautioned that no further references to "sensitive operations" should be made on wireless channels. The intelligence collected by De Grey from the German Domino cypher later played an indirect role in building the evidence case at the Nuremberg Trials.<ref>{{Cite book |last=Jennings |first=Christian |title=The Holocaust Codes |publisher=John Blake Publishing |year=2024 |isbn=978-1-78946-726-0 |location=London |pages=296–299}}</ref>
+
+After World War II de Grey remained with GC&CS, which became [[GCHQ]] in 1946. Eventually he became a deputy director and led a team working on Soviet cable traffic. He retired in 1951 and died a very short time later of a heart-attack in Piccadilly, London. His wife, whom he married in 1910, survived him.
+
+==References==
+{{Reflist}}
+* Nigel West, "Grey, Nigel Arthur de (1886-1951)" in the ''[[Oxford Dictionary of National Biography]]''
+* Paul Gannon, "Inside Room 40: The Codebreakers of World War I", London, 2010
+
+{{authority control}}
+
+{{DEFAULTSORT:De Grey, Nigel}}
+[[Category:British cryptographers]]
+[[Category:20th-century cryptographers]]
+[[Category:Bletchley Park people]]
+[[Category:1886 births]]
+[[Category:1951 deaths]]
+[[Category:Royal Naval Volunteer Reserve personnel of World War I]]
+[[Category:Signals intelligence of World War I]]
+[[Category:Grey family|Nigel]]
+[[Category:People educated at Eton College]]
+[[Category:People from Babergh District]]
+[[Category:Officers_of_the_Order_of_the_British_Empire]]
+[[Category:Companions_of_the_Order_of_St_Michael_and_St_George]]

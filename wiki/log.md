@@ -125,3 +125,9 @@
 - Rešerš: Wikipédia de/en (Redl, Evidenzbüro, Ronge, Kisch, Nicolai, film Oberst Redl). „Opernball 13“ sa v prameňoch nenašlo – adresát Nikon Nizetas. wiki: pramene/kap07, osoby/redl.
 - typst: ch07.typ, main.typ; plán Viedne z OSM (raw/mapy/osm/wien-centrum.geojson, Wien.osm.pbf z BBBike).
 ## [2026-11-19] plán | Kap. 7 – autor dodal portrét Redla a Le Petit Journal (zaradené). Kap. 8 Veľká vojna – plán a 4 prompty (16 : 9) poslané autorovi.
+
+## [2026-11-19] kapitola | Kap. 8 Veľká vojna – Časť II hotová
+- Autor poslal 4 AI ilustrácie a „pokračuj“ → plán schválený.
+- Rešerš: Wikipédia en (Room 40, Zimmermann telegram, Hall, de Grey, Montgomery, Magdeburg, Mata Hari, film 1931, Ashenden, Voska, Maffia, Dumba, ADFGVX, Painvin). wiki: pramene/kap08.
+- typst: ch08.typ, main.typ; mapa 8.1 (cesty telegramu). Kniha 163 strán, bez varovaní.
+- Ďalej: nezávislá kontrola Časti II (kap. 5 – 8) siedmimi rolami – na pokyn autora.
