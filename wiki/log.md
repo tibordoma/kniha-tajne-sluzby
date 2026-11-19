@@ -151,3 +151,6 @@
 - Autor poslal 5 AI ilustrácií a „pokračuj“; schválil tretí typ etalónu (dokumentárny 20. storočia, kandidát kap. 7 po schválení) – rozhodnutia.md, CLAUDE.md.
 - Rešerš: Wikipédia en (Enigma, Rejewski, Różycki, Zygalski, Biuro Szyfrów, Schmidt + de/fr, Bertrand, Cryptanalysis of the Enigma, bomba, listy, Bletchley, Bombe, Turing, Welchman, Knox, Batey, Matapan, U-110, U-559, Ultra, Scherbius, PC Bruno, filmy, Centrum Enigmy), web (Verviers). wiki: pramene/kap09, osoby, pripady/pyry-1939, technika/enigma.
 - typst: ch09.typ, ch09-schemy.typ, main.typ (#part Vojna mozgov); mapa 9.1, fotky z Commons (licencie v raw/licencie), simulácia Enigmy pre schému a úlohu 9.1. Kniha 189 strán, bez varovaní.
+
+## [2026-11-19] sadzba | „l“ v mapách v Adobe Readeri
+- Autor poslal screenshot (hrubé „l“ v pláne Viedne). Oprava: nastroje/oprav_svg.py (bod navyše v obdĺžnikových glyfoch), napojená na Mapa.uloz a graf frekvencie; prepísaných 12 SVG. Zápis v wiki/obrazky/zdroje.md.

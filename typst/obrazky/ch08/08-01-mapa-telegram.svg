@@ -79148,19 +79148,9 @@ Q 1072 3197 1088 3085
 L 1136 2714 
 z
 " transform="scale(0.015625)"/>
-      <path id="Lato-Bold-474" d="M 1190 4755 
-L 1190 0 
-L 400 0 
-L 400 4755 
-L 1190 4755 
-z
+      <path id="Lato-Bold-474" d="M 1190 4755 L 1190 0 L 400 0 L 400 4755 L 795 4757 z
 " transform="scale(0.015625)"/>
-      <path id="Lato-Bold-91d" d="M 1210 3283 
-L 1210 0 
-L 419 0 
-L 419 3283 
-L 1210 3283 
-z
+      <path id="Lato-Bold-91d" d="M 1210 3283 L 1210 0 L 419 0 L 419 3283 L 814.5 3285 z
 M 1945 4678 
 L 1155 3843 
 Q 1094 3779 1038 3755 
@@ -79388,12 +79378,7 @@ L 1024 4714
 L 1024 2810 
 z
 " transform="scale(0.015625)"/>
-      <path id="Lato-Regular-474" d="M 1040 4714 
-L 1040 0 
-L 470 0 
-L 470 4714 
-L 1040 4714 
-z
+      <path id="Lato-Regular-474" d="M 1040 4714 L 1040 0 L 470 0 L 470 4714 L 755 4716 z
 " transform="scale(0.015625)"/>
       <path id="Lato-Regular-6c" d="M 451 0 
 L 451 3242 
@@ -79789,12 +79774,7 @@ Q 4826 4627 4883 4627
 L 5533 4627 
 z
 " transform="scale(0.015625)"/>
-      <path id="Lato-Bold-62" d="M 1210 3283 
-L 1210 0 
-L 416 0 
-L 416 3283 
-L 1210 3283 
-z
+      <path id="Lato-Bold-62" d="M 1210 3283 L 1210 0 L 416 0 L 416 3283 L 813 3285 z
 M 1318 4240 
 Q 1318 4138 1276 4048 
 Q 1235 3958 1166 3891 
@@ -80518,12 +80498,7 @@ L 2480 4586
 L 4314 0 
 z
 " transform="scale(0.015625)"/>
-      <path id="Lato-Regular-62" d="M 1053 3242 
-L 1053 0 
-L 483 0 
-L 483 3242 
-L 1053 3242 
-z
+      <path id="Lato-Regular-62" d="M 1053 3242 L 1053 0 L 483 0 L 483 3242 L 768 3244 z
 M 1174 4259 
 Q 1174 4176 1140 4104 
 Q 1107 4032 1051 3976 
@@ -81571,12 +81546,7 @@ Q 2064 4637 2166 4637
 L 2723 4637 
 z
 " transform="scale(0.015625)"/>
-       <path id="Lato-Regular-6b" d="M 1040 4714 
-L 1040 0 
-L 470 0 
-L 470 4714 
-L 1040 4714 
-z
+       <path id="Lato-Regular-6b" d="M 1040 4714 L 1040 0 L 470 0 L 470 4714 L 755 4716 z
 M 1968 4720 
 Q 2038 4720 2055 4686 
 Q 2073 4653 2073 4614 
@@ -81676,12 +81646,7 @@ L 3757 4586
 L 4301 4586 
 z
 " transform="scale(0.015625)"/>
-       <path id="Lato-Regular-14b" d="M 576 2096 
-L 3136 2096 
-L 3136 1680 
-L 576 1680 
-L 576 2096 
-z
+       <path id="Lato-Regular-14b" d="M 576 2096 L 1856 2098 L 3136 2096 L 3136 1680 L 576 1680 z
 " transform="scale(0.015625)"/>
       </defs>
       <use xlink:href="#Lato-Regular-75"/>
