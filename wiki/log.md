@@ -157,3 +157,7 @@
 
 ## [2026-11-19] kapitola | Kap. 10 Umenie klamu napísaná
 - typst/kapitoly/ch10.typ (≈ 4 800 slov), include v main.typ. Preklad bez varovaní, kniha 203 strán. Fakty preverené proti raw/pramene (opravy a vypustenia v kap-10 „Ako je napísaná“). Kontrola drift (3, 5, 6, 8, 9) a opakovaní. Poslané: ch10.typ, main.typ, dve mapy.
+
+## [2026-11-19] rozhodnutia + obrázky | Kap. 7 etalón, fotografie kap. 10
+- Autor schválil kap. 7 ako etalón tretieho typu (CLAUDE.md, rozhodnutia.md), prijal kap. 9 a 10; kontrola 7 rolí až po celej Časti III; oprava „l“ v Adobe Readeri potvrdená.
+- Kap. 10: päť fotografií z Commons (Pujol, preukaz „majora Martina“, Montagu a Cholmondeley, maketa tanku, falošná libra), licencie overené. Kniha 205 strán, bez varovaní.
