@@ -131,3 +131,4 @@
 - Rešerš: Wikipédia en (Room 40, Zimmermann telegram, Hall, de Grey, Montgomery, Magdeburg, Mata Hari, film 1931, Ashenden, Voska, Maffia, Dumba, ADFGVX, Painvin). wiki: pramene/kap08.
 - typst: ch08.typ, main.typ; mapa 8.1 (cesty telegramu). Kniha 163 strán, bez varovaní.
 - Ďalej: nezávislá kontrola Časti II (kap. 5 – 8) siedmimi rolami – na pokyn autora.
+- 2026-11-19 | Kontrola Časti II (7 rolí) → wiki/kontroly/cast-2-*.md, prehľad A/B. Opravy máp (1805, telegram, Viedeň, NY, Lincoln), časová os 7 pt. Všetky jasné opravy A v kap. 5 – 8; B čaká na autora.

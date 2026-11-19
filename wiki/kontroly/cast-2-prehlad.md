@@ -217,3 +217,10 @@ Redlova matka z vdovského dôchodku; Kischova hra 1924; Andrého pamätník vo 
 poschodí“; britské spisy o telegrame „neprístupné dodnes“; Burcev v Berne 1935 (pojednávania
 1934 – 1935); Henry Wales – Američan, či Brit; Abigail v seriáli TURN „bývalá“ otrokyňa;
 Rivington ako člen krúžku (časť historikov pochybuje); obrázok 5.4 – Knižnica Kongresu (S-23).
+
+---
+
+## Stav (2026-11-19)
+- A: všetky jasné opravy urobené v ch05 – ch08, styl.typ a literatura.bib. Rámčeky Kniha a skutočnosť, Film a skutočnosť a Medzitým u nás sú nedeliteľné (preklad konverguje, 0 varovaní). Kľúč cia-ochrana → fischer1997.
+- Vynechané z A: S-24 (presné názvy súborov v JSON k obrázkom 08-02 a 08-03 – obrázky dodal autor), rok pri cia-revolucia (PDF ho neuvádza), zväzok pri poten1891 (CSL ho pri hesle v zborníku nevypisuje – systémová vec).
+- B: čaká na rozhodnutie autora.
