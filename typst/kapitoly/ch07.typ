@@ -43,7 +43,13 @@ Prečo si Redl na prvú zásielku neprišiel včas, nevieme. Možno nemal kedy, 
 
 == Muž, ktorý chytal špiónov
 
-Alfred Redl sa narodil v roku 1864 vo Ľvove, vtedajšom Lembergu, hlavnom meste rakúskej Haliče, ako jedno z deviatich detí železničného úradníka. Rodina žila skromne, a keď otec zomrel, žila len z vdovského dôchodku matky. Pre chudobného chlapca bola armáda jedinou cestou nahor. Redl absolvoval kadetnú školu v Brne, slúžil pri pešom pluku vo Ľvove a v roku 1892 sa spomedzi stoviek uchádzačov dostal na Vojnovú školu vo Viedni, ktorá pripravovala dôstojníkov generálneho štábu. Bez peňazí a bez šľachtického mena stúpal v armáde, kde obe veci veľa znamenali, len vďaka výkonu. Po štúdiu jazyka v ruskej Kazani nastúpil v roku 1900 do ruskej skupiny Evidenzbüra, v roku 1907 prevzal oddelenie, ktoré sledovalo cudzie štáty a ich špiónov, a v októbri toho istého roka sa stal zástupcom šéfa celej služby.
+Alfred Redl (obrázok~@fig:redl) sa narodil v roku 1864 vo Ľvove, vtedajšom Lembergu, hlavnom meste rakúskej Haliče, ako jedno z deviatich detí železničného úradníka. Rodina žila skromne, a keď otec zomrel, žila len z vdovského dôchodku matky. Pre chudobného chlapca bola armáda jedinou cestou nahor. Redl absolvoval kadetnú školu v Brne, slúžil pri pešom pluku vo Ľvove a v roku 1892 sa spomedzi stoviek uchádzačov dostal na Vojnovú školu vo Viedni, ktorá pripravovala dôstojníkov generálneho štábu. Bez peňazí a bez šľachtického mena stúpal v armáde, kde obe veci veľa znamenali, len vďaka výkonu. Po štúdiu jazyka v ruskej Kazani nastúpil v roku 1900 do ruskej skupiny Evidenzbüra, v roku 1907 prevzal oddelenie, ktoré sledovalo cudzie štáty a ich špiónov, a v októbri toho istého roka sa stal zástupcom šéfa celej služby.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch07/07-02-redl.jpg", width: 42%),
+  caption: [Alfred Redl v uniforme dôstojníka generálneho štábu. Dobová fotografia, voľné dielo],
+) <fig:redl>
 
 Evidenzbüro bolo vo svojej dobe pozoruhodné aj žalostné zároveň. Vzniklo v roku 1850 a pokladá sa za prvú stálu vojenskú spravodajskú službu na svete. Šéfovi generálneho štábu podávalo správy každý deň a cisárovi Františkovi Jozefovi raz týždenne, a až do roku 1913 ich preňho prepisovali ručne. Mala však len asi dvadsať dôstojníkov, zlomok toho, čo mali Nemci a Rusi. Dôvod bol politický: služba spadala pod ministerstvo zahraničia, ktoré spoločne financovali obe polovice monarchie, a uhorská strana dávala na spoločné inštitúcie len to najnutnejšie.
 
@@ -74,6 +80,12 @@ Výsluch bol krátky: Redl svojmu bývalému žiakovi Rongeovi priznal, že v ro
   image("../obrazky/ch07/07-11-klomser-ai.jpg", width: 100%),
   caption: [Ako to mohlo vyzerať: dôstojníci generálneho štábu kladú v noci na 25. mája 1913 pred Redla pištoľ. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:klomser-ai>
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch07/07-03-petit-journal.jpg", width: 62%),
+  caption: [Takto si Redlovu poslednú noc predstavoval francúzsky obrázkový týždenník _Le Petit Journal_ v roku 1913: šedivý plukovník v slávnostnej uniforme pri písacom stole s pištoľou. Skutočný Redl mal štyridsaťdeväť rokov a dôstojníkov prijal v civile. Voľné dielo],
+) <fig:petit-journal>
 
 Conrad telegraficky oznámil následníkovi trónu Františkovi Ferdinandovi, že sa Redl zastrelil „z doteraz neznámej príčiny“, a podobne informovali aj cisára. Do novín poslali úradnú správu a v pondelok ju viedenské noviny priniesli v duchu, v akom ju armáda napísala. Plukovník Redl, „jeden z najschopnejších a najznámejších dôstojníkov generálneho štábu, ktorého čakala ešte veľká kariéra“, sa vraj zastrelil v stave ťažkého nervového vyčerpania spôsobeného duševným prepätím. Dôvodom smrti malo byť prepracovanie.
 
