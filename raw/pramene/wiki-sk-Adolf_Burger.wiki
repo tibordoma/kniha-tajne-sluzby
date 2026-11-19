@@ -1,0 +1,59 @@
+{{Infobox Osobnosť
+| Meno             =  Adolf Burger
+| Rodné meno       = 
+| Portrét          = Adolf burger na konferenci 2006.jpg
+| Veľkosť obrázka  = 
+| Popis            = Adolf Burger v Prahe (2006)
+| Dátum narodenia  = [[12. august]] [[1917]]
+| Miesto narodenia = [[Veľká Lomnica]], [[Rakúsko-Uhorsko]], dnes [[Slovensko]]
+| Dátum úmrtia     = {{duv|2016|12|6|1917|8|12}}
+| Miesto úmrtia    = [[Praha]], [[Česko]]
+| Známy vďaka      = 
+| Známa vďaka      = 
+| Alma mater       = 
+| Profesia         = 
+| Podpis           = 
+| Webstránka       = 
+| Poznámky         = 
+| Manžel           = 
+| Manželka         = 
+| Deti             = 
+| Rodičia          = 
+| Partner          = 
+| Partnerka        = 
+| Príbuzní         =
+}}
+
+'''Adolf Burger''' (* [[12. august]] [[1917]], [[Veľká Lomnica]]{{--}}† [[6. december]] [[2016]], [[Praha]]<ref>[http://domov.sme.sk/c/20405026/zomrel-adolf-burger-posledny-pamatnik-nacistickej-operacie-bernhard.html Zomrel Adolf Burger, posledný pamätník nacistickej operácie Bernhard] - domov.sme.sk</ref>) bol Slovák židovského pôvodu, ktorý sa počas [[Druhá svetová vojna|2. svetovej vojny]] ako väzeň zúčastnil [[Akcia Bernhard|Akcie Bernhard]], nemeckého [[fašizmus|fašistického]] projektu falšovania platidiel a dokumentov Spojencov, doteraz najväčšej známej falšovateľskej akcie v dejinách.
+
+== Životopis ==
+Narodil sa vo Veľkej Lomnici, v [[Kežmarok (okres)|okrese Kežmarok]]. Školu navštevoval v Kežmarku. V [[Poprad]]e sa vyučil remeslu typografa. 
+
+V roku [[1937]] narukoval do vojenskej služby, do poddôstojníckej školy 3. horského pešieho pluku. Po vojenskej službe pracoval v [[Bratislava|Bratislave]] vo firme ''Horvath a spol.'' V Bratislave vstúpil do ilegálnej komunistickej strany. Pracoval tam v menšej štvorčlennej skupine, zaoberal sa hlavne overovaním dokumentov, zhotovovaním potlače dokumentov ako sú rodné listy a osvedčenia o štátnom občianstve. V roku [[1942]] sa oženil. V júni 1942 mu príslušníci [[Hlinkova garda|Hlinkovej gardy]] vykonali domovú prehliadku, pričom bolo zadržaných 10 kníh ľavicových autorov. Dňa [[11. august]]a 1942 bol Adolf Burger zatknutý a po výsluchu odtransportovaný (aj s jeho ženou) do [[Žilina|Žiliny]] a následne do [[Koncentračný tábor Auschwitz I|koncentračného tábora Auschwitz I]]. Odtiaľ bol neskôr presunutý do [[Koncentračný tábor Auschwitz-Birkenau|koncentračného tábora Auschwitz-Birkenau]].<ref>Burger, A.: ''Komando padělatelů''; Vydavateľstvo Naše vojsko; 1983</ref> Pretože bol vyučený [[typografia|typograf]], bol premiestnený do [[Koncentračný tábor Sachsenhausen|koncentračného tábora Sachsenhausen]]. V koncentračnom tábore Sachsenhausen prebiehala [[Akcia Bernhard]], v ktorej väzni (s patričnými odbornými znalosťami) falšovali spojenecké bankovky, [[Anglická libra|libry]] a [[Americký dolár|doláre]] a ďalšie tlačoviny a dokumenty. Adolf Burger je posledným žijúcim pamätníkom tejto akcie, o ktorej napísal knihu, ktorá vyšla v roku [[1983]] pod názvom ''Komando padělatelů'' a neskôr po páde komunizmu v rozšírenej verzii o niektoré pasáže pod názvom ''[[Ďáblova dílna]]''. Film natočený podľa tejto knihy získal v roku [[2008]] cenu [[Academy Awards|Oscara]] za najlepší cudzojazyčný film. Od roku [[1945]] Adolf Burger žil v [[Praha|Prahe]], kde 6. decembra 2016 zomrel vo veku 99 rokov.
+
+== Literatúra ==
+* Burger, A.: [[Komando padělatelů]], edícia Magnet, Vydavateľstvo Naše vojsko, n.p., Praha, 1983<ref>[http://www.knihi.cz/kniha.php?kniha_id=30548-komando-padelatelu Komando padělatelů - stručná recenzia na stránkach www.knihi.cz] {{Webarchive|url=https://web.archive.org/web/20160304130304/http://www.knihi.cz/kniha.php?kniha_id=30548-komando-padelatelu |date=2016-03-04 }} (po česky), prístup 16. december 2010</ref>
+* Burger, A.: [[Ďáblova dílna]], Ikar, 2007
+
+== Film ==
+* 2007 - [[Diablova dielňa]] ({{deu|Die Fälscher)}}, Nemecko/Rakúsko<ref>[http://www.cinemaview.sk/clanok/991/detail/diablova-dielna Film Diablova dielňa na stránke CinemaView], prístup 16. december 2010</ref><ref>[http://www.youtube.com/watch?v=qwr9nCurEEQ&feature=player_embedded#! The Counterfeiters Movie Trailer (Ukážka z filmu - Diablova dielňa) na stránke www.youtube.com], prístup 16.12. 2010</ref>
+
+== Referencie ==
+{{Referencie}}
+
+== Iné projekty ==
+{{projekt}}
+
+== Zdroj ==
+*{{Preklad|cs|Adolf Burger|2716311}}
+
+{{Autoritné údaje}}
+
+{{DEFAULTSORT:Burger, Adolf}}
+[[Kategória:Slovenské osobnosti druhej svetovej vojny]]
+[[Kategória:Väzni koncentračného tábora Auschwitz]]
+[[Kategória:Väzni koncentračného tábora Auschwitz-Birkenau]]
+[[Kategória:Väzni koncentračného tábora Sachsenhausen]]
+[[Kategória:Slovenské osobnosti židovského pôvodu]]
+[[Kategória:Preživší holokaust]]
+[[Kategória:Osobnosti z Veľkej Lomnice]]

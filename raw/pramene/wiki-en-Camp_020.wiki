@@ -1,0 +1,43 @@
+{{Short description|British interrogation centre during WW2}}
+[[Image:Latchmere House from Latchmere Lane.jpg|thumb|Latchmere House, site of Camp 020]]
+'''Camp 020''' at [[Latchmere House]] in [[Ham, London| Ham, Surrey]] (now  in the [[London Borough of Richmond upon Thames]]), was a British [[interrogation]] centre for captured German agents during the [[Second World War]].<ref name="MI5">{{cite web|url=https://www.mi5.gov.uk/bad-nenndorf |title=Who We Are: History: Cold War: Bad Nenndorf |publisher=[[MI5]] |year=2009|access-date=18 November 2018}}</ref> It was run by Lieutenant Colonel Robin "Tin Eye" Stephens.<ref name="MI5"/><ref name="Tin Eye">{{cite news|url= http://www.timesonline.co.uk/tol/comment/columnists/ben_macintyre/article729216.ece |archive-url= https://web.archive.org/web/20090505180744/http://www.timesonline.co.uk/tol/comment/columnists/ben_macintyre/article729216.ece |url-status= dead |archive-date= May 5, 2009 |title=The truth that Tin Eye saw |last=Macintyre |first=Ben |author-link=Ben Macintyre |work=[[The Times]] |location=London |date=10 February 2006|access-date=22 February 2010}}</ref> Although other wartime interrogation centres were alleged to have used [[torture]] to extract confessions, Stephens denied claims that torture had been used at Camp 020.<ref name="Tin Eye"/> His instructions for interrogators ordered: “Never strike a man. In the first place it is an act of cowardice. In the second place, it is not intelligent. A prisoner will lie to avoid further punishment and everything he says thereafter will be based on a false premise.”<ref>{{cite web |first=Gilbert |last=King |author-link=Gilbert King (author) |date=November 23, 2011 |url=http://www.smithsonianmag.com/history/the-monocled-world-war-ii-interrogator-652794/ |title=The Monocled World War II Interrogator |work=[[Smithsonian (magazine)|Smithsonian]] |publisher=Smithsonian Institution |location=Washington, D.C.}}</ref> 
+
+It is known that Stephens punished those who disobeyed this order, and in one case ejected a senior [[War Office]] interrogator from the camp.<ref name="MI5" /> After the war, Stephens ran another camp in [[Bad Nenndorf interrogation centre|Bad Nenndorf]] in Germany but was tried for the maltreatment of prisoners, some of whom died. He and two others, medical officer John Smith and interrogator Lieutenant Richard Langham, were tried by British military court of inquiry in Germany. Stephens and Lanham were acquitted.<ref>{{cite web|title=Bad Nenndorf|url=https://www.mi5.gov.uk/bad-nenndorf|website=[[MI5]]|access-date=18 February 2018}}</ref> Smith was acquitted of manslaughter but found guilty of lesser charges of neglecting prisoners, and was [[Cashiering|cashiered]].<ref>{{Cite news |last=Cobain |first=Ian |date=2005-12-17 |title=The interrogation camp that turned prisoners into living skeletons |url=https://www.theguardian.com/uk/2005/dec/17/secondworldwar.topstories3 |access-date=3 April 2026 |work=[[The Guardian]]}}</ref>
+
+In 2012, [[Ian Cobain]] in the book ''Cruel Britannia'' claimed that documents obtained at [[The National Archives (UK)|The National Archives]] proved that torture methods had been used at Camp 020 to extract information and that thirty rooms there had been turned into cells with hidden microphones, further that there were [[Mock execution|mock executions]] and several inmates were treated brutally by the guards. Members of the [[British Union of Fascists]] had been held at Latchmere House during this period.<ref name="Cruel Britannia">{{cite book | title=Cruel Britannia: A Secret History of Torture | publisher=[[Portobello Books]] |last=Cobain |first=Ian |author-link=Ian Cobain | year=2012 |isbn=978-1846274534}}</ref>
+
+There was a reserve camp, '''Camp 020R''', at [[HM Prison Huntercombe|Huntercombe]], which was used mainly for long term detention of prisoners.<ref name="Camp 020">{{cite book |last=Hoare |first=Oliver |title=Camp 020: MI5 and the Nazi Spies – The Official History of MI5's Wartime Interrogation Centre |publisher=Public Records Office |date=2000 |isbn=1-903365-08-2}}</ref>
+
+The BBC [[docudrama]] ''Spy!'' depicted Camp 020 in one episode in 1980.<ref name=":0">{{Cite journal|last=Murphy|first=Christopher J.|date=2019-04-08|title=Dramatising intelligence history on the BBC: the Camp 020 affair|journal=Intelligence and National Security|volume=34|issue=5|pages=688–702|doi=10.1080/02684527.2019.1595466|s2cid=159062417|issn=0268-4527|url=https://salford-repository.worktribe.com/output/1372812/dramatising-intelligence-history-on-the-bbc-the-camp-020-affair}}</ref> The depiction stirred controversy, as the BBC dramatisation showed the use of physical assault on individuals being interrogated.<ref name=":0" /> In 2013, a pair of characters, based on Stephens, also appears in "The Cage", the second episode of [[Foyle's War (series 7)|series 7 of ''Foyle's War'']].
+
+==Inmates==
+Known wartime inmates included:
+
+*[[James Larratt Battersby]]
+*[[Hugo Bleicher]]<ref name="Camp 020" />
+*[[Gösta Caroli]]<ref name="Camp 020" />
+*[[Eddie Chapman]]<ref name="Camp 020" />
+*[[Jacques de Duve]]<ref>{{cite book | title=Tu rendras un grand service à l'Angleterre : 1943-1945 L'odyssée de Jacques de Duve | publisher=Editions Mols |last=de Behault |first=Charles-Albert | year=2020 |isbn=978-2-87402-254-8}}</ref>
+*[[Josef Jakobs]]<ref name="Camp 020" />
+*[[Werner von Janowski]]<ref name="Camp 020" />
+*[[Christiaan Lindemans]]<ref name="Camp 020" />
+*[[Karel Richard Richter]]<ref name="Camp 020" />
+*[[Wulf Schmidt]]<ref name="Camp 020" />
+*[[Duncan Scott-Ford]]<ref name="Camp 020" />
+*[[Gastão de Freitas Ferraz]]<ref name="Camp 020" />
+
+==See also ==
+* [[Double Cross System]]
+* [[London Cage]]
+
+== References ==
+{{reflist|2}}
+
+[[Category:British war crimes in World War II]]
+[[Category:Detention centers]]
+[[Category:Events that led to courts-martial]]
+[[Category:Intelligence services of World War II]]
+[[Category:Interrogations]]
+[[Category:Torture in the United Kingdom]]
+[[Category:United Kingdom intelligence community]]
+[[Category:Torture camps]]
