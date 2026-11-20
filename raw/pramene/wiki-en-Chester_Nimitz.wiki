@@ -1,0 +1,475 @@
+{{Short description|American naval officer (1885–1966)}}
+{{Use dmy dates|date=December 2024}}
+{{Use American English|date=December 2024}}
+{{Infobox military person
+| name           = Chester W. Nimitz
+| image          = Chester Nimitz as CNO (cropped).jpg
+| image_size     =
+| alt            = 
+| caption        = Official portrait, {{circa}} 1945–47
+| nickname       = 
+| birth_date     = {{Birth date|1885|2|24|df=y}}
+| birth_place    = [[Fredericksburg, Texas]], U.S.
+| death_date     = {{Death date and age|1966|2|20|1885|2|24|df=y}}
+| death_place    = [[San Francisco]], California, U.S.
+| burial_place   = [[Golden Gate National Cemetery]]<br/>[[San Bruno, California]], U.S.
+| allegiance     = <!-- United States -->
+| branch         = [[United States Navy]]
+| service_years  = 1905–1966<ref>US officers holding five-star rank never retire; they draw full active duty pay for life. {{cite book |author=[[Spencer C. Tucker]] |title=The Encyclopedia of the Vietnam War: A Political, Social, and Military History |url=https://books.google.com/books?id=qh5lffww-KsC |year=2011 |publisher=ABC-CLIO |isbn=978-1-85109-961-0 |pages=[https://books.google.com/books?id=qh5lffww–KsC&pg=PA1685 1685]}}</ref>
+| rank           = [[Fleet admiral (United States)|Fleet Admiral]]
+| service_number = 5572
+| units          = 
+| commands       = {{Plain list|
+* [[Chief of Naval Operations]]
+* [[Pacific Ocean Areas (command)|Pacific Ocean Areas]]
+* [[United States Pacific Fleet]]
+* [[Bureau of Navigation (United States Navy)|Bureau of Navigation]]
+* {{USS|Augusta|CA-31}}
+* {{USS|Rigel|AR-11}}
+* {{USS|Chicago|CA-14}}
+* Atlantic Submarine Flotilla
+* {{USS|Skipjack|SS-24}}
+* 3rd Submarine Division Atlantic Torpedo Fleet
+* {{USS|Narwhal|SS-17}}
+* {{USS|Snapper|SS-16}}
+* {{USS|Plunger|SS-2}}
+* First Submarine Flotilla
+* {{USS|Decatur|DD-5}}
+}}
+| battles        = {{collapsible list|title = {{nobold|''See list''}}
+|{{tree list}}
+* [[Philippine–American War]]
+* [[World War I]]
+* [[World War II]]
+** [[Battle of the Coral Sea]]
+** [[Battle of Midway]]
+** [[Solomon Islands campaign]]
+** [[Battle of the Philippine Sea]]
+** [[Battle of Leyte Gulf]]
+** [[Battle of Iwo Jima]]
+** [[Battle of Okinawa]]
+{{tree list/end}}
+}}
+| awards         = {{Plain list|
+* [[Navy Distinguished Service Medal]] (4)
+* [[Army Distinguished Service Medal]]
+* [[Silver Lifesaving Medal]]
+* [[#Decorations and awards|''Full list'']]
+}}
+| education      = [[United States Naval Academy]]
+| relatives      = [[Charles Henry Nimitz]] (grandfather)<br/>[[Chester Nimitz Jr.]] (son)
+| other_work     = [[Regent of the University of California]]
+| signature      = Chester Nimitz signature.svg 
+}}
+
+'''Chester William Nimitz''' ({{IPAc-en|ˈ|n|ɪ|m|ɪ|t|s}}; 24 February 1885 – 20 February 1966) was a [[Fleet admiral (United States)|fleet admiral]] in the [[United States Navy]]. He played a major role in the [[naval history of World War&nbsp;II]] as [[Commander, U.S. Pacific Fleet|Commander in Chief, US Pacific Fleet]], and Commander in Chief, [[Pacific Ocean Areas]], commanding [[Allies of World War II|Allied]] air, land, and sea forces during [[World War&nbsp;II]].<ref name="nimitzBook">{{Cite book|last=Potter|first=E. B.|url=https://archive.org/details/nimitz00pott/page/45|title=Nimitz|publisher=Naval Institute Press|year=1976|isbn=0-87021-492-6|location=Annapolis, MD|pages=58–61}}</ref>
+
+Nimitz was the leading U.S. Navy authority on [[submarine]]s. [[Submarine Warfare insignia|Qualified in submarines]] during his early years, Nimitz later oversaw the conversion of these vessels' propulsion from gasoline to diesel, and then later was key in acquiring approval to build the world's first [[Nuclear propulsion|nuclear-powered]] submarine, {{USS|Nautilus|SSN-571|6}}, whose propulsion system later completely superseded [[Diesel engine|diesel-powered]] submarines in the United States. Beginning in 1917, Nimitz was the Navy's leading developer of [[underway replenishment]] techniques, the tool which during the Pacific war would allow the American fleet to operate away from port almost indefinitely. The chief of the Navy's [[Bureau of Navigation (United States Navy)|Bureau of Navigation]] from 1939 to 1942, Nimitz served as the [[Chief of Naval Operations|chief of naval operations]] from 1945 until 1947. He was the United States' last surviving officer who served in the rank of fleet admiral. The {{USS|Nimitz|CVN-68|6}} [[supercarrier]], the lead ship of [[Nimitz class aircraft carrier|her class]], is named after Nimitz.
+
+==Early life and education==
+[[File:Chester W Nimitz by Buffham, c1905.png|thumb|248x248px|Midshipman 1/C Nimitz, ''circa'' 1905|left]]
+Nimitz, a [[German Texan]], was born the son of Anna Josephine (née Henke) and Chester Bernhard Nimitz on 24 February 1885, in [[Fredericksburg, Texas]],<ref>Potter, p. 26.</ref> where his grandfather's hotel is now the [[National Museum of the Pacific War]]. His frail, [[rheumatic]] father had died six months earlier, on 14 August 1884.<ref>[http://records.ancestry.com/Chester_Bernard_Nimitz_records.ashx?pid=17643547 Ancestry.com] {{Webarchive|url=https://web.archive.org/web/20180901003710/https://records.ancestry.com/Chester_Bernard_Nimitz_records.ashx?pid=17643547 |date=1 September 2018 }}. Retrieved 17 March 2014</ref> In 1890, Anna married William Nimitz (1864–1943), Chester B. Nimitz's brother.<ref>{{Cite web|url=https://digitalarchive.pacificwarmuseum.org/digital/collection/p16769coll6|title=Nimitz Family Photographs|website=Pacific War Museum|access-date=11 June 2021|archive-date=3 August 2022|archive-url=https://web.archive.org/web/20220803111015/https://digitalarchive.pacificwarmuseum.org/digital/collection/p16769coll6|url-status=dead}}</ref> He was significantly influenced by his German-born paternal grandfather, [[Charles Henry Nimitz]], a former seaman in the [[merchant navy|German Merchant Marine]], who taught Nimitz, "the sea – like life itself – is a stern taskmaster. The best way to get along with either is to learn all you can, then do your best and don't worry – especially about things over which you have no control".<ref>{{Cite web |title=Gerald R. Ford: Remarks at the U.S.S. Nimitz Commissioning Ceremony in Norfolk, Virginia |url=https://www.presidency.ucsb.edu/ws/index.php?pid=4890 |author1=John Woolley | author2=Gerhard Peters |publisher=The American Presidency Project |access-date=10 May 2007}}</ref> His grandfather had become a [[Texas Ranger Division|Texas Ranger]] in the Texas Mounted Volunteers in 1851 and later served as captain of the Gillespie Rifles Company in the [[Confederate States Army]] during the [[American Civil War|Civil War]].<ref>National Park Service Civil War Soldiers and Sailors database. Ancestry.com Index to Compiled Confederate Military Service Records</ref>
+[[File:Chester Nimitz as ensign.jpg|left|thumb|159x159px|[[Ensign (United States)|Ensign]] Chester Nimitz]]
+Originally, Nimitz applied to [[West Point]] in hopes of becoming an [[United States Army|Army]] officer, but no appointments were available. [[James L. Slayden]], US Representative for [[Texas's 12th congressional district]], told Nimitz that he had one appointment available for the [[United States Naval Academy]] and that he would award it to the best-qualified candidate. Nimitz felt that this was his only opportunity for further education and spent extra time studying to earn the appointment. Nimitz was appointed to the Naval Academy by Slayden in 1901, and graduated with distinction on 30 January 1905, seventh in a class of 114.<ref>{{Cite web |title=Fleet Admiral Chester W. Nimitz Biographical Sketch |url=http://www.nimitz-museum.org/nimitzbio.htm |publisher=The National Museum of the Pacific War |access-date=10 May 2007 |archive-url=https://web.archive.org/web/20070424172641/http://www.nimitz-museum.org/nimitzbio.htm <!-- Bot retrieved archive --> |archive-date=24 April 2007}}</ref>
+
+==Military career==
+
+===Early career===
+[[File:USS Decatur (DD-5).jpg|thumb|250px|{{USS|Decatur|DD-5|6}}, 1902|left]]
+Nimitz joined the [[battleship]] [[USS Ohio (BB-12)]] in [[San Francisco]], and cruised on her to the Far East. In September 1906, he was transferred to the cruiser {{USS|Baltimore|C-3|2}}; on 31 January 1907, after the two years at sea as a [[warrant officer]] then required by law, Nimitz was commissioned as an [[Ensign (rank)|ensign]]. Remaining on Asiatic Station in 1907, he successively served on the [[gunboat]] {{USS|Panay|1899|2}}, [[destroyer]] {{USS|Decatur|DD-5|2}}, and cruiser {{USS|Denver|CL-16|2}}.{{citation needed|date=June 2026}}
+
+The destroyer ''Decatur'' [[Ship grounding|ran aground]] on a mud bank in the Philippines on 7 July 1908, while under the command of Ensign Nimitz. The incident was the result of a navigational error. Nimitz had failed to check the harbor's tide tables and tried Batangas' harbor when the water level was low, leaving ''Decatur'' stuck until the tide rose again the next morning, and she was pulled free by a small steamer.<ref name="nimitzBook" /> Following the grounding, a naval board of inquiry was convened to investigate the circumstances. The board found that Nimitz had indeed made an error in judgment, and he received a letter of reprimand.<ref name="navy-ship-nimitz">{{Cite DANFS |url=http://www.history.navy.mil/danfs/n5/nimitz.htm |archive-url=https://web.archive.org/web/20040316125547/http://www.history.navy.mil/danfs/n5/nimitz.htm |archive-date=2004-03-16  |title=USS ''Nimitz'' (CVA(N)-68)}}</ref><ref>{{Cite DANFS|title=Decatur II (Destroyer No. 5)|url=https://www.history.navy.mil/research/histories/ship-histories/danfs/d/decatur-ii.html}}</ref>
+
+Nimitz returned to the United States on board [[USS Nantucket (IX-18)|USS ''Ranger'']] when that vessel was converted to a [[school ship]], and in January 1909, began instruction in the First Submarine Flotilla. In May of that year, he was given command of the flotilla, with additional duty in command of {{USS|Plunger|SS-2|6}}, later renamed ''A-1''. Nimitz was promoted directly from ensign to lieutenant in January 1910. He commanded {{USS|Snapper|SS-16|6}} (later renamed ''C-5'') when that submarine was commissioned on 2 February 1910, and on 18 November 1910, assumed command of {{USS|Narwhal|SS-17|6}} (later renamed ''D-1'').<ref name="navy-ship-nimitz" />
+
+In the latter command, Nimitz had additional duty on 10 October 1911, as Commander 3rd Submarine Division Atlantic Torpedo Fleet. In November 1911, he was ordered to the [[Boston Navy Yard]], to assist in fitting out {{USS|Skipjack|SS-24|6}} and assumed command of that submarine, which had been renamed ''E-1'', at her commissioning on 14 February 1912. On the [[Monitor (warship)|monitor]] [[USS Nevada (BM-8)|'' Tonopah'']] (then employed as a submarine tender) on 20 March 1912, Nimitz rescued Fireman Second Class W. J. Walsh from drowning, receiving a [[Silver Lifesaving Medal]] for his action.<ref name="navy-ship-nimitz" />
+
+After commanding the Atlantic Submarine Flotilla from May 1912 to March 1913, Nimitz supervised the building of [[diesel engine]]s for the fleet [[Tanker (ship)|oil tanker]] {{USS|Maumee|AO-2|2}}, under construction at the [[New London Ship and Engine Company]], [[Groton, Connecticut]].<ref>Potter, p. 124.</ref>
+
+===World War I===
+In the summer of 1913, Nimitz (who spoke fluent German) studied engines at the [[MAN Energy Solutions|Maschinenfabrik-Augsburg-Nürnberg]] (M.A.N.)  diesel engine plants in [[Nuremberg]], Germany, and [[Ghent]], Belgium. Returning to the [[New York Navy Yard]], he became [[Executive officer|executive]] and engineer officer of ''Maumee'' at her [[ship commissioning|commissioning]] on 23 October 1916.
+
+After the United States declared war on Germany in April 1917, Nimitz was chief engineer of ''Maumee'' while the vessel served as a refueling ship for the first squadron of US Navy destroyers to cross the Atlantic, to take part in the war. Under his supervision, ''Maumee'' conducted the first-ever [[underway replenishment|underway refuelings]]. On 10 August 1917, Nimitz became aide to Rear Admiral [[Samuel S. Robison]], Commander, Submarine Force, US Atlantic Fleet (<small>[[ComSubLant]]</small>).
+
+On 6 February 1918, Nimitz was appointed chief of staff and was awarded a [[Navy Commendation Medal|Letter of Commendation]] for meritorious service as <small>COMSUBLANT</small>'s chief of staff. On 16 September, he reported to the office of the Chief of Naval Operations, and on 25 October, was given additional duty as senior member, Board of Submarine Design.
+
+===Interwar Period===
+From May 1919 to June 1920, Nimitz served as executive officer of the battleship {{USS|South Carolina|BB-26|2}}. He then commanded the cruiser {{USS|Chicago|CA-14|2}} with additional duty in command of [[Naval Submarine Base Pearl Harbor|Submarine Division 14]], based at [[Pearl Harbor]], Hawaii. Nimitz, assisted by four earnest [[Chief petty officer (United States)|Chief Petty Officers]], supervised the construction of [[Naval Station Pearl Harbor|Submarine Base Pearl Harbor]] on a triangle-shaped, overgrown piece of land at the juncture of Southeast Loch and Quarry Loch, and served as the base's first commanding officer.<ref>Johnston & Hedman, p. 2</ref> During this tour, he also conducted an investigation into the [[USS R-14|R-14 sailing incident]]. Nimitz's handling of the disciplinary action in the aftermath of the investigation was considered a model of even-handed fairness, cementing his reputation as a solid and capable leader.<ref>Johnston & Hedman, p. 93-96</ref> Returning to the mainland in the summer of 1922, Nimitz studied at the [[Naval War College]], [[Newport, Rhode Island]].[[File:De Steiguer Laning Nimitz.png|left|thumb|Inspection visit to Naval ROTC Unit at [[U.C. Berkeley]] in 1927. ADM [[Louis R. de Steiguer]], Commander in Chief, [[Battle Fleet]]; [[William Wallace Campbell]], President, U.C. Berkeley; RADM [[Harris Laning]], Chief of Staff, Battle Fleet; COL Robert O. Van Horn, Army ROTC Unit; CAPT [[William D. Puleston]], Asst Chief of Staff, Battle Fleet; CAPT Chester Nimitz, Naval ROTC Unit]]In June 1923, Nimitz became aide and assistant chief of staff to the Commander, [[Battle Fleet]], and later to the Commander in Chief, [[United States Fleet]]. In August 1926, he went to the [[University of California, Berkeley]], where he established one of the first [[Naval Reserve Officer Training Corps]] units and successfully advocated for the program's expansion.<ref>{{Cite web|title=From Our Archive: The Naval Reserve Officers Training Corps by Capt. Chester W. Nimitz, USN 1928|url=https://blog.usni.org/posts/2009/03/21/from-our-archive-the-naval-reserve-officers-training-corps-by-by-captain-chester-w-nimitz-u-s-navy|access-date=2021-02-17|website=USNI Blog|language=en-US}}</ref>
+
+Nimitz lost part of his left ring finger in an accident with a diesel engine, saving the rest of it only when the machine briefly jammed against his [[United States Naval Academy|Annapolis]] ring.<ref>Potter, p. 126.</ref>
+
+In June 1929, Nimitz took command of Submarine Division 20. In June 1931, he assumed command of the [[destroyer tender]] {{USS|Rigel|AD-13|2}} and the destroyers out of commission at [[San Diego, California]]. In October 1933, Nimitz took command of the cruiser {{USS|Augusta|CA-31|2}} and deployed to the [[Far East]], where in December, ''Augusta'' became the [[flagship]] of the [[Asiatic Fleet]]. While in command of the ''Augusta,'' his legal aide was [[Chesty Puller]].<ref>{{cite book |title=Marine!: The Life of Lt. Gen. Lewis B. (Chesty) Puller, USMC (Ret.) |date=1988 |publisher=Bantam Books |location=New York, N.Y. |isbn=0-553-27182-2}}</ref>
+
+In April 1935, Nimitz returned home for three years as assistant chief of the Bureau of Navigation, before becoming commander, Cruiser Division 2, Battle Force. In September 1938, Nimitz took command of Battleship Division 1, Battle Force. During this time, he conducted experiments in the underway refueling of large ships which would prove a key element in the Navy's success in the war to come. "Tests were planned for the spring of 1939 [June 1939] using elements of the fleet left on the West Coast while the rest of the fleet was in the Caribbean participating in [[Fleet Problem]] XX. Nimitz was scheduled to remain on the West Coast aboard his flagship the {{USS|Arizona||2}}. The aircraft carrier {{USS|Saratoga|CV-3|2}}, the heavy cruisers {{USS|Chester|CA-27|2}} and {{USS|Vincennes|CA-44|2}}, and the light cruiser {{USS|Trenton|CL-11|2}} would also be left behind. These ships, with their escorts and at least one oiler, would constitute Task Force 7. Nimitz, as senior officer present, would be in command."<ref>{{cite web | url=https://www.ibiblio.org/hyperwar/USN/GSBO/GSBO-12.html | title=HyperWar: Gray Steel and Black Oil &#91;Chapter 12&#93; }}</ref>
+
+On 15 June 1939, Nimitz was appointed chief of the Bureau of Navigation. From 1940 to 1941, he served as president of the Army Navy Country Club, in Arlington, Virginia.
+
+===World War II===
+{{See also|United States Navy in World War II|Naval history of World War II}}
+[[File:Admiral Chester W. Nimitz pins the Navy Cross on Doris Miller, Pearl Harbor, May 27, 1942.jpg|thumb|upright|Admiral Chester W. Nimitz (left) pins the [[Navy Cross]] on [[Doris Miller|Doris "Dorie" Miller]] in a ceremony onboard {{USS|Enterprise|CV-6|6}} in May 1942]]
+[[File:Admiral Nimitz with officers on Guadalcanal, 30 September 1942 (NH 62413).jpg|thumb|Nimitz with officers at [[Henderson Field (Guadalcanal)|Henderson Field]], [[Guadalcanal]], 30 September 1942]]
+[[File:Nimitz US 1945.jpg|thumb|The [[surrender of Japan]] aboard {{USS|Missouri|BB-63|6}} in Tokyo Bay in September 1945: Fleet Admiral Chester Nimitz, representing the United States, signs the [[Japanese Instrument of Surrender|instrument of surrender]].]]
+
+Ten days after the [[attack on Pearl Harbor]] on 7 December 1941, Rear Admiral Nimitz was selected by President [[Franklin D. Roosevelt]] to be the commander-in-chief of the [[United States Pacific Fleet]] (CINCPACFLT). Nimitz immediately departed Washington for Hawaii and took command in a ceremony on the top deck of the submarine {{USS|Grayling|SS-209|2}}. He was promoted to the rank of [[Admiral (United States)|admiral]], effective 31 December 1941, upon assuming command. The change of command ceremony would normally have taken place aboard a battleship, but every battleship in Pearl Harbor had been either sunk or damaged during the attack. Assuming command at the most critical period of the war in the Pacific, Admiral Nimitz organized his forces to halt the Japanese advance, despite the shortage of ships, planes, and supplies.<ref>Edwin Hoyt, ''How they won the war in the Pacific: Nimitz and his admirals'' (Rowman & Littlefield, 2011).</ref> Nimitz had a significant advantage in that the United States had cracked the Japanese diplomatic code and had made progress on the [[Japanese naval codes#JN-25|naval code JN-25]]. The Japanese had kept radio silence before the attack on Pearl Harbor, although events were then moving so rapidly that they had to rely on coded radio messages they did not realize were being read in Hawaii.<ref>John Winton, ''Ultra in the Pacific: How Breaking Japanese Codes & Cyphers Affected Naval Operations Against Japan 1941-45'' (1993).</ref>
+
+On 24 March 1942, the newly formed US-British [[Combined Chiefs of Staff]] issued a directive designating the [[Pacific War|Pacific theater]] an area of American strategic responsibility. Six days later, the US [[Joint Chiefs of Staff]] (JCS) divided the theater into three areas: the [[Pacific Ocean Areas (command)|Pacific Ocean Areas]], the [[South West Pacific Area (command)|Southwest Pacific Area]] (commanded by General [[Douglas MacArthur]]), and the [[Southeast Pacific Area]]. The JCS designated Nimitz as "Commander in Chief, Pacific Ocean Areas", with operational control over all [[Allies of World War II|Allied]] units (air, land, and sea) in that area.<ref>{{cite book|title=United States Navy Office of the Chief of Naval Operations: 100th Anniversary|url=https://books.google.com/books?id=ayExVoPZEvMC&pg=PP25|year=2015|publisher=Government Printing Office|pages=25–30|isbn = 9780160927799}}</ref>
+
+Nimitz, in Hawaii, and his superior Admiral [[Ernest King]], the Chief of Naval Operations, in Washington, rejected the plan of General Douglas MacArthur to advance on Japan through New Guinea and the Philippines and Formosa. Instead, they proposed an [[Leapfrogging (strategy)|island-hopping plan]] that would allow them to bypass most of the Japanese strength in the Central Pacific until they reached Okinawa. President Roosevelt compromised, giving both MacArthur and Nimitz their own theaters. The two Pacific theaters were favored, to the dismay of generals [[George C. Marshall|George Marshall]] and [[Dwight D. Eisenhower|Dwight Eisenhower]], who favored a Germany-first strategy. King and Nimitz provided MacArthur with some naval forces but kept most of the carriers. However, when the time came to plan an invasion of Japan, MacArthur was given overall command.<ref>{{cite book|author=Thomas B. Buell|title=Master of Seapower: A Biography of Fleet Admiral Ernest J. King|url=https://books.google.com/books?id=6WsKAQAAQBAJ&pg=PT167|year=2013|publisher=Naval Institute Press|pages=166–68|isbn=9781612512105}}</ref><ref>{{cite book|author=Bruce S. Jansson|title=The Sixteen-Trillion-Dollar Mistake: How the U.S. Bungled Its National Priorities from the New Deal to the Present |url=https://books.google.com/books?id=bwJ-u6Z2vdMC&pg=PA49|year=2002|pages=48–49|publisher=Columbia University Press |isbn=9780231505260}}</ref>
+
+Nimitz faced superior Japanese forces at the crucial defensive actions of the [[Battle of the Coral Sea]] and the [[Battle of Midway]]. The Battle of the Coral Sea, while a loss in terms of total damage suffered, has been described as resulting in the strategic success of turning back an apparent Japanese invasion of [[Port Moresby]] on the island of New Guinea. Two Japanese carriers were temporarily taken out of action in the battle, which would deprive the Japanese of their use in the Midway operation that shortly followed. The Navy's intelligence team reasoned that the Japanese would be attacking Midway, so Nimitz moved all his available forces to the defense. The severe losses in Japanese carriers at Midway affected the balance of naval air power during the remainder of 1942 and were crucial in neutralizing Japanese offensive threats in the South Pacific. Naval engagements during the [[Battle of Guadalcanal]] left both forces severely depleted. However, with the allied advantage in land-based air-power, the results were sufficient to secure Guadalcanal. The US and allied forces then undertook to neutralize remaining Japanese offensive threats with the [[Solomon Islands campaign]] and the [[New Guinea campaign]], while building capabilities for major fleet actions. In 1943, Midway became a forward submarine base, greatly enhancing US capabilities against Japanese shipping.<ref>Gordon W. Prange, Donald M. Goldstein, and Katherine V. Dillon, ''Miracle at Midway'' (1982).</ref>
+
+In terms of combat, 1943 was a relatively quiet year, but it proved decisive inasmuch as Nimitz gained the [[materiel]] and manpower needed to launch major fleet offensives to destroy Japanese power in the central Pacific region. This drive opened with the [[Gilbert and Marshall Islands campaign]] from November 1943 to February 1944, followed by the destruction of the strategic Japanese base at [[Operation Hailstone|Truk Lagoon]], and the Marianas campaign that brought the Japanese homeland within range of new strategic bombers. Nimitz's forces inflicted a decisive defeat on the Japanese fleet in the [[Battle of the Philippine Sea]] (19–20 June 1944), which allowed the capture of [[Saipan]], [[Guam]], and [[Tinian]].<ref>Samuel Eliot Morison,  '' The Two-Ocean War; A Short History of the United States Navy in the Second World War'' (1963) pp 222-291.</ref> His Fleet Forces isolated enemy-held bastions on the central and eastern [[Caroline Islands]] and secured in quick succession [[Peleliu]], [[Angaur]], and [[Ulithi]]. In the Philippines, his ships destroyed much of the remaining Japanese naval power at the [[Battle of Leyte Gulf]], that lasted from 24 to 26 October 1944. With the loss of the Philippines, Japan's energy supply routes from Indonesia came under direct threat, crippling their war effort.<ref>Samuel Eliot Morison, ''Leyte, June 1944-January 1945'' (1958)</ref>
+[[File:Photograph of President Truman decorating Admiral Chester Nimitz with a Gold Star (in lieu of a third Distinguished... - NARA - 199222.jpg|thumb|President [[Harry Truman]] decorating Admiral Nimitz with a [[5/16 inch star|Gold Star]] on 5 October 1945]]
+By act of Congress, passed on 14 December 1944, the rank of [[Fleet admiral (United States)|fleet admiral]] – the highest rank in the Navy – was established. The next day, President Franklin Roosevelt appointed Nimitz to that rank. Nimitz took the oath of that office on 19 December.<ref>{{cite book|author=Thomas Alexander Hughes|title=Admiral Bill Halsey|url=https://books.google.com/books?id=jUq6CwAAQBAJ&pg=PA401|year=2016|publisher=Harvard UP|page=401|isbn=9780674049635}}</ref> In January 1945, Nimitz moved the headquarters of the Pacific Fleet forward from Pearl Harbor to Guam for the remainder of the war. Nimitz's wife remained in the continental United States for the duration of the war and did not join her husband in Hawaii or Guam. In 1945, Nimitz's forces launched successful amphibious assaults on [[Iwo Jima]] and [[Okinawa Island|Okinawa]] and his carriers raided the home waters of Japan. In addition, Nimitz also arranged for the Army Air Force to mine the Japanese ports and waterways by air with [[B-29 Superfortress]]es in a successful mission called [[Operation Starvation]], which severely interrupted Japanese logistics.<ref>Megan  Tzeng,  "The Battle of Okinawa, 1945: Final turning point in the Pacific". ''History Teacher'' (2000): 95-117. [https://www.jstor.org/stable/3054378 Online]</ref><ref>Morison,  '' The Two-Ocean War'' pp 434-81.</ref>
+[[File:Photograph of troops marching past mock-up of battleship at ceremonies honoring Admiral Chester Nimitz. - NARA - 199216.jpg|thumb|Troops marching at ceremonies honoring Nimitz|left]]
+On 2 September 1945, Nimitz signed as representative of the United States when [[Japanese Instrument of Surrender|Japan formally surrendered]] on board {{USS|Missouri|BB-63|6}} in [[Tokyo Bay]]. On 5 October 1945, which had been officially designated as "Nimitz Day" in [[Washington, D.C.]], Nimitz was personally presented a second [[5/16 inch star|Gold Star]] for the third award of the [[Navy Distinguished Service Medal]] by President [[Harry S. Truman]] "for exceptionally meritorious service as Commander in Chief, U.S. Pacific Fleet and Pacific Ocean Areas, from June 1944 to August 1945".<ref>James C. Bradford,  "Nimitz, Admiral Chester (1885–1966)". in Gordon Martel, ed. ''The Encyclopedia of War'' (2011).</ref>
+
+===Post war===
+[[File:Photograph of Admiral Chester Nimitz seated in the back of a limousine, driving by a vast crowd, with the Washington... - NARA - 199211.jpg|thumb|Nimitz in Washington, D.C. in 1945]]
+On 26 November 1945, Nimitz's nomination as [[Chief of Naval Operations]] (CNO) was confirmed by the US Senate, and on 15 December, he relieved Fleet Admiral [[Ernest J. King]]. Nimitz had assured the President that he was willing to serve as the CNO for one two-year term, but no longer. Nimitz tackled the difficult task of reducing the most powerful navy in the world to a fraction of its war-time strength while establishing and overseeing active and reserve fleets with the strength and readiness required to support national policy.
+
+For the postwar trial of German Grand Admiral [[Karl Dönitz]] at the [[Nuremberg Trials]] in 1946, Nimitz furnished an [[affidavit]] in support of the practice of [[unrestricted submarine warfare]], a practice that he himself had employed throughout the war in the Pacific. This evidence is widely credited as a reason why Dönitz was sentenced to only 10 years of imprisonment.<ref name="NTrials">[https://avalon.law.yale.edu/imt/juddoeni.asp Judgement: Dönitz] the [[Avalon Project]] at the [[Yale Law School]].</ref>
+
+Nimitz [[Hyman G. Rickover#Naval Reactors and the Atomic Energy Commission|endorsed an entirely new course]] for the US Navy's future by way of supporting then-Captain [[Hyman G. Rickover]]'s chain-of-command-circumventing proposal in 1947 to build {{USS|Nautilus|SSN-571|6}}, the world's first nuclear-powered vessel.<ref>{{citation |author=Wallace, Robert |title=A Deluge of Honors for an Exasperating Admiral |url=https://books.google.com/books?id=rVMEAAAAMBAJ&q=%22Accordingly+Rickover+bypassed+several+echelons%22&pg=PA109 |magazine=[[Life (magazine)|Life]] |issn=0024-3019 |date=8 September 1958 |page=109 |volume=45|issue=10 }}</ref> As is noted at a display at the Nimitz Museum in Fredericksburg, Texas: "Nimitz's greatest legacy as CNO is arguably his support of Admiral Hyman Rickover's effort to convert the submarine fleet from diesel to nuclear propulsion".
+
+===Inactive duty as a fleet admiral===
+[[File:RetirementParty Nimitz and Vandegriff - with President Truman, SECNAV Sullivan and their Wives.jpg|thumb|Secretary of Navy John L. Sullivan's farewell party for Fleet Admiral USN (CNO) and General A.A. Vandegrift, USMC (CMC), on their retirement (December 1947)]]
+Nimitz retired from office as CNO on 15 December 1947, and received a third Gold Star in lieu of a fourth Navy Distinguished Service Medal. However, since the rank of fleet admiral is a lifetime appointment, he remained on active duty for the rest of his life, with full pay and benefits. Nimitz and his wife, Catherine, moved to [[Berkeley, California]]. After suffering a serious fall in 1964, he and Catherine moved to US Naval quarters on [[Yerba Buena Island]] in the [[San Francisco Bay]].
+
+In San Francisco, Nimitz served in the mostly ceremonial post as a special assistant to the Secretary of the Navy in the Western Sea Frontier. He worked to help restore goodwill with Japan after World War II by helping to raise funds for the restoration of the Japanese Imperial Navy battleship {{ship|Japanese battleship|Mikasa||2}}, Admiral [[Heihachiro Togo]]'s flagship at the [[Battle of Tsushima]] in 1905.
+
+From 1949 to 1953, Nimitz served as UN-appointed plebiscite administrator for [[UN mediation of Kashmir|Jammu and Kashmir]].<ref>{{cite news |title=Admiral Nimitz Resigns U.N. Position as Plebiscite Administrator for Kashmir |url=https://news.google.com/newspapers?nid=1350&dat=19530904&id=bulOAAAAIBAJ&pg=3701,1190572 |date=4 September 1953 |newspaper=Toledo Blade |agency=Reuters |access-date=27 July 2016}}</ref> His proposed role as administrator was accepted by Pakistan but rejected by India.<ref>{{cite web |last=Fai |first=Ghulam Nabi |title=Kashmir and the United Nations |url=https://www.k-state.edu/psa/Kashmir_UN_lec.pdf |date=4 December 2003 |pages=2–4 |access-date=27 July 2016 |url-status=dead |archive-url=https://web.archive.org/web/20170110104913/https://www.k-state.edu/psa/Kashmir_UN_lec.pdf |archive-date=10 January 2017 |df=mdy-all }}</ref><ref>{{cite book |last=Panigrahi |first=D. N. |title=Jammu and Kashmir, the Cold War and the West |url=https://books.google.com/books?id=yOLfCgAAQBAJ&pg=PA97 |date=2012 |page=97 |publisher=Routledge |isbn=978-113-6-51752-5|access-date=27 July 2016}}</ref><ref>{{citation |last=Korbel |first=Josef |author-link=Josef Korbel |title=Danger in Kashmir |publisher=Princeton University Press |edition=second |year=1966 |orig-year=first published 1954 |url=https://books.google.com/books?id=7Q7WCgAAQBAJ |pages=155–156|isbn=9781400875238 }}</ref>
+
+Nimitz became a member of the [[Bohemian Club]] of San Francisco. In 1948, he sponsored a Bohemian dinner in honor of US Army General [[Mark Wayne Clark|Mark Clark]], known for his campaigns in North Africa and Italy.<ref>Navy Department Library. [http://www.history.navy.mil/library/manuscript/nimitz.htm "Documents relating to Admiral Nimitz's naval career"] {{Webarchive|url=https://web.archive.org/web/20090721060218/http://www.history.navy.mil/library/manuscript/nimitz.htm |date=21 July 2009 }}. Retrieved on 10 July 2009.</ref>
+
+Nimitz served as a regent of the [[University of California]] from 1948 to 1956, where he had formerly been a faculty member as a professor of naval science for the [[Naval Reserve Officer Training Corps]] program. Nimitz was honored on 17 October 1964, by the University of California on Nimitz Day.
+
+==Personal life==
+[[File:Chester Nimitz at National Portrait Gallery IMG 4591.JPG|thumb|Nimitz as he appears at the [[National Portrait Gallery (United States)|National Portrait Gallery]] in [[Washington, D.C.]]]]
+
+Nimitz married Catherine Vance Freeman (22 March 1892 – 1 February 1979) on 9 April 1913, in [[Wollaston, Massachusetts]].<ref name="navy-ship-nimitz" /> They had four children together: Catherine Vance "Kate",<ref name=Potter-p125>Potter. – p. 125.</ref><ref>{{cite web|title=Catherine Nimitz Lay, 100|url=http://www.capecodtimes.com/article/20150117/OBITUARIES/150119546|website=[[Cape Cod Times]]|access-date=9 June 2017}}</ref> [[Chester Nimitz Jr.|Chester William "Chet" Jr.]],<ref name=Potter-p125 /> Anna Elizabeth "Nancy", and Mary Manson.<ref>Potter. – p. 150.</ref><ref>17 June 1931 – 27 February 2006</ref>
+
+Kate graduated from the [[University of California, Berkeley]], in 1934,<ref name=Potter-p159>Potter.  pp. 158–59.</ref> became a music librarian with the [[District of Columbia Public Library|Washington D.C. Public Library]],<ref>Potter. – p. 165.</ref> and married US Navy Commander James Thomas Lay (1909–2001),<ref>6 January 1909 – 13 September 2001.</ref> from St. Clair, Missouri, in Chester and Catherine's suite at the Fairfax Hotel in Washington, D.C., on 9 March 1945.<ref>Potter.  p. 366.</ref> She had met Lay in the summer of 1934 while visiting her parents in Southeast Asia.<ref name=Potter-p159 />
+
+Chet graduated from the [[US Naval Academy]] in 1936 and served as a submariner in the Navy until his retirement in 1957, reaching the (post-retirement) rank of rear admiral; he served as chairman of [[PerkinElmer]] from 1969 to 1980.
+
+Nancy was an expert on the [[Economy of the Soviet Union|Soviet economy]] at the [[RAND Corporation]] from 1952 until her retirement in the 1980s.
+
+Mary joined the Dominican Sisters of San Rafael,<ref>[https://sanrafaelop.org/] Dominican Sisters of San Rafael</ref> working at the [[Dominican University of California]]. She taught biology for 16 years and was academic dean for 11 years, acting president for a year, and vice president for institutional research for 13 years before becoming the university's emergency preparedness coordinator. She held this job until her death, due to cancer, on 27 February 2006.
+
+Nimitz was also a [[Freemasonry|Freemason]].<ref>{{Cite web |title=FAMOUS MASONS |url=http://www.mastermason.com/gsl383/famousmasons.htm |access-date=4 November 2024 |website=www.mastermason.com}}</ref>{{Unreliable source?|date=March 2026}}
+
+==Death==
+In late 1965, Nimitz suffered a stroke, complicated by [[pneumonia]]. In January 1966, he left the [[Naval Hospital Oakland|US Naval Hospital (Oak Knoll)]] in [[Oakland, California|Oakland]] to return home to his naval quarters. Nimitz died at home on the evening of 20 February at Quarters One on [[Yerba Buena Island]] in [[San Francisco Bay]].<ref name=fltadmdi>{{cite news |url=https://news.google.com/newspapers?id=YrNWAAAAIBAJ&pg=5885%2C1747469 |work=Spokesman-Review |location=Spokane, Washington |agency=Associated Press |title=Fleet Adm. Nimitz dies of stroke |date=21 February 1966 |page=1}}</ref> His funeral on 24 February – what would have been his 81st birthday – was at the chapel of adjacent [[Naval Station Treasure Island]], and Nimitz was buried with full military honors at [[Golden Gate National Cemetery]] in [[San Bruno, California|San Bruno]].<ref name=ergpfhfn>{{cite news |url=https://news.google.com/newspapers?id=ZqxVAAAAIBAJ&pg=1609%2C4923352 |work=Eugene Register-Guard |location=Oregon |agency=Associated Press |title=Private funeral held for Nimitz |date=24 February 1966 |page=1A}}</ref><ref name=Potter-p472>Potter. – p.472.</ref><ref>{{cite news |title=Nimitz's Funeral Is Held On Coast; Admiral Declined Arlington Burial to Lie With Men |url=https://www.nytimes.com/1966/02/25/archives/nimitzs-funeral-is-held-on-coast-admiral-declined-arlington-burial.html |date=25 February 1966 |newspaper=[[The New York Times]] |url-access=subscription |access-date=3 June 2018}}</ref><ref>{{cite news |title=Adm. Nimitz Buried in Simple Rites |last=Lembke, Daryl E. |date=25 February 1966 |newspaper=[[Los Angeles Times]] |page=4 }}</ref> He lies alongside his wife and his lifelong friends Admiral [[Raymond A. Spruance]], Admiral [[Richmond K. Turner]], and Admiral [[Charles A. Lockwood]] and their wives, an arrangement made by all of them while living.<ref>Borneman. Page 465.</ref>
+
+==Dates of rank==
+:[[File:Navyacademylogo.jpg|50px]] [[United States Naval Academy]] [[Midshipman]] – January 1905
+{| class="wikitable" width="100%"
+|-
+! [[Ensign (rank)#United States|Ensign]]
+! [[Lieutenant (junior grade)|Lieutenant junior grade]]
+! [[Lieutenant (navy)|Lieutenant]]
+! [[Lieutenant commander (United States)|Lieutenant commander]]
+! [[Commander (United States)|Commander]]
+! [[Captain (United States O-6)|Captain]]
+|-
+! O-1
+! O-2
+! O-3
+! O-4
+! O-5
+! O-6
+|-
+| align="center" width="16%" | [[File:US Navy O1 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O2 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O3 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O4 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O5 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O6 insignia vertical.svg|60px]]
+|-
+! 7 January 1907
+! ''Never held''
+! 31 January 1910
+! 29 August 1916
+! 1 February 1918
+! 2 June 1927
+|}
+{| class="wikitable" width="100%"
+|-
+! [[Commodore (United States)|Commodore]]
+! [[Rear admiral (United States)|Rear admiral]]
+! [[Vice admiral (United States)|Vice admiral]]
+! [[Admiral (United States)|Admiral]]
+! [[Fleet admiral (United States)|Fleet admiral]]
+|-
+! O-7
+! O-8
+! O-9
+! O-10
+! Special Grade
+|-
+| align="center" width="16%" | [[File:US Navy O7 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O8 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O9 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O10 insignia vertical.svg|60px]]
+| align="center" width="16%" | [[File:US Navy O11 insignia vertical.svg|60px]]
+|-
+! ''Never held''
+! 23 June 1938
+! ''Never held''
+! 31 December 1941
+! 19 December 1944
+|}
+* Nimitz never held the rank of [[lieutenant junior grade]], as he was appointed a full lieutenant after three years of service as an ensign. For administrative reasons, Nimitz's naval record states that he was promoted to the rank of lieutenant junior grade and lieutenant on the same day.
+* Nimitz was promoted directly from captain to rear admiral. During Nimitz's service, there was only one rank of [[rear admiral (United States)|rear admiral]], without the later distinction between upper and lower half, nor did the rank of commodore exist when Nimitz was at that stage of his career.
+* By presidential appointment, he skipped the rank of [[vice admiral (United States)|vice admiral]] and became an admiral in December 1941.
+* Nimitz's rank of [[Fleet admiral (United States)|fleet admiral]] was made permanent in the [[United States Navy]] on 13 May 1946, a lifetime appointment.<ref>Archival service record of Chester Nimitz, "Awards and dates of rank", [[National Personnel Records Center]], released 2008</ref>
+
+==Decorations and awards==
+
+===United States awards===
+{|
+|[[File:US Officer Submarine Warfare Insignia.png|110px]]
+|[[Submarine Warfare insignia]]
+|-
+|
+|Medal of Honor
+|-
+| {{Ribbon devices|number=3|type=award-star|ribbon=Navy Distinguished Service Medal ribbon.svg|width=60}}
+| [[Navy Distinguished Service Medal]] with three [[award star|gold stars]]
+|-
+| [[File:U.S. Army Distinguished Service Medal ribbon.svg|60px]]
+| [[Distinguished Service Medal (U.S. Army)|Army Distinguished Service Medal]]
+|-
+| [[File:Silver Lifesaving Medal ribbon.svg|60px]]
+| [[Silver Lifesaving Medal]]
+|-
+| {{Ribbon devices|number=6|type=service-star|ribbon=World War I Victory Medal ribbon.svg|width=60}}
+| [[World War I Victory Medal (United States)|World War I Victory Medal]] with [[Navy Commendation Star|Secretary of the Navy Commendation Star]]
+|-
+| [[File:American Defense Service Medal ribbon.svg|60px]]
+| [[American Defense Service Medal]]
+|-
+| [[File:Asiatic-Pacific Campaign Medal ribbon.svg|60px]]
+| [[Asiatic-Pacific Campaign Medal]]
+|-
+| [[File:World War II Victory Medal ribbon.svg|60px]]
+| [[World War II Victory Medal]]
+|-
+| {{Ribbon devices|number=|type=service-star|ribbon=National Defense Service Medal ribbon, 2nd award.svg|width=60}}
+| [[National Defense Service Medal]] with [[service star]]
+|}
+
+===Foreign awards===
+
+====Orders====
+{|
+|-
+| [[File:Order of the Bath UK ribbon.svg|60px]]
+| United Kingdom – [[Knight Grand Cross of the Order of the Bath]]
+|-
+| [[File:Legion Honneur GO ribbon.svg|60px]]
+| France – [[Legion of Honour|Grand Officer of the Legion of Honour]] (French: ''Grand-Officier de la Légion d'honneur'')
+|-
+| [[File:Order of Orange-Nassau ribbon - Knight Grand Cross.svg|60px]]
+| Netherlands – [[Order of Orange Nassau|Knight Grand Cross of the Order of Orange-Nassau with Swords]] (Dutch: ''Ridder Grootkruis in de Orde van Oranje Nassau'')
+|-
+| [[File:GRE Order of George I - Grand Cross BAR.png|60px]]
+| Greece – [[Order of George I|Grand Cross of the Order of George I]]
+|-
+| [[File:Order of Precious Tripod with Special Grand Cordon ribbon.png|60px]]
+| China – [[Grand Cordon of Pao Ting]] (Tripod) Special Class
+|-
+| [[File:Guatemalan Armed Forces Cross.jpg|60px]]
+| Guatemala – [[Cross of Military Merit First Class]] (Spanish: ''La Cruz del Merito Militar de Primera Clase'')
+|-
+| [[File:Order of Carlos Manuel de Céspedes - Grand Cross (Cuba) - ribbon bar v. 1926.png|60px]]
+| Cuba – Grand Cross of the [[Order of Carlos Manuel de Céspedes]] (Spanish: ''Gran Cruz de la Orden de Carlos Manuel de Céspedes'')
+|-
+| [[File:ARG Order of the Liberator San Martin - Knight BAR.png|60px]]
+| Argentina – [[Order of the Liberator General San Martín]] (Spanish: ''Orden del Libertador San Martin'')
+|-
+| [[File:Order of Abdon Calderon First Class.svg|60px]]
+| Ecuador – [[Order of Abdon Calderon]] (1st Class)
+|-
+| [[File:BEL Kroonorde Grootkruis BAR.svg|60px]]<span style="position:relative; top: 0px; left: -23px; display: inline-block; width: 0;">[[File:UK MID 1920-94.svg|20px]]</span>
+| Belgium – [[Order of the Crown (Belgium)|Grand Cross of the Order of the Crown with Palm]] (French: ''Grand Croix de l'ordre de la Couronne avec palme'')
+|-
+| [[File:Cavaliere di gran Croce BAR.svg|60px]]
+| Italy – [[Military Order of Italy|Knight of the Grand Cross of the Military Order of Italy]] (Italian: ''Cavaliere di Gran Croce'')
+|-
+| [[File:Order of Naval Merit - Knight (Brazil) - ribbon bar.png|60px]]
+| Brazil – [[Order of Naval Merit (Brazil)|Order of Naval Merit]] (Portuguese: ''Ordem do Mérito Naval'')
+|}
+
+====Decorations====
+{|
+|-
+| [[File:Philippine Medal of Valor ribbon.jpg|60px]]
+| [[Philippines]] – [[Armed Forces of the Philippines Medal of Valor|Philippine Medal of Valor]] (Filipino: ''Medalya ng Kagitingan'')
+|-
+| [[File:Croix de Guerre 1940-1945 with palm (Belgium) - ribbon bar.png|60px]]
+| Belgium – [[War Cross (Belgium)|War Cross]] with Palm (French: ''Croix de Guerre Avec Palme'')
+|}
+
+====Service medals====
+{|
+|-
+| [[File:Ribbon - Pacific Star.png|60px]]
+| United Kingdom – [[Pacific Star]]
+|-
+| {{Ribbon devices|number=1|type=service-star|ribbon=Phliber rib.svg|width=60}}
+| Philippines – [[Philippine Liberation Medal|Liberation Medal]] with one bronze [[service star]]
+|}
+
+==Memorials and legacy==
+[[File:USS Nimitz in Victoria Canada 036.jpg|thumb|{{USS|Nimitz|CVN-68|6}} at sea near [[Victoria, British Columbia]]]]
+[[File:Chester Nimitz headstone front.JPG|thumb|upright|Nimitz's headstone at Golden Gate National Cemetery]]
+Besides the honor of a United States [[Great Americans series]] 50¢ postage stamp, the following institutions and locations have been named in honor of Nimitz:
+* {{USS|Nimitz|CVN-68|6}}, the first of [[Nimitz class aircraft carrier|her class]] of ten nuclear-powered [[supercarrier]]s, which was commissioned in 1975 and remains in service
+* Nimitz Foundation, established in 1970, which funds the [[National Museum of the Pacific War]] and the Admiral Nimitz Museum, [[Fredericksburg, Texas]]
+* The Nimitz Freeway ([[Interstate 880 (California)|Interstate 880]]) – from [[Oakland, California|Oakland]] to [[San Jose, California]], in the [[San Francisco Bay Area]]
+* [[Nimitz Glacier]] in Antarctica for his service during [[Operation Highjump]] as the CNO
+* Nimitz Boulevard – a major thoroughfare in the [[Point Loma]] Neighborhood of [[San Diego]]
+* Fleet Admiral Chester W. Nimitz Gate – Main gate for Naval Base San Diego [[San Diego]]
+*Nimitz BEQ at the Naval Nuclear Power Training Command in Goose Creek, South Carolina
+* Camp Nimitz, a recruit camp constructed in 1955 at [[Naval Training Center San Diego]]
+* Nimitz Highway – [[Hawaii Route 92]] located in [[Honolulu, Hawaii]] near the [[Daniel K. Inouye International Airport]]
+* The Nimitz Library, the main library at the [[US Naval Academy]], [[Annapolis]], Maryland
+* Nimitz Drive, in the Admiral Heights neighborhood of [[Annapolis]], Maryland
+* Nimitz Lane, Willingboro, New Jersey
+* Callaghan Hall (the Naval and Air Force ROTC building at UC Berkeley) containing the Nimitz Library (was gutted by arson in 1985)
+* The town of [[Nimitz, West Virginia|Nimitz]] in [[Summers County]], [[West Virginia]]
+* The summit on [[Guam]] where Chester Nimitz relocated his Pacific Fleet headquarters, and where the current Commander US Naval Forces Marianas (ComNavMar) resides, is called [[Nimitz Hill Annex|Nimitz Hill]]
+* Nimitz Park, a recreational area located at [[United States Fleet Activities Sasebo]], Japan
+* The Nimitz Trail in [[Tilden Park]] in [[Berkeley, California]]
+* The Main Gate at [[Pearl Harbor]] is called Nimitz Gate
+* Admiral Nimitz Circle – located in [[Fair Park]], [[Dallas, Texas]]
+* Chester Nimitz Oriental Garden Waltz performed by [[Austin Lounge Lizards]]
+* Admiral Nimitz Fanfare composed by John Steven Lasher (2014)
+* Admiral Nimitz March composed by John Steven Lasher (2014)
+* The Nimitz Building, [[Raytheon]] Company site headquarters, [[Portsmouth, Rhode Island]]
+* Nimitz Road in Diego Garcia, British Indian Ocean Territory, is named in his honor.
+* Nimitz Place part of Havemeyer Park located in [[Old Greenwich, Connecticut]], was named in his honor along with many other World War II military personnel.
+* Nimitz Hall is the [[Officer Candidate School]] [[barracks]] of [[Naval Station Newport]], [[Newport, Rhode Island]]. The barracks was dedicated 15 March 2013.
+* Nimitz-McArthur Building, Headquarters US Pacific Command
+* Nimitz Statue, designed by [[Armando Hinojosa]] of [[Laredo, Texas|Laredo]], is located at the entrance to [[SeaWorld San Antonio|SeaWorld]] in [[San Antonio, Texas]].
+* Nimitz Drive in [[Grants, New Mexico]]
+* [http://www.navalorder.org/articles/2015/10/22/fleet-admiral-chester-w-nimitz-statue Fleet Admiral Chester W. Nimitz Statue], commissioned by the [[Naval Order of the United States]], is situated near the bow of the {{USS|Missouri|BB-63|6}} [[USS Missouri (BB-63)#Museum ship (1998 to present)|memorial]] on [[Ford Island]], facing the {{USS|Arizona|BB-39|6}} [[USS Arizona Memorial|memorial]]. The statue was dedicated 2 September 2013.<ref>{{cite journal |last=Moore |first=Douglas M. |title=Dedication of the Fleet Admiral Chester W. Nimitz Statue |journal=Naval Order of the United States |date=Autumn 2013 |volume=24 |issue=11 |pages=1–2, 10–11}}</ref>
+* Nimitz Beach Park, Agat, Guam
+* Nimitz Drive, [[Purdue University]], [[West Lafayette, Indiana]]
+* Nimitz Avenue, [[Mare Island]], Vallejo California
+* Chester W. Nimitz Street, [[Bakersfield, California]]
+* Nimitz Road, [[Dover, Delaware]]
+* Nimitz Street, [[College Station, Texas]]
+* Nimitz Ave, [[State College, Pennsylvania]]
+
+===Schools===
+<!---High, then middle, then elementary, then Alpha a-to-z --->
+* [[Nimitz High School, (Harris County, Texas)]]
+* Nimitz High School, Irving, Texas.
+* Chester W. Nimitz Middle School, [[Odessa, Texas|Odessa]], [[Texas]]
+* Chester W. Nimitz Middle School, [[Huntington Park, California]]
+* Nimitz Middle School, [[San Antonio]], [[Texas]]<ref>{{Cite web|url=http://www.neisd.net/nimitz|title=Nimitz Middle School  |website=North East Independent School District}}</ref>
+* Chester Nimitz Middle School, Tulsa Oklahoma (Now Closed)
+* [[Nimitz Elementary School]], [[Sunnyvale, California]]
+* Chester W. Nimitz Elementary School, [[Honolulu, Hawaii]]<ref>{{Cite web|url=https://www.hawaiipublicschools.org/ParentsAndStudents/EnrollingInSchool/SchoolFinder/Pages/Nimitz-Elementary.aspx|title=Welcome to Admiral Chester W. Nimitz Elementary School|date=2 May 2014|website=Hawaiʻi State Department of Education Offices}}</ref>
+* Nimitz Elementary School, [[Kerrville, Texas]]<ref>{{Cite web |url=http://nes.kerrvilleisd.net/ |title=Nimitz Elementary School, Kerrville, Texas |access-date=20 February 2015 |archive-date=20 February 2015 |archive-url=https://web.archive.org/web/20150220204236/http://nes.kerrvilleisd.net/ |url-status=dead }}</ref>
+
+===Depictions in media===
+* in the 1965 war film ''In Harm's Way'', actor Henry Fonda plays the character "CINCPAC II," who is most likely based on Nimitz.
+* In the 1976 war film ''[[Midway (1976 film)|Midway]],'' Nimitz is portrayed by actor [[Henry Fonda]].
+* In the 2019 war film ''[[Midway (2019 film)|Midway]],'' Nimitz is portrayed by actor [[Woody Harrelson]].
+* In ''[[Sid Meier's Civilization VI]]'', players can recruit Nimitz as a Great Admiral.<ref>{{cite web |title=Chester Nimitz - Civilization VI |url=https://www.civilopedia.net/en-US/gathering-storm/greatpeople/great_person_individual_chester_nimitz/#google_vignette |website=www.civilopedia.net |access-date=19 July 2026}}</ref>
+
+==See also==
+{{Portal|Biography}}
+* [[Henry Arnold Karo]]—see hand-written inscription on photo given to Adm. Karo
+* [[Admiral of the Navy]]
+{{clear}}
+
+==References==
+{{Reflist|30em}}
+:{{DANFS}}
+
+==Bibliography==
+* {{cite book |last=Borneman |first=Walter R. |title=The Admirals: Nimitz, Halsey, Leahy and King – The Five-Star Admirals Who Won the War at Sea |location=New York |publisher=Little, Brown and Company |year=2012 |isbn=978-0-316-09784-0}}
+* {{cite book |last=Johnston & Hedman |title=A Good and Favorable Wind: The Unusual Story of a Submarine Under Sail and its Cautionary Lessons for the Modern Navy |location=Ann Arbor |publisher=Nimble Books LLC |year=2022 |isbn=978-1-60888-200-7}}
+* Lilly, Michael A., Capt., USN (Ret), ''Nimitz at Ease'', Stairway Press, 2019. {{ISBN|1949267261}}.
+* "Some Thoughts to Live By", Chester W. Nimitz with Andrew Hamilton, {{ISBN|0-686-24072-3}}, reprinted from ''[[Boys' Life]]'', 1966.
+* Potter, E. B. ''Nimitz''. Annapolis: Naval Institute Press, 1976. {{ISBN|978-0-87021-492-9}}.
+* Potter, E. B., and Chester W. Nimitz. ''Sea Power''. Englewood Cliffs, NJ: Prentice-Hall, 1960. {{ISBN|0-13-796870-1}}.
+* {{cite book |last=Toll |first=Ian W. |author-link=Ian W. Toll |title=[[Pacific Crucible: War at Sea in the Pacific, 1941–1942]] |location=New York |publisher=W. W. Norton |date=2011}}
+* {{cite book |last=Toll |first=Ian W. |author-mask=3 |title=[[The Conquering Tide: War in the Pacific Islands, 1942–1944]] |location=New York |publisher=W. W. Norton |date=2015}}
+* {{cite book |last=Toll |first=Ian W. |author-mask=3 |title=[[Twilight of the Gods: War in the Western Pacific, 1944–1945]] |location=New York |publisher=W. W. Norton |date=2020}}
+
+==Further reading==
+* {{cite book |last=Harris |first=Brayton |title=Admiral Nimitz: The Commander of the Pacific Ocean Theater |publisher=St. Martin's Press |date=2012 |isbn=978-0230107656 |url=https://archive.org/details/isbn_9780230107656 }}
+* {{cite book |last=Hoyt |first=Edwin Palmer |title=How They Won the War in the Pacific: Nimitz and His Admirals |publisher=Weybright and Talley |date=1970 |asin=B0006C5D54 |url=https://www.amazon.com/How-They-Won-War-Pacific/dp/B0006C5D54/}}
+* Knortz, James A. [https://apps.dtic.mil/dtic/tr/fulltext/u2/a561569.pdf "The Strategic Leadership of Admiral Chester W. Nimitz"] {{Webarchive|url=https://web.archive.org/web/20200727205150/https://apps.dtic.mil/dtic/tr/fulltext/u2/a561569.pdf |date=27 July 2020 }}. (Army War College Carlisle Barracks, 2012).
+* {{cite book |last=Moore |first=Jeffrey M. |title=Spies for Nimitz: Joint Military Intelligence in the Pacific War |publisher=Naval Institute Press |date=2004 |isbn=1591144884 }}
+* Stone, Christopher B. "Fleet Admiral Chester W. Nimitz: Leadership Forged Through Adversity" (PhD dissertation, University of Nebraska-Lincoln, 2018)  [https://www.proquest.com/openview/70c400f662b68578b9babf9bda4a8d0f/1?pq-origsite=gscholar&cbl=18750&diss=y  Excerpt].
+* Symonds, Craig. ''Nimitz at War: Command Leadership from Pearl Harbor to Tokyo Bay''.  New York, NY: Oxford University Press, 2022.  {{ISBN|978-0190062361}}.
+* Wildenberg, Thomas. [https://www.history.navy.mil/content/dam/nhhc/research/library/online-reading-room/technology/images/chester_nimitz_wildenberg.pdf "Chester Nimitz and the development of fueling at sea"]. ''Naval War College Review'' 46.4 (1993): 52–62.
+* [http://www.oldmagazinearticles.com/WW2_Admiral_Chester_Nimitz_Article#.Xs7Q_2hKizl 1944 interview with Admiral Nimitz] from ''[[Yank, the Army Weekly|Yank]]''.
+
+==External links==
+{{Wikiquote}}
+{{Commons}}
+* {{Cite web |url=http://www.militarymuseum.org/Nimitz.html |title=Fleet Admiral Chester W. Nimitz, A Five Star Submariner |author=Mark J. Denger |work=Californians and the Military |publisher=California State Military Museum |access-date=3 December 2003 |url-status=dead |archive-url=https://web.archive.org/web/20031013003055/http://www.militarymuseum.org/Nimitz.html |archive-date=13 October 2003}}
+* {{Cite web|url=http://www.history.navy.mil/faqs/faq36-4.htm |title=Fleet Admiral Chester William Nimitz |work=Frequently Asked Questions |publisher=Naval Historical Center, Department of the Navy |access-date=10 May 2007 |url-status=dead |archive-url=http://webarchive.loc.gov/all/20090604100137/http%3A//www%2Ehistory%2Enavy%2Emil/faqs/faq36%2D4%2Ehtm |archive-date= 4 June 2009 }}
+* [https://www.pacificwarmuseum.org/ National Museum of the Pacific War]
+* [https://web.archive.org/web/20150220231024/http://www.wildtexas.com/texas-parks/admiral-nimitz-state-historic-site Nimitz State Historic Site] in Fredericksburg, Texas
+* [https://web.archive.org/web/20140221142353/http://hoohila.stanford.edu/commonwealth/programView.php?programID=22 "The Navy's Part in the World War". (26 November 1945)]. A speech by Nimitz from the [http://content.cdlib.org/view?docId=kt3g5032c1&brand=oac Commonwealth Club of California Records] at the [https://www.hoover.org/hila/ Hoover Institution Archives].
+* {{Internet Archive short film|id=gov.archives.arc.2569700|name=Big Picture: The Admiral Chester Nimitz Story}}
+* [https://www.usna.edu/Library/sca/man-findingaids/MS_236.EAD.xml Guide to the Chester W. Nimitz Papers, 1941–1966 MS 236] held by Special Collections & Archives, Nimitz Library at the United States Naval Academy
+
+{{S-start}}
+{{S-mil}}
+{{s-bef|before= [[William S. Pye]]}}
+{{s-ttl|title=Commander in Chief [[United States Pacific Fleet]]|years=1941–1945}}
+{{s-aft|after= [[Raymond A. Spruance]]}}
+{{s-bef|before=[[Ernest J. King]]}}
+{{s-ttl|title=[[Chief of Naval Operations]]|years=1945–1947}}
+{{s-aft|after=[[Louis E. Denfeld]]}}
+{{S-ach}}
+{{S-bef|before=[[William Hood Simpson]]}}
+{{S-ttl|title=[[List of covers of Time magazine (1940s)|Cover of ''Time'' magazine]]|years=26 February 1945}}
+{{S-aft|after=[[Ibn Saud of Saudi Arabia]]}}
+{{S-end}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Nimitz, Chester}}
+[[Category:1885 births]]
+[[Category:1966 deaths]]
+[[Category:American five-star officers]]
+[[Category:Battle of Midway]]
+[[Category:American people of German descent]]
+[[Category:Burials at Golden Gate National Cemetery]]
+[[Category:Chiefs of Naval Operations]]
+[[Category:Military personnel from Texas]]
+[[Category:German-American culture in Texas]]
+[[Category:Grand Crosses of the Order of George I]]
+[[Category:High commissioners of the Trust Territory of the Pacific Islands]]
+[[Category:Naval War College alumni]]
+[[Category:People from Fredericksburg, Texas]]
+[[Category:People from Kerrville, Texas]]
+[[Category:United States Naval Academy alumni]]
+[[Category:United States Navy admirals]]
+[[Category:United States Navy World War II admirals]]
+<!-- Orders and honours -->
+[[Category:Honorary Knights Grand Cross of the Order of the Bath]]
+[[Category:Knights Grand Cross of the Military Order of Savoy]]
+[[Category:Knights Grand Cross of the Order of Orange-Nassau]]
+[[Category:Grand Crosses of the Order of the Crown (Belgium)]]
+[[Category:Officers of the Legion of Honour]]
+[[Category:American recipients of the Croix de guerre (Belgium)]]
+[[Category:Recipients of the Distinguished Service Medal (US Army)]]
+[[Category:Recipients of the Order of Naval Merit (Brazil)]]
+[[Category:Recipients of the Order of the Liberator General San Martin]]
+[[Category:Recipients of the Order of the Sacred Tripod]]
+[[Category:Recipients of the Navy Distinguished Service Medal]]
+[[Category:People from Clinton Hill, Brooklyn]]
+[[Category:United States Navy personnel of World War I]]
+[[Category:American recipients of the Legion of Honour]]
