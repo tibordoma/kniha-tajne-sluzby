@@ -57,3 +57,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-17 – Rastrové AI ilustrácie generuje autor iným modelom podľa promptu v angličtine, ktorý dodá Claude; AI obrázky od autora ostávajú v origináli. – Claude rastrové obrázky negeneruje.
 - 2026-11-17 – Fotografie z Wikimedie ukladať najviac 1000 px na šírku; štandardný náhľad Commons 1280 px je v poriadku a nezmenšuje sa (01-02, 01-05 už zmenšené ostávajú). – Veľkosť PDF; upresnené autorom.
 - 2026-11-17 – Licencie obrázkov overuje Claude sám; autorovi hlási len tie, ktoré sa overiť nedajú. Keď sa obrázok nedá stiahnuť, napísať presný súbor a odkaz. – Šetrí autorovi čas.
+- 2026-11-20 – Počet AI ilustrácií sa určuje podľa kapitoly, nie pevne päť: pri kapitolách 20. storočia s bohatými fotografiami 2 – 3, pri starších 4 – 5; v pláne pri každej uviesť, čo ukáže a fotka nie. AI ilustrácie v hotových kapitolách ostávajú. – Autor súhlasil s návrhom.
