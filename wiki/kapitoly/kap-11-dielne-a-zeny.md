@@ -1,6 +1,6 @@
 # Kapitola 11 – Dielne pána Q a ženy v teréne
 
-**Stav:** plán schválený 2026-11-20 (autor poslal 5 AI ilustrácií a „pokračuj“).
+**Stav:** napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20).
 **Súbor:** typst/kapitoly/ch11.typ
 **Časť:** III – Vojna mozgov (1918 – 1945)
 **Most dnu (z kap. 10):** klam robili muži v kanceláriách; do okupovanej Európy museli ísť skutoční ľudia s falošnými dokladmi, vysielačkami v kufroch a vynálezmi. Fraser-Smith navrhol aj kontajner pre „majora Martina“.
@@ -20,3 +20,11 @@ Vojna v tieni nebola len vec génia v kancelárii: vynálezcovia v dielňach vym
 Prvky: časová os, mapa 11.1 (cesty dvoch žien), ako to funguje (hodvábna mapa a kompas v gombíku), karta prístroja (Welrod), schéma (bezpečnostná kontrola a „HH“), Vyskúšajte si 11.1 (básňový kľúč, slovenská báseň – voľné dielo), čo by ste usúdili (správa bez chyby), karta agenta (Hallová), z prameňa (Atkinsová Noor), mýtus („Liberté“), film (A Call to Spy, 2019), medzitým u nás (Mária Gulovičová a misia Dawes), na cestách (busta Noor v Gordon Square), na zamyslenie (vina za Englandspiel), zhrnutie. Slovník: bezpečnostná kontrola, básňový kľúč, rádiová hra, radista, sieť (réseau).
 AI: 11-10 Lysander, 11-11 Station IX, 11-12 Pyreneje, 11-13 radistka v Paríži, 11-14 Nízke Tatry. Poznámky: Pyreneje – protéza vyzerá moderne (kovová), Cuthbert bol drevený → v popise netvrdiť podobu; Station IX – Welbike nakreslený ako veľká motorka s pérovaním a Welrod ako pištoľ s tlmičom → v popise len „skladací motocykel a tichá zbraň“, bez tvrdenia, že vyzerali takto; Lysander – páska s lotrinským krížom (skôr 1944, drobnosť); Tatry – vlajka USA na rukáve (drobnosť).
 Pramene: [[pramene/kap11-pramene]].
+
+## Ako je napísaná (2026-11-20)
+Podkapitoly: „Zapáľte Európu“ · Dielne · Rádio v kufri a báseň v hlave · Anglická hra · Krívajúca dáma · Madeleine · Ľudia a veci. Okolo 5300 slov.
+Prvky: časová os, scéna (Lysander pri Angers), mapa 11.1 (nastroje/mapa_ch11_cesty.py), 5 AI ilustrácií, fotografie (Noor – IWM, PD-UKGov; kufrová vysielačka typ 3 Mk II – Hanedoes, CC BY-SA 3.0; Hallová s Donovanom – CIA, PD-USGov; falošný rodný list Marcelle Montagne – DoD, PD-USGov; Welrod Mk IIA – Askild Antonsen, CC BY 2.0), karta prístroja (Welrod), ako to funguje (hodvábna mapa a kompas v gombíku), schéma bezpečnostnej kontroly a „HH“ (ch11-schemy.typ), Vyskúšajte si 11.1 (hymna „Nad Tatrou sa blýska“, slová 5 a 6 HROMYDIVO, správa SIEŤ PROSPER PADLA, OSTÁVAM SAMA), čo by ste usúdili (správa bez kontroly), karta agenta (Hallová), z prameňa (Atkinsová, @helm2005), mýtus („Liberté“), na cestách (Gordon Square, Runnymede, Beaulieu – tabuľa SOE 1969), film (A Call to Spy), medzitým u nás (Gulovičová a Dawes), na zamyslenie (poslať Noor napriek pochybnostiam inštruktorov), zhrnutie. Slovník: sieť (réseau), radista, básňový kľúč, bezpečnostná kontrola, rádiová hra (Funkspiel).
+Zmeny oproti plánu: Lovell len stručne; Welbike bez fotografie (Commons 429, File:Welbike.jpg, PD-USGov – možno doplniť); scéna s dvoma Lysandrami a štyrmi cestujúcimi (operácia Teacher/Nurse/Chaplain/Monk); Déricourt spomenutý pri zajatí agentov po Noorinom zatknutí.
+Overené a vypustené: hmotnosť vysielačky (15 kg), Giskesova správa 1. 4. 1944, kozy Hallovej (v prameni „dojička“ a syr predaný Nemcom), Hallová „jediná civilná žena s DSC“, Hallová v CIA do 1966, kľúče na hodvábe (len názov Marksovej knihy), farbenie vlasov Noor, „Liberté“ ako fakt.
+**Most von → kap. 12:** školy SOE cvičili aj československých výsadkárov; Anthropoid (máj 1942), londýnski spravodajcovia a agent v nemeckej rozviedke (A-54).
+Kontrola proti drift.md: úderné vety zlúčené („Lauwers spolupracoval len naoko.“, „Podozrenie mal Leo Marks.“, „Účet bol strašný.“, „Odmietla.“ ap.); morálka „Londýn chcel veriť“ len v Anglickej hre, zo záveru vypustená; Na cestách presunuté pred most; karta Hallovej neopakuje text.

@@ -164,3 +164,6 @@
 
 ## [2026-11-20] plán | Kap. 11 Dielne pána Q a ženy v teréne
 - Autor schválil plán a poslal 5 AI ilustrácií (typst/obrazky/ch11/11-10 až 11-14; poznámky k drobnostiam v stránke kapitoly). Rešerš: pramene v raw/pramene (SOE, OSS, Station IX, Welrod, Welbike, potkany, Paraset, Fraser-Smith, Hutton, Lovell, Marks, básňový kľúč, Englandspiel, Hallová, Noor, Atkinsová, Szabová, Gulovičová + zhrnutie CIA/JVL, A Call to Spy). Nové stránky: kap-11, organizacie/soe-oss, technika/dielne-soe-mi9, technika/basnovy-kluc, pripady/englandspiel-1942, pripady/misia-dawes-1944, osoby/noor-inayat-khan, osoby/virginia-hall, pramene/kap11-pramene.
+
+## [2026-11-20] kapitola | Kap. 11 Dielne pána Q a ženy v teréne napísaná
+- typst/kapitoly/ch11.typ + ch11-schemy.typ, include v main.typ, helm2005 v literatura.bib. Mapa 11.1, 5 fotografií z Commons (licencie v raw/licencie/11-0*), Welbike nestiahnutý (429). Preklad bez varovaní, kniha 227 strán. Fakty preverené proti raw/pramene, opravy v kap-11 „Ako je napísaná“. nastroje/wikimedia.py: pri chybe sťahovania už neostane prázdny súbor.

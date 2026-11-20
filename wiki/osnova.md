@@ -21,7 +21,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 ## Časť III – Vojna mozgov (1918 – 1945)
 9. Enigma – Poliaci, Bletchley Park a Turing ✔ napísaná
 10. Umenie klamu – Mincemeat, Garbo a Double Cross, Armáda duchov, falošné libry operácie Bernhard ★ (📖 Fleming) ✔ napísaná
-11. Dielne pána Q a ženy v teréne – vynálezy SOE a OSS, Virginia Hallová, Noor Inayat Khanová ★
+11. Dielne pána Q a ženy v teréne – vynálezy SOE a OSS, Virginia Hallová, Noor Inayat Khanová ★ ✔ napísaná
 12. ★ Československý odboj – agent A-54, Moravcova rozviedka, Anthropoid
 13. Tichomorie – Richard Sorge v Tokiu ★, Purpur, Midway, navahskí rádisti
 

@@ -48,7 +48,13 @@ Hodinu cesty na sever od Londýna, pri mestečku Welwyn, stál kaštieľ The Fry
   caption: [Ako to mohlo vyzerať: technici v dielni Stanice IX v kaštieli The Frythe skúšajú skladací motocykel, tichú zbraň a mŕtveho potkana, ktorého naplnia trhavinou. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:frythe-ai>
 
-Najznámejším výrobkom Stanice IX je Welrod, pištoľ, ktorá vôbec nevyzerala ako pištoľ. Navrhol ju v roku 1942 major H. Q. A. Reeves a jej meno vzniklo z mestečka Welwyn a z gangsterského slangového výrazu _rod_ pre pištoľ. Bola to oceľová rúra dlhá asi tridsať centimetrov, v ktorej bol ukrytý tlmič, a rukoväťou bol zásobník, ktorý sa dal vybrať. Bez neho vyzerala zbraň skôr ako kus rúrky. Nemala nijaké značky výrobcu, len sériové číslo a niekoľko nezrozumiteľných znakov, aby v prípade nálezu nikto nezistil, odkiaľ pochádza. Strieľala potichu, ale len na krátku vzdialenosť, a jej ústie bolo vybrúsené tak, aby sa dalo pri výstrele pritlačiť k telu. Nebola určená na boj, ale na tichú popravu stráže alebo zradcu.
+Najznámejším výrobkom Stanice IX je Welrod, pištoľ, ktorá vôbec nevyzerala ako pištoľ. Navrhol ju v roku 1942 major H. Q. A. Reeves a jej meno vzniklo z mestečka Welwyn a z gangsterského slangového výrazu _rod_ pre pištoľ. Bola to oceľová rúra dlhá asi tridsať centimetrov, v ktorej bol ukrytý tlmič, a rukoväťou bol zásobník, ktorý sa dal vybrať. Bez neho vyzerala zbraň skôr ako kus rúrky. Nemala nijaké značky výrobcu, len sériové číslo a niekoľko nezrozumiteľných znakov, aby v prípade nálezu nikto nezistil, odkiaľ pochádza. Strieľala potichu, ale len na krátku vzdialenosť, a jej ústie bolo vybrúsené tak, aby sa dalo pri výstrele pritlačiť k telu. Nebola určená na boj, ale na tichú popravu stráže alebo zradcu (obrázok~@fig:welrod).
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch11/11-06-welrod.jpg", width: 80%),
+  caption: [Tichá pištoľ Welrod Mk~IIA zo zbierky ručných zbraní používaných v Nórsku. Vrúbkovaný gombík vzadu (vpravo) je rukoväť uzáveru, rukoväť zbrane je zároveň zásobník. Foto: Askild Antonsen, CC~BY~2.0],
+) <fig:welrod>
 
 #karta-pristroja(
   [Welrod],
@@ -60,13 +66,7 @@ Najznámejším výrobkom Stanice IX je Welrod, pištoľ, ktorá vôbec nevyzera
   odhalenie: [bez značiek výrobcu; nález neprezradil, kto zbraň vyrobil],
 )
 
-Z tej istej dielne pochádzal Welbike, malý skladací motocykel s motorčekom s objemom 98~kubických centimetrov. Bol taký malý, aby sa zmestil do štandardného valcového kontajnera, ktorý sa zhadzoval na padáku, a výsadkár ho mal po pristátí vybrať z kontajnera a do jedenástich sekúnd s ním odísť. Nemal pérovanie ani svetlá a brzdil len zadným kolesom. Vyrobili ich 3~641, no SOE ich takmer nepoužila a jazdili na nich skôr britskí výsadkári (obrázok~@fig:welbike).
-
-#figure(
-  placement: auto,
-  image("../obrazky/ch11/11-05-welbike.jpg", width: 70%),
-  caption: [Skladací motocykel Welbike zo zbierky H. Keitha Meltona. Zložený sa zmestil do kontajnera na padák. CIA, voľné dielo],
-) <fig:welbike>
+Z tej istej dielne pochádzal Welbike, malý skladací motocykel s motorčekom s objemom 98~kubických centimetrov. Bol taký malý, aby sa zmestil do štandardného valcového kontajnera, ktorý sa zhadzoval na padáku, a výsadkár ho mal po pristátí vybrať z kontajnera a do jedenástich sekúnd s ním odísť. Nemal pérovanie ani svetlá a brzdil len zadným kolesom. Vyrobili ich 3~641, no SOE ich takmer nepoužila a jazdili na nich skôr britskí výsadkári.
 
 Niektoré nápady SOE znejú, akoby ich vymyslel autor detektívok s čiernym humorom. V roku 1941 si organizácia zaobstarala asi sto potkanov, vraj na lekárske pokusy. Mŕtve potkany naplnili plastickou trhavinou a zašili. Mali sa ocitnúť v kotolniach tovární, elektrární a lokomotív, kde ich kurič s odporom hodí lopatou do ohňa, a výbuch mal poškodiť kotol pod tlakom. Prvú zásielku však zachytili Nemci. Potkany potom vystavovali vo vojenských školách a dlho pátrali po ďalších. SOE to napokon vyhodnotila ako úspech: problémy, ktoré to Nemcom spôsobilo, boli vraj väčšie, než keby potkany naozaj vybuchli.
 
@@ -150,7 +150,7 @@ V auguste 1941 prišla do Vichy, do tej časti Francúzska, ktorá ešte nebola 
 #figure(
   placement: auto,
   image("../obrazky/ch11/11-04-montagne-doklad.jpg", width: 85%),
-  caption: [Francúzsky preukaz totožnosti na meno Marcelle Montagne, ktorý pre Virginiu Hallovú v roku 1944 vyrobilo OSS. Ministerstvo obrany USA, voľné dielo],
+  caption: [Falošný francúzsky rodný list (_bulletin de naissance_) na meno Marcelle Montagne, ktorý pre Virginiu Hallovú v roku 1944 vyrobilo OSS. Ministerstvo obrany USA, voľné dielo],
 ) <fig:montagne>
 
 Siedmeho novembra 1942 jej na americkom konzuláte prezradili, že sa spojenci chystajú vylodiť v severnej Afrike. Vedela, čo to bude znamenať: Nemci obsadia aj zvyšok Francúzska a gestapo začne v Lyone zatýkať. Nasledujúci deň naozaj prišli. Hallová z Lyona ušla bez toho, aby to komukoľvek povedala, vlakom do Perpignanu pri španielskych hraniciach. Odtiaľ ju sprievodca viedol pešo cez zasnežené Pyreneje, cez priesmyk vo výške okolo dvetisíctristo metrov, a za dva dni prešli do osemdesiat kilometrov (obrázok~@fig:pyreneje-ai). Pred odchodom poslala do Londýna správu, že dúfa, že jej Cuthbert nebude cestou robiť problémy. V centrále SOE, kde zabudli, kto je Cuthbert, jej odpovedali: „Ak Cuthbert robí problémy, zlikvidujte ho.“ V Španielsku ju zatkli za nelegálny prechod hraníc a prepustili ju až na zásah amerického veľvyslanectva.
