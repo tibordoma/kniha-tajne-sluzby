@@ -161,3 +161,6 @@
 ## [2026-11-19] rozhodnutia + obrázky | Kap. 7 etalón, fotografie kap. 10
 - Autor schválil kap. 7 ako etalón tretieho typu (CLAUDE.md, rozhodnutia.md), prijal kap. 9 a 10; kontrola 7 rolí až po celej Časti III; oprava „l“ v Adobe Readeri potvrdená.
 - Kap. 10: päť fotografií z Commons (Pujol, preukaz „majora Martina“, Montagu a Cholmondeley, maketa tanku, falošná libra), licencie overené. Kniha 205 strán, bez varovaní.
+
+## [2026-11-20] plán | Kap. 11 Dielne pána Q a ženy v teréne
+- Autor schválil plán a poslal 5 AI ilustrácií (typst/obrazky/ch11/11-10 až 11-14; poznámky k drobnostiam v stránke kapitoly). Rešerš: pramene v raw/pramene (SOE, OSS, Station IX, Welrod, Welbike, potkany, Paraset, Fraser-Smith, Hutton, Lovell, Marks, básňový kľúč, Englandspiel, Hallová, Noor, Atkinsová, Szabová, Gulovičová + zhrnutie CIA/JVL, A Call to Spy). Nové stránky: kap-11, organizacie/soe-oss, technika/dielne-soe-mi9, technika/basnovy-kluc, pripady/englandspiel-1942, pripady/misia-dawes-1944, osoby/noor-inayat-khan, osoby/virginia-hall, pramene/kap11-pramene.
