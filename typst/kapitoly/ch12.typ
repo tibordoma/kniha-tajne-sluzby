@@ -35,15 +35,27 @@ Po Mníchovskej dohode na jeseň 1938, keď Československo bez boja odstúpilo 
 
 Rozhodnutie, koho vezme so sebou, sa mu neskôr vyčítalo, pretože bral ohľad aj na osobné sympatie. Hlavným kritériom však bolo, kto pozná agenta A-54. Moravec počítal s tým, že vojna príde, a chcel ho využívať aj z exilu. Archívy dal zničiť, siete agentov rozpustiť alebo poslať do ilegality a najcennejšie spisy si vzal so sebou. V Londýne ich odovzdal britskej rozviedke. Od toho letu sa začína organizovaný zahraničný odboj československej armády.
 
+#figure(
+  placement: auto,
+  image("../obrazky/ch12/12-04-moravec.jpg", width: 45%),
+  caption: [František Moravec v americkom exile, 1952. Ministerstvo obrany USA, voľné dielo],
+) <fig:moravec>
+
 #osobnost("František Moravec (1895 – 1966)")[
-  Moravec viedol za vojny v Londýne spravodajskú službu československej exilovej vlády a stál pri všetkých jej akciách vrátane atentátu na Heydricha. V roku 1945 sa vrátil domov, no po komunistickom prevrate vo februári 1948 musel znova ujsť, už po tretí raz v živote. Na Západe viedol spravodajskú skupinu financovanú Američanmi a neskôr pracoval ako poradca amerického ministerstva obrany. Zomrel vo Washingtone v roku 1966. Jeho pozostatky previezli z USA do Česka až v apríli 2022.
+  Moravec viedol za vojny v Londýne spravodajskú službu československej exilovej vlády a stál pri všetkých jej akciách vrátane atentátu na Heydricha. V roku 1945 sa vrátil domov, no po komunistickom prevrate vo februári 1948 musel znova ujsť, už po tretí raz v živote. Na Západe viedol spravodajskú skupinu financovanú Američanmi a neskôr pracoval ako poradca amerického ministerstva obrany. Zomrel vo Washingtone v roku 1966. Jeho pozostatky previezli z USA do Česka až v apríli 2022 (obrázok~@fig:moravec).
 ]
 
 == Agent A-54
 
 Paul Thümmel nebol nijaký nespokojný úradník ani prenasledovaný demokrat. Bol to vyučený pekár a cukrár zo saského mestečka Neuhausen, ktorý v roku 1927 spoluzakladal miestnu organizáciu nacistickej strany. Patril k overeným straníkom a nosil zlatý stranícky odznak, ktorý strana udeľovala zaslúžilým členom. Od roku 1933 pracoval pre Abwehr v Drážďanoch a budoval sieť agentov medzi Nemcami v československom pohraničí. Československí spravodajci ho mali v kartotéke ako nepriateľského agenta.
 
-Prvý raz sa im ponúkol už v roku 1932, no prvú správu dodal až vo februári 1936. Prvé správy boli nezaujímavé a niektoré mená agentov Abwehru, ktoré prezradil, sa ukázali ako chybné. V júli 1937 podpísal písomný záväzok a za správy si pýtal desať až dvadsaťtisíc korún. Prečo zradzoval, nie je jasné. Sám tvrdil, že stratil sympatie k nacistickému režimu, no peniaze bral rád. Československá služba mu pridelila označenie A-54 a používal rôzne krycie mená, napríklad René.
+Prvý raz sa im ponúkol už v roku 1932, no prvú správu dodal až vo februári 1936. Prvé správy boli nezaujímavé a niektoré mená agentov Abwehru, ktoré prezradil, sa ukázali ako chybné. V júli 1937 podpísal písomný záväzok a za správy si pýtal desať až dvadsaťtisíc korún. Prečo zradzoval, nie je jasné. Sám tvrdil, že stratil sympatie k nacistickému režimu, no peniaze bral rád. Československá služba mu pridelila označenie A-54 a používal rôzne krycie mená, napríklad René (obrázok~@fig:thummel).
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch12/12-05-thummel.jpg", width: 85%),
+  caption: [Paul Thümmel, agent A-54 (v strede), so štábnym kapitánom Tauerom (vľavo) a majorom Frankom z československej rozviedky v Prahe v auguste 1938. Snímku tajne urobili z auta. Voľné dielo],
+) <fig:thummel>
 
 #co-by-ste-usudili[
   Ste šéf spravodajskej služby malého štátu. Váš najcennejší zdroj je dôstojník nepriateľskej rozviedky a člen nacistickej strany, ktorý za správy berie peniaze. Niektoré jeho správy sa ukázali ako pravdivé, iné ako chybné. Pred anšlusom Rakúska vás nevaroval a v auguste 1938 vám oznámil nesprávny smer nemeckého útoku. Teraz hlási presný dátum, keď Nemci obsadia vašu krajinu. Uveríte mu? A podľa čoho sa rozhodnete, či to, čo vám posiela, nie je zámerný klam?
@@ -130,10 +142,16 @@ Skupina Silver~A pod velením nadporučíka Alfréda Bartoša sa usadila na Pard
   caption: [Ako to mohlo vyzerať: radista Jiří Potůček vysiela v zime 1942 vysielačkou Libuše z podkrovia strojovne v lome Hluboká pri Ležákoch. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:libuse-ai>
 
+#figure(
+  placement: auto,
+  image("../obrazky/ch12/12-06-mark-vi.jpg", width: 75%),
+  caption: [Agentúrna vysielačka typu Mark~VI~C s kufrom, slúchadlami a telegrafným kľúčom, akú mala skupina Silver~A pod krycím menom Libuše. Archív bezpečnostných zložiek, voľné dielo],
+) <fig:mark-vi>
+
 #karta-pristroja(
   [Libuše],
   krajina: [Spojené kráľovstvo (vysielačka), Protektorát Čechy a Morava (nasadenie)],
-  autor: [britská agentúrna vysielačka typu Mark~VI~C, obsluha Jiří Potůček zo skupiny Silver~A],
+  autor: [britská agentúrna vysielačka typu Mark~VI~C (obrázok~@fig:mark-vi), obsluha Jiří Potůček zo skupiny Silver~A],
   pouzivany: [od 15. januára do 26. júna 1942; lom Hluboká pri Ležákoch (v podkroví strojovne sa dalo vysielať len poležiačky), rybárska stanica pri Lázňoch Bohdaneč, mlyn v Ležákoch a ďalšie úkryty],
   rozmery: [kufor 43 × 27,5 × 18~cm, 15~kg; k nemu záložný prijímač Hallicrafters s hmotnosťou 25~kg],
   dosah: [z Pardubicka do Londýna; za pol roka vyše tisíc odoslaných a prijatých telegramov],
