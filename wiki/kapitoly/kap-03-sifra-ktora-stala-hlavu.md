@@ -1,6 +1,6 @@
-# Kapitola 3 – Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
+# Kapitola 3 – Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovná
 
-**Stav:** napísaná 2026-11-17 (plán schválený – autor poslal ilustrácie a „pokračuj“), čaká na posúdenie. ~4 000 slov (kratšia než plán, príbeh je sústredený).
+**Stav:** po nezávislej kontrole Časti I opravená (A hromadne, B podľa autora, 2026-11-18; [[kontroly/cast-1-prehlad]]). Pôvodne: napísaná 2026-11-17 (plán schválený – autor poslal ilustrácie a „pokračuj“), čaká na posúdenie. ~4 000 slov (kratšia než plán, príbeh je sústredený).
 **Súbor:** typst/kapitoly/ch03.typ
 **Časť:** I – Tajomstvá starého sveta
 **Most dnu (z kap. 2):** lúštiteľ v službách kráľovnej Alžbety, ktorého počítanie písmen rozhodlo o osude inej kráľovnej.
@@ -39,3 +39,5 @@ Chartley (od decembra 1585), sládok z Burtonu, Gifford (príchod december 1585)
 
 ## Kontrola Časti I (2026-11-18)
 Prešla šiestimi nezávislými kontrolami; jasné opravy a schválené body B urobené. Pozri [[kontroly/cast-1-prehlad]].
+
+**Súvisiace stránky:** [[osoby/maria-stuartovna]], [[osoby/phelippes-gifford]], [[osoby/walsingham]], [[pojmy/nomenklator]], [[pripady/babington-1586]]

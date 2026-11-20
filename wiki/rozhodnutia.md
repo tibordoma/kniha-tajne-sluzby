@@ -61,3 +61,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-20 – Kontrola Časti III: jasné opravy (A) urobené hromadne; body B autor schválil všetky podľa návrhu. – Prehľad wiki/kontroly/cast-3-prehlad.
 - 2026-11-20 – Jazyk pre celú knihu: „Mária Stuartovná“ (nie Stuartovna); „radista“ s krátkym a; „Pearl Harbor“ sa neskloňuje; krycie mená a prezývky v úvodzovkách aj v nadpisoch. – Autor rozhodol.
 - 2026-11-20 – drift.md doplnený o príznaky z kontroly Časti III (dátum na začiatku vety, most ako formulka, tá istá morálka naprieč kapitolami, úvod prezradí odpoveď na rámček Čo by ste usúdili, doplnok k neistote). – Autor súhlasil s návrhom.
+- 2026-11-20 – Lint wiki (Časti I – III) pred písaním kap. 14; výsledok [[kontroly/lint-2026-11-20]]. – Autor súhlasil.

@@ -1,6 +1,6 @@
 # Kapitola 9 – Enigma: Poliaci, Bletchley Park a Turing
 
-**Stav:** plán schválený 2026-11-19 (autor poslal 5 AI ilustrácií a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie.
+**Stav:** po nezávislej kontrole Časti III opravená (A hromadne, B podľa autora, 2026-11-20; [[kontroly/cast-3-prehlad]]). Autor kapitolu schválil 2026-11-19. Pôvodne: plán schválený 2026-11-19 (autor poslal 5 AI ilustrácií a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie.
 **Súbor:** typst/kapitoly/ch09.typ
 **Časť:** III – Vojna mozgov (1918 – 1945), prvá kapitola časti
 **Most dnu (z kap. 8):** Nemci chceli šifru, ktorú „neprelomí nijaký profesor“; Enigma a poľskí matematici.
@@ -33,3 +33,5 @@ Overené a vypustené: Knoxovo „Nous marchons ensemble“, presný dátum 8. 1
 **Most von → kap. 10:** Knox prelomil Enigmu Abwehru (1941), Briti vedeli, že Abwehr verí ich dvojitým agentom.
 Kontrola proti drift.md: úderné vety zlúčené („Potom prišiel 15. december“, „Jasle dodávali Nemci sami.“ a ďalšie), „neskôr“ zredukované, za mostom len Na cestách, Na zamyslenie, Zhrnutie.
 - Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].
+
+**Súvisiace stránky:** [[osoby/rejewski-rozycki-zygalski]], [[osoby/turing]], [[pojmy/mnohoabecedna-sifra]], [[pripady/pyry-1939]], [[technika/enigma]]

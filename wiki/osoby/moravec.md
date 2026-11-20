@@ -5,3 +5,5 @@
 - Londýn 1940 – 1945: šéf spravodajskej služby exilovej vlády (Porchester Gate; bydlisko Addington pri Benešovi). Rádiové spojenie s Trojicou kráľov (1939 – 1942); spolupráca so SOE; iniciátor Anthropoid (hneď po Heydrichovom menovaní), osobne informoval Gubbinsa; plán zabiť Emanuela Moravca.
 - 1945 návrat, 29. 3. 1948 znova emigroval (s pomocou britskej služby), viedol Special Service Company (USA, Západné Nemecko), potom poradca ministerstva obrany USA; zomrel 1966 vo Washingtone na infarkt. 24. 4. 2022 jeho pozostatky prevezené z USA do Česka. Pamäti Master of Spies (1975).
 Pramene: wiki-en-František_Moravec, wiki-cs-František_Moravec_(generál).
+
+Kapitola: [[kapitoly/kap-12-ceskoslovensky-odboj]]

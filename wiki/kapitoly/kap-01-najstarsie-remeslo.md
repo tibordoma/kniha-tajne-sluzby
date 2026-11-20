@@ -44,3 +44,5 @@ Licencie: raw/licencie/*.json. Schéma Kautiljovej siete je v ch01.typ (Typst). 
 
 ## Kontrola Časti I (2026-11-18)
 Prešla šiestimi nezávislými kontrolami; jasné opravy a schválené body B urobené. Pozri [[kontroly/cast-1-prehlad]].
+
+**Súvisiace stránky:** [[osoby/kautilja]], [[osoby/ramesses-ii]], [[osoby/sun-c]], [[pojmy/dezinformacia]], [[pojmy/dvojity-agent]], [[pojmy/oddelenie-buniek]], [[pojmy/spravodajstvo]], [[pripady/kades-1274]], [[pripady/syfaxov-tabor-203]], [[pripady/teutoburg-9]], [[osoby/rim-scipio-varus]]

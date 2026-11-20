@@ -1,6 +1,6 @@
 # Kapitola 13 – Tichomorie: Sorge v Tokiu, Purpur, Midway a navajskí radisti
 
-**Stav:** napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20; HYPO nevygenerované; medzitým u nás vynechané podľa autora).
+**Stav:** po nezávislej kontrole Časti III opravená (A hromadne, B podľa autora, 2026-11-20; [[kontroly/cast-3-prehlad]]). Pôvodne: napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20; HYPO nevygenerované; medzitým u nás vynechané podľa autora).
 **Súbor:** typst/kapitoly/ch13.typ
 **Časť:** III – Vojna mozgov (1918 – 1945), posledná kapitola časti.
 **Most dnu (z kap. 12):** A-54 varoval a nie vždy mu verili; Sorge posielal z Tokia ešte presnejšie správy.
@@ -23,7 +23,9 @@ Pramene: [[pramene/kap13-pramene]].
 Podkapitoly: „Ramsay“ · Dve správy pre Stalina · Purpur · Prečo Pearl Harbor prekvapil · „AF má nedostatok vody“ · Hovoriaci kód · Správa, ktorej treba uveriť. Okolo 3700 slov.
 Prvky: časová os, scéna (zatknutie 18. 10. 1941), mapa 13.1 (nastroje/mapa_ch13_tichomorie.py – súš posunutá o 360° cez dátumovú hranicu), 4 AI ilustrácie, fotografie (úlomok japonského stroja s krokovými voličmi – Arnold Reinhold, CC BY-SA 4.0; Grotjanová – US Army, PD), karta agenta (Sorge), mýtus (22. jún), ako to funguje (šestky a dvadsiatky, krokový volič), karta prístroja (Purpur), mýtus (Roosevelt vedel), čo by ste usúdili (AF), osobnosť (Rochefort), Vyskúšajte si 13.1 (navajská abeceda, MIDWAY), film (Windtalkers), na cestách (Tama, Pearl Harbor, NCM), na zamyslenie (Moskva Sorgeho zaprela), zhrnutie. Slovník: GRU, superšifrovaný kód, analýza prevádzky.
 Fotografie doplnené od autora 2026-11-20: Sorgeho preukaz (PD-Japan-oldphoto), Rochefort (PD-USGov-Military-Navy), navajskí radisti na Saipane (NARA 532526), AI 13-13 HYPO (nový prompt bez rozpoznateľnej osoby).
-Overené a vypustené: počet obetí Pearl Harbor, rádiové ticho flotily, vzdialenosť Midway, „tri lode v zálohe“, Ozakiho dátum zatknutia, Mijagi „maliar“ (bol novinár), Grotjanovej presný dátum, rok Ošimovej správy, Stalinov strach z britskej provokácie, hodnotenie filmu „bieli hrdinovia“.
+Overené a vypustené: počet obetí Pearl Harbor, rádiové ticho flotily, vzdialenosť Midway, „tri lode v zálohe“, Ozakiho dátum zatknutia, Mijagi – en-wiki k Sorgemu ho volá novinárom, jeho vlastná stránka maliarom; po kontrole Časti III z textu vypustený (raw wiki-en-Yotoku Miyagi), Grotjanovej presný dátum, rok Ošimovej správy, Stalinov strach z britskej provokácie, hodnotenie filmu „bieli hrdinovia“.
 **Most von → kap. 14:** Grotjanová na Venone, spojenci sa špehujú navzájom, atómoví špióni.
 Kontrola proti drift.md: morálka „správe treba uveriť“ len v závere (z úvodu a mýtu odstránená); úderné vety zlúčené; Na cestách pred záverečnou podkapitolou.
 - Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].
+
+**Súvisiace stránky:** [[osoby/sorge]], [[pripady/navajski-radisti]], [[pripady/midway-1942]], [[technika/purpur-magic]]

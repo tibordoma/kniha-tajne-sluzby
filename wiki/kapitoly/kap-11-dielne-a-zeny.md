@@ -1,6 +1,6 @@
 # Kapitola 11 – Dielne pána Q a ženy v teréne
 
-**Stav:** napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20).
+**Stav:** po nezávislej kontrole Časti III opravená (A hromadne, B podľa autora, 2026-11-20; [[kontroly/cast-3-prehlad]]). Pôvodne: napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20).
 **Súbor:** typst/kapitoly/ch11.typ
 **Časť:** III – Vojna mozgov (1918 – 1945)
 **Most dnu (z kap. 10):** klam robili muži v kanceláriách; do okupovanej Európy museli ísť skutoční ľudia s falošnými dokladmi, vysielačkami v kufroch a vynálezmi. Fraser-Smith navrhol aj kontajner pre „majora Martina“.
@@ -29,3 +29,5 @@ Overené a vypustené: hmotnosť vysielačky (15 kg), Giskesova správa 1. 4. 19
 **Most von → kap. 12:** školy SOE cvičili aj československých výsadkárov; Anthropoid (máj 1942), londýnski spravodajcovia a agent v nemeckej rozviedke (A-54).
 Kontrola proti drift.md: úderné vety zlúčené („Lauwers spolupracoval len naoko.“, „Podozrenie mal Leo Marks.“, „Účet bol strašný.“, „Odmietla.“ ap.); morálka „Londýn chcel veriť“ len v Anglickej hre, zo záveru vypustená; Na cestách presunuté pred most; karta Hallovej neopakuje text.
 - Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].
+
+**Súvisiace stránky:** [[osoby/noor-inayat-khan]], [[osoby/virginia-hall]], [[pripady/englandspiel-1942]], [[pripady/misia-dawes-1944]], [[technika/basnovy-kluc]], [[technika/dielne-soe-mi9]], [[organizacie/soe-oss]]

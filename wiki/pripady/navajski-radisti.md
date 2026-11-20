@@ -8,3 +8,5 @@ Pramene: wiki-en-Navajo_code_talkers, wiki-en-Code_talker, wiki-en-Philip_Johnst
 
 ## Doplnok po kontrole Časti III (2026-11-20)
 - Chester Nez (jeden z 29): deti brali do vládnych internátnych škôl, kde nesmeli hovoriť po navajsky. (raw wiki-en-Chester Nez) Tajný rozkaz zastreliť radistu – podľa Billa Toleda; zápor námornej pechoty v raw/ nie je. (raw wiki-en-Code talker)
+
+Kapitola: [[kapitoly/kap-13-tichomorie]]

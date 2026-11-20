@@ -11,3 +11,5 @@
 - Mýtus/neisté: anonymný holandský väzeň (1958) – bitie Wilhelmom Ruppertom; posledné slovo „Liberté“ (Helm 2005). Jediný neskorý prameň.
 - Pocty: George Cross 1949, Croix de Guerre s pozláteným striebornou hviezdou; busta v Gordon Square (Bloomsbury), odhalila ju princezná Anna v novembri 2012; meno na pamätníku letectva v Runnymede (ľudia bez hrobu).
 Pramene: wiki-en-Noor_Inayat_Khan.
+
+Kapitola: [[kapitoly/kap-11-dielne-a-zeny]]

@@ -24,3 +24,5 @@ Pramene: wiki-en-Operation_Anthropoid, wiki-cs-Operace_Anthropoid, wiki-en-Jozef
 - Marie Moravcová (1898 – 1942): členka Dobrovoľných sestier ČsČK, s Janom Zelenkom-Hajským vytvorila sieť bytov pre parašutistov; jej byt na Žižkove bol kontaktným miestom Gabčíka a Kubiša. Ata (Vlastimil, * 17. 3. 1921) bol spojka parašutistov, Gabčíkovi dal 26. 4. 1942 bicykel; gestapo ho privolalo falošným telegramom, mučili ho, kostol prezradil až pred polnocou; „nemožno vylúčiť“, že mu ukázali matkinu odrezanú hlavu. Popravený s otcom Aloisom v Mauthausene 24. 10. 1942. (raw wiki-cs-Marie Moravcová)
 - Gabčíkovo: maďarsky Bős, asi 80 % obyvateľov Maďari; po komunistickom prevrate pomenovaná po Gabčíkovi. (raw wiki-en-Gabčíkovo)
 - Kubiš zomrel pri prevoze do lazaretu SS v Podolí. (raw wiki-cs-Heydrichiáda)
+
+Kapitola: [[kapitoly/kap-12-ceskoslovensky-odboj]]

@@ -1,6 +1,6 @@
 # Kapitola 12 – Československý odboj: agent A-54, Moravcova rozviedka, Anthropoid
 
-**Stav:** napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20).
+**Stav:** po nezávislej kontrole Časti III opravená (A hromadne, B podľa autora, 2026-11-20; [[kontroly/cast-3-prehlad]]). Pôvodne: napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20).
 **Súbor:** typst/kapitoly/ch12.typ
 **Časť:** III – Vojna mozgov (1918 – 1945)
 **Most dnu (z kap. 11):** školy SOE cvičili aj československých výsadkárov; dvaja z nich v máji 1942 zaútočili na Heydricha; agent v nemeckej rozviedke.
@@ -30,3 +30,5 @@ Overené a opravené: v Halifaxe 7 parašutistov (Anthropoid 2, Silver A 3, Silv
 Overené a vypustené: sneh 15. 3. 1939, „horiaci archív“, Gabčíkovo zranenie pri zoskoku, Čurda 16. 6. v Petschkovom paláci, dátum depeše (máj), „najväčšia elektráreň“, „predmníchovské hranice“, Moravec „vymazaný komunistami“, rok knihy o botulotoxíne.
 **Most von → kap. 13:** Sorge v Tokiu – varovanie pred Barbarossou (Stalin neveril) a správa, že Japonsko nezaútočí (uveril).
 - Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].
+
+**Súvisiace stránky:** [[osoby/thummel-a54]], [[osoby/moravec]], [[pripady/anthropoid-1942]], [[organizacie/traja-krali]]

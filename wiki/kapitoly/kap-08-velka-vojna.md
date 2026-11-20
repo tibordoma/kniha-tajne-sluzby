@@ -1,6 +1,6 @@
 # Kapitola 8 – Veľká vojna: Room 40, Zimmermannov telegram, Mata Hari a Somerset Maugham v službách
 
-**Stav:** plán schválený 2026-11-19 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
+**Stav:** po nezávislej kontrole Časti II opravená (A hromadne, B podľa autora, 2026-11-19; [[kontroly/cast-2-prehlad]]). Pôvodne: plán schválený 2026-11-19 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
 **Súbor:** typst/kapitoly/ch08.typ
 **Časť:** II – Vek telegrafu a revolúcií (posledná kapitola časti)
 **Most dnu (z kap. 7):** Sarajevo; tajomstvá už neputujú v obálkach, ale vzduchom a po kábloch.
@@ -34,3 +34,5 @@ Kontrola proti drift.md: na zamyslenie sa nepýta na to isté ako záver podkapi
 
 ## Po kontrole Časti II (2026-11-19)
 Opravy A a B zapracované: kód 0075/13040, rámček o telegrafe a rádiu (zameriavanie), Magdeburg ako scéna, Jutsko a volací znak DK, Casementove denníky, Mexiko (Carranzova komisia), švédska cesta cez Buenos Aires, Tannenberg a Pokorny, Mata Hari a konzul Cramer, Cavellová a Schragmüllerová v texte (namiesto štvrtého rámčeka za sebou), Maugham v Ženeve (Wallinger, Caroline, Chattopadhyaya, Wiseman), Painvinova metóda a Matz, úloha 8.1 MUNICIA V NOCI.
+
+**Súvisiace stránky:** [[pojmy/cierna-komora]]

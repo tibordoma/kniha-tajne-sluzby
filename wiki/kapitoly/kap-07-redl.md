@@ -1,6 +1,6 @@
 # Kapitola 7 – Plukovník Redl: špión, ktorý predal monarchiu (Viedeň 1913)
 
-**Stav:** plán schválený 2026-11-19 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
+**Stav:** po nezávislej kontrole Časti II opravená (A hromadne, B podľa autora, 2026-11-19; [[kontroly/cast-2-prehlad]]). **Etalón** (dokumentárny príbeh 20. storočia), schválený autorom 2026-11-19. Pôvodne: plán schválený 2026-11-19 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-19, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
 **Súbor:** typst/kapitoly/ch07.typ
 **Časť:** II – Vek telegrafu a revolúcií
 **Most dnu (z kap. 6):** dve obálky s peniazmi na viedenskej pošte (1913), kontrarozviedka čaká, kto si po ne príde.
@@ -26,7 +26,7 @@ Dátumy (24./25. 5. 1913), kto bol na pošte, Nicolai a nemecká strana, presné
 
 ## Ako je napísaná (2026-11-19)
 Podkapitoly: Nikon Nizetas · Muž, ktorý chytal špiónov · Noc v hoteli Klomser · Zámočník z futbalového klubu · Čo predal · Strážca, ktorý zradil. Okolo 3 600 slov (kratšia – pramene o Redlovi sú skromnejšie a sporné veci sa nerozpisujú).
-Prvky: časová os, plán Viedne (OSM, nastroje/mapa_ch07_vieden.py), ako to fungovalo (poste restante a kontrola pošty), čo by ste usúdili vy (varovanie z Petrohradu 1909 – vyšetrovanie dostal Redl), slovami svedka (Redl v hoteli Klomser), z prameňa (Kischovo „vyvrátenie“), medzitým u nás (Brno, Praha, Kisch, Hašek), karta agenta, mýtus (vydieranie pre homosexualitu; McCarthy 1950), film-box Szabó 1985, na cestách, na zamyslenie (ututlať zradu?), zhrnutie. Do slovníka: poste restante.
+Prvky: časová os, plán Viedne (OSM, nastroje/mapa_ch07_vieden.py), ako to fungovalo (poste restante a kontrola pošty), čo by ste usúdili vy (varovanie z Petrohradu 1909 – vyšetrovanie dostal Redl), slovami svedka (Redl v hoteli Klomser), z prameňa (Kischovo „vyvrátenie“), medzitým u nás (Brno, Praha, Kisch, Hašek), karta agenta, mýtus (vydieranie pre homosexualitu; správa Senátu 1950, McCarthy 1952), film-box Szabó 1985, na cestách, na zamyslenie (ututlať zradu?), zhrnutie. Do slovníka: poste restante.
 Zmeny oproti plánu: „Opernball 13“ vypustené (v prameňoch je adresát Nikon Nizetas); kniha-box nahradený rámčekom z prameňa (Kisch) a medzitým u nás.
 AI: 07-10 pošta, 07-11 Klomser, 07-12 pražský byt (bankovky vyzerajú ako doláre – drobnosť).
 Overené a vypustené: dĺžka čakania (pramene: 2 týždne až vyše mesiaca → „celé týždne“), čas vyzdvihnutia, mužstvo prehralo, čo presne našli v byte, čakanie dôstojníkov na ulici, Rongeovo porovnávanie rukopisu.
@@ -36,3 +36,5 @@ Kontrola proti drift.md: konce podkapitol (dedičstvo, fotoaparát) dotiahnuté 
 
 ## Po kontrole Časti II (2026-11-19)
 Opravy A a B zapracované: karta Redla vypustená, film-box za mýtom, nadpis „Krtko v kontrarozviedke“, Talerhof a Srbi, Medzitým bez Kafku, literatúra Ronge 1930 a Kisch 1924. Redlova technika kontrarozviedky nerozvinutá – pramene majú len jednu vetu.
+
+**Súvisiace stránky:** [[osoby/redl]]

@@ -4,3 +4,5 @@
 **Výcvik:** Wanborough Manor (výber), Aylesbury (radisti), Beaulieu (bezpečnosť; skúška: vysielať v cudzom meste, kým ich sleduje neznámy „tieň“). Pramene: Noor.
 **OSS (Office of Strategic Services)** – americká spravodajská a sabotážna služba, zriadená prezidentským nariadením 13. 6. 1942, šéf William „Wild Bill“ Donovan; vzor SOE a MI6 (Stephenson, Ellis). Rozpustená mesiac po vojne; nástupcovia vrátane CIA. Oddelenie výskumu a vývoja (R&D) – Stanley Lovell. Pramene: wiki-en-Office_of_Strategic_Services.
 **Vera Atkinsová** – spravodajská dôstojníčka sekcie F; po vojne pátrala po 118 nezvestných agentoch (117 zomrelo v nemeckom zajatí), medzi nimi 14 žien. Pramene: wiki-en-Vera_Atkins.
+
+Kapitola: [[kapitoly/kap-11-dielne-a-zeny]]

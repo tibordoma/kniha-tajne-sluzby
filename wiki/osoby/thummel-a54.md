@@ -8,3 +8,5 @@
 - Október 1941 gestapo zlikvidovalo Spartu I, zo správ vyplynul Thümmel; zatknutý 19. 10. 1941, prepustený 25. 11. (nedostatok dôkazov, zaslúžilý nacista); znova 22. 2. 1942, priznal styk, ale ako „hru Abwehru“; 2. 3. 1942 prepustený ako návnada (chcel Morávka vydať a dúfal, že sa bude brániť a zomrie); 20./21. 3. 1942 zatknutý definitívne. Pankrác pod menom Peter Toman, tajne vylúčený z NSDAP. 1944 po zrušení Abwehru zistený plný rozsah; Terezín bez súdu, značka „XYZ“. 20. 4. 1945 zastrelený s ďalšími asi 40 väzňami (údajne opití esesáci).
 - Odkaz Moravcovi (cez spoluväzňa): „Bolo mi skutočným potešením spolupracovať s československou spravodajskou službou. Ľutujem, že sa to muselo takto skončiť. Utešujem sa vedomím, že naša práca snáď nebola márna.“ Moravec: A-54 bol najlepší vyzvedač druhej svetovej vojny. Morávkova stránka: úloha A-54 „dodnes nie je uspokojivo vysvetlená“ (dvojitý agent? zastierací agent? zradca za úplatu?).
 Pramene: wiki-cs-Paul_Thümmel, wiki-en-Paul_Thümmel, wiki-cs-Václav_Morávek. Literatúra: Ströbinger, Stopa vede k Renému (1965); Amort – Jedlička.
+
+Kapitola: [[kapitoly/kap-12-ceskoslovensky-odboj]]

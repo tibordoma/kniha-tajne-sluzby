@@ -185,3 +185,6 @@
 - Rešerš do wiki (anthropoid, englandspiel, misia-dawes, sorge, navajski-radisti, purpur-magic, kap10/12/13-pramene); nové pramene v raw/ (Glyndwr Michael, Latchmere, Bad Nenndorf, Giskes, Marie Moravcová, Heydrichiáda, Atentát, Vyhlazení Lidic, Munich Agreement, Gabčíkovo, POHG, nl Englandspiel, Chester Nez, Code talker, Yotoku Miyagi).
 - Prepísané ch09 – ch13 (+ heslá služieb v ch05 – ch08), nová schéma ch13-schemy.typ, 6 položiek v literatura.bib; Stuartovná a radista v celej knihe. Kniha 259 strán, bez varovaní.
 - Nedoplnené: Váh na mape 12.1 (OSM nedostupné), četníci pri Lidiciach a popretie rozkazu námornou pechotou (bez prameňa), Folletova Ihla (na autorovi).
+
+## [2026-11-20] lint | Wiki Častí I – III
+- Odkazy a index v poriadku; opravené fakty po starom (McCarthy, Mijagi, Welrod, prepojovacia doska, Redl, Stuartovná), stavy kapitol 2 – 13 v stránkach a indexe, doplnené riadky „Súvisiace stránky“ a odkazy späť. Správa [[kontroly/lint-2026-11-20]]. Text knihy bez zmien.

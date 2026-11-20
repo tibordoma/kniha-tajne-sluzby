@@ -43,3 +43,5 @@ Kontrola proti drift.md: holý fakt na konci 26.3 (moskovský signál) presunut�
 - Vyváženosť: Easy Chair, Berlínsky tunel, U-2 a americká krycia historka, Nixon – odvolanie a milosť, Havel – ŠtB existovala do 2/1990.
 - Štruktúra: Church/FISA ako štvrtá obrana v 26.7, mýtus za film-boxom, jeden most na konci.
 - Pramene: CIA 2020, Seattle Times 1990, Christian Science Monitor 1987, Wired 2020, OSN S/PV.860.
+
+**Súvisiace stránky:** [[osoby/lev-termen]], [[pripady/erb-spaso-1945]], [[pripady/gunman-1984]], [[pripady/watergate-1972]], [[technika/odpocuvanie]]

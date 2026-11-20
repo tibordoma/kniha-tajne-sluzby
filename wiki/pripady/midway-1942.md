@@ -7,3 +7,5 @@
 - Po bitke: Nimitz navrhol Rocheforta na DSM, King odmietol („jeden z najmenej vojensky vyzerajúcich dôstojníkov“); Rochefort odstavený (presun do suchého doku); DSM in memoriam 1986, Hall of Honor NSA 2000.
 - Operácia Vengeance 18. 4. 1943: rozlúštený itinerár Jamamota (Rabaul → Balalae), P-38 z Guadalcanalu, zostrelený pri Bougainville; spor o pilota (väčšina: Rex Barber).
 Pramene: wiki-en-Station_HYPO, wiki-en-Joseph_Rochefort, wiki-en-Battle_of_Midway, wiki-en-JN-25, wiki-en-Operation_Vengeance, wiki-en-Chester_Nimitz.
+
+Kapitola: [[kapitoly/kap-13-tichomorie]]

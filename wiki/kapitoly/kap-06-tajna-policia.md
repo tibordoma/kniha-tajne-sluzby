@@ -1,6 +1,6 @@
 # Kapitola 6 – Tajná polícia a súkromní detektívi: Fouché, Vidocq, Pinkerton a cárska Ochrana
 
-**Stav:** plán schválený 2026-11-18 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
+**Stav:** po nezávislej kontrole Časti II opravená (A hromadne, B podľa autora, 2026-11-19; [[kontroly/cast-2-prehlad]]). Pôvodne: plán schválený 2026-11-18 (autor poslal 4 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
 **Súbor:** typst/kapitoly/ch06.typ
 **Časť:** II – Vek telegrafu a revolúcií
 **Most dnu (z kap. 5):** Savary a Fouché, polícia obracia remeslo dovnútra; v Amerike súkromní detektívi.
@@ -35,3 +35,5 @@ Kontrola proti drift.md: formulka „skoro všetko, o čom bude reč“ (ozvena 
 
 ## Po kontrole Časti II (2026-11-19)
 Opravy A a B zapracované: Ochrana po 1905 (Stolypinove súdy, vyhnanstvo bez súdu), dohľad nad službami až v 70. – 80. rokoch, Greenhowová, Molly Maguires (Gowen, Kehoe 1979), odseky bez osnovy „druhou metódou“, Azef začína listom z roku 1893, karta s poľom Povolanie, rámček Na cestách vypustený, obrázok Vidocqa na spodok strany (rámček Bedári sa delí). Mená bez úlohy (Andrejuškin, Gordijevskij, Kalugin) a tabuľka „Ľudia Ochrany“ čakajú na rozhodnutie autora.
+
+**Súvisiace stránky:** [[osoby/azef-malinovskij]], [[osoby/fouche-vidocq]], [[osoby/pinkerton-warne]], [[pojmy/perlustracia]], [[pripady/saint-nicaise-1800]]

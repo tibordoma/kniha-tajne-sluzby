@@ -1,6 +1,6 @@
 # Kapitola 2 – Tajné písmo: od vytetovanej hlavy po frekvenčnú analýzu
 
-**Stav:** napísaná 2026-11-17 (plán schválený – autor poslal ilustrácie a „pokračuj“), čaká na posúdenie.
+**Stav:** po nezávislej kontrole Časti I opravená (A hromadne, B podľa autora, 2026-11-18; [[kontroly/cast-1-prehlad]]). Pôvodne: napísaná 2026-11-17 (plán schválený – autor poslal ilustrácie a „pokračuj“), čaká na posúdenie.
 **Súbor:** typst/kapitoly/ch02.typ
 **Časť:** I – Tajomstvá starého sveta
 **Most dnu (z kap. 1):** „…ako ľudia prišli na to, že správu sa dá ukryť alebo zašifrovať, a ako iní ľudia prišli na to, ako ju prečítať aj tak.“ (+ Kautiljovo gúdhalekhja)
@@ -43,3 +43,5 @@ Herodotos 5, 35 a 7, 239; Aineias Taktikos 31; Plínius (mlieko rastliny ako atr
 
 ## Kontrola Časti I (2026-11-18)
 Prešla šiestimi nezávislými kontrolami; jasné opravy a schválené body B urobené. Pozri [[kontroly/cast-1-prehlad]].
+
+**Súvisiace stránky:** [[osoby/al-kindi]], [[osoby/histiaios]], [[pojmy/sifra-kod-kluc]], [[pojmy/steganografia-kryptografia]]

@@ -10,3 +10,5 @@ Pramene: CIA (The Indomitable Maria Gulovich, 2017), Jewish Virtual Library (Bar
 
 ## Doplnok po kontrole Časti III (2026-11-20)
 - POHG sa s nemeckými jednotkami (SIPO, SD, Heimatschutz, Einsatzkommando 13 a 14, jednotka Edelweiss, SS Schill) podieľali na protipartizánskych akciách. Priama účasť POHG pri prepade chaty, kde sa skrývala misia Dawes, v prameňoch v raw/ doložená nie je. (raw wiki-sk-Pohotovostné oddiely Hlinkovej gardy)
+
+Kapitola: [[kapitoly/kap-11-dielne-a-zeny]]

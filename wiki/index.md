@@ -9,6 +9,7 @@
 
 ## Kontroly
 - [[kontroly/cast-3-prehlad]] – zlúčený prehľad kontroly Časti III (kap. 9 – 13): opravy A aj B urobené; plné správy cast-3-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba, -schemy-mapy.
+- [[kontroly/lint-2026-11-20]] – lint wiki Častí I – III pred kap. 14: opravené zastarané fakty a stavy, doplnené prepojenia.
 - [[kontroly/cast-2-prehlad]] – zlúčený prehľad kontroly Časti II a rozhodnutia autora.
 - [[kontroly/cast-1-prehlad]] – zlúčený prehľad kontroly Časti I a autorove rozhodnutia; plné správy cast-1-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba.
 
@@ -26,18 +27,18 @@
 ## Kapitoly
 - Predhovor (typst/kapitoly/predhovor.typ) – napísaný 2026-11-17; sľubuje: nezávislé kontroly po častiach, len súdmi potvrdené fakty o žijúcich, začiernenie len podľa originálu.
 - [[kapitoly/kap-01-najstarsie-remeslo]] – Kráľove oči a uši: vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím); schválená, **príbehový etalón**.
-- [[kapitoly/kap-02-tajne-pismo]] – tajné písmo od Histiaia po al-Kindího; napísaná, čaká na posúdenie.
-- [[kapitoly/kap-03-sifra-ktora-stala-hlavu]] – Walsingham a Mária Stuartovna; napísaná, čaká na posúdenie.
-- [[kapitoly/kap-04-cierne-komory]] – čierne komory Viedne, Paríža a Londýna; napísaná, čaká na posúdenie.
-- [[kapitoly/kap-05-neviditelny-atrament]] – Neviditeľný atrament (Hale, Culperov krúžok, Arnold a André, Schulmeister, Prešporský mier); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-06-tajna-policia]] – Tajná polícia a súkromní detektívi (Fouché, Vidocq, Pinkerton, Ochrana, Azef); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-07-redl]] – Plukovník Redl (Nikon Nizetas, hotel Klomser, Kisch); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-08-velka-vojna]] – Veľká vojna (Room 40, Zimmermannov telegram, Mata Hari, Maugham, Painvin); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-09-enigma]] – Enigma (Pyry, Rejewski, Schmidt, Bletchley Park, Turing, U-110, U-559); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-02-tajne-pismo]] – tajné písmo od Histiaia po al-Kindího; napísaná, opravená po kontrole Časti I.
+- [[kapitoly/kap-03-sifra-ktora-stala-hlavu]] – Walsingham a Mária Stuartovná; napísaná, opravená po kontrole Časti I.
+- [[kapitoly/kap-04-cierne-komory]] – čierne komory Viedne, Paríža a Londýna; napísaná, opravená po kontrole Časti I.
+- [[kapitoly/kap-05-neviditelny-atrament]] – Neviditeľný atrament (Hale, Culperov krúžok, Arnold a André, Schulmeister, Prešporský mier); napísaná, opravená po kontrole Časti II.
+- [[kapitoly/kap-06-tajna-policia]] – Tajná polícia a súkromní detektívi (Fouché, Vidocq, Pinkerton, Ochrana, Azef); napísaná, opravená po kontrole Časti II.
+- [[kapitoly/kap-07-redl]] – Plukovník Redl (Nikon Nizetas, hotel Klomser, Kisch); napísaná, etalón (dokumentárny príbeh), opravená po kontrole Časti II.
+- [[kapitoly/kap-08-velka-vojna]] – Veľká vojna (Room 40, Zimmermannov telegram, Mata Hari, Maugham, Painvin); napísaná, opravená po kontrole Časti II.
+- [[kapitoly/kap-09-enigma]] – Enigma (Pyry, Rejewski, Schmidt, Bletchley Park, Turing, U-110, U-559); napísaná, schválená, opravená po kontrole Časti III.
 - [[kapitoly/kap-10-umenie-klamu]] – Umenie klamu (Mincemeat, Výbor dvadsiatich, Garbo, Fortitude a armáda duchov, operácia Bernhard, Adolf Burger); napísaná, schválená, opravená po kontrole Časti III.
-- [[kapitoly/kap-11-dielne-a-zeny]] – Dielne pána Q a ženy v teréne (SOE, OSS, Station IX, Hutton, Marks, Englandspiel, Virginia Hallová, Noor Inayat Khanová, Mária Gulovičová); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-12-ceskoslovensky-odboj]] – Československý odboj (Moravec, A-54, Traja králi, Anthropoid, Silver A, heydrichiáda, Gabčík); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-13-tichomorie]] – Tichomorie (Sorge, Purpur a Magic, Pearl Harbor, Midway a HYPO, navajskí radisti); napísaná, čaká na posúdenie. Časť III hotová.
+- [[kapitoly/kap-11-dielne-a-zeny]] – Dielne pána Q a ženy v teréne (SOE, OSS, Station IX, Hutton, Marks, Englandspiel, Virginia Hallová, Noor Inayat Khanová, Mária Gulovičová); napísaná, opravená po kontrole Časti III.
+- [[kapitoly/kap-12-ceskoslovensky-odboj]] – Československý odboj (Moravec, A-54, Traja králi, Anthropoid, Silver A, heydrichiáda, Gabčík); napísaná, opravená po kontrole Časti III.
+- [[kapitoly/kap-13-tichomorie]] – Tichomorie (Sorge, Purpur a Magic, Pearl Harbor, Midway a HYPO, navajskí radisti); napísaná, opravená po kontrole Časti III. Časť III hotová.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby

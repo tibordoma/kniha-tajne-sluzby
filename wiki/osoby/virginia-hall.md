@@ -6,3 +6,5 @@
 - Londýn júl 1943 (čestná MBE), výcvik radistky, OSS (podporučík). 21. 3. 1944 motorovým člnom na pobrežie Bretónska (Beg-an-Fry); pre protézu nemohla skákať. Doklady Marcelle Montagne, krycie meno Diane; prestrojená za staršiu roľníčku – šedivé vlasy, pilované zuby, šúchavá chôdza. Radistka siete Saint (organizátor Henri Lassot, 62-ročný). Od 14. 7. 1944 Haute-Loire, sídlo v stodole pri Le Chambon-sur-Lignon; maquis vyčistil departement od Nemcov pred príchodom Američanov (september 1944). Problémy s autoritou ako žena a podporučík.
 - DSC (Donovanovo memorandum 12. 5. 1945); Truman chcel verejné odovzdanie, odmietla: „stále som v službe“. Po vojne zistila osud spolupracovníkov; zradcu, kňaza Alescha, popravili v Paríži. 1947 CIA, jedna z prvých žien, prvá operačná dôstojníčka tajných akcií; zlé hodnotenia. Manžel Paul Goillot.
 Pramene: wiki-en-Virginia_Hall.
+
+Kapitola: [[kapitoly/kap-11-dielne-a-zeny]]

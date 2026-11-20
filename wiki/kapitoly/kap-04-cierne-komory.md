@@ -1,6 +1,6 @@
 # Kapitola 4 – Čierne komory: keď štát čítal cudzie listy
 
-**Stav:** napísaná 2026-11-17 (plán schválený – autor poslal ilustrácie a „pokračuj“), čaká na posúdenie.
+**Stav:** po nezávislej kontrole Časti I opravená (A hromadne, B podľa autora, 2026-11-18; [[kontroly/cast-1-prehlad]]). Pôvodne: napísaná 2026-11-17 (plán schválený – autor poslal ilustrácie a „pokračuj“), čaká na posúdenie.
 **Súbor:** typst/kapitoly/ch04.typ
 **Časť:** I – Tajomstvá starého sveta (posledná kapitola časti)
 **Most dnu (z kap. 3):** „Vo Viedni, v Paríži aj v Londýne vznikali v nasledujúcom storočí úrady, ktoré otvárali cudzie listy každý deň… O týchto čiernych komorách bude ďalšia kapitola.“
@@ -36,3 +36,5 @@ Viedeň – Geheime Kabinettskanzlei (Logen), časy 7:00 a 9:30, predaj odpisov,
 
 ## Kontrola Časti I (2026-11-18)
 Prešla šiestimi nezávislými kontrolami; jasné opravy a schválené body B urobené. Pozri [[kontroly/cast-1-prehlad]].
+
+**Súvisiace stránky:** [[osoby/rossignol-bazeries]], [[osoby/walsingham]], [[osoby/willes]], [[pojmy/cierna-komora]], [[pojmy/mnohoabecedna-sifra]]

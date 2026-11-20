@@ -10,3 +10,5 @@ Pramene: wiki-en-Type_B_Cipher_Machine, wiki-en-Magic_(cryptography), wiki-en-Ge
 
 ## Doplnok po kontrole Časti III (2026-11-20)
 - Grotjanová 20. 9. 1940 objavila cykly v dvadsiatkach (opakujúce sa vzťahy medzi zámenami), čo umožnilo postaviť repliku stroja; 27. 9. rozlúštené ďalšie správy. (raw wiki-en-Type_B_Cipher_Machine, wiki-en-Genevieve_Grotjan_Feinstein)
+
+Kapitola: [[kapitoly/kap-13-tichomorie]]

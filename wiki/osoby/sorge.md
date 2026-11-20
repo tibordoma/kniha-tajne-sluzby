@@ -10,3 +10,5 @@ Pramene: wiki-en-Richard_Sorge, wiki-en-Hotsumi_Ozaki.
 ## Doplnky po kontrole Časti III (2026-11-20)
 - Ozakiho zatkli 14. (15.) 10. 1941, Sorgeho a Clausena 18. 10.; Kempeitai zachytávala vysielania a Sorgeho sledovala. Prange (Target Tokyo) podľa kontrolóra pripisuje odhalenie výsluchom (Tokkó, Kitabajaši → Mijagi → Ozaki) – v raw/ nie je. Mučenie a tri ponuky výmeny len podľa en-wiki (Sakaida, Trepper). (raw wiki-en-Richard_Sorge, wiki-en-Hotsumi_Ozaki)
 - Jotoku Mijagi: okinawský maliar, žil v Kalifornii; en-wiki k Sorgemu ho chybne volá novinárom. (raw wiki-en-Yotoku Miyagi)
+
+Kapitola: [[kapitoly/kap-13-tichomorie]]

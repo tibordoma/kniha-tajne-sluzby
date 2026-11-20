@@ -1,6 +1,6 @@
 # Kapitola 10 – Umenie klamu: Mincemeat, „Garbo“ a armáda duchov
 
-**Stav:** napísaná 2026-11-19, čaká na posúdenie autorom (plán schválený 2026-11-19).
+**Stav:** po nezávislej kontrole Časti III opravená (A hromadne, B podľa autora, 2026-11-20; [[kontroly/cast-3-prehlad]]). Autor kapitolu schválil 2026-11-19. Pôvodne: napísaná 2026-11-19, čaká na posúdenie autorom (plán schválený 2026-11-19).
 **Súbor:** typst/kapitoly/ch10.typ
 **Časť:** III – Vojna mozgov (1918 – 1945)
 **Most dnu (z kap. 9):** Knox prelomil Enigmu Abwehru – Briti vedeli, že Nemci veria ich dvojitým agentom.
@@ -30,3 +30,5 @@ Overené a vypustené: nápis na hrobe z roku 1998, kvety „pre dvoch mužov“
 **Most von → kap. 11:** do okupovanej Európy museli ísť skutoční ľudia s falošnými dokladmi, vysielačkami v kufroch a vynálezmi (SOE, OSS, ženy zoskakujúce padákom do Francúzska).
 Kontrola proti drift.md: morálka „klam potvrdzuje to, čo si nepriateľ myslí“ len raz (posledná podkapitola), odstránená aj z konca Mincemeatu; „Druhým/Tretím pravidlom“ prepísané (drift 8); úderné vety zlúčené alebo vypustené („Garbova najdôležitejšia rola…“, „Klamať sa dalo aj inak…“); Pujol a Burger nevstupujú dátumom narodenia (drift 6); za mostom len Na zamyslenie a Zhrnutie; veta o tele bez súhlasu len v Na zamyslenie.
 - Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].
+
+**Súvisiace stránky:** [[pojmy/dvojity-agent]]
