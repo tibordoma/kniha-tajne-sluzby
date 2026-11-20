@@ -237,5 +237,5 @@ Ucho v stene má jednu slabinu, ktorú nijaká technika neodstráni: musí byť 
   - Každá ploštica potrebuje *mikrofón, energiu a cestu von*. Prehliadky priestorov hľadajú najmä tú tretiu.
   - Projekt *Gunman* (1984) odhalil ploštice v šestnástich písacích strojoch IBM Selectric z veľvyslanectva v Moskve a konzulátu v Leningrade. Ploštice čítali text ešte pred zašifrovaním. Novú budovu veľvyslanectva postavenú sovietskou firmou museli pre ploštice v betóne čiastočne zbúrať.
   - Vlámanie do *Watergate* 17. júna 1972 prezradila páska na zámku, ktorú si všimol strážnik Frank Wills. Nixona napokon prezradili jeho vlastné nahrávky a z vyšetrovaní tajných služieb, ktoré nasledovali, vzišli prísnejšie pravidlá odpočúvania (1978).
-  - *Laserový mikrofón*, *vizuálny mikrofón* (2014) a *Lamphone* (2020) počúvajú bez vstupu do miestnosti cez chvenie okna, predmetov či žiarovky. Obranou sú prehliadky, zabezpečené miestnosti, mlčanie a zákon.
+  - *Laserový mikrofón*, *vizuálny mikrofón* (2014) a~*Lamphone* (2020) počúvajú bez vstupu do miestnosti cez chvenie okna, predmetov či žiarovky. Obranou sú prehliadky, zabezpečené miestnosti, mlčanie a zákon.
 ]

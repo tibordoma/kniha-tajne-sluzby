@@ -6,9 +6,9 @@ from mapy import Mapa, CERVENA, TMAVA, KOREN
 SIVA = "#7A7A7A"
 m = Mapa("+proj=lcc +lat_1=48 +lat_2=51 +lon_0=16.5 +lat_0=49.5 +datum=WGS84", (12.0, 47.6, 21.0, 51.2), velkost=(16, 10))
 m.podklad()
-m.rieky(["Vltava", "Elbe", "Danube", "Váh", "Morava"])
+m.rieky(["Vltava", "Elbe", "Danube", "Morava"], mierka="10m")
 # Gabčík: Skalka nad Váhom → Poľsko (1939, zjednodušene)
-m.trasa([(18.03, 48.89), (18.67, 49.03), (19.9, 50.06)], farba=TMAVA, sirka=1.2, styl="--")
+m.trasa([(18.03, 48.89), (18.685, 49.125), (19.9, 50.06)], farba=TMAVA, sirka=1.2, styl="--")
 body = [
     (14.42, 50.08, "Praha", 2, -12, "center", True, CERVENA),
     (14.19, 50.14, "Lidice (10. 6. 1942)", -6, 7, "right", True, CERVENA),
@@ -17,7 +17,8 @@ body = [
     (15.78, 50.04, "Pardubice", 6, 5, "left", False, TMAVA),
     (14.15, 50.51, "Terezín – poprava A-54\n(20. 4. 1945)", -6, 6, "right", False, TMAVA),
     (13.38, 49.75, "Plzeň", -6, -2, "right", False, TMAVA),
-    (18.67, 49.03, "Poluvsie – rodisko\nJozefa Gabčíka", 6, 4, "left", False, TMAVA),
+    (18.685, 49.125, "Poluvsie – rodisko\nJozefa Gabčíka", 7, -9, "left", False, TMAVA),
+    (19.94, 50.06, "Krakov", 0, 10, "center", False, TMAVA),
     (18.03, 48.89, "Skalka nad Váhom", -6, -6, "right", False, TMAVA),
     (17.56, 47.88, "Gabčíkovo", 6, -2, "left", False, TMAVA),
 ]

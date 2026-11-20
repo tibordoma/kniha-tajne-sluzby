@@ -13,7 +13,7 @@ m.trasa([(8.70, 48.89), (11.43, 48.26)], farba=CERVENA, sirka=1.6)
 # Hallová 1942: Lyon → Perpignan → Pyreneje
 m.trasa([(4.84, 45.76), (4.89, 44.93), (4.81, 43.95), (3.0, 43.18), (2.90, 42.70), (2.25, 42.30)], farba=TMAVA, sirka=1.6)
 # Hallová 1944: Bretónsko (Beg-an-Fry) → Haute-Loire
-m.trasa([(-3.75, 48.70), (4.30, 45.06)], farba=TMAVA, sirka=1.3, styl="--")
+m.trasa([(-3.75, 48.70), (2.3, 47.9), (4.30, 45.06)], farba=TMAVA, sirka=1.3, styl="--")
 body = [
     (-0.13, 51.51, "Londýn (SOE, Baker Street)", 6, 3, "left", True, TMAVA),
     (-0.55, 47.47, "Angers – pristátie Noor\n(16./17. 6. 1943)", -7, -9, "right", False, CERVENA),
@@ -24,7 +24,7 @@ body = [
     (2.90, 42.70, "Perpignan", 7, 2, "left", False, TMAVA),
     (2.25, 42.30, "cez Pyreneje (nov. 1942)", -7, -8, "right", False, TMAVA),
     (-3.75, 48.70, "Beg-an-Fry – návrat Hallovej\n(21. 3. 1944)", -2, 9, "center", False, TMAVA),
-    (4.30, 45.06, "Haute-Loire (1944)", 7, -5, "left", False, TMAVA),
+    (4.30, 45.06, "Haute-Loire (1944)", -6, -9, "right", False, TMAVA),
 ]
 for lon, lat, t, dx, dy, ha, v, f in body:
     m.bod(lon, lat, t, dx=dx, dy=dy, ha=ha, velky=v, tucne=v, farba=f)
@@ -34,7 +34,7 @@ m.nazov(1.8, 46.6, "Francúzsko", velkost=8.5, farba=TMAVA)
 m.nazov(-1.8, 52.6, "Anglicko", velkost=8, farba=TMAVA)
 m.nazov(-3.0, 42.2, "Španielsko", velkost=8, farba=TMAVA)
 m.nazov(10.2, 51.0, "Nemecko", velkost=8.5, farba=TMAVA)
-m.nazov(8.2, 46.9, "Švajčiarsko", velkost=6.5, farba=TMAVA)
+m.nazov(8.2, 46.9, "Švajčiarsko", velkost=7.5, farba=TMAVA)
 m.legenda([("Noor Inayat Khanová (1943 – 1944)", CERVENA, "-"), ("let Lysanderom", CERVENA, ":"),
            ("Virginia Hallová – útek (1942)", TMAVA, "-"), ("Hallová – návrat (1944, zjednodušene)", TMAVA, "--")],
           poloha="lower right")

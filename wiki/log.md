@@ -175,3 +175,8 @@
 ## [2026-11-20] kapitola | Kap. 13 Tichomorie napísaná – Časť III hotová
 - Autor schválil plán (bez medzitým u nás), poslal 4 AI ilustrácie (HYPO sa nevygenerovalo). Rešerš: Sorge, Ozaki, Purpur (typ B), Magic, Pearl Harbor (mýtus), HYPO, Rochefort, Midway, JN-25, Vengeance, Friedman, Grotjanová, navajskí rádisti (+ abeceda z CIA podľa slovníka US Navy 1945), Windtalkers. Nové stránky: kap-13, osoby/sorge, technika/purpur-magic, pripady/midway-1942, pripady/navajski-radisti, pramene/kap13-pramene.
 - typst/kapitoly/ch13.typ, mapa 13.1, 2 fotografie z Commons; kniha 259 strán, bez varovaní. Ďalší krok podľa autora: nezávislá kontrola celej Časti III (kap. 9 – 13) – na pokyn autora.
+
+## [2026-11-20] kontrola | Časť III (kap. 9 – 13): 7 nezávislých rolí, opravy A
+- Správy wiki/kontroly/cast-3-*.md, prehľad [[kontroly/cast-3-prehlad]]. Úlohy 9.1, 11.1, 13.1 a schémy bez chyby.
+- Urobené opravy A v ch09 – ch13 (+ ch08 Thomson, spojka pred tučným textom v ch02, ch26, predhovore), styl.typ (delenie), main.typ, 5 máp; wiki: anthropoid (7 parašutistov, Ata 21, „jediný atentát“), kap09-pramene (Richelson). Kniha 259 strán, bez varovaní.
+- Rozhodnutie autora: počet AI ilustrácií podľa kapitoly (rozhodnutia.md). Body B (27) čakajú na autora.

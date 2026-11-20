@@ -16,8 +16,8 @@ body = [
     (121.47, 31.23, "Šanghaj (Sorge\n1930 – 1932)", -6, -8, "right", False, TMAVA),
     (202.05, 21.35, "Pearl Harbor (7. 12. 1941),\nStation HYPO", -6, -12, "right", True, CERVENA),
     (182.63, 28.21, "Midway (4. – 7. 6. 1942)", 0, 9, "center", True, CERVENA),
-    (160.0, -9.6, "Guadalcanal", 6, -4, "left", False, TMAVA),
-    (155.5, -6.5, "Bougainville – zostrelenie\nJamamota (18. 4. 1943)", -6, 6, "right", False, TMAVA),
+    (160.0, -9.6, "Guadalcanal", 7, -4, "left", False, TMAVA),
+    (155.5, -6.5, "Bougainville – zostrelenie\nJamamota (18. 4. 1943)", 7, 2, "left", False, TMAVA),
     (141.32, 24.78, "Iwodžima (1945)", 6, -2, "left", False, TMAVA),
 ]
 for lon, lat, t, dx, dy, ha, v, f in body:
@@ -25,6 +25,6 @@ for lon, lat, t, dx, dy, ha, v, f in body:
 m.nazov(170, 5, "Tichý oceán", velkost=9, voda=True)
 m.nazov(141, 42.5, "Japonsko", velkost=7.5, farba=TMAVA)
 m.nazov(113.5, 40, "Čína", velkost=8, farba=TMAVA)
-m.nazov(142, -4, "Nová Guinea", velkost=6.5, farba=TMAVA)
+m.nazov(142, -4, "Nová Guinea", velkost=7.5, farba=TMAVA)
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch13", "13-09-mapa-tichomorie.svg"))
 print("ok")

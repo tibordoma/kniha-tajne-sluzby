@@ -8,6 +8,7 @@
 - [[osnova]] – štruktúra knihy (verzia 3, 38 kapitol, rozsah schválený).
 
 ## Kontroly
+- [[kontroly/cast-3-prehlad]] – zlúčený prehľad kontroly Časti III (kap. 9 – 13): opravy A urobené, body B čakajú na autora; plné správy cast-3-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba, -schemy-mapy.
 - [[kontroly/cast-2-prehlad]] – zlúčený prehľad kontroly Časti II a rozhodnutia autora.
 - [[kontroly/cast-1-prehlad]] – zlúčený prehľad kontroly Časti I a autorove rozhodnutia; plné správy cast-1-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba.
 

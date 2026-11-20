@@ -11,9 +11,9 @@ m.trasa([(21.0, 52.2), (24.0, 50.0), (25.2, 48.26), (26.1, 44.43)], farba=CERVEN
 m.trasa([(26.1, 44.43), (16.0, 45.8), (2.74, 48.75)], farba=CERVENA, sirka=1.2, styl="--")
 # 1940 – 1943: Bruno → Cadix → Pyreneje → Španielsko → Gibraltár → Londýn
 m.trasa([(2.74, 48.75), (4.42, 44.01)], farba=CERVENA, sirka=1.5)
-m.trasa([(4.42, 44.01), (1.84, 42.72), (1.46, 42.36), (0.62, 41.62), (-3.7, 40.42), (-8.6, 38.9)], farba=CERVENA, sirka=1.5, sipka=False)
+m.trasa([(4.42, 44.01), (2.90, 42.70), (1.46, 42.36), (0.62, 41.62), (-3.7, 40.42), (-8.6, 38.9)], farba=CERVENA, sirka=1.5, sipka=False)
 m.trasa([(-8.6, 38.9), (-5.35, 36.14)], farba=CERVENA, sirka=1.2, styl=":")
-m.trasa([(-5.35, 36.14), (-10.8, 44.5), (-0.24, 51.6)], farba=CERVENA, sirka=1.2, styl=":")
+m.trasa([(-5.35, 36.14), (-10.4, 41.0), (-6.5, 48.4), (-0.24, 51.6)], farba=CERVENA, sirka=1.2, styl=":")
 # Różycki: Alžír → (Lamoricière, pri Baleároch)
 m.trasa([(3.06, 36.75), (3.9, 39.6)], farba=SIVA, sirka=1.1, styl="--", sipka=False)
 body = [
@@ -34,7 +34,7 @@ for lon, lat, t, dx, dy, ha, v in body:
 m.bod(3.9, 39.6, "Lamoricière (Różycki, 9. 1. 1942)", dx=7, dy=4, ha="left", farba=SIVA)
 m.nazov(-5.2, 45.2, "Atlantický oceán", velkost=8, voda=True)
 m.nazov(6.5, 38.3, "Stredozemné more", velkost=8, voda=True)
-m.nazov(2.3, 46.6, "Francúzsko", velkost=8.5, farba=TMAVA)
+m.nazov(0.9, 46.3, "Francúzsko", velkost=8.5, farba=TMAVA)
 m.nazov(-8.2, 40.3, "Portugalsko", velkost=7, farba=TMAVA)
 m.nazov(-3.8, 39.4, "Španielsko", velkost=8, farba=TMAVA)
 m.nazov(19.3, 51.1, "Poľsko", velkost=8.5, farba=TMAVA)
