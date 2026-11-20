@@ -94,6 +94,7 @@
 #include "kapitoly/ch10.typ"      // Umenie klamu: Mincemeat, Garbo, Fortitude, Bernhard
 #include "kapitoly/ch11.typ"      // Dielne pána Q a ženy v teréne: SOE, OSS, Hallová, Noor Inayat Khanová
 #include "kapitoly/ch12.typ"      // Československý odboj: A-54, Moravec, Traja králi, Anthropoid
+#include "kapitoly/ch13.typ"      // Tichomorie: Sorge, Purpur, Pearl Harbor, Midway, navajskí rádisti
 
 // Časti III -- IV sa ešte píšu (Časť II je hotová, Časť III sa začala). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
