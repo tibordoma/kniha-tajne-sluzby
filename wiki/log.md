@@ -171,3 +171,7 @@
 ## [2026-11-20] kapitola | Kap. 12 Československý odboj napísaná
 - Autor schválil plán a poslal 5 AI ilustrácií (poznámky v stránke kapitoly). Rešerš: Moravec, Thümmel (cs), Morávek, Balabán, Mašín, Anthropoid (en, cs), Gabčík (sk), Kubiš, Heydrich, Čurda, Lidice, Ležáky, Bartoš, Libuše, Potůček, Gorazd, film Anthropoid. Nové stránky: kap-12, osoby/moravec, osoby/thummel-a54, organizacie/traja-krali, pripady/anthropoid-1942, pramene/kap12-pramene.
 - typst/kapitoly/ch12.typ, mapa 12.1, fotografie z Commons (licencie v raw/licencie/12-0*). Preklad bez varovaní.
+
+## [2026-11-20] kapitola | Kap. 13 Tichomorie napísaná – Časť III hotová
+- Autor schválil plán (bez medzitým u nás), poslal 4 AI ilustrácie (HYPO sa nevygenerovalo). Rešerš: Sorge, Ozaki, Purpur (typ B), Magic, Pearl Harbor (mýtus), HYPO, Rochefort, Midway, JN-25, Vengeance, Friedman, Grotjanová, navajskí rádisti (+ abeceda z CIA podľa slovníka US Navy 1945), Windtalkers. Nové stránky: kap-13, osoby/sorge, technika/purpur-magic, pripady/midway-1942, pripady/navajski-radisti, pramene/kap13-pramene.
+- typst/kapitoly/ch13.typ, mapa 13.1, 2 fotografie z Commons; kniha 259 strán, bez varovaní. Ďalší krok podľa autora: nezávislá kontrola celej Časti III (kap. 9 – 13) – na pokyn autora.

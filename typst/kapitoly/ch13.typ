@@ -71,12 +71,6 @@ Mnohí autori tvrdia, že vďaka tejto správe mohol Stalin presunúť sibírske
 
 V tom čase sa už okolo Sorgeho sťahovala slučka. Japonská vojenská polícia zachytávala vysielanie jeho siete a 18. októbra 1941 zatkla Sorgeho aj Clausena. Veľvyslanec Ott sa rozhorčoval nad japonskou „špionážnou hystériou“, kým sa nedozvedel pravdu. Vo väznici Sugamo Japonci najprv predpokladali, že Sorge pracuje pre nemecký Abwehr. Ten to poprel. Po mučení sa Sorge priznal, a vtedy prišlo to najhoršie: Sovietsky zväz vyhlásil, že nijakého Sorgeho nepozná. Japonci trikrát ponúkli Moskve, že ho vymenia za vlastného zajatého špióna, a Moskva trikrát odmietla.
 
-#figure(
-  placement: auto,
-  image("../obrazky/ch13/13-01-sorge-preukaz.jpg", width: 55%),
-  caption: [Novinársky preukaz Richarda Sorgeho. Wikimedia Commons, voľné dielo],
-) <fig:preukaz>
-
 Moskva zaprela aj ľudí, ktorí patrili k nemu. Jeho ruskú manželku Jekaterinu zatkla v septembri 1942 sovietska tajná polícia ako „nemeckú špiónku“, pretože bola vydatá za nemeckého občana, a o rok neskôr zomrela v pracovnom tábore. Jediný človek, ktorý sa pokúšal Sorgeho vo väzení navštíviť, bola Japonka Hanako Išiiová, s ktorou od roku 1936 žil. Siedmeho novembra 1944 Sorgeho vo väznici Sugamo obesili, v ten istý deň ako Ozakiho. Pre nedostatok paliva ho nespopolnili a pochovali do spoločného hrobu väzňov. Išiiová v roku 1949 jeho kostru vypátrala, spoznala ju podľa zubov a zle zrastenej nohy, dala ju spopolniť a zo zlatého mostíka si dala urobiť prsteň. Sovietsky zväz sa k nemu prihlásil až v roku 1964, keď ho vyhlásil za Hrdinu Sovietskeho zväzu, a Išiiová potom až do svojej smrti v roku 2000 dostávala sovietsku a neskôr ruskú penziu.
 
 == Purpur
@@ -97,7 +91,13 @@ Kým Sorge špehoval v Tokiu, iní ľudia čítali japonské tajomstvá bez toho
   odhalenie: [americkí lúštitelia ho zrekonštruovali v septembri 1940 bez toho, aby originál videli],
 )
 
-Na Purpur sa v auguste 1939 vrhol tím armádnej spravodajskej služby SIS vo Washingtone pod vedením Williama Friedmana, najslávnejšieho amerického kryptológa. Friedman neskôr priznal, že zámeny v dvadsiatkach boli zvolené „skvele“. Prielom prišiel v septembri 1940 a urobila ho matematička Genevieve Grotjanová (obrázok~@fig:purpur-ai). Pochádzala z Buffala, chcela učiť matematiku, a keď nenašla miesto, pracovala ako úradníčka. Friedmanovi padla do oka pre vysoké skóre v štátnom matematickom teste. Po osemnástich mesiacoch spoločnej práce tímu prišla s postrehom, ktorý otvoril cestu k rekonštrukcii dvadsiatok. Tím potom zo súčiastok telefónnych ústrední postavil vlastný Purpur, hoci nikto v Amerike nikdy nevidel japonský originál ani jeho opis. Rozlúšteným správam sa začalo hovoriť Magic, „mágia“.
+#figure(
+  placement: auto,
+  image("../obrazky/ch13/13-05-grotjanova.jpg", width: 28%),
+  caption: [Genevieve Grotjanová. Armáda USA, voľné dielo],
+) <fig:grotjanova>
+
+Na Purpur sa v auguste 1939 vrhol tím armádnej spravodajskej služby SIS vo Washingtone pod vedením Williama Friedmana, najslávnejšieho amerického kryptológa. Friedman neskôr priznal, že zámeny v dvadsiatkach boli zvolené „skvele“. Prielom prišiel v septembri 1940 a urobila ho matematička Genevieve Grotjanová (obrázky~@fig:grotjanova a~@fig:purpur-ai). Pochádzala z Buffala, chcela učiť matematiku, a keď nenašla miesto, pracovala ako úradníčka. Friedmanovi padla do oka pre vysoké skóre v štátnom matematickom teste. Po osemnástich mesiacoch spoločnej práce tímu prišla s postrehom, ktorý otvoril cestu k rekonštrukcii dvadsiatok. Tím potom zo súčiastok telefónnych ústrední postavil vlastný Purpur, hoci nikto v Amerike nikdy nevidel japonský originál ani jeho opis. Rozlúšteným správam sa začalo hovoriť Magic, „mágia“.
 
 #figure(
   placement: auto,
@@ -107,8 +107,8 @@ Na Purpur sa v auguste 1939 vrhol tím armádnej spravodajskej služby SIS vo Wa
 
 #figure(
   placement: auto,
-  image("../obrazky/ch13/13-02-purpur-fragment.jpg", width: 70%),
-  caption: [Zachovaný úlomok japonského šifrovacieho stroja s krokovými voličmi v Národnom kryptologickom múzeu v USA. Wikimedia Commons],
+  image("../obrazky/ch13/13-02-purpur-fragment.jpg", width: 48%),
+  caption: [Dva krokové voliče zo zachovaného úlomku japonského šifrovacieho stroja. Ramienka na osi sa po každom písmene posunú o jeden z dvadsiatich piatich kontaktov. Foto: Arnold Reinhold, CC~BY-SA~4.0],
 ) <fig:fragment>
 
 Purpur sa ukázal ako jeden z najcennejších zdrojov celej vojny. Japonský veľvyslanec v Berlíne generál Hiroši Ošima posielal domov dlhé správy o rozhovoroch s Hitlerom a aj podrobný opis nemeckej obrany na pobreží Francúzska vrátane pláží, kde sa o rok neskôr vylodili spojenci. Nemecké tajomstvá tak čítali Američania cez japonskú šifru.
@@ -129,13 +129,7 @@ K tomu sa pridalo to, ako sa s Magic zaobchádzalo. Rozlúštené správy nosil 
 
 == „AF má nedostatok vody“
 
-Po Pearl Harbor japonské námorníctvo vysielalo oveľa viac a americkí, britskí a holandskí lúštitelia postupne prenikli do kódu JN-25. Najdôležitejšie pracovisko bolo na Havaji: stanica HYPO v pivnici starej administratívnej budovy v Pearl Harbor. Viedol ju komandér Joseph Rochefort (obrázok~@fig:rochefort). Do námorníctva vstúpil ako sedemnásťročný bez maturity, a keď si niekto všimol, ako rád lúšti krížovky a hrá bridž, poslali ho na kurz lúštenia. Potom strávil tri roky v Japonsku, aby sa naučil po japonsky. V roku 1942 bol jedným z mála ľudí v námorníctve, ktorí ovládali japončinu aj lúštenie. V pivnici často pracoval celé dni bez prestávky, v župane a papučiach.
-
-#figure(
-  placement: auto,
-  image("../obrazky/ch13/13-03-rochefort.jpg", width: 45%),
-  caption: [Joseph Rochefort, šéf stanice HYPO v Pearl Harbor. Námorníctvo USA, voľné dielo],
-) <fig:rochefort>
+Po Pearl Harbor japonské námorníctvo vysielalo oveľa viac a americkí, britskí a holandskí lúštitelia postupne prenikli do kódu JN-25. Najdôležitejšie pracovisko bolo na Havaji: stanica HYPO v pivnici starej administratívnej budovy v Pearl Harbor. Viedol ju komandér Joseph Rochefort. Do námorníctva vstúpil ako sedemnásťročný bez maturity, a keď si niekto všimol, ako rád lúšti krížovky a hrá bridž, poslali ho na kurz lúštenia. Potom strávil tri roky v Japonsku, aby sa naučil po japonsky. V roku 1942 bol jedným z mála ľudí v námorníctve, ktorí ovládali japončinu aj lúštenie. V pivnici často pracoval celé dni bez prestávky, v župane a papučiach.
 
 #do-slovnika("analýza prevádzky")[spravodajská metóda, ktorá zisťuje informácie z rádiovej prevádzky bez jej rozlúštenia: kto komu vysiela, koľko, odkiaľ a kedy; prudký nárast správ často prezradí chystanú operáciu.]
 

@@ -36,13 +36,14 @@
 - [[kapitoly/kap-10-umenie-klamu]] – Umenie klamu (Mincemeat, Výbor dvadsiatich, Garbo, Fortitude a armáda duchov, operácia Bernhard, Adolf Burger); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-11-dielne-a-zeny]] – Dielne pána Q a ženy v teréne (SOE, OSS, Station IX, Hutton, Marks, Englandspiel, Virginia Hallová, Noor Inayat Khanová, Mária Gulovičová); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-12-ceskoslovensky-odboj]] – Československý odboj (Moravec, A-54, Traja králi, Anthropoid, Silver A, heydrichiáda, Gabčík); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-13-tichomorie]] – Tichomorie (Sorge, Purpur a Magic, Pearl Harbor, Midway a HYPO, navajskí rádisti); napísaná, čaká na posúdenie. Časť III hotová.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
-- [[osoby/moravec]] · [[osoby/thummel-a54]] · [[osoby/noor-inayat-khan]] · [[osoby/virginia-hall]] · [[osoby/rejewski-rozycki-zygalski]] · [[osoby/turing]] · [[osoby/redl]] · [[osoby/fouche-vidocq]] · [[osoby/pinkerton-warne]] · [[osoby/azef-malinovskij]] · [[osoby/schulmeister]] · [[osoby/nathan-hale]] · [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
+- [[osoby/sorge]] · [[osoby/moravec]] · [[osoby/thummel-a54]] · [[osoby/noor-inayat-khan]] · [[osoby/virginia-hall]] · [[osoby/rejewski-rozycki-zygalski]] · [[osoby/turing]] · [[osoby/redl]] · [[osoby/fouche-vidocq]] · [[osoby/pinkerton-warne]] · [[osoby/azef-malinovskij]] · [[osoby/schulmeister]] · [[osoby/nathan-hale]] · [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
 
 ## Prípady
-- [[pripady/anthropoid-1942]] · [[pripady/englandspiel-1942]] · [[pripady/misia-dawes-1944]] · [[pripady/pyry-1939]] · [[pripady/saint-nicaise-1800]] · [[pripady/culperov-kruzok-1778]] · [[pripady/arnold-andre-1780]] · [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
+- [[pripady/midway-1942]] · [[pripady/navajski-radisti]] · [[pripady/anthropoid-1942]] · [[pripady/englandspiel-1942]] · [[pripady/misia-dawes-1944]] · [[pripady/pyry-1939]] · [[pripady/saint-nicaise-1800]] · [[pripady/culperov-kruzok-1778]] · [[pripady/arnold-andre-1780]] · [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
 
 ## Pojmy
 - [[pojmy/perlustracia]] · [[pojmy/cierna-komora]] · [[pojmy/mnohoabecedna-sifra]] · [[pojmy/nomenklator]] · [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
@@ -52,11 +53,12 @@
 - [[technika/enigma]] – ako funguje Enigma, slabiny, počet nastavení.
 - [[technika/dielne-soe-mi9]] – Station IX (Welrod, Welbike), výbušné potkany, Fraser-Smith, Hutton (MI9), Lovell (OSS).
 - [[technika/basnovy-kluc]] – básňový kľúč, bezpečnostné kontroly, Leo Marks.
+- [[technika/purpur-magic]] – japonský stroj typu B (Purpur), Magic, Grotjanová.
 
 ## Organizácie
 - [[organizacie/soe-oss]] – SOE, OSS, výcvik, Vera Atkinsová.
 - [[organizacie/traja-krali]] – Balabán, Mašín, Morávek, Sparta I a II.
 
 ## Pramene
-- [[pramene/kap12-pramene]] · [[pramene/kap11-pramene]] · [[pramene/kap10-pramene]] · [[pramene/kap09-pramene]] · [[pramene/kap08-pramene]] · [[pramene/kap07-pramene]] · [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
+- [[pramene/kap13-pramene]] · [[pramene/kap12-pramene]] · [[pramene/kap11-pramene]] · [[pramene/kap10-pramene]] · [[pramene/kap09-pramene]] · [[pramene/kap08-pramene]] · [[pramene/kap07-pramene]] · [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
 - Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.

@@ -23,7 +23,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 10. Umenie klamu – Mincemeat, Garbo a Double Cross, Armáda duchov, falošné libry operácie Bernhard ★ (📖 Fleming) ✔ napísaná
 11. Dielne pána Q a ženy v teréne – vynálezy SOE a OSS, Virginia Hallová, Noor Inayat Khanová ★ ✔ napísaná
 12. ★ Československý odboj – agent A-54, Moravcova rozviedka, Anthropoid ✔ napísaná
-13. Tichomorie – Richard Sorge v Tokiu ★, Purpur, Midway, navahskí rádisti
+13. Tichomorie – Richard Sorge v Tokiu ★, Purpur, Midway, navahskí rádisti ✔ napísaná – Časť III hotová
 
 ## Časť IV – Studená vojna: ľudia a služby
 14. Atómoví špióni a Venona
