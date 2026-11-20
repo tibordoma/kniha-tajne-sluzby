@@ -92,6 +92,7 @@
 #part[Vojna mozgov]
 #include "kapitoly/ch09.typ"      // Enigma: Poliaci, Bletchley Park a Turing
 #include "kapitoly/ch10.typ"      // Umenie klamu: Mincemeat, Garbo, Fortitude, Bernhard
+#include "kapitoly/ch11.typ"      // Dielne pána Q a ženy v teréne: SOE, OSS, Hallová, Noor Inayat Khanová
 
 // Časti III -- IV sa ešte píšu (Časť II je hotová, Časť III sa začala). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
