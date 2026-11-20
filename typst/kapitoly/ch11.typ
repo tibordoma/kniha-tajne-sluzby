@@ -4,8 +4,6 @@
 
 = Dielne pána Q a ženy v teréne
 
-#casova-os("svetové vojny")
-
 #uvodna-scena[
   V noci zo 16. na 17. júna 1943 svietil nad Francúzskom mesiac a na lúke pri Angers čakali v tráve muži s baterkami. Z tmy sa vynorili dve malé lietadlá s vysokými krídlami, britské lietadlá Lysander, ktoré dokázali pristáť aj na pasienku, a dosadli s motormi v chode. Po rebríku na boku trupu zliezli štyria cestujúci. Medzi nimi bola štíhla dvadsaťdeväťročná žena v jednoduchom kabáte, ktorá v ruke niesla malý kufrík. V Londýne jej hovorili „Madeleine“, v doklade mala meno detskej opatrovateľky Jeanne-Marie Regnierovej a v kufríku vysielačku. Lietadlá nabrali cestujúcich do Anglicka, rozbehli sa po lúke a zmizli. Noor Inayat Khanová, prvá žena, ktorú Briti poslali do okupovaného Francúzska ako radistku, stála na mokrej tráve a nikoho z tých mužov nepoznala.
 ]
@@ -18,7 +16,7 @@
 
 Kto by ju poznal pred vojnou, ťažko by v nej hľadal tajnú agentku. Bola dcérou indického hudobníka a učiteľa súfijskej mystiky, písala básne a rozprávky pre deti a v roku 1939 jej v Londýne vyšla knižka dvadsiatich starých budhistických príbehov. Vyrastala v presvedčení, že človek nemá zabíjať. Keď sa jej brat neskôr pýtal, ako vo vojne obstojí, odpovedala, že musí niečo urobiť, ale nechce nikoho zabiť. Vybrala si preto prácu, pri ktorej nestrieľala, a pritom najnebezpečnejšiu zo všetkých.
 
-Ľudia, ktorých Londýn posielal do okupovanej Európy, potrebovali výbavu, aká sa v obchode kúpiť nedala. Táto kapitola sa začne v dielňach, kde britskí a americkí vynálezcovia vyrábali pištole, ktoré nebolo počuť, motocykle, ktoré sa zmestili do kontajnera zhadzovaného na padáku, a mapy, ktoré nešuchotali. Potom sa pozrieme, ako agent v cudzej krajine posielal správy domov a ako Londýn spoznal, či ich naozaj posiela on. Na príklade Holandska uvidíme, čo sa stane, keď to nespozná. A sprevádzať nás budú dve ženy, ktorých cesty sa začali v tej istej londýnskej organizácii a skončili sa veľmi odlišne (mapa~@map:cesty).
+Ľudia, ktorých Londýn posielal do okupovanej Európy, potrebovali výbavu, aká sa v obchode kúpiť nedala. Vyrábali ju tajné dielne, kde vznikali pištole, ktoré nebolo počuť, a mapy, ktoré nešuchotali. Rovnako dôležité bolo, ako agent posielal správy domov a ako Londýn spoznal, či ich naozaj posiela on, a v Holandsku sa ukázalo, čo sa stane, keď to nespozná. Kapitolou nás budú sprevádzať dve ženy, ktorých cesty sa začali v tej istej londýnskej organizácii a skončili sa veľmi odlišne (mapa~@map:cesty).
 
 #mapa(
   image("../obrazky/ch11/11-09-mapa-cesty.svg", width: 100%),
@@ -32,9 +30,15 @@ Kto by ju poznal pred vojnou, ťažko by v nej hľadal tajnú agentku. Bola dcé
 
 V lete 1940 stála Británia proti Hitlerovi sama. Francúzsko kapitulovalo, nemecké vojsko stálo od Nórska po Pyreneje a o vylodení na kontinente nemohlo byť ešte roky ani reči. Winston Churchill preto chcel bojovať aj inak, zvnútra okupovaných krajín. Na to vznikla 22. júla 1940 Správa zvláštnych operácií, po anglicky _Special Operations Executive_ alebo skrátene SOE, ktorá mala v Európe organizovať sabotáže a podporovať odboj. Churchill jej podľa všetkého uložil „zapáliť Európu“. Od októbra 1940 sídlila v nenápadných kanceláriách na Baker Street v Londýne, na ulici, kde podľa románov býval Sherlock Holmes. Do konca vojny pre ňu pracovalo vyše trinásťtisíc ľudí, z toho tritisícdvesto žien.
 
+#do-slovnika("SOE")[Správa zvláštnych operácií (Special Operations Executive), britská organizácia na sabotáže a podporu odboja v okupovanej Európe v rokoch 1940 – 1946.]
+
 S klasickou britskou rozviedkou MI6 si SOE nerozumela. Rozviedka chcela, aby v okupovaných krajinách bolo ticho, pretože jej agenti potichu zbierali správy. SOE chcela, aby tam vybuchovali mosty a vykoľajovali sa vlaky, a to ticho rušilo. Obe služby si navzájom nedôverovali a táto rivalita ešte zohrá svoju úlohu. Američania si po vstupe do vojny vytvorili podobnú organizáciu podľa britského vzoru. Úrad strategických služieb, _Office of Strategic Services_ alebo OSS, vznikol 13. júna 1942 a viedol ho newyorský advokát William Donovan, ktorému hovorili „Divoký Bill“. Úrad zanikol mesiac po skončení vojny, no z jeho ľudí a skúseností neskôr vzišla CIA.
 
+#do-slovnika("OSS")[Úrad strategických služieb (Office of Strategic Services), americká spravodajská a sabotážna služba v rokoch 1942 – 1945, predchodkyňa CIA.]
+
 Agentov SOE vyberali a cvičili v kaštieľoch na anglickom vidieku. Učili sa strieľať, zoskakovať padákom, narábať s trhavinami a morzeovkou, ale aj nenápadne žiť v cudzom meste. Záverečnou skúškou v škole v Beaulieu bola cvičná úloha: radista musel v neznámom anglickom meste nájsť miesto, odkiaľ odvysiela správu, a pritom ho sledoval cudzí človek, o ktorom nevedel. Potom prišiel predstieraný výsluch gestapom, nacistickou tajnou štátnou políciou. Typická sieť SOE vo Francúzsku mala troch ľudí: organizátora, ktorý viedol miestny odboj, radistu a kuriéra. Ženy zo začiatku posielali len ako kuriérky, pretože predpokladali, že žena vzbudí menej podozrenia ako muž. Prvé dve agentky, ktoré SOE do Francúzska zhodila na padáku, zoskočili 24. septembra 1942. Francúzska sekcia SOE ich vyslala štyridsaťjeden a šestnásť z nich sa domov nevrátilo.
+
+#do-slovnika("gestapo")[tajná štátna polícia nacistického Nemecka (Geheime Staatspolizei).]
 
 #do-slovnika("sieť (réseau)")[skupina agentov a ich pomocníkov v okupovanej krajine; v SOE obvykle organizátor, radista a kuriér a okolo nich miestni ľudia, ktorí poskytovali úkryty, dopravu a správy.]
 
@@ -66,7 +70,7 @@ Najznámejším výrobkom Stanice IX je Welrod, pištoľ, ktorá vôbec nevyzera
   odhalenie: [bez značiek výrobcu; nález neprezradil, kto zbraň vyrobil],
 )
 
-Z tej istej dielne pochádzal Welbike, malý skladací motocykel s motorčekom s objemom 98~kubických centimetrov. Bol dosť malý na to, aby sa zmestil do štandardného valcového kontajnera, ktorý sa zhadzoval na padáku, a výsadkár ho mal po pristátí vybrať z kontajnera a do jedenástich sekúnd s ním odísť. Nemal odpruženie ani svetlá a brzdil len zadným kolesom. Vyrobili ich 3~641, no SOE ich takmer nepoužila a jazdili na nich skôr britskí výsadkári.
+Z tej istej dielne pochádzal aj skladací motocykel Welbike, ktorý sa zmestil do kontajnera zhadzovaného na padáku, no jazdili na ňom skôr britskí výsadkári ako agenti SOE.
 
 Niektoré nápady SOE znejú, akoby ich vymyslel autor detektívok s čiernym humorom. V roku 1941 si organizácia zaobstarala asi sto potkanov, vraj na lekárske pokusy. Mŕtve potkany naplnili plastickou trhavinou a zašili. Mali sa ocitnúť v kotolniach tovární, elektrární a lokomotív, kde ich kurič s odporom hodí lopatou do ohňa, a výbuch mal poškodiť kotol pod tlakom. Prvú zásielku však zachytili Nemci. Potkany potom vystavovali vo vojenských školách a dlho pátrali po ďalších. SOE to napokon vyhodnotila ako úspech: problémy, ktoré to Nemcom spôsobilo, boli vraj väčšie, než keby potkany naozaj vybuchli.
 
@@ -74,11 +78,13 @@ Za predlohu pána Q, Bondovho vynálezcu z románov Iana Fleminga, sa často pok
 
 Na zajatcov myslelo samostatné oddelenie vojenskej rozviedky MI9. Jeho vynálezca Christopher Clayton Hutton bol pred vojnou novinár a filmový propagátor a ako mladík bol pri tom, keď kúzelník Harry Houdini predstieral únik z drevenej debny zbitej v strýkovej píle. Vychádzal z jednoduchej úvahy: kto chce utiecť zo zajatia alebo sa vyhnúť zajatiu po zostrelení, potrebuje mapu, kompas a jedlo. Mapa sa však musí dať ukryť, nesmie šuchotať a nesmie sa rozmočiť v daždi.
 
+#do-slovnika("MI9")[britské oddelenie vojenskej rozviedky za druhej svetovej vojny, ktoré pomáhalo zajatcom a zostreleným letcom utiecť.]
+
 #ako-to-funguje[
   Huttonova mapa bola z hodvábu. Hodváb sa dá zložiť do malého balíčka, nešuchoce, ani namočený sa nerozmočí a ani po stovkách prehnutí sa v ohybe nepretrhne, takže ho zajatec môže zašiť do podšívky alebo ukryť v podpätku. Zo začiatku sa však atrament na hodvábe rozpíjal a jemné cesty a rieky splývali. Pomohol pektín, látka z ovocia, ktorá zahusťuje džem: s ním zostala aj na hodvábe ostrá každá čiara. Kompasy ukryl Hutton do gombíkov uniformy, odznakov na čiapke, do spinky ceruzky aj do rukoväte holiaceho strojčeka a vyrábali sa aj zmagnetizované žiletky, ktoré na nitke ukazovali sever. Gombík s kompasom sa odskrutkoval. Keď nemecké stráže na trik prišli, začali sa gombíky vyrábať, rovnako ako Fraser-Smithove schránky, so závitom doľava. Do zajateckých táborov sa takéto pomôcky dostávali v balíkoch od dobročinných spolkov, ktoré vôbec neexistovali.
 ]
 
-Svojho vynálezcu mali aj Američania. Chemik Stanley Lovell, ktorý mal pred vojnou vyše sedemdesiat patentov, viedol od leta 1942 oddelenie výskumu a vývoja OSS. Oddeleniu sa hovorilo „oddelenie špinavých trikov“ a jemu samému „profesor Moriarty“ podľa zloducha z príbehov o Sherlockovi Holmesovi. Jeho oddelenie skúšalo drogy, po ktorých mal človek hovoriť pravdu, pracovalo na bombách nesených netopiermi aj na prostriedkoch na atentát na Hitlera. Vynálezy však boli len polovicou vojny v tieni. Druhou polovicou boli ľudia, ktorí ich museli preniesť cez hranice a použiť, a predovšetkým jeden prístroj, bez ktorého by boli všetky ostatné zbytočné.
+Svojho vynálezcu mali aj Američania. Chemik Stanley Lovell, ktorý mal pred vojnou vyše sedemdesiat patentov, viedol od leta 1942 oddelenie výskumu a vývoja OSS. Oddeleniu sa hovorilo „oddelenie špinavých trikov“ a jemu samému „profesor Moriarty“ podľa zloducha z príbehov o Sherlockovi Holmesovi. Jeho oddelenie skúšalo drogy, po ktorých mal človek hovoriť pravdu, aj bomby nesené netopiermi. Istý čas s ním pracovala aj hollywoodska herečka Hedy Lamarrová na rozptyľovacom zariadení, ktorému sa začalo hovoriť „Hedy“. Lovell ho bez varovania predviedol na porade náčelníkov štábov, a tí ho už nikdy nepozvali. Vynálezy však boli len polovicou vojny v tieni. Druhou polovicou boli ľudia, ktorí ich museli preniesť cez hranice a použiť, a predovšetkým jeden prístroj, bez ktorého by boli všetky ostatné zbytočné.
 
 == Rádio v kufri a báseň v hlave
 
@@ -94,7 +100,7 @@ Bez radistu bola sieť slepá a hluchá, pretože len cez neho mohla oznámiť L
 
 #figure(
   placement: auto,
-  image("../obrazky/ch11/11-13-radistka-ai.jpg", width: 100%),
+  image("../obrazky/ch11/11-13-radistka-ai.jpg", width: 85%),
   caption: [Ako to mohlo vyzerať: radistka vysiela v lete 1943 z podkrovnej izby v Paríži, kým ulicou prechádza nemecké auto so zameriavacou anténou. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:radistka-ai>
 
@@ -136,9 +142,9 @@ Lauwers však spolupracoval len naoko a vo všetkých správach vynechal obe bez
 
 Podľa vlastných spomienok, ktoré napísal až o pol storočia neskôr, mal podozrenie Leo Marks, ktorý si všimol, že správy z Holandska sú na rozdiel od správ z iných krajín bez chýb, ako keby ich nešifroval vystrašený radista na povale, ale niekto v pokoji za stolom. Napokon urobil skúšku, ktorá sa stala slávnou. Na koniec správy do Holandska pridal písmená HH, ktoré sa v nemeckých správach písali automaticky ako skratka pozdravu „Heil Hitler“. Skutočný holandský agent by si s nimi nevedel rady. Z Holandska však okamžite prišla odpoveď s HH na konci. Poslal tam aj zámerne pokazenú správu, ktorú by bežný agent nerozlúštil, no nemeckí lúštitelia áno, a „agent“ na ňu odpovedal. V januári 1943 napísal Marks správu, že takmer všetci agenti v Holandsku sú zrejme v nemeckých rukách. Trvalo mesiace, kým sa niečo stalo.
 
-Hru napokon ukončili dvaja väzni. Na jeseň 1943 utiekli Pieter Dourlein a John Ubbink z väznice v Haarene, dostali sa do Švajčiarska a cez Španielsko do Londýna a oznámili, čo sa deje. Účet bol strašný: do nemeckých rúk padlo päťdesiatštyri agentov SOE a prežili len štyria. Päťdesiat holandských agentov previezli v septembri 1944 do koncentračného tábora Mauthausen a popravili. Na pamätníku v Haagu stojí, že skočili na smrť za našu slobodu.
+Hra sa končila pomaly. Britské letectvo, ktoré pre SOE lietalo, si všimlo, že plochy na zhadzovanie v Holandsku sú „až príliš dokonalé“ a že lietadlá zostreľujú až na ceste späť, a po máji 1943 lety do Holandska zastavilo. Na jeseň 1943 utiekli Pieter Dourlein a John Ubbink z väznice v Haarene a cez Švajčiarsko varovali Londýn. Giskes ich však predbehol falošnou depešou, že sa z nich stali nemeckí agenti, a Briti ich po príchode zavreli až do vylodenia v Normandii. Hru ukončil 1. apríla 1944 sám Giskes posmešnou depešou do Londýna, že ďalších hostí z Anglicka privítajú rovnako starostlivo ako tých predchádzajúcich. Účet bol strašný: do nemeckých rúk padlo päťdesiatštyri agentov SOE a prežili len štyria. Päťdesiat holandských agentov previezli v septembri 1944 do koncentračného tábora Mauthausen a popravili. Na pamätníku v Haagu stojí, že skočili na smrť za našu slobodu.
 
-Prečo to Londýn tak dlho prehliadal, sa vysvetľuje rôzne. Oficiálny historik SOE Michael Foot napísal, že holandská sekcia nebola „vždy známa výkonnosťou“, a k jej zlyhaniu sa pridala aj rivalita medzi SOE a MI6, ktoré si podozrenia navzájom neoznamovali. Hlavnou príčinou však zrejme bolo, že ľudia v Londýne chceli veriť, že ich sieť žije. Správy z Holandska hlásili práve to, čo si želali počuť, a chýbajúca chyba sa dala vysvetliť roztržitosťou.
+Oficiálny historik SOE Michael Foot napísal, že holandská sekcia nebola „vždy známa výkonnosťou“, a k jej zlyhaniu sa pridala aj rivalita medzi SOE a MI6, ktoré si podozrenia navzájom neoznamovali. Hlavnou príčinou však zrejme bolo, že ľudia v Londýne chceli veriť, že ich sieť žije. Správy z Holandska hlásili práve to, čo si želali počuť, a chýbajúca chyba sa dala vysvetliť roztržitosťou. Po vojne sa však objavilo aj temnejšie vysvetlenie. Holandská dizertácia z roku 2003, ktorá čerpala z čiastočne sprístupnených spisov SOE, naznačila, že centrála o zajatí niektorých agentov vedela a posielala ďalších zámerne, aby Nemci verili, že Briti v západnej Európe budujú odboj na podporu blízkej invázie. Dokázané to nie je.
 
 #do-slovnika("rádiová hra (Funkspiel)")[keď protivník zajme radistu a s jeho vysielačkou a kľúčmi ďalej vysiela, akoby sa nič nestalo, aby centrálu oklamal a vylákal z nej ďalších agentov, zbrane či plány.]
 
@@ -185,12 +191,12 @@ Za vojnu dostala Hallová vysoké americké vyznamenanie, Záslužný kríž. Pr
 )
 
 #medzitym[
-  Na Slovensku pomáhala americkým agentom učiteľka Mária Gulovičová, dcéra gréckokatolíckeho kňaza z východného Slovenska. Učila v Hriňovej a na jar 1944 ukrývala v škole židovskú ženu s malým synom. Potom sa stala kuriérkou odboja; hovorila piatimi jazykmi. Po vypuknutí Slovenského národného povstania začali v septembri 1944 na letisku Tri Duby pristávať americké bombardéry a vysadili tímy OSS. Skupinu s krycím názvom Dawes viedol poručík Holt Green. Po porážke povstania ustupovali Američania so zostrelenými letcami a britskými dôstojníkmi do Nízkych Tatier a Gulovičová ich viedla ako tlmočníčka a sprievodkyňa snehom a mrazom (obrázok~@fig:tatry-ai). Okolo Vianoc 1944 Nemci napadli horskú chatu, kde sa skrývali, a zajali takmer všetkých. Zajatých Američanov a Britov previezli do Mauthausenu a v januári 1945 ich po výsluchoch a mučení popravili. Gulovičová bola práve mimo chaty a unikla. Niekoľko týždňov sa s omrzlinami predierala horami k frontu. V roku 1946 jej generál Donovan na vojenskej akadémii West Point odovzdal americkú Bronzovú hviezdu. Gulovičová potom vyštudovala v Amerike, žila v Kalifornii a zomrela v roku 2009.
+  Na Slovensku pomáhala americkým agentom učiteľka Mária Gulovičová, dcéra gréckokatolíckeho kňaza z východného Slovenska. Učila v Hriňovej a na jar 1944 ukrývala v škole židovskú ženu s malým synom. Potom sa stala kuriérkou odboja; hovorila piatimi jazykmi. Po vypuknutí Slovenského národného povstania začali v septembri 1944 na letisku Tri Duby pristávať americké bombardéry a vysadili tímy OSS. Skupinu s krycím názvom Dawes viedol poručík Holt Green. Po porážke povstania ustupovali Američania so zostrelenými letcami a britskými dôstojníkmi do Nízkych Tatier a Gulovičová ich viedla ako tlmočníčka a sprievodkyňa snehom a mrazom (obrázok~@fig:tatry-ai). Okolo Vianoc 1944 Nemci napadli horskú chatu, kde sa skrývali, a zajali takmer všetkých. Na protipartizánskych akciách v horách sa s Nemcami podieľali aj slovenskí gardisti z Pohotovostných oddielov Hlinkovej gardy. Zajatých Američanov a Britov previezli do Mauthausenu a v januári 1945 ich po výsluchoch a mučení popravili. Gulovičová bola práve mimo chaty a unikla. Niekoľko týždňov sa s omrzlinami predierala horami k frontu. V roku 1946 jej generál Donovan na vojenskej akadémii West Point odovzdal americkú Bronzovú hviezdu. Gulovičová potom vyštudovala v Amerike, žila v Kalifornii a zomrela v roku 2009.
 ]
 
 #figure(
   placement: auto,
-  image("../obrazky/ch11/11-14-tatry-ai.jpg", width: 100%),
+  image("../obrazky/ch11/11-14-tatry-ai.jpg", width: 85%),
   caption: [Ako to mohlo vyzerať: Mária Gulovičová vedie v decembri 1944 skupinu amerických a britských vojakov snehovou búrkou v Nízkych Tatrách. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:tatry-ai>
 
@@ -234,7 +240,7 @@ Po vojne odišla Vera Atkinsová do Nemecka hľadať svojich ľudí. Na nepriate
 
 == Ľudia a veci
 
-Z celej výbavy, ktorú dielne SOE, MI9 a OSS vymysleli, sa do dejín zapísalo len málo. Welrody sa používali ešte desaťročia po vojne a hodvábne mapy pomohli mnohým zajatcom a zostreleným letcom dostať sa domov. Výbušné potkany, netopierie bomby a jedy pre Hitlera ostali kuriozitami. Rozhodujúci prístroj tejto vojny bol nenápadný kufor s vysielačkou a ešte nenápadnejšia vec, ktorú nemohla vyrobiť nijaká dielňa: dôvera medzi človekom na povale v Paríži a človekom za stolom v Londýne.
+Z celej výbavy, ktorú dielne SOE, MI9 a OSS vymysleli, sa do dejín zapísalo len málo. Welrody sa používali ešte desaťročia po vojne a hodvábne mapy pomohli mnohým zajatcom a zostreleným letcom dostať sa domov. Výbušné potkany a netopierie bomby ostali kuriozitami. Rozhodujúci prístroj tejto vojny bol nenápadný kufor s vysielačkou a ešte nenápadnejšia vec, ktorú nemohla vyrobiť nijaká dielňa: dôvera medzi človekom na povale v Paríži a človekom za stolom v Londýne.
 
 Táto dôvera musela fungovať oboma smermi a práve v tom bola jej slabina. Agent veril, že si centrála všimne, keď jeho správa nebude v poriadku. Centrála verila, že správa, ktorá znie dobre, je dobrá. Lauwers v Holandsku urobil všetko, čo mohol, a predsa ho nepočuli. Noor v Paríži neprezradila nič, a predsa Nemci jej vysielačkou a zošitmi oklamali Londýn. Virginia Hallová prežila aj preto, že sa nespoliehala na centrálu, odmietala pracovať s ľuďmi, ktorí boli podľa nej neopatrní, a v rozhodujúcej chvíli zmizla bez rozlúčky.
 

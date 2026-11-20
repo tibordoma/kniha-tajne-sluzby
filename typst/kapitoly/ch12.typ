@@ -3,8 +3,6 @@
 
 = Československý odboj: agent A-54, Moravcova rozviedka a Anthropoid
 
-#casova-os("svetové vojny")
-
 #uvodna-scena[
   Večer 14. marca 1939 stálo na pražskom letisku v Ruzyni dopravné lietadlo holandskej spoločnosti KLM, ktoré si niekto narýchlo prenajal. Do jeho kabíny nastupovalo jedenásť dôstojníkov československej armády. So sebou niesli kufre a debny so spismi, ktoré za posledné dni vybrali z archívu vojenskej spravodajskej služby. Zvyšok archívu dali zničiť. Ženy a deti nechali doma, pretože ich veliteľ zakázal vziať rodiny, aj tú svoju. Plukovník František Moravec si sadol do lietadla s vedomím, ktoré v tej chvíli mal v Prahe len málokto: o niekoľko hodín prekročí nemecké vojsko hranice. Vedel to od agenta, ktorý sedel v nemeckej rozviedke. Lietadlo vzlietlo, medzipristálo v Rotterdame a pokračovalo do Londýna. Ráno o šiestej prekročili nemecké vojská hranice.
 ]
@@ -17,7 +15,7 @@
 
 Na tom lete sa začína príbeh, v ktorom sa malý štát po porážke nevzdal ani svojej armády, ani svojej rozviedky. Jedenásť mužov v lietadle si odnieslo do exilu to najcennejšie, čo mali: spojenie s človekom vo vnútri nepriateľskej služby. Agent s označením A-54 im roky posielal správy z Abwehru, nemeckej vojenskej rozviedky, ktorú poznáme z predchádzajúcich kapitol. Bol to nacista so zlatým odznakom strany a zároveň najcennejší zdroj, aký Moravec mal.
 
-V tejto kapitole sa najprv pozrieme na Moravca a jeho agenta a na trojicu dôstojníkov, ktorí v okupovanej Prahe zbierali správy a vysielali ich do Londýna, kým ich gestapo jedného po druhom nedostihlo. Potom budeme sledovať parašutistov, ktorých Moravcova služba s pomocou britskej SOE poslala do protektorátu, a čin, ktorý sa stal najslávnejšou akciou československého odboja: atentát na Reinharda Heydricha. A nakoniec sa budeme musieť pýtať, akú cenu za tento čin zaplatili ľudia, ktorí o ňom nerozhodovali (mapa~@map:odboj).
+Kapitola sleduje Moravca a jeho agenta, trojicu dôstojníkov, ktorí z okupovanej Prahy vysielali do Londýna, a parašutistov, ktorých Moravcova služba s pomocou britskej SOE poslala zabiť Reinharda Heydricha. A pýta sa, akú cenu za tento čin zaplatili ľudia, ktorí o ňom nerozhodovali (mapa~@map:odboj).
 
 #mapa(
   image("../obrazky/ch12/12-09-mapa-odboj.svg", width: 100%),
@@ -57,15 +55,17 @@ Prvý raz sa im ponúkol už v roku 1932, no prvú správu dodal až vo február
   caption: [Paul Thümmel, agent A-54 (v strede), so štábnym kapitánom Tauerom (vľavo) a majorom Frankom z československej rozviedky v Prahe v auguste 1938. Snímku tajne urobili z auta. Voľné dielo],
 ) <fig:thummel>
 
-#co-by-ste-usudili[
-  Ste šéf spravodajskej služby malého štátu. Váš najcennejší zdroj je dôstojník nepriateľskej rozviedky a člen nacistickej strany, ktorý za správy berie peniaze. Niektoré jeho správy sa ukázali ako pravdivé, iné ako chybné. Pred anšlusom Rakúska vás nevaroval a v auguste 1938 vám oznámil nesprávny smer nemeckého útoku. Teraz hlási presný dátum, keď Nemci obsadia vašu krajinu. Uveríte mu? A podľa čoho sa rozhodnete, či to, čo vám posiela, nie je zámerný klam?
-]
-
-Moravec uveril a mal pravdu, A-54 však nebol spoľahlivý zdroj v tom zmysle, v akom si to predstavujeme. Jeho správy boli zmesou pravdy a výmyslov. Po okupácii pracoval v pražskej úradovni Abwehru v kontrarozviedke a cez Holandsko a Juhosláviu, kam smel cestovať, znova nadviazal spojenie s Moravcovou službou v Londýne. Prezradil, že Nemci chystajú útok na Poľsko a vyjednávajú so Sovietskym zväzom, neskôr že sa chystajú obsadiť Island a že nemecká rozviedka začína pracovať proti Sovietom. O útoku na Francúzsko a o novej tajnej zbrani, z ktorej neskôr bola lietajúca bomba V-1, posielal rozporné správy. Jeho hlásenia o chystanej invázii do Anglicka zapadali do nemeckej klamnej kampane, ktorá mala Britov držať v strachu.
+Moravec mu v marci 1939 uveril a mal pravdu, A-54 však nebol spoľahlivý zdroj v tom zmysle, v akom si to predstavujeme. Pred anšlusom Rakúska ho nevaroval, v auguste 1938 mu oznámil nesprávny smer nemeckého útoku a jeho správy boli zmesou pravdy a výmyslov. Po okupácii pracoval v pražskej úradovni Abwehru v kontrarozviedke a cez Holandsko a Juhosláviu, kam smel cestovať, znova nadviazal spojenie s Moravcovou službou v Londýne. Prezradil, že Nemci chystajú útok na Poľsko a vyjednávajú so Sovietskym zväzom, neskôr že sa chystajú obsadiť Island a že nemecká rozviedka začína pracovať proti Sovietom. O útoku na Francúzsko a o novej tajnej zbrani, z ktorej neskôr bola lietajúca bomba V-1, posielal rozporné správy. Jeho hlásenia o chystanej invázii do Anglicka zapadali do nemeckej klamnej kampane, ktorá mala Britov držať v strachu.
 
 Zároveň robil kariéru v Abwehri a na odboji, ktorý mu dôveroval, si ju aj staval. Začiatkom roka 1941 Abwehr vďaka nemu dostal dôležitého kuriéra odboja, ktorého totožnosť sa Thümmel dozvedel od samotných odbojárov. Keď gestapo začalo podozrievať, že má styky s odbojom, ohlásil ich sám svojim nadriadeným a dostal na starosť sledovaciu skupinu, ktorá mala odhaliť práve tých odbojárov, s ktorými sa stretával. Ich mená však neprezradil, pretože by tým prišiel o peniaze a o dôveru Londýna. Spravodajci v Londýne o tejto stránke jeho činnosti nemali ani tušenie. Bol teda dvojitý agent, ktorý v skutočnosti slúžil Nemcom, zradca, ktorý predával tajomstvá tomu, kto zaplatil, alebo hráč, ktorý sa pokúšal stáť na oboch stranách naraz? Historici sa v tom nezhodujú.
 
-V októbri 1941 objavilo gestapo v Prahe vysielačku odboja s krycím menom Sparta~I. Našlo pri nej množstvo zachytených správ a experti Abwehru z nich vyčítali, že ich zdrojom môže byť len jeden človek. Thümmela zatkli 19. októbra, ale museli ho prepustiť, pretože nemali priame dôkazy a išlo o zaslúžilého nacistu, ktorý poznal Heinricha Himmlera, šéfa SS a celej nemeckej polície. Druhý raz ho zatkli vo februári 1942. Priznal, že sa stretáva s československými spravodajcami, ale tvrdil, že to bola zámerná hra Abwehru, ktorá patrila k jeho práci. Gestapo ho 2. marca znova prepustilo, tentoraz ako návnadu.
+V októbri 1941 objavilo gestapo v Prahe vysielačku odboja s krycím menom Sparta~I. Našlo pri nej množstvo zachytených správ a experti Abwehru z nich vyčítali, že ich zdrojom môže byť len jeden človek. Thümmela zatkli 19. októbra, ale museli ho prepustiť, pretože nemali priame dôkazy a išlo o zaslúžilého nacistu, ktorý poznal Heinricha Himmlera, šéfa SS a celej nemeckej polície.
+
+#co-by-ste-usudili[
+  Ste šéf spravodajskej služby v Londýne. Váš najcennejší agent je dôstojník nepriateľskej rozviedky a člen nacistickej strany, ktorý za správy berie peniaze. Pred okupáciou vás varoval presne, inokedy sa mýlil. Teraz sa dozviete, že gestapo našlo pri vysielačke odboja správy, ktoré mohol poslať len on, zatklo ho a o niekoľko dní ho prepustilo. Agent sa vám znova ozýva a posiela ďalšie správy. Veríte mu ešte? A čo by ste potrebovali vedieť, aby ste sa mohli rozhodnúť?
+]
+
+Druhý raz ho zatkli vo februári 1942. Priznal, že sa stretáva s československými spravodajcami, ale tvrdil, že to bola zámerná hra Abwehru, ktorá patrila k jeho práci. Gestapo ho 2. marca znova prepustilo, tentoraz ako návnadu.
 
 == „Traja králi“
 
@@ -87,7 +87,7 @@ Morávek zostal sám a časť odboja sa ho stránila, pretože ho pokladala za n
 
 Thümmel strávil zvyšok vojny vo väzení. Nacisti nechceli priznať, že jeden z ich zaslúžilých straníkov a dôstojník Abwehru zradil, a tak ho vo väznici na Pankráci držali pod falošným menom Peter Toman, tajne ho vylúčili zo strany a nikdy ho nepostavili pred súd. Keď v roku 1944 gestapo prevzalo archívy rozpusteného Abwehru, zistilo plný rozsah jeho činnosti. Previezli ho do Terezína a k jeho menu pripísali značku, podľa ktorej mal byť zastrelený, keď sa priblíži front. Zastrelili ho tam 20. apríla 1945, necelé tri týždne pred koncom vojny, spolu s ďalšími väzňami. Spoluväzňovi pred popravou odovzdal odkaz pre Moravca.
 
-#z-pramena[Paul Thümmel spoluväzňovi pred popravou v Terezíne, 20. apríla 1945, podľa Moravcových spomienok, vlastný preklad z češtiny][
+#z-pramena[Paul Thümmel spoluväzňovi pred popravou v Terezíne, 20. apríla 1945, podľa Moravcových spomienok, vlastný preklad z češtiny, porovnaj @moravec1975][
   Bolo mi skutočným potešením spolupracovať s československou spravodajskou službou. Ľutujem, že sa to muselo takto skončiť. Utešujem sa vedomím, že naša práca snáď nebola márna.
 ]
 
@@ -111,7 +111,7 @@ Po porážke Francúzska v lete 1940 sa časť československej armády v zahran
 
 #do-slovnika("výsadok")[skupina vojakov alebo agentov dopravená na nepriateľské územie, zvyčajne zoskokom padákom, s presne určenou úlohou: sabotáž, spojenie, spravodajstvo alebo atentát.]
 
-Koncom septembra 1941 vymenoval Hitler za zastupujúceho ríšskeho protektora v Čechách a na Morave Reinharda Heydricha, šéfa Hlavného úradu ríšskej bezpečnosti, ktorý riadil gestapo aj bezpečnostnú službu SS a patril k hlavným organizátorom vyvražďovania Židov. Heydrich prišiel do Prahy s úlohou zlomiť odboj a udržať výrobu zbraní. Vyhlásil stanné právo, dal popravovať odbojárov a súčasne zvýšil robotníkom a roľníkom mzdy, aby ich odlákal od odboja. Do úradu sa vozil v otvorenom aute, aby ukázal, že sa ničoho nebojí. Ľudia ho volali „pražský kat“.
+Koncom septembra 1941 vymenoval Hitler za zastupujúceho ríšskeho protektora v Čechách a na Morave Reinharda Heydricha, šéfa Hlavného úradu ríšskej bezpečnosti, ktorý riadil gestapo aj bezpečnostnú službu SS a patril k hlavným organizátorom vyvražďovania Židov. Heydrich prišiel do Prahy s úlohou zlomiť odboj a udržať výrobu zbraní. Vyhlásil stanné právo, dal popravovať odbojárov, zatkol predsedu protektorátnej vlády Aloisa Eliáša, ktorý tajne udržiaval styky s Londýnom, a súčasne zvýšil robotníkom a roľníkom mzdy, aby ich odlákal od odboja. Do úradu sa vozil v otvorenom aute, aby ukázal, že sa ničoho nebojí. Ľudia ho volali „pražský kat“. Protektorátna vláda proti tomu neprotestovala a po jeho príchode sa okupantom celkom podriadila.
 
 Exilová vláda prezidenta Edvarda Beneša bola v tom čase pod tlakom. Britom sa zdalo, že sa v protektoráte proti Nemcom robí málo, zatiaľ čo Poliaci či Juhoslovania bojovali otvorene, a Beneš chcel ukázať, že Česi a Slováci sú spojenci, s ktorými treba počítať aj po vojne. Najviac mu záležalo na tom, aby Británia odvolala Mníchovskú dohodu. Hneď po Heydrichovom menovaní navrhol Moravec s Benešovým súhlasom atentát a šéf operácií SOE Colin Gubbins pomoc prisľúbil. Akcia dostala krycí názov Anthropoid, z gréčtiny „podobný človeku“.
 
@@ -126,13 +126,15 @@ Exilová vláda prezidenta Edvarda Beneša bola v tom čase pod tlakom. Britom s
 
 Moravec vybral z dvoch tisícov vojakov dve desiatky najschopnejších a poslal ich na výcvik SOE do Arisaigu v Škótsku (obrázok~@fig:skotsko-ai). Úlohu nakoniec dostali Slovák Jozef Gabčík a Čech Jan Kubiš (obrázok~@fig:gabcik-kubis), ktorý nahradil zraneného Karla Svobodu. Britský inštruktor major Alfgar Hesketh-Prichard s technikom Cecilom Clarkom pre nich upravil protitankový granát tak, aby bol dosť ľahký na hod a dosť silný na to, aby zničil pancierované auto. Hesketh-Prichard, syn známeho hráča kriketu, ho hádzal ľahko. Gabčíkovi a Kubišovi to šlo horšie.
 
+Gabčík pochádzal z Poluvsia pri Rajeckých Tepliciach, z rodiny robotníka, ktorý chodil za prácou do Spojených štátov a Argentíny. Vyučil sa v Čechách za kováča a zámočníka, a keď pracoval v sklade bojových látok v Skalke nad Váhom, ktorý mala v roku 1939 prevziať nemecká armáda, poškodil zásobníky a pred zatknutím ušiel do Poľska. V Krakove vstúpil do československého vojska v zahraničí, zoznámil sa tam s Kubišom a spolu prešli cez francúzsku Cudzineckú légiu a boje vo Francúzsku až do Anglicka.
+
 #figure(
   placement: auto,
   image("../obrazky/ch12/12-12-skotsko-ai.jpg", width: 100%),
   caption: [Ako to mohlo vyzerať: československí vojaci na výcviku SOE v Škótsku hádžu granát na auto, ktoré ťahajú po ceste. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:skotsko-ai>
 
-V noci z 28. na 29. decembra 1941 vzlietol z letiska Tangmere v južnom Anglicku bombardér Halifax so siedmimi parašutistami troch skupín. Okrem Gabčíka a Kubiša v ňom leteli skupiny Silver~A a Silver~B, ktoré mali obnoviť rádiové spojenie s Londýnom. Posádka mala problémy s navigáciou a výsadky dopadli inde, než mali. Gabčík a Kubiš pristáli pri Nehvizdoch východne od Prahy. Cez Plzeň sa dostali do Prahy, kde ich ukryli rodiny z odboja.
+V noci z 28. na 29. decembra 1941 vzlietol z letiska Tangmere v južnom Anglicku bombardér Halifax so siedmimi parašutistami troch skupín. Okrem Gabčíka a Kubiša v ňom leteli skupiny Silver~A a Silver~B, ktoré mali obnoviť rádiové spojenie s Londýnom. Posádka mala problémy s navigáciou a výsadky dopadli inde, než mali. Gabčík a Kubiš pristáli pri Nehvizdoch východne od Prahy. Cez Plzeň sa dostali do Prahy, kde ich ukryli rodiny z odboja. Byty im zháňala najmä Marie Moravcová zo Žižkova, bývalá dobrovoľná sestra Červeného kríža, ktorá spolu s Janom Zelenkom-Hajským vybudovala pre parašutistov sieť úkrytov. Jej mladší syn Vlastimil, ktorému hovorili „Ata“, im robil spojku a Gabčíkovi zohnal bicykel, s ktorým potom išiel na atentát.
 
 Skupina Silver~A pod velením nadporučíka Alfréda Bartoša sa usadila na Pardubicku a postupne vybudovala sieť asi stoštyridsiatich spolupracovníkov. Jej radista Jiří Potůček nadviazal prvé spojenie s Londýnom 15. januára 1942 z kamenného lomu Hluboká pri osade Ležáky (obrázok~@fig:libuse-ai). V marci sa skupine podarilo nájsť Morávka a vysielačka mohla do Londýna ohlásiť, že spojenie s A-54 je obnovené. O pár dní neskôr bol Morávek mŕtvy a Thümmel vo väzení.
 
@@ -145,26 +147,16 @@ Skupina Silver~A pod velením nadporučíka Alfréda Bartoša sa usadila na Pard
 #figure(
   placement: auto,
   image("../obrazky/ch12/12-06-mark-vi.jpg", width: 75%),
-  caption: [Agentúrna vysielačka typu Mark~VI~C s kufrom, slúchadlami a telegrafným kľúčom, akú mala skupina Silver~A pod krycím menom Libuše. Archív bezpečnostných zložiek, voľné dielo],
+  caption: [Agentúrna vysielačka typu Mark~VI~C s kufrom, slúchadlami a telegrafným kľúčom, akú mala skupina Silver~A pod krycím menom Libuše. Kufor vážil 15~kg a od januára do júna 1942 cez neho prešlo vyše tisíc telegramov do Londýna a späť. Archív bezpečnostných zložiek, voľné dielo],
 ) <fig:mark-vi>
-
-#karta-pristroja(
-  [Libuše],
-  krajina: [Spojené kráľovstvo (vysielačka), Protektorát Čechy a Morava (nasadenie)],
-  autor: [britská agentúrna vysielačka typu Mark~VI~C (obrázok~@fig:mark-vi), obsluha Jiří Potůček zo skupiny Silver~A],
-  pouzivany: [od 15. januára do 26. júna 1942; lom Hluboká pri Ležákoch (v podkroví strojovne sa dalo vysielať len poležiačky), rybárska stanica pri Lázňoch Bohdaneč, mlyn v Ležákoch a ďalšie úkryty],
-  rozmery: [kufor 43 × 27,5 × 18~cm, 15~kg; k nemu záložný prijímač Hallicrafters s hmotnosťou 25~kg],
-  dosah: [z Pardubicka do Londýna; za pol roka vyše tisíc odoslaných a prijatých telegramov],
-  odhalenie: [v júni 1942 viedli stopy vysielačky gestapo do Ležákov; osada za to zaplatila vyhladením],
-)
 
 Keď sa domáci odboj dozvedel, s akou úlohou Gabčík a Kubiš prišli, zľakol sa a jeho vedúci poslali do Londýna prosbu, aby atentát odvolali.
 
-#z-pramena[Depeša vedenia domáceho odboja do Londýna, 1942, vlastný preklad z češtiny][
+#z-pramena[Depeša vedenia domáceho odboja do Londýna, 1942, vlastný preklad z češtiny, porovnaj @mastny1971][
   Tento atentát by spojencom asi ničím neprispel a pre náš národ by mal nedozierne následky.
 ]
 
-Beneš však osobne odkázal, že akcia sa má uskutočniť. Po vojne svoju účasť poprel.
+Podľa historika Vojtecha Mastného Beneš osobne odkázal, že akcia sa má uskutočniť, a po vojne svoju účasť poprel @mastny1971. Mastný to vysvetľuje tým, že sa Beneš atentátu držal ako poslednej možnosti, ako svetu ukázať český odboj.
 
 == Zákruta v Libni
 
@@ -208,7 +200,7 @@ O dva týždne neskôr prišli na rad Ležáky, osada kameňárov s ôsmimi doma
   caption: [Lidice po zničení v júni 1942. Spolkový archív Nemecka (Bild 146-1993-020-26A), voľné dielo],
 ) <fig:lidice>
 
-Nemci vyhlásili, že ak páchateľov do 18. júna nevydajú, bude krvi ešte viac. Napokon sa na gestape prihlásil Karel Čurda, jeden z parašutistov vyslaných z Anglicka, a prezradil mená ľudí, ktorí parašutistom pomáhali. Ráno 17. júna o piatej vnikli gestapáci do bytu rodiny Moravcovcov na Žižkove. Marie Moravcová si na záchode zahryzla do kapsuly s jedom. Jej dvadsaťjedenročného syna Vlastimila, ktorému hovorili „Ata“, odviezli do Petschkovho paláca, sídla gestapa, celý deň ho mučili, opili ho a podľa povojnových svedectiev mu ukázali matkinu hlavu v akváriu. Ata sa zlomil a prezradil, kde sa parašutisti skrývajú.
+Nemci vyhlásili, že ak páchateľov do 18. júna nevydajú, bude krvi ešte viac. Gestapo dostávalo aj udania od samotných Čechov, väčšinou bezcenné. Karel Čurda, jeden z parašutistov vyslaných z Anglicka, najprv poslal gestapu anonymný list s menami Gabčíka a Kubiša, no ten zostal jedným z mnohých bez odozvy. Preto sa 16. júna na gestape prihlásil osobne a prezradil mená ľudí, ktorí parašutistom pomáhali. Ráno 17. júna o piatej vnikli gestapáci do bytu rodiny Moravcovcov na Žižkove. Marie Moravcová si na záchode zahryzla do kapsuly s jedom. Atu, ktorý v ten deň nebol doma, privolalo gestapo falošným telegramom, že mu matka ťažko ochorela. V Petschkovom paláci, sídle gestapa, ho celý deň mučili a opili, a podľa niektorých svedectiev mu ukázali aj matkinu odrezanú hlavu. Až pred polnocou sa Ata zlomil a prezradil, kde sa parašutisti skrývajú.
 
 Pravoslávny kostol svätého Cyrila a Metoda v Resslovej ulici obkľúčilo ráno 18. júna 1942 okolo osemsto príslušníkov SS a gestapa. Dnu bolo sedem parašutistov. Adolf Opálka, Josef Bublík a Jan Kubiš na chóre sa dve hodiny bránili pištoľami proti samopalom a granátom. Opálka a Bublík padli a Kubiš, ktorého vyniesli v bezvedomí, zomrel. Gabčík, Valčík, Jaroslav Švarc a Jan Hrubý sa zabarikádovali v krypte. Nemci do nej hádzali slzotvorný plyn, priviedli Čurdu, aby ich vyzýval vzdať sa, a nakoniec dali hasičom púšťať do krypty vodu (obrázok~@fig:okno). Keď parašutistom došli náboje, posledné si nechali pre seba.
 
@@ -224,21 +216,17 @@ Biskup Gorazd, hlava pravoslávnej cirkvi v protektoráte, vzal vinu za úkryt n
   Film režiséra Seana Ellisa, ktorý napísal spolu s Anthonym Frewinom, sleduje Gabčíka a Kubiša od zoskoku cez prípravu atentátu až po boj v kostole. Gabčíka hrá Cillian Murphy, Kubiša Jamie Dornan, v ďalších úlohách hrajú Anna Geislerová a Toby Jones. Ako každá hraná dráma zhusťuje udalosti a vymýšľa scény, ktoré sa nestali, napríklad prestrelku s falošnými odbojármi hneď po zoskoku, no atentát v Libni so zaseknutým samopalom a obranu krypty zobrazuje v súlade s tým, čo o nich vieme. Gabčíka hral už v staršom československom filme _Atentát_ Ladislav Mrkvička. Oba filmy rozprávajú ten istý príbeh z dvoch rôznych čias: jeden pre divákov, ktorí ešte heydrichiádu pamätali, druhý pre svet, ktorý o nej takmer nič nevedel.
 ]
 
-#medzitym[
-  Obec Gabčíkovo na Žitnom ostrove, podľa ktorej sa volá vodné dielo na Dunaji, dostala meno v roku 1948 na počesť Jozefa Gabčíka. Narodil sa v roku 1912 v Poluvsí, dnes súčasti Rajeckých Teplíc, ako syn robotníka, ktorý chodil za prácou do Spojených štátov a Argentíny, a matky Češky. Ako pätnásťročný odišiel do Čiech vyučiť sa za kováča a zámočníka. Po vojenskej službe v Košiciach pracoval v Žiline vo vojenskej továrni na bojové plyny a po otrave ho preložili do skladu bojových látok v Skalke nad Váhom. Keď mala sklad v roku 1939 prevziať nemecká armáda, poškodil zásobníky a pred zatknutím ušiel začiatkom júna do Poľska. V Krakove vstúpil do československého vojska v zahraničí, zoznámil sa tam s Kubišom a spolu prešli cez francúzsku Cudzineckú légiu a boje vo Francúzsku až do Anglicka. Jeho meno nesie aj 5. pluk špeciálneho určenia v Žiline.
-]
-
 #na-cestach[
-  V krypte pravoslávneho kostola svätého Cyrila a Metoda v Resslovej ulici v Prahe je Národný pamätník hrdinov heydrichiády a na stene kostola dodnes vidno stopy po strelách. Na mieste atentátu v Libni stojí pamätník operácie Anthropoid, pri Nehvizdoch pamätník zoskoku. V Lidiciach je pamätné miesto so súsoším osemdesiatich dvoch bronzových detí, ktoré pripomína deti zavraždené v Chełmne. Z Ležákov zostali len základy domov a pamätníky rodinám, ktoré v nich žili. V Poluvsí pri Rajeckých Tepliciach stojí oproti rodnému domu Jozefa Gabčíka jeho busta.
+  V krypte pravoslávneho kostola svätého Cyrila a Metoda v Resslovej ulici v Prahe je Národný pamätník hrdinov heydrichiády a na stene kostola dodnes vidno stopy po strelách. Na mieste atentátu v Libni stojí pamätník operácie Anthropoid, pri Nehvizdoch pamätník zoskoku. V Lidiciach je pamätné miesto so súsoším osemdesiatich dvoch bronzových detí, ktoré pripomína deti zavraždené v Chełmne. Z Ležákov zostali len základy domov a pamätníky rodinám, ktoré v nich žili. V Poluvsí pri Rajeckých Tepliciach stojí oproti rodnému domu Jozefa Gabčíka jeho busta a jeho meno nesie aj 5. pluk špeciálneho určenia v Žiline. Po Gabčíkovi sa volá aj obec Gabčíkovo na Žitnom ostrove, s prevažne maďarským obyvateľstvom, ktorej po komunistickom prevrate v roku 1948 zmenili pôvodné meno Bős, a podľa nej vodné dielo na Dunaji.
 ]
 
 == Cena odboja
 
-Mala smrť Heydricha cenu tisícov životov? Moravec a Beneš chceli, aby svet videl, že sa v okupovanej krajine bojuje, a v tom uspeli. Anthropoid sa často uvádza ako jediný úspešný atentát na vysokého nacistu, ktorý počas vojny zorganizovala vláda, hoci v Minsku zabili v roku 1943 sovietski partizáni generálneho komisára Wilhelma Kubeho. Britský minister zahraničných vecí Anthony Eden vyhlásil 5. augusta 1942, že Nemecko svojím konaním Mníchovskú dohodu zrušilo, a francúzsky národný výbor generála de Gaulla ju v septembri vyhlásil za neplatnú od samého začiatku. Po vojne sa odstúpené pohraničie vrátilo Československu. Churchilla rozsah odvety rozzúril natoľko, že navrhoval za každú zničenú českú obec vypáliť tri nemecké.
+Mala smrť Heydricha cenu tisícov životov? Moravec a Beneš chceli, aby svet videl, že sa v okupovanej krajine bojuje, a v tom uspeli. Anthropoid sa často uvádza ako jediný úspešný atentát na vysokého nacistu, ktorý počas vojny zorganizovala vláda, hoci v Minsku zabili v roku 1943 sovietski partizáni generálneho komisára Wilhelma Kubeho. Britský minister zahraničných vecí Anthony Eden vyhlásil 5. augusta 1942, že Nemecko svojím konaním Mníchovskú dohodu zrušilo, a francúzsky národný výbor generála de Gaulla ju v septembri vyhlásil za neplatnú od samého začiatku. Edenova nóta pritom nadväzovala na Churchillov rozhlasový prejav zo septembra 1940, podľa ktorého dohodu zničili sami Nemci, a na rokovania, na ktoré sa Beneš pripravoval od jesene 1941. Po vojne sa odstúpené pohraničie vrátilo Československu. Churchilla rozsah odvety rozzúril natoľko, že navrhoval za každú zničenú českú obec vypáliť tri nemecké.
 
 Proti tomu stojia Lidice, Ležáky, popravení pomocníci a ich rodiny a ťažko zasiahnutý domáci odboj. Jeho vedúci pred atentátom varovali a ich varovanie sa naplnilo. Exilová vláda ani SOE podľa všetkého nepredpokladali, že Nemci budú kolektívnu vinu uplatňovať v takom rozsahu. Lenže ten, kto o akcii rozhodoval, sedel v Londýne a cenu za ňu zaplatili iní.
 
-Agent A-54 posielal Moravcovi presné varovania aj nebezpečné omyly a Moravec sa musel naučiť, ktorým veriť. Na opačnom konci sveta v tých istých rokoch posielal Moskve ešte presnejšie správy nemecký novinár v Tokiu. Varoval pred nemeckým útokom na Sovietsky zväz a neskôr oznámil, že Japonsko na Sovietov nezaútočí. Volal sa Richard Sorge a jeho príbehom sa začína tajná vojna v Tichomorí.
+Agent A-54 posielal Moravcovi presné varovania aj nebezpečné omyly a Moravec ich musel vážiť jedno po druhom. Na opačnom konci sveta v tých istých rokoch posielal Moskve ešte presnejšie správy nemecký novinár v Tokiu. Varoval pred nemeckým útokom na Sovietsky zväz a neskôr oznámil, že Japonsko na Sovietov nezaútočí. Volal sa Richard Sorge a jeho príbehom sa začína tajná vojna v Tichomorí.
 
 #na-zamyslenie[
   Agent A-54 prezradil Moravcovi dátum okupácie a zároveň sa v Abwehri podieľal na prenasledovaní odboja, o čom spravodajci v Londýne nevedeli. Keby to vedeli, mali by s ním spoluprácu ukončiť? Smie spravodajská služba pracovať s človekom, o ktorom vie, že škodí aj jej vlastným ľuďom, ak od neho dostáva správy, ktoré môžu zachrániť krajinu?

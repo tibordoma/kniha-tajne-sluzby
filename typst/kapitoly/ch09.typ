@@ -18,7 +18,7 @@
 
 Knox bol podľa Rejewského spomienok zdrvený. Britskí a francúzski odborníci predpokladali, že Nemci zapojili písmená na vstupe v nejakom premyslenom, tajnom poradí, napríklad podľa klávesnice, a márne hľadali, v akom. Mladý poľský matematik, ktorý stroj prelomil už pred siedmimi rokmi, zato uhádol, že ich nezapojili nijako zvláštne. Najväčšia prekážka sa ukázala byť obyčajnou abecedou. O týždeň neskôr poslal Knox do Varšavy ďakovný list, a napísal ho po poľsky. Ďakoval v ňom „za spoluprácu a trpezlivosť“ a priložil šál s obrázkom dostihov v Derby, akoby priznával, že preteky, ktoré chcel vyhrať, vyhral niekto iný.
 
-V tejto kapitole sa pozrieme na stroj, ktorému Nemci verili tak, ako kedysi Mária Stuartovna verila svojej šifre, a na ľudí, ktorí ho prelomili. Začneme pri jeho vynálezcovi a pri balíku, ktorý v jednu sobotu uviazol na varšavskej colnici. Potom budeme sledovať troch mladých matematikov z Poznane, ktorí stroj prelomili ceruzkou a papierom, a nemeckého úradníka, ktorý im k tomu nechtiac pomohol, keď predal tajomstvá Francúzom. Z Varšavy pôjdeme s poľskými lúštiteľmi cez Rumunsko do Francúzska (mapa~@map:utek), do zámočka Bletchley Park, kde z ich objavu vyrástla továreň na lúštenie, a na paluby nemeckých ponoriek v Atlantiku. A skončíme pri tajomstve, ktoré vydržalo tridsať rokov po vojne a ktoré niektorým z jeho tvorcov prinieslo viac bolesti ako slávy.
+Táto kapitola rozpráva o stroji, ktorému Nemci verili tak, ako kedysi Mária Stuartovná verila svojej šifre, o troch mladých matematikoch z Poznane, ktorí ho prelomili ceruzkou a papierom, a o ich úteku cez Rumunsko a Francúzsko (mapa~@map:utek). Z ich objavu vyrástla v anglickom Bletchley Parku továreň na lúštenie a jej tajomstvo vydržalo tridsať rokov po vojne.
 
 #mapa(
   image("../obrazky/ch09/09-09-mapa-utek.svg", width: 100%),
@@ -56,7 +56,6 @@ Poliaci o stroji vedeli skôr, ako si ho nemecká armáda zaviedla. Podľa rozpr
   pouzivany: [námorníctvo od roku 1926, armáda od roku 1928, letectvo a ďalšie zložky až do roku 1945],
   rozmery: [drevená skrinka asi 34 × 28 × 15~cm, okolo 12~kg],
   napajanie: [batéria 4,5~V],
-  dosah: [stroj nevysiela; zašifrovaný text sa posielal rádiom v Morseovej abecede],
   odhalenie: [zapojenie rotorov zrekonštruoval Marian Rejewski koncom roka 1932],
 )
 
@@ -114,7 +113,9 @@ V polovici decembra 1938 však Nemci pridali k trom rotorom dva nové a šifrant
 
 Hostia z Pyr dostali od Poliakov všetko, čo mali: zapojenie rotorov, opis bômb a listov a prísľub kópií Enigmy. V auguste 1939 putovali dve kópie do Paríža a Bertrand jednu z nich osobne priviezol do Londýna. Na nástupišti stanice Victoria ju odovzdal Stewartovi Menziesovi, zástupcovi šéfa britskej tajnej služby, ktorej sa hovorí aj MI6 (šéfom sa Menzies stal až v novembri 1939). Gordon Welchman, ktorý za vojny v Bletchley Parku viedol lúštenie správ nemeckej armády a letectva, o tom po vojne napísal:
 
-#z-pramena[Gordon Welchman o poľskom príspevku, vlastný preklad][
+#do-slovnika("MI6")[britská tajná služba pre zahraničie (Secret Intelligence Service, SIS).]
+
+#z-pramena[Gordon Welchman o poľskom príspevku, vlastný preklad, porovnaj @welchman1982][
   Ultra [spravodajstvo z lúštenia Enigmy] by sa v našom oddelení nikdy nepohla z miesta, keby sme sa od Poliakov v poslednej chvíli nedozvedeli podrobnosti o nemeckej vojenskej verzii obchodného stroja Enigma aj o postupoch, ktoré sa pri nej používali.
 ]
 
@@ -136,7 +137,7 @@ Nikto z nich ani z ďalších ľudí zo strediska Bruno, ktorých Nemci zajali, 
 
 == Bletchley Park
 
-V máji 1938 kúpil šéf britskej tajnej služby admirál Hugh Sinclair za šesťtisíc libier, a to z vlastných peňazí, pretože vláda na to nemala rozpočet, viktoriánsky zámoček so záhradou v mestečku Bletchley severozápadne od Londýna (obrázok~@fig:bletchley). Vybral ho preto, že ležal pri železničnej trati medzi Oxfordom a Cambridgeom, odkiaľ mali prísť noví lúštitelia, a pri hlavnej trati do Londýna. Pri prehliadke sa jeho ľudia vydávali za poľovnícku spoločnosť „kapitána Ridleyho“. V polovici augusta 1939 sa sem z Londýna presťahovala vládna lúštiteľská služba, ktorú od dvadsiatych rokov viedol Alastair Denniston, a čoskoro ju začali dopĺňať mladí matematici, šachisti a jazykovedci. Deň po tom, ako Británia vyhlásila Nemecku vojnu, 4. septembra 1939, prišiel aj dvadsaťsedemročný Alan Turing.
+V máji 1938 kúpil šéf britskej tajnej služby admirál Hugh Sinclair za šesťtisíc libier, a to z vlastných peňazí, pretože vláda na to nemala rozpočet, viktoriánsky zámoček so záhradou v mestečku Bletchley severozápadne od Londýna (obrázok~@fig:bletchley). Vybral ho preto, že ležal pri železničnej trati medzi Oxfordom a Cambridgeom, odkiaľ mali prísť noví lúštitelia, a pri hlavnej trati do Londýna. Pri prehliadke sa jeho ľudia vydávali za poľovnícku spoločnosť „kapitána Ridleyho“. V polovici augusta 1939 sa sem z Londýna presťahovala vládna lúštiteľská služba, ktorú od dvadsiatych rokov viedol Alastair Denniston, a čoskoro ju začali dopĺňať mladí matematici, šachisti a jazykovedci. Deň po tom, ako Británia vyhlásila Nemecku vojnu, 4. septembra 1939, prišiel aj dvadsaťsedemročný Alan Turing. Spomedzi všetkých úloh si vybral nemeckú námornú Enigmu, podľa vlastných slov preto, že na nej nikto nepracoval a mohol ju mať pre seba.
 
 #figure(
   placement: auto,
@@ -145,7 +146,7 @@ V máji 1938 kúpil šéf britskej tajnej služby admirál Hugh Sinclair za šes
 ) <fig:bletchley>
 
 #osobnost("Alan Turing (1912 – 1954)")[
-  Turing bol v roku 1939 mladý matematik z Cambridgea, ktorý už mal za sebou prácu, akú matematika nezabúda. V roku 1936 v nej opísal pomyselný stroj, ktorý podľa jednoduchých pravidiel číta a zapisuje znaky na nekonečnú pásku, a ukázal, čo sa dá a čo sa nedá vypočítať. Dnes sa jeho stroj pokladá za teoretický základ každého počítača. V Bletchley Parku si vybral nemeckú námornú Enigmu, podľa vlastných slov preto, že na nej nikto nepracoval a mohol ju mať pre seba. Viedol barak 8, ktorý ju lúštil, hoci ho viac než riadenie zaujímali problémy. Po vojne navrhoval jeden z prvých počítačov a uvažoval o tom, či stroje môžu myslieť. V roku 1952 priznal polícii vzťah s mužom a súd ho odsúdil za „hrubú neslušnosť“, ako britský zákon nazýval pohlavný styk medzi mužmi. Väzeniu sa vyhol len tak, že súhlasil s hormonálnou liečbou, takzvanou chemickou kastráciou, a prišiel o bezpečnostnú previerku. Zomrel v júni 1954 na otravu kyanidom. Vyšetrovanie uzavrelo jeho smrť ako samovraždu, no niektorí jeho životopisci a príbuzní o tom pochybujú. V roku 2009 sa mu za britskú vládu ospravedlnil premiér Gordon Brown a v roku 2013 dostal od kráľovnej milosť. Mnohí namietali, že milosť predpokladá vinu, a v roku 2017 sa podobná milosť rozšírila na tisíce ďalších mužov odsúdených podľa tých istých zákonov.
+  Turing bol v roku 1939 mladý matematik z Cambridgea, ktorý už mal za sebou prácu, akú matematika nezabúda. V roku 1936 v nej opísal pomyselný stroj, ktorý podľa jednoduchých pravidiel číta a zapisuje znaky na nekonečnú pásku, a ukázal, čo sa dá a čo sa nedá vypočítať. Dnes sa jeho stroj pokladá za teoretický základ každého počítača. V Bletchley Parku viedol barak 8, ktorý lúštil námornú Enigmu, hoci ho viac než riadenie zaujímali problémy. Po vojne navrhoval jeden z prvých počítačov a uvažoval o tom, či stroje môžu myslieť. V roku 1952 priznal polícii vzťah s mužom a súd ho odsúdil za „hrubú neslušnosť“, ako britský zákon nazýval pohlavný styk medzi mužmi. Väzeniu sa vyhol len tak, že súhlasil s hormonálnou liečbou, takzvanou chemickou kastráciou, a prišiel o bezpečnostnú previerku. Zomrel v júni 1954 na otravu kyanidom. Vyšetrovanie uzavrelo jeho smrť ako samovraždu, no niektorí jeho životopisci a príbuzní o tom pochybujú. V roku 2009 sa mu za britskú vládu ospravedlnil premiér Gordon Brown a v roku 2013 dostal od kráľovnej milosť. Mnohí namietali, že milosť predpokladá vinu, a v roku 2017 sa podobná milosť rozšírila na tisíce ďalších mužov odsúdených podľa tých istých zákonov.
 ]
 
 Poliaci nechali Britom do vienka metódu, ale nie továreň. Briti ju museli postaviť sami a Turing počítal s tým, že Nemci zdvojovanie kľúča správy, na ktorom stáli Rejewského aj Zygalského metódy, skôr či neskôr zrušia. Stalo sa to v máji 1940. Turing už na jeseň 1939 navrhol nový stroj, ktorý nehľadal vzory v úvode správy, ale vychádzal z kúska textu, o ktorom lúštiteľ predpokladal, čo v ňom stojí. Britskí lúštitelia tomu hovorili _crib_, „jasle“ alebo „ťahák“. Matematik Gordon Welchman k nemu pridal diagonálnu dosku, ktorá vylúčila väčšinu falošných zastavení, takže bombe stačili oveľa kratšie jasle. Britské bomby, vysoké skrine s desiatkami farebných bubnov, ktoré cvakali a hučali celé hodiny (obrázok~@fig:bomba), mali s poľskou bombou spoločné len meno a myšlienku nechať stroj preskúšať polohy rotorov. Prvá, nazvaná Victory, začala pracovať v marci 1940.
@@ -219,6 +220,8 @@ Generál Dwight Eisenhower nazval Ultru po vojne rozhodujúcou. Harry Hinsley, k
 ]
 
 Dilly Knox sa konca vojny nedožil. Zomrel na rakovinu lymfatických uzlín vo februári 1943, no ešte predtým, v roku 1941, prelomil Enigmu, ktorú používala nemecká vojenská rozviedka Abwehr. Jeho oddelenie potom do konca vojny rozlúštilo vyše stoštyridsaťtisíc jej správ. Briti tak vedeli nielen to, čo Abwehr chystá, ale aj to, čo si myslí o agentoch, ktorých mal v Británii. A Abwehr si o nich myslel, že pracujú preň. V skutočnosti pracovali pre Britov a posielali do Nemecka to, čo im Briti nadiktovali. Z tejto hry vyrástlo celé umenie klamu, ktoré v nasledujúcej kapitole presvedčí Hitlera o veciach, ktoré neboli pravda.
+
+#do-slovnika("Abwehr")[nemecká vojenská rozviedka a kontrarozviedka v rokoch 1920 – 1944.]
 
 #na-zamyslenie[
   Briti často vedeli z Ultry, kde budú nemecké ponorky alebo lode, no útočili až vtedy, keď mali pripravené krytie, napríklad prieskumné lietadlo, ktoré cieľ „náhodou“ objavilo. Niekedy to znamenalo nechať nepriateľa konať. Je správne obetovať niečo dnes, aby zostalo zachované tajomstvo, ktoré zachráni viac zajtra? A kto má mať právo takúto rovnicu počítať?

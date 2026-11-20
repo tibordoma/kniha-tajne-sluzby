@@ -45,3 +45,12 @@ Opakujúce sa chyby, na ktoré si dať pozor. Nie sú to štýlové pravidlá, l
   - „O tom, prečo…, sa historici sporia“ – s predložkovou väzbou;
   - termíny zavedené v Časti I sa držia: čierna komora (nie čierny kabinet), prešmyk, _poste restante_;
   - skratky služieb pri prvom výskyte v knihe vysvetliť (CIA – kap. 5, KGB – kap. 6, FBI – kap. 7, GCHQ – kap. 8).
+
+## Z kontroly Časti III (autor schválil 2026-11-20)
+- Mária Stuartovná (Stuartovnej, Stuartovnú); radista s krátkym a (radisti, radistka); Pearl Harbor sa neskloňuje (v Pearl Harbor, po Pearl Harbor).
+- Krycie mená a prezývky v úvodzovkách aj v nadpisoch a v zhrnutí: == „Garbo“, „Traja králi“.
+- „preto, že“, nie „preto, lebo“.
+- Príklonka hneď za „že“: „že sa nemecký útok začne“, nie „že nemecký útok sa začne“.
+- Vokalizácia pred skratkou podľa vysloveného písmena: zo SS, vo FBI; pred samohláskou bez vokalizácie: z Ultry.
+- Abwehr je mužského rodu (preň, mal).
+- Pozor na vety, kde činiteľom je vec namiesto človeka („telo nemuselo zomrieť“, „jazyk nebol zrozumiteľný jazykom“, „stroj vedeli čítať“).

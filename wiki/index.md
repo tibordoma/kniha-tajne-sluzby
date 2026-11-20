@@ -8,7 +8,7 @@
 - [[osnova]] – štruktúra knihy (verzia 3, 38 kapitol, rozsah schválený).
 
 ## Kontroly
-- [[kontroly/cast-3-prehlad]] – zlúčený prehľad kontroly Časti III (kap. 9 – 13): opravy A urobené, body B čakajú na autora; plné správy cast-3-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba, -schemy-mapy.
+- [[kontroly/cast-3-prehlad]] – zlúčený prehľad kontroly Časti III (kap. 9 – 13): opravy A aj B urobené; plné správy cast-3-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba, -schemy-mapy.
 - [[kontroly/cast-2-prehlad]] – zlúčený prehľad kontroly Časti II a rozhodnutia autora.
 - [[kontroly/cast-1-prehlad]] – zlúčený prehľad kontroly Časti I a autorove rozhodnutia; plné správy cast-1-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba.
 
@@ -34,10 +34,10 @@
 - [[kapitoly/kap-07-redl]] – Plukovník Redl (Nikon Nizetas, hotel Klomser, Kisch); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-08-velka-vojna]] – Veľká vojna (Room 40, Zimmermannov telegram, Mata Hari, Maugham, Painvin); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-09-enigma]] – Enigma (Pyry, Rejewski, Schmidt, Bletchley Park, Turing, U-110, U-559); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-10-umenie-klamu]] – Umenie klamu (Mincemeat, Výbor dvadsiatich, Garbo, Fortitude a armáda duchov, operácia Bernhard, Adolf Burger); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-10-umenie-klamu]] – Umenie klamu (Mincemeat, Výbor dvadsiatich, Garbo, Fortitude a armáda duchov, operácia Bernhard, Adolf Burger); napísaná, schválená, opravená po kontrole Časti III.
 - [[kapitoly/kap-11-dielne-a-zeny]] – Dielne pána Q a ženy v teréne (SOE, OSS, Station IX, Hutton, Marks, Englandspiel, Virginia Hallová, Noor Inayat Khanová, Mária Gulovičová); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-12-ceskoslovensky-odboj]] – Československý odboj (Moravec, A-54, Traja králi, Anthropoid, Silver A, heydrichiáda, Gabčík); napísaná, čaká na posúdenie.
-- [[kapitoly/kap-13-tichomorie]] – Tichomorie (Sorge, Purpur a Magic, Pearl Harbor, Midway a HYPO, navajskí rádisti); napísaná, čaká na posúdenie. Časť III hotová.
+- [[kapitoly/kap-13-tichomorie]] – Tichomorie (Sorge, Purpur a Magic, Pearl Harbor, Midway a HYPO, navajskí radisti); napísaná, čaká na posúdenie. Časť III hotová.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby

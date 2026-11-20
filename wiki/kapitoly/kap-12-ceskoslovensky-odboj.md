@@ -29,3 +29,4 @@ Zmeny oproti plánu: na zamyslenie preformulované (otázku o rozhodnutí z Lond
 Overené a opravené: v Halifaxe 7 parašutistov (Anthropoid 2, Silver A 3, Silver B 2; en-wiki uvádza chybne 9 – opravené po kontrole Časti III); Thümmel sa prvý raz ponúkol 1932, prvá správa 2/1936; definitívne zatknutie „v marci 1942“ (pramene 20. a 21. 3.); Libuše „vyše tisíc telegramov“ (rozpor 1 098 / 1 028); Lidice podľa Lidice_massacre (173 mužov na mieste, ~340 obetí); Mašín zastrelený 30. 6. 1942.
 Overené a vypustené: sneh 15. 3. 1939, „horiaci archív“, Gabčíkovo zranenie pri zoskoku, Čurda 16. 6. v Petschkovom paláci, dátum depeše (máj), „najväčšia elektráreň“, „predmníchovské hranice“, Moravec „vymazaný komunistami“, rok knihy o botulotoxíne.
 **Most von → kap. 13:** Sorge v Tokiu – varovanie pred Barbarossou (Stalin neveril) a správa, že Japonsko nezaútočí (uveril).
+- Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].

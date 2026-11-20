@@ -76,19 +76,19 @@
   )
 }
 
-= Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
+= Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovná
 
 #uvodna-scena[
-  Každý týždeň v lete roku 1586 zastavil na nádvorí panského sídla Chartley v grófstve Staffordshire voz sládka z neďalekého Burtonu. Vykladal sudy piva pre domácnosť, ktorá tu žila pod prísnou strážou: pre škótsku kráľovnú Máriu Stuartovnu, jej sluhov a dvorné dámy a pre ich žalárnika, puritána sira Amiasa Pauleta. Jeden zo sudov bol však iný. V jeho zátke bola ukrytá malá vodotesná krabička a v nej zašifrované listy. Mária už osemnásť rokov nemala nijaký slobodný kontakt so svetom a teraz sa jej konečne otvorila cesta, cez ktorú mohla písať priateľom, vyslancom katolíckych kráľov aj mladému šľachticovi, ktorý sľuboval, že ju oslobodí. Odpovede sa vracali v prázdnych sudoch. Mária písala čoraz otvorenejšie. Netušila, že každý jej list predtým, ako odišiel z Chartley, starostlivo otvoril, rozlúštil a odpísal muž, ktorý býval len o niekoľko dverí ďalej, a že odpis putoval rovno do Londýna na stôl Francisa Walsinghama.
+  Každý týždeň v lete roku 1586 zastavil na nádvorí panského sídla Chartley v grófstve Staffordshire voz sládka z neďalekého Burtonu. Vykladal sudy piva pre domácnosť, ktorá tu žila pod prísnou strážou: pre škótsku kráľovnú Máriu Stuartovnú, jej sluhov a dvorné dámy a pre ich žalárnika, puritána sira Amiasa Pauleta. Jeden zo sudov bol však iný. V jeho zátke bola ukrytá malá vodotesná krabička a v nej zašifrované listy. Mária už osemnásť rokov nemala nijaký slobodný kontakt so svetom a teraz sa jej konečne otvorila cesta, cez ktorú mohla písať priateľom, vyslancom katolíckych kráľov aj mladému šľachticovi, ktorý sľuboval, že ju oslobodí. Odpovede sa vracali v prázdnych sudoch. Mária písala čoraz otvorenejšie. Netušila, že každý jej list predtým, ako odišiel z Chartley, starostlivo otvoril, rozlúštil a odpísal muž, ktorý býval len o niekoľko dverí ďalej, a že odpis putoval rovno do Londýna na stôl Francisa Walsinghama.
 ]
 
 #figure(
   placement: auto,
   image("../obrazky/ch03/03-10-pivny-sud-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: na nádvorí v Chartley vyťahuje sluha z otvoru v sude puzdro s listami, z okna sa pozerá Mária Stuartovna a pri bráne stojí stráž. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to mohlo vyzerať: na nádvorí v Chartley vyťahuje sluha z otvoru v sude puzdro s listami, z okna sa pozerá Mária Stuartovná a pri bráne stojí stráž. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:sud-ai>
 
-Mária Stuartovna bola o pol roka neskôr mŕtva. Príbeh, ktorý ju priviedol na popravisko, je jedným z najznámejších v dejinách špionáže, pretože sa v ňom stretlo všetko, o čom sme doteraz hovorili: vyzvedači, ktorí predstierali, že slúžia inému pánovi, ako je ten, ktorému naozaj slúžili, správy ukryté v predmete, ktorý nikto nekontroloval, šifra, ktorej jej používatelia slepo verili, a lúštiteľ, ktorý ju prelomil počítaním písmen presne tak, ako to o sedemsto rokov skôr opísal al-Kindí v Bagdade. Pribudlo však aj niečo nové a znepokojivé: tajná služba, ktorá sprisahanie nielen odhalila, ale nechala ho dozrieť a v správnej chvíli mu trochu pomohla.
+Mária Stuartovná bola o pol roka neskôr mŕtva. Príbeh, ktorý ju priviedol na popravisko, je jedným z najznámejších v dejinách špionáže, pretože sa v ňom stretlo všetko, o čom sme doteraz hovorili: vyzvedači, ktorí predstierali, že slúžia inému pánovi, ako je ten, ktorému naozaj slúžili, správy ukryté v predmete, ktorý nikto nekontroloval, šifra, ktorej jej používatelia slepo verili, a lúštiteľ, ktorý ju prelomil počítaním písmen presne tak, ako to o sedemsto rokov skôr opísal al-Kindí v Bagdade. Pribudlo však aj niečo nové a znepokojivé: tajná služba, ktorá sprisahanie nielen odhalila, ale nechala ho dozrieť a v správnej chvíli mu trochu pomohla.
 
 #mapa(
   image("../obrazky/ch03/03-01-mapa-anglicko-1586.svg", width: 62%),
@@ -112,7 +112,7 @@ Alžbetini radcovia boli menej zdržanliví. V roku 1584 podpísali najprv krá�
   zil: [asi 1532 – 1590],
   posobil: [Cambridge, Padova, Paríž, Londýn],
   povolanie: [právnik, diplomat, hlavný tajomník kráľovnej],
-  uloha: [riadil sieť informátorov a operáciu, ktorá usvedčila Máriu Stuartovnu],
+  uloha: [riadil sieť informátorov a operáciu, ktorá usvedčila Máriu Stuartovnú],
   obrazok: image("../obrazky/ch03/03-02-walsingham.jpg", height: 5cm),
 )[Walsingham chodil oblečený do čierneho a Alžbeta ho pre jeho tmavú pleť a vážnosť vraj nazývala svojím „Maurom“. Počas vlády katolíckej kráľovnej Márie~I. žil ako protestant v emigrácii v Taliansku a Švajčiarsku, kde sa naučil jazyky aj to, ako sa žije v cudzine pod dohľadom. Pre kráľovnú obetoval aj vlastný majetok: na informátorov doplácal zo svojho. #text(size: 0.85em)[(Portrét pripisovaný Johnovi de Critzovi, okolo 1589, voľné dielo.)]]
 
@@ -142,7 +142,7 @@ Mária bola v tom čase práve prevezená do Chartley (mapa~@map:anglicko) a dlh
   sluzba: [hlavný tajomník Francis Walsingham a jeho ľudia],
   kde: [Chartley, Londýn, Paríž],
   kedy: [december 1585 – august 1586],
-  ciel: [získať písomný dôkaz, že Mária Stuartovna súhlasí s vraždou kráľovnej Alžbety],
+  ciel: [získať písomný dôkaz, že Mária Stuartovná súhlasí s vraždou kráľovnej Alžbety],
   prostriedky: [dvojitý agent Gilbert Gifford, podplatený sládok, lúštiteľ Thomas Phelippes, odpisy všetkých listov],
   odtajnene: [listy a odpisy sú v anglických štátnych spisoch, dnes v Národnom archíve v Londýne],
 )
@@ -200,10 +200,10 @@ Mária váhala tri dni. Potom 17. júla nadiktovala svojim tajomníkom Claudovi 
 #figure(
   placement: auto,
   image("../obrazky/ch03/03-11-maria-diktuje-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: Mária Stuartovna v Chartley diktuje odpoveď Babingtonovi, jeden tajomník píše, druhý šifruje. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to mohlo vyzerať: Mária Stuartovná v Chartley diktuje odpoveď Babingtonovi, jeden tajomník píše, druhý šifruje. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:maria-ai>
 
-#z-pramena[Mária Stuartovna Anthonymu Babingtonovi, 17. júla 1586, vlastný preklad, porovnaj @singh1999 a @pollen1922][
+#z-pramena[Mária Stuartovná Anthonymu Babingtonovi, 17. júla 1586, vlastný preklad, porovnaj @singh1999 a @pollen1922][
   Keď budú veci takto pripravené a sily v pohotovosti v krajine aj mimo nej, potom bude čas dať šiestim šľachticom pokyn, aby sa pustili do diela, a zariadiť, aby som bola po vykonaní ich zámeru náhle odvezená z tohto miesta.
 ]
 
@@ -217,7 +217,7 @@ Keď Phelippes list rozlúštil, nakreslil na jeho obálku šibenicu a poslal ho
 
 Babington na dovetok už nestihol odpovedať. Kňaza Ballarda zatkli 4. augusta a pri mučení prezradil Babingtona. Ten na niekoľko dní utiekol, skrýval sa v lesoch severne od Londýna a vraj si dokonca zafarbil tvár orechovou šťavou, ale do polovice augusta boli všetci sprisahanci za mrežami. Máriu pozvali 11. augusta na poľovačku. Keď sa k nej priblížil oddiel jazdcov, vraj si najprv myslela, že prichádzajú jej osloboditelia. Bol to však oddiel kráľovnej, ktorý ju odviezol do neďalekého sídla Tixall, kým kráľovnini ľudia v Chartley prehľadávali jej izby a odnášali celú truhlicu listín. Babingtona, Ballarda a ďalších sprisahancov popravili 20. septembra 1586 krutým spôsobom, aký sa vtedy používal pri velezrade: obesili ich, ešte živých sňali zo šibenice a rozštvrtili. Poprava vyvolala medzi divákmi také zhrozenie, že kráľovná nariadila, aby druhú skupinu odsúdených nechali na šibenici visieť, kým nezomrú.
 
-V októbri 1586 stála Mária na hrade Fotheringhay pred súdom, v ktorom zasadlo vyše tridsať lordov, biskupov a vysokých úradníkov. Nemala obhajcu, nesmela si pozrieť dôkazy ani predvolať svedkov. Súd čítal Phelippesove odpisy jej listov a Mária tvrdila, že Babingtona nepozná a že listy sú podvrhnuté. Jej tajomníci Nau a Curll však pri výsluchoch priznali, že list zo 17. júla je v podstate pravý. Súd ju uznal vinnou, len jeden z lordov hlasoval proti. Alžbeta váhala ešte tri mesiace, kým podpísala rozsudok smrti. Mária Stuartovna bola popravená 8. februára 1587 vo veľkej sieni hradu Fotheringhay pred tromi stovkami svedkov.
+V októbri 1586 stála Mária na hrade Fotheringhay pred súdom, v ktorom zasadlo vyše tridsať lordov, biskupov a vysokých úradníkov. Nemala obhajcu, nesmela si pozrieť dôkazy ani predvolať svedkov. Súd čítal Phelippesove odpisy jej listov a Mária tvrdila, že Babingtona nepozná a že listy sú podvrhnuté. Jej tajomníci Nau a Curll však pri výsluchoch priznali, že list zo 17. júla je v podstate pravý. Súd ju uznal vinnou, len jeden z lordov hlasoval proti. Alžbeta váhala ešte tri mesiace, kým podpísala rozsudok smrti. Mária Stuartovná bola popravená 8. februára 1587 vo veľkej sieni hradu Fotheringhay pred tromi stovkami svedkov.
 
 #stav-spisu[sporné][Väčšina listov z Babingtonovho prípadu sa zachovala v anglických štátnych spisoch, dnes v Národnom archíve v Londýne: Babingtonov list, Phelippesove odpisy aj odpis Máriinej odpovede s podvrhnutým dovetkom. Pôvodný Máriin list sa však podľa všetkého nezachoval a na súde sa predkladali len odpisy. Že ho v podstate napísala, potvrdili jej vlastní tajomníci a väčšina historikov to prijíma. Či ho Phelippes na niektorých miestach neupravil, sa nevie. A keďže celé sprisahanie prechádzalo rukami Walsinghamových ľudí, kuriérom bol jeho dvojitý agent a dovetok podvrhol jeho lúštiteľ, mohla Mária s istým právom tvrdiť, že slová, ktoré jej pripisujú, poznajú len z rúk jej nepriateľov.]
 
@@ -231,7 +231,7 @@ V októbri 1586 stála Mária na hrade Fotheringhay pred súdom, v ktorom zasadl
 
 == Povinnosť, stratégia, provokácia
 
-Mária Stuartovna neprehrala preto, že jej šifra bola zlá. Prehrala preto, že jej verila. Kto vie, že jeho list môže prečítať nepriateľ, píše opatrne, vynecháva mená a necháva dôležité veci na ústne odovzdanie. Mária a Babington písali tak otvorene, akoby sa rozprávali v zamknutej izbe, pretože boli presvedčení, že ich šifra je zámok, ktorý nikto neotvorí. Falošný pocit bezpečia, ktorý im šifra dávala, bol nebezpečnejší, než keby nešifrovali vôbec. Toto ponaučenie sa v knihe ešte veľakrát zopakuje, najdramatickejšie pri Enigme, ktorej nemeckí dôstojníci verili rovnako slepo.
+Mária Stuartovná neprehrala preto, že jej šifra bola zlá. Prehrala preto, že jej verila. Kto vie, že jeho list môže prečítať nepriateľ, píše opatrne, vynecháva mená a necháva dôležité veci na ústne odovzdanie. Mária a Babington písali tak otvorene, akoby sa rozprávali v zamknutej izbe, pretože boli presvedčení, že ich šifra je zámok, ktorý nikto neotvorí. Falošný pocit bezpečia, ktorý im šifra dávala, bol nebezpečnejší, než keby nešifrovali vôbec. Toto ponaučenie sa v knihe ešte veľakrát zopakuje, najdramatickejšie pri Enigme, ktorej nemeckí dôstojníci verili rovnako slepo.
 
 Srdcom celej operácie však nebol lúštiteľ, ale dvojitý agent. Bez Gifforda by sa Máriine listy k Walsinghamovi nedostali vôbec. Sun-c' takmer dvetisíc rokov predtým napísal, že obrátený vyzvedač je zo všetkých najcennejší, pretože cez neho sa dá ovládať celá nepriateľova sieť, a Walsingham to dokázal v praxi. Ovládal Máriinu poštu tak dokonale, že jej mohol do listu vložiť vlastné slová. A práve tu je hranica, ktorú Walsingham prekročil a ktorá od tých čias sprevádza každú tajnú službu. Odhaliť sprisahanie je povinnosť. Nechať ho dozrieť, aby sa dalo dokázať, je stratégia. No vložiť do cudzieho listu podvrhnuté slová a nastrčiť sprisahancovi otázku, na ktorú má odpovedať, je už provokácia. Tak to vidí väčšina dnešných historikov. Walsinghamovi obhajcovia namietajú, že sprisahanie bolo skutočné, že Mária sa k podobným plánom pridala už predtým, pri Ridolfiho a Throckmortonovom sprisahaní, a že dovetok len urýchlil zatknutie. Provokácia sa však stane obľúbeným nástrojom tajných polícií. Československá Štátna bezpečnosť ju o štyri storočia neskôr dovedie do krajnosti: sprisahania nebude len dopĺňať, ale celé vymýšľať, ako uvidíme v osemnástej kapitole.
 
@@ -246,7 +246,7 @@ Walsingham zomrel v roku 1590 zadlžený. Na informátorov doplácal zo svojho a
 ]
 
 #zhrnutie[
-  - *Mária Stuartovna* bola v Anglicku väznená od roku 1568. Pre katolíkov bola dedičkou anglického trónu a okolo nej vznikali sprisahania proti Alžbete~I.
+  - *Mária Stuartovná* bola v Anglicku väznená od roku 1568. Pre katolíkov bola dedičkou anglického trónu a okolo nej vznikali sprisahania proti Alžbete~I.
   - *Francis Walsingham*, hlavný tajomník kráľovnej od roku 1573, vybudoval sieť informátorov po celej Európe a v roku 1583 odhalil Throckmortonovo sprisahanie.
   - Pri *Babingtonovom sprisahaní* (1586) ovládal Walsingham celú Máriinu poštu cez dvojitého agenta Gilberta Gifforda a listy ukryté v sude piva.
   - Lúštiteľ *Thomas Phelippes* prelomil Máriin *nomenklátor* frekvenčnou analýzou, na list, v ktorom súhlasila s vraždou Alžbety, nakreslil šibenicu a k jej listu podvrhol dovetok s otázkou na mená sprisahancov.

@@ -32,3 +32,4 @@ Zmeny oproti plánu: podkapitola Pyry prerobená na „Útek s tajomstvom“ (sc
 Overené a vypustené: Knoxovo „Nous marchons ensemble“, presný dátum 8. 11. 1931 (pramene sa rozchádzajú, v texte „v novembri 1931“), predaj Enigiem po vojne, rodiny Fassona a Graziera.
 **Most von → kap. 10:** Knox prelomil Enigmu Abwehru (1941), Briti vedeli, že Abwehr verí ich dvojitým agentom.
 Kontrola proti drift.md: úderné vety zlúčené („Potom prišiel 15. december“, „Jasle dodávali Nemci sami.“ a ďalšie), „neskôr“ zredukované, za mostom len Na cestách, Na zamyslenie, Zhrnutie.
+- Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].

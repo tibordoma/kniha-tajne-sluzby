@@ -1,4 +1,4 @@
-# Kapitola 13 – Tichomorie: Sorge v Tokiu, Purpur, Midway a navajskí rádisti
+# Kapitola 13 – Tichomorie: Sorge v Tokiu, Purpur, Midway a navajskí radisti
 
 **Stav:** napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20; HYPO nevygenerované; medzitým u nás vynechané podľa autora).
 **Súbor:** typst/kapitoly/ch13.typ
@@ -16,13 +16,14 @@ Scéna: ráno 18. 10. 1941, Tokio, japonská polícia pri Sorgeho dome.
 6. Hovoriaci kód – Johnston, Vogel, 20 s vs. 30 min, 29 prvých, 400 – 500, Iwodžima (Connor, 800 správ), strážcovia; odtajnené 1968, zlaté medaily 2000/2001; predchodcovia 1918 (Čerokíovia, Čoktavovia), Komančovia v Normandii.
 7. Poučenie – správa má cenu, len keď sa jej uverí a keď sa dostane k veliteľovi; most do kap. 14.
 Prvky: časová os, mapa 13.1, karta agenta (Sorge), karta prístroja (Purpur), ako to funguje (šestky a dvadsiatky, krokový volič), čo by ste usúdili (AF), Vyskúšajte si 13.1 (navajská abeceda, slovo MIDWAY), mýtus (Roosevelt vedel; v texte aj 22. jún), osobnosť (Rochefort alebo Grotjanová), film (Windtalkers 2002 – overiť), na cestách (Sorgeho hrob na cintoríne Tama, Pearl Harbor), na zamyslenie (Moskva Sorgeho zaprela), zhrnutie. Slovník: GRU, analýza prevádzky, superšifrovaný kód. Medzitým u nás: vynechané (autor).
-AI: 13-10 zatknutie, 13-11 raňajky s Ottom, 13-12 Purpur v SIS, 13-14 navajskí rádisti. Poznámky: raňajky – sakury a japonský hrad v okne (hrad nie je v Tokiu, drobnosť); Purpur – Kapitol v okne (SIS sídlila vo Washingtone, prijateľné); zatknutie – v pozadí pagoda (drobnosť). 13-13 HYPO nevygenerované → fotografia Rocheforta z Commons.
+AI: 13-10 zatknutie, 13-11 raňajky s Ottom, 13-12 Purpur v SIS, 13-14 navajskí radisti. Poznámky: raňajky – sakury a japonský hrad v okne (hrad nie je v Tokiu, drobnosť); Purpur – Kapitol v okne (SIS sídlila vo Washingtone, prijateľné); zatknutie – v pozadí pagoda (drobnosť). 13-13 HYPO nevygenerované → fotografia Rocheforta z Commons.
 Pramene: [[pramene/kap13-pramene]].
 
 ## Ako je napísaná (2026-11-20)
 Podkapitoly: „Ramsay“ · Dve správy pre Stalina · Purpur · Prečo Pearl Harbor prekvapil · „AF má nedostatok vody“ · Hovoriaci kód · Správa, ktorej treba uveriť. Okolo 3700 slov.
 Prvky: časová os, scéna (zatknutie 18. 10. 1941), mapa 13.1 (nastroje/mapa_ch13_tichomorie.py – súš posunutá o 360° cez dátumovú hranicu), 4 AI ilustrácie, fotografie (úlomok japonského stroja s krokovými voličmi – Arnold Reinhold, CC BY-SA 4.0; Grotjanová – US Army, PD), karta agenta (Sorge), mýtus (22. jún), ako to funguje (šestky a dvadsiatky, krokový volič), karta prístroja (Purpur), mýtus (Roosevelt vedel), čo by ste usúdili (AF), osobnosť (Rochefort), Vyskúšajte si 13.1 (navajská abeceda, MIDWAY), film (Windtalkers), na cestách (Tama, Pearl Harbor, NCM), na zamyslenie (Moskva Sorgeho zaprela), zhrnutie. Slovník: GRU, superšifrovaný kód, analýza prevádzky.
-Fotografie doplnené od autora 2026-11-20: Sorgeho preukaz (PD-Japan-oldphoto), Rochefort (PD-USGov-Military-Navy), navajskí rádisti na Saipane (NARA 532526), AI 13-13 HYPO (nový prompt bez rozpoznateľnej osoby).
+Fotografie doplnené od autora 2026-11-20: Sorgeho preukaz (PD-Japan-oldphoto), Rochefort (PD-USGov-Military-Navy), navajskí radisti na Saipane (NARA 532526), AI 13-13 HYPO (nový prompt bez rozpoznateľnej osoby).
 Overené a vypustené: počet obetí Pearl Harbor, rádiové ticho flotily, vzdialenosť Midway, „tri lode v zálohe“, Ozakiho dátum zatknutia, Mijagi „maliar“ (bol novinár), Grotjanovej presný dátum, rok Ošimovej správy, Stalinov strach z britskej provokácie, hodnotenie filmu „bieli hrdinovia“.
 **Most von → kap. 14:** Grotjanová na Venone, spojenci sa špehujú navzájom, atómoví špióni.
 Kontrola proti drift.md: morálka „správe treba uveriť“ len v závere (z úvodu a mýtu odstránená); úderné vety zlúčené; Na cestách pred záverečnou podkapitolou.
+- Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].

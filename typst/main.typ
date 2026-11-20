@@ -80,7 +80,7 @@
 #part[Tajomstvá starého sveta]
 #include "kapitoly/ch01.typ"      // Kráľove oči a uši: vyzvedači staroveku
 #include "kapitoly/ch02.typ"      // Tajné písmo: od vytetovanej hlavy po frekvenčnú analýzu
-#include "kapitoly/ch03.typ"      // Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
+#include "kapitoly/ch03.typ"      // Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovná
 #include "kapitoly/ch04.typ"      // Čierne komory: keď štát čítal cudzie listy
 
 #part[Vek telegrafu a revolúcií]
@@ -94,7 +94,7 @@
 #include "kapitoly/ch10.typ"      // Umenie klamu: Mincemeat, Garbo, Fortitude, Bernhard
 #include "kapitoly/ch11.typ"      // Dielne pána Q a ženy v teréne: SOE, OSS, Hallová, Noor Inayat Khanová
 #include "kapitoly/ch12.typ"      // Československý odboj: A-54, Moravec, Traja králi, Anthropoid
-#include "kapitoly/ch13.typ"      // Tichomorie: Sorge, Purpur, Pearl Harbor, Midway, navajskí rádisti
+#include "kapitoly/ch13.typ"      // Tichomorie: Sorge, Purpur, Pearl Harbor, Midway, navajskí radisti
 
 // Časť IV sa ešte píše (Časti I -- III sú hotové). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.

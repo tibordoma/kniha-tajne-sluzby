@@ -7,3 +7,6 @@
 - Magic: 14-dielna správa 7. 12. 1941 rozlúštená skôr ako na japonskom veľvyslanectve; distribúcia – kuriér počkal, kým si príjemca prečíta, žiadne kópie, mnohí, čo informácie potrebovali, o nich nevedeli. Purpur bol diplomatický, nie vojenský. Ošima (Berlín): rozhovory s Hitlerom, obhliadka obrany na pobreží Francúzska. Rochefort a Layton nemali k Purpuru prístup (Turner); HYPO nemala stroj.
 - Mýtus „Roosevelt vedel“: väčšina historikov odmieta; 9 vyšetrovaní 1941 – 1946 + 10. v 1995.
 Pramene: wiki-en-Type_B_Cipher_Machine, wiki-en-Magic_(cryptography), wiki-en-Genevieve_Grotjan_Feinstein, wiki-en-William_F._Friedman, wiki-en-Pearl_Harbor_advance-knowledge_conspiracy_theory, wiki-en-Station_HYPO.
+
+## Doplnok po kontrole Časti III (2026-11-20)
+- Grotjanová 20. 9. 1940 objavila cykly v dvadsiatkach (opakujúce sa vzťahy medzi zámenami), čo umožnilo postaviť repliku stroja; 27. 9. rozlúštené ďalšie správy. (raw wiki-en-Type_B_Cipher_Machine, wiki-en-Genevieve_Grotjan_Feinstein)

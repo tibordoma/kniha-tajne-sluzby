@@ -8,3 +8,7 @@ Nemecká kontrarozviedna operácia v Holandsku (nemecky aj „Operation Nordpol�
 - 54 agentov zajatých, prežili 4; 50 holandských agentov previezli v septembri 1944 do Mauthausenu a popravili. Pomník v Haagu: „Skočili na smrť za našu slobodu.“ Giskes po vojne pracoval pre Američanov.
 - SOE: Holandsko bez lesov a hôr, husto obývané; sekcia N „nie vždy známa výkonnosťou“ (M. R. D. Foot). Príčiny: zaprenie varovaní, rivalita SOE a SIS.
 Pramene: wiki-en-Englandspiel, wiki-en-Leo_Marks.
+
+## Doplnky po kontrole Časti III (2026-11-20)
+- RAF po máji 1943 zastavila lety SOE do Holandska pre straty (12 lietadiel zostrelených cestou späť; plochy boli „až príliš dokonalé“). Dourlein a Ubbink utiekli na jeseň 1943 z Haarenu, cez Švajčiarsko varovali holandské vyslanectvo, v Londýne ich pre Giskesovu falošnú depešu zavreli až do vylodenia. Hru ukončil Giskes 1. 4. 1944 posmešnou depešou. (raw wiki-en-Englandspiel r. 45 – 53)
+- Po vojne sa predpokladala nedbanlivosť; dizertácia z roku 2003 (čiastočne sprístupnené spisy SOE) naznačila, že SOE o zajatí viacerých agentov vedela a mohla ich posielať zámerne ako súčasť klamu o invázii – nedokázané. (raw wiki-nl-Englandspiel)

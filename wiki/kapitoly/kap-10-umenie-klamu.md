@@ -1,4 +1,4 @@
-# Kapitola 10 – Umenie klamu: Mincemeat, Garbo a Double Cross, armáda duchov a falošné libry
+# Kapitola 10 – Umenie klamu: Mincemeat, „Garbo“ a armáda duchov
 
 **Stav:** napísaná 2026-11-19, čaká na posúdenie autorom (plán schválený 2026-11-19).
 **Súbor:** typst/kapitoly/ch10.typ
@@ -29,3 +29,4 @@ Overené a opravené pri písaní: Michael sa otrávil dva dni pred smrťou (28.
 Overené a vypustené: nápis na hrobe z roku 1998, kvety „pre dvoch mužov“, Burgerovo „prehovoril kvôli popieračom“ (nenašlo sa v prameňoch), mená a povolania Garbových fiktívnych agentov.
 **Most von → kap. 11:** do okupovanej Európy museli ísť skutoční ľudia s falošnými dokladmi, vysielačkami v kufroch a vynálezmi (SOE, OSS, ženy zoskakujúce padákom do Francúzska).
 Kontrola proti drift.md: morálka „klam potvrdzuje to, čo si nepriateľ myslí“ len raz (posledná podkapitola), odstránená aj z konca Mincemeatu; „Druhým/Tretím pravidlom“ prepísané (drift 8); úderné vety zlúčené alebo vypustené („Garbova najdôležitejšia rola…“, „Klamať sa dalo aj inak…“); Pujol a Burger nevstupujú dátumom narodenia (drift 6); za mostom len Na zamyslenie a Zhrnutie; veta o tele bez súhlasu len v Na zamyslenie.
+- Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].

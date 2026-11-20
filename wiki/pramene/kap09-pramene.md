@@ -23,3 +23,6 @@
 | wiki-en-Ultra_(cryptography).wiki | Eisenhower „rozhodujúce“; Hinsley: o dva až štyri roky dlhšia vojna, no zdôrazňoval ťažkosti takých úvah, Richelson (nie Keegan – opravené po kontrole Časti III) len o tri mesiace; krytie – lietadlá a ponorky „náhodou“ objavia cieľ; Coventry: cieľ zistili až v deň náletu | ISTÉ |
 | wiki-en-The_Imitation_Game.wiki, U-571_(film) | Kód Enigmy (2014), Cumberbatch, Oscar za scenár, kritika nepresností (stroj „Christopher“, Cairncross); U-571 (2000) – Američania namiesto Britov, Blair v Dolnej snemovni | ISTÉ |
 | wiki-en-Enigma_Cipher_Centre.wiki | Centrum Szyfrów Enigma v Poznani, otvorené v septembri 2021 | ISTÉ |
+
+## Literatúra (bib, po kontrole Časti III)
+- welchman1982 – Welchman, The Hut Six Story (McGraw-Hill 1982); citát o poľskom príspevku (z-pramena). Údaje: raw wiki-en-Gordon_Welchman, wiki-en-Enigma_machine.

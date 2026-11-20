@@ -15,3 +15,12 @@
 | wiki-en-Salomon_Smolianoff.wiki | 1897 – 1976, falšovateľ, predloha Sorowitscha | ISTÉ |
 | wiki-en-The_Counterfeiters_(2007_film).wiki | Falšovatelia, Stefan Ruzowitzky, podľa Burgera, Oscar za cudzojazyčný film | ISTÉ |
 | wiki-en-Ian_Fleming.wiki | Naval Intelligence Division, 30 Assault Unit; Casino Royale napísal 1952 (vyšla 1953); Bond, „M“ | ISTÉ |
+
+## Doplnky po kontrole Časti III (2026-11-20)
+| prameň | čo dokladá |
+|---|---|
+| wiki-en-Glyndwr_Michael.wiki | Montagu (1953) tvrdil, že muž zomrel na zápal pľúc a rodina dala súhlas; Macintyre: rodičia boli mŕtvi a príbuzných nenašli; Anna Pukas: ani jedno z Montaguových tvrdení nebola pravda. |
+| wiki-en-Latchmere House.wiki | Tábor 020 = vyšetrovacie stredisko MI5 v Latchmere House. |
+| wiki-en-Bad Nenndorf interrogation centre.wiki | Stephens viedol 1945 – 1947 stredisko v Bad Nenndorfe; obvinenia z týrania (samotky, chlad, mučenie pri výsluchoch); vojenský súd ho 20. 7. 1948 oslobodil vo všetkých bodoch. |
+| wiki-en-Operation_Fortitude.wiki r. 92, 125 | Makety tankov FUSAG nepoužila (nemecký prieskum nad Anglicko nelietal), makety vyloďovacích člnov áno; fyzický klam takmer bezvýznamný. |
+- Literatúra (bib): masterman1972 – The Double-Cross System (ANU Press 1972, napísané 1945), citát „aktívne riadila…“; montagu1954 – The Man Who Never Was (Lippincott 1954, pôvodne 1953). Údaje: raw wiki-en-Double-Cross_System, wiki-en-Ewen_Montagu.

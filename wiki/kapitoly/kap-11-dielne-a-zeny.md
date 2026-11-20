@@ -28,3 +28,4 @@ Zmeny oproti plánu: Lovell len stručne; Welbike bez fotografie (Commons 429, F
 Overené a vypustené: hmotnosť vysielačky (15 kg), Giskesova správa 1. 4. 1944, kozy Hallovej (v prameni „dojička“ a syr predaný Nemcom), Hallová „jediná civilná žena s DSC“, Hallová v CIA do 1966, kľúče na hodvábe (len názov Marksovej knihy), farbenie vlasov Noor, „Liberté“ ako fakt.
 **Most von → kap. 12:** školy SOE cvičili aj československých výsadkárov; Anthropoid (máj 1942), londýnski spravodajcovia a agent v nemeckej rozviedke (A-54).
 Kontrola proti drift.md: úderné vety zlúčené („Lauwers spolupracoval len naoko.“, „Podozrenie mal Leo Marks.“, „Účet bol strašný.“, „Odmietla.“ ap.); morálka „Londýn chcel veriť“ len v Anglickej hre, zo záveru vypustená; Na cestách presunuté pred most; karta Hallovej neopakuje text.
+- Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].

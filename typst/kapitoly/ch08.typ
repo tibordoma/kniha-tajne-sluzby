@@ -93,6 +93,8 @@ A Mexiko? Prezident Venustiano Carranza dal nemeckú ponuku posúdiť vojenskej 
   Pôvodný strojopis rozlúšteného telegramu, ktorý v roku 1917 ukázali americkému veľvyslancovi, sa dlho pokladal za stratený, pretože väčšinu dokumentov z prípadu zničili. V roku 2005 ho však objavil historik pri práci na dejinách GCHQ (Vládneho komunikačného ústredia), britskej služby elektronického odposluchu, ktorá je dedičkou Miestnosti 40. V hornej časti je Hallovou rukou poznámka: „Toto je ten, ktorý dostal Dr. Page a ktorý zverejnil prezident.“ Niektoré spisy o telegrame v britskom Národnom archíve nie sú prístupné dodnes.
 ]
 
+#do-slovnika("GCHQ")[Vládne komunikačné ústredie, britská služba elektronického odposluchu a lúštenia, nástupkyňa lúštiteľov z Bletchley Parku.]
+
 == Tanečnica, ktorá vraj zradila Francúzsko
 
 Margaretha Geertruida Zelleová sa narodila v roku 1876 v holandskom Leeuwardene. Ako osemnásťročná sa na novinový inzerát vydala za dôstojníka koloniálnej armády o dvadsať rokov staršieho a odišla s ním do Holandskej Východnej Indie, dnešnej Indonézie. Manželstvo bolo nešťastné. Manžel pil a bil ju a jej syn tam zomrel. V roku 1903 prišla sama do Paríža a o dva roky neskôr sa zo dňa na deň stala hviezdou. V Múzeu ázijského umenia Guimet vystúpila s „posvätnými chrámovými tancami“, ktoré si sama vymyslela, a vydávala sa za jávsku princeznú. Volala sa Mata Hari, čo v malajčine znamená „oko dňa“, slnko. Mala mnoho milencov a medzi nimi nechýbali dôstojníci ani bohatí priemyselníci.

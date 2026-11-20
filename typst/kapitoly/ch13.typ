@@ -1,12 +1,11 @@
 #import "@preview/bookly:5.3.0": *
 #import "../styl.typ": *
+#import "ch13-schemy.typ": schema-purpur
 
-= Tichomorie: Sorge v Tokiu, Purpur, Midway a navajskí rádisti
-
-#casova-os("svetové vojny")
+= Tichomorie: Sorge v Tokiu, Purpur, Midway a navajskí radisti
 
 #uvodna-scena[
-  Ráno 18. októbra 1941 zastavilo v tichej tokijskej štvrti pred dvojposchodovým domom niekoľko mužov v civile. Boli to príslušníci japonskej polície. Muž, ktorý v dome býval, bol v Tokiu známa postava: vysoký Nemec, korešpondent najváženejších nemeckých novín _Frankfurter Zeitung_, člen nacistickej strany, človek, ktorý každé ráno raňajkoval s nemeckým veľvyslancom a poznal sa so všetkými, na kom v meste záležalo. Rád pil a jazdil na motorke ako blázon. Volal sa Richard Sorge. Pred mesiacom poslal do Moskvy správu, na ktorú tam čakali celé leto: Japonsko na Sovietsky zväz nezaútočí. Muži pred domom prišli preňho.
+  Ráno 18. októbra 1941 zastavilo v tichej tokijskej štvrti pred dvojposchodovým domom niekoľko mužov v civile. Boli to príslušníci japonskej polície. Muž, ktorý v dome býval, bol v Tokiu známa postava: vysoký Nemec, korešpondent najváženejších nemeckých novín _Frankfurter Zeitung_, člen nacistickej strany, človek, ktorý každé ráno raňajkoval s nemeckým veľvyslancom a poznal sa so všetkými, na kom v meste záležalo. Rád pil a jazdil na motorke ako blázon. Volal sa Richard Sorge. Pred mesiacom poslal do Moskvy správu, na ktorú tam čakali celé leto: Japonsko na Sovietsky zväz nezaútočí. Polícia ho už niekoľko dní sledovala a vedela aj to, že poslednú noc na slobode strávil s manželkou nemeckého veľvyslanca.
 ]
 
 #figure(
@@ -17,7 +16,7 @@
 
 Sorge bol od roku 1929 agentom sovietskej vojenskej rozviedky, od roku 1933 viedol jej sieť v Tokiu a tá patrila k najúspešnejším v dejinách špionáže. Dvakrát poslal Stalinovi správu, ktorá mohla zmeniť vojnu.
 
-V tejto kapitole sa presunieme do Tichomoria, kde sa spravodajská vojna viedla na obrovských vzdialenostiach a takmer celá v rádiovom éteri (mapa~@map:tichomorie). Najprv sa pozrieme do Tokia, kde nemecký novinár špehoval pre Moskvu. Potom do Washingtonu, kde americkí lúštitelia zrekonštruovali japonský šifrovací stroj, ktorý nikdy nevideli, a predsa ich útok na Pearl Harbor zaskočil. V pivnici na Havaji uvidíme, ako lúštitelia prinútili nepriateľa, aby im sám prezradil cieľ útoku. A nakoniec si vypočujeme kód, ktorý Japonci nikdy neprelomili, pretože nestál v knihe ani v stroji, ale v jazyku, ktorému nerozumeli.
+Spravodajská vojna v Tichomorí sa viedla na obrovských vzdialenostiach a takmer celá v rádiovom éteri (mapa~@map:tichomorie). Okrem novinára v Tokiu ju viedli lúštitelia vo Washingtone, ktorí zrekonštruovali japonský šifrovací stroj, hoci ho nikdy nevideli, ľudia v pivnici na Havaji a navajskí radisti s kódom, ktorý nestál v knihe ani v stroji, ale v jazyku, ktorému Japonci nerozumeli.
 
 #mapa(
   image("../obrazky/ch13/13-09-mapa-tichomorie.svg", width: 100%),
@@ -63,7 +62,7 @@ Druhá správa bola pre Moskvu ešte dôležitejšia. Japonsko malo s Nemeckom s
 
 Mnohí autori tvrdia, že vďaka tejto správe mohol Stalin presunúť sibírske divízie k Moskve, kde v decembri 1941 zastavili Nemcov. Sovietski lúštitelia však v tom čase čítali japonské diplomatické šifry a Moskva mala aj iné zdroje, takže Sorgeho správa nebola jediná.
 
-V tom čase sa už okolo Sorgeho sťahovala slučka. Japonská vojenská polícia zachytávala vysielanie jeho siete a 18. októbra 1941 zatkla Sorgeho aj Clausena. Veľvyslanec Ott sa rozhorčoval nad japonskou „špionážnou hystériou“, kým sa nedozvedel pravdu. Vo väznici Sugamo Japonci najprv predpokladali, že Sorge pracuje pre nemecký Abwehr. Ten to poprel. Po mučení sa Sorge priznal, a vtedy prišlo to najhoršie: Sovietsky zväz vyhlásil, že nijakého Sorgeho nepozná. Japonci trikrát ponúkli Moskve, že ho vymenia za vlastného zajatého špióna, a Moskva trikrát odmietla.
+V tom čase sa už okolo Sorgeho sťahovala slučka. Japonská polícia zachytávala vysielania jeho siete, no podľa Prangea ju prezradili až výsluchy zatknutých spolupracovníkov @prange1984. Po maliarovi Jotokuovi Mijagim zatkli 14. októbra Ozakiho a o štyri dni neskôr Sorgeho aj Clausena. Veľvyslanec Ott sa rozhorčoval nad japonskou „špionážnou hystériou“, kým sa nedozvedel pravdu. Vo väznici Sugamo Japonci najprv predpokladali, že Sorge pracuje pre nemecký Abwehr. Ten to poprel. Sorge sa napokon priznal, podľa niektorých správ po mučení, a vtedy prišlo to najhoršie: Sovietsky zväz vyhlásil, že nijakého Sorgeho nepozná. Podľa neskorších svedectiev Japonci trikrát ponúkli Moskve, že ho vymenia za vlastného zajatého špióna, a Moskva zakaždým odmietla.
 
 Moskva zaprela aj ľudí, ktorí patrili k nemu. Jeho ruskú manželku Jekaterinu zatkla v septembri 1942 sovietska tajná polícia ako „nemeckú špiónku“, pretože bola vydatá za nemeckého občana. O rok neskôr zomrela v pracovnom tábore. Jediný človek, ktorý sa pokúšal Sorgeho vo väzení navštíviť, bola Japonka Hanako Išiiová, s ktorou od roku 1936 žil. Sorgeho obesili vo väznici Sugamo 7. novembra 1944, v ten istý deň ako Ozakiho. Pre nedostatok paliva ho nespopolnili a pochovali do spoločného hrobu väzňov. Išiiová v roku 1949 jeho kostru vypátrala, spoznala ju podľa zubov a zle zrastenej nohy, dala ju spopolniť a zo zlatého mostíka si dala urobiť prsteň. Sovietsky zväz sa k nemu prihlásil až v roku 1964, keď ho vyhlásil za Hrdinu Sovietskeho zväzu, a Išiiová potom až do svojej smrti v roku 2000 dostávala sovietsku a neskôr ruskú penziu.
 
@@ -75,7 +74,7 @@ Moskva zaprela aj ľudí, ktorí patrili k nemu. Jeho ruskú manželku Jekaterin
   povolanie: [novinár, korešpondent _Frankfurter Zeitung_ v Tokiu; člen nacistickej strany],
   pracoval-pre: [sovietsku vojenskú rozviedku (od roku 1929)],
   motiv: [presvedčený komunista],
-  ako-ho-odhalili: [prezradilo ho rádiové vysielanie siete do Moskvy],
+  ako-ho-odhalili: [sieť prezradili výsluchy zatknutých spolupracovníkov],
   koniec: [zatknutý 18. októbra 1941, obesený 7. novembra 1944 vo väznici Sugamo v Tokiu; v roku 1964 in memoriam Hrdina Sovietskeho zväzu],
 )
 
@@ -84,16 +83,20 @@ Moskva zaprela aj ľudí, ktorí patrili k nemu. Jeho ruskú manželku Jekaterin
 Kým Sorge špehoval v Tokiu, iní ľudia čítali japonské tajomstvá bez toho, aby niekoho podplatili. Japonské ministerstvo zahraničných vecí šifrovalo od februára 1939 najdôležitejšie diplomatické správy na stroji, ktorý Japonci nazývali typ B a americkí lúštitelia Purpur. Nahradil starší stroj, ktorému Američania hovorili Červený a ktorého správy už vedeli čítať. Japonci boli presvedčení, že nový stroj je neprelomiteľný. Opierali sa pritom o posudok matematika z námorníctva, ktoré stroj dodalo, hoci ten s lúštením nemal nijaké skúsenosti.
 
 #ako-to-funguje[
-  Enigma, ktorú poznáme z deviatej kapitoly, miešala písmená pootáčaním rotorov. Purpur bol iný. Namiesto rotorov mal krokové voliče, rovnaké súčiastky, aké sa vtedy používali v automatických telefónnych ústredniach (obrázok~@fig:fragment). Krokový volič je pevný polkruh dvadsiatich piatich kontaktov a ramienko v jeho strede, ktoré po každom impulze poskočí o jeden kontakt ďalej. Na jednej osi je takých vrstiev viac nad sebou, každá zapojená inak. Stroj najprv rozdelil dvadsaťšesť písmen latinky cez prepojovaciu dosku na dve skupiny: šesť písmen, takzvané šestky, a dvadsať ostatných, dvadsiatky. Šestky prechádzali jediným voličom, ktorý po každom písmene poskočil ďalej a vybral jednu z dvadsiatich piatich zámen. Dvadsiatky prechádzali tromi voličmi za sebou, rýchlym, stredným a pomalým, a pri každom písmene sa pohol práve jeden z nich. Ktorý je rýchly a ktorý pomalý, sa určovalo pre každú správu inak. Slabinou bolo samotné delenie. Šestky sa šifrovali len dvadsiatimi piatimi zámenami, ktoré sa stále dookola opakovali, a preto sa v zašifrovaných správach správali inak ako ostatné písmená. Už podľa toho, ako často sa objavovali, sa dalo zistiť, ktoré to sú, a ich slabé šifrovanie prezradilo, ako stroj funguje. Rovnaké delenie mal už starší Červený stroj a Japonci si nevšimli, že tým lúštiteľom pomáhajú.
+  Enigma, ktorú poznáme z deviatej kapitoly, miešala písmená pootáčaním rotorov. Purpur bol iný. Namiesto rotorov mal krokové voliče, rovnaké súčiastky, aké sa vtedy používali v automatických telefónnych ústredniach (obrázok~@fig:fragment). Krokový volič je pevný polkruh dvadsiatich piatich kontaktov a ramienko v jeho strede, ktoré po každom impulze poskočí o jeden kontakt ďalej. Na jednej osi je takých vrstiev viac nad sebou, každá zapojená inak. Stroj najprv rozdelil dvadsaťšesť písmen latinky cez prepojovaciu dosku (obrázok~@fig:schema-purpur) na dve skupiny: šesť písmen, takzvané šestky, a dvadsať ostatných, dvadsiatky. Šestky prechádzali jediným voličom, ktorý po každom písmene poskočil ďalej a vybral jednu z dvadsiatich piatich zámen. Dvadsiatky prechádzali tromi voličmi za sebou, rýchlym, stredným a pomalým, a pri každom písmene sa pohol práve jeden z nich. Ktorý je rýchly a ktorý pomalý, sa určovalo pre každú správu inak. Slabinou bolo samotné delenie. Šestky sa šifrovali len dvadsiatimi piatimi zámenami, ktoré sa stále dookola opakovali, a preto sa v zašifrovaných správach správali inak ako ostatné písmená. Už podľa toho, ako často sa objavovali, sa dalo zistiť, ktoré to sú, a ich slabé šifrovanie prezradilo, ako stroj funguje. Rovnaké delenie mal už starší Červený stroj a Japonci si nevšimli, že tým lúštiteľom pomáhajú.
 ]
+
+#figure(
+  placement: auto,
+  context schema-purpur(states.colors.get().primary),
+  caption: [Cesta písmena Purpurom: prepojovacia doska ho pošle buď medzi šestky, alebo medzi dvadsiatky. Zjednodušené. Vlastná schéma],
+) <fig:schema-purpur>
 
 #karta-pristroja(
   [Purpur (typ B)],
   krajina: [Japonsko],
   autor: [konštruktér Kazuo Tanabe z Technického inštitútu japonského námorníctva],
   pouzivany: [od februára 1939 do roku 1945 na najdôležitejšie diplomatické správy japonského ministerstva zahraničných vecí],
-  rozmery: [dva elektrické písacie stroje, medzi nimi prepojovacia doska a skrinka s krokovými voličmi],
-  dosah: [šifrované správy putovali telegrafom a rádiom medzi Tokiom a veľvyslanectvami po celom svete],
   odhalenie: [americkí lúštitelia ho zrekonštruovali v septembri 1940 bez toho, aby originál videli],
 )
 
@@ -103,7 +106,7 @@ Kým Sorge špehoval v Tokiu, iní ľudia čítali japonské tajomstvá bez toho
   caption: [Genevieve Grotjanová. Armáda USA, voľné dielo],
 ) <fig:grotjanova>
 
-Na Purpur sa v auguste 1939 vrhol tím armádnej lúštiteľskej služby (_Signal Intelligence Service_) vo Washingtone pod vedením Williama Friedmana, najslávnejšieho amerického kryptológa. Friedman neskôr priznal, že zámeny v dvadsiatkach boli zvolené „skvele“. Prielom prišiel v septembri 1940 a urobila ho matematička Genevieve Grotjanová (obrázky~@fig:grotjanova a~@fig:purpur-ai). Pochádzala z Buffala, chcela učiť matematiku, a keď nenašla miesto, pracovala ako úradníčka. Friedmanovi padla do oka pre vysoké skóre v štátnom matematickom teste. Po osemnástich mesiacoch spoločnej práce tímu prišla s postrehom, ktorý otvoril cestu k rekonštrukcii dvadsiatok. Tím potom zo súčiastok telefónnych ústrední postavil vlastný Purpur, hoci nikto v Amerike nikdy nevidel japonský originál ani jeho opis. Rozlúšteným správam sa začalo hovoriť Magic, „mágia“.
+Na Purpur sa v auguste 1939 vrhol tím armádnej lúštiteľskej služby (_Signal Intelligence Service_) vo Washingtone pod vedením Williama Friedmana, najslávnejšieho amerického kryptológa. Friedman neskôr priznal, že zámeny v dvadsiatkach boli zvolené „skvele“. Prielom prišiel v septembri 1940 a urobila ho matematička Genevieve Grotjanová (obrázky~@fig:grotjanova a~@fig:purpur-ai). Pochádzala z Buffala, chcela učiť matematiku, a keď nenašla miesto, pracovala ako úradníčka. Friedmanovi padla do oka pre vysoké skóre v štátnom matematickom teste. Po osemnástich mesiacoch spoločnej práce tímu si 20. septembra 1940 všimla, že sa vzťahy medzi zámenami v dvadsiatkach po čase opakujú v cykloch. Z týchto cyklov sa dalo vyčítať, ako postupujú voliče. Tím potom zo súčiastok telefónnych ústrední postavil vlastný Purpur, hoci nikto v Amerike nikdy nevidel japonský originál ani jeho opis. Rozlúšteným správam sa začalo hovoriť Magic, „mágia“.
 
 #figure(
   placement: auto,
@@ -171,12 +174,12 @@ Lúštenie japonských kódov malo ešte jednu dohru. V apríli 1943 sa americk�
 
 Na bojisku však nebolo dosť času na šifrovacie stroje a kódové knihy. Keď sa námorní pešiaci vyloďovali na ostrovoch, potrebovali hlásiť polohy, volať delostrelectvo a riadiť paľbu v priebehu sekúnd. Japonci odpočúvali americké rádio a nezašifrovaná správa v angličtine im mohla prezradiť, kam smeruje útok.
 
-Philip Johnston, stavebný inžinier z Los Angeles a veterán prvej svetovej vojny, vyrastal ako syn misionárov v navajskej rezervácii a ako jeden z mála belochov hovoril trochu po navajsky. Navajčina bola nepísaný jazyk s veľmi zložitou gramatikou a výslovnosťou, nerozumeli jej ani ľudia hovoriaci príbuznými jazykmi a podľa jedného odhadu jej vtedy rozumelo najviac tridsať ľudí, ktorí neboli Navajovia. Začiatkom roka 1942 urobil Johnston generálovi námornej pechoty Claytonovi Vogelovi ukážku. Navajskí rádisti preniesli trojriadkovú správu za dvadsať sekúnd. Šifrovacie stroje na to potrebovali tridsať minút.
+Philip Johnston, stavebný inžinier z Los Angeles a veterán prvej svetovej vojny, vyrastal ako syn misionárov v navajskej rezervácii a ako jeden z mála belochov hovoril trochu po navajsky. Navajčina bola nepísaný jazyk s veľmi zložitou gramatikou a výslovnosťou, nerozumeli jej ani ľudia hovoriaci príbuznými jazykmi a podľa jedného odhadu jej vtedy rozumelo najviac tridsať ľudí, ktorí neboli Navajovia. Mnohí z neskorších radistov pritom chodili do vládnych internátnych škôl, kde po navajsky hovoriť nesmeli. Začiatkom roka 1942 urobil Johnston generálovi námornej pechoty Claytonovi Vogelovi ukážku. Navajskí radisti preniesli trojriadkovú správu za dvadsať sekúnd. Šifrovacie stroje na to potrebovali tridsať minút.
 
 #figure(
   placement: auto,
   image("../obrazky/ch13/13-14-navajo-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: navajskí rádisti námornej pechoty pri vylodení na tichomorskom ostrove v roku 1944. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to mohlo vyzerať: navajskí radisti námornej pechoty pri vylodení na tichomorskom ostrove v roku 1944. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:navajo-ai>
 
 Námorná pechota naverbovala prvých dvadsaťdeväť Navajov a s nimi vznikol kód. Mal dve časti. Prvou bola abeceda: pre každé písmeno anglickej abecedy si vybrali bežné anglické slovo, ktoré sa na to písmeno začína (výnimkou bolo X), a to preložili do navajčiny. Pre častejšie písmená mali viac slov, aby sa v správach neopakovali. Druhou časťou boli opisné výrazy pre vojenské pojmy, ktoré navajčina nemala. Ponorka bola „železná ryba“, bombardér „sup“ a Amerika „naša matka“. Kódovú knihu používali len pri výcviku, do boja ju nesmeli brať. Všetko nosili v hlave. Navajovi, ktorý kód nepoznal, by správa znela ako nezmyselný sled slov o zvieratách a predmetoch.
@@ -196,7 +199,7 @@ Námorná pechota naverbovala prvých dvadsaťdeväť Navajov a s nimi vznikol k
     [GAH], [RABBIT], [králik],
   ))
 
-  Navajský rádista počuje v slúchadlách: _#box[TSIN-TLITI] – TKIN – BE – #box[GLOE-IH] – #box[WOL-LA-CHEE] – #box[TSAH-AS-ZIH]_. Aké slovo mu práve odhláskovali?
+  Navajský radista počuje v slúchadlách: _#box[TSIN-TLITI] – TKIN – BE – #box[GLOE-IH] – #box[WOL-LA-CHEE] – #box[TSAH-AS-ZIH]_. Aké slovo mu práve odhláskovali?
 ][
   #box[TSIN-TLITI] je _match_, teda M, TKIN je _ice_, I, BE je _deer_, D, #box[GLOE-IH] je _weasel_, W, #box[WOL-LA-CHEE] je _ant_, A, a #box[TSAH-AS-ZIH] je _yucca_, Y. Výsledok je MIDWAY. Japonský odpočúvač by však túto tabuľku nemal. Počul by len rýchlo vyslovené navajské slová, ktorých výslovnosť sa nedala zachytiť písmom, a nevedel by, že každé slovo treba najprv preložiť do angličtiny a až potom z neho vziať prvé písmeno. To bola sila kódu: nebol v knihe, ale v ľuďoch.
 ]
@@ -204,15 +207,15 @@ Námorná pechota naverbovala prvých dvadsaťdeväť Navajov a s nimi vznikol k
 #figure(
   placement: auto,
   image("../obrazky/ch13/13-04-navajo.jpg", width: 75%),
-  caption: [Navajskí rádisti námornej pechoty na Saipane v roku 1944. Národný archív USA, voľné dielo],
+  caption: [Navajskí radisti námornej pechoty na Saipane v roku 1944. Národný archív USA, voľné dielo],
 ) <fig:navajo>
 
-Navajskí rádisti (obrázky~@fig:navajo-ai a~@fig:navajo) slúžili vo všetkých šiestich divíziách námornej pechoty v Tichomorí a bolo ich spolu štyristo až päťsto. Pri Iwodžime vo februári 1945 mal signálny dôstojník 5. divízie Howard Connor šesť navajských rádistov, ktorí počas prvých dvoch dní bitky pracovali nepretržite a odovzdali a prijali vyše osemsto správ bez jedinej chyby. Connor neskôr povedal: „Nebyť Navajov, námorná pechota by Iwodžimu nikdy nedobyla.“ Ich služba mala aj temnú stránku. Vlastní vojaci si ich občas zamieňali s Japoncami a niekoľkých zajali, a tak niektorí dostali osobných strážcov. Podľa jedného z rádistov mali strážcovia aj tajný rozkaz: ak by mal rádista padnúť do zajatia, mali ho zastreliť, aby nevyzradil kód. Nikdy k tomu nedošlo.
+Navajskí radisti (obrázky~@fig:navajo-ai a~@fig:navajo) slúžili vo všetkých šiestich divíziách námornej pechoty v Tichomorí a bolo ich spolu štyristo až päťsto. Pri Iwodžime vo februári 1945 mal signálny dôstojník 5. divízie Howard Connor šesť navajských radistov, ktorí počas prvých dvoch dní bitky pracovali nepretržite a odovzdali a prijali vyše osemsto správ bez jedinej chyby. Connor neskôr povedal: „Nebyť Navajov, námorná pechota by Iwodžimu nikdy nedobyla.“ Ich služba mala aj temnú stránku. Vlastní vojaci si ich občas zamieňali s Japoncami a niekoľkých zajali, a tak niektorí dostali osobných strážcov. Podľa jedného z radistov mali strážcovia aj tajný rozkaz: ak by mal radista padnúť do zajatia, mali ho zastreliť, aby nevyzradil kód. Nikdy k tomu nedošlo.
 
-Navajský kód Japonci nikdy nerozlúštili. Rádisti však o svojej službe nesmeli hovoriť, pretože kód zostal utajený až do roku 1968. Prezident Ronald Reagan vyhlásil v roku 1982 Deň navajských rádistov a zákon z decembra 2000 udelil prvým dvadsiatim deviatim Zlatú medailu Kongresu a ostatným strieborné. V júli 2001 ju prezident George W. Bush odovzdal štyrom z piatich žijúcich pôvodných rádistov. Navajovia neboli jediní. Už v roku 1918 vysielali vo Francúzsku vo svojich jazykoch Čerokíovia a Čoktavovia a za druhej svetovej vojny odovzdávali správy po komančsky americkí vojaci pri vylodení v Normandii.
+Navajský kód Japonci nikdy nerozlúštili. Radisti však o svojej službe nesmeli hovoriť, pretože kód zostal utajený až do roku 1968. Prezident Ronald Reagan vyhlásil v roku 1982 Deň navajských radistov a zákon z decembra 2000 udelil prvým dvadsiatim deviatim Zlatú medailu Kongresu a ostatným strieborné. V júli 2001 ju prezident George W. Bush odovzdal štyrom z piatich žijúcich pôvodných radistov. Navajovia neboli jediní. Už v roku 1918 vysielali vo Francúzsku vo svojich jazykoch Čerokíovia a Čoktavovia a za druhej svetovej vojny odovzdávali správy po komančsky americkí vojaci pri vylodení v Normandii.
 
 #film-box("Windtalkers (2002)")[
-  Film režiséra Johna Wooa s Nicolasom Cageom a Adamom Beachom rozpráva o námornom pešiakovi, ktorý má počas bojov o Saipan v roku 1944 chrániť navajského rádistu a zároveň ho zastreliť, keby mu hrozilo zajatie. Vychádza teda z príbehu, ktorý poznáme len zo spomienok jedného z rádistov. Natáčal sa na Havaji a historickí poradcovia z neho vystrihli niekoľko scén pre ich nepresnosť. Je to však predovšetkým akčný film. Kritikov ani divákov nepresvedčil a ani zďaleka nezarobil, čo stál.
+  Film režiséra Johna Wooa s Nicolasom Cageom a Adamom Beachom rozpráva o námornom pešiakovi, ktorý má počas bojov o Saipan v roku 1944 chrániť navajského radistu a zároveň ho zastreliť, keby mu hrozilo zajatie. Vychádza teda z príbehu, ktorý poznáme len zo spomienok jedného z radistov. Natáčal sa na Havaji a historickí poradcovia z neho vystrihli niekoľko scén pre ich nepresnosť. Je to však predovšetkým akčný film. Kritikov ani divákov nepresvedčil a ani zďaleka nezarobil, čo stál.
 ]
 
 #na-cestach[
@@ -221,7 +224,7 @@ Navajský kód Japonci nikdy nerozlúštili. Rádisti však o svojej službe nes
 
 == Správa, ktorej treba uveriť
 
-Vojna v Tichomorí ukázala, čím je spravodajstvo dvadsiateho storočia. Sorge v Tokiu bol vyzvedač starého typu, ktorý sedel pri stole s nepriateľom a získaval jeho dôveru. Lúštitelia vo Washingtone a v Pearl Harbor sa s nepriateľom nikdy nestretli, a predsa vedeli viac ako ktorýkoľvek agent. Navajskí rádisti zas ukázali, že najbezpečnejší kód nemusí byť v stroji, ale v hlavách ľudí.
+Vojna v Tichomorí ukázala, čím je spravodajstvo dvadsiateho storočia. Sorge v Tokiu bol vyzvedač starého typu, ktorý sedel pri stole s nepriateľom a získaval jeho dôveru. Lúštitelia vo Washingtone a v Pearl Harbor sa s nepriateľom nikdy nestretli, a predsa vedeli viac ako ktorýkoľvek agent. Navajskí radisti zas ukázali, že najbezpečnejší kód nemusí byť v stroji, ale v hlavách ľudí.
 
 Sorgeho, Pearl Harbor a Midway však spája to isté poučenie. Správa má cenu, len keď sa dostane k tomu, kto rozhoduje, a keď jej uverí. Stalin mal od Sorgeho presné varovanie pred nemeckým útokom a neuveril mu. Washington mal Magic, no rozdeľoval ho tak, že nikto nemal všetky kúsky pred sebou, a Havaj ho nemal vôbec. Pri Midway naopak vedel veliteľ, čo lúštitelia zistili, uveril im proti názoru Washingtonu a riskoval. Pred Midway Američania vedeli oveľa viac ako pred Pearl Harbor, no rovnako dôležité bolo, že veliteľ dôveroval ľuďom v pivnici.
 
@@ -236,5 +239,5 @@ Vojna sa skončila v auguste 1945. Spojenci, ktorí spolu porazili Nemecko a Jap
   - Americkí lúštitelia z tímu *Williama Friedmana* a~*Genevieve Grotjanovej* v septembri 1940 zrekonštruovali japonský diplomatický stroj *Purpur*, ktorý nikdy nevideli. Rozlúštené správy dostali meno *Magic*.
   - *Pearl Harbor* Američanov zaskočil, pretože Purpur prenášal diplomatické, nie vojenské správy, kód námorníctva JN-25 ešte takmer nečítali a Magic sa rozdeľoval zle. Tvrdenie, že Roosevelt o útoku vedel, sa nepotvrdilo.
   - Stanica *HYPO* pod vedením *Josepha Rocheforta* zistila trikom s hlásením o nedostatku vody, že cieľ AF je *Midway*. V bitke 4. – 7. júna 1942 prišlo Japonsko o štyri lietadlové lode.
-  - *Navajskí rádisti* námornej pechoty (400 – 500 mužov) používali kód postavený na navajčine, ktorý Japonci nikdy nerozlúštili.
+  - *Navajskí radisti* námornej pechoty (400 – 500 mužov) používali kód postavený na navajčine, ktorý Japonci nikdy nerozlúštili.
 ]
