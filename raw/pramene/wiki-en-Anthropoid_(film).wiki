@@ -1,0 +1,152 @@
+{{Short description|2016 war film by Sean Ellis}}
+{{Use dmy dates|date=May 2026}}
+{{Infobox film
+| name           = Anthropoid
+| image          = Anthropoid (film).png
+| alt            = A picture in black and red, the bust of a man in military uniform, the black edges dripping. Two small figures stand underneath. 
+| caption        = Theatrical release poster
+| director       = [[Sean Ellis]]
+| producer       = Sean Ellis<br />Mickey Liddell<br />Pete Shilaimon
+| writer         = Sean Ellis<br />[[Anthony Frewin]]
+| starring       = {{Plainlist|  <!-- per billing block of poster http://www.impawards.com/intl/misc/2016/anthropoid_ver2_xlg.html -->
+* [[Cillian Murphy]]
+* [[Jamie Dornan]]
+* [[Charlotte Le Bon]]
+* [[Anna Geislerová]]
+* [[Harry Lloyd]]
+* [[Toby Jones]]
+* [[Marcin Dorocinski]]
+}}
+| music          = [[Guy Farley]]<br />Robin Foster
+| cinematography = Sean Ellis
+| editing        = [[Richard Mettler]]
+| distributor    = Falcon (Czech Republic)<ref name="BOM">{{mojo title|anthropoid|Anthropoid}}</ref><br />[[Icon Productions|Icon Film Distribution]] (United Kingdom and Ireland)<ref name="BOM"/>
+| released       = {{Film date|df=y|2016|7|1|[[Karlovy Vary International Film Festival|Karlovy Vary]]|2016|9|9|United Kingdom}}
+| runtime        = 120 minutes<!--Theatrical runtime: 120:19--><ref>{{cite web|url=https://www.bbfc.co.uk/release/anthropoid-q29sbgvjdglvbjpwwc00mzi5nty|title=''Anthropoid'' (15)|publisher=[[British Board of Film Classification]]|date=20 July 2016|access-date=24 January 2023}}</ref>
+| country        = Czech Republic<br />United Kingdom<br />France
+| language       = English<br />[[Czech language|Czech]]
+| production_companies = [[LD Entertainment]]<br />22h22<br />Lucky Man Films<br />Silver A<ref name=numbers/>
+| budget         = $9 million<ref>{{cite web|last=Šálek|first=Václav|title=Anthropoid i Mušketýři. Česko chrastí miliony na zahraniční filmaře|url=https://www.tyden.cz/rubriky/kultura/film/anthropoid-i-musketyri-cesko-chrasti-miliony-na-zahranicni-filmare_347834.html|website=[[Týden]]|language=cs|access-date=24 January 2023|date=1 July 2015}}</ref>
+| gross          = $5.3 million<ref name="numbers">{{cite web|url=https://www.the-numbers.com/movie/Anthropoid#tab=summary|title=Anthropoid (2016)|website=[[The Numbers (website)|The Numbers]]|access-date=24 January 2023}}</ref>
+}}
+
+'''''Anthropoid''''' is a 2016 [[war film]] directed by [[Sean Ellis]] and starring [[Cillian Murphy]], [[Jamie Dornan]], [[Charlotte Le Bon]], [[Anna Geislerová]], [[Harry Lloyd]], [[Toby Jones]] and [[Marcin Dorocinski]], It was written by Ellis and [[Anthony Frewin]]. It depicts [[Assassination of Reinhard Heydrich|Operation Anthropoid]], the assassination of [[Reinhard Heydrich]] by [[Czechoslovak government-in-exile|exiled Czechoslovak]] soldiers [[Jozef Gabčík]] and [[Jan Kubiš]] in [[World War II]].<ref>Burgess 1983, p. 160.</ref><ref>Ramen 2001, p. 8.</ref> It was released on 12 August 2016 in the United States and 9 September 2016 in the United Kingdom.
+
+==Plot==
+<!-- WP:FILMPLOT recommends the plot summary to be between 400-700 words. -->
+In December 1941, German occupation in Europe has neared its height. Two agents from the [[Czechoslovak government-in-exile|Czechoslovak exile government]], a [[Slovaks|Slovak]] soldier, [[Jozef Gabčík]] and  a [[Czechs|Czech]], [[Jan Kubiš]] are parachuted into their [[German occupation of Czechoslovakia|occupied country]]. Jozef is injured when he crashes through a tree upon landing, but both men set out to find their contact in the resistance movement. They are discovered shortly afterwards by fake resistance fighters who turn out to be traitors; one is shot by Jozef but the other man escapes. Stealing their truck, the agents head for [[Prague]].
+
+When they seek out their contact, they are directed to Dr. Eduard, a veterinary surgeon who stitches Jozef's injuries. Eduard informs them their contact was arrested by the [[Gestapo]] and arranges for them to meet other resistance members, led by "Uncle" Jan Zelenka-Hajský and Ladislav Vaněk. Gabčík and Kubiš reveal that they are under orders to carry out Operation Anthropoid, the assassination of [[Reinhard Heydrich]], the main architect of the [[Final Solution]], and the ''[[List of rulers of the Protectorate of Bohemia and Moravia|Reichsprotektor]]'' of German–occupied Bohemia and Moravia.
+
+With limited sources of intelligence and equipment, Jozef and Jan must find a way to assassinate Heydrich, an operation which they hope will incite further Czech resistance against the occupation. With the help of two young women, Marie Kovárníková and Lenka Fafková, along with other plotters, the agents plan to ambush Heydrich along the route to his headquarters at [[Prague Castle]]. When the agents learn that Heydrich is about to be transferred to [[Paris]], the plan goes into effect straightaway with the duo bolstered by the addition of other agents who have been parachuted into Czechoslovakia and the remaining resistance fighters in Prague.
+
+On 27 May 1942, the assassination attempt is carried out; Jozef's [[Sten]] sub-machine gun jams, but Jan throws a [[Improvised explosive device|makeshift]] [[grenade]] which detonates under Heydrich's limousine, seriously wounding him before Jan and Jozef flee the scene. ''[[Schutzstaffel]]'' (SS) security forces round up thousands of Czech citizens and carry out reprisals, during which Lenka is killed trying to escape. Heydrich dies from his injuries a few days later.
+
+Reprisals continue with the [[Lidice massacre]], its male population over the age of 16 summarily murdered, and the women and children sent to [[Nazi concentration camps|concentration camps]]. Fearing that his family may fall victim to the reprisals, Resistance fighter [[Karel Čurda]] contacts [[Karl Hermann Frank]], Heydrich's replacement as ''Reichsprotektor'' and betrays the others for amnesty and the reward. The Moravec family who had sheltered Jozef and Jan while they planned the attack are arrested by the Gestapo. Marie Moravec commits suicide with a [[cyanide]] pill, but her son, Ata Moravec, is tortured by the Gestapo until he reveals Jozef and Jan's hiding place in a concealed basement of the [[Saints Cyril and Methodius Cathedral]] in Prague. Hundreds of troops storm the cathedral where the Resistance agents are hiding. Jan, [[Adolf Opálka]] and Josef Bublik engage in a fierce last stand, killing many German soldiers before they are overwhelmed and are killed or commit suicide. The SS try to break into the crypt, where [[Josef Valčík]], Jaroslav Švarc, Jan Hrubý and Jozef commit suicide to avoid capture. Before Jozef kills himself, he is comforted by a vision of Lenka reaching her hand out to him.
+
+==Cast==
+[[File:Cast of Anthropoid - ADIFF 2016.jpg|thumb|''Anthropoid'' cast members Cillian Murphy, Sean Ellis (director), Jamie Dornan, and Sam Keeley at [[Dublin International Film Festival|ADIFF]] 2016]]
+* [[Cillian Murphy]] as [[Jozef Gabčík]]
+* [[Jamie Dornan]] as [[Jan Kubiš]]
+* [[Charlotte Le Bon]] as Marie Kovárníková
+* [[Anna Geislerová]] as Lenka Fafková
+* [[Harry Lloyd]] as [[Adolf Opálka]]
+* [[Toby Jones]] as Uncle Hajský
+* [[Alena Mihulová]] as Mrs. Moravec <!-- as the film's dialogue is in English not Czech, this character is never referred to by the feminine-gender Czech form Moravcová -->
+* [[Marcin Dorociński]] as Ladislav Vaněk
+* [[Bill Milner]] as Ata Moravec
+* [[Sam Keeley]] as Josef Bublík
+* Jiří Šimek as [[Karel Čurda]]
+* Mish Boyko as Jan Hrubý
+* [[Václav Neužil]] as [[Josef Valcik]]
+* Andrej Polák as Jaroslav Svarc
+* [[Sean Mahon]] as Dr. Eduard
+* [[Detlef Bothe (actor)|Detlef Bothe]] as [[Reinhard Heydrich]]
+
+==Production==
+In March 2015, Jamie Dornan and Cillian Murphy were cast in ''Anthropoid'', with Sean Ellis directing a screenplay written by Ellis and [[Anthony Frewin]].<ref>{{cite magazine|url=https://variety.com/2015/film/global/jamie-dornan-to-lead-world-war-ii-thriller-anthropoid-1201444345/|title=Jamie Dornan to lead World War II thriller 'Anthropoid'|magazine=[[Variety (magazine)|Variety]]|first=Leo|last=Barraclough|date=2 March 2015}}</ref> In May 2015, [[LD Entertainment]] boarded the film, announcing the casting of [[Charlotte Le Bon]].<ref>{{cite web|url=https://deadline.com/2015/05/ld-entertainment-jamie-dornan-cillian-murphy-anthropoid-50-shades-of-grey-1201426994/|title=LD Entertainment boards Jamie Dornan-Cillian Murphy starrer 'Anthropoid' – Cannes|work=[[Deadline Hollywood]]|first=Ali|last=Jafaar|date=14 May 2015|access-date=24 January 2023}}</ref>
+
+The film was shot entirely in Prague during the summer of 2015, and where possible, at the actual locations of the events they depict. Director [[Sean Ellis]] stated in interview that scenes in the [[Ss. Cyril and Methodius Cathedral|Orthodox Cathedral of Saints Cyril and Methodius]] were filmed on an exact replica of the church on a studio backlot, so as to make the location recognisable to Czech viewers. [[Gestapo]] and Czech contemporary reports allowed Ellis to recreate the film's final act (the assassination and church siege) with extreme accuracy, and intense planning was necessary to allow for the assassination itself to play in real time, with each resistance member's movements researched, planned and tracked in order to reflect actual events.
+
+The principal photography for ''Anthropoid'' includes backdrops such as [[Prague Castle]] and the [[Charles Bridge]] in Prague, the locations where Operation Anthropoid took place. At the premiere screening and later advance screenings, audience members noted that the authentic street scenes were featured in the film.<ref>{{cite news|last=Hoffman|first=Jordan|author-link=Jordan Hoffman|date=10 August 2016|url=https://www.theguardian.com/culture/2016/aug/10/anthropoid-review-humdrum-account-extraordinary-plot-heydrich|title=Anthropoid review: a humdrum account of an extraordinary plot|work=[[The Guardian]]|place=London|access-date=24 January 2023}}</ref>
+
+==Release==
+In July 2015, the first image of Dornan and Murphy was released.<ref>{{cite news|last=Kelly|first=Aoife|url=http://www.independent.ie/entertainment/movies/movie-news/first-image-of-cillian-murphy-and-jamie-dornan-in-wwii-thriller-anthropoid-released-31415115.html|title=First image of Cillian Murphy and Jamie Dornan in WWII thriller Anthropoid released|date=30 July 2015|work=[[Irish Independent]]|access-date=24 January 2023}}</ref> In May 2016, [[Bleecker Street (company)|Bleecker Street]] acquired U.S. distribution rights to the film.<ref>{{cite web|url=https://deadline.com/2016/05/bleecker-street-acquires-u-s-rights-to-world-war-2-thriller-anthropoid-cannes-1201754306/|title=Bleecker Street acquires U.S. rights to World War II thriller 'Anthropoid' – Cannes|website=[[Deadline Hollywood]]|first=Ali|last=Jafaar|date=12 May 2016|access-date=24 January 2023}}</ref> In June 2016, the first trailer was released.<ref>{{cite AV media|author=Bleecker Street|date=17 June 2016|url=https://www.youtube.com/watch?v=fgR1jhEt37Y|title=ANTHROPOID {{!}} Official HD Trailer|publisher=[[YouTube]]|access-date=24 January 2023}}</ref>
+
+''Anthropoid'' had its world premiere at the [[Karlovy Vary International Film Festival]] on 1 July 2016 as the opening night film.<ref>{{cite magazine|first=Ed|last=Meza|date=26 May 2016|url=https://variety.com/2016/film/global/sean-ellis-anthropoid-karlovy-vary-1201783556/|title=Sean Ellis' 'Anthropoid' opens Karlovy Vary|magazine=[[Variety (magazine)|Variety]]}}</ref> It was released in the United States on 12 August 2016.<ref>{{cite web|first=Anthony|last=D'Alessandro|date=27 May 2016|url=https://deadline.com/2016/05/anthropoid-cillian-murphy-bleecker-street-1201763718/|title=World War II Cillian Murphy pic 'Anthropoid' from Bleecker Street plots August date|website=[[Deadline Hollywood]]|access-date=24 January 2023}}</ref>
+
+==Reception==
+===Critical response===
+On review aggregation website [[Rotten Tomatoes]], ''Anthropoid'' has an approval rating of 67% based on 105 reviews, with an average rating of 6.4/10. The website's critics consensus reads, "''Anthropoid'' completes its mission rather unevenly but delivers a historically illuminating story with great performances to back it up."<ref>{{cite web|publisher=[[Fandango Media|Fandango]]|url=https://www.rottentomatoes.com/m/anthropoid|title=Anthropoid (2016)|website=[[Rotten Tomatoes]]|access-date=1 November 2023}}</ref> On [[Metacritic]], the film has a weighted average score of 59 out of 100, based on 29 critics, indicating "mixed or average reviews".<ref>{{cite web|url=https://www.metacritic.com/movie/anthropoid|title=Anthropoid reviews|website=[[Metacritic]]|access-date=24 January 2023|publisher=[[CBS Interactive]]}}</ref> The film has garnered praise for its commitment to realism and true events.<ref name="Guardian">{{cite news|author-link=Peter Bradshaw|last=Bradshaw|first=Peter|date=8 September 2016|url=https://www.theguardian.com/film/2016/sep/08/anthropoid-review-second-world-war-czech-resistant-cillian-murphy|title=Anthropoid review – gruelling, gripping account of Nazi assassins|newspaper=The Guardian|access-date=24 January 2023}}</ref>
+
+In his review for ''[[The Guardian]]'', [[Peter Bradshaw]] wrote, "An intelligent, tough, and gripping movie."<ref name="Guardian"/> ''[[Variety (magazine)|Variety]]''{{'}}s chief film critic Peter Debruge felt that "Jamie Dornan and Cillian Murphy spearhead a mission to assassinate a top-ranking Nazi officer in a thriller that doesn't actually get thrilling until after the deed is done."<ref>Debruge, Peter (1 July 2016). [https://variety.com/2016/film/reviews/anthropoid-review-jamie-dornan-1201807672/ "Karlovy Vary Film Review: 'Anthropoid'{{-"}}]. ''[[Variety (magazine)|Variety]]''.</ref> ''[[The Washington Post]]''{{'}}s Christopher Kompanek gave the film four out of four stars, writing: {{-"}}''Anthropoid'' never feels formulaic—a surprise in a summer release. (With luck, Academy Award voters won't forget this one.)"<ref>{{cite news|last=Kompanek|first=Christopher|date=11 August 2016|url=https://www.washingtonpost.com/goingoutguide/movies/anthropoid-a-world-war-ii-thriller-that-stands-out-from-the-pack/2016/08/11/c810b382-5a6d-11e6-9767-f6c947fd0cb8_story.html|title=Anthropoid': A World War II thriller that stands out from the pack|newspaper=[[The Washington Post]]|access-date=24 January 2023}}</ref>
+
+===Accolades===
+At the [[Czech Lion Awards]], ''Anthropoid'' received 12 nominations, out of 14 categories in which it was eligible (all except best actress and best supporting actress).<ref>{{cite magazine|url=https://variety.com/2017/film/news/english-language-anthropoid-local-dominate-czech-lion-awards-nominations-1201963724/|title=English-Language 'Anthropoid,' 'A Prominent Patient' Dominate Czech Lion Nominations|author=Mitchell, Robert|magazine=Variety|date=19 January 2017}}</ref> The film lost all 12 nominations to ''[[A Prominent Patient]]''.<ref name=RadioPrague>{{cite web|url=https://english.radio.cz/film-masaryk-wins-big-24th-czech-lion-awards-8198990|title=Film Masaryk Wins Big at the 24th Czech Lion Awards|author=Jan Velinger|date=5 March 2017|work=Radio Prague|access-date=24 January 2023}}</ref> ''Anthropoid'' won the non-statutory Czech Lion in the "[[Film Fans Award (Czech Lion Awards)|Film Fans Award]]" category.<ref name=RadioPrague/><ref>{{cite press release|url=http://www.filmovaakademie.cz/archiv/content_en/24._cesky_lev___vysledky_web_eng.pdf|title=24th Czech Lion Award Winners|date=4 March 2017|publisher=Česká filmová a televizní akademie|access-date=24 January 2023}}</ref>
+
+==See also==
+* [[Dramatic portrayals of Reinhard Heydrich]]
+
+Other films on this subject:
+* ''[[Hangmen Also Die!]]'' (1943)
+* ''[[Hitler's Madman]]'' (1943)
+* ''[[The Silent Village]]'' (1943)
+* ''[[Atentát]]'' (1964)
+* ''[[Operation Daybreak]]'' (1975)
+* ''[[Lidice (film)|Lidice]]'' (2011)
+* ''[[The Man with the Iron Heart (film)|The Man with the Iron Heart]]'' (2017)
+
+==References==
+
+===Notes===
+{{Reflist}}
+
+===Bibliography===
+{{Refbegin}}
+* Burgess, Alan. ''Seven Men at Daybreak''. New York: Bantam Books, 1983. {{ISBN|978-0-5532-3508-1}}.
+* Ramen, Fred. ''Reinhard Heydrich: Hangman of the Third Reich''. New York: Rosen Publishing Group, 2001. {{ISBN|978-0-8239-3379-2}}.
+{{Refend}}
+
+==External links==
+* {{Official website|http://www.bleeckerstreetmedia.com/anthropoid}}
+* {{IMDb title|4190530}}
+* {{TCMDb title|id=11106425}}
+* [http://assets.bleeckerstreetmedia.com.s3.amazonaws.com/c3ebb975-8f1e-433f-a952-ed02bbd5d844/full.pdf Official screenplay]
+
+{{Sean Ellis}}
+{{Czech Lion Film Fans Award}}
+
+[[Category:2016 historical films]]
+[[Category:2016 war films]]
+[[Category:Films about Operation Anthropoid]]
+[[Category:Films about assassinations]]
+[[Category:LD Entertainment films]]
+[[Category:Bleecker Street films]]
+[[Category:Universal Pictures films]]
+[[Category:Czech war films]]
+[[Category:Czech historical films]]
+[[Category:Czech Lion Awards winners (films)]]
+[[Category:British historical films]]
+[[Category:British war films]]
+[[Category:World War II films based on actual events]]
+[[Category:Films directed by Sean Ellis]]
+[[Category:Films set in Czechoslovakia]]
+[[Category:Films set in Prague]]
+[[Category:Films set in 1942]]
+[[Category:Films shot in Budapest]]
+[[Category:Films shot in Prague]]
+[[Category:English-language French films]]
+[[Category:Czech resistance to Nazi occupation in film]]
+[[Category:English-language Czech films]]
+[[Category:Czech World War II films]]
+[[Category:British World War II films]]
+[[Category:French World War II films]]
+[[Category:Czech epic films]]
+[[Category:2016 English-language films]]
+[[Category:2016 British films]]
+[[Category:2016 French films]]
+[[Category:Czech films based on actual events]]
+[[Category:English-language war films]]
+[[Category:English-language historical films]]
+[[Category:2010s epic films]]
+[[Category:2016 films]]

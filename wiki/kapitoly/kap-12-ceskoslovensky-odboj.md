@@ -1,0 +1,23 @@
+# Kapitola 12 – Československý odboj: agent A-54, Moravcova rozviedka, Anthropoid
+
+**Stav:** plán schválený 2026-11-20 (autor poslal 5 AI ilustrácií a „skontroluj a pokračuj“).
+**Súbor:** typst/kapitoly/ch12.typ
+**Časť:** III – Vojna mozgov (1918 – 1945)
+**Most dnu (z kap. 11):** školy SOE cvičili aj československých výsadkárov; dvaja z nich v máji 1942 zaútočili na Heydricha; agent v nemeckej rozviedke.
+**Most von → kap. 13 (Tichomorie):** A-54 varoval a nie vždy mu verili; ešte presnejšie správy posielal z Tokia Richard Sorge a Stalin mu neveril.
+
+## Os kapitoly
+Rozviedka malého štátu, ktorá prežila vlastnú porážku: varovanie pred okupáciou, útek s archívom, agent, ktorému sa nedalo celkom veriť, odboj doma a rozhodnutie z Londýna, za ktoré zaplatili iní. Okolo 6 000 slov, dokumentárny typ (etalón kap. 7), pri vysielačke kap. 26.
+
+## Plán (schválený)
+Úvodná scéna: večer 14. 3. 1939, Ruzyně, prenajatý DC-3 KLM, Moravec a 10 dôstojníkov s debnami spisov; rodiny ostávajú; A-54 ohlásil vpád na ráno 15. 3. o 6.00.
+1. Jedenásť mužov v lietadle – Moravec, 2. oddelenie, varovania odbité ako panika, výber podľa znalosti A-54, spisy pre MI6.
+2. Agent A-54 – Thümmel (pekár, NSDAP, Abwehr), od 1936, peniaze, zmes pravdy a výmyslov, presné varovania (okupácia, Island), dezinformácie (invázia do Anglicka), zneužívanie kontaktov pre kariéru; Sparta I → zatknutie 10/1941, návnada, 20./21. 3. 1942 definitívne; Pankrác ako Peter Toman; Terezín 20. 4. 1945; odkaz Moravcovi.
+3. Traja králi – Balabán, Mašín, Morávek (Obrana národa), Sparta I a II, spojka k A-54; Balabán zatknutý 22. 4. 1941, popravený 3. 10. 1941; Mašín zatknutý 13. 5. 1941 (Nusle); Morávek padol 21. 3. 1942.
+4. Parašutisti z Anglicka – výcvik SOE (Arisaig), Halifax 28./29. 12. 1941, Anthropoid, Silver A (Libuše, 1 098 telegramov, Ležáky), Silver B; prosba domáceho odboja odvolať atentát, Beneš trval.
+5. Zákruta v Libni – 27. 5. 1942, Sten sa zasekol, granát, Heydrich zomrel 4. 6.
+6. Heydrichiáda – 13 000 zatknutých, Lidice 10. 6., Ležáky 24. 6., Čurda, Moravcovci (Marie, Ata), kostol 18. 6., Gorazd; Eden 5. 8. 1942.
+7. Cena odboja – bilancia; most do kap. 13.
+Prvky: časová os, mapa 12.1 (protektorát), karta agenta (A-54), karta prístroja (Libuše), osobnosť (Moravec), čo by ste usúdili (veriť A-54?), z prameňa (prosba odboja), mýtus (botulotoxín), film (Atentát 1964 / Anthropoid 2016), medzitým u nás (Gabčík a Gabčíkovo), na cestách (krypta, Libeň, Lidice, Ležáky, Poluvsie), na zamyslenie (rozhodnutie z Londýna), zhrnutie. Slovník: výsadok, spojka, kolektívna vina (Sippenhaft).
+AI: 12-10 Ruzyně, 12-11 park (A-54), 12-12 výcvik v Škótsku, 12-13 Libeň, 12-14 Libuše. Poznámky: Ruzyně – Hradčany v pozadí (z letiska nevidno, drobnosť); park – muž na lavičke má na golieri runy SS, A-54 bol v Abwehri → popis bez mena Thümmela, len „stretnutie s nemeckým informátorom“ (alebo nový obrázok); Škótsko – granát typu „ananás“, nie č. 73 → v popise netvrdiť typ; Libeň – v aute traja dôstojníci, v skutočnosti len Heydrich a vodič Klein → popis „ako to mohlo vyzerať“, bez tvrdenia o počte; Libuše – radista sedí, Potůček musel ležať (drobnosť).
+Pramene: [[pramene/kap12-pramene]].
