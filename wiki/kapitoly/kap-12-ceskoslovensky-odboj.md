@@ -1,6 +1,6 @@
 # Kapitola 12 – Československý odboj: agent A-54, Moravcova rozviedka, Anthropoid
 
-**Stav:** plán schválený 2026-11-20 (autor poslal 5 AI ilustrácií a „skontroluj a pokračuj“).
+**Stav:** napísaná 2026-11-20, čaká na posúdenie autorom (plán schválený 2026-11-20).
 **Súbor:** typst/kapitoly/ch12.typ
 **Časť:** III – Vojna mozgov (1918 – 1945)
 **Most dnu (z kap. 11):** školy SOE cvičili aj československých výsadkárov; dvaja z nich v máji 1942 zaútočili na Heydricha; agent v nemeckej rozviedke.
@@ -21,3 +21,11 @@ Rozviedka malého štátu, ktorá prežila vlastnú porážku: varovanie pred ok
 Prvky: časová os, mapa 12.1 (protektorát), karta agenta (A-54), karta prístroja (Libuše), osobnosť (Moravec), čo by ste usúdili (veriť A-54?), z prameňa (prosba odboja), mýtus (botulotoxín), film (Atentát 1964 / Anthropoid 2016), medzitým u nás (Gabčík a Gabčíkovo), na cestách (krypta, Libeň, Lidice, Ležáky, Poluvsie), na zamyslenie (rozhodnutie z Londýna), zhrnutie. Slovník: výsadok, spojka, kolektívna vina (Sippenhaft).
 AI: 12-10 Ruzyně, 12-11 park (A-54), 12-12 výcvik v Škótsku, 12-13 Libeň, 12-14 Libuše. Poznámky: Ruzyně – Hradčany v pozadí (z letiska nevidno, drobnosť); park – muž na lavičke má na golieri runy SS, A-54 bol v Abwehri → popis bez mena Thümmela, len „stretnutie s nemeckým informátorom“ (alebo nový obrázok); Škótsko – granát typu „ananás“, nie č. 73 → v popise netvrdiť typ; Libeň – v aute traja dôstojníci, v skutočnosti len Heydrich a vodič Klein → popis „ako to mohlo vyzerať“, bez tvrdenia o počte; Libuše – radista sedí, Potůček musel ležať (drobnosť).
 Pramene: [[pramene/kap12-pramene]].
+
+## Ako je napísaná (2026-11-20)
+Podkapitoly: Jedenásť mužov v lietadle · Agent A-54 · Traja králi · Parašutisti z Anglicka · Zákruta v Libni · Heydrichiáda · Cena odboja. Okolo 4200 slov.
+Prvky: časová os, scéna (Ruzyně 14. 3. 1939), mapa 12.1 (nastroje/mapa_ch12_odboj.py), 5 AI ilustrácií, fotografie (Mercedes – Bundesarchiv 146-1972-039-44, PD-anon-70-EU; Gabčík – PD-UKGov; Kubiš – PD; okno krypty – Mark A. Wilson, PD; Lidice – Bundesarchiv 146-1993-020-26A, PD), osobnosť (Moravec), čo by ste usúdili (veriť A-54?), karta agenta (A-54), z prameňa (Thümmelov odkaz; depeša domáceho odboja), karta prístroja (Libuše), mýtus (botulotoxín), film (Anthropoid 2016, zmienka o Atentáte), medzitým u nás (Gabčík a Gabčíkovo), na cestách (krypta, Libeň, Nehvizdy, Lidice, Ležáky, Poluvsie), na zamyslenie (spolupráca s agentom, ktorý škodí vlastným), zhrnutie. Slovník: spojka, výsadok, kolektívna vina (Sippenhaft). Gestapo tu prvý raz vysvetlené.
+Zmeny oproti plánu: na zamyslenie preformulované (otázku o rozhodnutí z Londýna rozoberá text – drift 3); Na cestách pred záverečnou podkapitolou (drift 9).
+Overené a opravené: v Halifaxe 9 parašutistov (nie 7); Thümmel sa prvý raz ponúkol 1932, prvá správa 2/1936; definitívne zatknutie „v marci 1942“ (pramene 20. a 21. 3.); Libuše „vyše tisíc telegramov“ (rozpor 1 098 / 1 028); Lidice podľa Lidice_massacre (173 mužov na mieste, ~340 obetí); Mašín zastrelený 30. 6. 1942.
+Overené a vypustené: sneh 15. 3. 1939, „horiaci archív“, Gabčíkovo zranenie pri zoskoku, Čurda 16. 6. v Petschkovom paláci, dátum depeše (máj), „najväčšia elektráreň“, „predmníchovské hranice“, Moravec „vymazaný komunistami“, rok knihy o botulotoxíne.
+**Most von → kap. 13:** Sorge v Tokiu – varovanie pred Barbarossou (Stalin neveril) a správa, že Japonsko nezaútočí (uveril).

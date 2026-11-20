@@ -103,7 +103,16 @@ Koncom septembra 1941 vymenoval Hitler za zastupujúceho ríšskeho protektora v
 
 Exilová vláda prezidenta Edvarda Beneša bola v tom čase pod tlakom. Britom sa zdalo, že v protektoráte sa proti Nemcom robí málo, zatiaľ čo Poliaci či Juhoslovania bojovali otvorene, a Beneš chcel ukázať, že Česi a Slováci sú spojenci, s ktorými treba počítať aj po vojne. Najviac mu záležalo na tom, aby Británia odvolala Mníchovskú dohodu. Hneď po Heydrichovom menovaní navrhol Moravec s Benešovým súhlasom atentát a šéf operácií SOE Colin Gubbins pomoc prisľúbil. Akcia dostala krycí názov Anthropoid, z gréčtiny „podobný človeku“.
 
-Moravec vybral z dvoch tisícok vojakov dve desiatky najschopnejších a poslal ich na výcvik SOE do Arisaigu v Škótsku (obrázok~@fig:skotsko-ai). Úlohu nakoniec dostali Slovák Jozef Gabčík a Čech Jan Kubiš, ktorý nahradil zraneného Karla Svobodu. Britský inštruktor major Alfgar Hesketh-Prichard s technikom Cecilom Clarkom pre nich upravil protitankový granát tak, aby bol dosť ľahký na hod a dosť silný na to, aby zničil pancierované auto. Hesketh-Prichard, syn známeho hráča kriketu, ho hádzal ľahko. Gabčíkovi a Kubišovi to šlo horšie.
+#figure(
+  placement: auto,
+  grid(columns: 2, column-gutter: 8pt,
+    image("../obrazky/ch12/12-02-gabcik.jpg", height: 6.2cm),
+    image("../obrazky/ch12/12-03-kubis.jpg", height: 6.2cm),
+  ),
+  caption: [Jozef Gabčík (vľavo) a Jan Kubiš na snímkach z čias služby v československej armáde v Británii. Voľné dielo],
+) <fig:gabcik-kubis>
+
+Moravec vybral z dvoch tisícok vojakov dve desiatky najschopnejších a poslal ich na výcvik SOE do Arisaigu v Škótsku (obrázok~@fig:skotsko-ai). Úlohu nakoniec dostali Slovák Jozef Gabčík a Čech Jan Kubiš (obrázok~@fig:gabcik-kubis), ktorý nahradil zraneného Karla Svobodu. Britský inštruktor major Alfgar Hesketh-Prichard s technikom Cecilom Clarkom pre nich upravil protitankový granát tak, aby bol dosť ľahký na hod a dosť silný na to, aby zničil pancierované auto. Hesketh-Prichard, syn známeho hráča kriketu, ho hádzal ľahko. Gabčíkovi a Kubišovi to šlo horšie.
 
 #figure(
   placement: auto,
@@ -149,7 +158,13 @@ V stredu 27. mája 1942 o pol jedenástej vyrazil Heydrich zo svojho sídla v z�
   caption: [Ako to mohlo vyzerať: v zákrute v Libni 27. mája 1942 namieri Jozef Gabčík na Heydrichovo auto samopal, ktorý sa zasekne. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:liben-ai>
 
-Keď auto spomalilo, Gabčík odhodil plášť, pod ktorým skrýval samopal Sten, vstúpil do cesty a stlačil spúšť. Samopal nevystrelil (obrázok~@fig:liben-ai). Policajná správa, ktorá sa našla až v roku 2015, potvrdzuje, že v ňom bol vzpriečený prvý náboj. Heydrich namiesto toho, aby vodičovi prikázal pridať plyn, vstal a vytiahol pištoľ. Vtedy hodil Kubiš, ktorého si nik nevšimol, granát ukrytý v aktovke. Netrafil do auta. Granát vybuchol pri zadnom kolese, no jeho úlomky prerazili karosériu a zranili Heydricha. Výbuch vyrazil okná v električke, ktorá stála na druhej strane cesty, a dve uniformy SS zo zadného sedadla vyhodil až na trolejové vedenie.
+Keď auto spomalilo, Gabčík odhodil plášť, pod ktorým skrýval samopal Sten, vstúpil do cesty a stlačil spúšť. Samopal nevystrelil (obrázok~@fig:liben-ai). Policajná správa, ktorá sa našla až v roku 2015, potvrdzuje, že v ňom bol vzpriečený prvý náboj. Heydrich namiesto toho, aby vodičovi prikázal pridať plyn, vstal a vytiahol pištoľ. Vtedy hodil Kubiš, ktorého si nik nevšimol, granát ukrytý v aktovke. Netrafil do auta. Granát vybuchol pri zadnom kolese, no jeho úlomky prerazili karosériu a zranili Heydricha (obrázok~@fig:mercedes). Výbuch vyrazil okná v električke, ktorá stála na druhej strane cesty, a dve uniformy SS zo zadného sedadla vyhodil až na trolejové vedenie.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch12/12-01-mercedes.jpg", width: 85%),
+  caption: [Heydrichov Mercedes po atentáte 27. mája 1942 v Libni. Granát vybuchol pri pravom zadnom kolese. Spolkový archív Nemecka (Bild 146-1972-039-44), voľné dielo],
+) <fig:mercedes>
 
 Kubiš, ľahko zranený na tvári, naskočil na bicykel a ušiel. Heydrich sa ešte potácal za Gabčíkom a strieľal po ňom, kým sa nezrútil. Gabčík utiekol do mäsiarstva, ktorého majiteľ, nemecký sympatizant, ho však vybehol prezradiť. V dverách obchodu sa zrazil s Kleinom, dvakrát ho postrelil do nohy a ušiel električkou. Obaja parašutisti sa ukryli a boli presvedčení, že atentát zlyhal.
 
@@ -172,7 +187,7 @@ O dva týždne neskôr prišli na rad Ležáky, osada kameňárov s ôsmimi doma
 #figure(
   placement: auto,
   image("../obrazky/ch12/12-08-lidice.jpg", width: 85%),
-  caption: [Lidice po zničení v júni 1942. Spolkový archív Nemecka (Bild 146-1993-020-26A), CC~BY-SA~3.0~DE],
+  caption: [Lidice po zničení v júni 1942. Spolkový archív Nemecka (Bild 146-1993-020-26A), voľné dielo],
 ) <fig:lidice>
 
 Nemci vyhlásili, že ak páchateľov do 18. júna nevydajú, bude krvi ešte viac. Napokon sa na gestape prihlásil Karel Čurda, jeden z parašutistov vyslaných z Anglicka, a prezradil mená ľudí, ktorí parašutistom pomáhali. Sedemnásteho júna o piatej ráno vnikli gestapáci do bytu rodiny Moravcovcov na Žižkove. Marie Moravcová si na záchode zahryzla do kapsuly s jedom. Jej sedemnásťročného syna Vlastimila, ktorému hovorili Ata, odviezli do Petschkovho paláca, sídla gestapa, celý deň ho mučili, opili ho a ukázali mu matkinu hlavu v akváriu. Ata sa zlomil a prezradil, kde sa parašutisti skrývajú.
@@ -182,7 +197,7 @@ Pravoslávny kostol svätého Cyrila a Metoda v Resslovej ulici obkľúčilo rá
 #figure(
   placement: auto,
   image("../obrazky/ch12/12-07-okno-krypty.jpg", width: 70%),
-  caption: [Vetrací otvor krypty kostola svätého Cyrila a Metoda v Resslovej ulici v Prahe so stopami po strelách z 18. júna 1942. Foto: Wikimedia Commons],
+  caption: [Okno krypty kostola svätého Cyrila a Metoda v Resslovej ulici v Prahe so stopami po strelách z 18. júna 1942. Foto: Mark A. Wilson, voľné dielo],
 ) <fig:okno>
 
 Biskup Gorazd, hlava pravoslávnej cirkvi v protektoráte, vzal vinu za úkryt na seba, aby ochránil veriacich. Zatkli ho, mučili a 4. septembra 1942 ho spolu s kňazmi chrámu zastrelili na strelnici v Kobylisiach. V koncentračnom tábore Mauthausen popravili v októbri 1942 a v nasledujúcich mesiacoch dvestodeväťdesiatštyri ľudí, ktorí parašutistom pomáhali, aj ich príbuzných, medzi nimi Atu Moravca a jeho otca. Čurda dostal odmenu, nové meno a nemeckú manželku a do konca vojny pracoval pre gestapo. Po vojne ho chytili a na súde sa vraj sudcov spýtal, či by za milión mariek neurobili to isté. Obesili ho 29. apríla 1947.

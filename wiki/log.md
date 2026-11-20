@@ -167,3 +167,7 @@
 
 ## [2026-11-20] kapitola | Kap. 11 Dielne pána Q a ženy v teréne napísaná
 - typst/kapitoly/ch11.typ + ch11-schemy.typ, include v main.typ, helm2005 v literatura.bib. Mapa 11.1, 5 fotografií z Commons (licencie v raw/licencie/11-0*), Welbike nestiahnutý (429). Preklad bez varovaní, kniha 227 strán. Fakty preverené proti raw/pramene, opravy v kap-11 „Ako je napísaná“. nastroje/wikimedia.py: pri chybe sťahovania už neostane prázdny súbor.
+
+## [2026-11-20] kapitola | Kap. 12 Československý odboj napísaná
+- Autor schválil plán a poslal 5 AI ilustrácií (poznámky v stránke kapitoly). Rešerš: Moravec, Thümmel (cs), Morávek, Balabán, Mašín, Anthropoid (en, cs), Gabčík (sk), Kubiš, Heydrich, Čurda, Lidice, Ležáky, Bartoš, Libuše, Potůček, Gorazd, film Anthropoid. Nové stránky: kap-12, osoby/moravec, osoby/thummel-a54, organizacie/traja-krali, pripady/anthropoid-1942, pramene/kap12-pramene.
+- typst/kapitoly/ch12.typ, mapa 12.1, fotografie z Commons (licencie v raw/licencie/12-0*). Preklad bez varovaní.
