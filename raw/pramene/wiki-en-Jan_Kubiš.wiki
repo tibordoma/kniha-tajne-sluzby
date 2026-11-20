@@ -1,0 +1,158 @@
+{{short description|Czech soldier who killed Reinhard Heydrich}}
+{{About|the Czechoslovakian resistance fighter|the politician|Ján Kubiš}}
+{{Use British English|date=November 2019}}
+{{Use dmy dates|date=November 2019}}
+{{Infobox military person
+| honorific_prefix = [[Colonel]]
+| name             = Jan Kubiš
+| image            = Jan Kubiš.jpg
+| caption          = Kubiš in 1941
+| birth_date       = {{birth date|df=y|1913|6|24}}
+| death_date       = {{death date and age|df=y|1942|6|18|1913|6|24}}
+| birth_place      = {{ubl|[[Dolní Vilémovice]], [[Austria-Hungary]]|}}
+| death_place      = {{ubl|[[Prague]], [[Protectorate of Bohemia and Moravia]]}}
+| burial_place     = [[Ďáblice cemetery]]
+| allegiance       = {{ubl|[[Czechoslovakia]]|[[French Third Republic]]|[[United Kingdom of Great Britain and Northern Ireland|Britain]]}}
+| branch           = {{ubl|[[Czechoslovak Army]]|[[French Foreign Legion]]|[[Czechoslovak government-in-exile]]}}
+| service_years    = {{ubl|1935–1938|1939–1940|1940–1942}}
+| rank             = ''[[Rittmeister]]''
+Posthumously rank of [[colonel]] in 2002
+| units            = [[Special Operations Executive]]
+| battles          = {{tree list}}
+* [[World War II]]
+** [[Battle of France]]
+** [[Operation Anthropoid]]
+{{tree list/end}}
+| awards           = {{ubl|[[Czechoslovak War Cross 1939–1945|Czechoslovak War Cross<br/>1939–1945]]|[[Croix de Guerre]]}}
+}}
+'''Jan Kubiš''' (24 June 1913 – 18 June 1942) was a Czech soldier, one of a team of [[Czechoslovakia|Czechoslovak]] British-trained [[paratrooper]]s sent to eliminate acting Reichsprotektor (Realm-Protector) of [[Bohemia and Moravia]], SS-''[[Obergruppenführer]]'' [[Reinhard Heydrich]], in 1942 as part of [[Operation Anthropoid]].<ref>{{Cite news|url=https://www.bbc.com/news/world-europe-18183099|title=My friend the assassin|last=Cameron|first=Rob|date=27 May 2012|publisher=BBC News|access-date=9 October 2018}}</ref> During the assassination attempt, Kubiš threw a [[Improvised explosive device|makeshift]] [[grenade]] that mortally wounded Heydrich.{{sfn|MacDonald|1998|pp=150}}
+
+==Biography==
+Jan Kubiš was born in 1913 in Dolní Vilémovice, [[Moravia]] in the [[Austria-Hungary|Austro-Hungarian Empire]] (present-day [[Czech Republic]]). Jan was a [[Boy Scout]].<ref>{{cite book|last=Knobel|first=Bruno|title=Das große Abenteuer Lord Baden-Powells|publisher=Polygraphischer Verlag AG Zürich|year=1962|location=Zürich|language=de|page=232}}</ref><ref>{{cite web|title=Skauting " Historie|publisher=[[Junák]]|language=cs|url=http://verejnost.skaut.cz/skauting/historie/|access-date=23 September 2007|archive-date=25 April 2007|archive-url=https://web.archive.org/web/20070425032546/http://verejnost.skaut.cz/skauting/historie/|url-status=dead}}</ref>
+
+Jan Kubiš, having previously been an active member of [[Orel (movement)|Orel]], started his military career as a Czechoslovak army conscript on 1 November 1935 by 31st Infantry Regiment "''Arco''" in [[Jihlava]]. After passing petty officer course and promotion to corporal, Kubiš served some time in [[Znojmo]] before being transferred to 34th infantry regiment "''Marksman Jan Čapek''" in [[Opava]], where he served at guard battalion stationed in [[Jakartovice]]. Here, Kubiš reached promotion to platoon sergeant.
+
+During the [[Munich Agreement#Sudeten crisis|Czechoslovak mobilisation]] of 1938, Kubiš served as deputy commander of a platoon in [[Czechoslovak border fortifications]] in the Opava area. Following the [[Munich Agreement]] and demobilisation, Kubiš was discharged from army on 19 October 1938 and returned to his civilian life, working at a brick factory.
+
+At the eve of [[World War II]], on 16 June 1939, Kubiš fled [[Czechoslovakia]] and joined a forming Czechoslovak unit in [[Kraków]], Poland. Soon he was transferred to [[Algiers]], where he entered the [[French Foreign Legion]]. He fought in France during the early stage of World War II and received his [[Croix de Guerre]] there.
+
+A month after the German victory in the [[Battle of France]], Kubiš fled to Great Britain, where he received training as a [[paratrooper]]. The Free Czechoslovaks, as he and other self-exiled Czechoslovaks were called, were stationed at [[Cholmondeley Castle]] near [[Malpas, Cheshire|Malpas]] in Cheshire. He and his best friend, [[Jozef Gabčík]], both befriended the Ellison family, from [[Ightfield]], Shropshire, whom they met while in [[Whitchurch, Shropshire|Whitchurch]], Shropshire.
+
+In 1941, Kubiš was dropped into Czechoslovakia as part of [[Operation Anthropoid]].
+
+===Assassination of Reinhard Heydrich===
+{{Main|Assassination of Reinhard Heydrich}}
+
+[[Jozef Gabčík]] and Jan Kubiš were airlifted along with seven soldiers from Czechoslovakia's army-in-exile in the United Kingdom and two other groups named ''Silver A'' and ''Silver B'' (who had different missions) by a [[Royal Air Force]] [[Handley Page Halifax|Halifax]] of [[No. 138 Squadron RAF|No. 138 Squadron]] into Czechoslovakia at 10&nbsp;pm on 28 December 1941. In Prague, they contacted several families and anti-Nazi organisations who helped them during the preparations for the assassination.{{sfn|Burian et al.|2002|pp=48–49}}
+
+On 27 May 1942, [[Reinhard Heydrich]] had planned to fly to Berlin for a meeting with Hitler. German documents suggest that Hitler intended to transfer Heydrich to [[German occupation of France during World War II|German occupied France]], where the [[French resistance]] was gaining ground.{{sfn|Bryant|2007|p=175}} Heydrich would have to pass a section where the Dresden-Prague road merged with a road to the Troja Bridge. The junction, in the Prague suburb of [[Libeň]], was well-suited for the attack because motorists have to slow for a hairpin bend. At 10:30&nbsp;am, Heydrich proceeded on his daily [[commuting|commute]] from his home in [[Panenské Břežany]] to [[Prague Castle]]. Gabčík and Kubiš waited at the tram stop on the curve near [[Bulovka Hospital]] in [[Prague 8]]-[[Libeň]]. As Heydrich's open-topped [[Mercedes-Benz]] arrived, Gabčík tried to shoot Heydrich, but his [[Sten gun]] jammed. Heydrich ordered his driver, SS-''[[Oberscharführer]]'' Klein, to stop the car. As the car braked in front of him, Kubiš threw a modified [[anti-tank]] grenade<ref>Michel, Wolfgang, ''Britische Spezialwaffen 1939–1945: Ausrüstung für Eliteeinheiten, Geheimdienst und Widerstand'', p. 72. {{ISBN|3-8423-3944-5}}</ref> (concealed in a briefcase) at the vehicle; he misjudged his throw. Instead of landing inside the car, it landed against the rear wheel. Nonetheless, the bomb severely wounded Heydrich when it detonated, its fragments ripping through the right rear fender and embedding [[shrapnel shell|shrapnel]] from the [[upholstery]] of the car into Heydrich, causing serious injuries to his left side, with major damage to his [[thoracic diaphragm|diaphragm]], [[spleen]] and [[human lung|lung]], as well as a fractured rib. Kubiš received a minor wound to his face from the shrapnel.{{sfn|MacDonald|1998|pp=205, 207}} As Kubiš staggered against the railings, Klein leapt out of the shattered limousine with a drawn pistol; Kubiš recovered and jumped on his bicycle and pedaled away, scattering passengers spilling from the tram, by firing in the air with his [[Colt Model 1903 Pocket Hammerless|Colt M1903]] pistol. Klein tried to shoot at him but dazed by the explosion, pressed the magazine release catch and the gun jammed.{{sfn|MacDonald|1998|p=206}}<ref>{{cite web|url=http://aktualne.centrum.cz/domaci/spolecnost/clanek.phtml?id=782871|title=Nová tajemství muže, který zabil Reinharda Heydricha|work=Aktuálně.cz|date=18 June 2013 }}</ref> Heydrich died of his injuries on 4 June.{{sfn|Höhne|2000|p=495}}
+
+===Attempted capture of the parachutists===
+[[Image:CyrilMethodious.JPG|thumb|250px|Bullet-scarred window of the Church of St Cyril and St Methodious in Prague where Kubiš and his compatriots were cornered]]
+Kubiš and his group were found on 18 June in the [[Ss. Cyril and Methodius Cathedral|Church of St Cyril and St Methodius]] in Resslova Street in Prague. In a battle that lasted for six hours, Kubiš was seriously wounded by a grenade and was found unconscious. He died of his wounds shortly after arrival at the hospital. Heinz Pannwitz, the German detective charged with capturing at least one of the perpetrators alive, later stated:
+
+<blockquote>He had tried to use poison on himself but apparently lost consciousness before he could do so. Although he was immediately transferred to the hospital none of the doctors’ attempts to keep him alive succeeded. He died within twenty minutes.<ref>{{cite book|last=McDonald|first=Callum|title=The Killing of Reinhard Heydrich: The SS Butcher of Prague|location=New York|publisher=Da Capo Press|year=1998|isbn=0-306-80860-9}}</ref></blockquote>
+
+The other parachutists committed suicide to avoid capture after an additional four-hour battle with the SS.<ref>{{cite book|first1=Ray R.|last1=Cowdery|first2=Peter|last2=Vodenka|title=Reinhard Heydrich: Assassination|year=1994|publisher=Victory WW2 Publishing Ltd.|location=Lakeville, MN|isbn=978-0-91066-7-425}}</ref> Kubiš's remains, along with others, were buried secretly in a [[mass grave]] at the [[Ďáblice cemetery]] in Prague.
+
+In revenge, the Nazis murdered 24 family members and close relatives of Jan Kubiš in the [[Mauthausen Concentration Camp]]: his father, both full and half-siblings, including their wives and husbands, cousins, aunts and uncles.<ref>{{cite web|title=Poprava 262 spolupracovníků parašutistů v Mauthausenu 24. 10. 1942|url=http://www.fronta.cz/kalendar/poprava-262-spolupracovniku-parasutistu-v-mauthausenu|website=Fronta.cz|access-date=27 April 2017|language=cs}}</ref>
+
+==Recognition==
+Shortly after his successful mission, Kubiš (as well as Gabčík) was promoted to the rank of [[second lieutenant]] ''[[wikt:in memoriam|in memoriam]]''. After the liberation of Czechoslovakia he was further promoted to the rank of [[staff captain]] ''in memoriam''. During the celebration of the 60th anniversary of the assassination of Heydrich in 2002, Kubiš was again promoted ''in memoriam'', to the rank of colonel.<ref name="Vilémovice">{{cite web|title=Jan Kubiš|url=http://obecdolnivilemovice.cz/historie/jan-kubis/|website=Dolní Vilémovice (official website of the village)|access-date=24 May 2017}}</ref><ref name="vets">{{cite web|last1=Jedlička|first1=František|title=Plukovník in memoriam Jan Kubiš|url=http://www.vets.cz/vpm/jan-kubis-268/|website=vets.cz|publisher=Spolek pro vojenská pietní místa|access-date=24 May 2017}}</ref><ref name="Filatelie">{{cite web|last1=Punčochář|title=Jan Kubiš, Jozef Gabčík|url=http://www.filabrno.net/namety/kubis_gabcik.htm|website=Filatelie v Brně 2017|access-date=24 May 2017|date=1 July 2003}}</ref><ref>{{Cite news|url=https://www.telegraph.co.uk/films/2016/08/31/the-incredible-true-story-behind-world-war-two-film-anthropoid/|title=The incredible true story behind World War Two film Anthropoid|last=Hawksley|first=Rupert|date=31 August 2016|work=The Telegraph|access-date=9 October 2018|issn=0307-1235}}</ref>
+
+Apart from the Czechoslovak Military Cross 1939 and Croix de Guerre (both he received in 1940), Kubiš was posthumously decorated with the Commemorative Medal of the Czechoslovak Army, F, GB (1944), another two Czechoslovak Military Crosses (1942, 1945), [[Queen's Commendation for Brave Conduct|King's Commendation for Brave Conduct]] (1947), Czechoslovak Military Order for Liberty (1949), [[Military Order of the White Lion]] "For Victory" 1st Class (1968), Order of Milan Rastislav Štefánik (1992) and Cross of Defence of the Minister of Defence of the Czech Republic (2008).<ref name="Vilémovice" /><ref name="vets" /><ref name="Filatelie" />
+
+There are streets named after Jan Kubiš in the cities of [[Prague 8|Prague]] (close to the [[Operation Anthropoid Memorial]]), [[Pardubice]], [[Tábor]], [[Třebíč]] and other places.<ref name="idnes">{{cite news|last1=ČTK|title=Před 100 lety se narodil výsadkář Kubiš. Kliďas, který zabil Heydricha|url=http://zpravy.idnes.cz/parasutista-kubis-se-narodil-pred-sto-lety-f25-/domaci.aspx?c=A130621_074831_domaci_skr|access-date=24 May 2017|work=Mladá fronta DNES|date=24 June 2013|language=cs}}</ref><ref name="ČT24">{{cite news|title=Kubiš: Hrdina v pouhých 29 letech|url=http://www.ceskatelevize.cz/ct24/domaci/1450416-kubis-hrdina-v-pouhych-29-letech|access-date=24 May 2017|work=ČT24|publisher=Czech TV|date=24 June 2013|language=cs}}</ref> In 2013 (100th anniversary of Kubiš's birth) a small memorial and museum was open in the house where Jan Kubiš was born. Since 2010 a National memorial and museum dedicated to all heroes related to the assassination of Heydrich is open in the crypt of [[Saints Cyril and Methodius Cathedral|Ss. Cyril and Methodius Cathedral]] in Prague.<ref>{{cite web|title=RODNÝ DŮM JANA KUBIŠE|url=http://obecdolnivilemovice.cz/rodny-dum-jana-kubise/|website=Dolní Vilémovice (official website of the village)|access-date=24 May 2017|language=cs}}</ref><ref name="vhu">{{cite web|title=Národní památník hrdinů heydrichiády|url=http://www.vhu.cz/muzea/ostatni-expozice/krypta/|website=VHU.cz|publisher=Military History Institute in Prague|access-date=24 May 2017|language=cs}}</ref>
+
+Unknown until after World War II, [[Karel Čurda]], the member of their squad who betrayed them to the Nazis, was coincidentally also buried at the cemetery. However, in 1990 the mass graves were excavated and a memorial site with symbolic gravestones was established instead.<ref>{{cite news |url=http://zpravy.ihned.cz/cesko/c1-55848560-cesky-narod-se-zrika-hrdinu-uznava-jen-mucedniky-a-obeti-rika-badatel-cvancara |title=Český národ se zříká hrdinů. Uznává jen mučedníky a oběti, říká badatel Čvančara |first=Jan |last=Pavec |date=25 May 2012 |newspaper=[[Hospodářské noviny]] |language=cs}}</ref> In 2009, a memorial was built at the place of the attack on Heydrich. Coinciding with the release of the film ''[[Anthropoid (film)|Anthropoid]]'', campaigners called for Kubiš's and Gabčík's bodies to be identified and exhumed from the mass-grave at the [[Ďáblice Cemetery]], Prague, and to be given a dignified burial fitting "the heroes of anti-Nazi resistance".<ref>{{cite news|last1=ČTK|title=Pohřebiště v Ďáblicích by mělo být prohlášeno národní památkou|url=http://www.tyden.cz/rubriky/domaci/pohrebiste-v-dablicich-by-melo-byt-prohlaseno-narodni-pamatkou_326873.html|access-date=29 December 2016|work=Týden.cz|date=10 December 2014|language=cs}}</ref><ref>{{cite news |url=https://www.thetimes.com/world/europe/article/fight-to-honour-heroes-who-killed-top-nazi-kz6r6p50l |title=Fight to honour heroes who killed top Nazi |first=David |last=Charter |newspaper=[[The Times]] |date=20 August 2016 |access-date=31 August 2016}}</ref>
+
+A memorial stone for Jan Kubiš and Jozef Gabčík can be found in the grounds of St John the Baptist Church in Ightfield (ref W9VR+FJ Whitchurch) on Google Maps.
+
+==Kubiš in film and fiction==
+Kubiš is portrayed by:
+* Rudolf Jelínek (1964) ''[[Atentát]]'' 
+* [[Timothy Bottoms]] (1975) ''[[Operation Daybreak]]'' 
+* Miroslav Rataj (1975) ''[[Sokolovo (film)|Sokolovo]]''
+* Patrik Staněk (2011) ''[[Lidice (film)|Lidice]]'' 
+* [[Jamie Dornan]] (2016) ''[[Anthropoid (film)|Anthropoid]]''<ref>{{cite news|url=https://www.telegraph.co.uk/films/2016/08/31/the-incredible-true-story-behind-world-war-two-film-anthropoid/|title=The incredible true story behind World War Two film Anthropoid |first= Rupert |last=Hawksley |newspaper=[[The Daily Telegraph]]|date=31 August 2016|access-date=31 August 2016}}</ref>
+* [[Jack O'Connell (actor)|Jack O'Connell]] (2017) ''[[The Man with the Iron Heart (film)|The Man with the Iron Heart]]''
+
+==See also==
+* [[Adolf Opálka]]
+
+==References==
+{{Reflist}}
+* {{cite book | last = MacDonald | first = Callum | year = 1998 | orig-year = 1989 | title = The Killing of Reinhard Heydrich: The SS 'Butcher of Prague' | publisher = Da Capo Press | location = New York | isbn = 978-0-306-80860-9 }}
+
+==Bibliography==
+{{refbegin}}
+* {{cite book
+  | last = Bryant
+  | first = Chad Carl
+  | year = 2007
+  | title = Prague in Black: Nazi Rule and Czech Nationalism
+  | publisher = Harvard University Press
+  | location = Cambridge, MA
+  | isbn = 978-0-674-02451-9
+  }}
+* {{cite book
+  | last1 = Burian
+  | first1 = Michal
+  | last2 = Knížek
+  | first2 = Aleš
+  | last3 = Rajlich
+  | first3 = Jiří
+  | last4 = Stehlík
+  | first4 = Eduard
+  | year = 2002
+  | title = Assassination: Operation ANTHROPOID, 1941–1942
+  | location=Prague
+  | publisher=Ministry of Defence of the Czech Republic
+  | isbn=978-8-07278-1-584
+  | ref = {{harvid|Burian et al.|2002}}
+}}
+* {{cite book
+  | last = Höhne
+  | first = Heinz
+  | author-link = Heinz Höhne
+  | year = 2000
+  | orig-year = 1969
+  | title = The Order of the Death's Head: The Story of Hitler's SS
+  | location = London
+  | publisher = Penguin
+  | isbn = 978-0-14-139012-3
+  }}
+* {{cite book
+  | last = Williams
+  | first = Max
+  | year = 2003
+  | title = Reinhard Heydrich: The Biography, Volume 2—Enigma
+  | publisher = Ulric Publishing
+  | location = Church Stretton
+  | isbn = 978-0-9537577-6-3
+  }}
+{{refend}}
+
+==External links==
+* {{cite news |url=http://www.praguemonitor.com/en/183/czech_national_news/12882/ |newspaper=[[Prague Daily Monitor]] |title=Experts find wartime paratroopers' grave |date=4 October 2007 |archive-url=https://web.archive.org/web/20071026034423/http://www.praguemonitor.com/en/183/czech_national_news/12882/ |archive-date=26 October 2007}}
+*{{cite web |url=http://www.dolnivilemovice.cz/fotogalerie/thumbnails.php?album=8 |title=Jan Kubiš's remembrance in Dolní Vilémovice |year=2007 |website=dolnivilemovice.cz |url-status=dead |archive-url=https://web.archive.org/web/20080412051930/http://www.dolnivilemovice.cz/fotogalerie/thumbnails.php?album=8 |archive-date=12 April 2008 }}
+*{{cite web |url=http://www.militaryclub.info/erika/kubis/kubis.html |title=Jan Kubiš's remembrance in Dolní Vilémovice 2003–2012 |website=Vojensko-historický klub Erika Brno |year=2014}}
+*{{cite web |url=http://www.lezaky-memorial.cz/en/memorial/memorial-site/history-of-the-hamlet-of-lezaky/ |title=History of the hamlet of Ležáky |website=Ležáky Memorial}}
+
+{{Czechoslovakia in World War Two}}
+{{Authority control}}
+
+{{DEFAULTSORT:Kubis, Jan}}
+[[Category:1913 births]]
+[[Category:1942 deaths]]
+[[Category:Czech resistance members]]
+[[Category:Czechoslovak assassins]]
+[[Category:Czechoslovak military personnel killed in World War II]]
+[[Category:Operation Anthropoid]]
+[[Category:People from the Margraviate of Moravia]]
+[[Category:People from Třebíč District]]
+[[Category:Recipients of the Czechoslovak War Cross 1939–1945]]
+[[Category:Recipients of the Queen's Commendation for Brave Conduct]]
+[[Category:Resistance members killed by Nazi Germany]]
+[[Category:Scouting and Guiding in the Czech Republic]]
+[[Category:Recipients of the Croix de Guerre 1939–1945 (France)]]

@@ -1,0 +1,67 @@
+{{Short description|Czech resistance fighter and Nazi collaborator (1911-1947)}}
+{{Infobox military person
+| name          = Karel Čurda
+| image         = Operace Anthropoid - Karel Čurda.jpg
+| image_upright = 0.8
+| caption       =
+| birth_date    = {{birth date|df=y|1911|10|10}}
+| death_date    = {{death date and age|df=y|1947|4|29|1911|10|10}}
+| birth_place   = {{ubl|[[Stará Hlína]], Austria-Hungary}} (now [[Třeboň]], Czech Republic)
+| death_place   = [[Pankrác Prison]], Prague, Czechoslovakia
+| burial_place  = [[Ďáblice cemetery]]
+| allegiance    = {{ubl| [[Czech resistance]]}} (until 1942) <br /> [[Nazi Germany]] (from 1942)
+| branch        = {{ubl|[[Czechoslovak Army]]|[[Czechoslovak government-in-exile]]}} (until 1942)
+| service_years = 
+| rank          = [[Sergeant Major]]
+| units         = ''[[Out Distance]]'' ([[Special Operations Executive|SOE]])
+| battles       = {{tree list}}
+* [[World War II]]
+** [[Operation Anthropoid]] (defected)
+{{tree list/end}}
+{{Infobox criminal
+| child           = yes
+| convictions     = [[Treason]]
+| known_for       =
+| trial           = 
+| penalty         = [[Capital punishment|Death]]
+| criminal_status = [[Executed]] by [[hanging]]
+| victims         = 
+| imprisoned      = [[Pankrác Prison]] 
+}} 
+}}
+'''Karel Čurda''' (10 October 1911 – 29 April 1947) was a [[Czech resistance]] fighter who later became a [[Collaboration with Nazi Germany and Fascist Italy|Nazi collaborator]] during [[World War II]]. He informed on the assassins of [[Reinhard Heydrich]], who were later all cornered and killed.
+
+==Wartime activities==
+A soldier of the [[Czechoslovak Army]] in exile, Čurda was parachuted into the [[Protectorate of Bohemia and Moravia|protectorate]] in 1942 as a member of the sabotage group ''[[Out Distance]]''. Later that year, he betrayed the Czechoslovak army agents responsible for the [[Assassination of Reinhard Heydrich|assassination]] of top [[Nazism|Nazi]] official [[Reinhard Heydrich]] in [[Prague]].<ref>[http://www.holocaustresearchproject.org/nazioccupation/heydrichkilling.html "The Assassination of Reinhard Heydrich"], holocaustresearchproject.org; accessed 1 January 2017.</ref> His reward was 10 million [[Bohemian and Moravian koruna|Kronen]] or 1 million [[Reichsmark]]s<ref>[https://www.youtube.com/watch?v=xNk7eD6Y7C8&t=2207s "Secrets of War: The Spy Who Betrayed Hitler"]</ref><ref>{{cite web | first = Carmelo | last = Lisciotto | url = https://www.holocaustresearchproject.org/nazioccupation/heydrichkilling.html | title = The Assassination of Reinhard Heydrich | publisher = The Holocaust Education & Archive Research Team | year = 2009 | access-date = 10 May 2018 }}</ref> and a new identity, "Karl Jerhot." He married a German woman and spent the rest of the war as a [[Gestapo]] collaborator.<ref>{{Cite web|date=7 June 2017|title= Jak dopadl největší zrádce Anthropoidu a českého odboje vůbec?|url= https://dvojka.rozhlas.cz/jak-dopadl-nejvetsi-zradce-anthropoidu-a-ceskeho-odboje-vubec-7462826|website=[[Czech Radio]]|access-date=15 February 2026|language=Czech}}</ref>
+
+==Execution==
+After the war, Čurda was tracked down and arrested. When asked in court how he could betray his comrades, he reportedly answered, "I think you would have done the same for 1 million marks."<ref>{{cite book |last1=MacDonald |first1=C. A. |title=The Killing of SS Obergruppenführer Reinhard Heydrich |date=1989 |publisher=Free Press |url=https://books.google.com/books?id=1H4iAQAAIAAJ&q=karel+%C4%8Durda+million+marks |language=en}}</ref> He was found guilty of [[treason]] and [[Hanging|hanged]] on 29 April 1947 at [[Pankrác Prison]], alongside fellow collaborator [[:cs:Viliam Gerik|Viliam Gerik]].<ref name="freelancestar">"[https://news.google.com/newspapers?id=TKQwAAAAIBAJ&sjid=1ooDAAAAIBAJ&pg=2765,2704934&dq=karel-%C4%8Durda&hl=en Czech Traitors Hanged Today]", ''[[The Free Lance–Star]]'', 29 April 1947.</ref>
+
+==Alternative theory==
+Modern Czech historian Jiří Plachý gave a different account of his personality and motives.<ref>{{cite web|url=https://zpravy.aktualne.cz/domaci/proc-zradil-karel-curda-historik-predlozil-nova-fakta/r~2d44572c5daf11e39c89002590604f2e/ |title=Proč zradil Karel Čurda? Historik předložil nová fakta |website=Zpravy.aktualne.cz |date=2013-12-05 |accessdate=2017-01-02}}</ref> According to research, Čurda stayed with his family in [[South Bohemian Region|South Bohemia]] in the immediate aftermath of the assassination. That put him under huge pressure as he knew the Nazis could wipe out his whole family or village, just as they had wiped out [[Lidice massacre|Lidice]] and [[Ležáky]]. It is posited that this was the key factor in his actions.<ref name="freelancestar" /><ref>[https://www.telegraph.co.uk/travel/destinations/europe/czechrepublic/738342/Trial-and-terror-in-a-by-gone-Prague.html "Trial and terror in a by-gone Prague"], 2007, ''[[The Daily Telegraph|The Telegraph]]''</ref>
+
+==Fictional depictions==
+In the film ''[[Operation Daybreak]]'' (1975), Čurda is portrayed by [[Martin Shaw]]. In ''[[Anthropoid (film)|Anthropoid]]'' (2016), he was portrayed by Jiří Šimek.<ref>[https://www.imdb.com/title/tt4190530/fullcredits?ref_=tt_cl_sm#cast "Full Cast & Crew"], [[IMDb]]</ref> In ''[[The Man with the Iron Heart (film)|The Man with the Iron Heart]]'' (2017), he was portrayed by [[Adam Nagaitis]].
+
+==See also==
+*[[Operation Anthropoid]]
+
+==References==
+{{Reflist}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Curda, Karel}}
+[[Category:1911 births]]
+[[Category:1947 deaths]]
+[[Category:Czech resistance members]]
+[[Category:Czechoslovak soldiers]]
+[[Category:Czechoslovak military personnel of World War II]]
+[[Category:Executed Czech collaborators with Nazi Germany]]
+[[Category:Executed Gestapo informants]]
+[[Category:Operation Anthropoid]]
+[[Category:People executed by the Third Republic of Czechoslovakia by hanging]]
+[[Category:People from Třeboň]]
+[[Category:People from the Kingdom of Bohemia]]
+
+{{CzechRepublic-mil-bio-stub}}

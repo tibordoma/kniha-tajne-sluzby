@@ -1,0 +1,58 @@
+{{Short description|Czech general (1896–1942)}}
+{{Multiple issues|
+{{Expand Czech|topic=bio|date=January 2013}}
+{{Expand Esperanto|topic=bio|date=January 2013}}
+{{Expand Slovak|topic=bio|date=January 2013}}
+}}
+{{Infobox commander
+| name          = Josef Mašín
+| image         = General Masin.jpg
+| caption       = Pre-war portrait of Josef Mašín
+| birth_date    = {{birth date|1896|08|26|df=y}}
+| birth_place   = [[Lošany]], [[Kingdom of Bohemia|Bohemia]], [[Austria-Hungary]]
+| death_date    = {{death date and age|1942|06|30|1896|08|26|df=y}}
+| death_place   = [[Prague]], [[Protectorate of Bohemia and Moravia]]
+| service_years = 1915–1920/1922–1939
+| rank          = [[Lieutenant Colonel]], [[Major General]] [[wikt:in memoriam|i.m.]]
+| battles       = {{tree list}}
+* [[World War I]]
+** [[Battle of Zborov (1917)|Battle of Zborov]]
+** [[Battle of Bakhmach]]
+*[[Russian Civil War]]
+*[[World War II]]
+{{tree list/end}}
+}}
+'''Josef Mašín''' (26 August 1896 – 30 June 1942) was an army officer of [[Czechoslovakia]] and member of the [[Resistance in the Protectorate of Bohemia and Moravia|Czech underground resistance]] against the [[Nazism|Nazis]]. He was the father of [[Josef and Ctirad Mašín]] and [[Zdena Mašínová Jr.]]
+
+==Biography==
+Josef Mašín was born in [[Lošany]] in [[Bohemia]]. He was a member of the [[Czechoslovak Legions]] fighting in Russia (1916–1921) and later an officer in the [[Czechoslovak Army]] (commander of an artillery regiment). After the [[occupation of Czechoslovakia]] by Nazi Germany he, together with [[Josef Balabán]] and [[Václav Morávek]], formed a resistance group concentrated on intelligence gathering and sabotage. 
+
+While more resistance groups existed, this one, aptly named ''[[Three Kings (Czech antinazi resistance)|Three Kings]]'', is the most known among the Czech Republic.
+
+Mašín was captured by the [[Gestapo]] on 13 May 1941. After being tortured, he twice attempted suicide. As part of the German retaliatory measures for the assassination of [[Reinhard Heydrich]] he was shot and killed, aged 45. His body was disposed of at [[Strašnice Crematorium]].<ref>{{cite web |url=https://www.idnes.cz/zpravy/domaci/riskoval-zivot-tajne-zapisoval-jmena-obeti-nacistu-ted-o-tom-promluvil.A090109_085729_domaci_jw|title=Riskoval život, tajně zapisoval jména obětí nacistů. Teď o tom promluvil|work=iDNES.cz|language=cs|date=2009-01-09|access-date=2025-01-20}}</ref> His wife was imprisoned for several months.
+
+After the war, Josef Mašín received a posthumous promotion to brigadier general. His sons – then 13 and 15 years old – got Medals for "personal bravery during the war" from president [[Edvard Beneš]].
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+*[https://video.aktualne.cz/dvtv/masin-duch-naroda-je-postizen-nadvladou-komunistu-nikdy-jsem/r~9613c6fa31f111e88560ac1f6b220ee8/ Interview with Josef Mašín] in DVTV {{in lang|cs}}
+
+{{Czechoslovakia in World War Two}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Masin, Josef}}
+[[Category:1896 births]]
+[[Category:1942 deaths]]
+[[Category:People from Kolín District]]
+[[Category:People from the Kingdom of Bohemia]]
+[[Category:Generals of Czechoslovakia]]
+[[Category:Czechoslovak Legion personnel]]
+[[Category:Czech resistance members]]
+[[Category:Resistance members killed by Nazi Germany]]
+[[Category:People executed at Kobylisy Shooting Range]]
+[[Category:Recipients of the Milan Rastislav Stefanik Order]]
+[[Category:Executed military leaders]]
