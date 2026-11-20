@@ -33,7 +33,13 @@ Muž, ktorého Moskva poslala do Tokia, mal za sebou nezvyčajný život. Richar
 
 #do-slovnika("GRU")[sovietska (dnes ruská) vojenská rozviedka, podriadená generálnemu štábu armády; samostatná od politickej tajnej služby NKVD a neskôr KGB.]
 
-Do Japonska prišiel cez Berlín, kde si zaobstaral miesto korešpondenta _Frankfurter Zeitung_, a v septembri 1933 vystúpil z lode v Jokohame. Ako zástupca najprestížnejších nemeckých novín sa rýchlo stal najvýznamnejším nemeckým novinárom v krajine. Vstúpil do nacistickej strany a hral nacistu tak dôsledne, že ho jeden japonský novinár opísal ako „typického, chvastavého, arogantného nacistu, prchkého a pijúceho“. Moskva mu zakázala styk s japonskými komunistami aj so sovietskym veľvyslanectvom. Jeho sieť bola malá: radista Max Clausen, novinár Branko Vukelić, ktorý písal pre francúzsky časopis, japonský novinár Jotoku Mijagi a predovšetkým Hocumi Ozaki, uznávaný novinár, ktorý sa stal poradcom premiéra Fumimara Konoeho a odpisoval pre Sorgeho tajné dokumenty.
+Do Japonska prišiel cez Berlín, kde si zaobstaral miesto korešpondenta _Frankfurter Zeitung_, a v septembri 1933 vystúpil z lode v Jokohame. Ako zástupca najprestížnejších nemeckých novín sa rýchlo stal najvýznamnejším nemeckým novinárom v krajine (obrázok~@fig:sorge-preukaz). Vstúpil do nacistickej strany a hral nacistu tak dôsledne, že ho jeden japonský novinár opísal ako „typického, chvastavého, arogantného nacistu, prchkého a pijúceho“. Moskva mu zakázala styk s japonskými komunistami aj so sovietskym veľvyslanectvom. Jeho sieť bola malá: radista Max Clausen, novinár Branko Vukelić, ktorý písal pre francúzsky časopis, japonský novinár Jotoku Mijagi a predovšetkým Hocumi Ozaki, uznávaný novinár, ktorý sa stal poradcom premiéra Fumimara Konoeho a odpisoval pre Sorgeho tajné dokumenty.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch13/13-01-sorge-preukaz.jpg", width: 70%),
+  caption: [Preukaz zahraničného korešpondenta, ktorý Richardovi Sorgemu vydal japonský Informačný úrad v júli 1941. Voľné dielo],
+) <fig:sorge-preukaz>
 
 Sorgeho najlepším zdrojom však bolo nemecké veľvyslanectvo. Spriatelil sa s nemeckým dôstojníkom Eugenom Ottom, a keď sa Ott v roku 1938 stal veľvyslancom, raňajkoval s ním každé ráno a rozoberali spolu nemecko-japonské vzťahy (obrázok~@fig:ranajky-ai). Sorge poznal Japonsko oveľa lepšie ako diplomati a tí ho pokladali za najlepšieho odborníka v meste. Niektoré správy, ktoré Ott posielal do Berlína, vraj písal Sorge sám, a Ott ho dokonca používal ako kuriéra s tajnými správami pre nemecké konzuláty v Ázii.
 
@@ -129,7 +135,13 @@ K tomu sa pridalo to, ako sa s Magic zaobchádzalo. Rozlúštené správy nosil 
 
 == „AF má nedostatok vody“
 
-Po Pearl Harbor japonské námorníctvo vysielalo oveľa viac a americkí, britskí a holandskí lúštitelia postupne prenikli do kódu JN-25. Najdôležitejšie pracovisko bolo na Havaji: stanica HYPO v pivnici starej administratívnej budovy v Pearl Harbor. Viedol ju komandér Joseph Rochefort. Do námorníctva vstúpil ako sedemnásťročný bez maturity, a keď si niekto všimol, ako rád lúšti krížovky a hrá bridž, poslali ho na kurz lúštenia. Potom strávil tri roky v Japonsku, aby sa naučil po japonsky. V roku 1942 bol jedným z mála ľudí v námorníctve, ktorí ovládali japončinu aj lúštenie. V pivnici často pracoval celé dni bez prestávky, v župane a papučiach.
+Po Pearl Harbor japonské námorníctvo vysielalo oveľa viac a americkí, britskí a holandskí lúštitelia postupne prenikli do kódu JN-25. Najdôležitejšie pracovisko bolo na Havaji: stanica HYPO v pivnici starej administratívnej budovy v Pearl Harbor. Viedol ju komandér Joseph Rochefort (obrázok~@fig:rochefort). Do námorníctva vstúpil ako sedemnásťročný bez maturity, a keď si niekto všimol, ako rád lúšti krížovky a hrá bridž, poslali ho na kurz lúštenia. Potom strávil tri roky v Japonsku, aby sa naučil po japonsky. V roku 1942 bol jedným z mála ľudí v námorníctve, ktorí ovládali japončinu aj lúštenie. V pivnici často pracoval celé dni bez prestávky, v župane a papučiach.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch13/13-03-rochefort.jpg", width: 42%),
+  caption: [Joseph Rochefort, šéf stanice HYPO v Pearl Harbor. Námorníctvo USA, voľné dielo],
+) <fig:rochefort>
 
 #do-slovnika("analýza prevádzky")[spravodajská metóda, ktorá zisťuje informácie z rádiovej prevádzky bez jej rozlúštenia: kto komu vysiela, koľko, odkiaľ a kedy; prudký nárast správ často prezradí chystanú operáciu.]
 
@@ -139,7 +151,13 @@ Na jar 1942 sa v japonských správach začal objavovať nový cieľ označený 
   Ste lúštiteľ v Pearl Harbor v máji 1942. V japonských správach sa opakuje cieľ AF a vy ste presvedčení, že je to Midway, no Washington to spochybňuje a admirál potrebuje istotu, kam pošle posledné lietadlové lode. Rozlúštiť AF priamo neviete. Ako by ste Japoncov prinútili, aby vám sami prezradili, čo AF znamená?
 ]
 
-Riešenie vymyslel jeden z Rochefortových ľudí, Jasper Holmes. Posádka na Midway dostala podmorským káblom, ktorý Japonci nemohli odpočúvať, pokyn, aby nešifrovaným rádiovým hlásením oznámila, že jej vybuchlo zariadenie na odsoľovanie morskej vody a dochádza jej pitná voda. Admirál Chester Nimitz, veliteľ tichomorskej flotily, súhlasil. Japonci hlásenie zachytili a o niekoľko hodín vysielali vlastnú šifrovanú správu: „AF hlási problémy s vodou“ a pokyn naložiť na lode navyše odsoľovacie zariadenia. Lúštitelia z HYPO ju rozlúštili a mali svoju odpoveď. Z toho istého hlásenia sa navyše dozvedeli, že útok príde pred polovicou júna.
+Riešenie vymyslel jeden z Rochefortových ľudí, Jasper Holmes. Posádka na Midway dostala podmorským káblom, ktorý Japonci nemohli odpočúvať, pokyn, aby nešifrovaným rádiovým hlásením oznámila, že jej vybuchlo zariadenie na odsoľovanie morskej vody a dochádza jej pitná voda. Admirál Chester Nimitz, veliteľ tichomorskej flotily, súhlasil. Japonci hlásenie zachytili a o niekoľko hodín vysielali vlastnú šifrovanú správu: „AF hlási problémy s vodou“ a pokyn naložiť na lode navyše odsoľovacie zariadenia. Lúštitelia z HYPO ju rozlúštili a mali svoju odpoveď (obrázok~@fig:hypo-ai). Z toho istého hlásenia sa navyše dozvedeli, že útok príde pred polovicou júna.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch13/13-13-hypo-ai.jpg", width: 100%),
+  caption: [Ako to mohlo vyzerať: v pivnici stanice HYPO v Pearl Harbor pracujú v máji 1942 lúštitelia a operátori strojov na diernych štítkoch nad japonskými správami. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:hypo-ai>
 
 V posledných májových dňoch rozlúštila HYPO dosť správ na to, aby poznala japonský plán vo veľkej časti, hoci nie celý. Nimitz sa rozhodol riskovať. Japonská flotila pod velením admirála Isoroku Jamamota rátala s tým, že prekvapí Midway a americké lietadlové lode, ktoré by prišli na pomoc z Havaja, potom zničí. Namiesto toho na ňu už čakali americké lietadlové lode, ktoré Nimitz poslal k Midway vopred. V bitke od 4. do 7. júna 1942 prišlo Japonsko o štyri lietadlové lode a okolo tritisíc mužov, Američania o lietadlovú loď Yorktown a okolo tristo mužov. Bitka pri Midway sa pokladá za bod obratu vojny v Tichomorí.
 
@@ -183,7 +201,13 @@ Námorná pechota naverbovala prvých dvadsaťdeväť Navajov a s nimi vznikol k
   TSIN-TLITI je _match_, teda M, TKIN je _ice_, I, BE je _deer_, D, GLOE-IH je _weasel_, W, WOL-LA-CHEE je _ant_, A, a TSAH-AS-ZIH je _yucca_, Y. Výsledok je MIDWAY. Japonský odpočúvač by však túto tabuľku nemal. Počul by len rýchlo vyslovené navajské slová, ktorých výslovnosť sa nedala zachytiť písmom, a nevedel by, že každé slovo treba najprv preložiť do angličtiny a až potom z neho vziať prvé písmeno. To bola sila kódu: nebol v knihe, ale v ľuďoch.
 ]
 
-Navajskí rádisti slúžili vo všetkých šiestich divíziách námornej pechoty v Tichomorí a bolo ich spolu štyristo až päťsto. Pri Iwodžime vo februári 1945 mal signálny dôstojník 5. divízie Howard Connor šesť navajských rádistov, ktorí počas prvých dvoch dní bitky nepretržite odovzdali a prijali vyše osemsto správ bez jedinej chyby. Connor neskôr povedal: „Nebyť Navajov, námorná pechota by Iwodžimu nikdy nedobyla.“ Ich služba mala aj temnú stránku. Vlastní vojaci si ich občas zamenili s Japoncami a niekoľkých zajali, a tak niektorí dostali osobných strážcov. Podľa jedného z rádistov mali strážcovia aj tajný rozkaz: ak by mal rádista padnúť do zajatia, mali ho zastreliť, aby nevyzradil kód. Nikdy k tomu nedošlo.
+#figure(
+  placement: auto,
+  image("../obrazky/ch13/13-04-navajo.jpg", width: 75%),
+  caption: [Navajskí rádisti námornej pechoty na Saipane v roku 1944. Národný archív USA, voľné dielo],
+) <fig:navajo>
+
+Navajskí rádisti (obrázky~@fig:navajo-ai a~@fig:navajo) slúžili vo všetkých šiestich divíziách námornej pechoty v Tichomorí a bolo ich spolu štyristo až päťsto. Pri Iwodžime vo februári 1945 mal signálny dôstojník 5. divízie Howard Connor šesť navajských rádistov, ktorí počas prvých dvoch dní bitky nepretržite odovzdali a prijali vyše osemsto správ bez jedinej chyby. Connor neskôr povedal: „Nebyť Navajov, námorná pechota by Iwodžimu nikdy nedobyla.“ Ich služba mala aj temnú stránku. Vlastní vojaci si ich občas zamenili s Japoncami a niekoľkých zajali, a tak niektorí dostali osobných strážcov. Podľa jedného z rádistov mali strážcovia aj tajný rozkaz: ak by mal rádista padnúť do zajatia, mali ho zastreliť, aby nevyzradil kód. Nikdy k tomu nedošlo.
 
 Navajský kód je jediný hovorený vojenský kód, ktorý nikdy nikto nerozlúštil. Rádisti však o svojej službe nesmeli hovoriť, pretože kód zostal utajený až do roku 1968. Prezident Ronald Reagan vyhlásil v roku 1982 deň navajských rádistov a zákon z decembra 2000 udelil prvým dvadsiatim deviatim Zlatú medailu Kongresu a ostatným strieborné. V júli 2001 ju prezident George W. Bush odovzdal štyrom pôvodným rádistom, ktorí sa toho dožili. Navajovia neboli jediní. Už v roku 1918 vysielali vo Francúzsku v svojich jazykoch Čerokíovia a Čoktavovia a za druhej svetovej vojny odovzdávali správy po komančsky americkí vojaci pri vylodení v Normandii.
 
