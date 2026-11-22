@@ -188,3 +188,7 @@
 
 ## [2026-11-20] lint | Wiki Častí I – III
 - Odkazy a index v poriadku; opravené fakty po starom (McCarthy, Mijagi, Welrod, prepojovacia doska, Redl, Stuartovná), stavy kapitol 2 – 13 v stránkach a indexe, doplnené riadky „Súvisiace stránky“ a odkazy späť. Správa [[kontroly/lint-2026-11-20]]. Text knihy bez zmien.
+
+## [2026-11-22] kapitola | Kap. 14 Atómoví špióni a Venona napísaná – Časť IV sa začala
+- Autor schválil plán a poslal 3 AI ilustrácie. Rešerš: Gouzenko, Fuchs, Gold (FBI Famous Cases – Santa Fe, Jell-O), Hall, Koval, Greenglass, Nunn May, Venona (Grabeelová, Gardner, Lamphere, Weisband), Rosenbergovci, RDS-1, sovietsky program, Jáchymov, Oppenheimer; nové stránky wiki pripady/gouzenko-1945, atomova-spionaz, rosenbergovci, technika/venona, pramene/kap14-pramene.
+- typst/kapitoly/ch14.typ, #part Studená vojna v main.typ, mapa 14.1, 5 fotografií z Commons (2 ako náhľady 500 px pre 429), úloha 14.1 prepočítaná. Kniha 277 strán, bez varovaní.

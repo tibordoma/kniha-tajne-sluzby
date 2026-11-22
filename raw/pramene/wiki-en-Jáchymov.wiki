@@ -1,0 +1,213 @@
+{{For|other places called Joachimsthal|Joachimsthal (disambiguation)}}
+{{Use dmy dates|date=July 2026}}
+{{Infobox settlement
+| name                   = Jáchymov
+| other_name             = 
+| type                   = [[Obec|Town]]
+<!-- images -->
+| image                  = Jáchymov 2016 a.jpg
+| caption                = Upper Jáchymov
+| image_flag             = Flag of Jáchymov.svg
+| image_shield           = Jáchymov_znak2.png
+<!-- location -->
+| subdivision_type       = Country
+| subdivision_name       = {{CZE}}
+| subdivision_type1      = [[Regions of the Czech Republic|Region]]
+| subdivision_name1      = [[Karlovy Vary Region|Karlovy Vary]]
+| subdivision_type2      = [[Districts of the Czech Republic|District]]
+| subdivision_name2      = [[Karlovy Vary District|Karlovy Vary]]
+<!-- maps and coordinates -->
+| image_map              = 
+| map_caption            = 
+| pushpin_map            = Czech Republic
+| pushpin_relief         = 1
+| pushpin_caption        = Location in the Czech Republic
+| coordinates            = {{coord|50|21|58|N|12|55|24|E|display=inline,title}}
+| coordinates_footnotes  = 
+<!-- government type, leaders -->
+| leader_title           = Mayor
+| leader_name            = Jiří Kaucký
+<!-- established -->
+| established_title      = Founded
+| established_date       = 1516
+<!-- area -->
+| area_footnotes         = 
+| area_total_km2         = 50.77
+<!-- elevation -->
+| elevation_footnotes    = 
+| elevation_m            = 672
+<!-- population -->
+| population_as_of       = 2026-01-01
+| population_footnotes   = <ref>{{cite web |title=Population in municipalities as at 1. 1.|url=https://data.csu.gov.cz/datastat/data/VYBER/OBY02AT02|work=DataStat|publisher=[[Czech Statistical Office]]|date=2026-05-18}}</ref>
+| population_total       = 2248
+| population_density_km2 = auto
+<!-- time zone(s) -->
+| time_zone1             = [[Central European Time|CET]]
+| utc_offset1            = +1
+| time_zone1_DST         = [[Central European Summer Time|CEST]]
+| utc_offset1_DST        = +2
+<!-- postal codes, area code -->
+| postal_code_type       = Postal codes
+| postal_code            = 362 51, 363 01
+| area_code_type         = 
+| area_code              = 
+<!-- website, footnotes -->
+| website                = {{URL|https://www.mestojachymov.cz/}}
+| footnotes              = {{Infobox UNESCO World Heritage Site
+| child    = yes
+| part_of  = [[Ore Mountain Mining Region|Erzgebirge/Krušnohoří Mining Region]]
+| ID       = 1478-018
+| year     = 2019
+| criteria = {{UNESCO WHS type|(ii)(iii)(iv)}}(ii)(iii)(iv)
+}}
+}}
+'''Jáchymov''' ({{IPA|cs|ˈjaːxɪmof}}; {{langx|de|Sankt Joachimsthal}} or ''Joachimsthal'') is a [[spa town]] in [[Karlovy Vary District]] in the [[Karlovy Vary Region]] of the [[Czech Republic]]. It has about 2,200 inhabitants. The town is located in the [[Ore Mountains]].
+
+Jáchymov has a long mining tradition, thanks to which it used to be the second most populous town in the [[Kingdom of Bohemia]] in 1534. At first silver was mined here. The silver {{lang|de|Joachimsthaler}} coins minted here since the 16th century gave their name to the [[Thaler]] and the [[dollar]]. After the [[Wieliczka Salt Mine]] ceased industrial exploitation in 2007, the Svornost mine (1525) became the oldest mine still in use in Europe. It was also the first (and for a long time the only) place in the world where [[radium]] was mined.
+
+The mining cultural landscape of Jáchymov is a [[UNESCO]] [[World Heritage Site]] as a part of the [[Ore Mountain Mining Region]]. The historic centre of the town is well preserved and protected as an [[Cultural monument (Czech Republic)#Monument zones|urban monument zone]].
+
+==Administrative division==
+Jáchymov consists of five municipal parts (in brackets population according to the 2021 census):<ref>{{cite web |title=Public Census 2021 – basic data|url=https://vdb.czso.cz/vdbvo2/faces/en/index.jsf?page=vystup-objekt-parametry&z=T&f=TABULKA&sp=A&skupId=4690&katalog=33475&pvo=SLD21043-CO|work=Public Database|publisher=[[Czech Statistical Office]]|language=cs|date=2022}}</ref>
+{{div col|colwidth=12em}}
+*Jáchymov (1,853)
+*Mariánská (230)
+*Nové Město (52)
+*Suchá (69)
+*Vršek (3)
+{{div col end}}
+
+==Etymology==
+The town was founded in a nameless valley called in German just ''Thal'' (i.e. "valley"). Later it was named ''Sankt Joachimsthal'' after Saint [[Joachim]], meaning "Saint Joachim's Valley". It later developed into the Czech name Jáchymov.<ref name=tolar>{{cite web |title=Po stopách jáchymovského tolaru|url=https://zivykraj.cz/zajimave-vylety/po-stopach-jachymovskeho-tolaru/|publisher=Živý kraj|language=cs|date=2020-02-14|access-date=2022-06-17}}</ref>
+
+==Geography==
+Jáchymov is located about {{convert|15|km|0}} north of [[Karlovy Vary]], on the border with [[Germany]]. It lies in the [[Ore Mountains]]. The municipal territory includes the summit of the highest mountain of the whole mountain range, [[Klínovec]] at {{convert|1244|m}}, and the third largest mountain, [[Božídarský Špičák]] at {{convert|1115|m|abbr=on}}. The town proper is situated in a valley at an altitude of {{convert|733|m|abbr=on}} above sea level.
+
+==History==
+[[File:Fotothek df tg 0007851 Bergbau ^ Bergwerk ^ Silberbergbau.jpg|thumb|160px|Silver mining in Jáchymov, 1548]]
+[[File:Bohemia, Joachimsthaler 1525 Electrotype Copy. VF. Obverse..jpg|140px|thumb|''Jáchymovský tolar'', obverse picturing St. Joachim (1525)]]
+[[File:Jáchymov těžní věž dolu Svornost srpen 2019 (2).jpg|thumb|Svornost Mine, the oldest mine still in use in Europe]]
+[[File:Jáchymov, náměstí.JPG|thumb|The square Náměstí Republiky]]
+
+===16th–17th centuries===
+In 1512, [[silver]] was found in the area. The village of Jáchymov was founded by Steffan Schlick in 1516 under its German name ''Joachimsthal''. The silver caused the population to grow rapidly, and made the Counts of Schlick, whose possessions included the town, one of the richest families in [[Bohemia]]. In 1528, [[Ferdinand I, Holy Roman Emperor|Ferdinand I]] seized the right of mining, and the Schlick family lost their profitable business.<ref name=tolar/><ref name=zk>{{cite web |title=Jáchymov|url=https://zivykraj.cz/zajimave-vylety/jachymov/|publisher=Živý kraj|language=cs|access-date=2022-06-17}}</ref>
+
+Since 1520, the Schlicks had silver coins minted, which were called ''[[Joachimsthaler]]s''. They became known in German as ''[[Thaler]]'' and as [[tolar]] in Czech, which via the Dutch {{lang|nl|daalder}} or {{lang|nl|daler}} is the etymological origin of the currency name "[[dollar]]".<ref>{{cite web |last=Anderson|first=Hepzibah|title=The Curious Origins of the Dollar|url=http://www.bbc.com/capital/story/20190528-the-curious-origin-of-the-symbol|publisher=BBC|date=2019-05-28|access-date=2019-05-28}}</ref><ref>{{cite web |title=Welcome to Jáchymov: the Czech town that invented the dollar|url=https://www.bbc.com/travel/article/20200107-welcome-to-jchymov-the-czech-town-that-invented-the-dollar|publisher=[[BBC]]|date=2020-01-08|access-date=2020-01-09}}</ref>
+
+The fame of Jáchymov for its ore mining and smelting works attracted the scientific attention of the doctor Georg Bauer (better known by the Latin form of his name, [[Georgius Agricola]]) in the late 1527–1531, who based his pioneering [[Metallurgy|metallurgical]] studies on his observations made here.<ref name=agricola>{{cite web |title=Spa Center Agricola|url=https://www.laznejachymov.cz/en/Agricola/|publisher=Léčebné lázně Jáchymov a.s.|access-date=2022-01-13|archive-date=2022-01-13|archive-url=https://web.archive.org/web/20220113093109/https://www.laznejachymov.cz/en/Agricola/|url-status=dead}}</ref>
+
+In 1534, Jáchymov was the second most populous town in the [[Kingdom of Bohemia]] with about 20,000 people, behind Prague.<ref name=zk/>
+
+In 1523, the [[Protestant Reformation]] began. In the [[Schmalkaldic War]] (1546–1547) Jáchymov was occupied for a time by [[Saxon]] troops. When in 1621 the [[Counter-Reformation]] and re-Catholicisation took effect in the town, many [[Lutheranism|Lutheran]] citizens and people from the mountains migrated to nearby [[Saxons|Saxon]] [[White Serbia]].<ref>{{cite journal |last=Vytlačil|first=Lukáš M.|author-link=Lukáš M. Vytlačil|title=Příběh renesančního Jáchymova [The Story of renaissance Jáchymov]|url=https://www.academia.edu/30089312/P%C5%99%C3%ADb%C4%9Bh_renesan%C4%8Dn%C3%ADho_J%C3%A1chymova_The_story_of_renaissance_J%C3%A1chymov_|journal=Evagelicus|year=2017|location=Prague|pages=42-45|language=cs}}</ref> The war, plus the lack of pumps needed to remove water from the deep mines, made it unable to compete with cheap [[Global silver trade from the 16th to 19th centuries|Spanish silver]] from the Spanish American colonies.<ref name=":0">{{cite journal |last=Habashi|first=Fathi|title=Uranium in the History of Medicine|url=https://irispublishers.com/ctcms/fulltext/uranium-in-the-history-of-medicine.ID.000505.php|journal=Current Trends in Clinical & Medical Sciences|date=2019-06-12|volume=1|issue=1|doi=10.33552/CTCMS.2019.01.000505|doi-access=free}}</ref>
+
+===18th–20th centuries===
+In the late 18th century, with Jáchymov's population shrinking due to the decline of silver mining, [[Martin Heinrich Klaproth]] discovered that [[pitchblende]], a uranium-rich ore common in the area and long thought to be worthless, could be used to give glass a brilliant yellow colour with green fluorescence. This changed the town's economic fortunes. Klaproth discovered a new element in 1781 and named it "[[uranium]]".<ref name=":0" />
+
+In 1851, [[Adolf Patera]] found a procedure for preparing "uranium yellow" pigment. A plant was built in 1854 next to the silver smelting factories to process pitchblende into pigment, which was kept secret to protect the monopoly of Bohemian glass manufacturers.<ref name=":0" />
+
+In the 18th century, mining was significant in the town. In addition to [[silver ore]], other ores were mined here: [[nickel]], [[bismuth]], [[lead]], [[arsenic]] and [[cobalt]], and near the town also [[tin]]. In the 19th century, uranium ore was also extracted in Jáchymov.<ref>{{cite web |title=Historie města|url=https://www.mestojachymov.cz/mesto/historie-mesta/|publisher=Jáchymov|language=cs|access-date=2024-02-29}}</ref>
+
+There were also other industries than mining: in 1856 and 1860, a uranium paint factory and a [[tobacco]] factory were opened. In 1873, the town was badly damaged by a large fire and lost its face.<ref>{{cite web |title=Významné jáchymovské letopočty|url=https://www.mestojachymov.cz/mesto/historie-mesta/vyznamne-jachymovske-letopocty/|publisher=Jáchymov|language=cs|access-date=2024-02-29}}</ref> Since the silver operation was also unprofitable, the government of the Austrian Empire decided to close all mines. The town was about to become a ghost town again. At the end of the 19th century, Becquerel discovered that uranyl potassium sulfate could fog photographic papers wrapped inside opaque paper. [[Marie Curie|Marie Skłodowska-Curie]] and [[Pierre Curie]] believed this to be a new element, more radioactive than uranium. The Austrian government sent 100 kg of the waste material from the Joachimsthal uranium-based pigment factory to the Curies, and they discovered [[uraninite]] containing the element [[radium]].<ref name=":0" /> Until [[World War I]], this was the foremost source of radium in the world.<ref>{{cite book |last=Heinrich|first=E. Wm.|title=Mineralogy and Geology of Radioactive Raw Materials|date=1958|publisher=McGraw-Hill Book Company, Inc.|location=New York|page=283}}</ref> In 1929, Dr. Löwy of Prague discovered that "mysterious emanations" in the mine led to a form of [[cancer]]. Ventilation and watering measures were introduced, miners were given higher pay and longer vacations, but death rates remained high.<ref>{{cite book |last=Wiskemann|first=Elizabeth|year=1938|title=Czechs and Germans|url=https://archive.org/details/in.ernet.dli.2015.509024}}</ref>
+
+Following the [[Munich Agreement]] in 1938, Jáchymov was annexed by [[Nazi Germany]] and administered as part of the [[Reichsgau Sudetenland]]. Most of the [[Expulsion of Germans from Czechoslovakia|German population was expelled]] in 1945–1946 according to the [[Beneš decrees]].
+
+====Uranium mining====
+Jáchymov was one of the first places of the world where [[uranium mining]] began.<ref name=ct>{{cite web |title=Věda a historie není nuda: uran, uranové doly, expozice, pracovní lágry a naučné stezky|url=https://www.kudyznudy.cz/aktuality/veda-a-historie-neni-nuda-uran-uranove-doly-expozi|publisher=CzechTourism|language=cs|access-date=2025-07-09}}</ref> Mining in uranium mines took place here from 1856.<ref name=zb>{{cite web |title=Jak se v Jáchymově dobýval uran|url=https://www.zdarbuh.cz/reviry/jd/jak-se-v-jachymove-dobyval-uran/|work=ZdařBůh.cz|language=cs|access-date=2025-07-09}}</ref> From 1939, uranium was mined for nuclear projects of Nazi facilities. It was proven that the uranium mined here was used in the [[German nuclear weapons program]] in their ultimately unsuccessful quest to build a [[nuclear reactor]].<ref>{{cite web |title="Heisenberg-Würfel" verrät Details über Hitlers Atomprogramm|url=https://www.spiegel.de/wissenschaft/mensch/nuklear-forensik-heisenberg-wuerfel-verraet-details-ueber-hitlers-atomprogramm-a-614227.html|work=[[Der Spiegel (website)|Der Spiegel]]|language=de|date=2009-03-19|access-date=2022-01-06}}</ref>
+
+In times of Nazi occupation and Communism, large [[Labor camp|prison camp]]s were established in the town and around it. Uranium mining began on a large scale after World War II, when the consumption for the production of nuclear weapons and later for the production of electricity in nuclear power plants increased. A total of 7,500 tonnes of uranium ore were mined here, 6,900 of which in the years 1946–1964. Almost all the uranium from Jáchymov was exported to the Soviet Union. In the 1950s, Czechoslovakia became one of the largest producer of uranium in the world, but it caused death of many involuntary miners. The labor camps for uranium mines mainly employed prisoners of war, forcibly recruited citizens of Czechoslovakia from the Sudetenland, political prisoners and opponents of the [[History of Czechoslovakia (1948–1989)|communist regime]]. At the peak of mining in 1955, over 46,000 people worked here, 20% of whom were involuntary (but the number of involuntary workers in 1953 exceeded 34%). Uranium mining ceased in 1964.<ref name=ct/><ref name=zb/>
+
+==Demographics==
+{{historical populations
+|align=none|cols=3
+|1869|6668
+|1880|6709
+|1890|7133
+|1900|7487
+|1910|7627
+|1921|7173
+|1930|7404
+|1950|6659
+|1961|4608
+|1970|3289
+|1980|3375
+|1991|2716
+|2001|2830
+|2011|2838
+|2021|2207
+|source=Censuses<ref>{{cite web |title=Historický lexikon obcí České republiky 1869–2011|url=https://csu.gov.cz/produkty/historicky-lexikon-obci-1869-az-2015|publisher=[[Czech Statistical Office]]|language=cs|date=2015-12-21}}</ref><ref>{{cite web |title=Population Census 2021: Population by sex|url=https://vdb.czso.cz/vdbvo2/faces/en/index.jsf?page=vystup-objekt-parametry&z=T&f=TABULKA&sp=A&skupId=4429&katalog=33515&pvo=SLD21001-OB-OK|work=Public Database|publisher=[[Czech Statistical Office]]|date=2021-03-27}}</ref>}}
+
+==Spa==
+[[File:Jachymov Aquacentrum Agricola.jpg|thumb|Agricola Spa Centre]]
+[[File:Lázeňský dům Radium Palace, Jáchymov.jpg|thumb|Radium Palace Hotel]]
+In 1864, a spring of [[radon]]-rich water was discovered in Jáchymov. The world's first radon [[spa]] was founded in Jáchymov in 1906, joining the existing spas of the region such as [[Karlovy Vary]], [[Františkovy Lázně]] and [[Mariánské Lázně]].<ref name=cro>{{cite web |title=Jáchymov – the oldest radon spa in the world|url=https://english.radio.cz/best-spas-czech-republic-8721557/5|publisher=[[Czech Radio]]|date=2021-07-30|access-date=2023-07-26}}</ref><ref name=water>{{cite web |title=Radonová voda aktivuje imunitní systém|url=https://www.nase-voda.cz/radonova-voda-aktivuje-imunitni-system/|publisher=Naše voda|language=cs|date=2021-07-14|access-date=2023-07-26}}</ref>
+
+The facility offers treatments for a range of medical conditions, based on the controversial theory of [[radiation hormesis]]. The treatments offered cover a range of neurological disorders and skin diseases, as well as various musculoskeletal conditions such as [[osteoarthritis]] and [[ankylosing spondylitis]]. The radon baths are further alleged to improve conditions of patients with diabetes, [[gout]] and conditions arising from complications of injuries and operations.<ref>{{cite web|title=Co se léčí v lázních Jáchymov|url=https://www.laznejachymov.cz/co-lecime/|publisher=Léčebné lázně Jáchymov a.s.|language=cs|access-date=2022-01-13|archive-date=13 January 2022|archive-url=https://web.archive.org/web/20220113093018/https://www.laznejachymov.cz/co-lecime/|url-status=dead}}</ref>
+
+==Transport==
+There is no railway to the town. The most important connection is the road I/25 leading from [[Ostrov (Karlovy Vary District)|Ostrov]] to the Czech–German border. The bus line connects Jáchymov with [[Karlovy Vary]].
+
+==Sport==
+Jáchymov is the centre of winter sports. There are three ski areas with [[ski lift]]s in the municipal territory: Novako, Klínovec and Klínovec-Neklid. In the vicinity of the town is the Eduard [[biathlon]] complex, which offers several kilometres of [[Cross-country skiing trail|cross-country trails]].<ref name=sport>{{cite web |title=Zimní a letní sporty|url=https://www.mestojachymov.cz/volny-cas/zimni-a-letni-sporty/#evt_158|publisher=Město Jáchymov|language=cs|access-date=2023-07-26}}</ref>
+
+The town has a [[water park]] that bears the name of Georgius Agricola.<ref name=sport/>
+
+==Sights==
+[[File:Jáchymov muzeum.jpg|thumb|Royal Mint Jáchymov Museum]]
+[[File:Radnice v Jáchymově (1).jpg|thumb|Town hall]]
+The town with the surrounding area forms the Jáchymov Mining Landscape, which is a [[UNESCO]] [[World Heritage Site]] as part of [[Ore Mountain Mining Region]].<ref>{{cite web |title=Erzgebirge/Krušnohoří Mining Region|url=https://whc.unesco.org/en/list/1478|publisher=[[UNESCO]]|access-date=2023-07-26}}</ref> There are many technical monuments associated with mining activities, including the Svornost Mine, old mines, landscaping and architecture created as a result of mining.<ref>{{cite web |title=Opatření obecné povahy č. 2/2014|url=https://www.mkcr.cz/doc/cms_library/oop-hornicka-kult-krajina-jachymov-775.pdf|publisher=Ministry of Culture|pages=1–2|language=cs|date=2014-01-21|access-date=2023-07-26}}</ref>
+
+The historic centre of the town from the 16th century is well preserved and protected as an [[Cultural monument (Czech Republic)#Monument zones|urban monument zone]]. It is a comprehensive set of burgher houses and [[Patrician (ancient Rome)|patrician]] houses with unique portals. Those that have not been preserved in the original Renaissance style have a Renaissance core and have been rebuilt mostly in the Baroque and Neoclassical style.<ref name=mpz>{{cite web |title=Seznam památek v MPZ Jáchymov|url=https://www.mestojachymov.cz/evt_file.php?file=1260|publisher=Město Jáchymov, National Heritage Institute|language=cs|access-date=2023-07-26}}</ref> The oldest [[Pharmacy (shop)|pharmacy]] in what is today the Czech Republic was located in the patrician house No. 131. It was opened around 1520.<ref>{{cite web |title=První lékárna u nás fungovala už kolem roku 1520 v Jáchymově. Svému účelu slouží dodnes|url=https://vary.rozhlas.cz/prvni-lekarna-u-nas-fungovala-uz-kolem-roku-1520-v-jachymove-svemu-ucelu-slouzi-8946252|publisher=[[Czech Radio]]|language=cs|date=2023-03-07|access-date=2023-07-26}}</ref>
+
+The history of mining in the area is together with the history of the town is documented in Royal Mint Jáchymov Museum, housed in the former royal [[Mint (facility)|mint]] on the town square.<ref>{{cite web |title=Jáchymov Museum|url=https://karlovyvarycard.cz/en/attractions/jachymov-museum|publisher=Karlovy Vary Region|access-date=2023-07-26}}</ref> The mint was built in 1533–1536 and its present form is the result of several reconstructions due to fires.<ref>{{cite web |title=Mincovna|url=https://pamatkovykatalog.cz/mincovna-25138688|publisher=National Heritage Institute|language=cs|access-date=2023-07-26}}</ref>
+
+Next to the mint is the town hall. It was originally the house of Hieronymus Schlick, bought by the town in 1531. It was extended in 1538–1544 and rebuilt to its present form with [[Art Nouveau]] elements in 1901–1902.<ref name=mpz/> in the basement of the town hall there is a unique collection of the [[Latin school]] library from the early 16th century.<ref>{{cite web |title=Expozice Knihovna Latinské školy v Jáchymově|url=https://www.kudyznudy.cz/aktivity/expozice-knihovna-latinske-skoly-v-jachymove|publisher=CzechTourism|language=cs|access-date=2023-07-26}}</ref>
+
+In the middle of the town square is the Holy Trinity Column dating from 1703.<ref name=mpz/>
+
+The Freudenstein Castle (also called Schlick's Castle) was built like most of the town around 1520. Its purpose was the protection of mining and the town. This was probably the last castle in the Czech Republic built as a defensive element and not as an aristocratic residence. In 1634, it completely burned down and remained a ruin. Two towers with part of the fortifications have survived to this day. The so-called Schlick's tower served the town as a signal tower. The second tower, called ''Prachárna'', served the miners as an ammunition store.<ref>{{cite web |title=Hrad – hrádek Freudenstein (Šlikův hrádek), zřícenina a archeologické stopy|url=https://pamatkovykatalog.cz/hrad-hradek-freudenstein-slikuv-hradek-zricenina-a-archeologicke-stopy-20577573|publisher=National Heritage Institute|language=cs|access-date=2023-07-26}}</ref>
+
+===Sacral monuments===
+[[File:Kostel sv. Jáchyma (Jáchymov).JPG|thumb|Church of Saint Joachim]]
+The Church of All Saints was built in the early Renaissance style in 1520. It is a valuable building that is partially half-timbered.<ref>{{cite web |title=Kostel Všech svatých|url=https://pamatkovykatalog.cz/kostel-vsech-svatych-20242183|publisher=National Heritage Institute|language=cs|access-date=2023-07-26}}</ref>
+
+The Church of Saint Joachim was built in 1534–1540. It was the first [[Lutheranism|Lutheran]] church in the Kingdom of Bohemia. From 1624, it was a Roman Catholic church. In 1764–1785, the originally Renaissance building was rebuilt in the Baroque style. After it was damaged by a fire, it was reconstructed in 1874-1876 in the pseudo-Gothic style.<ref>{{cite web |title=Kostel Všech svatých|url=https://www.pamatkyaprirodakarlovarska.cz/jachymov-kostel-sv-jachyma/|work=Památky a příroda Karlovarska|language=cs|access-date=2023-07-26}}</ref>
+
+The Evangelical church was built in the pseudo-Renaissance style in 1904 and is also a cultural monument.<ref name=mpz/>
+
+===Spa architecture===
+The oldest spa building is Agricola Spa Centre, built in 1906–1911.<ref name=agricola/> One of the landmarks of Jáchymov is the Neoclassical building of Radium Palace Hotel. It dates from 1912. It was one of the most modern hotels of its time, whose guests included [[Richard Strauss]], [[Tomáš Garrigue Masaryk]] and [[Fuad I of Egypt|Fuad I]].<ref name=cro/>
+
+The Monument to [[Maria Skłodowska-Curie]] and [[Pierre Curie]] was created by sculptor [[Karel Lidický]] in 1966. The text on it recalls the discovery of radium in this area.<ref>{{cite web |title=Pomník Marie a Petra Curierových|url=https://pamatkovykatalog.cz/pomnik-marie-a-petra-curierovych-14440531|publisher=National Heritage Institute|language=cs|access-date=2023-07-26}}</ref>
+
+==Notable people==
+*[[Georgius Agricola]] (1494–1555), German scholar, mineralogist and metallurgist
+*[[Johannes Mathesius]] (1504–1565), German minister and a Lutheran reformer
+
+==Twin towns – sister cities==
+{{See also|List of twin towns and sister cities in the Czech Republic}}
+Jáchymov is [[Sister city|twinned]] with:<ref>{{cite web |title=Komise pro příhraniční spolupráci s Městem Schneeberg|url=https://www.mestojachymov.cz/mestsky-urad/povinne-informace/subjekt-komise-pro-prihranicni-spolupraci-s-mestem-schneeberg-16.html|publisher=Město Jáchymov|language=cs|access-date=2026-07-12}}</ref>
+*{{flagicon|GER}} [[Schneeberg, Saxony|Schneeberg]], Germany
+
+==See also==
+*[[Kutná Hora]] – another Bohemian silver mining town
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category|Jáchymov}}
+*{{official|https://www.mestojachymov.cz/}}
+*[http://sechtl-vosecek.ucw.cz/cml/dir/Jachymov.html Historical photographs] {{in lang|cs}}
+*[http://sechtl-vosecek.ucw.cz/en/cml/dir/Jachymov.html Historical photographs] (portions of the above site in English)
+
+{{Karlovy Vary District}}
+{{authority control}}
+
+{{DEFAULTSORT:Jachymov}}
+[[Category:Cities and towns in the Karlovy Vary Region]]
+[[Category:Populated places in Karlovy Vary District]]
+[[Category:Spa towns in the Czech Republic]]
+[[Category:Mining communities in the Czech Republic]]
+[[Category:Populated places established in 1516]]
+[[Category:Towns in the Ore Mountains]]
+[[Category:Geological type localities]]

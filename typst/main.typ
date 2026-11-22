@@ -96,7 +96,10 @@
 #include "kapitoly/ch12.typ"      // Československý odboj: A-54, Moravec, Traja králi, Anthropoid
 #include "kapitoly/ch13.typ"      // Tichomorie: Sorge, Purpur, Pearl Harbor, Midway, navajskí radisti
 
-// Časť IV sa ešte píše (Časti I -- III sú hotové). Kapitola 26 (technický etalón) vznikla mimo
+#part[Studená vojna: ľudia a služby]
+#include "kapitoly/ch14.typ"      // Atómoví špióni a Venona: Gouzenko, Fuchs, Gold, Hall, Rosenbergovci
+
+// Časť IV sa píše (Časti I -- III sú hotové). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
 #counter("part").update(4)
 #part[Remeslo a technika]

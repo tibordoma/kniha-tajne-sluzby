@@ -1,0 +1,176 @@
+{{Short description|Russian defector to Canada (1919–1982)}}
+{{Use Canadian English|date=March 2026}}
+{{Use mdy dates|date=June 2011}}
+{{infobox person
+| birth_name  = Igor Sergeyevich Gouzenko
+| birth_date  = {{Birth date|1919|1|26|mf=yes}}
+| birth_place = [[Dmitrov]], [[Moscow Governorate]], [[Russian SFSR]]
+| name        = 
+| image       = Igor Gouzenko 1946.jpg
+| caption     = Gouzenko in 1946
+| native_name = Игорь Сергеевич Гузенко
+| image_size  = 200px
+| death_date  = {{death-date and age|June 25, 1982|January 1919}}
+| death_place = [[Mississauga]], Ontario, Canada
+| known_for   = Exposing Soviet spy ring in Canada
+| signature   = Gouzenko sign.png
+| other_names = George Brown
+| occupation  = Cipher clerk
+}}
+
+'''Igor Sergeyevich Gouzenko''' ({{langx|ru|Игорь Сергеевич Гузенко}}; January 26, 1919 – June 25, 1982)<ref>Family member verification; January 13, 1919 was old calendar.</ref> was a [[cipher]] clerk for the [[Embassy of the Russian Federation in Canada|Soviet embassy to Canada]] in Ottawa, Ontario, and a lieutenant of the Soviet Main Intelligence Directorate ([[GRU (Soviet Union)|GRU]]).<ref>{{cite book |author=Lev Laĭner |url=https://books.google.com/books?id=DnHhGwQDgHUC&dq=%D0%B3%D1%83%D0%B7%D0%B5%D0%BD%D0%BA%D0%BE+%D0%93%D0%A0%D0%A3&pg=PA67 |script-title=ru:"Венона". Самая секретная операция американских спецслужб |date=2003 |publisher=ОЛМА Медиа Групп |isbn=978-5-94849-363-3}}</ref><ref name=":42">{{Cite web|language=en-US|url=https://www.insauga.com/the-cold-war-began-with-igor-gouzenko-his-kids-went-to-a-mississauga-high-school-undercover/|title=The Cold War began with Igor Gouzenko; his kids went to a Mississauga high school undercover|website=insauga |date=January 28, 2021 |access-date=2022-01-11}}</ref> He [[defection|defected]] on September 5, 1945, three days after the end of World War II, with 109 documents on the [[USSR]]'s espionage activities in the West. In response, Canada's Prime Minister, [[Mackenzie King]], called a [[List of Canadian royal commissions|royal commission]] to investigate espionage in Canada.
+
+Gouzenko exposed [[Soviet intelligence]]'s efforts to [[Atomic spies|steal nuclear secrets]] as well as the technique of planting [[sleeper agent]]s. The "[[Gouzenko Affair]]" is often credited as a triggering event of the [[Cold War]],<ref>{{cite web|url=https://www.cbc.ca/archives/categories/war-conflict/cold-war/the-gouzenko-affair/topic-the-gouzenko-affair.html|title=CBC Archives}}</ref> with historian [[Jack Granatstein]] stating it was "the beginning of the Cold War for public opinion" and journalist [[Robert Fulford (journalist)|Robert Fulford]] writing he was "absolutely certain the Cold War began in Ottawa".<ref>{{cite news|title=Soviet Defector Believed Beginner of Cold War|url=https://news.google.com/newspapers?nid=1350&dat=19841225&id=Pg0wAAAAIBAJ&sjid=ygIEAAAAIBAJ&pg=6816,4400247|access-date=July 23, 2012|newspaper=Toledo Blade|date=December 25, 1984}}</ref> [[Granville Hicks]] described Gouzenko's actions as having "awakened the people of North America to the magnitude and the danger of Soviet espionage".<ref>{{cite news|last=Hicks|first=Granville|title=Decline and fall of a Russian idol|url=https://www.nytimes.com/1954/07/18/archives/decline-and-fall-of-a-russian-idol-the-fall-of-a-titan-by-igor.html|access-date=June 1, 2019|newspaper=The New York Times|date=July 18, 1954}}</ref>
+
+== Background ==
+Gouzenko was born on January 26, 1919, in the village of [[Rogachevo, Dmitrovsky District, Moscow Oblast|Rogachev]] near [[Dmitrov]], [[Moscow Governorate]] (now [[Moscow Oblast]]), 100 kilometres north-west of Moscow. He was the youngest of four children.<ref>[https://books.google.com/books?id=Mg5h9qNLntgC&pg=PA172 Сколько стоит продать Родину], Дмитрий Прохоров, Olma Media Group, 2005.</ref><ref name=":0">{{Cite book|title=How the Cold War Began: The Igor Gouzenko Affair and the Hunt for Soviet Spies|last=Knight|first=Amy|publisher=Carroll & Graf Publishers|year=2005|isbn=978-0-78671-816-0|location=New York|pages=[https://archive.org/details/howcoldwarbegani00knig/page/14 14]|url=https://archive.org/details/howcoldwarbegani00knig/page/14}}</ref>
+
+His older brother (also Igor, Gouzenko is named in memory of him), born in 1917, died at age 1 from malnutrition. His father fought in the [[Russian Civil War]] on the side of the [[Bolsheviks]], dying early of [[Typhoid fever|typhoid]].<ref name=":1">{{Cite book |last=Igor |first=Gouzenko |title=This Was My Choice |year=1968 |isbn=978-0-919366-28-2}}</ref> His mother was a school mathematics teacher. Faced with the prospect of her second child dying of starvation, Gouzenko's mother decided to place him in the care of her mother, Ekaterina A. Filkova, in the village of Semion, [[Ryazan Oblast]], [[Russia]], where he lived for seven years. Later his mother took Igor to her relatives in [[Rostov-on-Don]], and she got a job in the village of Verkhne-Spasskoe, after which she moved to Moscow, and after some time, she took all the children. Igor Gouzenko entered the fifth grade in the school named after [[Maxim Gorky]] near the [[ZiL|Automotive Factory No. 2 Zavod Imeni Stalina]].<ref name=":1" />
+
+Gouzenko spent a lot of time in the [[Russian State Library|Lenin Library]], where he prepared for admission to the university and then entered the [[Moscow Architectural Institute]]. While at the institute he met his future wife Svetlana (Anna) Gouseva in the Lenin Library;<ref name=":1" /> the couple married soon after meeting.<ref name=":0" />
+
+Due to his high academic performance, he was sent to the Military Engineering Academy named after [[Valerian Kuybyshev|V.V. Kuybyshev]], where he was trained for a year as a cipher clerk, graduating with the rank of lieutenant. At the start of World War II he was conscripted into the [[Red Army]]. He served in the central apparatus of the [[GRU (Soviet Union)|GRU]] (April, 1942 — summer of 1943).<ref>{{Cite web |title=Гузенко Игорь Сергеевич |url=http://www.hrono.ru/biograf/bio_g/guzenkois.php |access-date=2022-12-22 |website=www.hrono.ru |language=Russian}}</ref> His position gave him knowledge of Soviet espionage activities in the West. Gouzenko worked under the leadership of Colonel Nikolai Zabotin.<ref name=":0" />
+
+== Defection ==
+{{more citations needed section|date=September 2017}}<!--2 paragraphs have no citations-->
+[[File:GouzenkoApartment.JPG|thumb|right|300px|Gouzenko's Somerset Street apartment (upper right, facing street) in 2007]]
+In June 1943 Gouzenko arrived in Ottawa, Canada, to work at the Soviet Embassy, his first overseas mission. In October, his pregnant wife joined him.<ref name=":0"/>
+
+Gouzenko's family was given the uncommon opportunity to live outside the embassy compound where most of the staff's families lived. Gouzenko was allowed to live in an apartment in the city with Canadian families.<ref name=":42"/> In September 1944, Gouzenko learned that he and his family were being recalled to the Soviet Union. His supervisor, Zabotin, asked for a reprieve.<ref name=":0"/>  Unwilling to return to the Soviet Union, due to being dissatisfied with the quality of life and the policies of the Soviet Union, he decided to defect. As an example of the freedoms Gouzenko recalls in his testimony, he mentions the [[1945 Canadian federal election|elections in Canada in 1945]], whereas in the USSR, according to him, there were no free elections and one had to choose from a single candidate.<ref name=":2">{{Cite web |title=Documents with no folder · The Corby Case (Igor Gouzenko) · Canada Declassified |url=https://declassified.library.utoronto.ca/exhibits/show/gouzenko/documents-with-no-folder |access-date=2022-12-22 |website=declassified.library.utoronto.ca}}</ref> On September 5, 1945, three days after the end of World War II, the 26-year-old Gouzenko walked out of the embassy carrying a briefcase with Soviet code books and decryption materials, a total of 109 documents.<ref>{{Cite web |date=2013-09-09 |title=Подвиг предателя |url=https://www.kommersant.ru/doc/2259561 |access-date=2022-12-22 |website=www.kommersant.ru |language=ru}}</ref>
+
+In a later statement, Gouzenko described how he first wanted to go to the [[Royal Canadian Mounted Police]] (RCMP) because he knew that there were no Soviet military agents there, but he was not sure that there were no [[NKVD]] agents. He then went to the ''Ottawa Journal'', but when he reached the editor-in-chief, he hesitated to make a statement. When he returned later, the editor-in-chief was no longer at work, and the paper's night editor did not venture to take responsibility,<ref>{{Cite web|url=https://declassified.library.utoronto.ca/exhibits/show/gouzenko/documents-with-no-folder|title=Documents with no folder · The Corby Case (Igor Gouzenko) · Canada Declassified|website=declassified.library.utoronto.ca|access-date=2022-01-12}}</ref> and suggested he go to the [[Department of Justice (Canada)|Department of Justice]] but nobody was on duty when he arrived there.<ref name="scandal">{{Cite web|url=https://www.cbc.ca/history/EPISCONTENTSE1EP15CH1PA1LE.html|title=Soviet Spy Scandal – News of a widespread spy ring in Canada cools relations with the Soviet Union|date=2001|website=CBC|access-date=14 July 2020}}</ref>
+
+The next morning, September 6, he returned with his wife and child to the Department of Justice and asked to see the minister; after waiting several hours, he was denied an appointment. Then he returned to the newspaper and spoke with reporter Elizabeth Fraser, who advised him to contact the naturalization bureau. Later that day, Gouzenko applied for Canadian citizenship.<ref name=":2" />
+
+By noon that day, Prime Minister of Canada [[William Lyon Mackenzie King]] was informed of the incident, which later led him to convene a Royal Commission to investigate espionage in Canada.<ref name=":0"/> Terrified that the Soviets had discovered his duplicity, Gouzenko went back to his apartment at 511 Somerset Street West and hid with his family in the apartment across the hall for the night. Shortly before midnight, four men from the Soviet Embassy (Pavlov, Rogov, Angelov and Farafontov) broke into an apartment on Somerset Street looking for Gouzenko and his documents.<ref>{{Cite web |title=Fifteen Canadian stories: Igor Gouzenko's defection put Ottawa on the front line of the Cold War |url=https://ottawacitizen.com/news/national/fifteen-canadian-stories-igor-gouzenkos-defection-put-ottawa-on-the-front-line-of-the-cold-war |access-date=2022-12-22 |website=ottawacitizen |language=en-CA}}</ref><ref name=":2" /> The Ottawa Police quickly arrived, followed by the RCMP and officials from the Canadian Department of External Affairs.<ref>{{Cite web |title=Soviet Spy Scandal |url=https://www.cbc.ca/history/EPISCONTENTSE1EP15CH1PA1LE.html}}</ref>
+
+The following day, September 7, Gouzenko was able to find contacts in the RCMP who were willing to examine the documents he had removed from the Soviet embassy. Gouzenko was transported by the RCMP to the secret World War II "[[Camp X]]", comfortably distant from Ottawa. While there, Gouzenko was interviewed by investigators from Britain's internal security service, [[MI5]] (rather than [[MI6]], as Canada was within the [[Commonwealth of Nations|British Commonwealth]]) and by investigators from the U.S. [[Federal Bureau of Investigation]].
+
+Although the RCMP expressed interest in Gouzenko, Prime Minister of Canada William Lyon Mackenzie King initially wanted nothing to do with him.<ref>{{cite book |last=Pincher |first=Chapman |title=Treachery: Betrayals, Blunders and Cover-ups: Six Decades of Espionage Against America and Great Britain |year=2009 |publisher=Random House |location=New York |isbn=978-1-4000-6807-4 |page=[https://archive.org/details/treacherybetraya00pinc/page/11 11] |url=https://archive.org/details/treacherybetraya00pinc/page/11 }}</ref> Even with Gouzenko in hiding and under RCMP protection, King reportedly{{Citation needed|date=July 2011}} pushed for a diplomatic solution to avoid upsetting the Soviet Union, still a wartime ally and ostensible friend. Documents reveal that King, then 70 and weary from six years of war leadership, was aghast when [[Norman Robertson]], his undersecretary for external affairs, and his assistant, [[H.H. Wrong]], informed him on the morning of September 6, 1945, that a "terrible thing" had happened. Gouzenko and his wife Svetlana, they told him, had appeared at the office of Justice Minister [[Louis St. Laurent]] with documents unmasking Soviet perfidy on Canadian soil. "It was like a bomb on top of everything else", King wrote.<ref name="kings-separate-and-missing-diaries">[http://www.collectionscanada.gc.ca/education/sources/008001-119.01-e.php?document_id_nbr=86 Appendix: Secret and Confidential Diary Relating to Russian Espionage Activities – September 6 to October 31, 1945], by [[William Lyon Mackenzie King]], The Evidence Web, Library and Archives Canada, [http://www.collectionscanada.gc.ca/education/sources/008001-119.02-e.php?&page_id_nbr=353 September 6, 1945]</ref> King's diaries assembled after his death were missing a single volume for November 10 to December 31, 1945, according to Library and Archives Canada.<ref name="kings-separate-and-missing-diaries" /><ref>Quoting a photocopy of a typewritten page at the Library and Archives Canada web site, {{blockquote|The volume which contained entries from November 10 to December 31, 1945 is missing. It was not with the other diaries which were assembled after Mr. King's death in July 1950, and is the only volume in the entire period 1893 to 1950 which has not been accounted for.}}</ref>
+[[File:Igor Gouzenko's pistol.jpg|thumb|299x299px|Igor Gouzenko's pistol, which he was carrying when hiding in his neighbour's apartment (exhibit of the [[International Spy Museum]] in Washington, DC)]]
+Robertson told the Prime Minister that Gouzenko was threatening suicide, but King was adamant that his government not get involved, even if Gouzenko was apprehended by Soviet authorities. Robertson ignored King's wishes and authorized the granting of asylum to Gouzenko and his family, on the basis that their lives were in danger.{{citation needed|date=August 2019}}
+
+== Ramifications of the defection ==
+In February 1946, news spread that a network of Canadian spies under control of the Soviet Union had been passing classified information to the Soviet government.<ref name=Finkel>{{cite book |last1=Conrad |first1=Margaret |author-link1=Margaret Conrad |last2=Finkel |first2=Alvin |year=2006 |title=History Of the Canadian People: 1867 to Present |url=https://archive.org/details/historyofcanadia0004conr |location=Toronto |publisher=Addison Wesley Longman Publishing |page=349 |isbn=978-0-321-27009-2 |edition=Fourth }}</ref> Much of the information taken then is public knowledge now,{{clarify|date=October 2017|reason=Was public knowledge then?}} and the Canadian government was less concerned with the information stolen, but more of the potential of real secrets coming into the hands of future enemies.
+
+Canada played an important part in the early research with nuclear bomb technology, being part of the wartime [[Manhattan Project]] along with the US and UK. That kind of vital information could be dangerous to Canadian interests in the hands of other nations.<ref name=Finkel />
+
+According to [[Canadian Security Intelligence Service]] director [[Reid Morden]], Gouzenko's defection "ushered in the modern era of Canadian security intelligence".<ref name="Morden-postscript">{{Cite book |url=https://www.worldcat.org/title/on1242465012 |title=The bridge in the parks: the Five Eyes and Cold War counter-intelligence |date=2021 |publisher=University of Toronto Press |isbn=978-1-4875-0512-7 |editor-last=Molinaro |editor-first=Dennis G. |chapter=Postscript |first=Reid | last=Morden|page=227 |oclc=on1242465012}}</ref>
+
+The evidence provided by Gouzenko led to the arrest of a number of suspects,<ref name=Finkel /> including [[Agatha Chapman]], whose apartment at 282 Somerset Street West was a favourite evening rendezvous.<ref name="Agatha Chapman">{{cite web|url=http://www.thefreelibrary.com/The+trial+and+tribulations+of+Miss+Agatha+Chapman%3A+statistics+in+a...-a0172383120 |title=The trial and tribulations of Miss Agatha Chapman: statistics in a Cold War climate|publisher=The Free Library|access-date=February 28, 2014}}</ref> Among those convicted were [[Fred Rose (politician)|Fred Rose]], who was the only [[Communism|Communist]] [[Member of Parliament (Canada)|Member of Parliament]] in the Canadian House of Commons; [[Sam Carr]], the Communist Party's national organizer; and scientist Raymond Boyer.<ref name=Finkel /><ref>{{cite web |last=Clément |first=Dominique |author-link=Dominique Clément |title=Raymond Boyer |url=https://historyofrights.ca/encyclopaedia/biographies/raymond-boyer/ |website=Canada's Human Rights History |access-date=June 5, 2023}}</ref>
+
+Chapman was later acquitted; the judge in her case announced that "No case has been made out and, as far as this trial is concerned, the accused is dismissed."<ref name="Agatha Chapman" />
+
+A [[Kellock–Taschereau Commission|Royal Commission of Inquiry to investigate espionage]], headed by Justices [[Robert Taschereau]] and [[Roy Kellock]], was conducted into the Gouzenko Affair and his evidence of a Soviet spy ring in Canada. It also alerted other countries around the world, such as the United States and the United Kingdom, that Soviet agents had almost certainly infiltrated their nations as well.
+
+Gouzenko provided many vital leads which assisted greatly with ongoing espionage investigations in Britain and North America. The documents he handed over exposed numerous Canadians who were spying for the Soviet Union. A clerk at [[Ministry of Foreign Affairs (Canada)|External Affairs]], a Canadian Army captain, and a radar engineer working at the [[National Research Council (Canada)|National Research Council]] were arrested for espionage. A spy ring of up to 20 people passing information to the Soviets led by Fred Rose was also exposed.<ref>{{cite news|url=https://www.thestar.com/news/insight/article/1119012--jeffrey-paul-delisle-is-hardly-the-only-spy-canada-has-caught|work=Toronto Star|first=Allan|last=Woods|title=Jeffrey Paul Delisle is hardly the only spy Canada has caught|date=January 20, 2012|access-date=March 21, 2013}}</ref> In the United Kingdom, British nuclear scientist [[Alan Nunn May]] was arrested in March 1946 after being implicated in Gouzenko's documents. In the United States the FBI tracked down a Soviet spy, [[Ignacy Witczak]], at the University of Southern California (USC) in Los Angeles.<ref>{{cite book |author=Mike Gruntman|title=Enemy amongst Trojans: a Soviet spy at USC |publisher=Figueroa Press |isbn=978-1-932800-74-6 |pages=1–10 |chapter=1|author-link=Mike Gruntman |year=2010 }}</ref>
+
+Gouzenko's mother died in the [[NKVD]] prison at [[Lubyanka Building|Lubyanka]] under investigation. Gouzenko always assumed that his sister Irina, who worked as an architect, also died as a result of his defection. However, according to 1956 records, she married and lived in Chelyabinsk. His brother, Vsevolod, who Igor believed had been lost in the war, was also in this city. Svetlana Gouzenko's father, mother, and sister each received five years in prison. The sister's daughter, Tatiana, was sent to an orphanage.<ref>{{Cite book|last=Knight|first=Amy|url=https://books.google.com/books?id=__o4DgAAQBAJ&dq=%22Gouzenko+mother%22&pg=PT101|title=How the Cold War Began|date=2007-08-24|publisher=Basic Books|isbn=978-0-7867-3308-8|language=en}}</ref>
+
+== Life in Canada ==
+[[File:Igor Gouzenko hooded.jpg|thumb|Gouzenko, with a pillow case over his head in 1954]]
+Gouzenko and his family were given another identity by the Canadian government out of fear of Soviet reprisals. Gouzenko, as assigned by the Canadian government, lived the rest of his life under the assumed name of George Brown.<ref>{{cite book |title=The Canadian Challenge |author=Doug Baldwin |author2=Don Quinlan |author3=Rick Mahoney |author4=Kevin Reed |year=2008 |publisher=Oxford University Press Canada |location=Toronto |isbn=978-0-19-542647-2 |page=147 }}</ref> Little is known about his life afterwards, but it is understood that he and his wife settled down to a middle-class existence in the Mississauga suburb of Port Credit. They raised eight children together. His children thought the language their parents spoke at home was Czech and supported Czechoslovakia in hockey games. They eventually learned the truth about their family's history from their parents at the age of 16–18.<ref name=":8">{{Cite web|url=https://www.pressreader.com/canada/ottawa-citizen/20130316/281543698363136|title=Growing up Gouzenko|via=PressReader|access-date=2022-01-11}}</ref> 
+
+Gouzenko was involved in a defamation case against ''Maclean's'' for a libellous article written about him. The case was heard by the Supreme Court of Canada.<ref>[https://scc-csc.lexum.com/scc-csc/scc-csc/en/item/4121/index.do Lefolii et al. v. Gouzenko], [1969] S.C.R. 3.</ref>
+
+He remained in the public eye, writing two books, ''This Was My Choice'', a non-fiction account of his defection, and the novel ''[[The Fall of a Titan]]'', which won a [[1954 Governor General's Awards|Governor General's Award]] in 1954. In 1955 professor Eugene Hudson Long and writer [[Gerald Warner Brace]] nominated the novel for the [[Nobel Prize in Literature]].<ref>{{Cite web|url=http://www.nobelprize.org/nomination/archive/show_people.php?id=12095|title=Nomination Database|publisher=Nobelprize.org|archive-url=https://web.archive.org/web/20150201151257/http://www.nobelprize.org/nomination/archive/show_people.php?id=12095|archive-date=2015-02-01|access-date=2017-09-05|url-status=live}}</ref> Gouzenko also painted and sold paintings.<ref name=":82">{{Cite web|url=https://www.pressreader.com/canada/ottawa-citizen/20130316/281543698363136|title=Growing up Gouzenko|website=Press Reader|language=en|access-date=2022-01-11|archive-date=2022-01-11|archive-url=https://web.archive.org/web/20220111204059/https://www.pressreader.com/canada/ottawa-citizen/20130316/281543698363136|url-status=live}}</ref> Gouzenko also appeared on television to promote his books and air grievances with the [[Royal Canadian Mounted Police|RCMP]], always with a hood over his head.
+
+== Death ==
+Gouzenko died of a heart attack in 1982 in Mississauga.<ref>{{cite news|url=https://www.newspapers.com/article/the-vancouver-sun-mystery-masks-dead-gou/192477432/|title=Mystery Masks Dead Gouzenko to the Grave|work=[[The Vancouver Sun]]|date= June 29, 1982|page= 11}}</ref><ref>{{cite news|url=https://www.newspapers.com/article/the-toronto-star-he-trusted-reporters-mo/192477601/|title=He Trusted Reporters More Than Mounties|first=John|last=Picton|work=[[The Toronto Star]]|date= June 30, 1982| page= 14}}</ref> Svetlana died in September 2001, and she was buried next to him. His grave was unmarked until 2002 when family members erected a headstone.
+
+[[File:Igor Gouzenko Tombstone.JPG|thumb|Igor Gouzenko's tombstone at Spring Creek Cemetery in Mississauga, Ontario, Canada]]
+In 2002 federal Heritage Minister [[Sheila Copps]] designated "The Gouzenko Affair (1945–46)" an event of national historic significance. In June 2003, the city of Ottawa<ref>{{cite web|url=https://www.cbc.ca/news/canada/ottawa/gouzenko-honoured-by-plaque-in-ottawa-1.374233 |title=Gouzenko honoured by plaque in Ottawa |publisher=CBC News |archive-url=https://web.archive.org/web/20080121081002/https://www.cbc.ca/news/canada/ottawa/gouzenko-honoured-by-plaque-in-ottawa-1.374233 |archive-date=January 21, 2008}}</ref> and in April 2004, the Canadian federal government<ref>{{cite news|url=https://news.bbc.co.uk/hi/russian/news/newsid_3630000/3630707.stm|title=Канада отдала дань перебежчику Гузенко|date=April 15, 2004|via=bbc.co.uk}}</ref> put up memorial plaques in [[Dundonald Park]] commemorating the Soviet defector. It was from this park that Ottawa police and RCMP agents monitored Gouzenko's apartment across [[Somerset Street (Ottawa)|Somerset Street]] the night men from the Soviet embassy came looking for Gouzenko. The story of the process of lobbying the two levels of government to unveil the historic plaques is told in the book ''Remembering Gouzenko: The Struggle to Honour a Cold War Hero'' by Andrew Kavchak (2019).
+
+== Film==
+The story of the Gouzenko Affair was made into the film [[The Iron Curtain (film)|''The Iron Curtain'']] in 1948, directed by [[William Wellman]], with screenplay by [[Milton Krims]], and starring [[Dana Andrews]] and [[Gene Tierney]] as Igor and Anna Gouzenko, produced by [[Twentieth Century Fox]]. The film's release was accompanied by criticism from the USSR. On February 21, 1948, the [[Propaganda in the Soviet Union|propaganda]] newspaper ''Culture and Life'' published a critical article by [[Ilya Ehrenburg]].<ref>{{Cite web|title=Страница 4 – Культура и жизнь, газета Управления пропаганды и агитации Центрального Комитета ВКП (б), 1948, № 5 (60), 21 февраля|trans-title=Page 4 – newspaper of the Propaganda and Agitation Department of the Central Committee of the All-Union Communist Party (b), 1948, No. 5 (60), February 21|url=https://electro.nekrasovka.ru/books/6157859/pages/4|access-date=2022-01-11|website=Электронекрасовка – online-библиотека|language=en}}</ref>
+
+Another film version of the Gouzenko Affair was made as ''[[Operation Manhunt]]'' in 1954, directed by Jack Alexander, with screenplay by [[Paul Monash]], and starring [[Harry Townes]] and Irja Jensen, released by [[United Artists]].
+
+== Theatre ==
+[[Theatre Passe Muraille]] in Toronto produced ''Head in a Bag, a Cold War Comedy'' in December 1992. The play was written and directed by [[Baņuta Rubess]], who also played Gouzenko. "Rubess, effectively abetted by Oliver Dennis's fumbling performance in the lead role, portrays Gouzenko as a hapless bungler who barely succeeds in rifling the telltale documents," ''Toronto Star'' theatre critic Vit Wagner wrote in a review of the production.<ref>{{cite news |last1=Wagner |first1=Vit |title=Comedy's impact blunted |newspaper=Toronto Star |date=13 Nov 1992 |id={{ProQuest|436764746}}}}</ref>
+
+==Works==
+* Non-Fiction
+** ''This was my choice'' (1948)<ref>
+{{cite book
+| author = Igor Gouzenko
+| title = This was my choice
+| publisher = Palm Publishers
+| location = Montreal
+| url = https://lccn.loc.gov/72399259
+| date = 1948
+| access-date = 6 April 2026}}</ref>
+** ''The iron curtain'' (1948)<ref>
+{{cite book
+| author = Igor Gouzenko
+| title = The iron curtain
+| publisher = EP Dutton
+| location = New York
+| url = https://lccn.loc.gov/48007039
+| date = 1948
+| access-date = 6 April 2026}}</ref>
+* Fiction
+** ''The fall of a titan'' (1954)<ref>
+{{cite book
+| author = Igor Gouzenko
+| title = The fall of a titan
+| publisher = Cassell
+| location = London
+| url = https://lccn.loc.gov/54033678
+| date = 1954
+| access-date = 6 April 2026}}</ref>
+
+== See also ==
+* [[Kellock–Taschereau Commission]]
+* [[List of Eastern Bloc defectors]]
+* [[List of KGB defectors]]
+* Sir [[William Stephenson]]
+
+== References ==
+{{Reflist}}
+
+== Books ==
+* "The Defection of Igor Gouzenko: Report of the Canadian Royal Commission" (''Intelligence Series'', Vol. 3, No. 6), Aegean Park, 1996. {{ISBN|0-89412-096-4}}.
+* Amy Knight, ''How the Cold War Began: The Igor Gouzenko Affair and the Hunt for Soviet Spies'', [[Carroll & Graf]], 2006. {{ISBN|0-7867-1816-1}}.
+* J.L. Black & Martin Rudner, eds., ''The Gouzenko Affair'', Penumbra Press, 2006. {{ISBN|1-894131-91-6}}.
+* Sawatsky, John, ''Gouzenko: the untold story'', Gage Publishing Ltd., 1984. {{ISBN|0-7715-9812-2}}.
+* Granatstein, J.L. & Stafford, David, ''Spy Wars'', Key Porter Books Ltd., 1990. {{ISBN|1-55013-258-X}}.
+* Stevenson, William, ''Intrepid's Last Case'' {{ISBN?}}
+* Gouzenko, Igor, ''This was My Choice'', Eyre & Spottiswoode, London, 1948.{{ISBN?}}
+* Sawatsky, John, ''Men in the Shadows'', Totem Books,1983. {{ISBN|0-00-216821-9}}.
+* Pickersgill, J.W. & Forster, O.F., eds., ''The Mackenzie King Record''. Toronto: The University of Toronto Press, 1970, Volume III.{{ISBN?}}
+* [[Dominique Clément|Clément, Dominique]], ''Canada's Rights Revolution'', Vancouver: UBC Press, 2008.{{ISBN?}}
+* Kavchak, Andrew, ''Remembering Gouzenko: The Struggle to Honour a Cold War Hero'', 2019. {{ISBN?}}
+*Whitaker, Reginald (1994). ''Cold War Canada: The Making of a National Insecurity State, 1945–1957''. University of Toronto Press. {{ISBN|978-0-8020-7950-3}}.
+
+=== Further reading ===
+A chapter on Igor Gouzenko 
+* {{cite book |author=Mike Gruntman|title=Enemy amongst Trojans: a Soviet spy at USC |publisher=Figueroa Press |isbn=978-1-932800-74-6 |pages=1–10 |chapter=1|author-link=Mike Gruntman |year=2010 }}
+* {{cite book |author=Ken Cuthbertson|title=1945: The Year That Made Modern Canada |publisher=HarperCollins Canada |isbn=978-1-4434-5934-1 |pages=311–339 |chapter=1 |year=2020 }}
+
+== External links ==
+*[https://www.cbc.ca/archives/categories/war-conflict/cold-war/the-gouzenko-affair/topic-the-gouzenko-affair.html CBC Digital Archives: The Gouzenko Affair]
+*[http://www.cbc.ca/archives/discover/great-interviews/gouzenko-on-seven-days-1.html CBC Digital Archives: Igor Gouzenko, Russian spy buster]
+<!-- this link is broken, the link at archive.org has no good info and all the pictures are missing – not used as a source, so removed *[http://www.csis-scrs.gc.ca/en/about_us/history_artifacts/artifacts/art_intro_001.asp CSIS site – Igor Gouzenko (Broken -Pending Fix)] -->
+* [http://staging.weeklystandard.com/Content/Protected/Articles/000/000/013/053uixxf.asp "Spy vs. Spy; What Igor Gouzenko taught the West"] {{Webarchive|url=https://web.archive.org/web/20160507115300/http://staging.weeklystandard.com/Content/Protected/Articles/000/000/013/053uixxf.asp |date=May 7, 2016 }}, review by [[Harvey Klehr]] of "How the Cold War Began; The Igor Gouzenko Affair and the Hunt for Soviet Spies", in ''[[The Weekly Standard]]'', December 18, 2006.
+* [https://historyofrights.ca/wp-content/uploads/documents/commission_report.pdf Report of the Royal Commission to Investigate Facts Relating to and the Circumstances Surrounding the Communication, by Public Officials and Other Persons in Positions of Trust of Secret and Confidential Information to Agents of a Foreign Power]. 1947.
+
+{{Cold war|state=collapsed}}
+{{CanadaColdWar}}
+{{Soviet Spies}}
+{{Governor General's English fiction}}
+{{Canadian Newsmaker of the Year}}
+{{Authority control}}
+
+{{DEFAULTSORT:Gouzenko, Igor Sergeyevich}}
+[[Category:1919 births]]
+[[Category:1982 deaths]]
+[[Category:People from Dmitrovsky District, Moscow Oblast]]
+[[Category:Soviet intelligence personnel who defected to the West]]
+[[Category:Soviet emigrants to Canada]]
+[[Category:Canadian anti-communists]]
+[[Category:Governor General's Award–winning fiction writers]]
+[[Category:People sentenced to death in absentia by the Soviet Union]]
+[[Category:GRU officers]]
+[[Category:Soviet military personnel of World War II]]
+[[Category:Moscow Architectural Institute alumni]]

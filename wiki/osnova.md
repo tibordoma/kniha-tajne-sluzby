@@ -26,7 +26,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 13. Tichomorie – Richard Sorge v Tokiu ★, Purpur, Midway, navahskí radisti ✔ napísaná – Časť III hotová
 
 ## Časť IV – Studená vojna: ľudia a služby
-14. Atómoví špióni a Venona
+14. Atómoví špióni a Venona ✔ napísaná
 15. Cambridgeská päťka (📖 le Carré: Jeden musí z kola von)
 16. Berlín – tunel, Glienickský most a múr (📖 le Carré: Ten, kto prišiel z chladu)
 17. ★ Ilegáli – špióni s cudzím životom: Abel, Lonsdale, Anna Chapmanová, výmeny 2010 a 2024
