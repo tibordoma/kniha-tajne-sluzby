@@ -1,0 +1,36 @@
+{{Short description|KGB controller for the "Cambridge Five" (1922-2007)}}
+'''Yuri Ivanovich Modin''' (8 November 1922 in Suzdal<ref>{{cite book|last1=Perry|first1=Roland|title=The Fifth Man|date=1994|publisher=Sidgwick & Jackson|isbn=0283062169|page=15}}</ref> &ndash; 2007 in Moscow<ref>https://www.livelib.ru/author/592142){{dead link|date=July 2016 |bot=InternetArchiveBot |fix-attempted=yes }}</ref><ref>[https://www.livelib.ru/author/592142-yurij-modin Юрий Модин]</ref>) was a Russian KGB agent, best known as the [[KGB]] controller for the "[[Cambridge Five]]" from 1948 to 1951, during which [[Donald Duart Maclean]] was said to have passed atomic secrets to the [[Soviets]]. In 1951, Modin arranged the defections of Maclean and [[Guy Burgess]]. Modin's predecessors in control of the damaging Cambridge spy ring were executed during [[Stalin]]'s [[Great Purge]]. He worked extensively within the KGB’s operations, including disinformation campaigns and active measures.
+
+Modin said of [[Kim Philby]] in February 1994:
+
+<blockquote>He never revealed his true self. Neither the British, nor the women he lived with, nor ourselves [the KGB] ever managed to pierce the armour of mystery that clad him. His great achievement in espionage was his life's work, and it fully occupied him until the day he died. But in the end I suspect that Philby made a mockery of everyone, particularly ourselves.<ref name=five>{{cite book |last=Modin |first=Yuri Ivanovich |title=My Five Cambridge Friends |publisher=Headline Book Publishing |location=United Kingdom |year=1994}}</ref>{{rp|270}}</blockquote>
+
+In his 1994 book, Modin revealed that in the early days Moscow did not really trust the [[Cambridge Five]], British agents who were passing secret information to the Soviet Union. The KGB had difficulty believing that the men would have access to top secret documents; they were particularly suspicious of Philby, wondering how he could have become an agent given his Communist past. According to a review of Modin's book, "the center concluded that all five must really be British intelligence officers trying to penetrate the KGB".<ref>{{cite web |url=https://www.baltimoresun.com/1994/11/28/the-spy-game-was-a-con-game/ |title=The Spy Game Was a Con Game |date=28 November 2014 |publisher=Baltimore Sun |access-date=30 December 2020 |quote=}}</ref>
+
+=="The Fifth Man"==
+{{Self-contradictory|date=July 2021}}
+Modin published his book, ''Mes Camarades de Cambridge'', in [[France]] in 1994.<ref>{{cite book| last=Modin |first=Yuri Ivanovitch |title=Mes Camarades de Cambridge |publisher=Robert Laffont |location=France |year=1994 |language=French}}</ref>  The book identified [[Victor_Rothschild,_3rd_Baron_Rothschild|Baron Rothschild]] as an important member of the [[Cambridge Spy Ring]].  For the British translation, the British publisher Headline Book Publishing, made some changes, first to the title, making it ''My Five Cambridge Friends'' with the sub-heading: "For the first time, their KGB controller reveals the secrets of the world's most famous spy ring—Burgess, Maclean, Philby, Blunt and Cairncross."  Second, Headline changed lines on page 104, now saying that [[John Cairncross]] was the Fifth Man: 'At the close of 1944, the name of John Cairncross, code-named the Carelian, was added to the four agents to whose cases I had been assigned.  He was the "Fifth Man". Cairncross had at one time or another been in contact with the others, but he was hardly a member of the group.'<ref name=five/>{{rp|104}}
+
+The words changed and inserted by Headline were a fabrication, according to Modin, who pointed out that Cairncross, to his knowledge, had never been in contact with any member of the group. ''[[The Guardian]]'' journalist [[Richard Norton-Taylor]] rang Modin to check on this and found him angry that the false claims, changes and fraud on the British (and later US) public, had been made without his being consulted.<ref>[[Richard Norton-Taylor]], ''[[The Guardian]]'', 10 December 1994.</ref> [[Alan Rusbridger]], who agreed with Roland Perry's assessment that [[Victor Rothschild, 3rd Baron Rothschild|Rothschild]] was the fifth man, also wrote in ''The Guardian'': "Yuri Modin ... says in the English edition of his recent book that Cairncross was "the fifth man." Modin says he never used the term, which is not contained in the French edition of his book.' <ref>Rusbridger, Alan, ''The Guardian'', 10 December 1994.</ref>
+
+In an interview after publication of the book, Yuri Modin denied ever having named Rothschild as "any kind of Soviet agent". "Because he was in MI5 they learned things from him. This doesn't make him the fifth man, and he wasn't". Modin's own book's title clarifies the name of all five of the Cambridge spy group: ''My Five Cambridge Friends: Burgess, Maclean, Philby, Blunt, and Cairncross by Their KGB Controller''.<ref>{{cite web |url=https://www.independent.co.uk/news/uk/home-news/rothschild-spied-as-the-fifth-man-1444440.html |archive-url=https://ghostarchive.org/archive/20220507/https://www.independent.co.uk/news/uk/home-news/rothschild-spied-as-the-fifth-man-1444440.html |archive-date=2022-05-07 |url-access=subscription |url-status=live |title=Rothschild 'spied as the Fifth Man' |date=22 October 1994 |work=The Independent |access-date=30 December 2020 |quote=}}{{cbignore}}</ref>
+
+Yuri Modin died in 2007 in Moscow.
+
+==References==
+{{reflist}}
+
+==Books==
+* Modin, Yuri, ''My Five Cambridge Friends'', {{ISBN|0-374-21698-3}}.
+
+{{Authority control}}
+
+{{DEFAULTSORT:Modin, Yuri}}
+[[Category:Soviet spies]]
+[[Category:KGB officers]]
+[[Category:1922 births]]
+[[Category:2007 deaths]]
+[[Category:Spymasters]]
+
+
+{{russia-bio-stub}}

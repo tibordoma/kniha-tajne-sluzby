@@ -215,7 +215,7 @@ Venona mala v rukách ešte jednu niť. V depešiach sa objavoval agent s krycí
 #zhrnutie[
   - *Igor Gouzenko*, šifrant sovietskej vojenskej rozviedky v Ottawe, ušiel 5. septembra 1945 so stodeviatimi dokumentmi o sovietskej špionáži v Kanade. Odhalil sieť plukovníka Zabotina a britského fyzika *Alana Nunna Maya*.
   - Sovietska rozviedka sledovala projekt Manhattan (krycí názov Enormous) od roku 1943. Najcennejšie informácie, princíp implóznej plutóniovej bomby, dal *Klaus Fuchs* cez kuriéra *Harryho Golda*. Ďalšími zdrojmi boli *Theodore Hall*, *David Greenglass* a *George Koval*.
-  - Projekt *Venona* (od roku 1943, Arlington Hall) čítal sovietske depeše, pretože Sovieti v roku 1942 vytlačili časť strán *jednorazových tabuliek* dvakrát. *Meredith Gardner* rozlúštil zoznam vedcov z Los Alamos a v roku 1949 depeše usvedčili Fuchsa.
+  - Projekt *Venona* (od roku 1943, Arlington Hall) čítal sovietske depeše, pretože Sovieti v roku 1942 vytlačili časť strán *jednorazových tabuliek* dvakrát. *Meredith Gardner* prelomil sovietsky kód v decembri 1946 a v roku 1949 depeše usvedčili Fuchsa.
   - *Julius a Ethel Rosenbergovci* boli popravení 19. júna 1953. Julius bol sovietsky agent, Ethelin podiel je sporný a jej brat Greenglass neskôr priznal, že o nej vypovedal nepravdivo.
   - Prvá sovietska bomba vybuchla 29. augusta 1949, o štyri roky skôr, ako čakali Američania, a bola kópiou americkej.
 ]

@@ -1,0 +1,73 @@
+{{short description|British intelligence officer (1916–1994)}}
+{{Use British English|date=August 2023}}
+{{Use dmy dates|date=February 2021}}
+{{Infobox spy
+| name = Nicholas Elliott
+| image = Nicholas_elliott.jpg
+| caption = Elliott in the 1940s
+| country = United Kingdom
+| allegiance =United Kingdom
+| code_name1 = 
+| awards =
+| birth_name =
+| birth_date = {{birth date|df=yes|1916|11|15}}
+| birth_place = [[London]]
+| death_date = {{death date and age|df=yes|1994|04|13|1916|11|15}}
+| death_place =London
+| burial_place =
+| spouse = Elizabeth Holberton
+| parents = 
+| education = [[Trinity College, Cambridge]]
+}}
+'''John Nicholas Rede Elliott''' (15 November 1916 &ndash; 13 April 1994) was an [[MI6]] intelligence officer. His MI6 career was notable for his involvement with the [[Lionel Crabb]] affair in the 1950s and the flight of Elliott's close friend and double agent [[Kim Philby]] to [[Moscow]] in 1963.
+
+==Early life and education==
+Elliott was born in [[London]], the son of [[Claude Aurelius Elliott]], a [[University don|don]] at [[Cambridge University|Cambridge]] and headmaster at [[Eton School|Eton]], where Nicholas was sent after [[Durnford School]], a [[Preparatory school (United Kingdom)|prep school]] on the [[Isle of Purbeck]] in [[Dorset]].<ref name="Hastings">{{cite web|url=https://www.independent.co.uk/news/people/obituary-nicholas-elliott-1370833.html |archive-url=https://ghostarchive.org/archive/20220618/https://www.independent.co.uk/news/people/obituary-nicholas-elliott-1370833.html |archive-date=18 June 2022 |url-access=subscription |url-status=live|title=Obituary: Nicholas Elliott |last=Hastings |first=Stephen |authorlink=Stephen Hastings |date=19 April 1994 |work=[[The Independent]] |accessdate=19 April 2014}}</ref>
+
+In 1935, Elliott was admitted to study history at [[Trinity College, Cambridge]], his father's college. As [[Ben Macintyre]] notes, during his time as an undergraduate Elliott 'seldom opened a book and emerged after three years with many friends and a [[British undergraduate degree classification|third-class degree]], a result he considered "a triumph over the examiners."'<ref>{{cite book|url=https://books.google.com/books?id=32H4AgAAQBAJ&pg=PA79|page=6|title=A Spy Among Friends: Kim Philby and the Great Betrayal|first= Ben|last= Macintyre|year=2014|publisher=Bloomsbury|isbn=978-1408851722}}</ref><ref>{{cite news |title=University News |work=The Times |date=20 June 1938 |page=21}}</ref> Soon after his graduation, in 1938, he was offered a post as an Honorary Attache at [[The Hague]] by Sir [[Nevile Bland]]. His career in secret intelligence came by chance. Sir [[Hugh Sinclair]], Head of MI6, happened to visit The Hague, took to Elliott and offered him a job.<ref name="Hastings"/>
+
+In 1943, he married Elizabeth Holberton, with whom he had one son and a daughter, Claudia, later a sub-editor at ''[[The Observer]]''.<ref>{{cite web|first=William|last=Keegan|author-link=William Keegan|url=https://www.theguardian.com/world/2022/dec/31/i-did-not-let-kim-philby-go-he-gave-me-the-slip-what-an-mi6-spy-told-me-over-lunch|title='I did not let Kim Philby go. He gave me the slip': what an MI6 spy told me over lunch|website=theguardian.com|date=31 December 2022}}</ref>
+
+==Intelligence career==
+Elliott was Honorary [[attaché]] at the British Embassy in The Hague from 1938 to 1940. During the [[World War II|Second World War]] he served as an acting lieutenant in the [[Intelligence Corps (United Kingdom)|Intelligence Corps]]. Stationed in [[Istanbul]], he was instrumental in the recruitment of [[Erich Vermehren]], who provided the British with detailed confidential information on the workings of German intelligence.<ref>{{cite book|url=https://books.google.com/books?id=32H4AgAAQBAJ&pg=PA79|page=79|title=A Spy Among Friends: Kim Philby and the Great Betrayal|first= Ben|last= Macintyre|year=2014|publisher=Bloomsbury|isbn=978-1408851722}}</ref> After the war he became head of station for the Secret Intelligence Service at the British Embassy in [[Bern]] in 1945 and then head of station in [[Vienna]] in 1953. He returned to London in 1956 and then served as head of station in [[Beirut]] from 1960 to 1962.<ref name="Hastings"/> While in Beirut he engineered the removal of [[George Blake]] to London where Blake was tried for the betrayal of British agents to the [[KGB]].<ref>{{cite book|url=https://books.google.com/books?id=32H4AgAAQBAJ&pg=PA79|page=235|title=A Spy Among Friends: Kim Philby and the Great Betrayal|first= Ben|last= Macintyre|year=2014|publisher=Bloomsbury|isbn=978-1408851722}}</ref> 
+
+Elliott's intelligence career was marked by two extraordinary events: the death of Royal Navy Commander [[Lionel Crabb]] in 1956, and the flight of British [[double agent]] [[Kim Philby]] to [[Moscow]] in 1963. Elliott and MI6 suffered criticism in both cases that he felt deeply to the end of his life.<ref name ="Hastings"/> He was awarded the [[United States|US]] [[Legion of Merit]] for his services to the [[office of strategic services|Office of Strategic Services]].<ref name=mac>D. H. Macindoe, ''Elliott, Sir Claude Aurelius (1888–1973)'', rev., Oxford Dictionary of National Biography, Oxford University Press, (2004)</ref>
+
+===Death of Commander Crabb===
+
+In 1956, during [[Nikita Khrushchev]]'s visit to Britain, the Soviet {{sclass|Sverdlov|cruiser|1}} {{ship|Soviet cruiser|Ordzhonikidze||2}} visited [[Portsmouth Harbour]]. The Royal Navy was interested in the [[anti-submarine warfare]] equipment carried under the cruiser's stern. Elliott arranged for Crabb, an experienced ex-naval [[frogman]], to investigate. He made one run under the ship, came back for an extra pound weight for his next attempt and failed to return from the second dive. Elliott speculated in his autobiography that Crabb suffered equipment failure. Subsequent criticism of Crabb, who Elliott believed to be a brave and honourable officer and who had undertaken operations of the same kind before, was resented by Elliott. The Soviets, who had reported a diver in trouble near the stern, did not complain but also denied responsibility for Crabb's death. The matter leaked, [[Prime Minister of the UK|Prime Minister]] [[Anthony Eden]] protested that he had not been informed, and adverse publicity ensued. Elliott claimed to have been told the operation had been cleared by the [[Foreign Office]].<ref name="Hastings"/>
+
+===Escape of Kim Philby===
+
+In ''With My Little Eye'', Elliott gives an account of his last contacts with [[Kim Philby]], in 1963.<ref name ="Hastings" /> Philby, with whom Elliott had worked in Beirut, had been a friend, and Elliott felt his betrayal bitterly. He volunteered to confront Philby to obtain a written confession of his espionage. Though Philby did confess to Elliott, he delayed signing a confession and fled to Moscow, where he was granted Soviet citizenship. Public criticism of MI6, which had failed to guard against his escape, was significant. Elliott, however, felt he could not have prevented Philby's flight.<ref name="Hastings"/>
+
+The British espionage television series, ''[[A Spy Among Friends]]'', based on the book by [[Ben Macintyre]], depicts Elliott's role in Philby's career. Elliott is played by [[Damian Lewis]].<ref>{{cite news |first=	Naman |last=Ramachandran | url=https://variety.com/2021/streaming/global/damian-lewis-guy-pearce-first-look-a-spy-among-friends-1235102757/ | title=Damian Lewis and Guy Pearce in BritBox and Spectrum's 'A Spy Among Friends' – First Look Revealed | work=Variety |date=2 November 2021 |accessdate=9 July 2023}}</ref>
+According to Ben Macintyre, it is possible that Philby was allowed to flee to Moscow to avoid an embarrassing trial and records suspicions that a typical British [[The Establishment|Establishment]] old boy network had intervened for the mutual convenience of MI6 and Philby.<ref>{{cite book |title=A Spy Among Friends: Kim Philby and the Great Betrayal |first=Ben |last=Macintyre |publisher=Bloomsbury |location=London |year=2014 |isbn=978-1408851722|page=242}}</ref><ref>Boyd W. "Agent Provocateur." ''New Statesman.'' 2014;143(5202):44-46.</ref>
+
+==Retirement==
+In retirement Elliott was a director at [[Lonrho]] from 1963 to 1969 and then an executive director there from 1969 to 1973.<ref name="Hastings"/>
+
+==Death==
+
+Elliott died in London on 13 April 1994, aged 77.<ref name="Hastings"/>
+
+==References==
+{{Reflist}}
+
+==Bibliography==
+* {{cite book |last=Elliot |first=Nicholas |title=Never Judge a Man by his Umbrella |year=1991 |isbn=978-0859551823 |publisher=Michael Russell Publishing Ltd }}
+* {{cite book |last=Elliot |first=Nicholas |title=With My Little Eye |year=1994 |isbn=978-0859552004 |publisher=Michael Russell Publishing Ltd }}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Elliott, John Nicholas Rede}}
+[[Category:1916 births]]
+[[Category:1994 deaths]]
+[[Category:Military personnel from London]]
+[[Category:People educated at Eton College]]
+[[Category:British Army personnel of World War II]]
+[[Category:MI6 personnel]]
+[[Category:Alumni of Trinity College, Cambridge]]
+[[Category:Foreign recipients of the Legion of Merit]]
+[[Category:People educated at Durnford School]]
+[[Category:Station chiefs]]

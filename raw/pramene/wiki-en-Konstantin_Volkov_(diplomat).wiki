@@ -1,0 +1,77 @@
+{{Short description|Soviet spy for Britain}}
+{{Infobox spy
+ |honorific_prefix = 
+ |name             = Konstantin Volkov
+ |honorific_suffix = 
+ |image            = 
+ |upright          = 
+ |alt              = 
+ |caption          = 
+ |birth_name       = Константин Волков
+ |birth_date       = 
+ |birth_place      = 
+ |death_date       = 
+ |death_place      = 
+ |burial_place     = 
+ |nationality      = <!-- use only when necessary per [[WP:INFONAT]] -->
+ |citizenship      = <!-- use only when necessary per [[WP:INFONAT]] -->
+ |other_names      = 
+ |education        = 
+ |alma_mater       = 
+ |occupation       = Vice Consul, [[Istanbul]], Turkey
+ |known_for        = failed defection in September 1945<br>betrayed by British Soviet double agent [[Kim Philby]]
+ |country          = [[Soviet Union]]
+ |allegiance       = 
+ |service_branch   = 
+ |agency           = [[NKVD]]
+}}
+'''Konstantin Volkov''' (Russian: ''Константин Волков''; disappeared September 1945, presumed dead) was an [[NKVD]] officer in Turkey who vanished after wanting to [[defector|defect]] to the [[United Kingdom]]. He disappeared after telling the British Consulate General in [[Istanbul]] he would name three high-ranking double agents working in London for the [[People's Commissariat for State Security|Soviet intelligence service]]. One of these agents was [[Kim Philby]] who tipped off the Russians about what Volkov and his wife were planning. It took Philby three weeks to arrive which was enough time for Soviet security agents to find the couple and take them back to [[Lubyanka Building|Moscow]].
+
+The couple were reportedly last seen boarding a Moscow-bound plane in Istanbul. The British Consulate in Istanbul denounced Philby's behaviour as criminal negligence. However, the Soviet spy was able to allay suspicions of himself by arguing persuasively that he had not been to blame for his delayed travel.
+
+==Failed defection==
+===Approach===
+[[file:Consulte-General of United Kingdom in Istanbul 2.jpg|thumb|The British Consulate General in Istanbul where Konstantin Volkov and his wife asked to defect in September 1945.]]
+In late August 1945, Konstantin Volkov, [[Vice Consul]] for the [[Soviet Union]] in [[Istanbul]], sent a letter to Chantry Hamilton Page, the vice consul in the British Consulate General in Istanbul, requesting an urgent appointment. Page decided the letter was a "prank" and ignored it. A few days later, on 4 September, Volkov accompanied with his wife Zoya arrived in person and asked for a meeting with Page.<ref>{{cite web|url=http://spartacus-educational.com/Konstantin_Volkov.htm|title=Biography of Konstantin Volkov |publisher=Spartacus Educational }}</ref>
+
+Page did not speak Russian, and so he brought in John Leigh Reed, first secretary at the consulate to translate for Volkov. Reed later reported: 
+<blockquote>"I was serving in our embassy in [[Turkey]] in 1945.... One morning this Russian walks into reception looking very nervous and asks to see the acting consul-general, Chantry Page. The Russian is Konstantin Volkov, Page's opposite number in the Soviet embassy. I'd done my Russian exams so I get the job as interpreter. Anyway, it turns out that Volkov is really an NKVD officer and he has decided to defect. He says he wants a [[laissez-passer]] for himself and his wife to Cyprus and £27,500. In return he is offering the real names of three Soviet agents working in Britain. He says two of them are working in the Foreign Office, one the head of a counter-espionage organisation in London."<ref>John Leigh Reed, interviewed by Phillip Knightley (July, 1988)</ref> </blockquote>
+
+===Demands===
+Volkov was specifically willing to expose 314 Soviet agents in Turkey and 250 Soviet agents in Britain, in return for £27,500 (roughly a £1 million in 2023)<ref>{{cite web|url=https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator|title=Inflation calculator|website=www.bankofengland.co.uk|accessdate=25 November 2023}}</ref> and a promise of [[political asylum]]. He also said he knew the names of two British diplomats (later revealed to be [[Guy Burgess]] and [[Donald Maclean (spy)|Donald Maclean]]) in the Foreign Office and a very high-ranking officer in the Counter Intelligence Section of [[MI6]] of the British [[Secret Intelligence Service]] (SIS) (later revealed to be [[Kim Philby]]) who were spying for the Soviet Union.<ref name="Roland"/>
+
+===Betrayal===
+[[File:Kim Philby 1955.jpg|thumb|Soviet British agent [[Kim Philby]] in 1955.]]
+Volkov demanded an answer within three weeks. But he insisted that his request was not to be sent by [[Electrical telegraph|cable]] from Istanbul because the Soviets were reading British Cipher System traffic. Instead the news by [[diplomatic courier]] took a week to reach [[Stewart Menzies|Sir Stewart Menzies]], head of the SIS in London.<ref name="Roland"/>
+
+Volkov was passed to the head of the Russian Section, Kim Philby. As a Soviet mole, Philby saw the threat to his cover and informed his Soviet handlers. He then stalled his flight to Istanbul for three weeks by enmeshing himself with cross-departmental bureaucracy between the SIS and the Foreign Office. This hold up gave Soviet counter-intelligence agents enough time to reach Istanbul and Volkov first.<ref name="Tel">{{cite news |url=https://www.telegraph.co.uk/news/uknews/11949194/mi5-blunders-russian-spy-kim-philby.html|title=The Spy Files: How MI5 missed chance to expose Russian agent Kim Philby|first=Tom|last=Whitehead|date=22 October 2015|publisher=[[Daily Telegraph]] }}</ref>
+
+===Disappearance===
+In the three weeks it took Philby to reach Turkey, Volkov and his wife had vanished and could not be found. Reports say he returned to the Soviet Consulate from where he quickly disappeared. He was last seen - as a heavily bandaged figure - along with his wife being hustled aboard a Soviet transport plane bound for [[Moscow]].<ref name="Roland">{{cite book|first=Roland|last=Philipps|page=165|title=A Spy Named Orphan. The Enigma of Donald Maclean|ISBN=978-0-393-60857-1}}</ref><ref>{{cite book |url=https://books.google.com/books?id=C5mQ-xkJyN0C&q=Volkov|title=Spycatcher: The Candid Autobiography of a Senior Intelligence Officer|first1=Peter|last1=Wright|first2=Paul|last2=Greengrass|date=1 March 1987|publisher=Dell|via=Google Books |page=301 |isbn=9780440201328}}</ref>
+
+==Aftermath==
+Philby vigorously defended himself against the charges made by Consulate officials, who had met with Volkov, that his actions were criminally incompetent. Philby was quick to point out that his 21-day delay was first caused by the slow pace of couriers reaching London. Second that the SIS and the Foreign Office could not agree who should oversee the defection because the approach was made through diplomatic channels. Thirdly it was discovered that phone lines between the British Consulate in Istanbul and the British Embassy in Ankara had been tapped by Soviet intelligence, and that there had been calls where Volkov's name had been mentioned during this period. This evidence was enough to provide Philby with enough plausible deniability that he had failed Volkov.<ref name="Tel"/>
+
+Philby's cover was not blown but it did raise suspicions about his character and his loyalties. Six years later after Volkov he was eventually dismissed from MI6 in 1951 due to a series of suspicious incidents. It was not until 1963 that Philby's identity as a Soviet agent was finally confirmed when he defected to the Soviet Union. Years later, while in the USSR, Philby admitted to having informed his NKVD contact about Volkov prior to his own departure for Istanbul. He contemptuously described Volkov as "a nasty piece of work" and referred to the incident as the greatest obstacle he ever faced as a double agent.<ref>{{cite book |url=https://books.google.com/books?id=h3KhOAAACAAJ&q=Philby:+KGB+Masterspy|title=Philby: KGB Masterspy|first=Phillip|last=Knightley|date=1 March 1988 |publisher=Andre Deutsch|via=Google Books |page=138|isbn=9780233000480}}</ref>
+
+==See also==
+* [[List of Eastern Bloc defectors]]
+
+==Notes==
+<references />
+
+==References==
+* Andrew Boyle, ''The Climate of Treason'', pp.&nbsp;269–70 Hutchinson 1979 {{ISBN|0-09-139340-X}}
+* Kim Philby, ''My Silent War: The Autobiography of a Spy'', Panther 1969 {{ISBN|0-586-02860-9}}
+
+{{DEFAULTSORT:Volkov, Konstantin}}
+[[Category:Soviet spies]]
+[[Category:Cold War spies]]
+[[Category:Executed spies]]
+[[Category:NKVD officers]]
+[[Category:People executed by the Soviet Union by firearm]]
+[[Category:Executed Soviet people from Russia]]
+[[Category:People executed for treason against the Soviet Union]]
+[[Category:1945 deaths]]
+[[Category:Year of birth missing]]
+[[Category:British spies against the Soviet Union]]

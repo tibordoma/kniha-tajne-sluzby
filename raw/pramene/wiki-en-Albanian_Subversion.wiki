@@ -1,0 +1,148 @@
+{{Short description|Western covert paramilitary operation}}
+{{pp-sock|small=yes}}
+{{use dmy dates|date=July 2023}}
+{{Infobox military conflict
+| conflict         = Operation Valuable
+| part_of          = the [[Cold War]]
+| image            = Collage from the 1949 Anglo American invasion of Communist Albania.jpg
+| caption          = '''Top left:''' American forces recruiting paramilitary soldiers in Munich, Germany<br>'''Top right:''' US Colonel F. H. Dunn inspecting the anti-communist [[Company 4000]] during training in Hohenbrunn, Bavaria in November 1950<br>'''Bottom left:''' The [[Sigurimi]] with a captured CIA agent<br>'''Bottom right:''' [[Josip Broz Tito]] with US General John C. H. Lee, charged to take down fellow communist ruler [[Enver Hoxha]]
+| image_size       = 300
+| date             = 1949–1956<br>'''Operation Valuable:''' <br>1949–1954<br>(5 years)<br>'''Operation BG/Fiend:'''<br>October 1950–May 1956<br>(5 years and 7 months)
+| location         = [[People's Socialist Republic of Albania|Albania]]
+| pushpin_map      = 
+| pushpin_map_size = 
+| pushpin_caption  = 
+| pushpin_label    = 
+| territory        = 
+| result           = Operational failure
+| combatant1       = '''{{flag|People's Socialist Republic of Albania|name=Albania}}'''
+| combatant2       = '''[[Western Bloc]]:'''<br>{{flag|United States|1946}}<br>{{flag|United Kingdom}}<br>{{flagcountry|French Fourth Republic}} <br>{{flagdeco|Albanian Kingdom}} [[Free Albania National Committee|Albanian exiles]]
+<br>{{flag|NATO}}
+* {{flag|Italy}}
+* {{flag|West Germany}}{{efn|Formation of the unit [[Kompania 4000|Company 4000]]}}
+* {{flagicon image|State Flag of Greece (1863-1924 and 1935-1973).svg}} [[Kingdom of Greece|Greece]]
+*{{flag|Turkey}}
+{{-}}'''[[Separatists]]:'''<br>{{flagicon|Northern Epirus}} [[Central Committee of the Northern Epirote Struggle|KEVA]]
+----
+{{flag|Yugoslavia}}
+| combatant2a      = 
+| combatant3       = 
+| commander1       = {{Flagicon|People's Socialist Republic of Albania}} [[Enver Hoxha]]<br>{{Flagicon|People's Socialist Republic of Albania}} [[Mehmet Shehu]]
+| commander2       = {{flagicon|United States}} [[Dean Acheson]]<br>{{flagicon|United States}} [[Frank Wisner]]<br>{{flagicon|United States}} [[Franklin Lindsay]]<br>{{flagicon|United States}} James G. McCargar<br>{{flagicon|United Kingdom}} [[David Smiley]]<br>{{flagicon|United Kingdom}} [[Julian Amery]]
+----
+{{flagicon|Yugoslavia}} [[Josip Broz Tito]]
+| commander3       = 
+| units1           = [[File:State Emblem of the People's Republic of Albania.svg|20px]] [[Albanian People's Army]]
+* {{flagicon image|Sigurimi.svg}} [[Sigurimi]]
+| units2           = * {{army|United States}}
+** {{flagicon image|Flag of the U.S. Central Intelligence Agency.svg}} [[CIA]]
+*** [[Kompania 4000]]
+*** [[Office of Policy Coordination|OPC]]
+* {{army|United Kingdom}}
+** {{flagicon|United Kingdom}} [[MI6]]
+* {{army|France}}
+** {{flagicon|France}} [[SDECE]]
+{{navy|Italy}}
+----
+{{flagicon|Yugoslavia}} [[State Security Administration (Yugoslavia)|UDBA]]
+| units3           = 
+| strength1        = {{Flagicon|People's Socialist Republic of Albania}} Unknown
+| strength2        = '''Initial operation''':<br>{{flagicon|United States}}/{{flagicon|United Kingdom}}/{{flagicon|France}} 500 agents<ref>{{Cite journal |date=1949 |title=Country Plan Albania |url=https://www.cia.gov/readingroom/docs/OBOPUS%20BG%20FIEND%20%20%20VOL.%201%20%28COUNTRY%20PLAN%20ALBANIA%29_0001.pdf |journal=Central Intelligence Agency |volume=97 |issue=39|quote=Present OPC plans for operations in Albania envisage the recruiting and training of an additional guard company, making a total of two (500 agents), and the infiltration of 50 agents by 30 June 1952. Given the widespread although at present uncoordinated opposition to the regime, it should be possible to recruit initially at least 2,000 guerrillas from opposition elements now awaiting outside assistance.}}</ref><br>{{flagicon|United States}}/{{flagicon|United Kingdom}}/{{flagicon|France}} 2,000 paramilitary soldiers<ref>{{Cite journal |date=1949 |title=Country Plan Albania |url=https://www.cia.gov/readingroom/docs/OBOPUS%20BG%20FIEND%20%20%20VOL.%201%20%28COUNTRY%20PLAN%20ALBANIA%29_0001.pdf |journal=Central Intelligence Agency |volume=97 |issue=39}}</ref><br>{{flagicon|United States}} 5 submarines<br>{{flagicon|United States}} 180 [[C-47]] aircraft<br>{{flagicon|United States}} 80 landing craft assault boats<br>{{flagicon|United States}} 6 landing craft utility<br>
+{{flagicon|Northern Epirus}} 7,500 commandos
+----
+{{flagicon|Yugoslavia}} Unknown
+| strength3        = 
+| casualties1      = Unknown
+| casualties2      = '''1949–1954'''<br>{{flagicon|United States}}/{{flagicon|United Kingdom}}/{{flagicon|France}} 300 agents dead<ref>{{Cite web |title=BBC World Service - World Update, The CIA's Secret Failure in Albania |url=https://www.bbc.co.uk/programmes/p0452f00 |access-date=2023-03-27 |website=BBC |date=18 August 2016 |language=en-GB}}</ref><br>{{flagicon|NATO}} 961 agents and paramilitaries killed or captured<ref>{{Cite web |title=Η άγνωστη αποτυχημένη προσπάθεια ανατροπής του Ενβέρ Χότζα από Βρετανούς και Αμερικανούς (1949 – 1958) και ο ρόλος της Ελλάδας |url=https://www.protothema.gr/stories/article/1148107/i-agnosti-apotuhimeni-prospatheia-anatropis-tou-enver-hotza-apo-vretanous-kai-amerikanous/ |access-date=2023-07-08 |website=www.protothema.gr}}</ref><br>
+----
+60 agents killed{{efn|The agents were mainly [[Yugoslavia]]n, [[Greeks|Greek]], [[Italians|Italian]], [[British people|British]] and [[Americans|American]]|name="Collab"}}<ref>{{Cite book |url=https://books.google.com/books?id=A8nlL7bqywsC&dq=Operation+Valuable%2FFiend&pg=PA78 |title=The Journal of Intelligence History |publisher=LIT Verlag Münster |isbn=978-3-8258-0650-7 |language=en|quote=The next OPC team was parachuted in October 1951, just when in Tirana British, American, Greek, Italian and Yugoslav agents captured at different times were on trial. In general, during 1951, 60 Western agents were parachuted into Albania. None of them survived.}}</ref>
+| casualties3      = 400 civilians executed
+| notes            = 
+}}
+
+'''Operation Valuable''' was a failed [[covert operation]] conducted during the [[Cold War]] by [[French Fourth Republic|France]], the [[United Kingdom]] and the [[United States]] in collaboration with other [[Western Bloc]] nations. The operation aimed to overthrow the [[Party of Labour of Albania|communist regime]] of [[People's Socialist Republic of Albania|Albanian]] ruler [[Enver Hoxha]] as part of [[United States involvement in regime change|broader efforts]] to counter [[Communism|communist]] influence around the world and install pro-Western leaders. It involved strategic military actions, incorporating air, naval, and ground assets in pursuit of its objectives.
+
+As part of the operation, the French [[Directorate General for External Security|General Directorate for External Security]] (DGSE), the British [[MI6|Secret Intelligence Service]] (SIS or MI6) and the American [[Central Intelligence Agency]] (CIA) launched a joint covert operation using [[Albanians|Albanian]] expatriates as agents. Other anti-communist Albanians and Europeans from other nations worked as agents for Greek and Italian intelligence services, some supported by MI6 and the CIA. 
+
+Many of the agents were caught, put on trial, and either shot or condemned to long prison terms of [[Penal labour|penal labor]].{{citation needed|date=November 2015}}
+
+==Background==
+Albania was in an unenviable position after [[World War II]],<ref name=":0">{{Cite Q|Q100997825|author=Sudetic, Charles|chapter=World War II and the Rise of Communism, 1941-44}} {{PD-notice}}</ref> as [[Kingdom of Greece|Greece]] claimed Albanian-controlled [[Northern Epirus]].<ref name=":0" /> The [[Western Allies]] recognized neither King [[Zog I]] nor a republican [[Democratic Government of Albania|government-in-exile]], nor did they ever raise the question of Albania or its borders at major wartime conferences.<ref name=":0" /> No reliable statistics on Albania's wartime losses exist, but the [[United Nations Relief and Rehabilitation Administration]] reported about 30,000 Albanian dead from the war, 200 destroyed villages, 18,000 destroyed houses, and about 100,000 people made homeless.<ref name=":0" /> Albanian official statistics claim higher losses.<ref name=":0" />
+
+British plans for the overthrow of Hoxha and the communist regime in Albania had existed since 1946.<ref name=":2">{{cite web |title=Οι προσπάθειες ανατροπής του Ενβέρ Χότζα από Βρετανούς και Αμερικανούς και ο ρόλος της Ελλάδας |url=https://www.himara.gr/istoria/12480-prospatheis-anatropis-tou-enver-hotza-apo-vretanous-kai-amerikanous?format=amp |website=www.himara.gr |access-date=28 March 2023}}</ref> The Russia Committee, established in 1946 by the [[British Foreign Office]], was created to oppose the extension of [[Soviet Union|Soviet]] control by promoting civil strife in Russia's western border nations.<ref>{{cite book |last1=Lulushi |first1=Albert |title=Operation Valuable Fiend: The CIA's First Paramilitary Strike Against the Iron Curtain |url=https://books.google.com/books?id=lhR1EAAAQBAJ&dq=%22operation+valuable%22&pg=PT358 |publisher=Skyhorse Publishing, Inc. |access-date=28 March 2023 |language=en |date=3 June 2014|isbn=9781628723946 }}</ref>
+
+==Operational plans==
+{{Covert United States involvement in regime change}}
+Some time in early September 1949, talks between [[Foreign Secretary (United Kingdom)|Foreign Secretary]] of the United Kingdom [[Ernest Bevin]] and US Secretary of State Dean Acheson commenced about launching a "counter-revolution" in Albania.<ref name="dossier">{{Cite journal |date=2007 |title=Albanian Dossier: CIA and British MI6 in Albania |url=https://www.atiner.gr/gtp/aclis.pdf |journal=Albanian Canadian League Information Service |volume=8 |issue=6}}</ref> The US and UK, along with allies Italy and Greece, agreed to support the overthrow of the Hoxha regime in Albania and to eliminate Soviet influence in the Mediterranean region. Bevin wanted to place King Zog on the throne as the leader of Albania once Hoxha was overthrown.<ref name="dossier" /> The plan called for parachute drops of royalists into the [[Mat District|Mati]] region in Central Albania. The region was known as a bastion of Albanian traditionalism and moreover praised for their loyalty to King Zog, himself an offspring of one of the regional clans.{{citation needed|date=March 2023}} The original plan was to parachute in agents, in order to organize a massive popular revolt, which the allies would supply by air drops. In time, this revolt would spill out a [[civil war]]. The trouble that this would cause Soviet politics was considered by the British to be worth the risk, and if it did succeed, then it could be the starting point of a chain reaction of [[counter-revolution]]s throughout the [[Eastern Bloc]].{{citation needed|date=March 2023}}  The chief of [[MI6]], [[Stewart Menzies]], was not enthusiastic about the paramilitary operation but saw it as a way to appease the former SOE "stinks and bangs people."<ref name="dossier" />
+
+The British sought [[United States]] funding for the operation and for them to provide bases. Senior British intelligence officer [[William Hayter (diplomat)|William Hayter]], who chaired the Joint Intelligence Committee ([[Joint Intelligence Center|JIC]]), came to [[Washington, D.C.]] in March with a group of Secret Intelligence Service members and [[Foreign Office]] staff that included [[Gladwyn Jebb]], [[Earl Jellicoe]], and MI6 Chief Peter Dwyer and a [[Balkans]] expert.<ref name="dossier" /> Joined by MI6 Washington liaison [[Kim Philby]], they met with Robert Joyce of the [[US State Department]]'s [[Policy Planning Staff (United States)|Policy and Planning Staff]] (PPS) and [[Frank Wisner]], who was the head of the [[Office of Policy Coordination]] (OPC), and other US intelligence officials such as James McCargar and [[Franklin Lindsay]]. McCargar was assigned to liaise with Philby on joint operational matters.  Unbeknownst to the MI6 and CIA, Philby was a [[Communism|communist]] and a [[Espionage|spy]] for [[Chronology of Soviet secret police agencies|Soviet foreign intelligence]], and has subsequently been blamed for the failure of the operation.<ref name="Greenwood Publishing Group">{{cite book |last1=Trahair |first1=R. C. S. |title=Encyclopedia of Cold War Espionage, Spies, and Secret Operations |url=https://books.google.com/books?id=tFJLIIGVk10C&dq=%22operation+valuable%22&pg=PA5 |publisher=Greenwood Publishing Group |access-date=28 March 2023 |language=en |date=2004|isbn=9780313319556 |pages=5-}}</ref>
+
+Anti-communist Albanians were recruited from [[refugee camp]]s in [[Greece]], [[Italy]], and [[Turkey]]. The manpower for what MI6 codenamed ''VALUABLE Project'' and the CIA ''FIEND'' consisted of 40% from the [[Balli Kombëtar]] (BK), an Albanian nationalist and anti-communist organization formed during World War II, 40% from Albania's monarchist movement, known as [[Legaliteti]] and the rest from other Albanian factions.{{sfn|Prados|2006|p=63}}
+
+==Valuable Project/Fiend==
+{{See also|"Free Albania" National Committee}}
+A dozen Albanian [[émigré]]s were recruited and taken to [[Libya]] to train for a pilot project that would become known as Operation Valuable. The MI6, with US Army Colonel "Ace" Miller as a liaison, trained these men in the use of weapons, codes and radio, the techniques of subversion and sabotage. They were dropped into the mountains of [[Mat District|Mati]] throughout 1947, but failed to inspire the inhabitants of the region into a larger revolt. The operation continued into 1949. There were sabotage attempts on the [[Kuçova]] [[oil fields]] and the [[copper]] mines in [[Rubik, Albania|Rubik]] but no real success in raising a revolt. Then, the US government weighing up the political situation, decided to lend a hand. In September 1949, Bevin went to Washington, D.C. to discuss Operation Valuable with US government officials.<ref name="dossier" /> The CIA released a report that concluded that "a purely internal Albanian uprising at this time is not indicated, and, if undertaken, would have little chance of success." The CIA asserted that the [[Enver Hoxha]] regime had a 65,000 man regular army and a security force of 15,000.<ref name="dossier" /> There were intelligence reports that there were 1,500 Soviet "advisers" and 4,000 "technicians" in Albania helping to train the [[Albanian Army]].<ref name="dossier" />
+
+British and US naval officials were concerned that the USSR was building a [[submarine base]] at the [[Karaburun Peninsula, Albania|Karaburun Peninsula]] near the port of [[Vlora]]. On 6 September 1949, when [[NATO]] met for the first time in Washington, Bevin proposed that "a counter-revolution" be launched in Albania.<ref name="dossier" /> US Secretary of State [[Dean Acheson]] was in agreement. NATO, established as a defensive military alliance for Western Europe and North America, was now committed to launching offensive covert operations against a sovereign nation in the [[Balkans]].<ref name="dossier" /> The US and UK, joining with their allies, Italy and Greece, agreed to support the overthrow of the Hoxha regime in Albania and to eliminate Soviet influence in the [[Mediterranean]] region. Bevin wanted to place King Zog on the throne as the leader of Albania once Hoxha was overthrown.<ref name="dossier" />
+
+In August 1949, an announcement was made in Paris that Albanian political exiles had formed a multiparty committee to foment anti-communist rebellion in the homeland; in actuality the [["Free Albania" National Committee]] was created by American diplomatic and intelligence officials for political cover to a covert paramilitary project, with British concurrence.{{cn|date=June 2026}} The British made the first organizational move, hiring on as chief trainer Major [[David Smiley]], deputy commander of a [[cavalry]] ([[tank]]) regiment stationed in Germany. The leaders of the Balli Kombetar, an exile political group whose key policy was to replace the Albanian communist regime with a non-royalist government, had already agreed with [[Billy McLean (politician)|Neil "Billy" McLean]] and his cohort, [[Julian Amery]], to supply 30 Albanian émigrés, some veterans of World War II guerrilla and civil wars, as recruits for the operation to penetrate Albania.{{cn|date=June 2026}}
+
+[[File:Malta - Rabat - Fort Bingemma 06 ies.jpg|thumb|[[Fort Binġemma]], where Albanian recruits were trained.]]
+In July 1949, the first group of recruits, were transported by British special operations personnel to [[Fort Binġemma]], on the [[British crown colony]] of [[Crown Colony of Malta|Malta]].<ref name="CIA">{{cite book |last1=West |first1=Nigel |title=THE FRIENDS: Britain's Post-War Secret Intelligence Operations |date=1988 |publisher=Weidenfeld and Nicolson |pages=49-68 |url=https://www.cia.gov/readingroom/docs/CIA-RDP96B01172R000100060001-5.pdf |archive-url=https://web.archive.org/web/20210426142427/https://www.cia.gov/readingroom/docs/CIA-RDP96B01172R000100060001-5.pdf |archive-date=26 April 2021 |chapter=Kim Philby and VALUABLE}}</ref> Labeled as "The Pixies" by the [[Secret Intelligence Service|SIS]], they spent two months training as radio operators, intelligence gatherers, and more sophisticated guerrillas than they had been as members of cetas (guerrilla bands) during World War II.{{cn|date=June 2026}} On 26 September 1949, nine Pixies boarded a [[Royal Navy]] trawler which sailed north; three days later, a Greek style fishing boat, known as a [[caïque]] and named ''Stormie Seas'', sailed from Malta.<ref>{{cite book |last1=Bethell |first1=Nicholas |title=Betrayed |date=1985 |publisher=Times Books |isbn=9780812911886 |page=70}}</ref>
+
+With a stop at an Italian port, the two vessels sailed 3 October, rendezvoused at a point in the Adriatic Sea, and transferred the Albanians to the caïque. Hours later that same night, the Pixies landed on the Albanian coast, some distance south of Vlora, which was the former territory of the Balli Kombetar, others further north. Albanian government security forces soon interdicted one of the two groups on commandos. The Communists killed four members, while the survivors from the covert landing exfiltrated south to [[Greece]].<ref name="dossier" />
+
+For two years after this landing, small groups of British-trained Albanians left every so often from training camps in [[Malta]], [[United Kingdom|Britain]], and [[West Germany]]. Most of the operations failed, with Albanian security forces interdicting many of the insurgents. Occasionally, the Albanian authorities would report on "large but unsuccessful infiltrations of enemies of the people" in several regions of the country. Some American agents, originally trained by Italian or Greek officials, also infiltrated by air, sea, or on foot to gather intelligence rather than take part in political or paramilitary operations. The most successful of these operatives was Hamit Matjani, code name ''Tiger'', who participated in 15 land incursions.{{sfn|Prados|2006|p=63}}
+
+The last infiltration took place a few weeks before [[Easter]] 1952.<ref name="journal">{{cite journal |title=Albania – The Reluctant Puppet |journal=Council in American Affairs |date=1977 |volume=2-3 |page=274}}</ref> [[Captain (land and air)|Captain]] Zenel Shehu, Captain Branica and radio operator Tahir Prenci were guided by veteran gendarme and guerrilla fighter Matjani and three armed guards to the Mati region northeast of Tirana. Albanian security forces [[militia]] were waiting for them at their rendezvous point, a house owned by Shehu's cousin, a known supporter of Zog. The militia forced Shehu's operator to transmit an all clear signal to his base in Cyprus. The operator had been schooled to deal with such situations, using a fail-safe drill which involved broadcasting in a way that warned it was being sent under duress and therefore should be disregarded. However, the all clear signal went out and, nearly a year later, four more top agents, including Matjani himself, parachuted into an ambush at Shen Gjergj (Saint George), near the town of [[Elbasan]].{{cn|date=June 2026}} Those not killed were tried in April 1954.
+
+==1950 Albanian coastline ambushes==
+The 1950 Albanian coastline ambushes involved clashes between the [[Sigurimi|Albanian secret police]] (Sigurimi) and multiple teams of MI6 agents.<ref name=":1">{{Cite book |url=https://books.google.com/books?id=A8nlL7bqywsC&dq=Operation+Valuable%2FFiend&pg=PA78 |title=The Journal of Intelligence History |publisher=LIT Verlag Münster |isbn=978-3-8258-0650-7 |language=en |quote=Despite the above development, in September and November 1950 three more British teams landed on the Albanian beach. The results were disastrous. The Albanian Security Service, Sigurimi, ambushed the MI6 agents and almost all of them were killed or captured.}}</ref>{{sfn|Prados|2006|p=63}}
+
+In preparation for the landing of the agents, several [[C-47]] aircraft and boats were used, the planes were piloted by CIA and ex-[[Polish Air Force]] colonels. Dwyer was in charge of the MI6 agents involved in the raids.<ref>{{Cite book |last1=Trahair |first1=Richard C. S. |title=Encyclopedia of Cold War espionage, spies, and secret operations |last2=Trahair |first2=R. C. S. |date=2004 |publisher=Greenwood Press |isbn=978-0-313-31955-6 |edition=1. publ |location=Westport, CT London}}</ref><ref name="Greenwood Publishing Group"/> It was one of the most disastrous parts of the covert operation as all of the MI6 agents were killed or captured by Albanian forces.<ref name=":1" />
+==Aftermath==
+{{see also|Company 4000}}
+
+Operation Valuable was a failure, with 300 MI6 and CIA agents killed during its duration.<ref name=":2" />
+
+==See also==
+* [[Banda Mustafaj]]
+* [[Bay of Pigs Invasion|Bay of Pigs invasion]] – similar operation in Cuba
+* [[Italian invasion of Albania]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==Sources==
+* {{cite book |last=Prados |first=John |title=Safe for democracy : the secret wars of the CIA |publisher=Ivan R. Dee |publication-place=Chicago |date=2006 |isbn=978-1-61578-011-2 |oclc=812925034 |url=https://archive.org/details/safefordemocracy0000prad |url-access=registration}}
+* {{cite book |author =Nicholas Bethell |author-link =Nicholas Bethell |title=Betrayed |publisher=Times Books |location=New York |year=1985 |isbn=0-8129-1188-1 |oclc=2215298 }}
+* Colonel [[David Smiley]] LVO, OBE, MC, "Irregular Regular", Michael Russell, Norwich, 1994 ({{ISBN|0-85955-202-0}}). The Mémoirs of a ''Royal Horse Guards'' officer, SOE agent in Albania and Thailand, and later MI6 agent in Poland, Malta, Oman and Yemen. He trained the Pixies in Malta in 1949. Translated in French by Thierry Le Breton, ''Au cœur de l'action clandestine. Des Commandos au MI6'', L'Esprit du Livre Editions, France, 2008 ({{ISBN|978-2-915960-27-3}}). With numerous photographs.
+* Dorril, Stephen. ''MI6: Fifty Years of Special Operations'', Fourth Estate, University of Michigan: 2000 ({{ISBN|978-1-857020-93-9}})
+* {{cite book |author1=Bruce Page |author2=David Leitch |author3=Phillip Knightley |title= The Philby Conspiracy |url=https://archive.org/details/philbyconspiracypage00page |url-access=registration |publisher=[[Doubleday (publisher)|Doubleday]] |location=New York |year=1968 |oclc=165938 }}
+* {{cite book |author =Paul Hockenos |title=Homeland calling: exile patriotism and the Balkan wars |publisher=[[Cornell University Press]] |location=Ithaca, N.Y |year=2003 |isbn=0-8014-4158-7 |oclc= 52165767 }}
+* Noble, Andrew. "Bullets and Broadcasting: Methods of Subversion and Subterfuge in the CIA War against the Iron Curtain." MA dissert. University of Nevada, 2009
+* Stavrou, Nikolaos A. "Searching for a Brother Lost in Albania's Gulag". ''Mediterranean Quarterly'' 19, no. 2 (2008): 47-81
+
+===Media===
+* Irish television program [http://www.rte.ie/tv/whodoyouthinkyouare/outlines_index.html "Who Do You Think You Are? Episode: Rosanna Davison"] Broadcast on RTÉ One, 28 September 2009. Contains the revelation that Rosanna Davison's grandfather Charles Davison took up a secret posting in Malta in 1952, training agents to infiltrate Albania.
+
+{{Cold War}}
+
+[[Category:Cold War history of Albania]]
+[[Category:Cold War intelligence operations]]
+[[Category:People's Socialist Republic of Albania]]
+[[Category:Covert organizations]]
+[[Category:Central Intelligence Agency operations]]
+[[Category:United Kingdom intelligence operations]]
+[[Category:Albania–Soviet Union relations]]
+[[Category:Albania–United Kingdom relations]]
+[[Category:20th century in Malta]]
+[[Category:French intelligence operations]]
+[[Category:Albania–United States relations]]
+[[Category:Albania–France relations]]
+[[Category:British involvement in regime change]]
+[[Category:French involvement in regime change]]
+[[Category:United States involvement in regime change]]

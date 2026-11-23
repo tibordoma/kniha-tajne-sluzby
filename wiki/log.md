@@ -192,3 +192,7 @@
 ## [2026-11-22] kapitola | Kap. 14 Atómoví špióni a Venona napísaná – Časť IV sa začala
 - Autor schválil plán a poslal 3 AI ilustrácie. Rešerš: Gouzenko, Fuchs, Gold (FBI Famous Cases – Santa Fe, Jell-O), Hall, Koval, Greenglass, Nunn May, Venona (Grabeelová, Gardner, Lamphere, Weisband), Rosenbergovci, RDS-1, sovietsky program, Jáchymov, Oppenheimer; nové stránky wiki pripady/gouzenko-1945, atomova-spionaz, rosenbergovci, technika/venona, pramene/kap14-pramene.
 - typst/kapitoly/ch14.typ, #part Studená vojna v main.typ, mapa 14.1, 5 fotografií z Commons (2 ako náhľady 500 px pre 429), úloha 14.1 prepočítaná. Kniha 277 strán, bez varovaní.
+
+## [2026-11-23] kapitola | Kap. 15 Cambridgeská päťka napísaná
+- Autor poslal 3 AI ilustrácie (plán schválený). Rešerš: Philby, Maclean, Burgess, Blunt, Cairncross, Deutsch, Modin, Volkov, Elliott, Golicyn, Straight, Albánsko, le Carré, Blake; list veľvyslanectva v Bejrúte z 28. 1. 1963 (The National Archives) prepísaný do raw. Nové stránky wiki: organizacie/cambridgeska-patka, osoby/philby, pripady/volkov-1945, pripady/utek-1951, pramene/kap15-pramene.
+- typst/kapitoly/ch15.typ, include v main.typ, mapa 15.1, 4 fotografie z Commons (cez Special:FilePath pre 429), styl.typ (nedeliteľné mená). V kap. 14 opravené zhrnutie (Gardner). Kniha 295 strán, bez varovaní.
