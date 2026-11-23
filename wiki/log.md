@@ -196,3 +196,7 @@
 ## [2026-11-23] kapitola | Kap. 15 Cambridgeská päťka napísaná
 - Autor poslal 3 AI ilustrácie (plán schválený). Rešerš: Philby, Maclean, Burgess, Blunt, Cairncross, Deutsch, Modin, Volkov, Elliott, Golicyn, Straight, Albánsko, le Carré, Blake; list veľvyslanectva v Bejrúte z 28. 1. 1963 (The National Archives) prepísaný do raw. Nové stránky wiki: organizacie/cambridgeska-patka, osoby/philby, pripady/volkov-1945, pripady/utek-1951, pramene/kap15-pramene.
 - typst/kapitoly/ch15.typ, include v main.typ, mapa 15.1, 4 fotografie z Commons (cez Special:FilePath pre 429), styl.typ (nedeliteľné mená). V kap. 14 opravené zhrnutie (Gardner). Kniha 295 strán, bez varovaní.
+
+## [2026-11-23] doplnok | Filmové rámčeky v kap. 10, 12, 15; AI 16-12 nová
+- Na pokyn autora doplnené filmy tam, kde sa hodia: kap. 10 Operácia Mincemeat (2021) + Muž, ktorý nikdy nežil (1956); kap. 12 Atentát (1964) pridaný do rámčeka Anthropoid; kap. 15 Cambridge Spies (2003) a A Spy Among Friends (2022). Kap. 1 a 4 bez filmu (nijaký vhodný). Kap. 16 dostane Most špiónov (2015).
+- AI 16-12 vymenená (opravené strany výmeny, Powers 32-ročný).

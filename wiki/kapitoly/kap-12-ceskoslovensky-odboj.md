@@ -32,3 +32,5 @@ Overené a vypustené: sneh 15. 3. 1939, „horiaci archív“, Gabčíkovo zran
 - Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].
 
 **Súvisiace stránky:** [[osoby/thummel-a54]], [[osoby/moravec]], [[pripady/anthropoid-1942]], [[organizacie/traja-krali]]
+
+Doplnené 2026-11-23 (súhlas autora): film-box rozšírený o Atentát (1964, Sequens) – raw wiki-en-Atentát_(film).

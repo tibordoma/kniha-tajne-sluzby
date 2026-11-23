@@ -1,0 +1,264 @@
+{{short description|2003 British television drama series}}
+{{Use dmy dates|date=September 2021}}
+{{Infobox television
+| image                = Cambridgespies.jpg
+| caption              =
+| alt_name             = 
+| genre                = [[Historical drama]]
+| creator              = 
+| writer               = [[Peter Moffat]]
+| director             = [[Tim Fywell]]
+| creative_director    = 
+| developer            = 
+| presenter            = 
+| starring             = [[Tom Hollander]]<br />[[Toby Stephens]]<br />[[Samuel West]]<br />[[Rupert Penry-Jones]]
+| voices               = 
+| narrator             = 
+| theme_music_composer = 
+| open_theme            = 
+| end_theme             = 
+| composer             = [[John Lunn]]
+| country              = United Kingdom
+| language             = English
+| num_series           = 
+| num_episodes         = 4
+| list_episodes        = <!--// Production-specific //-->
+| executive_producer   = Laura Mackie<br /> [[Gareth Neame]]<br /> Sally Woodward Gentle
+| producer             = [[Mark Shivas]]
+| editor               = 
+| location             = 
+| cinematography       = 
+| runtime              = 60 minutes
+<!--// Broadcast-specific //-->
+| channel              = [[BBC Two]]
+| first_aired          = {{Start date|2003|05|09|df=yes}}
+| last_aired           = {{End date|2003|05|30|df=yes}}
+<!--// Chronology //-->
+| related              = <!--// External links //--> 
+}}
+
+'''''Cambridge Spies''''' is a four-part British drama written by [[Peter Moffat]] and directed by [[Tim Fywell]],<ref>{{cite news|url=https://news.bbc.co.uk/1/hi/programmes/newsnight/review/2982221.stm|title=Newsnight - Review - Cambridge Spies|date=28 April 2003|work=BBC News}}</ref> that was first broadcast on [[BBC Two]] in May 2003 and is based on the true story of four [[Cambridge University]] students who are recruited in 1934 to spy for the [[Soviet Union]].
+
+==Plot==
+The series is set from 1934 to 1951 and follows the lives of the quartet of [[Cambridge Five]] Soviet spies, [[Guy Burgess]], [[Kim Philby]], [[Anthony Blunt]] and [[Donald Maclean (spy)|Donald Maclean]], who whilst studying at the [[University of Cambridge]] are courted by Soviet agents and recruited into a world of covert intelligence and espionage.<ref name="BBC">{{cite web|url=https://www.bbc.co.uk/pressoffice/pressreleases/stories/2002/08_august/04/cambridge_spies.shtml|title=BBC - Press Office - Cambridge Spies}}</ref> Fuelled by idealism, a passion for social justice, a talent for lying and a hatred for fascism, the four take personal risks to pass Britain's biggest secrets to Moscow. Across almost twenty years of spying and treachery, the four are bound by their beliefs, the secrets they know about one another, and the knowledge that they stand or fall together.
+
+==Cast==
+{{Cast listing|
+* [[Tom Hollander]] as [[Guy Burgess]], Soviet spy inside [[MI6]] and later the [[Foreign and Commonwealth Office|Foreign Office]]. 
+* [[Toby Stephens]] as [[Kim Philby]], Soviet spy inside MI6. 
+* [[Samuel West]] as [[Anthony Blunt]], Soviet spy inside [[MI5]]; he would later go on to be Art Curator to the [[British royal family|Royal Family]].
+* [[Rupert Penry-Jones]] as [[Donald Maclean (spy)|Donald Maclean]], Soviet spy inside the Foreign Office.
+* [[Lisa Dillon]] as [[Litzi Friedman]], an Austrian Communist who was the first wife of Kim Philby.
+* [[Patrick Kennedy (actor)|Patrick Kennedy]] as [[Julian Bell]], an English poet and lover of Anthony Blunt. Bell studied at the [[University of Cambridge]] with the [[Cambridge Five|Cambridge spies]] and would later die in the [[Spanish Civil War]].
+* [[Stuart Laing (actor)|Stuart Laing]] as Jack Hewit, a dancer who becomes the lover of Guy Burgess and later Anthony Blunt.
+* [[Julian Firth]] as [[Edward VIII|Edward, Prince of Wales]].
+* [[Anthony Andrews]] as [[King George VI]].
+* [[Angus Wright (actor)|Angus Wright]] as [[Guy Liddell]], a British intelligence officer.
+* Alastair Galbraith as [[John Cairncross]], the fifth member of the Cambridge spies, Cairncross was recruited by the Soviets to spy for them inside the Foreign Office, [[Bletchley Park]] and finally MI6.
+* [[John Light (actor)|John Light]] as [[James Jesus Angleton]], head of Staff A of the [[Central Intelligence Agency|CIA's]] [[Office of Special Operations]], where he was responsible for the collection of foreign intelligence and liaison with the CIA's counterpart organizations.
+* [[Ronald Pickup]] as Colonel Winter, a British intelligence officer.
+* [[Anna-Louise Plowman]] as Melinda Maclean, wife of Donald Maclean.
+* [[James Fox]] as [[Edward Wood, 1st Earl of Halifax|Lord Halifax]], British ambassador to the United States.
+* [[Garrick Hagon]] as [[Klaus Fuchs]], a German theoretical physicist and atomic spy who supplied information from the American, British and Canadian [[Manhattan Project]] to the Soviet Union during and shortly after [[Second World War|World War II]].
+* [[Nancy Carroll (British actress)|Nancy Carroll]] as [[Frances Doble]], a Canadian-born actress who had an affair with Kim Philby during the Spanish Civil War.
+* [[Benedict Cumberbatch]] as Edward Hand, a journalist covering the Spanish Civil War.
+* [[Imelda Staunton]] as [[Queen Elizabeth The Queen Mother|Queen Elizabeth]].
+* [[Marcel Iureș]] as [[Arnold Deutsch]] a.k.a. Otto, a Soviet spy responsible for recruiting the Cambridge Five.
+* [[John Guerrasio]] as General [[Walter Bedell Smith]], the head of the CIA.
+* Joe Searby as [[Walter Krivitsky]], a Soviet intelligence officer who defects to America.
+}}
+
+==Production==
+Cambridge Spies was commissioned by [[Jane Tranter]], BBC Controller of Drama Commissioning<ref name="BBC" /> and production was announced on ''Cambridge Spies'' in August 2002.<ref>{{cite news|url=https://www.theguardian.com/uk/2002/aug/05/humanities.media|title=The Guardian - BBC to screen drama on Cambridge spies ring|website=[[TheGuardian.com]] |date=5 August 2002 |last1=Wells |first1=Matt }}</ref> The BBC announced that it wanted the audience to be able to sympathise with the spies, whom it would portray as "incredibly glamorous". A BBC spokeswoman said it would be a "fresh" take on the story, and that it was the first time the story of the group as a whole had ever been tackled by film-makers.<ref name="Glamourous">{{cite news|url=https://news.bbc.co.uk/2/hi/entertainment/2174084.stm|title=The Telegraph Magazine - Cambridge Spies - The making of a BBC drama which revived the bitter subject of Britain's most notorious spy ring|date=5 August 2002 }}</ref>
+
+===Filming===
+Filming for ''Cambridge Spies'' began in September 2002<ref name="Glamourous" /> at locations in England and Spain. Filming took place at the [[University of Cambridge]], where four days into filming a truck loaded with prop bicycles was stolen from outside a Cambridge hotel and emptied of its contents.<ref>{{cite web|url=http://www.anthonygardner.co.uk/features_pdfs/cambridge_spies.pdf|title=The Guardian - BBC to screen drama on Cambridge spies ring}}</ref>
+
+Various locations in [[London]] were used, such as [[One Great George Street]], [[St. James's Park]], [[The Regent's Park|Regent's Park]], [[Hyde Park, London|Hyde Park]], [[Ham House]]; and [[Highgate Cemetery]].<ref name="MovieLocate">{{cite web|url=https://movielocate.com/view/cambridge-spies-2003/740/tv?type=series|title=MovieLocate - Cambridge Spies}}</ref>
+
+Locations in [[Spain]] were used as well with scenes set in [[Vienna]], [[Austria]], being filmed in [[Barcelona]] and scenes depicting the 1937 [[bombing of Guernica]] were filmed in [[Madrid]].<ref name="MovieLocate" />
+
+==Episodes==
+{{Episode table|background=##B60000|overall=|title=|director=|writer=|airdate=|viewers=
+|airdateT=British air date|viewersT=UK viewers<br />(million)
+{{Episode list
+ |EpisodeNumber   = 1
+ |Title           = Episode 1
+ |DirectedBy      = Tim Fywell
+ |WrittenBy       = Peter Moffat
+ |OriginalAirDate = {{Start date|2003|05|09|df=yes}}
+ |Viewers         = 2.80
+ |ShortSummary    = [[Anthony Blunt|Blunt]], [[Guy Burgess|Burgess]], [[Kim Philby|Philby]] and [[Donald Maclean (spy)|Maclean]] meet at the [[University of Cambridge]] and bond through their common leaning towards [[communism]], which they see as the only alternative to [[fascism]]. They agree to spy for the [[Soviet Union|Soviets]] and once the university year ends, Philby is sent on assignment to [[Vienna]], where he marries a committed Communist, [[Litzi Friedman]]. Once back in England, Philby's runner, Blunt, tells him that the marriage is not in the interests of the mission and Philby has to end it.
+ |LineColor       = B60000
+}}
+{{Episode list
+ |EpisodeNumber   = 2
+ |Title           = Episode 2
+ |DirectedBy      = Tim Fywell
+ |WrittenBy       = Peter Moffat
+ |OriginalAirDate = {{Start date|2003|05|16|df=yes}}
+ |Viewers         = 
+ |ShortSummary    = Burgess, Blunt, Philby and Maclean, still ardent communists and working for the [[KGB]], must follow instructions and cover their political leanings. They now have to convince the powers that be that they have outgrown their juvenile leanings towards [[socialism]] and become members of the British establishment to become moles on the inside. Burgess is hired by the [[BBC]] and offers his services to MI6, whilst Maclean joins the [[Foreign and Commonwealth Office|Foreign Office]] and Blunt gains the confidence of the British royal family. Philby is sent to [[Spain]] to report on the [[Spanish Civil War|civil war]], where he fails to carry out orders from his Soviet control, [[Arnold Deutsch|Otto]], to assassinate General [[Francisco Franco]]. Philby flees Spain and survives, but his betrayal costs Otto his life. When [[Stalin]] signs a [[Molotov–Ribbentrop Pact|non-aggression pact]] with [[Nazi Germany]], all four feel betrayed as their struggles against fascism have been turned upside down.
+ |LineColor       = B60000
+}}
+{{Episode list
+ |EpisodeNumber   = 3
+ |Title           = Episode 3
+ |DirectedBy      = Tim Fywell
+ |WrittenBy       = Peter Moffat
+ |OriginalAirDate = {{Start date|2003|05|23|df=yes}}
+ |Viewers         = 
+ |ShortSummary    = With the [[German invasion of the Soviet Union]], the spies find themselves working for [[Allies of World War II|the Allies]]. Maclean marries an American woman, Melinda, so that he can bring her into Britain with him after the outbreak of war. Philby is back in England, working high up in the British Secret Service, using his position to supply information to the Russians. Blunt gains the trust of the British royal family and wants to pull out of British intelligence and offers the KGB to be their man inside the royal palace.
+ |LineColor       = B60000
+}}
+{{Episode list
+ |EpisodeNumber   = 4
+ |Title           = Episode 4
+ |DirectedBy      = Tim Fywell
+ |WrittenBy       = Peter Moffat
+ |OriginalAirDate = {{Start date|2003|05|30|df=yes}}
+ |Viewers         = 
+ |ShortSummary    = Posted to [[Washington, D.C.|Washington]] during the [[Cold War]], Maclean is using visits to his wife in [[New York City]] for access to the [[United States Atomic Energy Commission|Atomic Energy Commission]], passing information to his Soviet contact, K. Melinda wants him to stop and CIA man [[James Jesus Angleton]] is suspicious after the Soviets explode an [[Soviet atomic bomb project|atomic bomb]]. Kim Philby goes to America to head off Angleton. Burgess is also in Washington and is dangerously out of control. Maclean returns to London and does the bare minimum for Moscow. Angleton has traced an atomic leak to possible suspects including "Homer", Maclean's code name. Philby can't protect Maclean any longer, Moscow insists he's recalled along with Burgess. Blunt orders Burgess to accompany Maclean to Moscow but doesn't explain that neither will be coming back.
+ |LineColor       = B60000
+}}
+}}
+
+==Reception==
+===Ratings===
+Viewing figures for the series averaged at 2 million per episode.<ref>{{cite web |url=https://www.barb.co.uk/ |title=Home |website=barb.co.uk}}</ref>
+
+===Critical reception===
+Mark Lawson from ''[[The Guardian]]'' said "Cambridge Spies is high-class drama, but historically it's best regarded as a cover story".<ref>{{cite news |url=https://www.theguardian.com/media/2003/apr/28/bbc.broadcasting|title=The Guardian - Mark Lawson|website=[[TheGuardian.com]] |date=28 April 2003 }}</ref>
+
+Appearing on ''[[Newsnight]]'', [[Will Self]], of the ''[[Evening Standard]]'' said "I think the historical inaccuracy is unforgivable. These are recent events. The real story is exciting and incredibly revealing of the nature of the British establishment at the time and on an enduring level. The historical liberties that have been taken, kick off from the start".<ref>{{cite news |url=https://news.bbc.co.uk/1/hi/programmes/newsnight/review/2982221.stm|title=BBC News - Newsnight: Review - Cambridge Spies|date=28 April 2003 }}</ref>
+
+===Awards and nominations===
+{| width="80%" class="wikitable"
+|-
+! Year
+! Award
+! Category
+! Nominee
+! Result
+! {{Ref heading}}
+|-
+| rowspan="11"| {{center|2004}}
+| rowspan="7" | [[2004 British Academy Television Craft Awards|British Academy Television Craft Awards]]
+| [[British Academy Television Craft Award for Best Titles & Graphic Identity|Best Graphic Design]]
+| Christine Buttner
+| {{nom}}
+| <ref>{{cite web|url=http://awards.bafta.org/award/2004/tvcraft/graphic-design|title=BAFTA - Television Craft - Graphic Design in 2004}}</ref>
+|-
+| [[British Academy Television Craft Award for Best Photography & Lighting: Fiction|Best Photography and Lighting (Fiction/Entertainment)]]
+| David Higgs
+| {{nom}}
+| <ref>{{cite web|url=http://awards.bafta.org/award/2004/tvcraft/photography-and-lighting-fiction-entertainment|title=BAFTA - Television Craft - Photography And Lighting - Fiction in 2004}}</ref>
+|-
+| [[British Academy Television Craft Award for Best Production Design|Best Production Design)]]
+| Mike Gunn
+| {{nom}}
+| <ref>{{cite web|url=http://awards.bafta.org/award/2004/tvcraft/production-design|title=BAFTA - Television Craft - Production Design in 2004}}</ref>
+|-
+| rowspan="4" | [[British Academy Television Craft Award for Best Sound: Fiction|Best Sound (Fiction/Entertainment)]]
+| Richard Manton
+| {{nom}}
+| rowspan="4" |<ref>{{cite web|url=http://awards.bafta.org/award/2004/tvcraft/sound-fiction-entertainment|title=BAFTA - Television Craft - Sound - Fiction/Entertainment in 2004}}</ref>
+|-
+| Bernard O'Reilly
+| {{nom}}
+|-
+| Andre Schmidt
+| {{nom}}
+|-
+| Hugh Johnson
+| {{nom}}
+|-
+| rowspan="3" | [[Festival International de Programmes Audiovisuels|2004 Festival International de Programmes Audiovisuels]]
+| Golden FIPA - TV Series and Serials: Music
+| [[John Lunn]]
+| {{won}}
+| rowspan="3" |<ref>{{cite web|url=https://www.imdb.com/title/tt0346223/awards/|title=IMDB - Cambridge Spies (2003) Awards|website=[[IMDb]] }}</ref>
+|-
+| Golden FIPA - TV Series and Serials: Actor
+| [[Tom Hollander]]
+| {{won}}
+|-
+| Silver FIPA - TV Series and Serials
+| [[Tim Fywell]]
+| {{won}}
+|-
+| [[15th GLAAD Media Awards|GLAAD Media Awards]]
+| [[GLAAD Media Award for Outstanding TV Movie or Limited Series|Outstanding TV Movie or Limited Series]]
+| ''Cambridge Spies''
+| {{nom}}
+| <ref>{{cite web|url=http://www.glaad.org/publications/resource_doc_detail.php?id=3549&|title=GLAAD - Nominees for the 15th Annual GLAAD Media Awards|archive-url=https://web.archive.org/web/20040621162704/http://www.glaad.org/publications/resource_doc_detail.php?id=3549& |archive-date=21 June 2004 }}</ref>
+|}
+
+==Home media==
+The complete series was released on DVD on 2 June 2003.<ref>{{cite web|url=https://www.amazon.co.uk/Cambridge-Spies-DVD-Tom-Hollander/dp/B00009PBTC/ref=sr_1_1?s=dvd&ie=UTF8&qid=1475162320&sr=1-1&keywords=cambridge%20spies|title=Cambridge Spies|date=2 June 2003|via=Amazon}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{BBC programme}}
+* {{IMDb title}}
+* [https://www.bbc.co.uk/history/worldwars/coldwar/cambridge_spies_01.shtml ''The Cambridge Spies''] by [[Phillip Knightley]] at BBC History
+* [https://www.bbc.co.uk/history/historic_figures/spies_cambridge.shtml ''The Cambridge Spies''] at BBC History
+* [https://news.bbc.co.uk/2/hi/entertainment/2174084.stm BBC tackles 'glamorous' spies] at BBC News
+* [https://news.bbc.co.uk/2/hi/uk_news/england/cambridgeshire/3012263.stm Cambridge spies were 'flawed'] at BBC News
+* [https://news.bbc.co.uk/2/hi/entertainment/3014447.stm ''Cambridge Spies'': Your views] at BBC News
+{{Tim Fywell}}
+
+[[Category:2003 British television series debuts]]
+[[Category:2003 English-language television series debuts]]
+[[Category:2003 British television series endings]]
+[[Category:2003 English-language television series endings]]
+[[Category:2000s British drama television series]]
+[[Category:2000s British LGBTQ-related drama television series]]
+[[Category:2000s British television miniseries]]
+[[Category:BBC television dramas]]
+[[Category:BBC television miniseries]]
+[[Category:Bletchley Park]]
+[[Category:British historical television series]]
+[[Category:Fiction about the Central Intelligence Agency]]
+[[Category:Cultural depictions of British people]]
+[[Category:Cultural depictions of the British royal family]]
+[[Category:Cultural depictions of the Cambridge Five]]
+[[Category:Cultural depictions of Francisco Franco]]
+[[Category:Cultural depictions of George VI]]
+[[Category:Gay-related television shows]]
+[[Category:KGB in fiction]]
+[[Category:Fiction about MI5]]
+[[Category:Fiction about MI6]]
+[[Category:Television series about the Cold War]]
+[[Category:Television series based on actual events]]
+[[Category:Television series set in 1934]]
+[[Category:Television series set in 1937]]
+[[Category:Television series set in 1940]]
+[[Category:Television series set in 1941]]
+[[Category:Television series set in 1944]]
+[[Category:Television series set in 1948]]
+[[Category:Television shows shot in England]]
+[[Category:Television shows shot in Spain]]
+[[Category:Television shows set in Austria]]
+[[Category:Television shows set in Barcelona]]
+[[Category:Television shows set in Cambridge]]
+[[Category:Television shows set in England]]
+[[Category:Television shows set in France]]
+[[Category:Television shows set in Germany]]
+[[Category:Television shows set in London]]
+[[Category:Television shows set in New York City]]
+[[Category:Television shows set in Paris]]
+[[Category:Television shows set in Seville]]
+[[Category:Television shows set in Spain]]
+[[Category:Television shows set in the United States]]
+[[Category:Television shows set in Vienna]]
+[[Category:Television shows set in Washington, D.C.]]
+[[Category:Television shows shot in London]]
+[[Category:Works set in the University of Cambridge]]
+[[Category:Drama television series about World War II]]
+[[Category:British spy television series]]
+[[Category:Cultural depictions of Edward VIII and Wallis Simpson]]
+[[Category:2003 LGBTQ-related television]]
+[[Category:Television shows scored by John Lunn]]

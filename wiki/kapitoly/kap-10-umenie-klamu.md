@@ -32,3 +32,5 @@ Kontrola proti drift.md: morálka „klam potvrdzuje to, čo si nepriateľ mysl�
 - Po kontrole Časti III (2026-11-20): opravy A a B podľa [[kontroly/cast-3-prehlad]].
 
 **Súvisiace stránky:** [[pojmy/dvojity-agent]]
+
+Doplnené 2026-11-23 (súhlas autora): film-box Operácia Mincemeat (2021) a Muž, ktorý nikdy nežil (1956) – raw wiki-en-Operation_Mincemeat_(film), wiki-en-The_Man_Who_Never_Was.

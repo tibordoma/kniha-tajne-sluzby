@@ -1,0 +1,170 @@
+{{Short description|British television series}}
+{{Use British English|date=February 2023}}
+{{Use dmy dates|date=February 2023}}
+{{Infobox television
+| image                = SpyAmongFriendsPoster.png
+| caption                = Promotional poster
+| genre                = {{plainlist|
+* [[Drama (film and television)|Drama]]
+* [[Spy fiction|Espionage]]
+* [[Spy thriller]]
+}}
+| creator              = 
+| based_on             = {{based on|''A Spy Among Friends''|[[Ben Macintyre]]}}
+| writer               = [[Alex Cary|Alexander Cary]]
+| director             = [[Nick Murphy (director)|Nick Murphy]]
+| starring             = {{Plainlist| *[[Damian Lewis]] 
+*[[Guy Pearce]]}}
+| theme_music_composer = 
+| country              = United Kingdom
+| language             = English
+| num_series           = 
+| num_episodes         = 6
+| executive_producer   = {{Plainlist| 
+*Alexander Cary 
+*Alan Gasmer 
+*Peter Jaysen
+*Patrick Spence 
+*Nick Murphy
+}}
+| producer             = Chrissy Skinns<br> Damian Lewis
+| editor               = 
+| cinematography       = 
+| runtime              = 51–60 minutes
+| company              = {{Plainlist| 
+*FLW
+*Ginger Biscuit Entertainment
+*[[ITV Studios]]
+*[[Sony Pictures Television Studios]] }}
+| budget               = 
+| network              = {{Plainlist|
+* [[ITVX]] (UK)
+* [[MGM+]] (US)
+}}
+| released             = {{Start date|2022|12|08|df=y}}
+}}
+'''''A Spy Among Friends''''' is a British [[Spy fiction|espionage]] thriller television series, starring [[Guy Pearce]], [[Damian Lewis]], and [[Anna Maxwell Martin]]. It is based on the book by [[Ben Macintyre]], adapted by [[Alex Cary]] and directed by [[Nick Murphy (director)|Nick Murphy]]. It was available to stream on [[ITVX]] in the United Kingdom from December 2022, [[Amazon Prime Video]] in Canada from February 2023, and [[MGM+]] in the United States from March 2023.
+
+==Synopsis==
+In 1963, [[Nicholas Elliott]] is working for Britain's [[MI6|Secret Intelligence Service]] (SIS) as an intelligence officer and is left in turmoil when he learns his close friend and colleague, [[Kim Philby]], has been secretly working as a [[double agent]] for the [[KGB]] since 1934. Elliot interviews him in [[Beirut]] and then Philby defects to the [[Soviet Union]].
+
+==Cast==
+* [[Damian Lewis]] as [[Nicholas Elliott]]
+* [[Guy Pearce]] as [[Kim Philby]]
+* [[Anna Maxwell Martin]] as Lily Thomas 
+* [[Adrian Edmondson]] as Sir [[Roger Hollis]]
+* [[Stephen Kunken]] as [[James Jesus Angleton]]
+* [[Nicholas Rowe (actor)|Nicholas Rowe]] as Sir [[Anthony Blunt]] 
+* Thomas Arnold as [[Guy Burgess]] 
+* [[Daniel Lapaine]] as [[Donald Maclean (spy)|Donald Maclean]]
+* Monika Gossmann as Galina
+* [[Karel Roden]] as Col. Sergei Brontov
+* [[Anastasia Hille]] as [[Flora Solomon]]
+* [[Edward Baker-Duly]] as [[Ian Fleming]]
+* [[Radosław Kaim]] as [[Konstantin Volkov (diplomat)|Konstantin Dmitrievich Volkov]]
+
+==Episodes==
+{{Episode table |total_width= |background=#000000 |overall= |title= |director= |writer= |airdate= |airdateR=<ref>{{cite press release |publisher=ITV |title=A Spy Among Friends (ITVX) |url=https://www.itv.com/presscentre/ep1week49/spy-among-friends-itvx |access-date=27 November 2022 |date=18 November 2022}}</ref> |episodes= 
+{{Episode list
+ |EpisodeNumber   = 1
+ |Title           = Boom-ooh-yatatatah
+ |DirectedBy      = [[Nick Murphy (director)|Nick Murphy]]
+ |WrittenBy       = [[Alexander Cary]]
+ |OriginalAirDate = {{Start date|2022|12|8|df=y}}
+ |ShortSummary    = 
+ |LineColor       = 000000
+}}
+{{Episode list
+ |EpisodeNumber   = 2
+ |Title           = The Admiral's Glass
+ |DirectedBy      = Nick Murphy
+ |WrittenBy       = Alexander Cary
+ |OriginalAirDate = {{Start date|2022|12|8|df=y}}
+ |ShortSummary    = 
+ |LineColor       = 000000
+}}
+{{Episode list
+ |EpisodeNumber   = 3
+ |Title           = Allegory of the Catholic Faith
+ |DirectedBy      = Nick Murphy
+ |WrittenBy       = Alexander Cary
+ |OriginalAirDate = {{Start date|2022|12|8|df=y}}
+ |ShortSummary    = 
+ |LineColor       = 000000
+}}
+{{Episode list
+ |EpisodeNumber   = 4
+ |Title           = Vodka
+ |DirectedBy      = Nick Murphy
+ |WrittenBy       = Alexander Cary
+ |OriginalAirDate = {{Start date|2022|12|8|df=y}}
+ |ShortSummary    = 
+ |LineColor       = 000000
+}}
+{{Episode list
+ |EpisodeNumber   = 5
+ |Title           = Snow
+ |DirectedBy      = Nick Murphy
+ |WrittenBy       = Alexander Cary
+ |OriginalAirDate = {{Start date|2022|12|8|df=y}}
+ |ShortSummary    = 
+ |LineColor       = 000000
+}}
+{{Episode list
+ |EpisodeNumber   = 6
+ |Title           = No Man's Land
+ |DirectedBy      = Nick Murphy
+ |WrittenBy       = Alexander Cary
+ |OriginalAirDate = {{Start date|2022|12|8|df=y}}
+ |ShortSummary    = 
+ |LineColor       = 000000
+}}
+}}
+
+==Production==
+''A Spy Among Friends'' is based on the book by [[Ben Macintyre]], adapted by [[Alex Cary]] and directed by [[Nick Murphy (director)|Nick Murphy]].<ref>{{cite news |first=	Naman |last=Ramachandran | url=https://variety.com/2021/streaming/global/damian-lewis-guy-pearce-first-look-a-spy-among-friends-1235102757/ | title=Damian Lewis and Guy Pearce in BritBox and Spectrum's 'A Spy Among Friends' – First Look Revealed | work=Variety |date=2 November 2021 |access-date=9 July 2023}}</ref>
+
+Principal photography took place in [[London]], England, and [[Romania]], and finished in spring 2022.<ref>{{cite web | url=https://www.damian-lewis.com/category/tvfilm-projects/a-spy-among-friends | title=A Spy Among Friends Heads to ITV and Sky Italia |date=4 July 2023 |publisher=Damian Lewis }}<br>- {{cite web | url=https://www.whattowatch.com/watching-guides/a-spy-among-friends-on-britbox-cast-first-look-and-all-about-the-new-cold-war-drama |first=Nicholas |last=Cannon | title=A Spy Among Friends: Cast, first look, and everything we know | website=What to Watch |date=15 June 2022 }}</ref>
+
+==Broadcast==
+Broadcast in the United Kingdom on the streaming service [[ITVX]] was moved with a delay in the launch of ITVX from 1 November 2022<ref>{{cite web| url=https://deadline.com/2021/10/damian-lewis-guy-pearce-a-spy-among-friends-spectrum-originals-britbox-uk-1234850590/| title=Damian Lewis & Guy Pearce Lead Cold War Limited Series 'A Spy Among Friends' for Spectrum Originals & BritBox UK| first=Peter| last=White| work=Deadline| date=6 October 2021| access-date=15 November 2024| archive-date=1 March 2022| archive-url=https://web.archive.org/web/20220301094239/https://deadline.com/2021/10/damian-lewis-guy-pearce-a-spy-among-friends-spectrum-originals-britbox-uk-1234850590/| url-status=live}}<br>- {{cite web|url=https://www.damian-lewis.com/2022/03/02/40327.php|title=A Spy Among Friends Coming To ITVX|date=2 March 2022|first=Max|last=Goldbart|publisher=Damian Lewis}}</ref> to 8 December 2022.<ref>{{Cite web |url=https://www.standard.co.uk/culture/tvfilm/itvx-a-spy-among-friends-litvinenko-riches-new-streaming-platform-b1038156.html |first=Elizabeth |last=Gregory |title=ITVX: From A Spy Among Friends to Litvinenko to Riches, what's on ITV's new streaming platform? |website=Evening Standard |date=8 December 2022 }}</ref> In February 2023, the series became available in Canada via [[Amazon Prime Video]].<ref>{{Cite web|url=https://www.theglobeandmail.com/arts/film/article-what-to-watch-stream-spy-among-friends |first=Barry |last=Hertz |title=5 Things to stream this weekend: Prime Video's crafty A Spy Among Friends, plus peak Tom Cruise|website=The Globe and the Mail|date=February 16, 2023|access-date=20 February 2023}}</ref> The series became available on [[MGM+]] from 12 March 2023 in the United States.<ref>{{Cite web |first=Matt |last=Villei |url=https://collider.com/a-spy-among-friends-series-release-date/|title='A Spy Among Friends' Sets Release Date |website=Collider |date=10 January 2023 |access-date=20 February 2023}}</ref> In the UK, it was first broadcast on free-to-air [[ITV1]] in July 2023.<ref>{{cite web |title=A Spy Among Friends: Release date, cast, plot and trailer |url=https://www.radiotimes.com/tv/drama/spy-among-friends-release-date/ |website=RadioTimes.com |access-date=29 June 2024}}</ref>
+
+== Reception ==
+
+=== Critical response ===
+The review aggregator website [[Rotten Tomatoes]] reported an 88% approval rating based on 25 critic reviews. The website's critics consensus reads, "'More cerebral than outright thrilling, ''A Spy Among Friends'' is an intelligent tale of espionage elevated by a pair of sterling performances."<ref>{{Cite web |title=A Spy Among Friends: Limited Series {{!}} Rotten Tomatoes |url=https://www.rottentomatoes.com/tv/a_spy_among_friends/s01 |access-date=2026-05-13 |website=[[Rotten Tomatoes]] |language=en}}</ref> [[Metacritic]], which uses a weighted average, gave a score of 74 out of 100 based on ning critics, indicating "generally favorable" reviews.<ref>{{Cite web |title=A Spy Among Friends Reviews - Metacritic |url=https://www.metacritic.com/tv/a-spy-among-friends/ |access-date=2026-05-13 |website=[[Metacritic]] |language=en}}</ref>
+
+Rebecca Nicholson of ''[[The Guardian]]'' writing, "There are plenty of small thrills to be had from a world built on codes and double meanings."<ref>{{Cite news |first=Rebecca |last=Nicholson |date=2022-12-08 |title=A Spy Among Friends review – don't take your eyes off this star-packed espionage thriller |url=https://www.theguardian.com/tv-and-radio/2022/dec/08/a-spy-among-friends-review-dont-take-your-eyes-off-this-star-packed-espionage-thriller |access-date=2022-12-10 |website=The Guardian }}</ref> Stephanie Bunbury of ''[[Deadline Hollywood]]'' wrote that the "unfolding of their negotiations" was "not seat-of-your-pants televisual excitement, but it is the stuff of sustained intrigue".<ref>{{Cite web |last=Bunbury |first=Stephanie |date=2022-10-07 |title=TV Review: Damian Lewis & Guy Pearce In 'A Spy Among Friends' |url=https://deadline.com/2022/10/a-spy-among-friends-review-damian-lewis-guy-pearce-london-film-festival-1235138652/ |access-date=2022-12-10 |website=Deadline}}</ref> Jay Skelton of ''Reel Mockery'' called ''A Spy Among Friends'' "frustrating to watch".<ref>{{Cite web |first=Jay |last=Skelton |website=Reel Mockery |date=2022-12-10 |title=A Spy Among Friends Season 1 Episode 1 Recap |url=https://reelmockery.com/a-spy-among-friends-season-1-episode-1-recap/ |access-date=2022-12-10 }}</ref> Nick Hilton of ''[[The Independent]]'' wrote that "there is much to enjoy about ''A Spy Among Friends''".<ref>{{Cite web |first=Nick |last=Hilton |date=2022-12-08 |title=ITV's big-budget adaptation ''A Spy Among Friends'' is like a mug of mulled wine – review |url=https://www.independent.co.uk/arts-entertainment/tv/reviews/a-spy-among-friends-review-itv-b2240473.html |access-date=2022-12-10 |website=The Independent}}</ref>
+
+===Accolades===
+The series was nominated in the best miniseries category at the [[British Academy Television Awards]], announced in March 2023.<ref>{{Cite web |url=https://www.screendaily.com/news/the-responder-this-is-going-to-hurt-lead-2023-bafta-tv-nominations/5180411.article |title='The Responder', 'This Is Going To Hurt' lead 2023 Bafta TV nominations |website=Screen Daily |first=Heather |last=Fallon |date=March 22, 2023 |access-date=March 22, 2023}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+{{wikiquote}}
+* {{IMDb title|15565872|A Spy Among Friends}}
+
+{{MGM+}}
+
+{{DEFAULTSORT:Spy Among Friends, A}}
+[[Category:2022 British television series debuts]]
+[[Category:2022 English-language television series debuts]]
+[[Category:2022 British television series endings]]
+[[Category:2022 English-language television series endings]]
+[[Category:2020s British drama television series]]
+[[Category:ITV television dramas]]
+[[Category:2020s British television miniseries]]
+[[Category:British thriller television series]]
+[[Category:Fiction about MI6]]
+[[Category:KGB in fiction]]
+[[Category:Spy thriller television series]]
+[[Category:Television series set in 1963]]
+[[Category:Television series by ITV Studios]]
+[[Category:Television series by Sony Pictures Television]]
+[[Category:Television shows based on books]]
+[[Category:Television shows shot in England]]
+[[Category:Television shows shot in Romania]]
+[[Category:British spy television series]]
+[[Category:MGM+ original programming]]

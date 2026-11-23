@@ -161,6 +161,10 @@ Britská vláda priznala, že Philby je v Moskve, až 1. júla 1963 a koncom jú
   caption: [Sovietska poštová známka z roku 1990 v sérii Sovietski rozviedčici. Pošta ZSSR, voľné dielo],
 ) <fig:znamka>
 
+#film-box("Cambridge Spies (2003) a A Spy Among Friends (2022)")[
+  Dva britské seriály rozprávajú príbeh päťky z dvoch koncov. Štvordielny _Cambridge Spies_, ktorý napísal Peter Moffat pre BBC, sleduje Burgessa (Tom Hollander), Philbyho (Toby Stephens), Blunta (Samuel West) a Macleana (Rupert Penry-Jones) od naverbovania v roku 1934 po útek v roku 1951 a robí z nich štvoricu, ktorá spolu obstojí alebo spolu padne. Cairncross v ňom vystupuje len okrajovo, ako váhavý agent, na ktorého Blunt tlačí hrozbami. Seriál _A Spy Among Friends_ podľa knihy Bena Macintyrea sa začína tam, kde sa prvý skončil, v roku 1963. Nicholas Elliott v podaní Damiana Lewisa sa dozvedá, že jeho najbližší priateľ a kolega Kim Philby (Guy Pearce) pracuje pre KGB od roku 1934, a ide sa s ním stretnúť do Bejrútu. Kým prvý seriál ukazuje, ako sa zradcovia navzájom držia, druhý ukazuje, čo zrada urobí s človekom, ktorý zradcovi veril.
+]
+
 == Štvrtý a piaty
 
 Po Philbyho úteku sa v MI5 znova otvorili spisy. Americký vydavateľ časopisov Michael Straight, ktorého v roku 1963 mali preveriť pre miesto vo washingtonskej vláde, sa sám zveril poradcovi prezidenta Kennedyho Arthurovi Schlesingerovi, že ho v 30. rokoch v Cambridgei naverboval pre Sovietov Anthony Blunt. Blunt sa 23. apríla 1964 priznal. Výmenou za úplné priznanie mu generálny prokurátor potajomky udelil imunitu, keďže k tajomstvám už aj tak nemal prístup.

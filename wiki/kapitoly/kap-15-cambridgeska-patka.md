@@ -25,3 +25,5 @@ Overené a opravené pri kontrole: Gouzenko prebehol v tých istých dňoch ako 
 Most von: Elliott dostal z Bejrútu do Londýna aj Georgea Blakea (1961); Blake v Berlíne od 1955 → kap. 16 (tunel, operácia Gold – pramene: wiki-en-George_Blake).
 
 **Súvisiace stránky:** [[organizacie/cambridgeska-patka]], [[osoby/philby]], [[pripady/volkov-1945]], [[pripady/utek-1951]], [[pramene/kap15-pramene]]
+
+Doplnené 2026-11-23 (súhlas autora): film-box Cambridge Spies (2003) a A Spy Among Friends (2022) – raw wiki-en-Cambridge_Spies, wiki-en-A_Spy_Among_Friends.
