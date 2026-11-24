@@ -1,0 +1,103 @@
+{{short description|Ciphers used by the Imperial Japanese Navy in World War II}}
+{{For|Japanese '''army''' and '''diplomatic''' codes|Japanese army and diplomatic codes}}
+{{Use dmy dates|date=April 2020}}
+
+The vulnerability of '''Japanese naval codes''' and ciphers was crucial to the conduct of the [[Pacific War]] of [[World War II]], and had an important influence on foreign relations between Japan and the west in the years leading up to the war as well. Every Japanese code was eventually broken, and the intelligence gathered made possible such operations as the victorious American ambush of the Japanese Navy at [[Battle of Midway|Midway]] in 1942 (by breaking code JN-25b) and the shooting down of Japanese admiral [[Isoroku Yamamoto]] a year later in [[Operation Vengeance]].
+
+The [[Imperial Japanese Navy]] (IJN) used many [[codes]] and [[ciphers]]. All of these cryptosystems were known differently by different organizations; the names listed below are those given by Western cryptanalytic operations.
+
+==Red code==
+The Red Book code was an IJN [[code book]] system used in [[World War I]] and after. It was called "Red Book" because the American photographs made of it were bound in red covers.<ref name="goebel" >Greg Goebel. [http://vc.airvectors.net/ttcode_06.html "US Codebreakers In The Shadow Of War"]. 2018.</ref> It should not be confused with the [[Red (cipher machine)|RED cipher]] used by the diplomatic corps.
+
+This code consisted of two books. The first contained the code itself; the second contained an additive cipher which was applied to the codes before transmission, with the starting point for the latter being embedded in the transmitted message. A copy of the code book was obtained in a [[Black-bag cryptanalysis|"black bag" operation]] on the luggage of a Japanese naval attaché in 1923; after three years of work [[Agnes Driscoll]] was able to break the additive portion of the code.<ref>{{cite book|title=Military Communications: From Ancient Times to the 21st Century|first= Christopher H.|last=Sterling|publisher=ABC-CLIO|year=2007|pages=126–127|url=https://books.google.com/books?id=RBC2nY1rp5MC&pg=PA127|access-date=2009-05-01|isbn=978-1-85109-732-6}}</ref><ref>{{cite web|title=Red Code|url=http://www.espionageinfo.com/Pr-Re/Red-Code.html|access-date=2009-05-01|archive-date=8 May 2009|archive-url=https://web.archive.org/web/20090508150516/http://www.espionageinfo.com/Pr-Re/Red-Code.html|url-status=dead}}</ref>{{sfn|Budiansky |2000|p=5}}
+
+Knowledge of the Red Book code helped crack the similarly constructed Blue Book code.<ref name="goebel" />
+
+==Coral==
+A cipher machine developed for Japanese naval attaché ciphers, similar to JADE. It was not used extensively,<ref name="mkheritage.co.uk">{{Cite web|url=http://www.mkheritage.co.uk/bpt/japcdsch2.html|title=Bletchley Park Jewels Japanese Cryptographic Machines|website=mkheritage.co.uk}}</ref>{{sfn|Smith|2000|p=125}} but Vice Admiral [[Katsuo Abe]], a Japanese representative to the  Axis Tripartite Military Commission, passed considerable information about German deployments in CORAL, intelligence "essential for Allied military decision making in the European Theater."<ref>{{cite web |url=https://www.nsa.gov/about/cryptologic-heritage/center-cryptologic-history/pearl-harbor-review/early-japanese/ |title=Early Japanese Systems |publisher=NSA Center for Cryptologic History}}</ref>
+
+== Jade ==
+{{main|JADE (cipher machine)}}
+A cipher machine used by the Imperial Japanese Navy from late 1942 to 1944 and similar to CORAL.
+
+==Dockyard codes==
+A succession of codes used to communicate between Japanese naval installations. These were comparatively easily broken by British codebreakers in Singapore and are believed to have been the source of early indications of imminent naval war preparations.{{sfn|Smith|2000|p=93}}
+
+==JN-11==
+The Fleet Auxiliary System, derived from the '''JN-40''' merchant-shipping code. Important for information on troop convoys and orders of battle.
+
+==JN-20==
+An inter-island cipher that provided valuable intelligence, especially when periodic changes to JN-25 temporarily blacked out U.S. decryption. JN-20 exploitation produced the "AF is short of water" message that established the main target of the Japanese Fleet, leading to a decisive U.S. victory at the [[Battle of Midway]] in 1942.<ref>{{cite book|last=Mundy|first=Liza|title=Code Girls|publisher=Hachette Books|date=2017|isbn=978-0-316-35253-6}}</ref>{{rp|p.155}}
+
+==JN-25==
+'''JN-25''' is the name given by code-breakers to the main, most secure, communications scheme used by the IJN during World War II.<ref name=":0">{{Cite book |last=Hanson |first=Victor Davis |url=https://books.google.com/books?id=XGr16-CxpH8C |title=Carnage and Culture: Landmark Battles in the Rise to Western Power |date=18 December 2007 |publisher=Knopf Doubleday Publishing Group |isbn=978-0-307-42518-8}}</ref> Named as the 25th Japanese Navy system identified, it was initially called AN-1 as a "research project" rather than a "current decryption" job. The project required reconstructing the meaning of thirty thousand code groups and piecing together thirty thousand random additives.{{sfn|Budiansky|2000|p=[https://archive.org/details/battleofwitscomp00budi/page/7 7–12]}}
+
+Introduced from 1 June 1939 to replace Blue (and the most recent descendant of the Red code) it was an enciphered code, producing five-numeral groups for transmission.{{sfn|Wilford|2002|p=18}} New code books and [[Multiple encryption|super-enciphering]] books were introduced from time to time, each new version requiring a more or less fresh cryptanalytic attack. [[John Tiltman]] with some help from [[Alan Turing]] at [[Government Communications Security Bureau]] (GCSB) had broken JN25 by 1941. They knew that it was a five-digit code with a codebook to translate words into five digits and there was a second "additive" book that the sender used to add to the original numbers. Knowing this did not enable them read a message.
+
+By April 1942 code-breakers could read "about one in five words"; [[traffic analysis]] was far more useful. {{sfn|Dufty|2017|pp=122–123}} Tiltman had  devised a (slow; neither easy nor quick) method of breaking it and had noted that all the numbers in the codebook were divisible by three. "Breaking" rather than "solving" a code involves learning enough code words and indicators so that a message can be read.{{sfn|Dufty|2017|pp=14, 64, 96}} JN-25 was significantly changed on 1 December 1940 (JN25a) and again on 4 December 1941 (JN25b) just before the [[attack on Pearl Harbor]].{{sfn|Wilford|2002|p=18}}{{sfn|Wilford|2002|p=20|ps=: in Kahn, ''The Codebreakers''.}}
+
+British, Australian, Dutch and American cryptanalysts co-operated on breaking JN-25 well before the Pearl Harbor attack but because the Japanese Navy was not engaged in significant battle operations before then, there was little traffic available to use as raw material. IJN discussions and orders could generally travel by routes more secure than broadcast, such as courier or direct delivery by an IJN vessel. Publicly available accounts differ but the most credible agree that the JN-25 version in use before December 1941 was not more than perhaps 10 per cent broken at the time of the attack, and that primarily in stripping away its super-encipherment.<ref>{{Cite book  |last=Twomey |first=Steve |title=Countdown to Pearl Harbor: The Twelve Days to the Attack |publisher=Simon & Schuster |year=2016 |isbn=978-1-4767-7646-0 |location=New York |pages=152}}</ref> JN-25 traffic increased immensely with the outbreak of naval warfare at the end of 1941 and provided the cryptographic "depth" needed to substantially break the existing and subsequent versions of JN-25.
+
+The American effort was directed from Washington, D.C. by the U.S. Navy's signals intelligence command, [[OP-20-G]]; the Navy Combat Intelligence Unit ([[Station HYPO]], at Pearl Harbor, also known as COM 14) was commanded by Commander [[Joseph Rochefort]].{{sfn|Wilford|2002|p=19}}<ref name=":0" /> In 1942 not every cryptogram was decoded, as Japanese traffic was too heavy for the undermanned Combat Intelligence Unit.{{sfn|Kahn|1996|p=566}} With the assistance of ''[[Station CAST]]'' (also known as COM 16, jointly commanded by Lts Rudolph Fabian and John Lietwiler) in the Philippines and the British [[Far East Combined Bureau]] in Singapore. Using a [[punched card]] [[tabulating machine]] manufactured by [[International Business Machines]], a successful attack was mounted against the 4 December 1941 edition (JN25b).{{sfn|Wilford|2002|pp=19, 29}} Together they made considerable progress by early 1942. [[Crib (cryptanalysis)|"Cribs"]] exploited common formalities in Japanese messages, such as "I have the honor to inform your excellency" (see [[known plaintext attack]]).
+
+New versions of JN-25 were introduced: JN-25c from 28 May 1942, deferred from 1 April then 1 May; providing details of the attacks on Midway and Port Moresby. JN-25d was introduced from 1 April 1943, and while the additive had been changed, large portions had been recovered two weeks later, which provided details of Yamamoto's plans that were used in [[Operation Vengeance]], the shooting-down of his aircraft.{{sfn|Kahn|1996|pp=99, 564, 567}}
+
+==JN-39==
+This was a naval code used by merchant ships (commonly known as the "[[Japanese ship naming conventions|''maru'']] code"),<ref>Blair, ''Silent Victory'', ''passim''</ref> broken in May 1940. 28 May 1941, when the [[whale]] [[factory ship]] ''[[Nisshin Maru|Nisshin Maru No. 2 (1937)]]'' visited San Francisco, [[U.S. Customs Service]] Agent George Muller and Commander R. P. McCullough of the U.S. Navy's [[United States naval districts|12th Naval District]] (responsible for the area) boarded her and seized her codebooks, without informing [[Office of Naval Intelligence]] (ONI). Copies were made, clumsily, and the originals returned.<ref>Farago, Ladislas. ''The Broken Seal'' (New York: Bantam, 1968), pp.393–395.</ref> The Japanese quickly realized JN-39 was compromised, and replaced it with JN-40.<ref name=obit>{{cite news|title=Obituary: Brian Townend|work=[[The Times]]|date=March 2, 2005|url=https://www.timesonline.co.uk/tol/comment/obituaries/article416940.ece|access-date=1 May 2009|location=London|archive-date=4 June 2011|archive-url=https://web.archive.org/web/20110604071540/http://www.timesonline.co.uk/tol/comment/obituaries/article416940.ece|url-status=dead}}</ref>
+
+==JN-40==
+JN-40 was originally believed to be a code super-enciphered with a numerical additive, in the same way as JN-25. However, in September 1942, an error by the Japanese gave clues to John MacInnes and Brian Townend, codebreakers at the British [[FECB]], [[Kilindini]]. It was a [[transposition cipher#Fractionation|fractionating transposition cipher]] based on a substitution table of 100 groups of two figures each followed by a [[Transposition cipher#Columnar transposition|columnar transposition]].  By November 1942, they were able to read all previous traffic and break each message as they received it. Enemy shipping, including troop convoys, was thus trackable, exposing it to Allied attack. Over the next two weeks they broke two more systems, the "previously impenetrable" JN167 and JN152.<ref name=obit/>{{sfn|Smith|2000|p=150}}
+
+==JN-147==
+The "minor operations code" often contained useful information on minor troop movements.{{sfn|Smith|2000|pp=191}}
+
+==JN-152==
+A simple transposition and [[substitution cipher]] used for broadcasting navigation warnings. In 1942 after breaking JN-40 the FECB at Kilindini broke JN-152 and the previously impenetrable JN-167, another merchant shipping cypher.{{sfn|Smith|2000|p=153}}{{sfn|Smith|2001|pp=140–143}}
+
+==JN-167==
+A merchant-shipping cipher (see JN-152).
+
+==''Chicago Tribune'' incident==
+
+In June 1942 the ''[[Chicago Tribune]]'', run by [[isolationist]] [[Robert R. McCormick|Col. Robert R. McCormick]], published an article implying that the United States had broken the Japanese codes, saying the U.S. Navy knew in advance about the Japanese attack on Midway Island, and published dispositions of the Japanese invasion fleet. The executive officer of ''Lexington'', Commander [[Morton T. Seligman]] (who was transferred to shore duties), had shown Nimitz's executive order to reporter [[Stanley Johnston]].
+
+The government at first wanted to prosecute the ''Tribune'' under the [[Espionage Act of 1917]]. For various reasons, including the desire not to [[the Streisand effect|bring more attention]] to the article and because the Espionage Act did not cover ''enemy'' secrets, the charges were dropped. A grand jury investigation did not result in prosecution but generated further publicity and, according to [[Walter Winchell]], "tossed security out of the window". Several in Britain believed that their worst fears about American security were realized.<ref name=comm1/>
+
+In early August, a Radio Access Network (RAN) intercept unit in Melbourne ([[Fleet Radio Unit, Melbourne|FRUMEL]]) heard Japanese messages, using a superseded lower-grade code. Changes were made to codebooks and the call-sign system, starting with the new JN-25c codebook (issued two months before). However the changes indicated the Japanese believed the Allies had worked out the fleet details from traffic analysis or had obtained a codebook and additive tables, being reluctant to believe that anyone could have broken their codes (least of all a Westerner).{{sfn|Smith|2000|pp=142, 143}}
+
+==References==
+{{Reflist | refs =
+<ref name=comm1>
+{{cite web | url = https://www.commentarymagazine.com/articles/has-the-new-york-times-violated-the-espionage-act/
+| archive-url = https://web.archive.org/web/20120118004248/http://www.commentarymagazine.com/article/has-the-%E2%80%9Cnew-york-times%E2%80%9D-violated-the-espionage-act/
+| url-status = live
+| archive-date = 2012-01-18
+|access-date = 2017-10-04
+|title = Has the 'New York Times' Violated the Espionage Act?
+| author = Gabriel Schoenfeld
+| date = March 2006 | work = Commentary Magazine }}
+</ref>
+}}
+
+==Sources==
+* {{cite book |last=Budiansky |first=Stephen |title=Battle of Wits: The complete story of Codebreaking in World War II |publisher=Free Press |date=2000 |location=New York |isbn=0-684-85932-7 |url=https://archive.org/details/battleofwitscomp00budi }}
+* {{cite book |last=Dufty |first=David |title=The Secret Code-Breakers of Central Bureau |year=2017 |publisher=Scribe |location=Melbourne, London |isbn=9781925322187}}
+* {{cite book |last=Kahn |first=David |title=[[The Codebreakers]] |orig-year=1967 |year=1996 |publisher=Macmillan}}
+* {{cite book |last=Smith |first=Michael |author-link=Michael Smith (newspaper reporter) |title=The Emperor's Codes: Bletchley Park and the breaking of Japan's secret ciphers |publisher=Bantam Press |date=2000 |location=London |isbn=0593-046412}}
+* {{cite book |editor-last1=Smith |editor-first1=Michael |editor-last2=Erskine |editor-first2=Ralph |title=Action this Day |year=2001 |publisher=Bantam London |pages=127–151 |isbn=0-593-04910-1 |chapter=Chapter 8: An Undervalued Effort: how the British broke Japan's Codes |first=Michael |last=Smith}}
+* {{cite magazine|last=Wilford |first=Timothy |title=Decoding Pearl Harbor: USN Cryptanalysis and the Challenge of JN-25B in 1941 |magazine=The Northern Mariner |volume=XII |number=1 |date=January 2002}}
+* {{cite web|title=Bletchley Park In Mombasa|publisher=Coastweek Newspapers Ltd.|url=http://www.coastweek.com/codes.htm|access-date=19 October 2006|archive-date=15 May 2013|archive-url=https://web.archive.org/web/20130515123737/http://www.coastweek.com/codes.htm|url-status=usurped}}
+* {{cite web|author=Michael J. O'Neal|title=World War II, United States Breaking of Japanese Naval Codes|url=http://www.espionageinfo.com/Vo-Z/World-War-II-United-States-Breaking-of-Japanese-Naval-Codes.html|access-date=19 October 2006|archive-date=13 November 2006|archive-url=https://web.archive.org/web/20061113231423/http://www.espionageinfo.com/Vo-Z/World-War-II-United-States-Breaking-of-Japanese-Naval-Codes.html|url-status=dead}}
+
+==External links==
+* [http://www.mkheritage.co.uk/bpt/JapCDSCH1.html Bletchley Park - Japanese Codes]
+* [https://web.archive.org/web/20080411142937/http://www.shoestringprod.org/MacShowers.mp4 Video interview with one of Rochefort's JN-25 codebreaking team]
+* [http://www.ibiblio.org/hyperwar/PTO/Magic/JN-25/JN-25.1.html  Detailed explanation of the structure of JN-25]
+
+{{DEFAULTSORT:Japanese Naval Codes}}
+[[Category:Imperial Japanese Navy]]
+[[Category:History of cryptography]]
+[[Category:Japan–United States relations]]
+[[Category:World War II Japanese cryptography]]
+[[Category:Intelligence operations]]
+[[Category:Pacific War]]

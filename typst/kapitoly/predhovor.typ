@@ -48,7 +48,7 @@ Kniha o tajných službách má jeden problém, ktorý iné knihy o dejinách ne
 
 == Mená, prepis a letopočty
 
-Mená z jazykov, ktoré nepoužívajú latinku, píšeme tak, aby ich slovenský čitateľ vyslovil čo najsprávnejšie: ruské v slovenskej transkripcii (Gordijevskij, Penkovskij), čínske tiež, pri menách osôb pri prvej zmienke aj s pinyinom. Kde sa ustálil slovenský tvar, má prednosť. Krycie mená ľudí sú v úvodzovkách (agent „Garbo“), názvy operácií a projektov bez nich (operácia Mincemeat). Skratky služieb ako KGB, CIA či ŠtB vysvetľujeme pri prvom výskyte a nájdete ich aj v Slovníku špióna. Letopočty uvádzame s označením _pred~n.~l._ a _n.~l._, to druhé vynechávame všade, kde je z kontextu zrejmé.
+Mená z jazykov, ktoré nepoužívajú latinku, píšeme tak, aby ich slovenský čitateľ vyslovil čo najsprávnejšie: ruské v slovenskej transkripcii (Gordijevskij, Penkovskij), čínske tiež, pri menách osôb pri prvej zmienke aj s pinyinom. Kde sa ustálil slovenský tvar, má prednosť. Krycie mená ľudí sú v úvodzovkách (agent „Garbo“), názvy operácií a projektov bez nich (operácia Mincemeat). Skratky služieb ako KGB, CIA či ŠtB vysvetľujeme pri prvom výskyte a nájdete ich aj v Slovníku špióna. Letopočty uvádzame s označením _pred~n.~l._ a~_n.~l._, to druhé vynechávame všade, kde je z kontextu zrejmé.
 
 == Ako kniha vznikla
 

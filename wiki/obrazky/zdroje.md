@@ -12,3 +12,6 @@ Ku každému použitému obrázku patrí stránka `wiki/obrazky/<súbor>.md`: s�
 - **AI ilustrácie** – generuje autor podľa promptu; súbor `-ai.jpg`, v popise „Ilustrácia vytvorená umelou inteligenciou“.
 
 Názvy súborov: `typst/obrazky/chNN/NN-PP-nazov.ext`.
+
+## SVG z matplotlibu a Adobe Reader (2026-11-19)
+Glyfy, ktoré sú čistým obdĺžnikom (v písme Lato napr. „l“ a „ı“), Adobe Reader zarovná na pixely a vykreslí hrubšie. `nastroje/oprav_svg.py` pridá každému takému obrysu jeden bod navyše (o 2 jednotky glyfu, okom neviditeľný). `Mapa.uloz` a `graf_ch02_frekvencia.py` ho volajú automaticky; na staré súbory: `python3 -I nastroje/oprav_svg.py`. Schémy kreslené v Typste a SVG s elementmi `<text>` (Alberti) sa to netýka.

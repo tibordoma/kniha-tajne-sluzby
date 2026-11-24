@@ -1,0 +1,79 @@
+{{Short description|Czechoslovak village razed by Nazis in 1942}}
+{{Use dmy dates|date=June 2023}}
+[[Image:Location of Czech city Skutec.png|right|frame|Location of Ležáky in the Czech Republic]]
+
+'''Ležáky''' ({{IPA|cs|ˈlɛʒaːkɪ}}, {{langx|de|Ležak}}, from 1939: ''Lezaky''), in the [[Miřetice (Chrudim District)|Miřetice]] municipality, was a village in [[Czechoslovakia]]. During the [[Occupation of Czechoslovakia|German occupation of Czechoslovakia]], it was razed by [[Nazi]] forces as reprisal for Reich Protector [[Reinhard Heydrich]]'s assassination in late spring 1942.{{sfn|Gerwarth|2011|pp=280, 285}}
+
+==History==
+Ležáky was inhabited by poor stonecutters and cottagers living in eight houses near the mill. The village was named after the Ležák rivulet.
+
+Beginning 24 September 1941, [[SS]]-''[[Obergruppenführer]]'' and General of Police Reinhard Heydrich was Acting ''[[Reichsprotektor]]'' for the Nazi [[Protectorate of Bohemia and Moravia]].<ref name="Nosarzewska, p. 214">Kaplan and Nosarzewska, ''Prague: The Turbulent Century'' p. 214</ref> The area had been occupied by Nazi Germany since 5 April 1939.<ref name="Nosarzewska, p. 214"/>
+
+In December 1941, several Allied paratroopers were dropped into the region. Some were sent to assassinate Reinhard Heydrich in an action known as [[Operation Anthropoid]]. Another group was part of [[Operation Silver A]]. Several Ležáky residents helped the latter group by providing a hiding place for their radio set.{{sfn|Gerwarth|2011|pp=280-285}}
+
+On the morning of 27 May 1942, Heydrich's car was attacked by [[Jozef Gabčík]] and [[Jan Kubiš]], [[Czechs|Czech]] and [[Slovaks|Slovak]] soldiers acting for the Czechoslovak government-in-exile.<ref>Kaplan and Nosarzewska, ''Prague: The Turbulent Century'' p. 241</ref> Heydrich died of his injuries on 4 June 1942.
+
+===Massacre===
+{{multiple image
+ | total_width       = 400
+ | align             = 
+ | caption_align     = center
+ | image1            =  Ležácké osady před zničením.jpg
+ | caption1          = Ležáky before 1942
+ | image2            = Lezaky-hrobodum c.p.26.jpg
+ | caption2          = After the war the village was not rebuilt; memorials to the murdered families were built on the locations of former houses (as shown 
+     here for house No. 26 belonging to the Hrdý family)
+ | footer_background = 
+ | footer_align      = center
+ | footer            = 
+}}
+
+After the assassination, the Nazis imposed martial law.  On 10 June, the village of [[Lidice]] was razed and all male inhabitants aged 14 to 84 were shot. Lidice was selected because its residents were falsely accused of harbouring local resistance partisans and aiding ''[[Operation Anthropoid]]'' team members.{{sfn|Gerwarth|2011|pp=280–281}}
+
+[[Gestapo]] agents found a radio transmitter in Ležáky, which belonged to [[Operation Silver A]].{{sfn|Gerwarth|2011|p=285}} Alfréd Bartoš, the leader of resistance group Silver A, killed himself shortly thereafter. While not everyone in Lidice had been killed, Gerhard Clages, the commander of the [[Gestapo]] in [[Pardubice]], urged the SS to be merciless in Ležáky. He organized a massacre.
+
+In the early afternoon of 24 June, Ležáky was surrounded by 150 Gestapo men under the command of Clages, 30 Czech collaborators, and over 300 other SS men. They removed all inhabitants, and the village was destroyed. All 33 adults (both men and women) were shot.{{sfn|Gerwarth|2011|p=285}} Only 13 children were spared. A 26 June press release announced the outcome. In mid-December 1943, the Ležáky ruins were removed by 65 men from Nazi work camps.<ref name="lezaky_tragedy" /><ref name=":0">{{Cite news |last=Krupka |first=Jaroslav |date=24 June 2022 |title=Běsnění nacistů přežily jen dvě holčičky. Od vyhlazení Ležáků uplynulo 80 let |language=cs |work=Pardubický deník |url=https://pardubicky.denik.cz/zpravy-z-ceska/vyhlazeni-osady-lezaky-svanduv-mlyn-silver-a-radista-jiri-potucek-heydrichiada.html |access-date=8 September 2022}}</ref>
+
+Of the 13 children, sisters Jarmila and Marie Šťulík were selected for "[[Kidnapping of children for forced Germanization by Nazi Germany|Germanization]]". After the war, the girls were located and returned from Germany to surviving extended families in Czechoslovakia. The remaining 11 children were sent to the [[Chełmno extermination camp]], where they were gassed in summer 1942, together with one girl from Lidice.<ref name="lezaky_tragedy">[http://www.lezaky-memorial.cz/history4243_en.aspx "The History of Ležáky Memorial 1942 - 1943"] {{webarchive|url=https://web.archive.org/web/20101201022054/http://www.lezaky-memorial.cz/history4243_en.aspx |date=1 December 2010 }}. ''[http://www.lezaky-memorial.cz/default_en.aspx Ležáky Memorial]''.</ref>
+
+Unlike Lidice, Ležáky was not rebuilt after the war. Only memorials mark the sites of former houses.
+
+On 1 September 1942, Clages was promoted to [[Hauptsturmführer]] for organizing the massacres. He was  promoted to [[Sturmbannführer]] on 9 November 1944. However, that promotion was posthumous; Clages had been killed in action in [[Hungary]] on 15 October 1944.<ref name=":0" />
+{{clear right}}
+
+==See also==
+* [[Lidice]]
+* [[Javoříčko]]
+* [[German war crimes]]
+* [[Collective punishment]]
+
+==References==
+{{reflist|1}}
+
+==Literature==
+* [http://domaci.ihned.cz/c1-21452300-zena-ktera-prezila-lezaky-citi-stale-vykoreneni Jarmila Doležalová] (one of the two children that survived the war), František Vašek: ''Křižovatky času – Ležáky v datech'' (''Crossroads of time - Ležáky in dates''), 2007. History of the village since first written mention until today. <!-- ISBN not yet known, selfpublished by Doležalová, born Šťulíková -->
+* {{cite book | last = Gerwarth | first = Robert | authorlink = Robert Gerwarth | year = 2011 | title = Hitler's Hangman: The Life of Heydrich | publisher = Yale University Press | location = New Haven, CT | isbn = 978-0-300-11575-8 }}
+* Kaplan, Jan and Nosarzewska, Krystyna (1997). ''Prague: The Turbulent Century'', Koenemann Verlagsgesellschaft mbH, Koeln. {{ISBN|3-89508-528-6}}
+* Vojtěch Kyncl: ''Ležáky - Obyčejná vesnice, SILVER A a pardubické gestapo v zrcadle heydrichiády'', 2009, ([https://web.archive.org/web/20110813032936/http://www.ff.jcu.cz/veda-a-vyzkum/rigorozni-rizeni/rigorozni-rizeni-na-ff-ju-a-databaze-obhajenych-praci/rigorozni_prace_Kyncl.pdf cz PDF]), {{ISBN|978-80-7415-009-8}}
+
+==External links==
+* [http://www.lezaky-memorial.cz/default_en.aspx Official Website]  (cz,en,de,ru)
+
+{{coord|49|49|57|N|15|54|01|E|region:CZ_type:landmark|display=title}}
+
+{{Czechoslovakia in World War Two}}
+
+{{authority control}}
+
+{{DEFAULTSORT:Lezaky}}
+[[Category:1942 disestablishments in Czechoslovakia]]
+[[Category:Populated places in Chrudim District]]
+[[Category:Nazi war crimes in Czechoslovakia]]
+[[Category:Reprisals]]
+[[Category:Former populated places in Eastern Europe]]
+[[Category:Razed cities]]
+[[Category:National cultural monuments of the Czech Republic]]
+[[Category:Reinhard Heydrich]]
+[[Category:Operation Anthropoid]]
+[[Category:1942 mass murders]]
+[[Category:Massacres committed by Nazi Germany]]

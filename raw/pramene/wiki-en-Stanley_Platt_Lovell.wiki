@@ -1,0 +1,68 @@
+{{Short description|American intelligence officer and industrial biochemist}}
+{{Distinguish|Stanley Lovell}}
+{{Use American English|date=January 2026}}
+{{Use mdy dates|date=January 2026}}
+{{Infobox officeholder
+| image         = File:Stanley P. Lovell.jpg
+| education     = [[Cornell University]]
+| birth_date    = August 29, 1890
+| death_date    = {{death date and age|1976|01|04|1890|08|29}}
+| birth_place   = [[Brockton, Massachusetts]]
+| death_place   = [[Newtonville, Massachusetts]]
+| resting_place = Hillside Cemetery, [[Osterville, Massachusetts|Osterville]], [[Barnstable County]], [[Massachusetts]]
+| office        = Chief of the [[Research and Development Branch]]
+| appointer     = [[William J. Donovan]]
+| term_start    = October 17, 1942
+| term_end      = 1945
+| successor     = [[Sidney Gottlieb]]
+| office1       = Liaison Officer of the [[National Defense Research Committee]] to the [[Office of Strategic Services]]
+| term_end1     = 1945
+| term_start1   = June 13, 1942
+| 1blankname1   = Supervisors
+| 1namedata1    = {{ubl
+|[[Vannevar Bush]]
+|[[William J. Donovan]]
+}}
+| office2       = Liaison Officer of the [[National Defense Research Committee]] to the [[Office of the Coordinator of Information]] SA/G
+| term2         = 1942
+| awards        = [[Presidential Medal for Merit]]
+| 1blankname2   = Supervisors
+| 1namedata2    = {{ubl
+|[[Millard Preston Goodfellow]]
+|[[Vannevar Bush]]
+|[[David K. E. Bruce]]
+}}
+| 1blankname    = Counterparts
+| 1namedata     = {{ubl
+|[[Christopher Hutton]]
+|[[Charles Fraser-Smith]]
+|[[Jasper Maskelyne]]
+}}
+}}
+
+'''Stanley Platt Lovell''', who went by the nickname '''Professor Moriarty''', was an American industrial biochemist and intelligence officer who headed the [[Research and Development Branch]] (R&D) of the [[Office of Strategic Services]] (OSS) during [[World War II]], commonly referred to as the "Department of Dirty Tricks."<ref name=":0" /><ref name=":1" /><ref>{{Cite book |last=Lisle |first=John |url=https://www.google.com/books/edition/The_Dirty_Tricks_Department/GldrEAAAQBAJ?hl=en&gbpv=1&dq=dirty+tricks+department&printsec=frontcover |title=The Dirty Tricks Department: Stanley Lovell, the OSS, and the Masterminds of World War II Secret Warfare |date=2023-03-07 |publisher=St. Martin's Publishing Group |isbn=978-1-250-28025-1 |language=en}}</ref>
+
+Before the war began, Lovell already held over 70 patents.<ref name=":0">{{Cite web |last=Fischer |first=Benjamin |date=2007 |title=A History of the CIA's OTC |url=https://www.cia.gov/readingroom/docs/DOC_0001225702.pdf |website=CIA Reading Room}}</ref> At the onset of World War 2, Lovell moved to [[Washington, D.C.]] to work underneath [[Vannevar Bush]] at the [[National Defense Research Committee]] (NRDC).<ref>{{Cite web |title=Deaths {{!}} Dartmouth Alumni Magazine {{!}} April 1976 |url=https://archive.dartmouthalumnimagazine.com/article/1976/4/1/deaths |access-date=2025-10-14 |website=Dartmouth Alumni Magazine {{!}} The Complete Archive |language=en-US}}</ref> In 1942, he acted as Bush's [[Liaison officer|Liaison Officer]] to the Special Activities/Goodfellow (SA/G) unit within the [[Office of the Coordinator of Information]], and SA/G Chief [[Millard Preston Goodfellow]].<ref>{{Cite web |title=OSS Counterfeit Products - Washington DC |url=https://www.psywarrior.com/FrederickJohnsonOSS.html |access-date=2025-10-12 |website=www.psywarrior.com}}</ref>
+
+In the summer of 1942, he was tapped by [[William J. Donovan]] to head the newly established R&D Branch of the OSS.<ref name=":0" /> As head of R&D, he was in charge of many innovations developed by OSS, leading a team of scientists to create some of the most sensational inventions during the war.  Lovell is thought to be an inspiration for the fictional character [[Q (James Bond)|Q]] from the [[James Bond]] series, sharing this title with [[Charles Fraser-Smith]] from the British [[Special Operations Executive]].<ref name=":1">{{Cite web |last=Warwick |first=Mal |date=2023-04-19 |title=How the OSS waged secret warfare in World War II |url=https://malwarwickonbooks.com/secret-warfare/ |access-date=2025-07-17 |website=Mal Warwick on Books: Insightful Reviews and Recommendations |language=en}}</ref> Smith and Lovell collaborated on the development of several devices. In 1943, Lovell was appointed as the lead scientist in charge of the US government's search for the "T-Drug," the first [[truth serum]] experiments undertaken by the [[United States Intelligence Community|US Intelligence Community]].<ref name="NatlParks">{{Cite web |title=Transforming Prince William Forest Park into Military Camps: Transformation at Area A |publisher=U.S. National Park Service |url=https://www.nps.gov/articles/transforming-prince-william-forest-park-into-military-camps.htm |access-date=2025-07-17 |website=www.nps.gov |language=en}}</ref>  He trained [[George Hunter White]], who later collaborated extensively with Sidney Gottlieb in the 1950s and 1960s, dosing Americans with LSD without their knowledge and observing their behaviors.<ref name="NatlParks" /><ref>{{Cite journal |last=McWilliams |first=John C. |date=1991 |title=Covert Connections: The FBN, the OSS, and the CIA |url=https://www.jstor.org/stable/24448521 |journal=The Historian |volume=53 |issue=4 |pages=657–678 |issn=0018-2370}}</ref>
+
+Lovell and his team experimented with a way to liberate North Africa from the Nazis (occupying [[Axis powers]]) using mounds of manure and infected flies placed in rural villages.<ref>{{Cite web |last=Korolev |first=Sergei |date=2016-09-04 |title=Evil WW2 Plots That Were Actually Pursued By The Good Guys |url=https://www.cracked.com/article_23744_the-6-most-insane-allied-world-war-2-plots-we-actually-tried.html |access-date=2025-07-17 |website=Cracked.com |language=en}}</ref> The Hollywood actress [[Hedy Lamarr]] worked with Lovell for a time, inventing a distraction device that came to be known as "The Hedy." Lovell demonstrated The Hedy for the [[Joint Chiefs of Staff]] without advanced warning, and they never invited him back.<ref name=":1" /> Lovell is credited with the discovery that the Nazis were using [[heavy water]] in the process to construct a nuclear bomb.<ref>{{Cite web |title=OSS Historical Structure |url=https://www.tpaak.com/oss-historical-structure |access-date=2025-07-17 |website=TPAAK |language=en-US}}</ref> He was one of the primary OSS chiefs responsible for the [[bat bomb]] experiments.<ref>{{Cite web |title=Dr Stanley P Lovell, the OSS head of Research and Development |url=https://www.thelegendofq.co.uk/stanley-lovells-rd.html |access-date=2025-07-17 |website=The Legend of Q |language=en}}</ref> In 1944, Lovell approved the use of [[Nerve gas]] to be deployed on [[Iwo Jima]], but the President vetoed this operation.<ref name=":2">{{Cite web |title=(Est Pub Date) Fifty Years of Supporting Operations: A History of the CIA's Office of Technical Service 1951-2001 |publisher=CIA FOIA  |url=https://www.cia.gov/readingroom/document/0001225702 |access-date=2025-07-17 |website=www.cia.gov}}</ref> Lovell invented several devices for the potential assassination of [[Adolf Hitler]], including a crushable tablet containing odorless mustard gas.<ref name=":2" /> Lovell and his team invented the [[time pencil]] and the [[limpet mine]].<ref name=":1" />
+
+After World War 2, Lovell became President of the Lovell Chemical Company.
+
+In November 2022, the [[OSS Society|Office of Strategic Services Society]] presented the inaugural Stanley Lovell Award at its annual William J. Donovan Award Dinner.<ref>{{cite web |title=In-Q-Tel Honored with the OSS Society's Inaugural Stanley Lovell Award |url=https://www.iqt.org/library/in-q-tel-honored-with-the-oss-societys-inaugural-stanley-lovell-award |website=www.iqt.org |publisher=[[In-Q-Tel]] |access-date=15 February 2026 |language=en |date=17 November 2022}}</ref>
+
+== Written works ==
+
+* ''Of Spies and Stratagems'' (1964)<ref>{{Cite book |last=Lovell |first=Stanley P. |url=http://archive.org/details/ofspiesstratagem00love |title=Of spies & stratagems |date=1964 |publisher=New York: Pocket Books |others=Internet Archive}}</ref>
+
+== References ==
+{{reflist}}{{Office of Strategic Services|state=collapsed}}
+
+{{DEFAULTSORT:Lovell, Stanley Platt}}
+[[Category:1890 births]]
+[[Category:1976 deaths]]
+[[Category:Intelligence of World War II]]
+[[Category:Office of Strategic Services]]
+[[Category:Spies]]
+[[Category:Cornell University alumni]]

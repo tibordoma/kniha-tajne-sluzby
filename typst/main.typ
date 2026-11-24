@@ -80,7 +80,7 @@
 #part[Tajomstvá starého sveta]
 #include "kapitoly/ch01.typ"      // Kráľove oči a uši: vyzvedači staroveku
 #include "kapitoly/ch02.typ"      // Tajné písmo: od vytetovanej hlavy po frekvenčnú analýzu
-#include "kapitoly/ch03.typ"      // Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovna
+#include "kapitoly/ch03.typ"      // Šifra, ktorá stála hlavu: Walsingham a Mária Stuartovná
 #include "kapitoly/ch04.typ"      // Čierne komory: keď štát čítal cudzie listy
 
 #part[Vek telegrafu a revolúcií]
@@ -89,7 +89,18 @@
 #include "kapitoly/ch07.typ"      // Plukovník Redl: špión, ktorý predal monarchiu
 #include "kapitoly/ch08.typ"      // Veľká vojna: Miestnosť 40, Zimmermannov telegram, Mata Hari, Maugham
 
-// Časti II -- IV sa ešte píšu (Časť II je hotová). Kapitola 26 (technický etalón) vznikla mimo
+#part[Vojna mozgov]
+#include "kapitoly/ch09.typ"      // Enigma: Poliaci, Bletchley Park a Turing
+#include "kapitoly/ch10.typ"      // Umenie klamu: Mincemeat, Garbo, Fortitude, Bernhard
+#include "kapitoly/ch11.typ"      // Dielne pána Q a ženy v teréne: SOE, OSS, Hallová, Noor Inayat Khanová
+#include "kapitoly/ch12.typ"      // Československý odboj: A-54, Moravec, Traja králi, Anthropoid
+#include "kapitoly/ch13.typ"      // Tichomorie: Sorge, Purpur, Pearl Harbor, Midway, navajskí radisti
+
+#part[Studená vojna: ľudia a služby]
+#include "kapitoly/ch14.typ"      // Atómoví špióni a Venona: Gouzenko, Fuchs, Gold, Hall, Rosenbergovci
+#include "kapitoly/ch15.typ"      // Cambridgeská päťka: Philby, Maclean, Burgess, Blunt, Cairncross
+
+// Časť IV sa píše (Časti I -- III sú hotové). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
 #counter("part").update(4)
 #part[Remeslo a technika]

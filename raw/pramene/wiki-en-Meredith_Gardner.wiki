@@ -1,0 +1,148 @@
+{{Short description|American linguist and codebreaker}}
+{{About|the codebreaker|the freestyle skier|Meredith Anne Gardner}}
+{{Use American English|date=May 2020}}
+{{Use mdy dates|date=May 2020}}
+{{Infobox person
+| name         = Meredith Gardner
+| image        = Meredith Knox Gardner (1912–2002).JPG
+| birth_name   = Meredith Knox Gardner
+| birth_date   = {{Birth date|1912|10|20}}
+| birth_place  = [[Okolona, Mississippi]], U.S.
+| death_date   = {{Death date and age|2002|8|9|1912|10|20}}
+| death_place  = [[Chevy Chase, Maryland]], U.S.
+| known_for    = Decrypting [[Venona papers]], leading to arrest of [[Julius and Ethel Rosenberg]]
+| education    = {{ubl|[[University of Texas]] {{small|(B.A.)}}|[[University of Wisconsin]] {{small|(M.A.)}}}}
+| employer     = [[National Security Agency]] and its predecessors
+| occupation   = [[Linguist]], [[cryptographer]]
+| years_active = 1938{{ndash}}1972
+| spouse       = Blanche Hatfield Gardner
+| children     = 2
+| relatives    = [[Patrick Buchanan]] (cousin)
+}}
+
+'''Meredith Knox Gardner''' (October 20, 1912{{snd}}August 9, 2002) was an American [[linguistics|linguist]] and [[Cryptanalysis|codebreaker]]. Gardner worked in [[counter-intelligence]], decoding [[Soviet Union|Soviet]] intelligence traffic regarding espionage in the United States, in what came to be known as the [[Venona project]].{{r|NYTIMES|WPOST|GUARDIAN|NSA|WISCONSIN}}
+
+==Life==
+===Early life and career===
+Gardner was born in [[Okolona, Mississippi]], and grew up in [[Austin, Texas]]. After graduating from the [[University of Texas at Austin]], he earned a [[master's degree]] in [[German language|German]] from the [[University of Wisconsin–Madison]], where he was a teaching assistant from 1938 to 1940. Gardner was a linguist and professor of German at the [[University of Akron]] when the [[United States Army]]'s [[Signals Intelligence Service]] recruited him to work on breaking [[Nazi Germany|German]] [[Enigma machine|codes]]. Soon after, he started working on the [[Empire of Japan|Japanese]] [[Purple (cipher machine)|codes]] instead, mastering the [[Japanese (language)|Japanese]] language in only a few months.{{efn|Gardner spoke [[German language|German]], [[French language|French]], [[Italian language|Italian]], [[Spanish language|Spanish]], [[Russian language|Russian]], [[Lithuanian language|Lithuanian]], and [[Japanese language|Japanese]], and could read [[Latin]], [[Ancient Greek|Greek]], [[Sanskrit]], [[Old High German]], [[Middle High German]], and [[Old Church Slavonic]].{{r|WPOST|GUARDIAN}}}}
+
+===Venona project===
+[[File:Meredith Gardner, at far left, working with cryptanalysts.jpg|thumb|Gardner, at far left, working with cryptanalysts]]
+In 1946, Gardner began work on a highly secret project (later codenamed [[Venona project|Venona]]) to break the [[Soviet Union|Soviet]] [[cryptosystem]]s. The Soviet encryption system involved the use of [[one-time pad]]s, and thus was thought to be unbreakable. However, the Soviets made the mistake of reusing certain pages of their pads.
+
+Later that same year, Gardner made the first breakthrough on Venona by identifying the ciphers used for spelling English words.  By May 1947 Gardner had read a decrypt that implied the Soviets ran an agent with access to sensitive information from the [[United States Department of War|War Department]] [[General Staff]], U.S. Army Air Corps Major [[William Ludwig Ullmann]]. It became apparent to Gardner that he was reading [[KGB]] messages showing massive Soviet espionage in the United States.
+
+It was not until 1949 that Meredith Gardner made his big breakthrough. He was able to decipher enough of a Soviet message to identify it as the text of a 1945 telegram from [[Winston Churchill]] to [[Harry S. Truman]]. Checking the message against a complete copy of the telegram provided by the British Embassy, the cryptanalysts confirmed beyond doubt that during the war the Soviets had a spy who had access to secret communication between the president of the United States and the prime minister of Britain.{{r|SPARTACUS}}
+
+[[Peter Wright (MI5 officer)|Peter Wright]] met Meredith Gardner in London after the arrests of the atom spies: "He was a quiet, scholarly man, entirely unaware of the awe in which he was held by other cryptanalysts. He used to tell me how he worked on the matches in his office, and of how a young pipe-smoking Englishman named Philby used to regularly visit him and peer over his shoulder and admire the progress he was making. Gardner was rather a sad figure by the late 1960s. He felt very keenly that the cryptanalytical break he had made possible was a thing of mathematical beauty, and he was depressed at the use to which it had been put." Wright wrote that Gardner was upset that his research had resulted in [[McCarthyism]] and the executions of [[Julius and Ethel Rosenberg]]. Wright quotes Gardner as saying: "I never wanted it to get anyone into trouble." Wright added that Gardner "was appalled at the fact that his discovery had led, almost inevitably, to the electric chair, and felt (as I did) that the Rosenbergs, while guilty, ought to have been given clemency. In Gardner's mind, VENONA was almost an art form, and he did not want it sullied by crude McCarthyism."{{r|SPYCATCHER}}
+
+===Retirement===
+Gardner retired in 1972, yet his work remained mostly secret until 1996, when the [[NSA]], the [[CIA]], and the [[Center for Democracy]] honored Gardner and his colleagues in a formal ceremony that was the result of campaigning by [[U.S. Senator]] [[Daniel Patrick Moynihan]].{{r|MOYNIHAN}}
+
+Gardner died on August 9, 2002, in [[Chevy Chase, Maryland]], at the age of 89. Shortly before his death, he appeared in the [[PBS]] documentary ''Secrets, Lies, and Atomic Spies''.{{r|PBS}}
+
+==Notes==
+{{notelist}}
+
+==References==
+<references>
+
+<ref name=GUARDIAN>{{cite web
+|last       = Jackson
+|first      = Harold
+|date       = August 16, 2002
+|title      = Meredith Knox Gardner
+|url        = https://www.theguardian.com/news/2002/aug/16/guardianobituaries.obituaries
+|work       = [[The Guardian]]
+}}</ref>
+
+<ref name=MOYNIHAN>{{cite web
+|last       = Moynihan
+|first      = Daniel Patrick
+|authorlink = Daniel Patrick Moynihan
+|date       = July 12, 1999
+|title      = Meredith Gardner
+|url        = https://www.govinfo.gov/content/pkg/CREC-1999-07-12/pdf/CREC-1999-07-12-pt1-PgS8293-2.pdf#page=1
+|work       = [[Congressional Record|Congressional Record – Senate]]
+|page       = S8293
+}}</ref>
+
+<ref name=NSA>{{cite web
+|title      = Meredith Gardner: 2004 Hall of Honor Inductee
+|url        = https://www.nsa.gov/About-Us/Current-Leadership/Article-View/Article/1622408/meredith-gardner/
+|publisher  = [[National Security Agency]]
+}}</ref>
+
+<ref name=NYTIMES>{{cite web
+|last       = Stout
+|first      = David
+|date       = August 18, 2002
+|title      = Meredith Gardner, 89, Dies; Broke Code in Rosenberg Case
+|url        = https://www.nytimes.com/2002/08/18/us/meredith-gardner-89-dies-broke-code-in-rosenberg-case.html
+|work       = [[New York Times]]
+}}</ref>
+
+<ref name=WISCONSIN>{{cite web
+|last       = Candice Gaukel
+|first      = Andrews
+|title      = The Code-Breaker and the G-Man
+|url       = http://waa.uwalumni.com/onwisconsin/winter02/code1.html
+|archive-url = https://web.archive.org/web/20070928011928/http://waa.uwalumni.com/onwisconsin/winter02/code1.html
+|url-status = dead
+|archive-date = 2007-09-28
+|work       = On Wisconsin: For UW-Madison Alumni and Friends
+}}</ref>
+
+<ref name=PBS>{{cite web
+|date       = February 5, 2002
+|title      = Secrets, Lies, and Atomic Spies
+|url        = https://www.pbs.org/wgbh/nova/transcripts/2904_venona.html
+|publisher  = [[PBS]]
+}} {{youTube|0EOtQInEoaM}}.</ref>
+
+<ref name=SPARTACUS>{{cite web
+|last       = Simkin
+|first      = John
+|date       = January 2020
+|title      = Meredith Gardner
+|url        = http://spartacus-educational.com/Meredith_Gardner.htm
+|publisher  = [[Spartacus Educational]]
+}}</ref>
+
+<ref name=SPYCATCHER>{{cite book
+|last       = Wright
+|first      = Peter
+|authorlink = Peter Wright (MI5 officer)
+|date       = 1987
+|title      = [[Spycatcher|Spycatcher: The Candid Autobiography of a Senior Intelligence Officer]]
+|location   = Victoria, Australia
+|publisher  = Heinemann
+}}</ref>
+
+<ref name=WPOST>{{cite news
+|last       = Barnes
+|first      = Bart
+|date       = August 21, 2002
+|title      = Meredith K. Gardner, 89; Cracked Codes to Unmask Key Soviet Spies
+|url        = https://www.latimes.com/archives/la-xpm-2002-aug-21-me-gardnerobit21-story.html
+|newspaper       = [[Washington Post]]
+}}</ref>
+
+</references>
+
+{{Authority control}}
+
+{{DEFAULTSORT:Gardner, Meredith}}
+[[Category:1912 births]]
+[[Category:2002 deaths]]
+[[Category:Cold War espionage]]
+[[Category:Mathematicians from Mississippi]]
+[[Category:National Security Agency cryptographers]]
+[[Category:People from Austin, Texas]]
+[[Category:People from Okolona, Mississippi]]
+[[Category:20th-century cryptographers]]
+[[Category:Signals Intelligence Service cryptographers]]
+[[Category:University of Akron faculty]]
+[[Category:University of Texas at Austin alumni]]
+[[Category:University of Wisconsin–Madison College of Letters and Science alumni]]
+[[Category:University of Wisconsin–Madison faculty]]

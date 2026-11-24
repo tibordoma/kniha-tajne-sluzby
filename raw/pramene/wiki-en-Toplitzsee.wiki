@@ -1,0 +1,65 @@
+{{Short description|Lake in Styria, Austria}}
+{{multiple issues|
+{{Expand German|topic=geo|Toplitzsee|date=April 2026}}
+{{More citations needed|date=October 2009}}
+}}
+{{Infobox body of water
+| name                   = Lake Toplitz <br> Toplitzsee
+| image                  = Aerial image of the Toplitzsee (view from the southwest).jpg
+| caption                = 
+| image_bathymetry       = 
+| caption_bathymetry     = 
+| location               = [[Salzkammergut]]
+| coordinates            = {{Coord|47|38|30|N|13|55|40|E|type:waterbody_region:AT|display=inline,title}}
+| type                   = 
+| inflow                 = 
+| outflow                = [[Toplitz (Austria)]]<sup>([[:de:Toplitz|de]])</sup>
+| catchment              = 
+| countries              = Austria
+| length                 = {{convert|1.9|km|abbr=on}}
+| width                  = {{convert|400|m|abbr=on}}
+| area                   = 
+| depth                  = 
+| max_depth              = {{convert|103.022|m|abbr=on}}
+| volume                 = {{convert|33700000| m³|abbr=on}}
+| residence_time         = 
+| shore                  = 
+| elevation              = {{convert|718|m|abbr=on}}
+| islands                = 
+| settlements            = <!--      Map      -->
+| pushpin_map            = Austria
+| pushpin_label_position = 
+| pushpin_alt            = Location of the lake in Austria.
+| pushpin_caption        = <!--   Below       -->
+| website                = 
+| reference              = 
+}}
+'''Lake Toplitz''' (German: ''Toplitzsee'') is a [[lake]] situated in a dense mountain forest high in the [[Austrian Alps]], {{convert|98|km|mi|abbr=on}} from [[Salzburg]] in western [[Austria]]. It is surrounded by cliffs and forests in the [[Salzkammergut]] lake district, within the [[Totes Gebirge]] (dead mountains). The Toplitzsee water contains no [[dissolved oxygen]] below a depth of 20&nbsp;m. Fish can survive only in the top 18&nbsp;m, as the water below 20&nbsp;m is salty, although [[bacteria]] and worms that can live without [[oxygen]] have been found below 20&nbsp;m.
+
+In 1943 and 1944 during [[World War II]], the shore of Lake Toplitz served as a [[Nazism|Nazi]] naval testing station. Using copper diaphragms, scientists experimented with different [[explosives]], detonating up to 4,000&nbsp;kg charges at various depths. Over £100 million of counterfeit pound sterling notes were claimed to have been dumped in the lake after [[Operation Bernhard]], which was never fully put into action. 
+
+In 1959, investigators recovered £700 million of counterfeit notes from the lake, which [[Hitler]] had planned on using to [[sabotage]] Britain's economy.<ref>{{Cite web|url=https://www.history.com/.amp/news/sunken-nazi-gold-lake-toplitz-lost-legendary-treasures|title = Sunken Nazi Gold and 4 Other Never-Found Treasures &#124; HISTORY}}</ref> There is speculation that there might be other valuables to be recovered from the bottom of the Toplitzsee. There is a layer of sunken logs floating halfway to the bottom of the lake, making diving beyond it hazardous or impossible. Gerhard Zauner, one of the divers on the 1959 expedition, reported that he saw a sunken aircraft below this layer.<ref>{{cite book |last=Zauner |first=Gerhard |year=2003 |title=Verschollene Schätze im Salzkammergut: Die Suche nach dem Nazi-Gold |publisher=Stocker |isbn=3-7020-0985-X |location=Graz }}</ref>
+
+The area is only accessible on foot, via a private mile-long track that serves the Fischerhütte (Fisherman's Hut) restaurant at the western end.<ref>[http://www.openstreetmap.org/way/30533284#map=15/47.6409/13.9231 OpenStreetMap map of lake Toplitz, showing footpath to western end]</ref>
+
+==Toplitzsee in fiction==
+Lake Toplitz is mentioned in the scene in the 1964 [[James Bond]] movie ''[[Goldfinger (film)|Goldfinger]]'' where Bond receives the gold bar used to tempt [[Auric Goldfinger]] (played by [[Gert Fröbe]]); the bar is said to have been part of a [[Nazi gold|Nazi hoard]] that was recovered from the lake. For Fröbe, this was a tongue-in-cheek reference to the 1959 German movie ''[[:de:Der Schatz vom Toplitzsee|Der Schatz vom Toplitzsee]]'', where he also played the main [[antagonist]]{{snd}}the undercover ex-[[Schutzstaffel|SS]] officer who (within the context of ''Goldfinger'') had led both the placement of the Nazi hoard in the lake, and the post-war recovery operation.
+
+In the 1981 TV series ''[[Private Schulz]]'', Lake Toplitz serves as a location where 50 million forged British pounds are being dumped by the Nazis; the scene in question, however, was filmed at a reservoir in [[South Wales]].
+
+In the "Nazi Plunder" episode of ''[[In Search of... (TV series)|In Search Of...]]'', it is speculated that Nazis are still secretly hiding treasure under the lake.
+
+The novel ''The Salzburg Connection'' by [[Helen MacInnes]] involves Nazi secret files found in a lake in similar circumstances to Lake Toplitz (Finstersee). Lake Toplitz is mentioned throughout the book also. Finstersee is the scene of action and is also shown on slides in [[The Salzburg Connection|the movie based on the book]].
+
+The novel ''Not Alone'' by Craig A. Falconer stated that Nazis hid a [[flying saucer]] in the lake along with other artifacts.
+
+In the novel ''Amber - A Dane and Bones Origins Story'', Lake Toplitz is visited by the main characters as part of their search for the [[Amber Room]].
+
+==References==
+{{Reflist}}
+
+{{Authority control}}
+
+[[Category:Austria in World War II]]
+[[Category:Lakes of Styria|Toplitz]]
+[[Category:Totes Gebirge]]

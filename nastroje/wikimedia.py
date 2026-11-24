@@ -56,8 +56,9 @@ if __name__ == "__main__":
     elif cmd == "stiahni":
         i = info(sys.argv[2])
         ciel = sys.argv[3]
+        data = _otvor(i["url"]).read()   # najprv stiahnuť, až potom zapisovať (pri chybe neostane prázdny súbor)
         with open(ciel, "wb") as f:
-            f.write(_otvor(i["url"]).read())
+            f.write(data)
         os.makedirs(os.path.join(KOREN, "raw", "licencie"), exist_ok=True)
         with open(os.path.join(KOREN, "raw", "licencie", os.path.basename(ciel) + ".json"), "w") as f:
             json.dump(i, f, ensure_ascii=False, indent=1)

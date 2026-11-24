@@ -1,0 +1,115 @@
+{{Short description|English codebreaker (1921–2013)}}
+{{Use British English|date=October 2014}}
+{{Use dmy dates|date=May 2021}}
+
+{{Infobox person
+| name               = Mavis Batey
+| honorific_suffix   = [[Member of the Order of the British Empire|MBE]]
+| image              = 
+| caption            = 
+| birth_name         = Mavis Lilian Lever
+| birth_date         = {{Birth date|df=yes|1921|05|05}}
+| birth_place        = [[Dulwich]], London, England
+| death_date         = {{Death date and age|df=yes|2013|11|12|1921|05|05}}
+| death_place        = 
+| known_for          = {{Flatlist|
+* [[Cryptanalysis|Codebreaking]] at [[Bletchley Park]]
+* garden conservation
+}}
+| education          = [[University College London|University College, London]]
+| employer           = 
+| occupation         = [[Garden historian]]
+| title              = 
+| spouse             = {{marriage|Keith Batey|1942|2010}}(deceased)
+| children           = 3
+| parents            = 
+| relatives          = 
+| awards             = {{awd|[[Veitch Memorial Medal]]|1985}} {{awd|[[Member of the Most Excellent Order of the British Empire|MBE]]|1987}}
+| nationality        = 
+}}
+
+'''Mavis Lilian Batey''' (née '''Lever;''' 5 May 1921 – 12 November 2013) was an English [[World War II cryptography|codebreaker during World War II]] and one of the leading female codebreakers at Bletchley Park.<ref name=tele-obit>{{cite news|url=https://www.telegraph.co.uk/news/obituaries/military-obituaries/special-forces-obituaries/10447712/Mavis-Batey-obituary.html|title=Mavis Batey |date=13 November 2013|work=The Daily Telegraph|access-date=7 December 2013}}</ref>
+
+Batey later became a historian of gardening, who campaigned to save historic parks and gardens, and an author. She was awarded the [[Veitch Memorial Medal]] in 1985 and made a [[Member of the Order of the British Empire]] (MBE) in 1987, in both cases for her work on the conservation of gardens.
+
+==Early life==
+Mavis Lilian Lever was born on 5 May 1921<ref name="PG">{{cite web |last1=Jackson |first1=Sarah |title=Mavis Batey: from codebreaker to campaigner for historic parks and gardens – Parks & Gardens UK |url=https://www.parksandgardens.org/news-events/mavis-batey |url-status=dead |archive-url=https://web.archive.org/web/20210416011351/https://www.parksandgardens.org/news-events/mavis-batey |archive-date=16 April 2021 |access-date=30 April 2024 |website=www.parksandgardens.org |page=1}}</ref> in [[Dulwich]] to her seamstress mother and postal worker father. She was brought up in [[Norbury]] and went to [[Coloma Convent Girls' School]] in [[Croydon]].<ref name="guardObit"/> She was studying German at [[University College, London]] at the outbreak of World War II:
+
+<blockquote>I was concentrating on [[German romantics]] and then I realised the German romantics would soon be overhead and I thought well, I really ought to do something better for the war effort.<ref>{{cite book| last = Smith| first = Michael| title = The Secrets of Station X: How the Bletchley Park codebreakers helped win the war | publisher = Biteback Publishing| date = 2011| page = 107| isbn = 978-1-84954-262-3 }}</ref> </blockquote>
+
+She decided to interrupt her university studies. At first she applied to be a nurse but discovered that her linguistic skills were in high demand for war work.<ref name=BateyInErskine>{{Citation| last = Batey| first = Mavis| author-link = Mavis Batey| editor-last = Erskine| editor-first = Ralph| editor-last2 = Smith| editor-first2 = Michael
+| contribution = Breaking Italian Naval Enigma| title = The Bletchley Park Codebreakers| date = 2011| pages = 80–92| publisher = Biteback|isbn = 978-1849540780 
+ }}</ref><ref name="theheroinecollective.com">{{cite news|access-date=18 March 2018|title=BIOGRAPHY: Mavis Batey – Code-Breaker – The Heroine Collective|url=http://www.theheroinecollective.com/mavis-batey/|newspaper=The Heroine Collective|date=2 September 2016|archive-date=5 May 2019|archive-url=https://web.archive.org/web/20190505202857/http://www.theheroinecollective.com/mavis-batey/|url-status=dead}}</ref>
+
+==Codebreaking==
+{{See also|Women in Bletchley Park|Bletchley Park#Personnel}}
+Mavis Lever (as she was then) was recruited to work for the Secret Intelligence Service ([[MI6]]). At first, she was employed by the London section to check the [[personal advertisement|personal columns]] of ''[[The Times]]'' for coded spy messages.<ref>Barwick, Sandra. ''A cracking time at Bletchley'' [[The Daily Telegraph]], 16 January 1999</ref> In May 1940, aged 19 and untrained in cryptography, she was recruited to work as a codebreaker at [[Bletchley Park]].<ref name="PG"/> She worked as an assistant to [[Dilly Knox]], a classical scholar and [[Papyrology|papyrologist]] from [[King's College, Cambridge]], an eccentric who, in 1920, forgot to invite two of his brothers to his wedding.<ref>{{Cite book |last=Batey |first=Mavis |author-link=Mavis Batey |title=Dilly: The Man Who Broke Enigmas |publisher=Dialogue |year=2009 |isbn=978-1-906447-01-4 }}</ref> Knox had an innocent preference for recruiting women and his group was sometimes referred to as "Knox and his girls" or even "Dilly and his fillies".
+
+Knox's opening remarks to her were "Hello, we're breaking machines. Have you got a pencil? Here, have a go". When she looked at the papers she was handed and replied that it was "all Greek" to her, Knox laughed and said "I wish it were".{{sfn|Batey|2011|p=85}} The small group that she had joined concentrated on the [[Italian Navy]]'s messages that were enciphered using [[Enigma machine#"Navy Cipher D"|Italian Navy Cipher D]], a variation of the commercial Enigma that had no [[Enigma machine#Plugboard|plugboard]] and was thus easier to solve. The methods included 'rodding'<ref name=CarterRodding>{{Citation |last=Carter |first=Frank |title=Rodding |url=http://www.bletchleypark.org.uk/content/rodding.pdf |year=2004 |access-date=20 January 2009 |url-status=dead |archive-url=https://web.archive.org/web/20070411064026/http://www.bletchleypark.org.uk/content/rodding.pdf |archive-date=11 April 2007 }}</ref> and [[known-plaintext attack]] (which was called 'cribbing' at Bletchley Park). Knox wanted to establish whether the Italian Navy were using the same Enigma system as during the [[Spanish Civil War]]. He instructed his assistants to use rodding to see whether the crib ''PERX'' (''per'' being Italian for "for" and ''X'' being used to indicate a space between words) worked for the first part of the message. After three months there was no success, but Mavis Lever found that rodding produced ''PERS'' for the first four letters of one message. She then (against orders) tried beyond this and obtained ''PERSONALE'' (Italian for "personal"). This confirmed that the Italians were indeed using the same machines and procedures as before. When it became clear that Mavis Lever had a talent for this work, she was promoted. This was a relief to her, as previously the cost of her billet consumed 70% of her salary.{{sfn|Batey|2011|p=87}}
+
+Knox's group suffered a setback when the Italians introduced a new rotor with different wiring. A serious cryptographic weakness of Enigma was that it always changed the letter entered on the keyboard to a different one, i.e. a letter was never enciphered as itself. When there was not much traffic, the Italians would send dummy messages, perhaps to thwart [[signal analysis]] efforts. One such message was received following the introduction of the new wheel, and Mavis Lever observed that it contained all the letters of the alphabet except L. She guessed that a lazy operator had been told to send a dummy message, but had merely repeatedly pressed the bottom right letter on the Enigma keyboard, L. Realising the potential importance of this, she went to [[Hut 6]] where German air force and army enigma messages were being decrypted, to seek the help of what Knox referred to as "one of the clever Cambridge mathematicians".{{sfn|Batey|2011|pp=87-88}} That person was [[Keith Batey]] and together they solved the problem. Mavis and Keith married in November 1942.<ref name="PG"/><ref>{{cite book |last1=Hinsley |first1=Francis H. |url=https://books.google.com/books?id=j1MC2d2LPAcC&pg=PA129 |title=Codebreakers: The Inside Story of Bletchley Park |last2=Stripp |first2=Alan |publisher=Oxford University Press |year=2001 |isbn=978-0-19-280132-6 |page=129 |access-date=25 July 2013}}</ref>
+
+The [[Allies of WWII|Allied]] success in the naval [[Battle of Cape Matapan]] in March 1941 was an early example of the contribution of the work at Bletchley Park to the war effort. The more messages read, the more cribs became available. One of these cribs was SUPERMARINA, meaning Naval High Command, which was used in a message from Rome to Crete that included "Today 25 March 1941 is the day minus three". Mavis Lever and her colleagues, including [[Margaret Rock]], worked for three days and nights and discovered that the Italians were intending to attack a Royal Navy convoy transporting supplies from Cairo to Greece.<ref name=tele-obit/><ref name="theheroinecollective.com"/> The messages they deciphered provided a detailed plan of the Italian assault.<ref name="tandfonline.com">{{cite journal|first1=David H.|last1=Hamer|title=Review of From Bletchley with Love by Mavis Batey|journal=Cryptologia|pages=274–275|volume=33|issue=3|doi=10.1080/01611190902788825|year=2009|s2cid=40424009}}</ref> Unusually, this information was forwarded directly to the Commander-in-Chief of the Mediterranean Fleet, [[Andrew Cunningham, 1st Viscount Cunningham of Hyndhope|Admiral Sir Andrew Cunningham]] in [[Alexandria]], which led to the Italian fleet being ambushed by Cunningham, losing three cruisers and two destroyers.<ref>{{cite book|author=Friedrich Ludwig Bauer|title=Decrypted Secrets: Methods and Maxims of Cryptology|url=https://books.google.com/books?id=s9y9p2jP6pQC&pg=PA432|access-date=25 July 2013|date=January 2002|publisher=Springer|isbn=978-3-540-42674-5|page=432}}</ref><ref>{{cite book|author=Hugh Sebag-Montefiore|title=Enigma|url=https://books.google.com/books?id=yLnEK-kBcQEC&pg=PT254|access-date=25 July 2013|date=21 July 2011|publisher=Orion|isbn=978-1-78022-123-6|page=254}}</ref><ref>{{cite book|author=Alex Frame|title=Flying Boats: My Father's War in the Mediterranean|url=https://books.google.com/books?id=0kWcncvokjUC&pg=PA183|access-date=25 July 2013|year=2007|publisher=Victoria University Press|isbn=978-0-86473-562-1|pages=183–4 note 91}}</ref> The naval historian [[Vincent O'Hara]] described the Battle of Matapan as "Italy's greatest defeat at sea, subtracting from its order of battle a cruiser division, but the battle was hardly decisive."<ref>O'Hara, 2009, p. 97</ref> When next in England, Admiral Cunningham visited Bletchley Park to thank Knox, Batey, and her fellow code-breakers for making his victory possible.<ref>{{cite book| last = Smith| first = Michael| author-link = | title = Station X: The Codebreakers of Bletchley Park | publisher = Pan Books| date = 1998| pages = 77–78| isbn = 978-0-330-41929-1 }}</ref> Knox wrote a poem to celebrate the Allied success at Matapan. He included a stanza dedicated to Batey and the key role she had played in the victory:
+<blockquote>"When Cunningham won at Matapan, By the grace of God and Mavis,
+"''Nigro simillima cygno est'', praise Heaven, A very ''rara avis''"
+("Like the black swan, she is, praise heaven, a very rare bird".)</blockquote>
+
+It was, she later said, "very heady stuff for a 19-year-old".<ref>Smith, Michael. "Mavis Batey obituary: Garden historian who was one of the top codebreakers at Bletchley Park during the second world war", ''The Guardian'', 20 November 2013.</ref>
+
+The [[Abwehr]], the German [[military intelligence]] service, used different [[Cryptanalysis of the Enigma#Abwehr Enigma|Enigma machines]] from the Army, Navy and Air Force, without a plugboard but with additional [[Enigma machine#Turnover|turnover notches]]. Knox, Rock and Mavis Lever worked on this. In December 1941 she broke a message between Belgrade and Berlin that enabled the team to work out the wiring of the machine.<ref name="guardObit"/><ref>{{Cite book|title=Enigma – The battle for the code|last=Sebag-Montefiore|first=Hugh|publisher=Cassell Military Paperbacks|year=2004|isbn=0-304-36662-5|location=London|page=[https://archive.org/details/enigmabattleforc0000seba_r3g9/page/129 129]|url=https://archive.org/details/enigmabattleforc0000seba_r3g9/page/129}}</ref> Later, they broke another Abwehr machine, the GGG. This enabled the British to read the Abwehr messages and confirm that the Germans believed the [[Double-Cross System|Double-Cross intelligence]] they were being fed by the double agents who were recruited by Britain as spies.<ref name=tele-obit/>
+
+Batey wrote a biography of Dilly Knox, ''Dilly: The Man Who Broke Enigmas''.  The book gives a summary of the government codes and cypher school's codebreaking operation at Bletchley Park and describes her codebreaking of the Italian Enigma.<ref name="tandfonline.com"/>
+
+==Later life and awards==
+Batey spent some time after 1945 in the Diplomatic Service. She then brought up three children, two daughters and a son.<ref name="Fawcett">{{Cite journal |last=Fawcett |first=Edward |date=1996 |title=The Genius of the Scene |url=https://www.jstor.org/stable/1587088 |journal=Garden History |volume=24 |issue=1 |pages=1–2 |doi=10.2307/1587088 |jstor=1587088 |issn=0307-1243|url-access=subscription }}</ref> She published a number of books on garden history, as well as some relating to Bletchley Park, and served as president of the [[Garden History Society]], of which she became secretary in 1971.<ref name="Fawcett"/><ref>{{cite book |author=Batey |first=Mavis |url=https://books.google.com/books?id=I55EOwAACAAJ |title=Essays in Honour of Mavis Batey: President of the Garden History Society, Presented in Celebration of Her 75th Birthday |publisher=Maney |year=1996 |access-date=25 July 2013}}</ref>
+
+She was awarded the [[Veitch Memorial Medal]] in 1985 and made a [[Member of the Order of the British Empire]] (MBE) in 1987, in both cases for her work on the conservation of gardens.<ref>{{cite web|access-date=18 March 2018|title=Mrs Mavis Lilian Batey – Summary|url=https://www.parksandgardens.org/people/mavis-lilian-batey|website=www.parksandgardens.org|archive-date=18 September 2020|archive-url=https://web.archive.org/web/20200918231507/https://www.parksandgardens.org/people/mavis-lilian-batey|url-status=dead}}</ref><ref name= "PG"/>
+
+Batey, a widow since 2010, died on 12 November 2013 at age 92.<ref name=tele-obit/><ref name="guardObit">{{cite web|url=http://www.societyofauthors.org/cholmondeley-past-winners|title=Mavis Batey|last1=Smith|first1=Michael|date=20 November 2013|website=The Guardian|publisher=Guardian News and Media Limited|access-date=27 November 2013|archive-url=https://web.archive.org/web/20160805034432/http://www.societyofauthors.org/cholmondeley-past-winners|archive-date=5 August 2016|url-status=dead}}</ref><ref>{{cite news | first=Douglas | last=Martin | title=Mavis Batey, Allied Code Breaker in World War II, Dies at 92 
+| url=https://www.nytimes.com/2013/11/23/world/europe/mavis-batey-world-war-ii-code-breaker-dies-at-92.html?hp&_r=0 |newspaper=[[New York Times]] |date=22 November 2013 }}</ref>
+
+In 2005, [[The Gardens Trust]] held the first Annual Mavis Batey Essay Prize, a competition geared towards international students who are enrolled in a university, institution of higher education or who have recently graduated from one.<ref name=":0">{{Cite web|url=http://thegardenstrust.org/research/prize/|title=Mavis Batey Essay Prize|website=The Gardens Trust|access-date=8 February 2020}}</ref> The award celebrates Batey's achievements and advocacy in gardening.<ref name=":0" />
+==Works==
+* {{cite book |last=Batey |first=Mavis|author-mask=2|title=Oxford Gardens: The University's Influence on Garden History|year=1982|publisher=Avebury |isbn=978-0861270026}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=Nuneham Courtenay: An Oxfordshire 18th-century Deserted Village|year=1983}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=Reader's Digest Guide to Creative Gardening|year=1984}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=The Gardens of William and Mary| url=http://trove.nla.gov.au/version/11176214 | editor-first1=David | editor-last1=Jacques | editor-first2=Arend Jan | editor-last2=van der Horst | publisher=Christopher Helm |location=London | year=1988 | isbn=978-0747016083 }}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=The Historic Gardens of Oxford & Cambridge|year=1989 |publisher=Macmillan |isbn=978-0333446805}}
+* {{cite book|last1=Batey |first1=Mavis|author-mask=2|title=The English Garden Tour: A View Into the Past|author2=with David Lambert|publisher=[[John Murray (publishing house)|John Murray]]|year=1990|isbn=978-0719547751}}
+* {{cite journal |last=Batey|first=Mavis|author-mask=2|title=Horace Walpole as Modern Garden Historian |journal=Garden History |volume=19 |issue=1 |date=Spring 1991 |pages=1–11 |doi=10.2307/1586988 |jstor=1586988}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=Regency Gardens |publisher=[[Shire Books]]|year=1995|isbn=978-0747802891}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=Story of the Privy Garden at Hampton Court|year=1995|publisher=Barn Elms |isbn=978-1899531011}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=Jane Austen and the English Landscape|url=https://archive.org/details/janeaustenenglis00bate|url-access=registration|year=1996|publisher=Barn Elms |isbn=9781556523069}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=The World of Alice|year=1998}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=Alexander Pope: Poetry and Landscape|url=https://archive.org/details/alexanderpopepoe0000bate|url-access=registration|publisher=Barn Elms|year=1999 |isbn=978-1-89953-105-9 }}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=From Bletchley with Love|publisher=Bletchley Park Trust |year=2008 |isbn=978-1-906723-04-0}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2|title=Dilly: The Man Who Broke Enigmas|publisher=Dialogue|year=2009|isbn=978-1-90644-701-4}}
+* {{cite book|last=Batey|first=Mavis|author-mask=2| chapter=Breaking machines with a pencil (chapter 11) | pages=97–107 | title=The Turing Guide | publisher=[[Oxford University Press]] | year=2017 | isbn=978-0-19-874783-3 | editor-first1=Jack | editor-last1=Copeland | editor-link1=Jack Copeland  |display-editors=etal|title-link=The Turing Guide}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{IMDb name|1873793}}
+* [https://www.independent.co.uk/news/uk/this-britain/woman-whose-work-saved-a-british-convoy-902894.html 'The Independent' article], 2008
+* [https://audioboom.com/posts/1736751-extra-e28-mavis-batey Audio: Mavis interviewed by Michael Smith], undated, via Bletchley Park podcast
+*[https://archivesearch.lib.cam.ac.uk/repositories/9/resources/1456 The Papers of Mavis Batey] held at [[Churchill Archives Centre]], Cambridge
+* [https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-108264 "Batey née Lever, Mavis Lilian (1921–2013), code-breaker and garden historian"] ''Oxford Dictionary of National Biography''. 2017. accessed 4 February 2020.
+*[https://soundcloud.com/girls_talk_math/mavis-batey?in=girls_talk_math/sets/summer-2019-at-umd-college-park Podcast on Mavis Batey], 2019, Girls Talk Math at University of Maryland
+
+{{authority control}}
+
+{{DEFAULTSORT:Batey, Mavis}}
+[[Category:1921 births]]
+[[Category:2013 deaths]]
+[[Category:Historians from London]]
+[[Category:English women historians]]
+[[Category:British cryptographers]]
+[[Category:Members of the Order of the British Empire]]
+[[Category:Veitch Memorial Medal recipients]]
+[[Category:Alumni of University College London]]
+[[Category:Bletchley Park people]]
+[[Category:English garden writers]]
+[[Category:Bletchley Park women]]
+[[Category:People from Dulwich]]
+[[Category:People from Norbury]]

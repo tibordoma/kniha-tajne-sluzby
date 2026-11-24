@@ -1,3 +1,4 @@
+import sys
 """Kap. 2: početnosť písmen v slovenčine (raw/pramene/frekvencia-pismen-sk.json).
 Statický graf do tlače: jedna séria, bez legendy, popisy len pri prvých šiestich."""
 import json, os, sys
@@ -26,4 +27,7 @@ for i in range(6):
 ax.set_xlim(-0.7, len(hod) - 0.3); ax.set_ylim(0, 12.6)
 fig.tight_layout(pad=0.3)
 fig.savefig(os.path.join(KOREN, "typst", "obrazky", "ch02", "02-01-frekvencia-pismen.svg"), format="svg")
+sys.path.insert(0, os.path.dirname(__file__))
+from oprav_svg import oprav_subor   # obdĺžnikové glyfy pre Adobe Reader
+oprav_subor(os.path.join(KOREN, "typst", "obrazky", "ch02", "02-01-frekvencia-pismen.svg"))
 print("ok", len(hod))

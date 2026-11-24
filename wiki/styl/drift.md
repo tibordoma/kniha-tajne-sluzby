@@ -43,6 +43,7 @@ Kde to funguje: kap. 1 – Arminius vstúpi ako Varov dôverník, Sun-c' cez ane
 ## 7. Neistota ako formulka
 Úryvok (Časť II, pôvodné znenie, asi desaťkrát): „Komu bol naozaj verný, sa nevie dodnes.“ / „Prečo to urobil, sa historici dohadujú dodnes. Isté je len to, že…“ / „Ako veľmi Redlova zrada uškodila, je dodnes sporné.“
 Čo sa pokazilo: pochybnosť sa vyslovuje stále tým istým tvarom vety, takže ju čitateľ začne počuť ako tik a súhrnne to pôsobí, že „nič nevieme“.
+Ďalšie úryvky (Časť III, pôvodné znenie): „Ako veľmi Ultra pomohla vyhrať vojnu, sa odhaduje ťažko.“ / „Koľko presne Mincemeat zmenil, nevie nikto.“ / „Prečo zradzoval, nie je jasné.“ / „Ktoré hlásenie Stalina presvedčilo, sa už asi nedozvieme.“ Tik sa preniesol z Časti II napriek zápisu.
 Kde to funguje: kap. 1 – pochybnosť zaznie raz, s menom a dôvodom („celý príbeh poznáme len z egyptskej strany“, Kenyonová pri Jerichu), a text ide ďalej.
 
 ## 8. Výklad v číslovanej osnove
@@ -55,3 +56,22 @@ Kde to funguje: kap. 1 – systém nesie jeden živý obraz (falošný askéta v
 Čo sa pokazilo: most do ďalšej kapitoly zapadne pod štyri rámčeky a stratí silu poslednej vety.
 Kde to funguje: kap. 1 – za mostom nasleduje len Na zamyslenie a zhrnutie; rámčeky o knihách a filmoch patria k miestu v texte, ku ktorému sa viažu.
 
+## 10. Dátum ako začiatok vety
+Úryvok (Časť III, pôvodné znenie, asi 27-krát): „Pätnásteho januára 1929 sa v Poznani… / Pätnásteho decembra 1938 však Nemci… / Prvého septembra 1939 prekročili… / Dvadsiateho októbra 1939 sa vrátili…“
+Čo sa pokazilo: odsek vstúpi kalendárom, nie situáciou; dni sa radia za sebou ako v denníku a text znie ako kronika, aj keď medzi nimi je príbeh.
+Kde to funguje: kap. 7 – dátum žije vnútri situácie („V máji 1913 sedeli na viedenskej pošte… dvaja detektívi“); v kap. 1 a 7 sa ani jedna veta nezačína dátumom vypísaným slovom.
+
+## 11. Most ako formulka a jeho ozvena v ďalšej kapitole
+Úryvok (kap. 9 – 13, pôvodné znenie): zakaždým „O … bude nasledujúca kapitola“; úvod kap. 11 zopakoval most kap. 10 takmer doslova („Do okupovanej Európy … museli ísť aj skutoční ľudia“).
+Čo sa pokazilo: most sa zmení na šablónu a ďalšia kapitola ho ešte raz prerozpráva, takže čitateľ počuje tú istú vetu dvakrát za sebou.
+Kde to funguje: kap. 7 – most vyrastie z vojny, ktorá prichádza, a kap. 8 nadväzuje bez rekapitulácie; v kap. 1 most stojí na otvorenom probléme.
+
+## 12. Tá istá morálka naprieč kapitolami
+Úryvok (kap. 10 – 13, pôvodné znenie): „Klam, ktorý mu potvrdzuje to, čo si už myslí…“ / „čo poznáme už zo staroveku: ľudia v Londýne chceli veriť“ / „Moravec sa musel naučiť, ktorým veriť“ / „Správa má cenu, len keď … jej uverí“ a päťkrát „Stalin neuveril“.
+Čo sa pokazilo: štyri kapitoly za sebou sa končia tou istou poučkou; z myšlienky celej knihy sa stane refrén a príbehy, ktoré nesú inú myšlienku (navajský kód, Bernhard), sa do nej násilne vtesnajú.
+Kde to funguje: kap. 1 vyslovuje myšlienku raz a naplno („Teutoburský les je zrkadlovým obrazom Kadéša“); kap. 7 ju neopakuje a nechá Redlov prípad niesť vlastné poučenie.
+
+## 13. Úvod prezradí odpoveď na rámček Čo by ste usúdili
+Úryvok (Časť III, pôvodné znenie): kap. 13 „ako jedna falošná správa o vode rozhodla…“ pred rámčekom „Ako by ste Japoncov prinútili…?“; kap. 10 „Nemci presunuli vojská tam, kde ich spojenci chceli mať“ pred „Uveríte?“.
+Čo sa pokazilo: rámček sa pýta na niečo, čo čitateľ už vie, a jediná chvíľa, keď má kapitolu sám domyslieť, stratí napätie.
+Kde to funguje: kap. 7 – rámček o atašé v Petrohrade kladie otázku, na ktorú čitateľ odpoveď nepozná, a text ju hneď nato rozuzlí.

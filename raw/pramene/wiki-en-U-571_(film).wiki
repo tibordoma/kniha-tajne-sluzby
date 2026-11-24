@@ -1,0 +1,193 @@
+{{Short description|2000 film by Jonathan Mostow}}
+{{Use American English|date=January 2025}}
+{{Use mdy dates|date=November 2013}}
+{{Infobox film
+| name           = U-571
+| image          = U-571 movie.jpg
+| caption        = Theatrical release poster
+| director       = [[Jonathan Mostow]]
+| producer       = {{ubl|[[Dino De Laurentiis]]|[[Martha De Laurentiis]]}}
+| story          = Jonathan Mostow
+| screenplay     = {{ubl|Jonathan Mostow|Sam Montgomery|[[David Ayer]]}}
+| starring       = {{Plainlist|
+* [[Matthew McConaughey]]
+* [[Bill Paxton]]
+* [[Harvey Keitel]]
+* [[Jon Bon Jovi]]
+* [[Jake Weber]]
+* [[Erik Palladino]]
+* [[Matthew Settle]]
+* [[David Keith (actor)|David Keith]]
+* [[Thomas Kretschmann]]
+* [[Carsten Voigt]]}}
+| studio         = {{ubl|[[Dino De Laurentiis|Dino De Laurentiis Company]]|[[StudioCanal|Canal+ Image]]}}
+| distributor    = {{ubl|[[Universal Pictures]] (Select territories)|[[BAC Films]] (France)}}
+| released       = {{Film date|2000|4|21}}
+| music          = [[Richard Marvin (composer)|Richard Marvin]]
+| cinematography = [[Oliver Wood (cinematographer)|Oliver Wood]]
+| editing        = Wayne Wahrman
+| runtime        = 116 minutes / 1hr & 56min
+| country        = {{ubl|United States|France}}
+| language       = {{ubl|English|German}}
+| budget         = $62 million
+| gross          = $127 million
+}}
+
+'''''U-571''''' is a 2000 [[submarine films|submarine film]] directed by [[Jonathan Mostow]] from a screenplay he co-wrote with Sam Montgomery and [[David Ayer]]. The film stars [[Matthew McConaughey]], [[Bill Paxton]], [[Harvey Keitel]], [[Jon Bon Jovi]], [[Jake Weber]] and [[Matthew Settle]]. The film follows a [[World War II]] German [[U-boat]] boarded by American submariners to capture her [[Enigma cipher machine]].
+
+The film was a financial and critical success, grossing $127 million worldwide and receiving generally positive reviews from critics,<ref name=Rotten>{{cite web |url=http://www.rottentomatoes.com/m/u571/ |website=Rotten Tomatoes |title=U-571 |access-date=March 5, 2024}}</ref><ref name="Oscars2001">{{cite web |url=http://www.oscars.org/awards/academyawards/legacy/ceremony/73rd-winners.html |title=The 73rd Academy Awards (2001) Nominees and Winners |access-date=November 19, 2011 |work=oscars.org |archive-date=September 24, 2014 |archive-url=https://web.archive.org/web/20140924144725/http://www.oscars.org/awards/academyawards/legacy/ceremony/73rd-winners.html |url-status=dead }}</ref> but the fictitious plot was subject to substantial controversy and criticism for depicting the real-life actions of the British Royal Navy as instead being performed by the American Navy. The film also won the [[Academy Awards|Academy Awards]] for [[Academy Award for Best Sound|Best Sound Editing]].
+
+==Plot==
+After an attack on a British merchant ship in May 1942, during the [[Battle of the Atlantic]], German [[U-boat]] ''U-571'' has her engines badly damaged by depth charges from a British [[destroyer]]. With all of her engineers and machinists killed in a flash fire, the sub's commander ''Kapitänleutnant'' Günther Wassner transmits a distress call.
+
+Allied intelligence intercepts the distress message and [[US Navy]] submarine ''S-33'' is modified to resemble a German resupply U-boat. Their crew is ordered to  steal the [[Enigma machine]] coding device and sink the ''U-571''. The executive officer of ''S-33'', [[Lieutenant (navy)|Lieutenant]] Tyler, is unhappy that a recommendation for command of his own submarine has been blocked by his commanding officer, [[Lieutenant commander (United States)|Lieutenant Commander]] Dahlgren. The CO feels Tyler can't issue orders without hesitation, a crucial quality Dahlgren feels submarine captains need to have. The crew for the mission includes Lieutenant Hirsch from Naval Intelligence who is fluent in German, Radioman Wentz who is also fluent in German due to an undisclosed immigrant parent, and a Marine explosives expert named Coonan.
+
+The ''S-33'' arrives at ''U-571'' during a storm, and sends a boarding party. When Hirsch hesitates to speak in German, Wentz is forced to initiate the conversation, after which the boarding party surprises and overwhelms the Germans. While securing ''U-571'', the American ''S-33'' is torpedoed by a German resupply submarine. Several members of the boarding party, including Coonan, are killed. Dahlgren, adrift and dying, orders Tyler to dive the captured U-boat with the survivors of the boarding party, including crewmen Mazzolla and Trigger. Tyler dives ''U-571'' and destroys the resupply submarine in a torpedo duel.
+
+The men find two survivors from the assault on the ''U-571'': cook Eddie, and Wassner, who disguises himself as an electrician. After the boarding party makes repairs and gets the sub operating again, Tyler routes the disabled submarine toward [[Land's End]]. They are spotted by a German reconnaissance plane and Mazzola, dubious of Tyler's leadership, tries to convince the crew to defy Tyler's orders and fire on the plane. Tyler punches Mazzola.
+
+When a [[German World War II destroyers|German destroyer]] approaches the submarine, Wassner escapes captivity, sabotages the starboard motor and shoots Mazzola twice. The mortally wounded Mazzola helps Eddie subdue Wassner. The destroyer sends over a whaleboat to the still-surfaced submarine, which opens fire on the destroyer, damaging its radio and preventing it from reporting that the Allies have the Enigma machine. The submarine dives beneath the destroyer, which drops depth charges. Tyler ejects debris and Mazzola's corpse in an attempt to deceive the German ship they've been destroyed. ''U-571'' descends to {{convert|200|m}} where it is damaged by high water pressure and must execute an uncontrolled ascent to escape. Wassner is discovered signalling in Morse Code; Hirsch bludgeons him to death but the destroyer has already heard the signal. Tyler orders Trigger to submerge himself in the [[bilge]] underwater to repressurize the single remaining torpedo tube, planning to sink the destroyer when the submarine surfaces.
+
+Trigger uses an air hose to breathe inside the flooded compartment and closes the main air valve to the stern tube, but finds a second leaking valve that is out of reach. ''U-571'' surfaces, unable to launch her last torpedo. The pursuing destroyer attacks with her main guns and the hull collapses, pinning Trigger's legs beyond reach of the air hose. He closes the valve before he drowns and Tyler launches the torpedo. The destroyer is unable to evade it and is sunk. The heavily damaged ''U-571'' is abandoned and sinks; the remaining crew is rescued, with the Enigma still in their possession, by a US Navy [[PBY Catalina]] flying boat.
+
+==Cast==
+{{div col}}
+* [[Matthew McConaughey]] as [[Lieutenant (United States)|Lieutenant]] Andrew Tyler
+* [[Bill Paxton]] as [[Lieutenant commander (United States)|Lieutenant Commander]] Mike Dahlgren
+* [[Harvey Keitel]] as Chief Gunner's Mate Henry Keough
+* [[Jon Bon Jovi]] as Lieutenant Pete Emmett
+* [[David Keith (actor)|David Keith]] as [[Major (United States)|Major]] Matthew Coonan
+* [[Jake Weber]] as Lieutenant Michael Hirsch
+* [[Jack Noseworthy]] as Seaman Bill Wentz
+* [[Tom Guiry]] as Seaman Ted "Trigger" Fitzgerald
+* [[Will Estes]] as Torpedoman Ronald "Rabbit" Parker
+* [[T. C. Carson]] as Seaman Eddie Carson
+* [[Erik Palladino]] as Seaman Anthony Mazzola
+* Dave Power as Motor Machinist Charles "Tank" Clemens
+* [[Derk Cheetwood]] as Seaman Herb Griggs
+* [[Matthew Settle]] as [[Ensign (rank)#United States|Ensign]] Keith Larson
+* [[Thomas Kretschmann]] as ''Kapitänleutnant'' Günther Wassner
+* Gunter Würger as ''Oberleutnant zur See'' Kohl
+* [[Oliver Stokowski]] as ''Elektro-Obermaschinist'' Hans
+* Burnell Tucker as Admiral Duke
+* Paul McEvoy (uncredited) as German Captain
+{{div col end}}
+
+==Production==
+[[File:Submarine replica built for 2000 action movie "U-571", in Valeta's Great Harbour 13.jpg|thumb|left|Replica of U-571 which was filmed in the movie]]
+[[File:Submarine Set from U-571, Cinecittà Studios (46087690884).jpg|thumb|upright|Submarine set at the [[Cinecittà|Cinecittà studios]] in [[Rome]], Italy]]
+''U-571'' was filmed in the [[Mediterranean]], near [[Rome]] and [[Malta]].<ref>{{Cite web |date=May 15, 1999 |title=Malta cashes in on movie-makers |url=http://news.bbc.co.uk/2/hi/entertainment/343778.stm |access-date=2026-07-18 |website=BBC News}}</ref> Shooting also took place at [[Cinecittà|Cinecittà studios]].<ref>{{Cite web |last=Rooney |first=David |date=1999-01-20 |title=U’s ‘U-571’ getting sea legs in Italy |url=https://variety.com/1999/film/news/u-s-u-571-getting-sea-legs-in-italy-1117490391/ |access-date=2026-07-18 |website=Variety |language=en-US}}</ref> Footage, sets and models from the movie have been reused for other productions, including ''Submerged'', depicting the loss of {{USS|Sailfish|SS-192|6}}, and the fictional ''[[Ghostboat]]''. A non-diving replica of the US submarine ''S-33'' is located in [[Grand Harbour]], [[Valletta]].<ref>{{Cite web|url=https://www.tvm.com.mt/en/news/u-boat-back-in-grand-harbour-for-german-tv-series/|title=U-boat back in Grand Harbour for German TV series - TVM News|website=TVM English|date=November 27, 2017 |language=en-US|access-date=2019-03-19|last=Vassallo|first=Alvin}}</ref><ref>{{Cite web |last=Franco |first=Samantha |date=2023-05-31 |title=There's a 'Das Boot' TV Series and It Continues Where the Original Film Left Off |url=https://www.warhistoryonline.com/featured/das-boot-tv-series.html |access-date=2026-03-15 |website=War History Online |language=en}}</ref> The replica would later be used in the TV adaption of ''[[Das Boot (2018 TV series)|Das Boot]].''
+
+American Vice Admiral [[Patrick J. Hannifin (naval aviator)|Patrick Hannifin]],<ref>{{Cite web |last=White |first=Kathryn Jenson |date=April 30, 2000 |title=Historical questions dog action movie Adviser, director say 'U-571' not intended to be history lesson |url=https://www.oklahoman.com/story/news/2000/04/30/historical-questions-dog-action-movie-adviser-director-say-u-571-not-intended-to-be-history-lesson/62200420007/ |access-date=2026-07-18 |website=The Oklahoman |language=en-US}}</ref> [[Royal Navy]] Lt. Commander David Balme and enigma encryption expert [[David Kahn (writer)|David Kahn]] served as advisors on the film,<ref>{{Cite web |last=Knowles |first=Harry |author-link=Harry Knowles |date=January 30, 2000 |title=Dear AICN Readers, Jonathan Mostow would like to talk with you about a film he directed U-571 |url=http://legacy.aintitcool.com/node/5113 |access-date=2026-07-18 |website=Aint It Cool News |language=en}}</ref> with the production also consulting with the [[Italian Navy]]. The crew searched worldwide through naval depots, scrapyards, and private collections for actual parts from German submarines. Captain Lance Julian, who previously worked on the film Titanic, served as the marine consultant.<ref>{{Cite web |last=Williams |first=Randy |date=2000 |title=U-571 - Interview with director |url=https://uboat.net/special/movies/u571_mostow.html |access-date=2026-07-18 |website=uboat.net}}</ref>
+
+In the US, the film was originally rated "R", because of a scene where Lt. Emmett is beheaded by flying debris. To get a "PG-13", the shot was redone with Emmett instead knocked overboard. A death scene was also filmed for Major Coonan, but the effect did not work well, so it was cut. This leaves the character vanishing during the explosion.<ref name="Salon">{{cite news |date=May 4, 2000 |title=Salon interview with Jonathan Mostow |url=https://www.salon.com/2000/05/04/mostow/ |url-status=live |archive-url=https://web.archive.org/web/20110607024401/http://dir.salon.com/ent/col/srag/2000/05/04/mostow/ |archive-date=June 7, 2011 |access-date=July 13, 2009 |work=[[Salon.com]] |df=mdy-all|last=Sragow|first=Michael}}</ref>
+
+==Reception==
+
+===Box office===
+The film performed well at the box office.<ref>{{cite news|title= 'U-571' Runs Noisy, Runs Strong |work= The Los Angeles Times|date=May 2, 2000|url= https://www.latimes.com/archives/la-xpm-2000-may-02-ca-25534-story.html|access-date=November 10, 2010}}</ref><ref>{{Cite web |title= FILM REVIEW; They're Heading Home with the Prize? Great. What? On a Nazi Sub?|work=The New York Times |date=April 21, 2000 |url=https://www.nytimes.com/2000/04/21/movies/film-review-they-re-heading-home-with-the-prize-great-what-on-a-nazi-sub.html |last1=Mitchell |first1=Elvis }}</ref> It grossed $19 million at number one ahead of ''[[Love & Basketball]]'', ''[[Rules of Engagement (film)|Rules of Engagement]]'', ''[[28 Days (film)|28 Days]]'' and ''[[Keeping the Faith]]'' during the opening weekend of April 21–23, 2000, the third-highest April opening weekend at the time, after ''[[The Matrix]]'' and ''[[Life (1999 film)|Life]]''.<ref>{{cite web |last=Gray |first=Brandon |date=April 25, 2000 |title=Weekend Box Office |url=https://www.boxofficemojo.com/article/ed3044279300/ |access-date=May 11, 2026 |website=[[Box Office Mojo]] |archive-date=May 11, 2026 |archive-url=https://web.archive.org/web/20260511025039/https://www.boxofficemojo.com/article/ed3044279300/ |url-status=live }}</ref> It remained number one in its second weekend with $12.2 million, beating out ''[[The Flintstones in Viva Rock Vegas]]'', ''[[Frequency (2000 film)|Frequency]]'' and ''[[Where the Heart Is (2000 film)|Where the Heart Is]]''.<ref>{{cite web |last=Gray |first=Brandon |date=May 2, 2000 |title=Weekend Box Office |url=https://www.boxofficemojo.com/article/ed3010724868/ |access-date=May 11, 2026 |website=[[Box Office Mojo]] |archive-date=May 11, 2026 |archive-url=https://web.archive.org/web/20260511024020/https://www.boxofficemojo.com/article/ed3010724868/ |url-status=live }}</ref> In its third week, ''[[Gladiator (2000 film)|Gladiator]]'' took over the number one spot, resulting the film to drop into second place and earn $7.7 million.<ref>{{Cite web |date=May 9, 2000 |title=Weekend Box Office |url=https://www.boxofficemojo.com/article/ed2977170436/ |url-status=live |archive-url=https://web.archive.org/web/20221003225246/https://www.boxofficemojo.com/article/ed2977170436/ |archive-date=October 3, 2022 |access-date=October 3, 2022 |website=[[Box Office Mojo]]}}</ref> The film eventually earned $77 million in North America and $127 million worldwide.
+
+===Critical reception===
+The film was generally well received by critics.<ref name="empire2011">{{Cite web |last=Thomas |first=William |date=2000-06-02 |title=U-571 |url=https://www.empireonline.com/movies/reviews/u-571-review/ |access-date=2026-07-18 |website=Empire |language=en}}</ref> On [[Rotten Tomatoes]], the film holds a score of 68% based on 117 reviews, with an average rating of 6.3/10. The consensus reads: "Excellent cinematography and an interesting plot accompanied by a talented cast and crew make ''U-571'' a tense thriller."<ref name=Rotten/> [[Metacritic]] assigned the film a weighted average score of 62 out of 100, based on 35 critics.<ref>{{Cite web|url=https://www.metacritic.com/movie/u-571|title = U-571|website = [[Metacritic]]}}</ref> Audiences polled by [[CinemaScore]] gave it an average grade of "B+" on an A+-to-F scale.<ref name="CinemaScore">{{cite web |url= https://www.cinemascore.com/publicsearch/index/title/ |title= Cinemascore |url-status= dead |archive-url= https://web.archive.org/web/20181220122629/https://www.cinemascore.com/publicsearch/index/title/ |archive-date= 2018-12-20 }}</ref>
+
+However, [[Roger Ebert]] of the ''[[Chicago Sun-Times]]'' gave the film two out of four, writing, "''U-571'' is a clever wind-up toy of a movie, almost a trailer for a video game. Compared to ''[[Das Boot]]'' or ''[[The Hunt for Red October (film)|The Hunt for Red October]]'', it's thin soup. The characters are perfunctory, the action is recycled straight out of standard submarine formulas, and there is one shot where a man is supposed to be drowning and you can just about see he's standing on the bottom of the studio water tank."<ref name="Ebert">{{cite web |work=Chicago Sun-Times |publisher=Sun-Times Media Group |last=Ebert |first=Roger |author-link=Roger Ebert |date=2000 |title=U-571 |url= https://www.rogerebert.com/reviews/u-571-2000}}</ref> Reviewer George Perry gave the film two stars out of five, comparing it negatively with ''Das Boot'', praising the acting but criticised the "cardboard characters", and "chaotic" action sequences.<ref>{{cite web | url=https://www.bbc.co.uk/films/2001/01/11/u571_2000_review.shtml | title=BBC - Films - review - U-571 |date=January 11, 2001|last=Perry|first=George}}</ref> Reviewing the DVD release, ''myReviewer.com'' felt the cast to be underused and criticised the story.<ref>{{Cite web|url= https://www.myreviewer.com/DVD/13071/U-571-UK/13084/Review-by-Jason-Newington|title=myReviewer.com - Review of U 571|website=www.myreviewer.com}}</ref> Philip Sledge felt the film to be entertaining.<ref>{{cite web | url=https://www.cinemablend.com/movies/u-571-gets-a-lot-of-hate-for-being-historically-inaccurate-i-dont-care-i-love-it | title=U-571 Gets a Lot of Hate for Being Very Historically Inaccurate, but I Don't Care, I Still Love It | date=September 10, 2023 |website=CinemaBlend|last=Sledge|first=Phillip}}</ref> Ben Falk of BBC argued Mostow had at least attempted to be historically accurate by using Lt. Commander David Balme and enigma encryption expert David Kahn as advisors.<ref>{{Cite web |last=Falk |first=Ben |date=July 1, 2000 |title=American Histories - How The War Wasn't Won |url=https://www.bbc.co.uk/films/2000/07/01/american_histories_1_article.shtml |access-date=2026-07-18 |website=BBC}}</ref>
+
+[[Alex von Tunzelmann]] of ''[[The Guardian]]'' ranked the film with a "C-" stating that the "only honest thing about "''U-571'' is its tagline: "Nine men are about to change history."<ref>{{Cite news |last=Tunzelmann |first=Alex von |date=2009-02-26 |title=U-571: You give historical films a bad name |url=https://www.theguardian.com/film/2009/feb/25/u-571-reel-history |access-date=2026-07-18 |work=The Guardian |language=en-GB |issn=0261-3077}}</ref>
+
+===Awards and nominations===
+The film was nominated for two awards at the [[73rd Academy Awards]]: [[Academy Award for Best Sound|Best Sound]] ([[Steve Maslow]], [[Gregg Landaker]], [[Rick Kline]] and [[Ivan Sharrock]]) and [[Academy Award for Best Sound|Best Sound Editing]]. It won the sound editing award, while losing the sound award to ''[[Gladiator (2000 film)|Gladiator]]''.<ref name="Oscars2001"/><ref>{{cite news |date=March 26, 2001 |title=Oscar: Crowe, Roberts named best actor, actress |url=https://www.newspapers.com/clip/109917846/oscar-crowe-roberts-named-best-actor/ |url-status=live |archive-url=https://web.archive.org/web/20220921024332/https://www.newspapers.com/clip/109917846/oscar-crowe-roberts-named-best-actor/ |archive-date=September 21, 2022 |access-date=September 21, 2022 |publisher=[[Detroit Free Press]] |page=6 |via=[[Newspapers.com]]}} {{Open access}}</ref>
+
+==Historical inaccuracies==
+[[File:U-110 and HMS Bulldog.jpg|thumb|upright=1.5|{{HMS|Bulldog|H91|6}} capturing {{GS|U-110|1940|2}} and its [[Enigma machine]], 9 May 1941]]
+The film's story and characters are fictional. The film sparked controversy during its production and release.<ref>{{Cite web |title= U-571: Plausible Fiction?|date=October 2000 |url=https://www.usni.org/magazines/naval-history-magazine/2000/october/u-571-plausible-fiction |last=Suid|first=Lawrence H.}}</ref> Anger over the film's inaccuracies reached the [[House of Commons of the United Kingdom|House of Commons]].<ref name="blair"/> Labour MP [[Brian Jenkins (politician)|Brian Jenkins]] used [[Prime Minister's Questions]] in June 2000 to state that the film was an "affront to the memories of the British sailors who lost their lives on this action." [[Prime Minister of the United Kingdom|Prime Minister]] [[Tony Blair]] said, "I agree entirely with what you say... we hope that people realise these are people that, in many cases, sacrificed their lives in order that this country remained free."<ref name="blair">{{cite news |date=June 7, 2000 |title=U-boat film an 'affront', says Blair |url=https://news.bbc.co.uk/1/hi/uk/781858.stm |access-date=August 18, 2006 |work=BBC News}}</ref> [[Paul Truswell]], for the constituency of [[Pudsey (UK Parliament constituency)|Pudsey]], a town closely associated with {{HMS|Aubrietia|K96|6}}, wrote to the US president [[Bill Clinton]], who acknowledged that the film's plot was only a work of fiction.<ref name="bbc-storm">
+{{cite news |date=June 2, 2000 |title=Storm over U-boat film |url=https://news.bbc.co.uk/2/hi/entertainment/773913.stm |access-date=August 18, 2006 |work=BBC News}}</ref> The director of the local Horsforth Museum lamented the rewriting of history, saying: "You can't rewrite history and we have to pass on the facts to the younger generation through the schools."  In 2009, the film was first on a list of "most historically inaccurate movies" in ''[[The Times]]''.<ref name="white">{{cite news |url=http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/film/article6738785.ece |title=The 10 most historically inaccurate movies |last=White |first=Caroline |work=[[The Sunday Times]] |archive-url=https://web.archive.org/web/20110615070116/http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/film/article6738785.ece |archive-date=June 15, 2011 |access-date=November 15, 2013|date=August 4, 2009}}</ref>
+
+Sub Lt. David Balme, the Royal Navy officer who led the boarding party on ''U-110'', called ''U-571'' "a great film" and that "young people will love it"<ref name="bbc-capturing"/> and said that it would not have been financially viable without being ''"americanised"''. The film's producers did not agree to his request for a statement that it was a work of fiction, but<ref name="bbc-storm"/> the [[end credits]] dedicate the film to the "Allied sailors and officers who risked their lives capturing Enigma materials" during the Second World War. The credits acknowledge the Royal Navy's role in capturing Enigma machines and code documents from ''U-110'', ''U-559'' and the US Navy's capture of ''U-505''.<ref name="bbc-capturing">{{cite news |date=June 2, 2000 |title=Capturing the real ''U-571'' |url=https://news.bbc.co.uk/2/hi/uk_news/774427.stm |access-date=August 18, 2006 |work=BBC News}}</ref>
+
+Author Hugh Sebag argues that while the media may have made reports on the fact that the British made the most crucial captures,<ref>{{cite web | url=https://www.telegraph.co.uk/films/0/u-571-true-history-behind-matthew-mcconaugheys-ww2-enigma-machine/ | title='An affront to the memories of British sailors': The lies that sank Hollywood's sub thriller U-571 | work=The Telegraph | date=August 3, 2020 | last1=Fordy | first1=Tom }}</ref> the Americans role was also unjustly downgraded, noting that they made an important part in breaking the Enigma code. However, in 2006 screenwriter [[David Ayer]] expressed regret over making ''U-571'', stating that the film had distorted history, and said that he would not do it again.<ref name="ayer-admits">
+{{cite news |date=August 18, 2006 |title=''U-571'' writer regrets 'distortion' |url=https://news.bbc.co.uk/2/hi/entertainment/5263164.stm |access-date=August 18, 2006 |work=BBC News}}</ref> He told [[BBC Radio 4]]'s ''The Film Programme'' that he "did not feel good" about suggesting that Americans, rather than the British, had captured the naval Enigma cipher: "It was a distortion...a mercenary decision...to create this parallel history in order to drive the film for an American audience. Both my grandparents were officers in the [[Second World War]], and I would be personally offended if somebody distorted their achievements."<ref name="ayer-admits"/>
+
+The first capture of a (five-cylinder) naval Enigma machine with its cipher keys from a U-boat, designation {{GS|U-110|1940|2}}, was made on 9 May 1941 by {{HMS|Bulldog|H91|6}} of the Royal Navy, commanded by Captain [[Joe Baker-Cresswell]] assisted by HMS ''Aubrietia'' and [[USS_Hunt_(DD-194)|HMS Broadway]], seven months before the United States entered the war.<ref>{{Citation |last=Moseley |first=Ray |title=Hollywood Insults British Intelligence: Captain's Son Says Film About Capture Of Nazi Encoding Device Is Distortion Of History |date=March 4, 1999 |newspaper=Chicago Tribune |url=https://www.chicagotribune.com/1999/03/04/hollywood-insults-british-intelligence/}}</ref> The United States's involvement in the [[Western Front (World War II)|European theatre of the Second World War]] did not commence until mid-1941 with [[Lend-Lease]], and direct, open participation did not begin until the US Navy began engaging the Kriegsmarine in the fall of 1941, months before Pearl Harbor, by which time Enigma machines had already been captured and their codes broken in Europe.
+
+In 1942, the Royal Navy also seized {{GS|U-559||2}}, capturing additional Enigma codebooks. According to Britain's [[Channel 4]], "the captured codebooks provided vital assistance to British cryptographers such as [[Alan Turing]], at the code-breaking facility of [[Bletchley Park]]."<ref name="channel4.com">{{cite web |url=http://www.channel4.com/history/microsites/H/history/e-h/film-u571.html |title=Film review: U-571 |publisher=Channel 4 |access-date=March 9, 2013 |url-status=dead |archive-date=January 24, 2010 |archive-url=https://web.archive.org/web/20100124073957/http://www.channel4.com/history/microsites/H/history/e-h/film-u571.html |last=Lee|first=Daniel}}</ref> The Allies captured Enigma-related codebooks and machines about fifteen times during the War.  All but two of these by British forces, the exceptions being the [[Royal Canadian Navy]] capture of ''[[U-744]]'' in March 1944, and the US Navy's seizure of {{GS|U-505||2}} in June 1944: by this time, the Allies were already routinely decoding German naval Enigma traffic.
+
+[[File:Pennsylvania Sun.jpg|thumb|The tanker ''Pennsylvania Sun'', torpedoed by ''U-571'' on 15 July 1942 (was saved and returned to service in 1943)]]
+
+The actual {{GS|U-571||2}}, captained by ''[[Oberleutnant zur See]]'' Gustav Lüssow, was never involved in any such events, was not captured, and was in fact lost with all hands on 28 January 1944, west of [[Ireland]].<ref>{{cite book |last=Taylor |first=John Charles |title=German Warships of World War II |date=1968 |publisher=Doubleday |page=132 |url=https://books.google.com/books?id=MF9NAAAAMAAJ&q=u-571 |access-date=7 February 2022 |language=en}}</ref> She was hit by [[depth charge]]s, dropped from a [[Short Sunderland]] Mk III flying boat, ''EK577'', callsign "D for Dog", belonging to [[No. 461 Squadron RAAF|No. 461 Squadron]], [[Royal Australian Air Force]] (RAAF)<ref name="uboatnet">{{cite web
+ |url=http://uboat.net/boats/u571.htm|title=The Type VIIC boat U-571|last=Helgason |first=Guðmundur |website=German U-boats of WWII - uboat.net|access-date=29 July 2022}}</ref> and based at [[RAF Pembroke Dock]] in [[Wales]]. The aircraft's commander, [[Flight lieutenant|Flt Lt]] Richard Lucas, reported that most of the U-boat's 52 crew managed to abandon ship, but all died from [[hypothermia]].<ref>{{Cite news |last=Miles |first=John |date=1 Aug 2000 |title=U-571, The True Australian Story |url=https://trove.nla.gov.au/newspaper/article/259458603 |work=Air Force News |page=26}}</ref>
+
+The film portrays the U-boat sailors machine-gunning British merchant crewmen of the ship they sank; although Wassner clearly dislikes giving the order, and some of his men are just as unhappy as he is, Wassner argues that because the boat is so badly crippled, short on crew members and supplies, with sensitive information aboard, it is too risky to leave the British survivors to possibly report the U-boat's position. The shooting of survivors could also be seen more as mercy killings rather than leaving them to die. As shown later with Tyler and his crew keeping Wassner alive; sabotage is a possibility as well. In reality, U-boat crewmen are far more often known to have assisted survivors with food, directions and occasionally medical aid.<ref name="uboatwar">{{cite book |last=Blair |first=Clay |author-link=Clay Blair |title=Hitler's U-Boat War – The Hunters, 1939–1942 |publisher=Modern Library |year=1996 |isbn=0-679-64032-0 |pages=81, 85–86, 144}}</ref> Such assistance only stopped after Admiral [[Karl Dönitz]] issued the "[[Laconia order]]" following a US air attack on U-boats transporting injured survivors under a [[Red Cross]] flag in 1942. German U-boat crews were thereafter under [[War Order No. 154]] not to rescue survivors, which parallelled Allied policy. Afterward, U-boats still occasionally provided aid for survivors. In fact, out of several thousand of sinkings of merchant ships in World War II, there is only one verifiable case of a U-boat's crew deliberately attacking the survivors: that of {{GS|U-852||2}} after the sinking of the Greek ship ''Peleus'' in 1944.<ref name="PBS">{{cite news |date=December 16, 2006 |title=NOVA Online: Hitler's Lost Sub |url=https://www.pbs.org/wgbh/nova/lostsub/map_u0852.html |access-date=December 16, 2006 |publisher=[[PBS]]}}</ref>
+
+The real {{USS|S-33|SS-138|6}} was stationed in the [[Pacific Ocean]] from June 1942 until the end of the war. She was sold for scrap in 1946.<ref name="SS 33"/> When Lt. Cmdr. Dahlgren orders Lt. Tyler to take down the captured German U-boat, he cries out "Take her down!" These were the last words of [[Lieutenant Commander (United States)|Lieutenant Commander]] [[Howard W. Gilmore]] who posthumously received the [[Medal of Honor]] for his self-sacrifice in saving his boat, {{USS|Growler|SS-215}}. Mazzola mentions that {{USS|S-26|SS-131|2}} sank in a test dive. The real ''S-26'' did not sink in a test dive, instead sinking in a collision with a patrol combatant, {{USS|PC-460||2}}, in January 1942.<ref name="SS 33">{{cite web |date=2007-07-30 |title=SS-105 S-1 |url=http://www.globalsecurity.org/military/systems/ship/ss-105-unit.htm |access-date=2007-07-30 |publisher=[[Globalsecurity.org]]}}</ref>
+
+The [[Kriegsmarine]] destroyer [[Type 1936C destroyer|''Z-49'']] was ordered on 12 June 1943 but never laid down, let alone completed and sailed.<ref>{{cite book |last1=Koop |first1=Gerhard |url=https://books.google.com/books?id=TZHPBQAAQBAJ&q=z49 |title=German Destroyers of World War II: Warships of the Kriegsmarine |last2=Schmolke |first2=Klaus-Peter |date=22 July 2014 |publisher=Seaforth Publishing |isbn=978-1-4738-4670-8 |page=xliv |language=en |access-date=7 February 2022 |name-list-style=and}}</ref>
+
+===Technical inaccuracies===
+As in most films, the audible sonar "ping" is not accurate, and is introduced for the audience's benefit.  The sound of WW2 German [[Gruppenhorchgerät]] system was more complex, whilst the more advanced [[ASDIC]] system used by the British Navy used frequencies outside the range of human hearing.
+
+The [[Kriegsmarine]] destroyers rarely ventured out into the open Atlantic Ocean, but usually stayed in European coastal waters. During the [[German World War II destroyers|destroyer]]'s [[depth charge]] attack more than eighty depth charges are detonated in the film, despite the fact that they rarely carried more than thirty.<ref name="germandestroyers">{{cite book
+ | last = Williamson
+ | first = Gordon
+ | title = German Destroyers 1939–45
+ | url = https://archive.org/details/germandestroyers00will
+ | url-access = limited
+ | publisher = [[Osprey Publishing]]
+ | year = 2003x
+ | page = [https://archive.org/details/germandestroyers00will/page/n6 6]| isbn = 9781841765044
+ }}</ref>
+
+The German resupply U-boat would most likely not have been sunk by ''U-571''. This would have been difficult for a German U-boat to achieve, as German [[sonar]] was not as advanced as British during the war. The only instance of a submerged submarine sinking another submerged vessel was in February 1945 when {{HMS|Venturer|P68|6}} sank {{GS|U-864||2}} with torpedoes.<ref>{{cite web|url=http://www.uboat.net/boats/u864.htm|title=The Type IXD2 U-boat U-864 – German U-boats of WWII|website=Uboat.net|access-date=November 6, 2017}}</ref>
+
+German [[Type XIV submarine|Type XIV supply U-boats]] or ''Milchkühe'' ("milk cows") did not have [[torpedo tube]]s or [[deck gun]]s, being armed only with anti-aircraft guns for defense, and therefore could not have attacked other vessels.<ref>{{cite web|url=http://www.uboat.net/types/xiv.htm|title=Type XIV Milch Cows (supply boats) – U-boat Types – German U-boats of WWII – Kriegsmarine|website=Uboat.net|access-date=November 6, 2017}}</ref>
+
+==See also==
+* [[Submarine films]]
+* [[History of cryptography#World War II cryptography|History of cryptology – World War II cryptology]]
+
+==References==
+{{Reflist|30em}}
+
+==Sources==
+* {{cite book |last=Kahn |first=David |author-link=David Kahn (writer) |url=https://archive.org/details/seizingenigmarac0000kahn_u6g3 |title=Seizing the Enigma: the Race to Break the German U-Boat Codes, 1939–1943 |location=Boston |via=Internet Archive |publisher=Houghton Mifflin |year=1991 |isbn=0-395-42739-8}}
+* {{cite book |first=Hugh |last=Sebag-Montefiore |author-link=Hugh Sebag-Montefiore |title=Enigma: The Battle For the Code |year=2001 |orig-year=2000 |publisher=Weidenfeld & Nicolson |location=London |edition=4th, pbk. Phoenix |isbn=0-75381-130-8}}
+
+==External links==
+* {{IMDb title|0141926}}
+* [https://web.archive.org/web/20121026111334/http://www.tcm.com/tcmdb/title/335429/U-571/ ''U-571''] at the [[Turner Classic Movies|TCM Movie Database]] 
+* {{Rotten-tomatoes|u571}}
+* {{Metacritic film}}
+* {{Mojo title|u-571}}
+
+{{Jonathan Mostow}}
+{{David Ayer}}
+{{Academy Award Best Sound Editing}}
+{{Authority control}}
+
+[[Category:2000 films]]
+[[Category:2000s action war films]]
+[[Category:Films set in 1942]]
+[[Category:American action war films]]
+[[Category:Films about anti-fascism]]
+[[Category:English-language French films]]
+[[Category:French action films]]
+[[Category:StudioCanal films]]
+[[Category:Summit Entertainment films]]
+[[Category:Universal Pictures films]]
+[[Category:U-boat fiction]]
+[[Category:World War II submarine films]]
+[[Category:Films that won the Best Sound Editing Academy Award]]
+[[Category:Films directed by Jonathan Mostow]]
+[[Category:Films produced by Dino De Laurentiis]]
+[[Category:Films produced by Martha De Laurentiis]]
+[[Category:Films with screenplays by David Ayer]]
+[[Category:Films about submarine warfare]]
+[[Category:Films about the United States Navy in World War II]]
+[[Category:Films set in the Atlantic Ocean]]
+[[Category:French war drama films]]
+[[Category:French World War II films]]
+[[Category:2000 American films]]
+[[Category:2000 French films]]
+[[Category:Films scored by Richard Marvin (composer)]]
+[[Category:BAC Films films]]
+[[Category:2000 war films]]
+[[Category:German-language American films]]

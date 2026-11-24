@@ -1,0 +1,132 @@
+{{Short description|British counter-espionage and deception operation of WW2}}
+{{more citations needed|date=March 2018}}
+The '''Double-Cross System''' or '''XX System''' was a [[World War II]] [[counter-espionage]] and deception operation of the British Security Service ([[MI5]]). [[Nazi Germany|Nazi]] agents in Britain – real and false – were captured, turned themselves in or simply announced themselves, and were then used by the British to broadcast mainly [[disinformation]] to their Nazi controllers. Its operations were overseen by the '''Twenty Committee''' under the chairmanship of [[John Cecil Masterman]]; the name of the committee comes from the number 20 in [[Roman numerals]]: "XX" (i.e. a double cross).
+
+The policy of MI5 during the war was initially to use the system for [[counter-espionage]]. It was only later that its potential for deception purposes was realised. Many of the agents from the German intelligence services ''[[Abwehr]]'' (armed forces) and ''[[Sicherheitsdienst]]'' (SD, the Nazi party) who reached British shores turned themselves in to the authorities, while others were apprehended after they made mistakes during their operations. In addition, some were false agents who had tricked the Germans into believing they would spy for them if they helped them reach England (e.g., [[Nathalie Sergueiew|Treasure]], [[Roger Grosjean|Fido]]). 
+
+Later agents were instructed to contact agents who, unknown to the Abwehr, were controlled by the British. The Abwehr and SD sent agents over by parachute drop, submarine, or travel via [[Neutral powers during World War II|neutral countries]]. The last route was most commonly used, with agents often impersonating refugees. After the war, it was discovered that all the agents Germany sent to Britain had given themselves up or had been captured, with the possible exception of [[Jan Willem Ter Braak|one who committed suicide]].<ref name = Masterman>Masterman  (1972)</ref>{{page needed|date=May 2026}}
+
+== Early agents ==
+Following a July 1940 conference in [[Kiel]], the ''[[Abwehr]]'' (German intelligence) began an espionage campaign against Britain involving intelligence gathering and sabotage. Spies were sent over from Europe in various ways; some parachuted or were delivered by submarine. Others entered the country on false passports or posing as refugees.<ref name=Macintyre34/> Public perception in Britain was that the country was full of well-trained German spies, who were deeply integrated into society. There was widespread "spy-mania", as Churchill put it. The truth was that between September and November 1940 fewer than 25 agents arrived in the country; mostly of non-German extraction, they were badly trained and poorly motivated.<ref name=Macintyre34/>
+
+The agents were not difficult to spot, and it became easier still when the German [[Enigma machine]] encryption was broken. MI5, with advance warning of infiltration, had no trouble picking up almost all of the spies sent to the country. Writing in 1972, John C. Masterman (who had, later in the war, headed the Twenty Committee) said that by 1941, MI5 "actively ran and controlled the German espionage system in [the United Kingdom]." It was not an idle boast; post-war records confirmed that none of the Abwehr agents, bar one who committed suicide, went unnoticed.<ref name=Macintyre34/><ref name=Crowdy77>Crowdy (2011), pg. 77</ref>
+
+Once caught, the spies were deposited in the care of Lieutenant Colonel Robin Stephens at [[Camp 020]] ([[Latchmere House]], Richmond).<ref name="TerrorBasedInterrogation">{{cite book | title=Terrorism: Commentary on Security Documents Volume 109: Terror-Based Interrogation | publisher=Oxford University Press | author2=Huk, Aziz Z.| author3=Lovelace, Douglas C. | author1=Boon, Kristen E. | year=2010 | pages=372 | isbn=978-0195398144}}</ref>{{refn|group=Note|Nicknamed "Tin Eye", Stephens' success as an interrogator was due to his abilities as a linguist, his thorough preparation and his ability to mix sympathy with firmness. Violence of any sort was forbidden at Camp 020.<ref name=TerrorBasedInterrogation />}} After Stephens, a notorious interrogator, had picked apart their life history, the agents were either spirited away or if judged acceptable, offered the chance to turn [[double agent]] on the Germans.<ref name=Macintyre34/><ref name=Macintyre4>Macintyre (2012), pg. 4</ref>
+
+Control of the new double agents fell to [[Thomas Argyll Robertson]] (usually called 'Tar', from his initials), a charismatic MI5 agent. A [[Scot]] and something of a playboy, Robertson had some early experience with double agents; just prior to the war he had been case officer to [[Arthur Owens]] (code name Snow). Owens was an oddity and it became apparent that he was playing off the Germans and British, although to what end Robertson was unable to uncover. Robertson dispatched an ex-[[Royal Naval Air Service|RNAS]] officer called [[Walter Dicketts]] (code name Celery) to neutral [[Lisbon]] in early 1941{{sfn|Witt|2017|p=108}} to meet Owens' German spymaster, [[Nikolaus Ritter]] from the Abwehr, to establish Owens' [[bona fides]]. Unknown to Dicketts, Owens had betrayed him to the Germans before Dicketts entered Germany to be interrogated by experts from the Abwehr in Hamburg.{{sfn|Witt|2017|p= 181-186}}
+
+Although Dicketts managed to get himself recruited as a German agent (while continuing to report to MI5), Owens claimed that Dicketts' survival meant he had been 'turned' by the Germans. When both agents returned to England, Robertson and his team spent countless hours trying to establish which agent was telling the truth. In the end Owens was interned for endangering Dicketts' life and for revealing the important information that his German radio transmitter was controlled by MI5.{{sfn|Witt|2017|p= 181-186}} The whole affair resulted in the collapse of the entire Snow network comprising the double agents Owens, GW, Biscuit, Charlie, Summer and Celery. The experiment had not appeared to be a success but MI5 had learned lessons about how Abwehr operated and how double agents might be useful.<ref name=Macintyre34/>
+
+Robertson believed that turning German spies would have numerous benefits, disclosing what information Abwehr wanted and to mislead them as part of a [[military deception]]. It would also discourage them from sending more agents, if they believed an operational network existed. '''Section B1A''' (a subordinate of B section, under [[Guy Liddell]]) was formed and Robertson was put in charge of handling the double-agent programme.<ref name=Macintyre38/>
+
+Robertson's first agents were not a success, Giraffe (George Graf) was never really used and Gander (Kurt Goose; MI5 had a penchant for amusingly relevant code names), had been sent to Britain with a radio that could only transmit and both were quickly decommissioned. The next two attempts were even more farcical; [[Gösta Caroli]] and [[Wulf Schmidt]] (a Danish citizen) landed, via parachute, in September 1940. The two were genuine Nazis, had trained together and were friends. Caroli was coerced into turning double in return for Schmidt's life being spared, whilst Schmidt was told that Caroli had sold him out and in anger swapped sides.<ref name=Macintyre38/>
+
+Caroli quickly became a problem; he attempted to strangle his MI5 handler before making an escape, carrying a [[canoe]] on a [[motorcycle]]. He vaguely planned to row to the Netherlands but came unstuck after falling off the bike in front of a policeman. He was eventually recaptured and judged too much trouble to be used. Schmidt was more of a success; codenamed 'Tate', he continued to contact Germany until May 1945. These eccentric spies made Robertson aware that handling double agents was going to be a difficult task.<ref name=Macintyre38/>
+
+== Methods of operation ==
+The main form of communication that agents used with their handlers was [[secret writing]]. Letters were intercepted by the postal censorship authorities and some agents were caught. Later in the war, [[Radio|wireless set]]s were provided by the Germans. Eventually transmissions purporting to be from one [[double agent]] were facilitated by transferring the operation of the set to the main headquarters of MI5. On the British side, the fight against the Abwehr and SD was made much easier by the breaking of German [[Code (cryptography)|ciphers]]. Abwehr hand ciphers were cracked early in the war and SD hand ciphers and Abwehr [[Enigma cipher]]s followed on 8 November 1941 by [[Dilly Knox]], agents sent messages to the Abwehr in the simple code which was then sent on using an Enigma machine, with the simple codes broken it helped break the daily Enigma code.<ref name="Flem11">{{cite book |title=Ian Fleming's Commandos: The Story of 30 Assault Unit in WWII |last=Rankin |first=Nicholas |publisher=Oxford University Press |isbn=978-0199782826 |date=2011 |p=157}}</ref>
+
+The Abwehr used a different version of the Enigma machine from other branches of the Wehrmacht. In November 1942 a machine was captured in [[Algiers]] during [[Operation Torch]]. While it lacked a plug board, the three rotors on the machine had been changed to rotate 11, 15 and 19 times respectively rather than once every 26 letters adding to the complexity of the cipher breaking. Additionally, a rotating plate on the left acted as a fourth rotor. The capture of a machine lead to quicker decoding of German messages.<ref name="Flem11"/> The [[signals intelligence]] allowed an accurate assessment of whether the double agents were really trusted by the Germans and the effect of their information.
+
+A crucial aspect of the system was the need for genuine information to be sent along with the deception material. This need caused problems early in the war, with those who controlled the release of information being reluctant to provide even a small amount of relatively innocuous genuine material. Later in the war, as the system became better organised, genuine information was integrated into the deception system. It was used to disguise the development of "[[Gee (navigation)|Gee]]", the Allies' navigation aid for bombers.{{sfn|Jones|1978|p=219-222}} One of the agents sent genuine information about [[Operation Torch]] to the Germans. It was postmarked before the landing but due to delays deliberately introduced by the British authorities, the information did not reach the Germans until after the Allied troops were ashore. The information impressed the Germans as it appeared to date from before the attack, but it was militarily useless to them.
+
+== Operation outside the United Kingdom ==
+
+It was not only in the United Kingdom that the system was operated. A number of agents connected with the system were run in neutral Spain and [[Portugal]]. Some even had direct contact with the Germans in occupied Europe. One of the most famous agents who operated outside of the UK was [[Dušan Popov]] (''Tricycle''). 
+
+In one instance, an agent even started running deception operations independently from Portugal, using little more than guidebooks, maps, and a vivid imagination to convince his Abwehr handlers that he was spying in the UK. This agent, [[Juan Pujol García]] (''Garbo''), created a network of phantom sub-agents and eventually convinced the British authorities that he was useful. He and his fictitious network were absorbed into the main double-cross system and he became so respected by [[Abwehr]] that they stopped landing agents in Britain after 1942. The Germans became dependent on the spurious information that was fed to them by Garbo's network and the other double-cross agents.
+
+== Operation Fortitude and D-Day landings ==
+
+The British put their double-agent network to work in support of [[Operation Fortitude]], a plan to deceive the Germans about the location of the [[Normandy Landings]] in France. Allowing one of the double agents to claim to have stolen documents describing the invasion plans might have aroused suspicion. Instead, agents were allowed to report minutiae, such as insignia on soldiers' uniforms and unit markings on vehicles. The observations in the south-central areas largely gave accurate information about the units located there. Reports from southwest England indicated few troop sightings, when in reality many units were housed there. Reports from the southeast depicted the real and the notional [[Operation Quicksilver (WWII)|Operation Quicksilver]] forces. 
+
+Any military planner would know that to mount an invasion of Europe from England, [[Allies of World War II|Allied]] units had to be staged around the country, with those that would land first placed nearest to the invasion point. German intelligence used the agent reports to construct an [[order of battle]] for the Allied forces, that placed the centre of gravity of the invasion force opposite [[Pas de Calais]], the point on the French coast closest to England and therefore a likely invasion site. 
+
+The deception was so effective that the Germans kept 15 divisions in reserve near Calais even after the invasion had begun, lest it prove to be a diversion from the main invasion at Calais. Early battle reports of insignia on Allied units only confirmed the information the double agents had sent, increasing the Germans' trust in their network. Agent Garbo was informed in radio messages from Germany after the invasion that he had been awarded the [[Iron Cross]].
+
+== V-weapons deception ==
+{{see also|Operation Crossbow}}
+
+The British noticed that, during the [[V-1 flying bomb]] attacks of 1944, the weapons were falling {{convert|2|–|3|mi|km|abbr=on|sigfig=1}} short of [[Trafalgar Square]], the actual [[Luftwaffe]] aiming points such as [[Tower Bridge]] being unknown to the British.<ref name= Ordway /><ref name = Irving /> [[Duncan Sandys]] was told to get MI5-controlled German agents such as [[Eddie Chapman|''Zig Zag'']] and [[Wulf Schmidt|''Tate'']] to report the V-1 impacts back to Germany.<ref name = Ordway /> To make the Germans aim short, the British used these [[double agent]]s to exaggerate the number of V-1s falling in the north and west of London and to underreport those falling in the south and east.<ref name = Masterman/>{{sfn|Jones|1978|pages=420-421}} Around 22 June, only one of seven impacts was reported south of the Thames, when {{frac|3|4}} of the V-1s had fallen there. Although the Germans plotted a sample of V-1s which had radio transmitters, showing that they had fallen short, the telemetry was ignored in favour of the agents' reports.<ref name = Irving/>
+
+When the Germans received a false double cross V-1 report that there was considerable damage in Southampton—which had not been a target—the V-1s were temporarily aimed at the south coast ports. The double cross deception had caused a "re-targeting" from London, not just inaccurate aiming. When V-1s launched from [[Heinkel He 111]]s on 7 July at Southampton were inaccurate, British advisor [[Frederick Lindemann, 1st Viscount Cherwell|Frederick Lindemann]] recommended that the agents report heavy losses, to save hundreds of Londoners each week at the expense of only a few lives in the ports. When the Cabinet learned of the deception on 15 August, [[Herbert Morrison]] ruled against it, saying that they had no right to decide that one man should die while another should survive.<ref name=Irving/> However [[Reginald Victor Jones|R. V. Jones]] refused to call off the plan absent written orders, which never came, and the deception continued.{{sfn|Jones|1978|pages=422}}
+
+When the [[V-2 rocket]] "blitz" began with only a few minutes from launch to impact, the deception was enhanced by providing locations damaged by bombing, verifiable by aerial reconnaissance, for impacts in central London but each "time-tagged" with an earlier impact that had fallen {{convert|5|–|8|mi|km|abbr=on|sigfig=1}} short of central London.<ref name=Ordway/> From mid-January to mid-February 1945, the mean point of V-2 impacts edged eastward at the rate of a couple of miles a week, with more and more V-2s falling short of central London.<ref name=Masterman/>{{page needed|date=May 2026}} Of the V-2s aimed at London, more than half landed outside the London Civil Defence Region.{{sfn|Jones|1978|p= 459}}
+
+==List of agents==
+MI5 recorded approximately 120 Double-Cross agents.{{r|Masterman|p=190}} This list includes those agents whose real identities have been released.
+{{div col}}
+* ''Artist'' – [[Johnny Jebsen]]<ref name=Macintyre83>Macintyre (2012), pp. 83–87</ref>
+* ''Balloon'' – [[Dickie Metcalf]]{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Biscuit'' – [[Sam McCarthy (spy)|Sam McCarthy]]{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Bronx'' – [[Elvira Chaudoir]]<ref name="mag">{{cite book|title=Wonder Women: 25 Innovators, Inventors, and Trailblazers Who Changed History|last=Maggs|first=Sam|year=2016|publisher=Quirk Books|isbn=9781594749254|page=112}}</ref>
+* ''Brutus'' – [[Roman Czerniawski]]<ref name=Masterman/>{{page needed|date=May 2026}}
+* ''Celery'' – [[Walter Dicketts]]{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Cheese'' – Renato Levi, Italian [[Servizio Informazioni Militare]] agent{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Dreadnaught'' – [[Ivan Popov (spy)|Ivan Popov]], brother of Dušan Popov, ''Tricycle''<ref name=Popov/>{{rp|193}}
+* ''Fido'' – [[Roger Grosjean]]<ref>{{cite journal | author=Grosjean, F. | title=FIDO: French pilot and Security Service double agent malgré lui | year=2010 | journal=International Journal of Intelligence and CounterIntelligence | issue=2 | pages=337–352 | volume=23 | doi=10.1080/08850600903348879| s2cid=154793196 }}</ref>
+* ''Freak'' – [[Marquis Frano de Bona]]{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Gala'' - Anna Agiraki{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Garbo'' – [[Juan Pujol García]]<ref>{{cite book | last=Holt | first=T. | title=The Deceivers: Allied Military Deception in the Second World War | publisher=Scribner | year=2010 | isbn=978-1-4391-0388-3 | url=https://books.google.com/books?id=E569Q7s1CnsC | access-date=February 23, 2025 | page=210}}</ref>
+* ''Gelatine'' – [[Gerda Sullivan]] (Friedl Gaertner){{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Gilbert'' – [[André Latham]], jointly handled by SIS and the French [[Deuxième Bureau]]{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''GW'' – [[Gwilym Williams (spy)|Gwilym Williams]]{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Hamlet'' – Dr Koestler, Austrian{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''La Chatte'' – [[Mathilde Carré]]<ref>{{cite book |last1=Walker |first1=Robyn |title=The Women who Spied for Britain |date=2014 |publisher=Amberley Publishing |location=Stroud, Gloucestershire |isbn=9781445623160 |pages=72–73}}</ref>
+* ''Meteor'' – Tomas Sardelic<ref name=Popov/>{{rp|195}}
+* ''Monoplane'' – [[Paul Jeannin]] [[Sixth United States Army Group|6th Army Group]] - French - prior codenames Jacques and Twit; German codename: Normandie. Former radio operator on the French liner SS ''[[SS Normandie|Normandie]]''.<ref>{{cite book |title=The Deceivers: Allied Military Deception in the Second World War |first=Thaddeus |last=Holt |date=2005|page=827}}</ref>
+* ''Mullet'' – Thornton, a Briton born in Belgium{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''[[Mutt and Jeff (spies)|Mutt and Jeff]]'' – Helge Moe and Tor Glad, two Norwegians<ref name="mi5">{{cite web |url=https://www.mi5.gov.uk/output/25-november-2002-releases-double-cross-agents.html |title=MI5 &#124; Double Cross Agents |work=mi5.gov.uk |year=2011 |accessdate=14 July 2012 |url-status=dead |archiveurl=https://web.archive.org/web/20110807140058/https://www.mi5.gov.uk/output/25-november-2002-releases-double-cross-agents.html |archivedate=7 August 2011 }}</ref>
+* ''Puppet'' – Mr Fanto, Briton{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Quicksilver'' - George Liossis{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Rainbow'' – [[Günther Schütz|a man named Pierce]]{{sfn|Haufler|2014|p=}}{{page needed|date=May 2026}}
+* ''Snow'' – [[Arthur Owens]]<ref>{{cite book |last=Hayward |first=James |title=Double Agent Snow |year=2013 |publisher=Simon & Schuster Ltd |isbn=978-0857208545}}</ref>{{page needed|date=May 2026}}
+* ''Summer'' – [[Gösta Caroli]]<ref>{{Cite book |last1=Degtev |first1=Dmitry |url=https://books.google.com/books?id=DDsTEAAAQBAJ&dq=G%C3%B6sta+Caroli&pg=PT35 |title=The Luftwaffe's Secret WWII Missions |last2=Zubov |first2=Dmitry |date=2020 |publisher=Air World |isbn=978-1-5267-7548-1 |language=en}}</ref>
+* ''Tate'' – [[Wulf Schmidt]]<ref name=Masterman/>{{page needed|date=May 2026}}
+* ''Treasure'' – [[Nathalie Sergueiew]] (Lily Sergeyev)<ref name=Masterman/>{{page needed|date=May 2026}}
+* ''Tricycle'' – [[Dušan Popov]]<ref name="mi5"/>
+* ''Watchdog'' – [[Werner von Janowski]]<ref>{{cite book|last=Beeby|first=Dean|title=Cargo of lies : the true story of a Nazi double-agent in Canada|url=https://archive.org/details/cargoofliestrues0000beeb|url-access=registration|year=1995|publisher=University of Toronto Press|location=Toronto|isbn=0-8020-0731-7}}</ref>{{page needed|date=May 2026}}
+* ''Zigzag'' – [[Eddie Chapman]]<ref>{{Cite book |last=Macintyre 1963 |first=Ben |title=Agent Zigzag: the true wartime story of Eddie Chapman: lover, betrayer, hero, spy |year=2007 |language=en}}</ref>{{page needed|date=May 2026}}
+{{div col end}}
+
+==Notes==
+{{Reflist|group=Note}}
+
+==References==
+{{Reflist|20em|refs=
+<ref name = Popov>Popov  (1974)</ref>
+<ref name = Irving>Irving (1964), pp. 251–53, 257–58</ref>
+<ref name=Ordway>Ordway (1979), pp. 467, 468</ref>
+<!-- Macintyre -->
+<ref name=Macintyre34>Macintyre (2012), pp. 34–37</ref>
+<ref name=Macintyre38>Macintyre (2012), pp. 38–39</ref>
+}}
+
+==Bibliography==
+* {{cite book|last=Crowdy |first= Terry|title=Deceiving Hitler: Double-Cross and Deception in World War II|publisher=[[Osprey Publishing]]|date=20 December 2011|isbn=978-1-84603-135-9}}
+* {{Cite book|last=Haufler|first=Hervie|url=https://books.google.com/books?id=ySErAwAAQBAJ|title=The Spies Who Never Were: The True Story of the Nazi Spies Who Were Actually Allied Double Agents|date=2014-04-01|publisher=Open Road Media|isbn=978-1-4976-2262-3|language=en}}
+* {{cite book |last= Irving | first= David| author-link= David Irving | title = The Mare's Nest|year=1964|publisher= William Kimber & Co | location = London |oclc=602399051}}
+* {{cite book|last=Macintyre |first= Ben|author-link=Ben Macintyre|title=Double Cross: The True Story of The D-Day Spies|publisher=[[Bloomsbury Publishing]]|date=27 Mar 2012|isbn=978-1408819906}}
+* {{cite book |last= Masterman |first= John C |author-link= John Cecil Masterman |title=The Double-Cross System in the War of 1939 to 1945 | publisher = Australian National University Press |isbn= 978-0-7081-0459-0 | year = 1972 | orig-year= 1945}}
+* {{cite book |last=Ordway |first= Frederick I, III |author2=Sharpe, Mitchell R| title= The Rocket Team| series = Apogee Books Space Series 36| year= 1979| publisher = Thomas Y. Crowell | location=New York}} Note: Ordway/Sharpe cite Masterman
+* {{cite book |last= Jones |first= RV |title= Most Secret War |publisher= Hamish Hamilton |isbn= 0-241-89746-7 |year= 1978 |url-access= registration |url= https://archive.org/details/mostsecretwar0000jone }}
+* {{cite book|last=Popov|first=Dusko|title=Spy/Counterspy|publisher=Weidenfeld and Nicolson |edition=First|date=1 January 1974|isbn=0448116065|author-link=Dusko Popov}}
+* {{cite book|last=Winnington|first=G. Peter|title=Codename Treasure: the life of D-Day Spy, Lily Sergueiew|publisher=Pen and Sword; First Edition|date=July 2023|isbn=978-1399045278|author-link=Peter Winnington}}
+* {{cite book|last1=Witt|first1=Carolinda |author-link=Carolinda Witt |title=Double Agent Celery|date=November 2017|publisher=Pen & Sword Books|location=Barnsley, UK|isbn=9781526716149|url=https://www.pen-and-sword.co.uk/Double-Agent-Celery-Hardback/p/14046}}
+==Further reading==
+* [[Harry Hinsley|Hinsley, F. H.]], and C. A. G. Simpkins. ''British Intelligence in the Second World War, Volume 4, Security and Counter-Intelligence''. H.M. Stationery Office, 1990. {{ISBN|0-11-630952-0}}.
+* {{Cite book| author-link=Michael Howard (historian)|last=Howard |first= Michael |series=History of the Second World War |title=British Intelligence in the Second World War, Volume 5, Strategic Deception |location=London |publisher= H.M. Stationery Office |date=1990 |isbn=0-11-630954-7}}.
+* John C. Campbell, "A Retrospective on John Masterman's The Double-Cross System", ''International Journal of Intelligence and CounterIntelligence'' 18: 320–353, 2005.
+* [[Jon Latimer]], ''Deception in War'', London: John Murray, 2001.
+* [[Public Record Office Secret History Files]], ''Camp 020: MI5 and the Nazi Spies'', Oliver Hoare, 2000.
+* Tommy Jonason & Simon Olsson, "Agent Tate: The Wartime Story of Double Agent Harry Williamson", London: Amberley Publishing, 2011. {{ISBN|1-4456-0481-7}}.
+* [[Kenneth Benton|Benton, Kenneth]] . "The ISOS Years: Madrid 1941-3". Journal of Contemporary History 30 (3): 359–410, 1995.
+*{{cite book | last = West | first = Nigel | author-link = Nigel West | title =  Double Cross in Cairo: the true story of the spy who turned the tide of war in the Middle East | publisher = Biteback Publishing | date = 2015 | location = London | isbn = 978-1-84954-796-3 }}
+* '''Fiction'''. ''Overlord, Underhand'' (2013), by the American author Robert P. Wells is a fictionalized retelling of the Juan Pujol (Garbo) double-agent story from the Spanish Civil War through 1944, examining his role in MI5's Double-Cross System. {{ISBN|978-1-63068-019-0}}.
+
+{{Commons category|Double-Cross System}}
+
+{{Allied Military Deception in World War II}}
+
+[[Category:Espionage techniques]]
+[[Category:Double-Cross System| ]]

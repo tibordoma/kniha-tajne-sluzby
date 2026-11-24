@@ -9,7 +9,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 ## Časť I – Tajomstvá starého sveta (do roku 1800)
 1. Kráľove oči a uši – vyzvedači staroveku (Kadéš, Biblia, Sun-c', Kautilja, Rím) ✔ napísaná, etalón
 2. Tajné písmo – od vytetovanej hlavy po frekvenčnú analýzu (Histiaios, Caesar, al-Kindí) ✔ napísaná
-3. Šifra, ktorá stála hlavu – Walsingham a Mária Stuartovna ✔ napísaná
+3. Šifra, ktorá stála hlavu – Walsingham a Mária Stuartovná ✔ napísaná
 4. Čierne komory – keď štát čítal cudzie listy (Viedeň, Paríž, Londýn) ✔ napísaná – Časť I hotová
 
 ## Časť II – Vek telegrafu a revolúcií (1775 – 1918)
@@ -19,15 +19,15 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 8. Veľká vojna – Room 40, Zimmermannov telegram, Mata Hari, Somerset Maugham v službách ✔ napísaná – Časť II hotová
 
 ## Časť III – Vojna mozgov (1918 – 1945)
-9. Enigma – Poliaci, Bletchley Park a Turing
-10. Umenie klamu – Mincemeat, Garbo a Double Cross, Armáda duchov, falošné libry operácie Bernhard ★ (📖 Fleming)
-11. Dielne pána Q a ženy v teréne – vynálezy SOE a OSS, Virginia Hallová, Noor Inayat Khanová ★
-12. ★ Československý odboj – agent A-54, Moravcova rozviedka, Anthropoid
-13. Tichomorie – Richard Sorge v Tokiu ★, Purpur, Midway, navahskí rádisti
+9. Enigma – Poliaci, Bletchley Park a Turing ✔ napísaná
+10. Umenie klamu – Mincemeat, „Garbo“ a armáda duchov (Double Cross, Fortitude, falošné libry operácie Bernhard) ★ (📖 Fleming) ✔ napísaná
+11. Dielne pána Q a ženy v teréne – vynálezy SOE a OSS, Virginia Hallová, Noor Inayat Khanová ★ ✔ napísaná
+12. ★ Československý odboj – agent A-54, Moravcova rozviedka, Anthropoid ✔ napísaná
+13. Tichomorie – Richard Sorge v Tokiu ★, Purpur, Midway, navahskí radisti ✔ napísaná – Časť III hotová
 
 ## Časť IV – Studená vojna: ľudia a služby
-14. Atómoví špióni a Venona
-15. Cambridgeská päťka (📖 le Carré: Jeden musí z kola von)
+14. Atómoví špióni a Venona ✔ napísaná
+15. Cambridgeská päťka (📖 le Carré: Jeden musí z kola von) ✔ napísaná
 16. Berlín – tunel, Glienickský most a múr (📖 le Carré: Ten, kto prišiel z chladu)
 17. ★ Ilegáli – špióni s cudzím životom: Abel, Lonsdale, Anna Chapmanová, výmeny 2010 a 2024
 18. Za železnou oponou – ŠtB a Stasi: Akcia Kameň, Asanácia, pachové konzervy, Romeovia Markusa Wolfa ★

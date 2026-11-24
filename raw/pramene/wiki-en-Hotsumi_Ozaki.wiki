@@ -1,0 +1,87 @@
+{{Short description|Japanese journalist (1901–1944)}}
+{{Eastern name order|Ozaki Hotsumi}}
+{{Multiple issues|
+{{one source|date=February 2013}}
+{{Expand Japanese|topic=bio|尾崎秀実|date=December 2020}}
+}}
+{{Infobox person
+| name               = Hotsumi Ozaki
+| image              = Hotsumi Ozaki Picture.jpg
+| caption            = 
+| native_name        = 尾崎 秀実
+| native_name_lang   = ja
+| birth_date         = {{Birth date|1901|4|29}}
+| birth_place        = [[Shirakawa, Gifu (town)|Shirakawa, Gifu]], Japan
+| death_date         = {{Death date and age|1944|11|7|1901|4|29}}
+| death_place        = [[Sugamo Prison]], Tokyo, Japan
+| education          = [[Tokyo Imperial University]]
+| death_cause        = [[Execution by hanging]]
+| occupation         = Journalist, Spy
+| spouse             = Eiko
+| children           = Yoko
+}}
+
+{{nihongo|'''Hotsumi Ozaki'''|尾崎 秀実|Ozaki Hotsumi|April 29, 1901 &ndash; November 7, 1944}} was a Japanese [[journalist]] working for the ''[[Asahi Shimbun]]'' newspaper, communist, [[Soviet Union|Soviet]] intelligence agent, and advisor to [[Prime Minister of Japan|Prime Minister]] [[Fumimaro Konoe]]. The only Japanese person to be hanged for treason (under the provisions of the [[Peace Preservation Law]]) by the Imperial Japanese government during [[World War II]], Ozaki is well known as an informant of the Soviet agent [[Richard Sorge]].
+
+==Biography==
+Ozaki was born in what is now the town of [[Shirakawa, Gifu (town)|Shirakawa, Gifu]], and a descendant of a samurai family.<ref name=knightley>{{cite book|author=Phillip Knightley|author-link=Phillip Knightley|title=The Second Oldest Profession.|year=1987|publisher=W. W. Norton & Co, 1986|pages=[https://archive.org/details/secondoldestprof00knig/page/186 186–93]|isbn=0-393-02386-9|url-access=registration|url=https://archive.org/details/secondoldestprof00knig/page/186}}</ref> His family relocated to [[Taiwan under Japanese rule|Taiwan]] when he was a youth, and he grew up in [[Taipei]]. Growing up in Taiwan left Ozaki with a deep respect and affection for [[Chinese culture]]; he was very fond of the island where he had spent his childhood.<ref>Johnson, Chambers ''An Instance of Treason'', Stanford: Stanford University Press, 1990 page 25.</ref> Ozaki's father worked for the Japanese colonial government and taught his son that as Japan was the most advanced of the Asian nations it had a special "[[civilizing mission]]" - not only in Taiwan, but in all of Asia.<ref name="Johnson, Chambers page 24">Johnson, Chambers ''An Instance of Treason'', Stanford: Stanford University Press, 1990 page 24.</ref> Ozaki was brought up bilingual, and had an education steeped in the classics of both Japanese and Chinese literature in order to better understand China.<ref name="Johnson, Chambers page 24"/> Ozaki was opposed to the crude anti-Chinese racism of the Japanese [[Japanese nationalism|ultra-nationalists]], who saw the Chinese as a people fit only to be slaves, which led him to an increasing estrangement from his country as time went on.<ref>Johnson, Chambers ''An Instance of Treason'', Stanford: Stanford University Press, 1990 page 15.</ref> He returned to Japan in 1922, and enrolled in the Legal department of [[Tokyo Imperial University]]. He reached a turning point in the aftermath of the [[1923 Great Kantō earthquake]], wherein extreme right-wing groups engaged in [[Kantō Massacre|vigilante killings of ethnic Koreans]] and left-wingers with impunity, amidst rumors that these groups were looting.<ref name="Johnson, Chambers page 28">Johnson, Chambers ''An Instance of Treason'', Stanford: Stanford University Press, 1990 page 28</ref> Ozaki was greatly upset at the way that the government tolerated these killings<ref name="Johnson, Chambers page 28"/> and turned to [[Marxism]].<ref name=knightley/> He left school without graduating in 1925, after becoming involved in the activities of the [[Japanese Communist Party]]. In 1926, he joined the ''[[Asahi Shimbun]]'' newspaper,<ref name=knightley/> where he wrote articles on Soviet leaders [[Vladimir Lenin]] and [[Joseph Stalin]]. He was transferred to the [[Mainichi Shimbun|Osaka ''Mainichi Shimbun'']] the following year.
+
+From November 1928, Ozaki was dispatched to [[Shanghai]] in China. Ozaki arrived in Shanghai believing that it was Britain that had a parasitical economic relationship with China, and the Chinese nationalist movement was largely anti-British.<ref name="Johnson, Chambers page 46">Johnson, Chambers ''An Instance of Treason'', Stanford: Stanford University Press, 1990 page 46.</ref> It was a great shock to him to hear Chinese demonstrators shout "Expel Japan!" and "Boycott Japanese goods!".<ref name="Johnson, Chambers page 46"/> In Shanghai Ozaki soon made contact with members of the [[Chinese Communist Party]], the left-wing journalist [[Agnes Smedley]], and members of the [[Comintern]] leadership based in Shanghai. Smedley introduced him to [[Richard Sorge]] in 1930.<ref name=knightley/> In his newspaper articles, Ozaki showed himself very sympathetic towards [[Chinese nationalism]] and the struggle to undo the "[[Unequal treaty|unequal treaties]]".<ref>Johnson, Chambers ''An Instance of Treason'' Stanford: Stanford University Press, 1990 page 49.</ref> In 1932, Ozaki covered the [[First Battle of Shanghai]], and was shocked to see Japanese soldiers execute Chinese POWs on the streets of Shanghai on the grounds that Chinese were mere "ants", not human beings, an event that deeply traumatized him.<ref>Johnson, Chambers ''An Instance of Treason'', Stanford: Stanford University Press, 1990 page 10.</ref> After his return to Japan, he moved back to Tokyo in 1934 where he linked up with Sorge.
+
+By writing books and articles Ozaki established himself as an expert in Sino-Japanese relations. Thus he was recruited by [[Ryūnosuke Gotō]] in 1937 to join the [[Shōwa Kenkyūkai]], a [[think tank]] established by [[Prime Minister of Japan|Prime Minister]] [[Fumimaro Konoe]]. From 1938, he was invited by Konoe to become a member of his inner circle, or "Breakfast Club", of select members with whom he would confer on current events each week over breakfast. Ozaki, therefore, was in a position to participate in the making of decisions he was supposed to uncover.<ref name=knightley/>
+
+Ozaki learned that Japan wanted to avoid a war with the Soviet Union, and let Sorge know of it. This information proved to be of utmost importance for the whole history of the Second World War: after Sorge relayed it to Soviet command, Moscow transferred 18 divisions, 1,700 tanks, and over 1,500 aircraft from [[Siberia]] and the [[Far East]] to the [[Western Front (Soviet Union)|Western Front]] against the [[Nazi Germany]] during the most dangerous months of the [[Battle for Moscow]].{{Citation needed|date=December 2014}}
+
+On July 2, 1941, Ozaki as a member of the "Breakfast Club" supported a critical decision for Japanese expansion towards the [[Dutch East Indies]] and [[Japanese occupation of Singapore|Singapore]] and against Hitler's request to invade Siberia.<ref name=knightley/> He was outspoken in his opposition and concerns with regards to the decision reached at the ''[[Gozen Kaigi]]'' conference of September 6, 1941 that war with the United States was unavoidable.
+
+On October 15, 1941, Ozaki was arrested in conjunction with the [[Richard Sorge|Sorge Incident]]. During his trial, it was revealed that Ozaki had been working with Sorge since his return to Japan, and that through his close contacts with Konoe and other senior Japanese politicians, was able to gather information and to copy secret documents.{{Citation needed|date=May 2014}}
+
+Ozaki was executed on November 7, 1944. A collection of letters that Ozaki wrote to his wife and daughter from prison explaining why he betrayed his country, was published under the name ''Love Is Like a Falling Star'' in 1946 and became a best-seller in Japan.<ref>Johnson, Chambers ''An Instance of Treason'', Stanford: Stanford University Press, 1990 page 2.</ref><ref>{{Cite web |last=Hirakawa |first=Yukio |title=The Sorge-Ozaki Incident: A Historical Sociological Approach |url=https://rikkyo.repo.nii.ac.jp/index.php?action=pages_view_main&active_action=repository_view_main_item_snippet&pn=1&count=50&order=1&lang=japanese&creator=yukio+hirakawa&page_id=13&block_id=49 |archive-url=https://web.archive.org/web/20200715183943/https://rikkyo.repo.nii.ac.jp/index.php?action=pages_view_main&active_action=repository_view_main_item_snippet&pn=1&count=50&order=1&lang=japanese&creator=yukio+hirakawa&page_id=13&block_id=49 |url-status=dead |archive-date=July 15, 2020 |access-date=2022-12-11 |website=rikkyo.repo.nii.ac.jp |pages=59–112 |language=Japanese }}</ref>
+
+==Post-war legacy==
+[[File:The_Grave_of_Ozaki_Hotsumi2024.jpg|thumb|250px|The grave of Hotsumi Ozaki in Tama Cemetery]]
+After the war, Hotsumi Ozaki became viewed as a martyr.<ref>{{cite book | title= Embracing Defeat: Japan in the Wake of World War II | url= https://archive.org/details/embracingdefeatj00dowe | url-access= registration | publisher= W. W. Norton & Company | author= John W. Dower | year= 1999 | pages= [https://archive.org/details/embracingdefeatj00dowe/page/194 194–195] | isbn= 978-0-393-04686-1 }}</ref> Annual visits to the tombs of Hotsumi Ozaki and Richard Sorge have been made since 1975.<ref>{{cite web|url= http://www.japantimes.co.jp/news/2000/11/02/national/annual-visit-to-spies-tombs-to-be-the-last/#.VMYq5S7rXIU|title= Annual visit to spies' tombs to be the last|date= 2 November 2000|publisher= [[The Japan Times]]|accessdate=}}</ref> However, there is no monument to Hotsumi Ozaki.<ref>{{cite web|url= http://atimes.com/2015/08/did-a-forgotten-japanese-journalist-turn-the-tide-of-world-war-ii/|title= Did a forgotten Japanese journalist turn the tide of World War II?|publisher= Asia Times|date= August 5, 2015|accessdate= |archive-date= May 1, 2016|archive-url= https://web.archive.org/web/20160501205601/http://atimes.com/2015/08/did-a-forgotten-japanese-journalist-turn-the-tide-of-world-war-ii/|url-status= dead}}</ref>
+
+==In the arts==
+*''[[No Regrets for Our Youth]]'' is a Japanese film loosely based on Ozaki, written and directed by [[Akira Kurosawa]].
+*In the 2003 film ''[[Spy Sorge]]'', directed by [[Masahiro Shinoda]] and based on the life of Richard Sorge, Ozaki is played by [[Masahiro Motoki]].
+*[[Kinoshita Junji]], ''A Japanese Called Otto'' オットーと呼ばれる日本人. This play, centered on Ozaki, was first performed in 1962 and has been produced in Japan a number of times since, most recently in 2008. An English translation by Lawrence Rogers was published in ''Patriots and Traitors: Sorge and Ozaki: A Japanese Cultural Casebook'', Merwin Asia, 2009.
+
+==See also==
+* [[Yotoku Miyagi]], spy working with Ozaki 
+* [[Sanzō Nosaka]]
+* [[Hideo Noda]]
+* [[Jun Tosaka]]
+* [[Political dissidence in the Empire of Japan]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+*Johnson, Chalmers. ''An Instance of Treason:  Ozaki Hotsumi and the Sorge Spy Ring''. Stanford CA: Stanford University Press, 
+*Whymant, Robert. ''Stalin's Spy: Richard Sorge and the Tokyo Espionage Ring''. New York: St. Martin's Press, 1996
+
+{{Soviet Spies}}
+{{Communism in Japan}}
+{{Authority control}}
+{{DEFAULTSORT:Ozaki, Hotsumi}}
+[[Category:1901 births]]
+[[Category:1944 deaths]]
+[[Category:Executed communists]]
+[[Category:Japanese spies for the Soviet Union]]
+[[Category:Japanese communists]]
+[[Category:Marxist journalists]]
+[[Category:Writers from Gifu Prefecture]]
+[[Category:University of Tokyo alumni]]
+[[Category:The Asahi Shimbun people]]
+[[Category:World War II spies for the Soviet Union]]
+[[Category:People executed for spying for the Soviet Union]]
+[[Category:People executed for treason against Japan]]
+[[Category:People executed by Japan by hanging]]
+[[Category:Executed Japanese people]]
+[[Category:20th-century executions by Japan]]
+[[Category:20th-century executions for treason]]
+[[Category:20th-century Japanese journalists]]
+[[Category:Executed journalists]]
+[[Category:Burials at Tama Cemetery]]
+[[Category:Japanese Resistance]]

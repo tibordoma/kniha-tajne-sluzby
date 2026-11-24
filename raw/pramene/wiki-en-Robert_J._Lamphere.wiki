@@ -1,0 +1,205 @@
+{{short description|FBI agent}}
+{{Infobox person
+| honorific_prefix   = 
+| name               = Robert J. Lamphere
+| honorific_suffix   = 
+| image              = LamphereRJ.JPG
+| caption            = Robert J. Lamphere of the FBI
+| pronunciation      = 
+| birth_name         = 
+| birth_date         = {{Birth date|1918|2|14}}
+| birth_place        = [[Wardner, Idaho]], US
+| death_date         = {{Death date and age|2002|1|7|1918|2|14}}
+| death_place        = [[Tucson, Arizona]], US
+| burial_place       = 
+| burial_coordinates = <!-- {{coord|LAT|LONG|type:landmark|display=inline}} -->
+| monuments          = 
+| other_names        = 
+| education          = [[University of Idaho]]
+| alma_mater         = [[National University School of Law]]
+| occupation         = [[Federal Bureau of Investigation|FBI]] agent
+| years_active       = 1940s&ndash;1970s
+| era                = 
+| employer           = [[Federal Bureau of Investigation]]
+| organization       = 
+| known_for          = Arrests of [[Klaus Fuchs]], [[Harry Gold]], [[Julius Rosenberg]], [[Ethel Rosenberg]]
+| notable_works      = [[Venona Project]]
+| style              = 
+| term               = 
+| movement           = 
+| opponents          = 
+| boards             = 
+| spouse             = Martha
+| partner            = <!-- (unmarried long-term partner) -->
+| children           = 
+| parents            = <!-- overrides mother and father parameters -->
+| relatives          = 
+| family             = 
+| callsign           = 
+| awards             = 
+| website            = <!-- {{URL|example.com}} -->
+}}
+'''Robert J. Lamphere''' (February 14, 1918 - January 7, 2002) was a former agent of the [[Federal Bureau of Investigation]] (FBI) involved in the cases of atomic spies [[Klaus Fuchs]], [[Harry Gold]], [[Julius Rosenberg]], and [[Ethel Rosenberg]], as well as British spy [[Kim Philby]].  "He had a hand in every major Soviet spy case from the end of World War II through the mid-1950s."<ref name=NYTobit>
+{{cite news
+| first = Douglas
+| last = Martin
+| title = Robert J. Lamphere, 83, Spy Chaser for the F.B.I., Dies
+| work = New York Times
+| url = https://www.nytimes.com/2002/02/11/us/robert-j-lamphere-83-spy-chaser-for-the-fbi-dies.html
+| date = 11 February 2002
+| accessdate = 2 May 2019}}</ref><ref name=LATobit>
+{{cite news
+| first = Dennis
+| last = McLellan
+| title = Robert Lamphere, 83; Soviet Espionage Specialist for FBI
+| work = Los Angeles Times
+| url = https://www.latimes.com/archives/la-xpm-2002-feb-26-me-lamphere26-story.html
+| date = 26 February 2002
+| accessdate = 2 May 2019}}</ref><ref name=NSA-VENONA>
+{{cite book
+| first = Robert L.
+| last = Benson
+| title = The Venona Story
+| publisher = National Security Agency - Center for Cryptologic History
+| url = https://www.nsa.gov/Portals/70/documents/about/cryptologic-heritage/historical-figures-publications/publications/coldwar/venona_story.pdf
+| pages = 10, 11, 61
+| date = 15 January 2004
+| accessdate = 2 May 2019}}</ref><ref name=GuardianObit>
+{{cite news
+| first = Harold
+| last = Jackson
+| title = Robert Lamphere
+| newspaper = The Guardian
+| url = https://www.theguardian.com/news/2002/feb/13/guardianobituaries.haroldjackson
+| date = 12 February 2002
+| accessdate = 4 May 2019}}</ref><ref name=Georgetown>
+{{cite web
+| title = Robert J. Lamphere paper
+| publisher = Georgetown University
+| url = https://findingaids.library.georgetown.edu/repositories/15/resources/10170
+| date = 31 July 2002
+| accessdate = 4 May 2019}}</ref><ref name=AHF>
+{{cite web
+| title = Robert Lamphere
+| publisher = Atomic Heritage Foundation
+| url = https://www.atomicheritage.org/profile/robert-lamphere
+| date = 
+| accessdate = 4 May 2019}}</ref><ref name=IndependentObit>
+{{cite news
+| title = Robert Lamphere
+| newspaper = The Independent
+| url = https://www.independent.co.uk/news/obituaries/robert-lamphere-9249952.html
+| date = 9 March 2002
+| accessdate = 4 May 2019}}</ref>
+
+==Background==
+
+Robert Joseph Lamphere was born on February 14, 1918, in [[Wardner, Idaho]] and grew up in [[Mullan, Idaho]], where his father had mining rights. He graduated from the [[University of Idaho]] and attended its law school before finishing his degree at the [[National University School of Law]] (now [[George Washington University Law School]]) in Washington, DC.<ref name=NYTobit/><ref name=LATobit/><ref name=GuardianObit/><ref name=Georgetown/><ref name=AHF/><ref name=IndependentObit/>
+
+==Career==
+
+===FBI===
+
+In September 1941, Lamphere joined the FBI and worked for half a year in [[Birmingham, Alabama]]. Transferred in 1942 to New York City, he arrested more than 400 people over the next three and a half years. Transferred in 1945 to Washington, DC, to work on the Soviet espionage squad, he helped investigate Soviet atomic espionage into the top-secret [[Manhattan Project]].  In 1947, he  became a supervisory special agent and worked with other FBI agents in analyzing Soviet code and other intelligence involving the USSR and its satellites in the [[Soviet Bloc]]. By October 1948, he was working with [[Meredith Knox Gardner]] on what became known as the [[VENONA project]] full-time. At that point, Gardner began decoding specific messages for Lamphere to investigate.  In 1949, Lamphere briefed [[Kim Philby]] about VENONA.  In 1950, deciphered code led Lamphere to interview German-born physicist [[Klaus Fuchs]], attached to research at Los Alamos and later the British atomic energy research center.  Fuchs confessed, which led to [[Harry Gold]] in the US, which led to more spies including [[David Greenglass]], his wife [[Ruth Greenglass]], and the [[Julius and Ethel Rosenberg|Rosenbergs]].<ref name=NYTobit/><ref name=LATobit/><ref name=NSA-VENONA/><ref name=Georgetown/><ref name=AHF/><ref name=IndependentObit/>
+
+(FBI historian John F. Fox Jr. provides a detailed account of Lamphere's FBI career, available online.<ref>
+{{cite journal
+| first = John F.
+| last = Fox Jr.
+| title = In the Enemy's House: Venona and the Maturation of American Counterintelligence
+| publisher = FBI.gov
+| url = https://www.fbi.gov/history/history-publications-reports/in-the-enemys-house-venona-and-the-maturation-of-american-counterintelligence
+| date = 27 October 2005
+
+| accessdate = 4 May 2019}}</ref>)
+
+===Later life===
+
+In 1955, Lamphere left the FBI to work in the [[Veterans Administration]], where he became a deputy administrator.  In 1961, he became an executive at the [[John Hancock Mutual Insurance Company]] and retired in 1981.<ref name=NYTobit/><ref name=LATobit/><ref name=GuardianObit/><ref name=Georgetown/><ref name=AHF/><ref name=IndependentObit/>
+
+==Personal life and death==
+
+Lamphere married Martha.<ref name=NYTobit/><ref name=LATobit/>
+
+In 1996, Lamphere stated that both he and [[J. Edgar Hoover]] opposed the death penalty for Ethel Rosenberg because (1) she had acted under her husband's direction and (2) her death would draw sympathy.<ref name=NYTobit/><ref name=LATobit/>
+
+Lamphere criticized US Senator [[Joseph R. McCarthy]]:  "McCarthy's [[star chamber]] proceedings, his lies, and overstatements hurt our counterintelligence efforts."<ref name=NYTobit/>
+
+Lamphere died age 83 in Tucson, Arizona, from a combination of [[Parkinson's disease]] and [[prostate cancer]].<ref name=NYTobit/><ref name=LATobit/><ref name=Georgetown/>
+
+==Works==
+
+[[Georgetown University]] archives Lamphere's papers.<ref name=Georgetown/>
+
+''The FBI-KGB War'', Lamphere's book (written with Tom Shachtman<ref>
+{{cite web
+| title = The FBI-KGB War
+| publisher = Tom Shachtman
+| url = http://tomshachtman.com/the-fbi-kgb-war/
+| date = 
+| accessdate = 4 May 2019}}</ref>) on his involvement in the [[Cold War]], is an oft-cited source,<ref name=IndependentObit/> deemed "very readable."<ref>
+{{cite magazine
+| first = Gaddis
+| last = Smith
+| title = The FBI-KGB War
+| magazine = Foreign Affairs
+| url = https://www.foreignaffairs.com/reviews/capsule-review/1986-12-01/fbi-kgb-war
+| date = 1 December 1986
+| accessdate = 4 May 2019}}</ref>  Historian [[Harvey Klehr]], reviewing the book, noted Lamphere's criticism of [[J. Edgar Hoover]]:  "Although Lamphere clearly admires Hoover, and praises his political acumen, it is evident that Hoover’s fondness for draconian punishments of underlings, his encouragement of excessive flattery, and his often petty demands sometimes prevented the FBI from making full use of its resources."<ref>
+{{cite magazine
+| first = Harvey
+| last = Klehr
+| title = The FBI-KGB War, by Robert J. Lamphere and Tom Shachtman
+| magazine = Commentary
+| url = https://www.commentarymagazine.com/articles/the-fbi-kgb-war-by-robert-j-lamphere-and-tom-shachtman/
+| date = November 1986
+| accessdate = 4 May 2019}}</ref>
+
+* ''The FBI-KGB War: A Special Agent's Story'' (1986) with Tom Shachtman
+
+==See also==
+
+* [[J. Edgar Hoover]]
+* [[William C. Sullivan]]
+* [[James J. Angleton]]
+* [[Manhattan Project]]
+* [[Venona Project]]
+* [[Meredith Knox Gardner]] 
+* [[Kim Philby]]
+* [[Klaus Fuchs]]
+* [[Harry Gold]]
+* [[Julius Rosenberg]]
+* [[Ethel Rosenberg]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://www.pbs.org/redfiles/kgb/deep/interv/k_int_robert_lamphere.htm PBS Red Files]: Interview with Robert Lamphere
+* [https://www.nsa.gov/Portals/70/documents/about/cryptologic-heritage/historical-figures-publications/publications/coldwar/venona_story.pdf NSA]: The Venona Story
+* [https://www.manhattanprojectvoices.org/oral-histories/robert-lampheres-interview-part-1 Voices of the Manhattan Project]:  Robert Lamphere's Interview - Part 1
+* [https://www.britannica.com/biography/Robert-Joseph-Lamphere Encyclopædia Britannica] Robert Joseph Lamphere
+* [https://www.encyclopedia.com/arts/educational-magazines/lamphere-robert-j-1918-2002 Encyclopedia.com] Lamphere, Robert J. 1918–2002
+* [https://archive.org/details/RobertJ.Lamphere/page/n4 Internet Archive]: FBI Robert J. Lamphere
+* {{cite book
+| last = Blum
+| first = Howard
+| title = In the enemy's house: the secret saga of the FBI agent and the code breaker who caught the Russian spies
+| publisher = HarperCollinsPublishers
+| date = 2018
+| lccn = 2018303253
+}}
+
+{{authority control}}
+
+{{DEFAULTSORT:Lamphere, Robert J.}}
+[[Category:University of Idaho alumni]]
+[[Category:Law enforcement officials from Alabama]]
+[[Category:Law enforcement officials from New York City]]
+[[Category:National University School of Law alumni]]
+[[Category:Federal Bureau of Investigation agents]]
+[[Category:20th-century American memoirists]]
+[[Category:People from Shoshone County, Idaho]]
+[[Category:1918 births]]
+[[Category:2002 deaths]]
+[[Category:20th-century American male writers]]

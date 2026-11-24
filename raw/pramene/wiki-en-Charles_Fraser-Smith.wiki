@@ -1,0 +1,78 @@
+{{Short description|British inventor}}
+{{Use British English|date=September 2014}}
+{{Use dmy dates|date=September 2014}}
+{{Infobox officeholder
+| image       = File:Charles Fraser-Smith.jpg
+| birth_date  = 26 January 1904
+| death_date  = 9 November 1992
+| office      = Chief of Q Devices Section XV, [[Special Operations Executive]]
+| term_start  = 1940
+| term_end    = 1945
+| office1     = Quartermaster (Q) civil servant, CT6, [[Ministry of Supply]]
+| term_end1   = 1992
+| term_start1 = 1939
+}}
+'''Charles Fraser-Smith''' (26 January 1904 – 9 November 1992) was an author and one-time [[missionary]] who is widely credited as being the inspiration for [[Ian Fleming]]'s [[James Bond]] [[quartermaster]] [[Q (James Bond)|Q]].<ref>{{Cite web |last=Fox |first=Barry |title=Review: Careful Carruthers, that paper clip is loaded |url=https://www.newscientist.com/article/mg13918865-300-review-careful-carruthers-that-paper-clip-is-loaded/ |access-date=2025-10-12 |website=New Scientist |language=en-US}}</ref> During World War II, Fraser-Smith worked for the [[Ministry of Supply]], fabricating equipment nicknamed "Q-devices" (after [[Q-ship]]s) for [[Special Operations Executive|SOE]] agents operating in [[occupied Europe]]. His office also collaborated in many projects alongside the American [[Stanley Platt Lovell|Stan Lovell]] and the OSS R&D Branch in devices to be fielded by the US military.<ref name=":0">{{Cite web |last=Department |first=U. S. Army Special Operations Command (USASOC) History |title=The Office of Strategic Services (OSS): A Primer on the Special Operations Branches and Detachments of the OSS |url=https://arsof-history.org/articles/v3n4_oss_primer_page_1.html |access-date=2025-10-08 |website=arsof-history.org |language=en-us}}</ref> Prior to the war, Fraser-Smith had worked as a missionary in North Africa. After the war he purchased a [[dairy farm]] in [[Burrington, Devon|Burrington]], Devon, where he died in 1992.<ref>{{Cite news |date=1992-11-13 |title=Charles Fraser-Smith, Mr. Gadget For James Bond Tales, Dies at 88 (Published 1992) |url=https://www.nytimes.com/1992/11/13/world/charles-fraser-smith-mr-gadget-for-james-bond-tales-dies-at-88.html |access-date=2025-10-12 |language=en}}</ref>
+
+==Early life==
+
+Charles Fraser-Smith was the son of a solicitor who owned a wholesale grocery business; he was orphaned at age seven.  He was then brought up by a Christian missionary family in [[Croxley Green]] in [[Hertfordshire]].<ref>{{Cite web |last=Foot |first=M.R.D. |date=November 20, 1992 |title=<Archive Obituaries> Charles Fraser-Smith |url=https://groups.google.com/forum/#!topic/alt.obituaries/VjkDH51jBP8 |access-date=2025-10-12 |website=groups.google.com |publisher=The Independent}}</ref> He went to school at [[Brighton College]], where he was described as "scholastically useless except for woodwork and science and making things."<ref name="ourworld.compuserve.com">{{Cite web |title=The man who was 'Q' |url=http://ourworld.compuserve.com:80/homepages/pete_hall_uk/q.htm |archive-url=https://web.archive.org/web/20081201001616/http://ourworld.compuserve.com:80/homepages/pete_hall_uk/q.htm |archive-date=2008-12-01 |access-date=2025-10-12 |website=ourworld.compuserve.com}}</ref>
+
+On leaving school he veered from one occupation after another, working as a [[preparatory school (UK)|prep school]] teacher in [[Portsmouth]], a motorcycle messenger rider, and an aircraft factory worker. Eventually, inspired by his foster family, he went to [[Morocco]] as a Christian missionary. Returning to England in 1939, he gave a Sunday [[sermon]] at the [[Open Brethren]] [[Evangelicalism|Evangelical Church]] in [[Leeds]]. In the sermon, Fraser-Smith described his practice of [[bricolage]], and the necessity of procuring supplies from just about any source. In the congregation were two officials of Britain's [[Ministry of Supply]], who were impressed by his adventures. As a result, the Director of the Ministry of Supply offered him what he later described as "a funny job in London".<ref name="ourworld.compuserve.com" />
+
+==Wartime experiences==
+
+Officially, Fraser-Smith was a temporary civil servant for the Ministry of Supply's Clothing and Textile Department (Dept. CT6). In reality, he developed and supplied gadgets and other equipment for section XV of Britain's World War II intelligence organisation, the [[Special Operations Executive]]. Travelling by train from his home in [[Hertfordshire]] to a small office in the clothing department of the Ministry of Supply, near [[St. James's Park]] in London, Fraser-Smith was actually working at the direction of [[MI6]] in the nearby Minimax House. Performing a job so secret that neither his secretary nor his boss knew what he was doing, Fraser-Smith invented numerous ingenious gadgets intended to help [[prisoners of war]] to escape and to aid SOE agents gathering information on [[Nazi]] activities in [[occupied Europe]].
+
+His first order was to counterfeit Spanish Army uniforms for a proposed SOE plan to infiltrate agents into neutral Spain to prevent it from entering the war on the side of Germany. He dealt directly with the textile suppliers; ultimately using more than 300 firms in and around London: many of them had no idea what they were making or why, to make equipment for secret operations.<ref name="ourworld.compuserve.com" />
+
+Initially Fraser-Smith supplied clothing and standard [[Theatrical property|props]] (from second-hand sources) for SOE agents working behind enemy lines, but SOE directives and his taste for gadgetry led him to develop a wide range of spy and escape devices, including miniature cameras inside [[cigarette lighters]], [[shaving brush]]es containing film, hairbrushes containing a map and saw, [[pencils]] containing maps, pens containing hidden [[compass]]es, steel shoelaces that doubled as [[garrotte]]s or [[gigli saw]]s, an [[asbestos]]-lined pipe for carrying secret documents, and much more.<ref name="ourworld.compuserve.com" /><ref>{{cite web|url=https://www.derwentart.com/en-gb/p/2302303/professional-products/pencils/ww2-secret-map-souvenir-pencil|title= WWII secret map souvenir pencil|website= www.derwentart.com|accessdate= 3 January 2021}}</ref>
+
+Directed to make copies of a new type of [[Luftwaffe]] [[life jacket]], he made discoveries that were subsequently incorporated as standard in [[RAF]] "[[Personal flotation device#Mae West|Mae West]]s", including the use of a [[compressed air]] cylinder for inflating the jacket and a pouch filled with a powerful [[fluorescent]] dye for spotting of a downed airman at sea.
+
+In an example of lateral thinking, Fraser-Smith used a special left-hand thread for the disguised screw-off top of a hidden-document container; he suggested this would prevent discovery by the "unswerving logic of the German mind", as no German would ever think of trying to unscrew something the wrong way.<ref name="ourworld.compuserve.com" />
+
+At one point his expenses were challenged by a senior [[HM Treasury|Treasury]] official over the extravagant costs of an order for packets of 12 razor blades.  Fraser-Smith asked for a treasury costing clerk to accompany him on a visit to the company to determine whether or not they were profiteering.  After checking that the clerk had signed the [[Official Secrets Act]], the clerk reviewed the costs, which were in fact for a top-secret kit designed to aid SOE agents with escape and evasion. The clerk discovered that the company was in fact undercharging as they had not claimed the regulation profit. As a result, the supplier was directed to submit a new [[invoice]] with every item fully justified that, including the proper profit, was therefore greater than the original. Fraser-Smith never had a bill queried after that.<ref name="ourworld.compuserve.com" />
+
+Fraser-Smith later estimated that 50% of the orders he received were exact specifications, 40% were approximate specifications and 10% were his own idea.<ref name="ourworld.compuserve.com" /> He called his inventions "Q gadgets", after the [[Q ship]]s, warships disguised as freighters, which were deployed in the First World War. This may have been the basis of Ian Fleming's use of "Q" to refer to the suppliers of James Bond's gadgetry.
+
+Fraser-Smith was not the only gadget-master working for British intelligence during World War II. The SOE had [[List of SOE establishments|various secret research and development laboratories]] including Station IX at the [[Natural History Museum, London|Natural History Museum]] and [[Aston House|Station XII]] at [[the Frythe]] Hotel. [[Christopher Hutton|Christopher Clayton Hutton]] of [[MI9]], a clandestine unit within [[MI5|A-Force]] which specialised in escape and evasion, was also an inventor and deception-theorist. Major [[Jasper Maskelyne]], a [[stage magician]], also developed secret sabotage and subterfuge devices for MI-9.
+
+===Operation Mincemeat===
+Fraser was also involved in the intelligence operation codenamed [[Operation Mincemeat]],<ref>Ben Macintyre, Operation Mincemeat (Crown Edition)</ref> which was designed to drop a body, carrying false papers to mislead the Nazis, off the Spanish coast. He was tasked with designing a trunk, 6' 2" long and 3' wide, to carry a "deadweight" of 200&nbsp;lb that would be preserved in [[dry ice]]. When the dry ice evaporated, it filled the canister with carbon dioxide and drove out any oxygen, thus preserving the body without refrigeration. The plot was the basis of the book (and later film) ''[[The Man Who Never Was]]'' and the 2021 film ''[[Operation Mincemeat (film)|Operation Mincemeat]]''.<ref>{{cite magazine|url=https://www.newyorker.com/arts/critics/atlarge/2010/05/10/100510crat_atlarge_gladwell|title=Pandora's Briefcase|magazine=[[The New Yorker]]|author=Gladwell, Malcolm|accessdate=7 May 2010|date=10 May 2010}}</ref>
+
+==Later life==
+
+After the war, Fraser-Smith bought a rundown dairy farm in [[Bratton Fleming]], in southwest England. It became a profitable business. In the late 1970s, his family persuaded him to seek permission to write a book about his wartime exploits. With clearance under the Official Secrets Act he wrote several, donating the royalties to charity.<ref name="ourworld.compuserve.com" />
+
+He had kept examples of most of his gadgets, and an exhibit of his wartime works was presented at the [[Exmoor Steam Railway]], a tourist attraction in Bratton Fleming. Once a year, Fraser-Smith would spend a week explaining their workings to visitors.<ref name="ourworld.compuserve.com" />
+
+Charles Fraser-Smith died at his home of undisclosed causes in 1992, survived by his wife, Selina, and two children, Brian and Christine, by a previous marriage to Blanche Ellis. ''Live and Let's Spy: An exhibition of spy, escape and survival gadgetry'', an exhibition of his work, created at [[Dover Castle]] by [[English Heritage]], ran for two years in the late 1990s.<ref name="ourworld.compuserve.com" />
+
+==References==
+{{Reflist}}
+
+==Sources==
+*''The Secret War of Charles Fraser-Smith'', by Charles Fraser-Smith (Paternoster Press, {{ISBN|0-85364-409-8}})
+*''Secret Warriors – MI6, OSS, MI9, SOE & SAS'', by Charles Fraser-Smith (Paternoster Press, {{ISBN|0-85364-393-8}})
+*''The Man Who Was 'Q''', by David Porter (Paternoster Press, 1970, ASIN: B000PDLSX0)
+*''Official secret: The remarkable story of escape aids, their invention, production, and the sequel'', by Clayton Hutton  (Crown Publishers, 1961, ASIN: B0007DU032).
+
+==External links==
+* [https://web.archive.org/web/20080919013855/http://ourworld.compuserve.com/homepages/pete_hall_uk/q.htm Charles Fraser-Smith – The man who was 'Q']
+* [https://www.newscientist.com/article/mg13918865.300-review-careful-carruthers-that-paper-clip-is-loaded-.html Careful Carruthers That Paper Clip Is Loaded]
+* [https://www.nytimes.com/1992/11/13/world/charles-fraser-smith-mr-gadget-for-james-bond-tales-dies-at-88.html ''New York Times'' obituary]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Fraser-Smith, Charles}}
+[[Category:People from Croxley Green]]
+[[Category:People from North Devon]]
+[[Category:People educated at Brighton College]]
+[[Category:British people of World War II]]
+[[Category:1904 births]]
+[[Category:1992 deaths]]
+[[Category:English Protestant missionaries]]
+[[Category:Protestant missionaries in Morocco]]
+[[Category:British expatriates in Morocco]]
+[[Category:20th-century British inventors]]

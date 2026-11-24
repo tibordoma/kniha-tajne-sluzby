@@ -1,6 +1,6 @@
 # Kapitola 5 – Neviditeľný atrament: Washingtonovi špióni a Napoleonov Schulmeister
 
-**Stav:** plán schválený 2026-11-18 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
+**Stav:** po nezávislej kontrole Časti II opravená (A hromadne, B podľa autora, 2026-11-19; [[kontroly/cast-2-prehlad]]). Pôvodne: plán schválený 2026-11-18 (autor poslal 3 AI ilustrácie a „pokračuj“), kapitola napísaná 2026-11-18, čaká na posúdenie. Nezávislá kontrola Časti II 2026-11-19 ([[kontroly/cast-2-prehlad]]).
 **Súbor:** typst/kapitoly/ch05.typ
 **Časť:** II – Vek telegrafu a revolúcií (1775 – 1918), prvá kapitola časti
 **Most dnu (z kap. 4):** „…tajné písmo sa presťahovalo z kancelárií na bojiská… vyzvedači si posielali správy neviditeľným atramentom.“
@@ -38,3 +38,5 @@ Kontrola proti drift.md: konce podkapitol dotiahnuté (Schulmeister – Čestná
 
 ## Po kontrole Časti II (2026-11-19)
 Opravy A a B zapracované: milicionári a Tallmadge 1817, Arnoldov list Obyvateľom Ameriky, Hale bez súdu × André súd 14 generálov, James Armistead pred Yorktownom, Ulm skrátený (otázka hneď po scéne), Prešporok v texte namiesto rámčeka Medzitým, Cooper pred „Klam ako zbraň“, krycie mená Culperovcov v úvodzovkách. Scott (meno bez úlohy) čaká na rozhodnutie autora.
+
+**Súvisiace stránky:** [[osoby/nathan-hale]], [[osoby/schulmeister]], [[pojmy/steganografia-kryptografia]], [[pripady/arnold-andre-1780]], [[pripady/culperov-kruzok-1778]]

@@ -1,0 +1,84 @@
+[[Soubor:Agenturni Radiostanice Mk. VI C a kufr MK. III.jpg|vpravo|náhled|Britská agenturní radiostanice '''Mark&nbsp;VI&nbsp;C''' a kufr Mark III (foto 1942)<ref name="Nazdar" /><ref name="qrz" />]]
+[[Soubor:Agenturni Radiostanice Mark VI C NM NTM.jpg|náhled|vpravo|Britská agenturní radiostanice '''Mark&nbsp;VI&nbsp;C''' ([[Národní technické muzeum v Praze|NTM]] (foto 2023)]]
+[[Soubor:Hallicrafters SX-24 Skyrider Defiant.jpg|náhled|vpravo|Komerční přijímač vyráběný americkou firmou Hallicrafters, typ Skyrider SX-24 Defiant (foto 2013)]]
+
+'''Libuše''' byla [[Radiostanice|rádiová vysílací stanice]] použitá během [[Druhá světová válka|druhé světové války]] [[Československý odboj (1939–1945)|československým odbojem]]. V&nbsp;první polovině roku 1942 s&nbsp;ní převážně na&nbsp;Pardubicku operovala skupina [[Operace Silver A|Silver&nbsp;A]].
+
+== Historie ==
+{{Viz též|Operace Silver A}}
+Do Protektorátu Čechy a Morava zařízení ze&nbsp;Spojeného království dopravil 29.&nbsp;prosince 1941 letoun, jenž spolu s&nbsp;ní přepravoval také příslušníky parašutistických skupin [[Operace Anthropoid|Anthropoid]], [[Operace Silver A|Silver&nbsp;A]] a [[Operace Silver B|Silver&nbsp;B]].<ref name="plzak" /> O&nbsp;vysílačku se starali členové skupiny Silver&nbsp;A, předně její radista [[Jiří Potůček]].<ref name="Radovanovič" /> První radiové spojení provedl 15.&nbsp;ledna 1942 ze&nbsp;svého úkrytu v&nbsp;[[Hluboká (lom)|kamenolomu Hluboká]] u&nbsp;[[Ležáky|Ležáků]].<ref name="vojensky-historicky-ustav" /> Potůček vysílal z&nbsp;podkroví objektu strojovny, který však byl malý, takže zde musel během vysílání ležet.<ref name="plzak" /> Následně se z&nbsp;důvodu, aby se předešlo prozrazení, vysílačka stěhovala postupně do rybářské výzkumné stanice v&nbsp;sádkách u&nbsp;[[Lázně Bohdaneč|Lázní Bohdaneč]], dále zpět do Ležáků, tentokrát však do zdejšího [[Švandův mlýn v Ležákách|Švandova mlýna]]. 18. června 1942 [[Josef Schejbal]], vedoucí [[Odbojová skupina S21B|skupiny S-21-B]], požádal horníka Antonína Němečka (*&nbsp;1905, Bohdašín) o&nbsp;pomoc s&nbsp;převedením radisty Potůčka s&nbsp;vysílačkou z&nbsp;[[Rosice nad Labem|Rosic nad Labem]] na [[Bohdašín (Červený Kostelec)|Bohdašín]]. Tento převoz byl úspěšný. Dne 28. června 1942 opět horník Antonín Němeček převedl radistu Potůčka a vysílačku převezl ze&nbsp;školy na&nbsp;Bohdašíně k&nbsp;hospodáři [[Antonín Burdych mladší|Antonínu Burdychovi]] na&nbsp;[[Kostelecké Končiny|Končiny]].
+
+== Provoz vysílačky Libuše ==
+Stručný provoz radiostanice:<ref name="plzak" />
+* 7.&nbsp;ledna 1942 – zvoleno stanoviště pro umístění vysílačky (lom Hluboká u&nbsp;Ležáků)
+* 9.&nbsp;ledna 1942 – zahájení vysílání (neúspěšné)
+* 15.&nbsp;ledna 1942 – zdárné spojení s&nbsp;[[Vojenská radiová ústředna|Vojenskou radiovou ústřednou]] (VRÚ) v&nbsp;[[Londýn]]ě
+* 30.&nbsp;března až 13.&nbsp;dubna 1942 – porucha vysílací stanice
+* 3.&nbsp;června až 16.&nbsp;června 1942 – porucha vysílací stanice
+* 10.&nbsp;června až 17.&nbsp;června 1942 – Libuše umístěna v&nbsp;ležáckém mlýně
+* 18.&nbsp;června 1942 – přesun vysílačky na Bohdašín
+* noc z&nbsp;25.&nbsp;na 26.&nbsp;června 1942 – poslední odeslání depeše
+* 27.&nbsp;června 1942 – [[gestapo]] vydává příkaz ke zničení vysílačky
+* 28.&nbsp;června 1942 – přesun přístroje na Končiny
+* 30.&nbsp;června 1942 – bez vysílačky prchá její operátor Jiří Potůček
+
+== Popis radiostanice ==
+Podle původních plánů měla být výsadková skupina vybavena dvěma stanicemi, a sice jednou přenosnou a druhou stacionární. Na přelomu měsíců října a listopadu roku 1941 ale došlo k&nbsp;přehodnocení dosavadních představ a výsadek do své výbavy získal kufříkovou stanici typu Mark&nbsp;VI&nbsp;C<ref name="Nazdar" /><ref name="qrz" /> a záložní komunikační přijímač Hallicrafters Skyrider (SX-17 nebo SX-24).<ref name="plzak" /><ref name="Nazdar" /> Když se v&nbsp;roce 2017 pořádala v&nbsp;Lázních Bohdaneč vzpomínková akce u&nbsp;příležitosti 75.&nbsp;výročí vysílání Libuše,<ref name="Roztočilová" /> užili konstruktéři v&nbsp;replice vysílačky přijímač {{Cizojazyčně|en|Hallicrafters Skyrider SX-24 Defiant}}.<ref name="čtk" />
+
+Stanici Mark&nbsp;VI&nbsp;C<ref name="Nazdar" /> vyvinuli britští konstruktéři na počátku druhé světové války. Vedle jednoduchého dvoustupňového vysílače obsahovala přijímač vybavený třemi elektronkami zapojenými coby zpětnovazební detektor a nízkofrekvenční zesilovač. Celá sestava se nacházela v&nbsp;kufru Mark&nbsp;III<ref name="Nazdar" /> o&nbsp;rozměrech 43&nbsp;×&nbsp;27,5&nbsp;×&nbsp;18&nbsp;centimetrů a hmotnosti 15&nbsp;kilogramů. Použitý záložní přijímač Hallicrafters Skyrider měl rozměry 53,5&nbsp;×&nbsp;24&nbsp;×&nbsp;28&nbsp;centimetrů a hmotnost 25&nbsp;kilogramů. Ve své době patřil ke&nbsp;špičkovým přístrojům mezi profesionálními přijímači.<ref name="plzak" />
+
+== Výkon radiostanice ==
+Za&nbsp;dobu svého provozu od&nbsp;ledna do&nbsp;června 1942 předala vysílačka úspěšně všech celkem 1098&nbsp;telegramů.<ref name="plzak" />
+
+{| class="wikitable" style="text-align: center;"
+! Měsíc
+! Relace<br />[min]
+! Relace<br />[hod, min]
+! Odesláno
+! Přijato
+! Doba/1&nbsp;telegramu<br />[min:sek]
+|-
+| style="text-align: left;" | Leden || 1520 || 25h 20' || 12 || 20 || 24:00
+|-
+| style="text-align: left;" | Únor || 1234 || 20h 34' || 65 || 37 || 12:10
+|-
+| style="text-align: left;" | Březen || 1988 || 33h 8' || 152 || 91 || 8:20
+|-
+| style="text-align: left;" | Duben || 2710 || 45h 10' || 164 || 100 || 10:20
+|-
+| style="text-align: left;" | Květen || 3135 || 52h 15' || 133 || 123 || 12:24
+|-
+| style="text-align: left;" | Červen || 1351 || 22h 31' || 32 || 69 || 13:38
+|-
+! Celkem || 11&nbsp;938 || 198h 58' || 558 || 470 || 11:60
+|-
+|}
+
+== Odkazy ==
+=== Reference ===
+<references>
+<ref name="Nazdar">{{Citace elektronické monografie | titul = RADIOSOUPRAVA LIBUŠE | url = http://rotanazdar.cz/?p=5858&lang=cs | datum přístupu = 2022-01-06 | vydavatel = rotanazdar.cz | jazyk = česky}}</ref><ref name="qrz">{{Citace elektronické monografie | titul = OL75SILVERA | url = https://www.qrz.com/DB/OL75SILVERA | datum aktualizace = 2017-06-09 | datum přístupu = 2022-01-06 | vydavatel = qrz.com | jazyk = anglicky a česky}}</ref>
+
+<ref name="plzak">{{Citace elektronické monografie | příjmení = Plzák | jméno = Josef | titul = Analýza agenturního rádiového spojení se stanicí Libuše | url = http://www.crk.cz/CZ/LIBUSEC | rok vydání = 2011 | datum aktualizace =  | datum přístupu = 2016-06-30 | vydavatel = Český radioklub | místo = Praha | url archivu = https://web.archive.org/web/20150930131438/http://www.crk.cz/CZ/LIBUSEC | datum archivace = 2015-09-30 | nedostupné = ano }}</ref>
+
+<ref name="Radovanovič">{{Citace elektronické monografie | příjmení = Radovanovič | jméno = Dušan | příjmení2 = Skalický | jméno2 = Jaroslav | odkaz na autora2 = Jaroslav Skalický | příjmení3 = Vondrka | jméno3 = Adolf | titul = Radiostanice Libuše: Spojení s&nbsp;Londýnem udržovali parašutisté za cenu životů | url = http://www.rozhlas.cz/hrdina/70/_zprava/radiostanice-libuse-spojeni-s-londynem-udrzovali-parasutiste-za-cenu-zivotu--1485185 | datum přístupu = 2016-06-30 | vydavatel = Český rozhlas | místo = Praha}}</ref>
+
+<ref name="vojensky-historicky-ustav">{{Citace elektronické monografie | příjmení = Marek | jméno = Jindřich | titul = Poslední depeše od Libuše | url = http://www.vhu.cz/posledni-depese-od-libuse/ | datum přístupu = 2016-06-30 | vydavatel = Vojenský historický ústav Praha | místo = Praha}}</ref>
+
+<ref name="Roztočilová">{{Citace elektronického periodika | příjmení = Roztočilová | jméno = Pavlína | titul = Po 75&nbsp;letech zavolá tajná vysílačka Libuše do Londýna | periodikum = Deník | odkaz na periodikum = Deník (regionální noviny) | datum vydání = 2017-03-30 | datum přístupu = 2017-04-01 | url = http://pardubicky.denik.cz/zpravy_region/po-75-letech-zavola-tajna-vysilacka-libuse-do-londyna-20170330.html}}</ref>
+
+<ref name="čtk">{{Citace elektronického periodika | autor = ČTK | odkaz na autora = Česká tisková kancelář | titul = Půda domu ukrývala antény, přes které se domlouval atentát na Heydricha | periodikum = iDNES.cz | odkaz na periodikum = iDNES.cz | datum vydání = 2015-01-09 | datum přístupu = 2017-04-01 | url = http://pardubice.idnes.cz/puda-domu-v-bohdanci-ukryvala-anteny-vysadku-silver-a-pdr-/pardubice-zpravy.aspx?c=A150109_190553_pardubice-zpravy_zuf}}</ref>
+</references>
+
+=== Literatura ===
+* {{Citace monografie | příjmení = Ivanov | jméno = Miroslav | příjmení2 = Šolc | jméno2 = Jiří | titul = Bohdašín-Končiny 1942 | editoři =  | vydavatel =  | místo = Červený Kostelec | rok = 1983 | počet stran = 52 | edice = Rodným krajem | typ svazku =  | jazyk = cs}}
+
+=== Související články ===
+* [[Sparta (vysílačka)]]
+
+{{Portály|Druhá světová válka}}
+
+[[Kategorie:Československý odboj během druhé světové války]]
+[[Kategorie:Vyhlazení Ležáků]]
+[[Kategorie:Vojenství v Pardubickém kraji]]
+[[Kategorie:Radiotechnika]]

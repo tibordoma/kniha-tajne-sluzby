@@ -1,0 +1,85 @@
+{{other people|Thomas Harris}}
+{{short description|MI5 officer and art dealer (1908–1964)}}
+{{cleanup biography|date=October 2018}}
+{{more citations needed|date=October 2018}}
+{{Use dmy dates|date=March 2021}}
+{{Infobox military person
+|name          = Tomás Harris
+|image         = MI5 Case Officer Tomás (Tommy) Harris 1942.jpg
+|image_size    = 200px
+|birth_name    = Tomás Joseph Harris
+|birth_date    = {{birth date|1908|04|10|df=y}}
+|birth_place   = [[Hampstead]], United Kingdom
+|death_date    = {{dda|1964|01|27|1908|04|10|df=y}}
+|death_place   = [[Llucmajor]], [[Mallorca]], Spain
+|allegiance    = {{flagcountry|UK}}
+|branch_label  = Branch
+|branch        = [[MI5|Security Service]]
+|battles_label = Operations
+|battles       = [[Operation Fortitude|''Fortitude'']]
+}}
+
+'''Tomás "Tommy" Joseph Harris''' (10 April 1908&nbsp;– 27 January 1964) was a British art dealer and artist, who also served as an [[MI5]] intelligence officer during [[World War II]]. As a [[Spanish language|Spanish]]-speaker, he worked with [[Juan Pujol García]], a very important [[double agent]] in the [[Double Cross System]].
+
+Born of a Spanish mother, Enriqueta Rodriguez, and an English father, Lionel Harris, an art dealer specialising in Spanish paintings, he grew up in a Jewish household in Hampstead, his mother having converted to Judaism at the time of the marriage,<ref>{{Cite web|last=Kauffmann|first=Michael|date=2006-05-15|title=Obituary: Enriqueta Harris|url=http://www.theguardian.com/news/2006/may/16/guardianobituaries.arts|access-date=2021-04-04|website=The Guardian|language=en}}</ref> Harris continued his father's successful art dealing business, and was essentially an amateur artist himself.  Harris had an important collection of Spanish prints, especially those of [[Francisco Goya]], which was mostly acquired by the [[British Museum]] after his death. In fact, Harris, while still alive, placed his collection on indefinite loan in the British Museum.<ref>British Museum,''The graphic work of Goya : an exhibition of etchings and lithographs held in the Department of Prints and Drawings of the British Museum, 12th December 1963 to 29th February 1964'' (1963), p. 1</ref> The British Museum has 708 objects formerly in his collection, including 22 prints he made himself,<ref>[https://www.britishmuseum.org/research/collection_online/search.aspx?searchText=Tomas+Harris&people=121922 British Museum Collection database]</ref> and in 1981 published ''Goya's Prints, The Tomás Harris Collection in the British Museum'', edited by [[Juliet Wilson Bareau]].<ref>British Museum Publications, ISBN {{ISBN|0714107891}}</ref>
+
+He had five siblings, including [[Enriqueta Harris]] (1910–2006), an art historian specialising in Spanish art, and four others: William, Morris, Violeta, and Conchita.
+
+== Possible double agent ==
+In 1962, [[Flora Solomon]] – a friend of [[Kim Philby]] – told [[Victor Rothschild]], who had worked with MI6 during World War II, that she thought that Philby and Tomás Harris had been Soviet spies,<ref>[http://spartacus-educational.com/Flora_Solomon.htm Biography of Flora Solomon]</ref>{{full short|date=October 2018}} since the 1930s. "Those two were so close as to give me an intuitive feeling that Harris was more than a friend."<ref>Solomon, F. ''Baku to Baker Street'' (1984) p. 226</ref>
+
+As a result of this information, [[MI5]] sought to interview Harris. However,  Harris was killed in a motor accident at [[Llucmajor]], [[Mallorca]], before an interview could occur.{{citation needed|date=October 2018}} It has been suggested that Harris was murdered.<ref>[http://spartacus-educational.com/Tomas_Harris.htm Biography of Tomás Harris]</ref>{{full short|date=October 2018}} For example, [[Chapman Pincher]] suggested that Harris was killed by Soviet agents to prevent him speaking to MI5: {{quote|The police could find nothing wrong with the car, which hit a tree, but Harris's wife, who survived the crash, could not explain why the vehicle had gone into a sudden slide. It is considered possible, albeit remotely, that the KGB might have wanted to silence Harris before he could talk to the British security authorities, as he was an expansive personality, when in the mood, and was outside British jurisdiction. The information, about which MI5 wanted to question him and would be approaching him in Majorca [a.k.a. Mallorca], could have leaked to the KGB from its source inside MI5.<ref>Pincher, C. ''Their Trade is Treachery'' (1981) pp. 169–170</ref>}} Pincher pointed out that the most likely source of any leak was [[Roger Hollis]], then director-general of MI5 who Pincher controversially claimed was a Soviet agent.<ref>{{Cite magazine |last=TIME |date=1981-04-06 |title=Sir Roger Hollis: A Mole in MI5? |url=https://time.com/archive/6697314/sir-roger-hollis-a-mole-in-mi5/ |access-date=2025-03-25 |magazine=TIME |language=en}}</ref>
+
+According to Bill Bristow, Tomas Harris's godson, his father, [[Desmond Bristow]], was a very close friend of Tomas Harris and interviewed Juan Pujol (Garbo) before Tommy became Garbo's case officer. He reveals the fact that Tomas Harris funded Philby's book, which he never wrote. Bill Bristow believes Tommy would have known Philby was a KGB operative but was never involved himself, although it was possible.<ref>{{Cite book|last=Bristow|first=Bill|title=My Father the Spy, Deceptions of an MI6 Office|publisher=WBML ePublishing & Media Ltd|year=2012|isbn=978-0957285538}}</ref>
+
+In a letter dated 8 September 1981<ref>Paul Mellon Centre, BS/2/3/2, [http://calmview.co.uk/PaulMellonCentre/CalmView/Record.aspx?src=CalmView.Catalog&id=BS%2f2%2f3%2f2&pos=1]</ref> to Dick Brewis, [[Brian Sewell]] wrote:
+<blockquote>I had a very long and confidential conversation with an old friend and contemporary of Tomas H last night. It seems clear that TH was involved in espionage, but for the Americans and not the Russians: at his death MI5 managed to suppress information about work done specifically for Eisenhower details of which were known to one particular obit writer.</blockquote>
+The "old friend" was probably [[Anthony Blunt]].{{or|date=July 2025}}{{citation needed|date=July 2025}}
+
+== Harris and Pujol ==
+Together they made up a fictional team of 27 fake sub-agents, who were created in order to convince German intelligence that Garbo was a reliable spy. This resulted in what became known as [[Operation Fortitude|the Garbo deception]].
+
+=== Pujol's and Tomás' network of fictitious agents ===
+
+{{Tree chart/start |summary=Joan Pujol García's fictitious network of agents presented as a family tree}}
+{{Tree chart|boxstyle=background:#B0C4DE;| | | | | | | | | | | | |SPYMASTER| | | | | | | | |SPYMASTER='''{{smallcaps|Garbo}}/{{smallcaps|Arabel}}'''<br>Juan Pujol García}}
+{{Tree chart| |,|-|-|-|v|-|-|-|v|-|-|-|+|-|-|-|v|-|-|-|v|-|-|-|.|}}
+{{Tree chart|boxstyle=background:#B0E0E6;vertical-align:top|AGENT 1| |AGENT 2| |AGENT 3| |AGENT 4||AGENT 5||AGENT 6||AGENT 7|AGENT 1='''Agent 1'''<br>[[KLM]] steward<br>resigned in 1943 |AGENT 2='''Agent 2'''<br>William Gerbers<br>Swiss-German<br>businessman<br>died in<br>[[Bootle]] in 1942|AGENT 3='''Agent 3'''<br>{{smallcaps|Benedict}}<br>"Carlos"<br>Venezuelan student<br>in [[Glasgow]]|AGENT 4='''Agent 4'''<br>{{smallcaps|Chamillus}}<br>Gibraltarian<br>[[NAAFI]] waiter<br>based in [[Chislehurst]]|AGENT 5='''Agent 5'''<br>{{smallcaps|Moonbeam}}<br>Venezuelan<br>based in <br>[[Ottawa]]<br>brother of<br>"{{smallcaps|Benedict}}"|AGENT 6='''Agent 6'''<br>Field Security<br> [[non-commissioned officer|NCO]]<br>died in 1943|AGENT 7='''Agent 7'''<br>{{smallcaps|Dagobert}}<br>Ex-seaman in<br>[[Swansea]]}}
+{{Tree chart| |!| | ||!| | | |!| | | |!| | | |!| | | | | | | |!| |}}
+{{Tree chart|boxstyle=background:#87CEEB;vertical-align:top|1A| |2A| |3A| |4A| |6A| | | | | |7A| |1A=KLM pilot<br>and courier|2A=WIDOW<br>Mrs. Gerbers<br>(paid a pension<br>by the Germans)|3A=Pilot Officer|4A={{smallcaps|Almura}}<br>radio operator|6A=Cousin of<br>"{{smallcaps|Moonbeam}}"<br>and "{{smallcaps|Benedict}}",<br>residing in<br>[[Buffalo, New York|Buffalo]], New York|7A=Soldier<br>in [[British 9th Armoured Division|British 9th<br> Armoured Division]]}}
+{{Tree chart| |!| | || | | | |!| | | |!| | | | | | | | | | | |!| |}}
+{{Tree chart|boxstyle=background:#87CEEB;vertical-align:top|1B| | | | | |3B| |4B| | | | | | | | | |7B|1B=Head of<br>Spanish<br>[[Ministry of Information (United Kingdom)|MOI]] Section|3B=Officer in<br>[[British 49th (West Riding) Infantry Division|British 49th<br>Infantry Division]]|4B=Guard<br>based in<br>Chislehurst|7B={{smallcaps|Donny}}<br>Leader of<br>World Aryan Order}}
+{{Tree chart| |!| | || | | | |!| | | |!| | | | | | | | | | | |!| |}}
+{{Tree chart|boxstyle=background:#87CEEB;vertical-align:top|1C| | | | | |3C| |4C| | | | | | | | | |7C|1C=Censor in MOI|3C=Greek seaman<br>and deserter|4C=US [[non-commissioned officer|NCO]]<br>based in London|7C=[[Women's Royal Naval Service|Wren]]<br>in [[Sri Lanka|Ceylon]]}}
+{{Tree chart| |!| | || | | | | | | | | | | | | | | | | | | | |!| |}}
+{{Tree chart|boxstyle=background:#87CEEB;vertical-align:top|1D| | | | | | | | | | | | | | | | | | | | | |7D|1D=Secretary in<br>[[Cabinet Office]]|7D={{smallcaps|Dick}}<br>Indian fanatic}}
+{{Tree chart| | | | || | | | | | | | | | | | | | | | | | | | |!| |}}
+{{Tree chart|boxstyle=background:#87CEEB;vertical-align:top| | | | | | | | | | | | | | | | | | | | | | | | |7E|7E={{smallcaps|Drake}}<br>in [[Exeter]]}}
+{{Tree chart| | | | || | | | | | | | | | | | | | | | | | | | |!| |}}
+{{Tree chart|boxstyle=background:#87CEEB;vertical-align:top| | | | | | | | | | | | | | | | | | | | | | | | |7F|7F=Welsh fascist<br>in South Wales}}
+{{Tree chart| | | | || | | | | | | | | | | | | | | | | | | | |!| |}}
+{{Tree chart|boxstyle=background:#87CEEB;vertical-align:top| | | | | | | | | | | | | | | | | | | | | | | | |7G|7G={{smallcaps|Dorick}}<br>in [[Harwich]]}}
+{{Tree chart/end}}
+
+== References ==
+{{reflist}}
+
+== Bibliography ==
+* {{cite book|last=Seaman|first=M.|title=Garbo: The Spy Who Saved D-Day|year=2004|publisher=[[Dundurn Press]]|location=Toronto|isbn=9781550025040|url={{google books|Ut5y5vwKyW4C&dq|plainurl=y}}}}
+
+== External links ==
+* [https://web.archive.org/web/20070607015156/https://www.mi5.gov.uk/output/Page241.html MI5 Profile] (archived)
+*[http://www.tomasharris.com www.tomasharris.com] More information about the life of Tomas Harris (family site)
+
+{{Authority control}}
+
+{{DEFAULTSORT:Harris, Tomás}}
+[[Category:1908 births]]
+[[Category:1964 deaths]]
+[[Category:MI6 personnel]]
+[[Category:People from Hampstead]]
+[[Category:Road incident deaths in Spain]]
+[[Category:British art collectors]]
+[[Category:Art dealers from London]]
+[[Category:20th-century English businesspeople]]
+[[Category:20th-century art dealers]]

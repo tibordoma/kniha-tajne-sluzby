@@ -172,6 +172,8 @@ class Mapa:
     def uloz(self, cesta):
         self.fig.savefig(cesta, format="svg", facecolor=self.fig.get_facecolor())
         plt.close(self.fig)
+        from oprav_svg import oprav_subor   # obdĺžnikové glyfy (napr. „l“) pre Adobe Reader
+        oprav_subor(cesta)
 
 
 # =====================================================================

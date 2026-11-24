@@ -142,7 +142,7 @@ Zároveň sa však zrodila aj protiváha. Mazziniho škandál ukázal, že ľudi
 Najvýstižnejšie zhrnul postoj, ktorý čierne komory vyvolávali, americký minister zahraničia Henry Stimson. Keď sa v roku 1929 dozvedel, že jeho úrad spolufinancuje tajnú kanceláriu, ktorá lúšti diplomatické telegramy spriatelených krajín, dal ju zrušiť. Takmer o dvadsať rokov neskôr to vo svojich pamätiach zdôvodnil vetou: „Džentlmeni si navzájom nečítajú poštu“ @kahn1996. Už v roku 1940 sa však stal ministrom vojny, a keď Amerika bojovala proti Japonsku a Nemecku, nezaobišiel sa bez rozlúštených nepriateľských správ ani deň. Džentlmeni si poštu nečítajú, kým nie je vojna. Ďalšia časť knihy rozpráva o storočí revolúcií a vojen, v ktorom sa tajné písmo presťahovalo z kancelárií na bojiská a v ktorom si vyzvedači posielali správy neviditeľným atramentom.
 
 #na-cestach[
-  Stallburg, renesančné krídlo viedenského Hofburgu, kde sídlila tajná kabinetná kancelária, slúži dnes ako stajne Španielskej jazdeckej školy. Lipicany v ňom bývajú tam, kde kedysi úradníci roztápali pečate cudzích vyslancov. V Londýne stojí za návštevu Westminsterské opátstvo, kde je pochovaný biskup a lúštiteľ Edward Willes, v tej istej budove ako Mária Stuartovna, ktorej listy o poldruha storočia skôr čítal Thomas Phelippes.
+  Stallburg, renesančné krídlo viedenského Hofburgu, kde sídlila tajná kabinetná kancelária, slúži dnes ako stajne Španielskej jazdeckej školy. Lipicany v ňom bývajú tam, kde kedysi úradníci roztápali pečate cudzích vyslancov. V Londýne stojí za návštevu Westminsterské opátstvo, kde je pochovaný biskup a lúštiteľ Edward Willes, v tej istej budove ako Mária Stuartovná, ktorej listy o poldruha storočia skôr čítal Thomas Phelippes.
 ]
 
 #na-zamyslenie[

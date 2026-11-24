@@ -1,0 +1,270 @@
+{{short description|1974 spy novel by John le Carré}}
+{{about||the 1979 TV adaptation|Tinker Tailor Soldier Spy (TV series){{!}}''Tinker Tailor Soldier Spy'' (TV series)|
+the 2011 film adaptation|Tinker Tailor Soldier Spy (film){{!}}''Tinker Tailor Soldier Spy'' (film)}}
+{{Use British English|date=March 2026}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox book| <!-- See Wikipedia:WikiProject_Novels or Wikipedia:WikiProject_Books -->
+| name         = Tinker Tailor Soldier Spy
+| original_title =
+| translator   =
+| image        = Image:JohnLeCarre TinkerTailorSoldierSpy.jpg
+| caption      = First UK edition
+| author       = [[John le Carré]]
+| cover_artist = Jerry Harpur<ref>[https://www.flickr.com/photos/13313279@N04/sets/72157625652290628/show/ Modern first editions – a set on Flickr]</ref>
+| publication_place = United Kingdom
+| language     = English
+| series       = [[Smiley Versus Karla|The Quest for Karla]]
+
+| genre        = [[Spy fiction]]
+| publisher    = [[Hodder & Stoughton]] (UK)
+| publication_date = June 1974
+| media_type   = Print (hardback & paperback)
+| pages        = 355
+| isbn         = 0-394-49219-6
+| dewey        = 823/.914 L456
+| congress     = PZ4.L4526 L43 1974
+| oclc         = 867935
+| preceded_by  = [[The Naïve and Sentimental Lover]]
+| followed_by  = [[The Honourable Schoolboy]]
+}}
+
+'''''Tinker Tailor Soldier Spy''''' is a 1974 [[spy novel]] by the author and former secret intelligence officer [[John le Carré]]. It follows the endeavours of the taciturn, ageing [[spymaster]] [[George Smiley]] to uncover a Soviet [[Mole (espionage)|mole]] in the British [[Secret Intelligence Service]]. The novel has received critical acclaim for its complex [[social commentary]]—and, at the time, relevance, following the defection of [[Kim Philby]]. It was followed by ''[[The Honourable Schoolboy]]'' in 1977 and ''[[Smiley's People]]'' in 1979. The three novels together make up the "[[Smiley Versus Karla|Karla Trilogy]]", named after Smiley's long-time nemesis Karla, the head of Soviet foreign intelligence and the trilogy's overarching antagonist.
+
+The novel has been adapted into both a [[Tinker Tailor Soldier Spy (TV series)|television series]] and a [[Tinker Tailor Soldier Spy (film)|film]], and remains a staple of the [[spy fiction]] genre.<ref name=Locke>{{cite news |last=Locke |first=Richard |title=The Spy Who Spied on Spies |url=https://www.nytimes.com/books/99/03/21/specials/lecarre-tinker.html |work=[[The New York Times]] |date=30 June 1974 |access-date=18 July 2015}}</ref><ref name="CIA">{{cite journal |last1=Bradford |first1=Michael |last2=Burridge |first2=James |title=Tinker, Tailor, Soldier, Spy: the Movie |journal=Studies in Intelligence |date=September 2012 |volume=56 |issue=3 |url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol.-56-no.-3/tinker-tailor-soldier-spy-the-movie.html |archive-url=https://web.archive.org/web/20130120104117/https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol.-56-no.-3/tinker-tailor-soldier-spy-the-movie.html |url-status=dead |archive-date=20 January 2013 |access-date=14 May 2018 |publisher=Center for the Study of Intelligence, Central Intelligence Agency}}</ref> In 2022, the novel was included on the "[[Big Jubilee Read]]" list of 70 books by [[Commonwealth of Nations|Commonwealth]] authors, selected to celebrate the [[Platinum Jubilee of Elizabeth II]].<ref>{{cite web |title=The Big Jubilee Read: A literary celebration of Queen Elizabeth II's record-breaking reign |url=https://www.bbc.co.uk/programmes/articles/2Ynpj933DJ2YG5nsMS6fn8k/a-literary-celebration-of-queen-elizabeth-iis-record-breaking-reign |publisher=BBC |date=17 April 2022 |access-date=15 July 2022}}</ref>
+
+== Plot ==
+{{long plot|date=April 2026}}<!-- Per MOS:NOVELPLOT, plot summary should be between 400 to 700 words. -->
+=== Background ===
+As the tension of the [[Cold War]] is peaking in 1973, [[George Smiley]], former senior official in Britain's Secret Intelligence Service (known as "the Circus" because its London office is at [[Cambridge Circus, London|Cambridge Circus]]), is living unhappily in forced retirement, following the failure of an operation codenamed Testify in [[Czechoslovakia]], which ended in the capture and torture of agent [[Jim Prideaux]]. [[Control (fictional character)|Control]], chief of the Circus, had suspected that one of the five senior intelligence officers at the Circus was a Soviet mole, and had assigned them code names for Prideaux to relay back to the Circus, derived from the English children's rhyme "[[Tinker, Tailor]]":<blockquote><poem>Tinker, tailor,
+soldier, sailor,
+rich man, poor man,
+beggarman, thief.</poem></blockquote>
+The failure resulted in the dismissal of [[Control (fictional character)|Control]], Smiley, and allies such as [[Connie Sachs]] and [[Jerry Westerby]], and their replacement by a new guard consisting of Percy Alleline, [[Toby Esterhase]], [[Bill Haydon]], and Roy Bland. Control has since died, and Smiley's former protégé, [[Peter Guillam]], has been demoted to the "scalphunters".
+
+Guillam unexpectedly approaches Smiley and takes him to the house of [[Under Secretary|Under-Secretary]] Oliver Lacon, the [[civil servant]] who oversees the Circus. There, they meet Ricki Tarr, an agent recently declared ''[[persona non grata]]'' due to suspicion that he has defected. Tarr defends himself by explaining that he was informed of a Soviet [[Mole (espionage)|mole]] at the highest level of the Circus – codenamed Gerald – by Irina, the wife of a trade delegate, while in [[Hong Kong]]. Irina claimed that the mole, Gerald, reports to a Soviet official stationed at the [[Embassy of Russia, London|embassy in London]] called Polyakov. Shortly after Tarr relayed this to the Circus, Irina was forcibly returned to the Soviet Union, leading Tarr to suspect that the mole was real, and now knew his identity. Tarr went into hiding, resurfacing to contact Guillam.
+
+Lacon reasons that neither Smiley nor Guillam can be the mole, due to their respective dismissal and demotion, and so requests that Smiley investigate the presence of the mole in total secrecy to avoid another [[Public relations|PR]] scandal for both the Government and the Circus. Smiley cautiously agrees, and forms a team consisting of himself, Guillam, Tarr, and retired [[Scotland Yard]] Inspector Mendel. Smiley is also given access to Circus documents, and begins by examining Alleline's restructuring, discovering the ousting of Jerry Westerby and Connie Sachs, as well as [[slush fund]] payments to Jim Prideaux.
+
+===Smiley begins the hunt===
+Smiley visits Sachs, discovering that she confronted Alleline about her discovery that Polyakov was actually a Soviet Colonel called Gregor Viktorov, but he ordered her to drop the subject. She also mentions rumours of a secret Soviet facility for training moles, and makes allusions to Prideaux and Bill Haydon's relationship being more than just [[platonic friend]]ship.
+
+Smiley examines Operation Witchcraft, an operation in which Soviet intelligence was obtained through a key source known as "Merlin", which was treated with suspicion by both Smiley and Control. Alleline obtained ministerial support to circumvent Control's authority, and his post-Testify promotion supporters Haydon, Esterhase, and Bland have sponsored it. Smiley also learns that this "Magic Circle" has obtained a [[safe house]] somewhere in London where they obtain information from a Merlin emissary posted in London under a diplomatic cover, who – Smiley concludes – is Polyakov himself.
+
+Smiley suspects that the Circus does not realise the flow of information is going the other way, with the mole "Gerald" passing important British secrets ("gold dust") in return for low-grade Soviet material ("chicken feed"), which would make "Witchcraft" simply a cover for the mole.
+
+===Karla===
+Smiley also discovers that the log from the night Tarr reported in from Hong Kong has been removed, and Guillam starts to suffer from paranoia as a result of their operation. Smiley tells Guillam that he suspects a Soviet intelligence officer named [[Karla (character)|Karla]] is linked in some way to the operation, and reveals what he knows about him. Karla is believed to have followed his father into espionage, getting his start during the [[Spanish Civil War]], posing as a [[White movement|White Russian]] [[émigré]] in the forces of General [[Francisco Franco]], recruiting foreign, mainly German, operatives. After this, the Circus lost track of Karla, but he resurfaced during [[Operation Barbarossa]], directing [[Partisan (military)|partisan]] operations behind German lines. Smiley explains his belief that somewhere in the gap between these two conflicts, Karla travelled to England and recruited Gerald.
+
+Smiley points out that Karla is fiercely loyal to both the [[Soviet Union]] and communism, highlighting Karla's current rank despite his internment in a [[gulag]] by the [[Stalinist regime]]. He reveals that Karla turned down an offer from Smiley in India to defect, even though his return to the Soviet Union in 1955 was to face a likely execution, after Smiley worked with American authorities to disrupt Karla's efforts to establish a clandestine radio transmitter for agents in San Francisco. During his attempt to obtain Karla's defection, Smiley plied him with cigarettes and promises that they could get Karla's family out to the West safely. Smiley suspects that this only revealed his own weakness, his love for his unfaithful wife, Ann. Smiley offered Karla his lighter, a present from Ann, to light a cigarette, but Karla rose and left with it.
+
+===Merlin and Testify===
+Smiley suspects a link between Merlin and the botched Operation Testify. Sam Collins, who was the duty officer that night, tells Smiley that Control ordered him to relay the report of the Czech operation only to him, but that when he did so, Control froze up, and that Bill Haydon's sudden arrival was the only reason the hierarchy did not fall apart that night. Smiley then visits Max, a [[Czechs|Czech]] operative who served as a legman for Prideaux on the operation, who tells Smiley that Prideaux gave him instructions to leave [[Czechoslovakia]] any way he could if Prideaux did not surface at the rendezvous at the appointed time. Smiley next visits Jerry Westerby, who tells Smiley about the trip to [[Prague]] when a young army conscript insisted that the Soviets were in the woods waiting for Prideaux a full day before he was ambushed.
+
+Finally, Smiley tracks down Prideaux, who tells him Control believed there was a mole in the Circus and had whittled it down to five men, Alleline (Tinker), Haydon (Tailor), Bland (Soldier), Esterhase (Poorman), and Smiley himself (Beggarman). Prideaux's orders were to obtain the identity from a defector in [[StB|Czech intelligence]] who knew. He tells Smiley he almost did not make the rendezvous with Max because he noticed he was being tailed, and that when he arrived to meet the defector, he was ambushed, taking two bullets to his right shoulder. During his captivity, both Polyakov and Karla interrogated him, focusing solely on the extent and status of Control's investigation. Prideaux suggests that the Czech defector was a plant, contrived by Karla to engineer Control's downfall through Testify's failure, all conceived to protect the mole.
+
+===Catching the mole===
+Smiley confronts Toby Esterhase, stating that he is aware that Esterhase has been posing as a Soviet mole, with Polyakov as his handler, to provide cover for Merlin's emissary, Polyakov. Smiley compels Esterhase into revealing the location of the safe house by making him realise that not only is there a real Soviet mole embedded in the SIS, but also that Polyakov has not been "turned" to work in British interest, pretending to run the "mole" Esterhase, and in fact remains Karla's agent. Tarr is sent to Paris, where he passes a coded message to Alleline about "information crucial to the well-being of the Service". This triggers an emergency meeting between Gerald and Polyakov at the safe house, where Smiley and Guillam are lying in wait.
+
+Haydon is revealed to be the mole, and his interrogation reveals that he had been recruited several decades ago by Karla and became a full-fledged Soviet spy partly for political reasons, partly in frustration at Britain's rapidly declining influence on the world stage, particularly on account of [[Suez Crisis|the failings at Suez]]. He is expected to be exchanged with the Soviet Union for several of the agents he betrayed, but is killed shortly before he is due to leave England. Although the identity of his killer is not explicitly revealed, it is strongly implied to be Prideaux, due to the method of execution (a quick snap of the neck) echoing the way he euthanises an injured owl earlier in the book, Prideaux's implied threat to execute a driver in Czechoslovakia in the same way that Haydon is killed, and a sense Smiley has of someone with Prideaux's background observing some of his later interrogations. Smiley is appointed temporary head of the Circus to deal with the fallout, and is still head at the start of the second book of ''[[Smiley Versus Karla|The Karla Trilogy]]'', ''[[The Honourable Schoolboy]]''.
+
+== Background ==
+''Tinker Tailor Soldier Spy'' is the fifth of le Carré's spy novels to feature the character of George Smiley (the first four being: ''[[Call for the Dead]]'', ''[[A Murder of Quality]]'', ''[[The Spy Who Came in from the Cold]]'', and ''[[The Looking Glass War]]'') and the fictionalised intelligence agency of "the Circus." Two of the characters, [[Peter Guillam]] and Inspector Mendel, first appeared in ''Call for the Dead'', while Control appeared in ''The Spy Who Came in from the Cold.'' With ''Tinker Tailor Soldier Spy'', le Carré returned to the world of spy fiction after his non-espionage novel, ''[[The Naïve and Sentimental Lover]]'', was panned by critics.<ref name="NYT">{{cite web |last1=Bragg |first1=Melvyn |title=A Talk With John le Carré |url=https://archive.nytimes.com/www.nytimes.com/books/99/03/21/specials/lecarre-talkwith.html |archive-url=https://web.archive.org/web/20180818052533/https://archive.nytimes.com/www.nytimes.com/books/99/03/21/specials/lecarre-talkwith.html |archive-date=August 18, 2018 |work=[[The New York Times]] |date=13 March 1983}}</ref>
+
+[[File:Kim_Philby_1955.jpg|thumb|right|180px|Le Carré drew on the defection of Kim Philby, a high-ranking MI6 operative revealed to be a Soviet spy in 1963.]]
+When ''Tinker Tailor Soldier Spy'' was published in 1974, revelations exposing the presence of Soviet double agents in Britain were still fresh in public memory. [[Guy Burgess]], [[Donald Maclean (spy)|Donald Maclean]], and [[Kim Philby]], later known as members of the [[Cambridge Five]], had been exposed as [[KGB]] spies. The five had risen to very senior positions in the British diplomatic service.<ref name="Ascherson">{{cite web |last=Ascherson |first=Neal |author-link=Neal Ascherson |title=The real-life spies of Tinker Tailor Soldier Spy |url=https://www.theguardian.com/film/2011/sep/11/neal-ascherson-cold-war-spies |work=The Guardian |date=11 September 2011 |access-date=14 May 2018}}</ref> 
+
+John le Carré is the [[Pen name|nom-de-plume]] of [[John le Carré|David Cornwell]], who worked as an intelligence officer for [[MI5]] and [[MI6]] (SIS) in the 1950s and early 1960s.<ref name="BBC">{{cite web |last=Corera |first=Gordon |title=Tinker Tailor Soldier Spy: John Le Carre and reality |url=https://www.bbc.com/news/magazine-14846154 |publisher=BBC |date=11 September 2011 |access-date=13 May 2018}}</ref> Senior SIS officer Kim Philby's defection to the Soviet Union in 1963, and the consequent compromising of British agents, was a factor in the 1964 termination of Cornwell's intelligence career.<ref name="observer">{{cite web |last=Anthony |first=Andrew |title=John le Carré: A man of great intelligence |url=https://www.theguardian.com/theobserver/2009/nov/01/profile-john-le-carre |website=The Observer |access-date=13 May 2018 |date=1 November 2009}}</ref><ref>{{cite web |title=Le Carré betrayed by 'bad lot' spy Kim Philby |url=https://www.channel4.com/news/le-carr-betrayed-by-bad-lot-spy-kim-philby |publisher=Channel 4 |date=13 September 2010 |access-date=13 May 2018}}</ref> Le Carré also drew from the paranoid atmosphere created by CIA counterintelligence chief [[James Jesus Angleton]], who after Philby's defection became convinced that other moles were operating at the highest levels of Western intelligence agencies.<ref>{{cite magazine |last1=le Carre |first1=John |title=The Madness of Spies |url=https://www.newyorker.com/magazine/2008/09/29/the-madness-of-spies |magazine=The New Yorker |date=22 September 2008}}</ref>
+
+The title alludes to the nursery rhyme and counting game [[Tinker, Tailor]].
+
+After le Carré donated his papers to the [[Bodleian Library]], its director, [[Richard Ovenden]], wrote that the drafts of ''Tinker Tailor Soldier Spy'' "show a deep process of collaboration with his wife, [[Jane Cornwell|Jane]]."<ref>[[Richard Ovenden]], [https://theconversation.com/john-le-carres-archivist-papers-reveal-a-painstaking-literary-craftsman-152105 "John le Carré’s archivist: papers reveal a painstaking literary craftsman"], ''The Conversation'', 18 December 2020, accessed 12 July 2025</ref>
+
+== Themes ==
+{{Quote box|width=246px|bgcolor=#c6dbf7|align=right|quote="It's scarce wonder that Smiley has become almost as legendary a figure as [Kim] Philby, for ''Tinker, Tailor'' with all its outward verisimilitude, constructs a potent and appealing myth for the class-ridden and post-imperial ''angst'' of Britain in the 1970s."|source=[[David A. T. Stafford]]<ref name="stafford">{{cite book |last1=Stafford |first1=David |title=The Silent Game: The Real World of Imaginary Spies |date=2012 |publisher=University of Georgia Press |page=206}}</ref>}}
+''Tinker Tailor Soldier Spy'' is set against a theme of decline in British influence on the world stage after the Second World War, with the Soviet Union and the United States emerging as the dominant superpowers during the [[Cold War]].<ref name="Ascherson" /> [[Mark Fisher]] said the notion of "postcolonial melancholia" hangs over the novel, arguing that both the protagonists and antagonists are motivated by what they see as Britain's "irreversible decline."<ref name="Fisher">{{cite journal |last1=Fisher |first1=Mark |title=The Smiley Factor |journal=Film Quarterly |date=Winter 2011 |volume=65 |issue=2 |pages=37–42 |doi=10.1525/fq.2011.65.2.37 |jstor=10.1525/fq.2011.65.2.37 |url=https://www.jstor.org/stable/10.1525/fq.2011.65.2.37|url-access=subscription }}</ref> These themes are particularly found in the character of Bill Haydon, who is modelled on the upper-class double agent Kim Philby. After his unmasking and capture, Haydon voices both a latent hostility towards the United States and a mourning of Britain's lack of "relevance or moral viability in world affairs."<ref name ="BBC" /> The novel is emblematic of a British "rottenness," according to critic David Monaghan, and le Carré locates it with a failure of the British ruling class itself, which has become directionless and self-seeking.<ref name="Monaghan">{{cite journal |last1=Monaghan |first1=David |title=JOHN LE CARRÉ AND ENGLAND: A SPY'S-EYE VIEW |journal=Modern Fiction Studies |date=Autumn 1983 |volume=29 |issue=3 |pages=569–582 |jstor=26281380 |url=https://www.jstor.org/stable/26281380}}</ref>
+
+Central to the novel is the theme of betrayal. [[Melvyn Bragg]] wrote that le Carré sought to illustrate that "the public or institutional default is always more excusable than the personal betrayal of faith."<ref name="NYT" /> Haydon's betrayal of the Circus to Karla comes as a reaction to a postwar world that "[deprived] him of the Empire he was trained to rule." Monaghan notes that le Carré (in ''Smiley's People'') refers to Haydon as a "born deceiver," who betrays his colleague (Smiley), his lover (Ann and/or Prideaux) and his country.<ref name="Monaghan" /> Nevertheless, Haydon's exact motivations are left vague – unlike Philby, who espoused a deep ideological commitment to communism."<ref>{{cite journal |last1=Rey |first1=Marie-Pierre |title=Espions et agents doubles, les combattants de la Guerre froide à l'œuvre dans La Taupe de John le Carré |journal=Bulletin de l'Institut Pierre Renouvin |date=2018 |volume=2 |issue=48 |pages=57–71 |doi=10.3917/bipr1.048.0057 |language=fr}}</ref>
+
+Historian [[David A. T. Stafford]] considered Haydon's eventual capture to be a mythologised reimagining of the Philby affair. He noted that, "far from receiving his just desserts," the real-life mole ended up alive and well in Moscow, thanks to the incompetence of his superiors and the willful ignorance of his colleagues. "That Philby was protected by a conspiracy of class is true enough, but that he was unmasked by a Smiley is not... ''Tinker Tailor'' is a fantasy; George Smiley a myth."<ref name="stafford" /> In this sense, Stafford considers Smiley and Haydon to exist as classic foils to each other: 
+
+{{blockquote|Like Philby, [Haydon] betrays his colleagues, his friends, his country, and his class [...] Smiley, on the contrary, lives by loyalty – to his faithless wife, Ann, his subordinates, his colleagues, and his country. In the end, integrity triumphs over corruption.<ref name="stafford" />}}
+
+[[Tom Maddox]] wrote that Smiley's conflict with the Circus, past and present, represents the idealistic virtues of the [[Second World War]] that are "at odds" with the inhumanity, sophistry, and careerism of the spying profession. "The secret service seeks to dispense with that humanity, the consensus on high being that humane virtues have outlasted whatever limited usefulness they might have had. So Smiley comes and goes, comes and goes."<ref>{{cite journal |last1=Maddox |first1=Tom |title=Spy Stories: The Life and Fiction of John le Carré |journal=The Wilson Quarterly |date=Autumn 1986 |volume=10 |issue=4 |pages=158–170 |jstor=40257078 |url=https://www.jstor.org/stable/40257078}}</ref> Fisher noted Smiley's characterisation as an outsider to the affairs the Circus, representing an archetypical Englishness that is both "stolid" and "voyeuristic". Fisher likens Smiley in the novel to both [[King Arthur]] – a "perpetually cuckolded" figure "returning to save his ailing kingdom" – as well as [[T. S. Eliot]]'s figure of [[The Love Song of J. Alfred Prufrock|J. Alfred Prufrock]], who is at once self-conscious and "pathologically self-blinding" to his weaknesses.<ref name="Fisher" />
+
+== Characters ==
+* [[George Smiley]] – Formerly a senior officer in the Circus, who was pushed out at the same time as Control, his mentor. Smiley's timid nature and unassuming appearance belies his keen understanding of spycraft. He is called upon to investigate the presence of a Soviet mole in the Circus. Various inspirations for Smiley have been suggested, including le Carré's superior in MI5, [[John Bingham, 7th Baron Clanmorris|John Bingham]], and MI6 chief [[Maurice Oldfield]] (who took the position in 1973, a year before the book was published).<ref>{{Deprecated archive|url=https://archive.today/20120715001157/http://archive.thisisyork.co.uk/2004/2/28/251178.html|title="Baron in search for Ascot house"}}. ''[[The Press (York)|Evening Press]]'' (York) 28 February 2004.</ref><ref>{{cite news |url=https://www.nytimes.com/1981/03/12/obituaries/sir-maurice-oldfield-dead-at-65-famed-ex-chief-of-britian-s-mi.6.html |title=Sir Maurice Oldfield Dead at 65; Famed Ex-chief of Britain's M.I.6 |agency=[[Reuters]] |work=[[The New York Times]] |date=12 March 1981 |access-date=20 March 2010}}</ref>
+* [[Peter Guillam]] – Head of the scalphunters, the section of the Circus used in operations that require physical action and/or violence. Previously the head of Satellites Four, in charge of [[East Germany|East German]] operations, he was "exiled" to the scalphunters outstation in [[Brixton]] after Control was dismissed. Son of a French businessman and an Englishwoman, he is a longtime associate of Smiley's.
+* [[Jim Prideaux]] – Former [[field agent]] and head of the scalphunters, Prideaux was shot in Czechoslovakia under the codename "Jim Ellis" during Operation Testify and kept in Soviet captivity. Now teaches at a [[Preparatory school (United Kingdom)|boys' prep school]]. He was first identified as a prospective recruit by fellow student Bill Haydon at Oxford.
+* [[Control (fictional character)|Control]] – Longtime head of the Circus, now dead. Once a [[University of Cambridge| Cambridge]] [[Don (academia)|don]], he becomes convinced that one of his subordinates is a Soviet agent, and spends the last years of his tenure trying to uncover them.
+* Sir Percy Alleline – Chief of the Circus following Control's ousting. Alleline spent his early career in South America, northern Africa and India. He is vain and overambitious, and is despised by Control. Alleline is knighted in the course of the book in recognition of the quality of the intelligence provided by the source codenamed Merlin.
+* [[Bill Haydon]] – Commander of London Station, he has worked with the Circus since the war. A [[polymath]], he was recruited at [[University of Oxford| Oxford]] where he was a close companion of Prideaux. A distant cousin of Ann Smiley, he has an affair with her, and this knowledge subsequently becomes widely known. One of the four who ran the double agent codenamed Merlin.
+* Roy Bland – Second in command of London Station to Bill Haydon. Recruited by Smiley at Oxford, he was the top specialist in [[Soviet satellite states]] and spent several years undercover as a left-wing academic in [[the Balkans]] before being instated in the Circus.
+* [[Toby Esterhase]] – He is the head of the [[Acton, London|Acton]] lamplighters, the section of the Circus responsible for surveillance and [[Telephone tapping|wiretapping]]. [[Hungarians|Hungarian]] by birth, Esterhase is an [[anglophile]] with pretensions of being a British gentleman. He was recruited by Smiley as "a starving student in [[Vienna]]."
+* Oliver Lacon – A [[permanent secretary]] in the [[Cabinet Office]]. Civilian overseer of the Circus. A former Cambridge [[Blue (university sport)|rowing blue]]; his father "a dignitary of the Scottish church" and his mother "something noble."<ref>Tinker Tailor Soldier Spy, John le Carré, Sceptre, 2011, p. 36</ref>
+* Mendel – Retired former inspector in the [[Special Branch (Metropolitan Police)|Special Branch]], he assists Smiley during his investigation. Frequently a go-between for Smiley and other members helping him investigate.
+* [[Connie Sachs]] – Former Russia analyst for the Circus, she is forced to retire, and now runs a [[rooming house]] in Oxford. Alcoholic, but with an excellent memory. She is said to have been modelled upon [[Milicent Bagot]].
+* Ricki Tarr – A field agent and presumed defector who supplies information that indicates there is a Soviet mole in the Circus. He was trained by Smiley. Worked for Guillam as one of the scalphunters before going [[AWOL]] in [[Hong Kong]].
+* Sam Collins – a Circus officer deputed by Control to be duty officer on the night Operation Testify was to take place. Later sacked by Percy Alleline for drinking on duty, and became a front of house manager for a London casino.
+* Jerry Westerby – a [[journalist]] occasionally used by the Circus as a postman. He was in Czechoslovakia at the time of Operation Testify and reported that the Russians were waiting for Jim Prideaux a day in advance. Toby Esterhase ridiculed the information and accused Westerby of being a habitual drunkard.
+* Miles Sercombe – The government minister to whom Lacon and the Circus are responsible. A distant cousin of Smiley's wife, he plays a peripheral role in Smiley's investigation. Not highly regarded.
+
+== Jargon ==
+''Tinker Tailor Soldier Spy'' employs spy [[jargon]] that is presented as the authentic insider-speak of British Intelligence. Le Carré noted that, with the exception of a few terms like ''mole'' and ''legend'', this jargon was his own invention.<ref name="Bruccoli">{{cite book |last=Le Carré |first=John |author2=Matthew Joseph Bruccoli |author2-link=Matthew Joseph Bruccoli |author3=Judith Baughman |title=Conversations with John le Carré |publisher=[[University Press of Mississippi]] |year=2004 |location=USA |pages=68–69 |url=https://books.google.com/books?id=jxPWT_Lo5yQC&pg=PA68 |isbn=1-57806-669-7}}</ref> In some cases, terms used in the novel have subsequently entered espionage parlance.<ref name="BBC" /> For example, the terms ''mole'',<ref name="Shapiro">{{cite book |last=Shapiro |first=Fred R. |title=The Yale Book of Quotations |publisher=[[Yale University Press]] |date=30 October 2006 |location=New Haven, CT |url=https://archive.org/details/isbn_9780300107982 |url-access=registration |access-date=13 May 2018 |edition=illustrated |isbn=978-0-300-10798-2 |oclc=66527213 |page=[https://archive.org/details/isbn_9780300107982/page/448 448] |quote=According to the ''Oxford English Dictionary'' "it is generally thought that the world of espionage adopted [the term mole] from Le Carré, rather than vice versa.}}</ref> implying a long-term spy, and ''[[Honeypot (espionage)|honey trap]]'',<ref>{{cite web |last1=Dickson |first1=Paul |title=How authors from Dickens to Dr Seuss invented the words we use every day |url=https://www.theguardian.com/books/2014/jun/17/authors-invented-words-used-every-day-cojones-meme-nerd |work=The Guardian |access-date=13 May 2018 |date=17 June 2014}}</ref> implying a ploy in which an attractive person lures another into revealing information, were first introduced in this novel, and have only subsequently entered general usage.
+
+{| class="wikitable"
+|-
+! Term
+! Definition<ref name="Bruccoli" />
+|-
+| width="150pt" |'''Agent'''
+| An espionage agent or spy; a citizen who is recruited by a foreign government to spy on his own country. This term should not be confused with a member of an intelligence service who recruits spies; they are referred to as intelligence officers or more particularly case officers.
+|-
+| '''Babysitters'''
+| Bodyguards.
+|-
+| '''Burn'''
+| Blackmail.<ref group=Note>'Burn' is also in current use, but is now used to describe [[Burn notice (document)|disavowal]]</ref>
+|-
+| '''Circus'''
+| The novel's name for SIS (Secret Intelligence Service), [[MI6]], which collects foreign intelligence. "Circus" refers to the (fictional) location of its headquarters in [[Cambridge Circus, London]].
+|-
+| '''Coat-trailing'''
+| An officer of one side acting as if he is a likely defector – drinking, complaining about his job – in the hope of attracting a recruitment offer from an enemy intelligence officer, with the object of becoming a double agent.
+|-
+| '''The Competition'''
+| [[MI5]], the Security Service, the UK's internal counter-espionage and counter-terrorism service, which the Circus also calls "The Security Mob".
+|-
+| '''The Cousins'''
+| The US intelligence agencies in general and the [[Central Intelligence Agency|CIA]] in particular.
+|-
+| '''Cut-out'''
+| An intermediary – a person who acts as a go-between for two parties (typically a handler and an agent) who should never meet directly or know each other's identities.
+|-
+| '''Ferrets'''
+| Technicians who find and remove hidden microphones, cameras, etc.
+|-
+| '''Handwriting'''
+| An agent's particular style of espionage.
+|-
+| '''Honey trap'''
+| A sexual blackmailing operation.
+|-
+|-
+| '''Hood'''
+| An agent involved in criminality.
+|-
+| '''Housekeepers'''
+| The internal [[audit]]ors and financial disciplinarians of the Circus.
+|-
+| '''Inquisitors'''
+| Interrogators who debrief Circus [[intelligence officer]]s and [[Defection|defector]]s.
+|-
+| '''Janitors'''
+| The Circus headquarters operations staff, including those who watch doors and verify that people entering secure areas are authorised to do so.
+|-
+| '''Lamplighters'''
+| A section which provides surveillance and couriers.
+|-
+| '''Legend'''
+| A false identity
+|-
+| '''Mailfist job'''
+| An assassination operation. ''Mailfist'' might be the [[Classified information|code word]] for such work or the [[Sensitive Compartmented Information|compartmented information]] concerning the program that performs it.
+|-
+| '''Mole'''
+| An agent recruited long before he has access to secret material, who subsequently works his way into the target government organisation. In his foreword to the 1991 edition, Le Carré discloses that he may have been under the impression "mole" was "current KGB jargon" during his brief stint as an intelligence officer but that he can no longer say for certain; it is possible he actually invented the term himself. [[Francis Bacon]] used the word "mole" in the sense of "spy" in his 1622 ''Historie of the Reigne of King Henry the Seventh'', but Le Carré was not aware of Bacon's work while writing the book – the passage was pointed out to him later by a reader.
+|-
+| '''Mothers'''
+| Secretaries and trusted typists serving the senior officers of the Circus.
+|-
+| '''Neighbours'''
+| The Soviet intelligence services, in particular the [[KGB]] and Karla's fictional "Thirteenth Directorate".
+|-
+| '''The Nursery'''
+| Nickname for the fictional agent-training school and interrogation centre at [[Sarratt]].
+|-
+| '''Nuts and Bolts'''
+| The engineering department who develop and manufacture espionage devices.
+|-
+| '''Pavement artists'''
+| Members of surveillance teams who inconspicuously follow people in public.
+|-
+| '''Persil'''
+| The cleanest security category available, used of questionable foreigners, "Clean as fabric washed in [[Persil]]".
+|-
+| '''Reptile fund'''
+| A [[slush fund]], to provide payment for [[covert operations]]. (Attributed to [[Otto von Bismarck]]<ref>[https://cdnc.ucr.edu/cgi-bin/cdnc?a=d&d=DAC18900730.2.9 Daily Alta California 30 July 1890 — California Digital Newspaper Collection]</ref>)
+|-
+| '''Scalphunters'''
+| Agents who handle assassination, blackmail, burglary, kidnapping; the section was sidelined after Control's dismissal.
+|-
+| '''Sweat'''
+| Interrogate
+|-
+| '''Wranglers'''
+| Radio signal analysts and [[cryptographer]]s; it derives from the term [[Wrangler (University of Cambridge)|wrangler]] used of Cambridge University maths students.
+|}
+
+The television adaptation of ''Tinker Tailor Soldier Spy'' also uses the term "burrower" for a researcher recruited from a university, a term taken from the novel's immediate sequel ''[[The Honourable Schoolboy]]''.
+
+===Moscow Centre===
+'''Moscow Centre''' is a nickname used by [[John le Carré]] for the Moscow central headquarters of the [[KGB]], especially those departments concerned with foreign [[espionage]] and [[counterintelligence]]. It arises from use by Soviet officers themselves ({{Langx|ru|Московский центр|Moskovskiy tsentr}}),<ref>''[https://www.google.ie/books/edition/Z_arkhiviv_VUChK_GPU_NKVD_KGB/xx8jAQAAIAAJ?hl=en&gbpv=0&bsq=%22%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%22%20%D0%9A%D0%93%D0%91 Z arkhiviv VUChK, GPU, NKVD, KGB].''. (2002:70, 293, 354). Ukraine: Nat͡sionalʹna akademii͡a nauk Ukraïny.</ref> and Le Carré likely just used the nickname to gain greater credibility for his books.{{Original research inline|date=April 2026}} 
+
+The part of Moscow Centre most often referred to in Le Carré's novels is the fictional Thirteenth Directorate headed by [[Karla (character)|Karla]], the code name for a case officer who has risen and fallen from political favour several times and was at one point "blown" by the British in the 1950s. Karla and [[George Smiley]] meet while Karla is in prison in Delhi, with Smiley trying to persuade Karla to defect during an interrogation in which Karla gives nothing away. Karla refuses these advances and eventually returns to favour in the [[USSR]], masterminding the Witchcraft/Source Merlin operations supporting the [[mole (espionage)|mole]] Gerald in the Circus. Karla possesses a cigarette lighter given to Smiley by his wife, which he took during Smiley's interrogation of him.{{Original research inline|date=April 2026}}
+
+== Critical response ==
+In a review for ''[[The New York Times]]'' written upon the novel's release in 1974, critic [[Richard Locke (critic)|Richard Locke]] called ''Tinker Tailor Soldier Spy'' "fluently written," noting that "it is full of vivid character sketches of secret agents and bureaucrats from all levels of British society, and the dialogue catches their voices well." He praised the novel's realism, calling the detailing of "the day to day activities of the intelligence service at home and abroad" convincing. He noted that the "scale and complexity of this novel are much greater than in any of Le Carré's previous books," while the "characterisation too has become much richer."<ref name="Locke" />
+
+An article published in in-house [[Central Intelligence Agency]] journal ''Studies in Intelligence'', presumably written by agents under pseudonyms,<ref>{{cite web |last1=Stock |first1=Jon |title=CIA agents use pseudonyms to review spy fiction |url=https://www.telegraph.co.uk/culture/books/10033321/CIA-agents-use-pseudonyms-to-review-spy-fiction.html |website=The Telegraph |access-date=14 May 2018 |date=3 May 2013}}</ref> called it "one of the most enduring renderings of the profession".<ref name="CIA" /> It does question the "organisational compression" involved in the form of a large organisation, which the SIS would be, being reduced to a handful of senior operatives playing operational roles, but admits that this "works very well at moving the story along in print." However, the idea that a major counter-intelligence operation could be run without the knowledge of counter-intelligence professionals, an allusion to Smiley's investigation progressing in an undetected manner, is deemed an "intellectual stretch."<ref name="CIA" />
+
+John Powers of [[NPR]] has called it the greatest spy story ever told, noting that it "offers the seductive fantasy of entering a secret world, one imagined with alluring richness."<ref>{{cite web|last1=Powers |first1=John |title='Tinker, Tailor': The Greatest Spy Story Ever Told |url=https://www.npr.org/2011/11/01/141682602/tinker-tailor-the-greatest-spy-story-ever-told|website=NPR|access-date=13 May 2018|date=1 November 2011}}</ref> Le Carré himself considered the novel to be among his best works.<ref name="observer" />
+
+== Adaptations ==
+=== Television ===
+{{Main|Tinker Tailor Soldier Spy (TV series){{!}}''Tinker Tailor Soldier Spy'' (TV series)}}
+
+A TV adaptation of ''Tinker Tailor Soldier Spy'' was made by the [[BBC]] in 1979. It is a seven-part serial and was released in September of that year. The series was directed by [[John Irvin]], produced by [[Jonathan Powell (producer)|Jonathan Powell]], and stars [[Alec Guinness]] as George Smiley, with [[Ian Richardson]] as Bill Haydon. Ricki Tarr was played by [[Hywel Bennett]]. In the US, syndicated broadcasts and DVD releases compressed the seven-part UK episodes into six,<ref name="The Wall Street Journal 2011-12-02">{{cite news |last=Kung |first=Michelle |url=https://blogs.wsj.com/speakeasy/2011/12/02/tinker-tailor-soldier-spy-miniseries-director-john-irvin-on-the-new-film/ |title='Tinker Tailor Soldier Spy' Miniseries Director John Irvin on the New Film |work=[[The Wall Street Journal]] |date=2 December 2011 |access-date=26 December 2014 |quote=the seven-episode series — which was condensed to six episodes for U.S. audiences}}</ref> by shortening scenes and altering the narrative sequence.
+
+=== Radio ===
+In 1988, [[BBC Radio 4]] broadcast a dramatisation, by Rene Basilico, of ''Tinker Tailor Soldier Spy'' in seven weekly half-hour episodes, produced by John Fawcett-Wilson. It is available as a BBC audiobook in CD and audio cassette formats. Notably, [[Bernard Hepton]] portrays [[George Smiley]]. Nine years earlier, he had portrayed [[Toby Esterhase]] in the television adaptation.
+
+In 2009, BBC Radio 4 also broadcast new dramatisations, by [[Shaun McKenna]], of the eight George Smiley novels by John le Carré, featuring [[Simon Russell Beale]] as Smiley. ''Tinker Tailor Soldier Spy'' was broadcast as three one-hour episodes, from Sunday 29 November to Sunday 13 December 2009, in BBC Radio 4's Classic Serial slot. The producer was [[Steven Canny]].<ref>{{cite news |title=The Complete Smiley |url=http://www.bbc.co.uk/radio4/features/smiley-season |publisher=[[BBC Radio 4]] |date=23 May 2009 |access-date=14 June 2009}}</ref> The series was repeated on [[BBC Radio 4 Extra]] in June and July 2016, and has since been released as a boxed set by the BBC.
+
+=== Film ===
+{{Main|Tinker Tailor Soldier Spy (film){{!}}''Tinker Tailor Soldier Spy'' (film)}}
+
+Swedish director [[Tomas Alfredson]] made a film adaptation in 2011, based on a screenplay by [[Bridget O'Connor]] and [[Peter Straughan]]. The film was released in the UK and Ireland on 16 September 2011, and in the United States on 9 December 2011. It includes a [[cameo appearance]] by Le Carré in the Christmas party scene as the older man in the grey suit who stands suddenly to sing the Soviet anthem. The film received numerous Academy Award nominations, including a nomination for Best Actor for [[Gary Oldman]] for his role as George Smiley. The film also stars [[Colin Firth]] as Bill Haydon, [[Benedict Cumberbatch]] as Peter Guillam, [[Tom Hardy]] as Ricki Tarr, and [[Mark Strong]] as Jim Prideaux.<ref>{{Cite web|title=Tinker, Tailor, Soldier, Spy – review |url=https://www.telegraph.co.uk/culture/film/filmreviews/8766414/Tinker-Tailor-Soldier-Spy-review.html |access-date=2 March 2021 |website=The Telegraph |date=15 September 2011 |language=en-GB}}</ref>
+
+==See also==
+*[[First Chief Directorate]]
+
+== Notes ==
+{{Reflist|group=Note}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Wikiquote}}
+
+'''BBC TV series adaptation (1979)'''
+* [http://www.museum.tv/archives/etv/T/htmlT/tinkertailor/tinkertailor.htm Tinker Tailor Soldier Spy (1979)] - [[Museum of Broadcast Communications]]
+* {{cite web |title=Tinker Tailor Soldier Spy (1979) |work=[[Screen Online]]:[[British Film Institute]] |url=http://www.screenonline.org.uk/tv/id/970065/index.html |url-status=dead |archive-url=https://webarchive.nationalarchives.gov.uk/ukgwa/20090907060958/http://www.screenonline.org.uk/tv/id/970065/index.html |archive-date=7 September 2009 }}
+* {{IMDb title|qid=Q1230632|id=tt0080297|title=Tinker Tailor Soldier Spy (1979)}}
+
+{{John le Carré}}
+{{Authority control}}
+[[Category:1974 British novels]]
+[[Category:1974 English-language novels]]
+[[Category:British spy novels]]
+[[Category:Cold War spy novels]]
+[[Category:Novels set in London]]
+[[Category:Novels set in 1973]]
+[[Category:Fiction about MI6]]
+[[Category:Cold War in popular culture]]
+[[Category:British novels adapted into films]]
+[[Category:Spy novels adapted into films]]
+[[Category:British novels adapted into television shows]]
+[[Category:British novels adapted for radio]]
+[[Category:Novels by John le Carré]]
+[[Category:Hodder & Stoughton books]]

@@ -1,0 +1,161 @@
+{{Short description|2021 British World War II drama film by John Madden}}
+{{Use dmy dates|date=April 2022}}
+{{Use British English|date=January 2026}}
+{{Infobox film
+| name           = Operation Mincemeat
+| image          = Operation Mincemeat.jpg
+| caption        = UK theatrical release poster
+| director       = [[John Madden (director)|John Madden]]
+| producer       = {{Plainlist|
+* [[Charles S. Cohen]]
+* [[Iain Canning]]
+* [[Emile Sherman]]
+* Kris Thykier
+}}
+| screenplay     = [[Michelle Ashford]]
+| based_on       = ''Operation Mincemeat'' by [[Ben Macintyre]]
+| starring       = {{Plainlist|
+* [[Colin Firth]]
+* [[Matthew Macfadyen]]
+*[[James Fleet]]
+* [[Kelly Macdonald]]
+* [[Penelope Wilton]]
+* [[Johnny Flynn (musician)|Johnny Flynn]]
+* [[Jason Isaacs]]
+}}
+| music          = [[Thomas Newman]]
+| cinematography = Sebastian Blenkov
+| editing        = Victoria Boydell
+| studio         = {{Plainlist|
+* [[FilmNation Entertainment]]
+* Cross City Films
+* [[See-Saw Films]]
+* [[Cohen Media Group]]
+* Archery Films
+}}
+| distributor    = {{plainlist|
+* [[Warner Bros. Pictures]] (United Kingdom and Ireland)
+* [[Netflix]] (North and Latin America)
+}}
+| runtime        = 128 minutes<ref>{{Cite web|date=1 June 2021|title=''Operation Mincemeat'' (12) |url=https://www.bbfc.co.uk/release/operation-mincemeat-q29sbgvjdglvbjpwwc01mzaxotg|access-date=23 August 2025|website=[[British Board of Film Classification]]}}</ref>
+| released       = {{Film date|2021|11|5|British Film Festival|2022|4|15|df=y|United Kingdom|2022|5|11|United States}}
+| country        = {{plainlist|
+* United Kingdom
+* United States
+}}
+| language       = English
+| budget         = $6.3 million<ref>{{cite news|url=https://www.the-numbers.com/movie/Operation-Mincemeat-(2022)#tab=summary|title=Operation Mincemat (2022) - Financial Information|website=The Numbers|access-date=2022-11-03}}</ref>
+| gross          = $15.7 million<ref>{{cite web|url=https://www.boxofficemojo.com/title/tt1879016/|title=Operation Mincemeat|website=Box Office Mojo|access-date=2022-08-27}}</ref>
+}}
+
+'''''Operation Mincemeat''''' is a 2021 [[war drama]] film directed by [[John Madden (director)|John Madden]]. It is based upon [[Ben Macintyre]]'s 2010 book of the same name recounting the British [[Operation Mincemeat]] during the [[Second World War]]. The film stars [[Colin Firth]], [[Kelly Macdonald]], [[Matthew Macfadyen]], [[James Fleet]], [[Penelope Wilton]], [[Johnny Flynn (musician)|Johnny Flynn]] and [[Jason Isaacs]]. This was [[Paul Ritter]]'s final film appearance, and was dedicated to his memory.
+
+''Operation Mincemeat'' had its world premiere at the 2021 British Film Festival in Australia, and was released in the United Kingdom on 15 April 2022 by [[Warner Bros. Pictures]]. It was released on [[Netflix]] in North American and South American countries on 11 May 2022. The film received generally positive reviews from critics and grossed $15.7 million worldwide against a $6.3 million budget.
+
+==Plot==
+Lieutenant Commander [[Ewen Montagu]], a [[Jewish]] [[barrister]], remains in England during [[World War II]] while his wife Iris and their children travel to safety in the [[United States]]. Montagu is appointed to the [[Double-Cross System|Twenty Committee]] and takes his secretary, [[Hester Leggatt|Hester Leggett]], with him.
+
+Prime Minister [[Winston Churchill]] has promised the US that the [[Allies of World War II|Allies]] will invade [[Sicily]] by July of that year. Admiral [[John Henry Godfrey|John Godfrey]] suggests that Britain deceive [[Nazi Germany]] into believing the Allies will invade [[Greece]] to prevent a heavy [[Wehrmacht]] presence on Sicily. [[Charles Cholmondeley (British intelligence officer)|Charles Cholmondeley]] proposes an operation from the [[Trout Memo]], which would entail planting false documents on a corpse where German intelligence could find them. Montagu and Cholmondeley plan the operation with Lieutenant Commander [[Ian Fleming]].
+
+The body of a [[vagrant]] named Glyndwr Michael, who died by possible [[Suicide methods#Poisoning|suicidal poisoning]], is obtained and given the false identity of Major [[William Martin (Royal Marines officer)|William Martin]], [[Royal Marines]], with identification papers revealing a detailed backstory. A widowed secretary in the office, Jean Leslie, offers a photo of herself to serve as Martin's fake fiancée, "Pam". Theatre tickets, personal bills and a love letter from "Pam" written by Hester are added for verisimilitude. Cholmondeley has a crush on Jean, but soon realises that Montagu and Jean share romantic feelings. This causes Cholmondeley to grow jealous and occasionally lash out at Montagu. Complications ensue when Michael's sister arrives to claim his body, but she is turned away.
+
+Godfrey suspects that Montagu's brother, [[Ivor Montagu|Ivor]], is a spy for the [[USSR]]. Godfrey incentivises Cholmondeley to spy on Montagu and, in return, Godfrey will locate and return the remains of Cholmondeley's brother, who was killed in action in [[Chittagong]], [[Bengal]]. Cholmondeley reluctantly agrees.
+
+Specialist [[MI5]] driver [[St John Horsfall|St John "Jock" Horsfall]] transports Montagu, Cholmondeley and the corpse to the submarine base at [[Holy Loch]] where it is loaded onto [[HMS Seraph (P219)|HMS ''Seraph'']]. The submarine drops the corpse into the ocean in the [[Gulf of Cádiz]] and it is located by fishermen in [[Huelva]], [[Spain during World War II|Spain]]. The mission is hampered by bad luck, as the Spanish have resisted Nazi influence more than expected. Captain David Ainsworth, the British [[Military attaché|naval attaché]] in [[Madrid]], meets with Colonel Cerruti of the Spanish secret police in one last attempt to get the papers to the Germans. When Martin's personal items are returned to London, a specialist determines the documents have been tampered with, giving the Operation Mincemeat staff hope that Germany retrieved the false information. The team then intercept an [[Enigma machine|encrypted]] communication from [[Alfred Jodl|General Jodl]] who believes the Allies will invade Greece. 
+
+Jean is threatened by Teddy, a waiter at a club the team has frequented, claiming to be a spy for a German [[20 July plot|anti-Hitler plot]]. She tells him that Major Martin was travelling under an alias but the classified information was genuine. After Teddy leaves, Jean informs Montagu and Cholmondeley. They come to believe that Colonel [[Alexis von Roenne]], who controls intelligence in the [[Oberkommando der Wehrmacht|German Army High Command]], sent Teddy to verify information so Roenne could undermine Hitler but they have no way of being sure. Montagu takes Jean to his home for protection, but she accepts a job in [[Special Operations Executive|SOE]] and leaves London.
+
+The [[Allied invasion of Sicily]] proceeds with limited casualties, and a viable beachhead is quickly formed. Cholmondeley admits he received his brother's remains in return for spying on Montagu. Feeling sympathetic and relieved that Operation Mincemeat was a success, Montagu offers to buy Cholmondeley a drink even though it is eight in the morning. The epilogue says that Montagu reunited with Iris after the war, Jean married a soldier, Hester continued as Director of the Admiralty Secretarial Unit and Cholmondeley remained with MI5 until 1952, later married and travelled widely. Major William Martin's identity was revealed to be Glyndwr Michael in 1997 when an epitaph, with his real name, was added to Martin's headstone in Spain.
+
+==Cast==
+<!--- [[WP:CASTLIST]] - cast and order per closing tombstone stand-alone credits, roles per closing credits scroll --->
+{{cast listing|
+* [[Colin Firth]] as [[Ewen Montagu]]
+* [[Matthew Macfadyen]] as [[Charles Cholmondeley (intelligence officer)|Charles Cholmondeley]]
+* [[Kelly Macdonald]] as Jean Leslie
+* [[Penelope Wilton]] as [[Hester Leggatt]]
+* [[Johnny Flynn]] as [[Ian Fleming]]
+* [[Jason Isaacs]] as Admiral [[John Henry Godfrey|John Godfrey]]
+* [[Mark Gatiss]] as [[Ivor Montagu]]
+* [[Hattie Morahan]] as Iris Montagu
+* [[Mark Bonnar]] as [[St John Horsfall|Jock Horsfall]]
+* [[Paul Ritter]] as [[Bentley Purchase]]
+* [[Alex Jennings]] as [[John Cecil Masterman|John Masterman]]
+* [[Simon Russell Beale]] as [[Winston Churchill]]
+* [[James Fleet]] as [[Charles Fraser-Smith]]
+* [[Nicholas Rowe (actor)|Nicholas Rowe]] as Capt David Ainsworth (based on [[Alan Hillgarth]], the naval attaché in Madrid)
+* [[Will Keen]] as Salvador Gomez-Beare (based on British vice-consul Francis Haselden)
+* Charlotte Hamblin as Patricia Trehearne
+* Lorne MacFadyen as Sgt Roger Dearborn and [[William Martin (Royal Marines officer)|William Martin]]
+* [[Rufus Wright]] as Lt [[Bill Jewell]]
+* [[Jonjo O'Neill (actor)|Jonjo O'Neill]] as Teddy
+* [[Ruby Bentall]] as Connie Bukes
+* [[Ellie Haddington]] as Hilda Georgina Cholmondeley}}
+
+In addition, other notable historical figures are briefly included in the film, with [[Alexander Beyer]] as [[Karl-Erich Kühlenthal|Karl Kuhlenthal]], Nico Birnbaum as Colonel [[Alexis von Roenne]] and Pep Tosar as Admiral [[Salvador Moreno Fernández|Salvador Moreno]].
+
+==Production==
+It was announced in May 2019 that the film would be directed by [[John Madden (director)|John Madden]], and [[Colin Firth]] would star.<ref>{{cite web |url=https://deadline.com/2019/05/colin-firth-john-madden-war-operation-mincemeat-filmnation-cannes-1202608707/ |title=Colin Firth To Star In John Madden WWII Story 'Operation Mincemeat'; FilmNation, Cross City & CAA Launch Sales — Cannes |last=Wiseman |first=Andreas |date=7 May 2019 |website=[[Deadline Hollywood]] |access-date=10 January 2020}}</ref> [[Kelly Macdonald]] joined the film in October.<ref>{{cite web |url=https://deadline.com/2019/10/kelly-macdonald-colin-firth-operation-mincemeat-1202766087/ |title='Boardwalk Empire's Kelly Macdonald Joins Colin Firth In WWII Drama 'Operation Mincemeat' |last=N'Duka |first=Amanda |date=22 October 2019 |website=Deadline |access-date=10 January 2020}}</ref> In December, [[Matthew Macfadyen]], [[Penelope Wilton]], [[Johnny Flynn (musician)|Johnny Flynn]], [[Tom Wilkinson]], [[Hattie Morahan]], [[Simon Russell Beale]], [[Paul Ritter (actor)|Paul Ritter]] and [[Mark Gatiss]] were added to the cast.<ref>{{cite web |url=https://deadline.com/2019/12/operation-mincemeat-matthew-macfadyen-penelope-wilton-johnny-flynn-tom-wilkinson-join-wwii-drama-1202802275/ |title='Operation Mincemeat': Matthew Macfadyen, Penelope Wilton, Johnny Flynn & Tom Wilkinson Join WWII Drama |last=Wiseman |first=Andreas |date=6 December 2019 |website=Deadline |access-date=10 January 2020}}</ref> [[Jason Isaacs]] was announced as part of the cast in March 2020.<ref>{{cite web|url=https://deadline.com/2020/03/jason-isaacs-star-icbs-drama-pilot-good-sam-1202872378/|publisher=[[Deadline Hollywood]]|title=Jason Isaacs To Star In CBS Drama Pilot 'Good Sam'|first=Nellie|last=Andreeva|date=2 March 2020|access-date=8 April 2022}}</ref>
+
+[[Principal photography]] began in December 2019 between [[London]] and [[Spain]].<ref>{{cite web|url=https://cineuropa.org/en/newsdetail/382630/|title=John Madden ready to shoot Operation Mincemeat|website=Cineuropa|first=Davide|last=Abbatescianni|date=10 December 2019|access-date=19 December 2019}}</ref>
+Filming locations include a battle scene at Saunton Beach in [[North Devon]] in February 2020 and a scene in [[Málaga]] in March 2021.<ref>{{Cite web|date=4 March 2021|title=Netflix y Warner se reparten el estreno del último gran rodaje internacional de Málaga|url=https://www.diariosur.es/culturas/cine/netflix-warner-reparten-20210304151531-nt.html|access-date=5 March 2021|website=Diario Sur|language=es}}</ref>
+
+== Historicity ==
+
+Although the main thrust of the film is historically accurate, the filmmakers made some omissions and additions that were not in MacIntyre's book, including the creation of a fictional sub-plot involving a love triangle between Montagu, Cholmondeley and Leslie.<ref>{{Cite web |last=Della Cava |first=Marco |date=11 May 2022 |title=Fact-checking Netflix's 'Operation Mincemeat': Was James Bond's creator really involved? |url=https://www.usatoday.com/story/entertainment/movies/2022/05/11/operation-mincemeat-netflix-movie-fact-check/9721384002/ |access-date=2022-05-19 |website=[[USA TODAY]] |language=en-US}}</ref> As well, in real life the false love letters for Operation Mincemeat may or may not have been written by [[Hester Leggatt]] (whose last name was actually Leggatt not Leggett); according to [[Ben Macintyre]] these were written by Leggatt, but [[Denis Smyth]] identifies the author as [[Paddy Ridsdale|Paddy Bennett, later Lady Ridsdale]], who claimed she had written them.<ref>{{cite book|last=Macintyre|first=Ben|author-link=Ben Macintyre|title=Operation Mincemeat|publisher=Bloomsbury|year=2010|location=London|isbn=978-1-4088-0921-1|url-access=registration|url=https://archive.org/details/operationminceme0000maci}}</ref><ref>{{cite book|last=Smyth|first=Denis|author-link=Denis Smyth|title=Deathly Deception: The Real Story of Operation Mincemeat|publisher=Oxford University Press|year=2010|location=London|isbn=978-0-19-923398-4}}</ref>
+
+==Release==
+In February 2021, [[Warner Bros.|Warner Bros. International]] acquired the distribution rights to the film in the UK, Republic of Ireland, France, Germany, Spain, Italy and Benelux.<ref name=":0">{{cite web|url= https://deadline.com/2021/03/netflix-colin-firth-operation-mincemeat-deal-matthew-macfadyen-kelly-macdonald-efm-1234704769/|title= Netflix Strikes $15M North America & Lat Am Deal For Colin Firth WWII Movie 'Operation Mincemeat' — EFM|website=Deadline Hollywood|first=Andreas|last=Wiseman|date=2 March 2021|access-date=2 February 2021}}</ref> The film had its world premiere at the 2021 British Film Festival in Australia,<ref>{{cite web|url=https://britishfilmfestival.com.au/films/operation-mincemeat|title=Operation Mincemeat|work=British Film Festival|access-date=6 February 2022|archive-date=31 March 2022|archive-url=https://web.archive.org/web/20220331024606/https://britishfilmfestival.com.au/films/operation-mincemeat|url-status=dead}}</ref> and was released in cinemas on 15 April 2022.<ref>{{cite web|url=https://www.hollywoodreporter.com/movies/movie-news/warner-bros-postpones-colin-firth-operation-mincemeat-britain-omicron-1235062171/|title=Warner Bros. Postpones U.K. Release of Colin Firth WWII Drama ''Operation Mincemeat'' as Omicron Soars (Exclusive)|date=14 December 2021|first=Alex|last=Ritman|website=[[The Hollywood Reporter]]|access-date=14 December 2021}}</ref> [[Netflix]] purchased the rights to the film in North and Latin America, and it was released on the streaming service in those territories on 11 May 2022.<ref name=":0"/>
+
+==Reception==
+===Box office===
+''Operation Mincemeat'' has grossed $6,936,873 in the [[United Kingdom]] and a worldwide total of $15,710,164.<ref>{{cite web|url=https://www.boxofficemojo.com/title/tt1879016/|title=Operation Mincemeat|website=Box Office Mojo|access-date=2024-05-20}}</ref>
+
+===Critical response===
+On the review aggregator website [[Rotten Tomatoes]], 83% of 115 critics' reviews are positive, with an average rating of 6.6/10. The website's critical consensus reads, "If its fact-based story proves more fascinatingly outlandish than it's presented here, ''Operation Mincemeat'' remains an engaging and well-acted wartime drama."<ref>{{cite Rotten Tomatoes|type=m|id=operation_mincemeat|title=Operation Mincemeat|access-date=August 5, 2026}}</ref> [[Metacritic]], which uses a weighted average, assigned the film a score of 65 out of 100 based on 27 critics, indicating "generally favorable reviews".<ref>{{cite Metacritic|type=movie|id=operation-mincemeat|title=Operation Mincemeat|access-date=May 10, 2022}}</ref>
+
+Christy Lemire, writing for RogerEbert.com, assigned the film a three out of four, stating that "The story itself is so absurd and is told with enough surprises and dry humor that it's constantly engaging."<ref>{{cite web|url=https://www.rogerebert.com/reviews/operation-mincemeat-movie-review-2022|title=Operation Mincemeat|website=RogerEbert.com|access-date=2024-05-20}}</ref> Stefan Pape of [[Common Sense Media]], giving it four out of five, praises director John Madden and says "This drama—based on real events—is such a brilliantly cinematic story, it almost feels as if it would have been impossible to get wrong. That said, Operation Mincemeat still required an accomplished, deft hand to bring it to life, and do it the justice it deserves. Thankfully director John Madden more than delivers."<ref>{{cite web|url=https://www.commonsensemedia.org/movie-reviews/operation-mincemeat|title=Operation Mincemeat|website=Common Sense Media|access-date=2024-05-20}}</ref>
+
+''[[The Guardian]]''{{'}}s [[Peter Bradshaw]] gave it a mixed review of three out of five, praising the performances but criticising it as "another of the 'home front wartime' Britfilms". He goes on to call the film "watchable enough, but [it] perhaps can't find a fictional way into the stranger-than-fiction outrageousness of the scheme itself".<ref>{{cite news|url=https://www.theguardian.com/film/2022/apr/13/operation-mincemeat-review-colin-firth-heads-starry-cast-in-wartime-spy-caper|title=Operation Mincemeat review – Colin Firth heads starry cast in wartime spy caper|website=The Guardian|date=13 April 2022 |access-date=2024-05-20 |last=Bradshaw |first=Peter |author-link=Peter Bradshaw}}</ref>
+
+==See also==
+*''[[The Man Who Never Was]]'' – 1956 film based on [[Ewen Montagu]]'s [[The Man Who Never Was (book)|book of the same name]] about Operation Mincemeat
+
+* '' [[Operation Mincemeat (musical)]]'' – musical based on the historical event.
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{IMDb title|1879016}}
+{{Operation Mincemeat}}
+{{John Madden}}
+
+[[Category:Cultural depictions of Winston Churchill]]
+[[Category:2021 films]]
+[[Category:2021 drama films]]
+[[Category:British historical drama films]]
+[[Category:British war drama films]]
+[[Category:Films directed by John Madden]]
+[[Category:Films produced by Emile Sherman]]
+[[Category:Films produced by Iain Canning]]
+[[Category:Films scored by Thomas Newman]]
+[[Category:Films set in 1943]]
+[[Category:Films set in Andalusia]]
+[[Category:Films set in London]]
+[[Category:Films set in Madrid]]
+[[Category:Films set in Scotland]]
+[[Category:Films set in Sicily]]
+[[Category:Films shot in London]]
+[[Category:Films shot in Spain]]
+[[Category:FilmNation Entertainment films]]
+[[Category:See-Saw Films films]]
+[[Category:World War II films based on actual events]]
+[[Category:Operation Mincemeat]]
+[[Category:2021 English-language films]]
+[[Category:2021 British films]]
+[[Category:Films about intelligence agencies]]
+[[Category:Films about the Royal Navy]]
+[[Category:English-language war drama films]]
+[[Category:English-language historical drama films]]
+[[Category:Warner Bros. films]]

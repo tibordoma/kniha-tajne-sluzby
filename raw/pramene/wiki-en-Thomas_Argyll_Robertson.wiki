@@ -1,0 +1,25 @@
+{{Short description|Scottish MI5 intelligence officer}}
+{{Distinguish|B. A. Robertson}}
+{{Use dmy dates|date=April 2022}}
+'''Thomas Argyll Robertson''' {{post-nominals|country=GBR|OBE}} (27 October 1909 – 10 May 1994), known as "'''Tommy'''" or by his initials as "'''TAR'''", was a [[Scotland|Scottish]] [[MI5]] [[intelligence officer]] who headed MI5's B1(a) section during the [[Second World War]] a critical component of the  [[Double-Cross System|"Double-Cross" ("XX")]] [[disinformation]] campaign against the German intelligence services, by using a network of controlled double agents. These agents would be critical in the success of Allied strategic deception, such as [[Operation Fortitude]] and [[Operation Mincemeat]].<ref>{{cite web |last1=West |first1=Nigel |title=BBC - History - World Wars: Double Cross - MI5 in World War Two |url=https://www.bbc.co.uk/history/worldwars/wwtwo/mi5_ww2_01.shtml |website=www.bbc.co.uk |access-date=27 October 2026}}</ref> The disinformation campaigns were successful in persuading the Germans that the invasions of [[Sicily]] (1943) and [[Normandy]] ([[D-Day]]) (6 June 1944) were going to occur elsewhere.<ref>{{cite web |last1=College |first1=Kings |title=ROBERTSON, Lt Col Thomas Argyll (1909-1994) - AIM25 - AtoM 2.8.2 |url=https://atom.aim25.com/index.php/robertson-lt-col-thomas-argyll-1909-1994-2 |website=atom.aim25.com |access-date=26 October 2026}}</ref>
+
+Earlier in 1936, Robertson oversaw the interception of telephone calls of [[Edward VIII]], in which capacity he was the first to learn of the king's decision to [[abdicate]].<ref>{{cite web |last1=Stanford |first1=Peter |title=Why did King George V ask MI5 to spy on his family? |url=https://www.telegraph.co.uk/men/the-filter/did-king-george-v-ask-mi5-spy-family/ |website=The Telegraph |access-date=27 October 2026 |date=2 April 2017}}</ref>
+
+He was educated at [[Charterhouse School]] and [[Royal Military Academy Sandhurst|Royal Military Academy]], Sandhurst. In 1929 he was commissioned into Seaforth Highlanders<ref>{{cite web |title=The London Gazette |url=https://www.thegazette.co.uk/London/issue/33530/page/5645 |website=The Gazette |access-date=27 October 2026 |language=en}}</ref>; and joined MI5 in the 1930s.<ref>{{cite web |last1=Pryce |first1=Mike |title=It’s just not cricket! The spy at heart of the abdication |url=https://www.worcesternews.co.uk/news/9514266.its-just-not-cricket-the-spy-at-heart-of-the-abdication/ |website=Worcester News |access-date=27 October 2026 |language=en |date=6 February 2012}}</ref> On 2 June 1944 he was awarded the OBE for his war service.<ref>{{cite web |title=The London Gazette |url=https://www.thegazette.co.uk/London/issue/36547/supplement/2669 |website=The Gazette |access-date=27 October 2026 |language=en}}</ref>
+
+== References ==
+{{Reflist}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Robertson, T. A.}}
+[[Category:Officers of the Order of the British Empire]]
+[[Category:1909 births]]
+[[Category:1994 deaths]]
+[[Category:MI5 personnel]]
+[[Category:Double-Cross System]]
+[[Category:Abdication of Edward VIII]]
+
+
+{{Scotland-bio-stub}}
+{{Espionage-bio-stub}}

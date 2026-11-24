@@ -146,3 +146,57 @@
 ## [2026-11-19] kontrola | Časť II – posledné rozhodnutia autora
 - Tabuľka 6.1 „Ľudia Ochrany“ (Račkovskij, Harting, Zubatov, Gapon, Azef, Malinovskij, Bogrov); vypustené mená Andrejuškin, Gordijevskij, Kalugin (kap. 6) a Scott (kap. 5). Pramene: wiki-en Rachkovsky, Zubatov, Gapon; CIA Fischer (Harting).
 - drift.md: body 6 – 9 a doplnky 3 – 5; rozhodnutia.md: tri záznamy z 2026-11-19.
+
+## [2026-11-19] kapitola | Kap. 9 Enigma – začiatok Časti III
+- Autor poslal 5 AI ilustrácií a „pokračuj“; schválil tretí typ etalónu (dokumentárny 20. storočia, kandidát kap. 7 po schválení) – rozhodnutia.md, CLAUDE.md.
+- Rešerš: Wikipédia en (Enigma, Rejewski, Różycki, Zygalski, Biuro Szyfrów, Schmidt + de/fr, Bertrand, Cryptanalysis of the Enigma, bomba, listy, Bletchley, Bombe, Turing, Welchman, Knox, Batey, Matapan, U-110, U-559, Ultra, Scherbius, PC Bruno, filmy, Centrum Enigmy), web (Verviers). wiki: pramene/kap09, osoby, pripady/pyry-1939, technika/enigma.
+- typst: ch09.typ, ch09-schemy.typ, main.typ (#part Vojna mozgov); mapa 9.1, fotky z Commons (licencie v raw/licencie), simulácia Enigmy pre schému a úlohu 9.1. Kniha 189 strán, bez varovaní.
+
+## [2026-11-19] sadzba | „l“ v mapách v Adobe Readeri
+- Autor poslal screenshot (hrubé „l“ v pláne Viedne). Oprava: nastroje/oprav_svg.py (bod navyše v obdĺžnikových glyfoch), napojená na Mapa.uloz a graf frekvencie; prepísaných 12 SVG. Zápis v wiki/obrazky/zdroje.md.
+
+## [2026-11-19] kapitola | Kap. 10 Umenie klamu napísaná
+- typst/kapitoly/ch10.typ (≈ 4 800 slov), include v main.typ. Preklad bez varovaní, kniha 203 strán. Fakty preverené proti raw/pramene (opravy a vypustenia v kap-10 „Ako je napísaná“). Kontrola drift (3, 5, 6, 8, 9) a opakovaní. Poslané: ch10.typ, main.typ, dve mapy.
+
+## [2026-11-19] rozhodnutia + obrázky | Kap. 7 etalón, fotografie kap. 10
+- Autor schválil kap. 7 ako etalón tretieho typu (CLAUDE.md, rozhodnutia.md), prijal kap. 9 a 10; kontrola 7 rolí až po celej Časti III; oprava „l“ v Adobe Readeri potvrdená.
+- Kap. 10: päť fotografií z Commons (Pujol, preukaz „majora Martina“, Montagu a Cholmondeley, maketa tanku, falošná libra), licencie overené. Kniha 205 strán, bez varovaní.
+
+## [2026-11-20] plán | Kap. 11 Dielne pána Q a ženy v teréne
+- Autor schválil plán a poslal 5 AI ilustrácií (typst/obrazky/ch11/11-10 až 11-14; poznámky k drobnostiam v stránke kapitoly). Rešerš: pramene v raw/pramene (SOE, OSS, Station IX, Welrod, Welbike, potkany, Paraset, Fraser-Smith, Hutton, Lovell, Marks, básňový kľúč, Englandspiel, Hallová, Noor, Atkinsová, Szabová, Gulovičová + zhrnutie CIA/JVL, A Call to Spy). Nové stránky: kap-11, organizacie/soe-oss, technika/dielne-soe-mi9, technika/basnovy-kluc, pripady/englandspiel-1942, pripady/misia-dawes-1944, osoby/noor-inayat-khan, osoby/virginia-hall, pramene/kap11-pramene.
+
+## [2026-11-20] kapitola | Kap. 11 Dielne pána Q a ženy v teréne napísaná
+- typst/kapitoly/ch11.typ + ch11-schemy.typ, include v main.typ, helm2005 v literatura.bib. Mapa 11.1, 5 fotografií z Commons (licencie v raw/licencie/11-0*), Welbike nestiahnutý (429). Preklad bez varovaní, kniha 227 strán. Fakty preverené proti raw/pramene, opravy v kap-11 „Ako je napísaná“. nastroje/wikimedia.py: pri chybe sťahovania už neostane prázdny súbor.
+
+## [2026-11-20] kapitola | Kap. 12 Československý odboj napísaná
+- Autor schválil plán a poslal 5 AI ilustrácií (poznámky v stránke kapitoly). Rešerš: Moravec, Thümmel (cs), Morávek, Balabán, Mašín, Anthropoid (en, cs), Gabčík (sk), Kubiš, Heydrich, Čurda, Lidice, Ležáky, Bartoš, Libuše, Potůček, Gorazd, film Anthropoid. Nové stránky: kap-12, osoby/moravec, osoby/thummel-a54, organizacie/traja-krali, pripady/anthropoid-1942, pramene/kap12-pramene.
+- typst/kapitoly/ch12.typ, mapa 12.1, fotografie z Commons (licencie v raw/licencie/12-0*). Preklad bez varovaní.
+
+## [2026-11-20] kapitola | Kap. 13 Tichomorie napísaná – Časť III hotová
+- Autor schválil plán (bez medzitým u nás), poslal 4 AI ilustrácie (HYPO sa nevygenerovalo). Rešerš: Sorge, Ozaki, Purpur (typ B), Magic, Pearl Harbor (mýtus), HYPO, Rochefort, Midway, JN-25, Vengeance, Friedman, Grotjanová, navajskí radisti (+ abeceda z CIA podľa slovníka US Navy 1945), Windtalkers. Nové stránky: kap-13, osoby/sorge, technika/purpur-magic, pripady/midway-1942, pripady/navajski-radisti, pramene/kap13-pramene.
+- typst/kapitoly/ch13.typ, mapa 13.1, 2 fotografie z Commons; kniha 259 strán, bez varovaní. Ďalší krok podľa autora: nezávislá kontrola celej Časti III (kap. 9 – 13) – na pokyn autora.
+
+## [2026-11-20] kontrola | Časť III (kap. 9 – 13): 7 nezávislých rolí, opravy A
+- Správy wiki/kontroly/cast-3-*.md, prehľad [[kontroly/cast-3-prehlad]]. Úlohy 9.1, 11.1, 13.1 a schémy bez chyby.
+- Urobené opravy A v ch09 – ch13 (+ ch08 Thomson, spojka pred tučným textom v ch02, ch26, predhovore), styl.typ (delenie), main.typ, 5 máp; wiki: anthropoid (7 parašutistov, Ata 21, „jediný atentát“), kap09-pramene (Richelson). Kniha 259 strán, bez varovaní.
+- Rozhodnutie autora: počet AI ilustrácií podľa kapitoly (rozhodnutia.md). Body B (27) čakajú na autora.
+
+## [2026-11-20] kontrola | Časť III: body B podľa autora
+- Rešerš do wiki (anthropoid, englandspiel, misia-dawes, sorge, navajski-radisti, purpur-magic, kap10/12/13-pramene); nové pramene v raw/ (Glyndwr Michael, Latchmere, Bad Nenndorf, Giskes, Marie Moravcová, Heydrichiáda, Atentát, Vyhlazení Lidic, Munich Agreement, Gabčíkovo, POHG, nl Englandspiel, Chester Nez, Code talker, Yotoku Miyagi).
+- Prepísané ch09 – ch13 (+ heslá služieb v ch05 – ch08), nová schéma ch13-schemy.typ, 6 položiek v literatura.bib; Stuartovná a radista v celej knihe. Kniha 259 strán, bez varovaní.
+- Nedoplnené: Váh na mape 12.1 (OSM nedostupné), četníci pri Lidiciach a popretie rozkazu námornou pechotou (bez prameňa), Folletova Ihla (na autorovi).
+
+## [2026-11-20] lint | Wiki Častí I – III
+- Odkazy a index v poriadku; opravené fakty po starom (McCarthy, Mijagi, Welrod, prepojovacia doska, Redl, Stuartovná), stavy kapitol 2 – 13 v stránkach a indexe, doplnené riadky „Súvisiace stránky“ a odkazy späť. Správa [[kontroly/lint-2026-11-20]]. Text knihy bez zmien.
+
+## [2026-11-22] kapitola | Kap. 14 Atómoví špióni a Venona napísaná – Časť IV sa začala
+- Autor schválil plán a poslal 3 AI ilustrácie. Rešerš: Gouzenko, Fuchs, Gold (FBI Famous Cases – Santa Fe, Jell-O), Hall, Koval, Greenglass, Nunn May, Venona (Grabeelová, Gardner, Lamphere, Weisband), Rosenbergovci, RDS-1, sovietsky program, Jáchymov, Oppenheimer; nové stránky wiki pripady/gouzenko-1945, atomova-spionaz, rosenbergovci, technika/venona, pramene/kap14-pramene.
+- typst/kapitoly/ch14.typ, #part Studená vojna v main.typ, mapa 14.1, 5 fotografií z Commons (2 ako náhľady 500 px pre 429), úloha 14.1 prepočítaná. Kniha 277 strán, bez varovaní.
+
+## [2026-11-23] kapitola | Kap. 15 Cambridgeská päťka napísaná
+- Autor poslal 3 AI ilustrácie (plán schválený). Rešerš: Philby, Maclean, Burgess, Blunt, Cairncross, Deutsch, Modin, Volkov, Elliott, Golicyn, Straight, Albánsko, le Carré, Blake; list veľvyslanectva v Bejrúte z 28. 1. 1963 (The National Archives) prepísaný do raw. Nové stránky wiki: organizacie/cambridgeska-patka, osoby/philby, pripady/volkov-1945, pripady/utek-1951, pramene/kap15-pramene.
+- typst/kapitoly/ch15.typ, include v main.typ, mapa 15.1, 4 fotografie z Commons (cez Special:FilePath pre 429), styl.typ (nedeliteľné mená). V kap. 14 opravené zhrnutie (Gardner). Kniha 295 strán, bez varovaní.
+
+## [2026-11-23] doplnok | Filmové rámčeky v kap. 10, 12, 15; AI 16-12 nová
+- Na pokyn autora doplnené filmy tam, kde sa hodia: kap. 10 Operácia Mincemeat (2021) + Muž, ktorý nikdy nežil (1956); kap. 12 Atentát (1964) pridaný do rámčeka Anthropoid; kap. 15 Cambridge Spies (2003) a A Spy Among Friends (2022). Kap. 1 a 4 bez filmu (nijaký vhodný). Kap. 16 dostane Most špiónov (2015).
+- AI 16-12 vymenená (opravené strany výmeny, Powers 32-ročný).
