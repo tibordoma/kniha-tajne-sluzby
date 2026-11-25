@@ -29,7 +29,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 14. Atómoví špióni a Venona ✔ napísaná
 15. Cambridgeská päťka (📖 le Carré: Jeden musí z kola von) ✔ napísaná
 16. Berlín – tunel, Glienický most a múr (📖 le Carré: Ten, kto prišiel z chladu) ✔ napísaná
-17. ★ Ilegáli – špióni s cudzím životom: Abel, Lonsdale, Anna Chapmanová, výmeny 2010 a 2024
+17. ★ Ilegáli – špióni s cudzím životom: Abel, Lonsdale, Anna Chapmanová, výmeny 2010 a 2024 ✔ napísaná
 18. Za železnou oponou – ŠtB a Stasi: Akcia Kameň, Asanácia, pachové konzervy, Romeovia Markusa Wolfa ★
 19. Krtkovia – Penkovskij, Gordijevskij a útek Pimlico, Ames, Hanssen (📖 Clancy: Kardinál z Kremľa)
 20. ★ Mossad – Eichmann, Boží hnev, Lillehammer (📖 Forsyth: Spis Odessa)

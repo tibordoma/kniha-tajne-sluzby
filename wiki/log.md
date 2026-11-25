@@ -204,3 +204,7 @@
 ## [2026-11-25] kapitola | Kap. 16 Berlín: tunel, Glienický most a múr napísaná
 - Autor poslal 3 AI ilustrácie (16-12 opravená). Rešerš: operácia Gold (en, de, článok CIA Engineering the Berlin Tunnel – PDF v raw/pramene/cia), Harvey, Blake, múr, Checkpoint Charlie, Teufelsberg, Spojenecké múzeum, Glienický most, Abel – Powers – Pryor – Donovan, Ščaranskij, Koecher, le Carré, Most špiónov. Nové stránky: pripady/operacia-gold, pripady/glienicky-most, osoby/blake, pramene/kap16-pramene.
 - typst/kapitoly/ch16.typ a ch16-schemy.typ, include v main.typ, mapa 16.1 z OSM (BBBike Berlin.osm.pbf, nastroje/osm_berlin.py, mapa_ch16_berlin.py), 5 fotografií, styl.typ (nedeliteľné mená). Kniha 315 strán, bez varovaní.
+
+## [2026-11-25] kapitola | Kap. 17 Ilegáli napísaná
+- Autor schválil plán (dutý nikel: príbeh tu, technika v kap. 24) a poslal 3 AI ilustrácie. Rešerš: Hollow Nickel, Häyhänen, Abel/Fisher, Molodyj, Portlandská sieť, Cohenovci, Wynne, Mŕtva sezóna, Illegals Program, Chapmanová, Skripaľ, Ankara 2024, Krasikov, Dulcevovci (výťah z vyhľadávania – raw/pramene/dulcevovci-2024.txt), The Americans, Guillaume. Stránky FBI nedostupné (403). Nové stránky: osoby/abel, pripady/portland-1961, pripady/ilegali-2010-2024, pramene/kap17-pramene.
+- typst/kapitoly/ch17.typ, include v main.typ, mapa 17.1, 4 fotografie, styl.typ (nedeliteľné mená). Kniha 327 strán, bez varovaní.

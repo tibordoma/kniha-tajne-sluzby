@@ -1,6 +1,6 @@
 # Kapitola 17 – Ilegáli: špióni s cudzím životom
 
-**Stav:** plán schválený 2026-11-25 (autor poslal 3 AI ilustrácie); rešerš prebieha.
+**Stav:** napísaná 2026-11-25, čaká na posúdenie autorom (plán schválený 2026-11-25).
 **Súbor:** typst/kapitoly/ch17.typ
 **Časť:** IV – Studená vojna: ľudia a služby.
 **Typ / etalón:** dokumentárny príbeh 20. storočia → kap. 7.
@@ -19,3 +19,12 @@ Prvky: ako to funguje (legenda ilegála), karta agenta (Abel), mýtus (Chapmanov
 Rozhodnutie autora: dutý nikel – príbeh tu, technika v kap. 24.
 AI (3): 17-10 rozbitá minca (scéna), 17-11 ateliér v Brooklyne, 17-12 výmena vo Viedni 2010.
 Poznámky k AI: 17-10 – minca s profilom Washingtona (štvrťdolár), nikel má Jeffersona – overiť, ako vyzeral dutý nikel; 17-11 – slúchadlá moderného tvaru, inak v poriadku; 17-12 – ruské lietadlo s pruhmi trikolóry, kopce za letiskom (Schwechat leží na rovine) – popis „Ako to mohlo vyzerať“.
+
+## Ako je napísaná (2026-11-25)
+Podkapitoly: Dutý nikel · Muž z Newcastlu · Ako sa rodí ilegál · Lonsdale a dom v Ruisline · Duchovia z predmestia · Deti z Ľubľany. Okolo 4 000 slov textu.
+Prvky: scéna (Bozart 22. 6. 1953), mapa 17.1 (Abelova cesta 1948 a miesta výmen, nastroje/mapa_ch17_ilegali.py), 3 AI, fotografie (dutý nikel a mikrofilm – FBI; Abel a Molodyj so Semičastným 1964 – RIA Novosti CC BY-SA; Lonsdale 1961 – PD-US-no notice), slovník „ilegál“, karta agenta Fisher („Mark“), ako to funguje (legenda ilegála: doklady mŕtvych, usadzovanie, spojenie), medzitým (Fisher cez Československo 1948, Molodyj s manželkou v Prahe), mýtus (Chapmanová), film-box (The Americans), Mŕtva sezóna v texte, na cestách (Donskoj cintorín, Samara), na zamyslenie (deti ilegálov), zhrnutie. Schéma legálnej a ilegálnej rezidentúry vynechaná – výklad stačí v rámčeku.
+Overené a opravené: Bozart 14 rokov, správa v nikli bezcenná (uvítací list), 4 000 USD v izbe, dierka v slučke písmena R, Molodého zatknutie pri Old Vic (Molody-wiki: Waterloo Bridge), Krogerovci novozélandské pasy, Chapmanová internetová realitná firma, Skripaľ „dôstojník“ (nie plukovník – v raw nie), Kleiner Tiergarten. Vypustené: hlučné hádky „počuli susedia“, cestovná kancelária Jenningsovcov, Frankfurt pri Guillaumeovi, dátum rozsudku Dulcevovcov, „nevedeli po rusky“. Príbeh detí Dulcevovcov uvedený ako verzia Kremľa (rozpor s The Insider).
+Poznámky k AI: 17-10 – na minci profil Washingtona (dutý nikel mal Jeffersona) a chlapec 14-ročný; 17-11 – slúchadlá moderného tvaru; 17-12 – kopce za letiskom, ruská trikolóra na lietadle.
+Most von → kap. 18: Guillaumeovci 1956 na Západ na rozkaz Stasi, Brandt 1974; otázka o HVA a ŠtB.
+
+**Súvisiace stránky:** [[osoby/abel]], [[pripady/portland-1961]], [[pripady/ilegali-2010-2024]], [[pramene/kap17-pramene]]

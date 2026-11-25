@@ -100,6 +100,7 @@
 #include "kapitoly/ch14.typ"      // Atómoví špióni a Venona: Gouzenko, Fuchs, Gold, Hall, Rosenbergovci
 #include "kapitoly/ch15.typ"      // Cambridgeská päťka: Philby, Maclean, Burgess, Blunt, Cairncross
 #include "kapitoly/ch16.typ"      // Berlín: tunel (operácia Gold), Blake, múr, Glienický most
+#include "kapitoly/ch17.typ"      // Ilegáli: Abel, Lonsdale a Krogerovci, Illegals Program 2010, Ankara 2024
 
 // Časť IV sa píše (Časti I -- III sú hotové). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
