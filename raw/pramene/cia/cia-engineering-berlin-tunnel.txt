@@ -1,0 +1,802 @@
+ 
+  
+ 
+ n
+m
+  
+ 
+The tunnel was 
+1,476 feet in length and 
+consumed 125 tons of 
+steel liner plate and 
+1,000 cubic yards of 
+grout . . . This was not 
+a small operation! 
+“
+” 
+Turning a Cold War Scheme into Reality 
+Engineering the Berlin Tunnel 
+G 
+The author of this article served  in 
+the CIA Directorate of  Operations. 
+The article, originally classified, 
+appeared in  Studies 48, 2 (2004). It  
+was reviewed and portions redacted  
+for declassification by the Historical  
+Collections Division of the 
+Information Management Staff. 
+Fifty years ago, the  CIA 
+embarked on a project to inter-
+cept Soviet and East  German  
+messages transmitted via 
+underground cable. Intelli-
+gence was collected to 
+determine the best place to hit 
+the target, and then concrete 
+planning for  a new collection  
+site was begun. 
+Early in 1951 when I was work-
+ing in the Engineering Divisio
+of the Of fice of  Communica-
+tions,  I received a message fro
+some people in  the office of the
+Deputy Director of  Plans—spe-
+cifically the chief of Foreign  
+Intelligence/Staff D (FI/D), and
+a member of  his team—request
+ing a meeting. The meeti
+ng 
+was short.  The only  q
+uestion 
+they asked was whether a tun-
+nel could be  dug in secret. My  
+reply was that  one could dig a  
+tunnel anywhere, but to build 
+one in secret would depend  on  
+its size, take more time, and 
+cost more  money. After the 
+meeting, I was transferred to  
+FI/D. Thus began planning for  
+the construction of the Berlin 
+Tunnel. 
+1 
+-
+We started building the tunnel  
+in August 1954 and  completed  
+it  in February 1955. It was  
+1,476 feet in length; 3,100 tons  
+of soil wer e removed; 125 tons  
+of steel liner plate and 1,000 
+1 Staff D was a SIGINT component. 
+cubic yards of grout were con-
+sumed. This was not a small 
+operation! 
+Debate has swirled around  the 
+net intelligence value  of the 
+operation.   But the completion  
+of this demanding p
+roject— 
+accomplished in secret and 
+under exacting conditions—is a  
+tribute to the resourcefulness 
+and expertise of an outstand-
+ing team  of professionals. 
+2
+Learning as We Went 
+Prior to this project, my tunnel  
+experience was  limited to sev-
+eral night-shift visits to the  
+Brooklyn-Battery Tunnel  as a 
+student civil  engineer. Con-
+structed in 1948 and  somewhat  
+unique, the tunnel extended  
+from Battery Park in  lower 
+Manhattan to South Brooklyn.  
+It was designed for two 18-foot  
+bores, which  were mostly 
+blasted and drilled in  solid 
+rock. The  East River crossing 
+presented a problem, however.  
+2 Accounts of the tunnel project covering its 
+conception and execution, its compromise by  
+British spy George Blake, and Moscow’s delay in  
+closing it down include: David C. Martin,  
+Wilderness of  Mirrors (New York:  Harper & Row,  
+1980); Peter Grose,  Gentleman Spy: The Life of  
+Allen Dulles (New York: Houghton Mifflin  
+Company, 1994); David E. Murphy, Sergei A.  
+Kondrashev, and George Bailey,  Battleground  
+Berlin: CIA vs. KGB in the Cold War (New 
+Haven, CT: Yale University Press, 1997); and  
+David Stafford,  Spies Beneath Berlin  
+(Woodstock, NY: The Overlook Press, 2003).  
+Studies in Intelligence Vol. 52, No. 1 (Extracts-March 2008) 1 
+ Berlin Tunnel 
+    Studies in Intelligence Vol. 52, No. 1 (Extracts-March 2008) 2 
+  
+At the co
+nfluence of the East  
+Ri
+ver and the Hudson River,  
+there was a deep submarine  
+canyon, a leftover from  the  
+extensive land erosion caused 
+by the violent runoff of  melt 
+waters from  the retreating Con-
+tinental Gl acier. The canyon  
+was filled with the muck  and 
+detritus of  eons of  erosion. This  
+fact required  that a pressur-
+ized shield, solely for  the  
+prevention of blowouts on  the 
+East River crossing, had to be  
+moved the entire length of the 
+tunnel. The concept of such a 
+shield surfaced in design dis-
+cussions for the Berlin  Tunnel  
+project. The Brooklyn-Battery 
+Tunnel demonstrated the mag-
+nitude of  the job of marshaling  
+the experienced personnel,  
+materials, and equipment for 
+the huge task of constructing a  
+tunnel  and disposing of  the 
+excavated soil. Work on the  18-
+foot bore tunnel could not have  
+been  done in silence.  These  
+matters  were a warning,  
+because silence would be a top 
+priority in constructing the Ber-
+lin  Tunnel in secret. 
+Design Decisions 
+Once the  Berlin project received  
+a green light,  design  specifica-
+tions had to be determined; 
+men and  materials assembled;  
+and questions of  site s election,  
+training, and transportation 
+answered.  The big question  
+that loomed was how to  dispose 
+of the tons  of  soil that would be  
+excavated!  Rough calculations  
+“Soil from the tunnel 
+would fill more than 
+20 living rooms in an 
+average American 
+home! 
+” 
+showed that the amount of  soil  
+expected to be brought out from 
+the tunnel and vertical  shaft 
+would fill to the brim more than  
+20 living rooms in an  average  
+American home!  Security and  
+silence dictated that not one 
+cubic foot of soil be removed 
+from the site. A warehouse,  
+with a basement for the  stor-
+age of  the excavated soil and a  
+first floor reserved for record-
+ers and signal equipment, was  
+the solution. 
+My task began with an  inspec-
+tion of existing tunnels in the  
+Washington, DC, area,  which 
+included  utility bores, pedes-
+trian walkways, storm drains,  
+and railroad maintenance  tun-
+nels. From this research, I 
+concluded that our tunnel  
+should be 6 feet in  diameter 
+with a structure of steel-flanged  
+corrugated liner plates—the  6-
+foot diameter would  provide a  
+comfortable working room at 
+the tunnel face. Next came  
+research at the Library of Con-
+gress  to check the available  
+literature dealing with earth 
+pressures  on tunnels. I  already 
+had two  textbooks and found 
+three relevant papers  pub-
+lished by the American Society  
+of Civil Engineers. Together,  
+these  provided the procedures  I  
+needed to start the mathemati-
+cal analysis of  the tunnel  
+structure. 
+In the spring  of 1953, I flew to  
+Frankfurt, Germany, to meet  
+with a senior case  officer at the 
+CIA station. The  officer told me  
+that the tunnel site had not yet 
+been selected. He also advised 
+me that Lt. Col.  Leslie M.  Gross  
+had been selected as  the tun-
+nel’s resident engineer. He  
+expressed regret that I had not 
+been selected. I told him not to 
+worry.3 
+The next subject we  discussed 
+was a meeting with the British  
+in London. We  would attend 
+this meeting with Bill  Harvey,  
+chief of our Berlin base. At the 
+beginning of the  meeting,  I  
+started to discuss some notes I 
+had on th e unfinished mathe-
+matical analysis of the tunnel  
+structure. Clearly the  attend-
+ees were not interested in  
+mathematics. The discussion  
+turned to the matter of the form
+of the tunnel design. The Brit-
+ish proposed using heavy 
+concrete blocks, which were  
+common in the London  Under-
+ground. I countered with the 
+idea of  using steel liner plates, 
+which would  be lighter and eas-
+ier to use in the tunnel and at  
+the tunnel face. This proposal  
+was accepted. 
+3 Time  magazine of 7 May 1956 reported  
+that some Army  people saw “friends whom 
+they  knew  to be engineers appearing  in  
+Berlin  wearing the insignia of the Signal 
+Corps.”  
+ Berlin Tunnel 
+ 
+ 
+“The ‘circuit method’ of 
+computing earth 
+pressures on tunnels 
+required solving six 
+simultaneous 
+equations. 
+”
+ Assembling Men and 
+Materials 
+Th
+e n ext subject  was a qu es-
+tion of using a shield. I did not 
+offer  an opinion because it was  
+a  topic that I felt  should be  dis-
+cussed with Les Gross.  Bill  
+Harvey got the  impression that  
+I did  not know the difference 
+between  a shield and a coat-of-
+arms. When we returned  to  
+Frankfurt, it was suggested  
+that  I  make a drawing of a 
+shield. Normally,  a shield— 
+such as the one u sed on the 
+Brooklyn-Battery Tunnel— 
+would not  be used  in a tunnel 
+as small as 6 feet. Other meth-
+ods, such as poling, would be  
+used to prevent a  collapse of the  
+tunnel  roof. However, I drew an 
+engineering plan for a 6-foot 
+shield, and Bill Harvey  later 
+used the drawing  in his request  
+for final approval of  the  
+tunnel.4 
+I h ad my first  meeting with  
+headquarters.  A short confer-
+ence resulted in  an agreement 
+that a shield  should be  used. A  
+shield would have  the added 
+4 A shield  is made of a steel tube slightly  
+larger than the tunnel bore.  Hydraulic  
+jacks  are fitted inside the outer rim oppo-
+site the cutting edge. The shield, support-
+ed by an external framework, is assembled 
+in  a shaft at the beginning of a tunnel. The 
+shield then  makes its first shove  forward,  
+and the face is  dug out until 12 or more  
+inches of soil have  been removed. The  
+jacks are retracted and liner plates are  in-
+stalled in the space uncovered w hen  the 
+soil is removed. The flanges of  the liner  
+plates are  bolted to  a reinforced  concrete  
+wall and  then  bolted to  each other, com-
+pleting the first ring of the structure of the 
+tunnel. The shield is then moved forward  
+for construction of the second ring. 
+advantage of keeping the align-
+ment of the tunnel on course.  
+We  selected a prime contractor 
+for the liner plates and shield,  
+negotiated a classified con-
+tract, and work commenced. 
+Working out of an  office in one  
+of the  World War  II temporary 
+buildings along the Reflecting 
+Pool near the Lincoln  Memo-
+rial, Les started the process  of  
+recruiting his team. He selected 
+Corps of  Engineers officers  and 
+non-commissioned officers. He  
+also  began to look  into a site  
+out West  where the liner plates 
+and shield could be  assembled 
+for training for the  up-coming  
+real thing. 
+Les left the  structural analysis  
+to me. Ordinarily, earth  pres-
+sure  on a tunnel is  figured at  
+four points: the overhead, both 
+sides, and the invert. This  tech-
+nique did not seem adequate.  I  
+spent nearly  a  week at the 
+Library of Congress searching  
+for a better way of analyzing 
+earth pressures. I  found two 
+technical papers  that offered a 
+better approach. The papers 
+discussed the “circuit method” 
+of computing earth  pressures 
+on tunnels. It was  a  sort of cir-
+cumferential calculus.  The 
+downside was  that the circuit 
+method of calculation required  
+solving six simultaneous equa-
+tions!  Perhaps this  
+sophisticated method was a bit 
+of  overkill; however, the design 
+assumptions called for precise  
+planning.  The tunnel not only 
+needed to be able to withstand 
+a dead  load of 10 or more feet of  
+soil o verburden, but also had  to  
+bear a potential surcharge 
+load—to wit, Soviet or East  
+German 60-ton tanks riding  
+down Schoenefelder Chausee or  
+maneuvering around  the open  
+field above the tunnel. 
+While Les narrowed the  search  
+for a site to test the installa-
+tion of the  shield and liner 
+plates to New Mexico, I flew  
+back to London for a meeting 
+with Bill Harvey. We traveled  
+with  one of Bill’s  British col-
+leagues to a location to  view the 
+operation of the vertical shield  
+needed to gain access  to the 
+Soviet communications cables.  
+The vertical  shield was demon-
+strated by the  British sappers  
+who would operate it at the  
+site. This  was a process that  
+required extreme patience and 
+skill. During the motor trip, I  
+suggested that as a cover  for  
+the tunnel site, we should build 
+one or two communications sta-
+tions  that would exchange false 
+traffic. This  idea  was met by icy 
+stares. 
+Studies in Intelligence Vol. 52, No. 1 (Extracts-March 2008) 3 
+ Berlin Tunnel 
+    Studies in Intelligence Vol. 52, No. 1 (Extracts-March 2008) 4 
+Site Preparation 
+Drawing on  the clandestine  
+sources  of the Berlin base, Bill  
+Harvey decided to locate the 
+operation in a rural area of the 
+American  Sector southwest of  
+Berlin known as  Altglienecke. 
+The  target cables—two esti-
+mated to be  in good shape, an d 
+a third,  in poor shape—ran in  a 
+ditch on  the west side of Schoe-
+nefelder Chausee in  the Soviet 
+Sector. The aiming point for the 
+tunnel wa s about 300 yards 
+north of a graveyard. 
+Tunnels are usually kept  on  
+line and grade  by  surveys con-
+ducted in the tunnel  and on  the 
+ground above  it by transits and 
+calibrated steel tapes. A  sur-
+face  survey, however, was  
+obviously inappropriate for a 
+secret tunnel. Having no lasers, 
+we  had to use other methods. 
+Drawing on  the best  technical 
+resources of the time,  several 
+photographic over-flights were  
+ordered.  One flight used glass 
+plates  for maximum accuracy. 
+The  glass plates were sent to  
+the Agency’s fledgling air pho-
+toanalysis unit. They conducted 
+air-photogrammetry studies to 
+determine distance  and eleva-
+tion. The engineering and 
+geologic analysis of  the other 
+photographs showed the site  to  
+be  underlain by well-drained 
+deposits of sandy loam. There  
+was a possibility of  encounter-
+ing some “perched water 
+tables”—where a layer of  
+impervious clay  traps a small 
+quantity of water—but this was  
+not considered a problem. 
+We also  used a newly devel-
+oped electronic  distance 
+measuring system (EDMS). An 
+agent faked a flat  tire on the 
+side of the road  by  the aiming  
+point. While working on the 
+tire, he  placed a small device on 
+the hood of the c ar.  The device 
+received and transmitted data  
+in the EDMS system. Thus, air  
+photogrammetry and electronic  
+measurement fixed the coordi-
+nates of the target cables. 
+Next, under the  supervision  of  
+a  Berlin-based Corps of Engi-
+neers unit,  the requisite 
+“warehouse” was constructed on 
+the site, using mostly local  con-
+tractors and  available 
+materials. Keeping the plans  
+secret was a constant chal-
+lenge.  Time magazine reported  
+that a civilian  engineer  had  
+quit the construction project in  
+disgust because the blueprints  
+seemed crazy. “Why  build a cel-
+lar big enough to drive  through  
+with a dump truck?” he asked.   
+Go
+od point. Warehouses were  
+usually built on reinforced con-
+crete slabs  poured on  well-
+drained, compacted  sub-bases. 
+A warehouse with a basement  
+normally  would require col-
+umns and beams, which  were 
+not incorporated into our plans.  
+Our  intention was to use the 
+basement  for  the storage of the 
+excavated soil, so  columns and  
+5 
+5 Time, 7 May 1956. 
+beams ultimately  would not be  
+necessary. The civilian  engi-
+neer who quit was not the only 
+one to raise an eyebrow.  The 
+Army Chief of Engineers finally 
+resolved the design contro-
+versy. Calling it an  
+“experiment,” he ordered the 
+warehouse built as planned,  
+with a basement and  no col-
+umns and beams. 
+From Training to Action 
+The two British sappers who  
+would play a key role in the 
+tunnel construction  were  
+invited to the New Mexico  test  
+site to observe  the operation  of  
+the shield  in conjunction with  
+the liner plates. The time  had 
+come to demobilize the test site  
+and ship all of the equipment to  
+Berlin. Th e last step was  to  
+pack up all  of  the unit’s  files— 
+consisting of requisitions,  
+ Berlin Tunnel 
+     
+ 
+Tunnel interior with wooden rails for forklift and sandbag “benches” for utility lines 
+and ventilation ducts. 
+“ Two British sappers, 
+who would play a key 
+role in the tunnel 
+construction, were 
+invited to the New 
+Mexico test site. 
+”
+receipts, and disbursements— 
+for  shipment to CIA headquar-
+ters,  where  they were locked in  
+a safe. 
+All along, Les had planned to  
+send th e equipment to a US 
+Army Quartermaster Corps 
+boxing facility near Richmond,  
+Virginia, for final packing for 
+shipment to Berlin. Now he dis-
+covered that  the boxing plant 
+was due for closure and he  
+quickly had  to n egotiate a 30-
+day hold. At Richmond, the 
+metal parts were sprayed with  
+a rubberized  compound to elim-
+inate clanking as they were 
+taken into the tunnel  and 
+assembled. We wanted to avoid 
+any kind  of cowbell chorus  deep  
+in the tunnel. The shield, liner  
+plates, conveyor  belts, and a  
+small, battery-powered forklift  
+were shipped to Hamburg, Ger-
+many. From Hamburg, this  
+most secret cargo was t rans-
+ported to West Berlin on  an  
+ordinary goods train—no armed  
+guards or security arrange-
+ments  of any kind. The cargo 
+arrived in West  Berlin without 
+incident. 
+The dig began in  Augus t  1954.  
+A 10-foot-diameter vertical 
+shaft, 10 feet deep, was exca-
+vated 15 feet inside  the 
+warehouse foundation. The 
+shield was assembled in  this  
+shaft below the basement floor.
+The excavation of  the tunnel  
+ 
+started with a sequence of 
+push, dig, retract, assemble  
+liner-plate ring,  and repeat. An  
+unanticipated messy problem 
+developed about  10 feet  beyond  
+the tunnel portal when the 
+shield passed under the leach  
+field of  the compound’s sani-
+tary system.  The drainage  
+problem was quickly solved  
+with a pump. H istory does not  
+record what was  used to allevi-
+ate the odor! 
+The dig proceeded. A wooden-
+rail  track was built to k eep the 
+forklift on  course. About one-
+eighth of the s poil never left the 
+tunnel. Sandbags  were filled 
+and stacked halfway up the 
+sides  of the finished tunnel.  
+They  were secured with  steel  
+cables and  gave the tunnel 
+cross  section a T-square look.  
+The  benches formed by the  
+sandbags were used to  support  
+and store air-conditioning ducts 
+and power and message cables 
+running back and forth  between  
+the equipment-room amplifiers 
+and the Ampex recorders,  
+which  packed the first floor o f  
+the warehouse. 
+The operation of the shield  
+resulted in  an overcut of 2 1/ 2 
+inches. This provided space for 
+the liner plates, but left  a 1/2-
+inch void between the  tunnel  
+and the undisturbed earth 
+above. This void had to be filled 
+in order to prevent subsidence 
+of  the earth above the  tunnel. 
+About every fourth liner-plate  
+ring had  “grout plugs,”  
+threaded cores that  filled holes 
+used for pumping grout into the 
+void. The plugs were  screwed  
+Studies in Intelligence Vol. 52, No. 1 (Extracts-March 2008) 5 
+ Berlin Tunnel 
+    Studies in Intelligence Vol. 52, No. 1 (Extracts-March 2008) 6 
+out,  gr out under high  pressure 
+was pumped in, and then  the 
+plugs were replaced.  The g rout  
+selected was called “Vollclay,” a 
+molecular composite  of clay,  
+minerals, and other ingredi-
+ents. Once, a full boxcar of  
+Vollclay disappeared between  
+Chicago and Baltimore!  It  took 
+five days for the  Office  of  Logis-
+tics to find the shipment, but 
+the grout reached Berlin  with-
+out delaying  the progress on  
+the tunnel. 
+The British  team of sappers  
+started—and completed in the 
+spring of 1955—the construc-
+tion of the  vertical shaft needed  
+to gain access to the Soviet 
+communications cables. This  
+was the most delicate and  
+tedious job in the entire  pro-
+cess. The vertical shaft was 
+carved out using a “window 
+blind” shield: A  slot was opened  
+and about an  inch of soil was  
+removed; then that  slot was 
+closed and the next one opened. 
+This sequence was repeated  
+until the  target cables were 
+reached, a process that required  
+extreme patience  and skill. 
+The  tap of the  first cable  was 
+completed in May 1955. A  team 
+of British specialists started the  
+work  of transferring the  cable 
+voice and signal circuits to the 
+recording equipment. The full  
+tapes were collected and sent to 
+London and Washington. 
+Unexpected Development 
+On  two occasions, I was  invited 
+to visit the tunnel site. I 
+declined,  suggesting that, with-
+out a good reason  for such a 
+visit, we might be turning the  
+tunnel site into a tourist attrac-
+tion. Then, a good reason  
+surfaced. 
+The  electronic equipment room, 
+located under the roadway,  was 
+jammed with  amplifiers, trans-
+formers, and tuners. All of 
+these devices used  vacuum  
+tubes—“valves,” under British 
+nomenclature—that were high 
+heat generators. The maximum 
+expected heat load of  these gen-
+erators  had been used to 
+calculate the required level of  
+air-conditioning. Something 
+was wrong, however, because 
+the temperature in the  equip-
+ment room  was rising. 
+This problem had  to  be solved  
+before winter set in. Some cold 
+morning, a frost-free black 
+mark might appear on  the road
+way over  the equipment room,  
+perhaps extending into the  field
+between the road and the ware-
+house, calling attention to  
+something strange occurring  
+below the surface. Emergency 
+action was needed. 
+-
+ 
+
+ Berlin Tunnel 
+ 
+ 
+“ The completion of this 
+demanding project is a 
+tribute to the 
+resourcefulness and 
+expertise of an 
+outstanding team of 
+professionals. 
+” 
+A chilled-water air-condition-
+ing system was the only 
+solution because there was no 
+room for extra  ducts on  the 
+sandbag benches. Such a sys-
+tem, including about 1500 feet  
+of newly developed 3/4-inch  
+plastic irrigation tubing, was  
+shipped to the  site. The tubing 
+fitted  nicely alongside the exist-
+ing air ducts. 
+We still needed a way to moni-
+tor the temperature in  and 
+above the tunnel.  With assis-
+tance from the Office of  
+Logistics, we checked out  a 
+company in  New Jersey named 
+Wallace and Tiernan Products,  
+Inc.  Primarily a manufacturer  
+of altimeters and surveying 
+equipment, the company also  
+made a remote  temperature 
+recording system consisting of 
+sensors, a data-recording  sta-
+tion, and connecting cables. We  
+purchased the system and  
+shipped it to Berlin. 
+As the Washington “expert,” I  
+followed with an  engineering  
+drawing of the  planned loca-
+tions and elevations of  the 
+sensors that  were to go into the 
+earth  above the tunnel.  The  
+first job  was to install the  sen-
+sors, since the plan called for 
+statistical analysis to deter-
+mine if observed differences in  
+temperatures  were random or 
+significant. The grout plugs  
+now had a second purpose. A 
+number were  removed and 
+holes were d rilled in each to 
+accommodate a sensor and its 
+cable. Eleven  sensors were 
+used:  one  in  the tap chamber,  
+four in  the equipment room, 
+three in the tunnel, and three 
+at the tunnel portal. The tun-
+nel portal sensors served as  
+controls for comparative analy-
+sis. When the sensors were  in  
+place and the plugs restored 
+and sealed, the connecting  
+cables were  run back to the 
+entrance shaft. 
+The  next step involved getting 
+the cables  up  through the base-
+ment floor of the warehouse  
+and connected to the recording 
+station. This  required pound-
+ing a hole through 16 inches  of  
+reinforced concrete with a star  
+drill and hammer!  It took three 
+days  before  the cables were con-
+nected and operating. 
+The  first readings showed that 
+the temperatures in  the ground 
+above the tunnel were in  gen-
+eral agreement with  the 
+readings from the sensors at 
+the tunnel portal; however, 
+temperatures in  the ground 
+over the equipment room were 
+indeed elevated. Later,  data  
+sent to CIA headquarters  
+showed that the temperatures  
+over  the equipment room were 
+dropping, almost certainly due 
+to the supplemental cooling 
+system. 
+Further monitoring of  ground  
+temperatures became irrelevant  
+when the tunnel was discovered  
+in late April 1956. A team of  
+East German  telephone work-
+men unearthed the tunnel while 
+inspecting the cable system.  
+That spring had been  unusually  
+wet and we had overheard  
+numerous conversations about  
+flooded  cable vaults and  the 
+need to fix the problems  and  
+restore communications. 
+Reflection 
+Over the years,  the Berlin Tun-
+nel project has been  heatedly 
+debated. Opinions have ranged  
+widely—some favorable,  some 
+resentful o f its success, some  
+political, and many just plain  
+wrong. Most of the controversy 
+has centered on  differing inter-
+pretations of net  intelligence  
+value of this costly,  time-con-
+suming, and technically  
+challenging project. The simple 
+truth, however,  is that Leslie  
+M.  Gross and his Army  Crops  of  
+Engineers staff, along  with  the  
+British sappers, built the  tun-
+nel and  tap chamber in  
+SECRET!! 
+Hand salute, gentlemen, hand  
+salute. 
+❖ ❖ ❖ 
+Studies in Intelligence Vol. 52, No. 1 (Extracts-March 2008) 7 

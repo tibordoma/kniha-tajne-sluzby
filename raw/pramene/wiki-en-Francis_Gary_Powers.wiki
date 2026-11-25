@@ -1,0 +1,240 @@
+{{short description|American pilot (1929–1977)}}
+{{Other people|Francis Powers}}
+{{primary sources|date=February 2021}}
+{{Use mdy dates|date=August 2020}}
+{{use American English|date=August 2024}}
+{{Infobox aviator
+| name          = Francis Gary Powers
+| image         = File:KellyJohnsonandGaryPowers (crop).jpg
+| alt           =
+| caption       = Powers in 1964
+| birth_name    = <!-- Unnecessary, as article is already titled by full name -->
+| birth_date    = {{Birth date|1929|8|17}}
+| birth_place   = [[Jenkins, Kentucky]], U.S.
+| death_date    = {{Death date and age|1977|8|1|1929|8|17}}
+| death_place   = [[Los Angeles]], California, U.S.
+| death_cause   = [[1977 Encino helicopter crash|Helicopter crash]]
+| resting_place = [[Arlington National Cemetery]]
+| resting_place_coordinates=
+| education     = [[Milligan College]] ([[Bachelor of Science|BS]])
+| monuments =
+| spouse={{Plainlist|
+* {{Marriage|Barbara Gay Moore|1955|1963|end=div}}
+* {{Marriage|Claudia Edwards Downey|1963}}
+}}
+| children = 2
+| known_for     = [[1960 U-2 incident]]
+| first_flight_aircraft=
+| first_flight_date=
+| famous_flights=
+| license_date=
+| license_place=
+| battles=
+| rank          = [[Captain (United States O-3)|Captain]]
+| air_force     = United States Air Force
+| awards        = {{ubli|
+*[[Silver Star]]
+*[[Distinguished Flying Cross (United States)|Distinguished Flying Cross]]
+*[[Prisoner of War Medal]]
+*[[National Defense Service Medal]]
+*[[Intelligence Star]]
+*[[Awards and decorations of the United States government#Central Intelligence Agency|Director's Award]]
+}}
+| website =
+}}
+
+'''Francis Gary Powers''' (August 17, 1929{{Snd}}August 1, 1977) was an American pilot who served as a [[United States Air Force]] officer and a [[CIA]] employee. Powers is best known for his involvement in the [[1960 U-2 incident]], when he was shot down while flying a secret CIA spying mission over the [[Soviet Union]]. Powers survived, but was captured and sentenced to 10 years in a Soviet prison for [[espionage]]. He served 21 months of his sentence before being released in a [[prisoner swap]] in 1962.
+
+After returning to the US, he worked at [[Lockheed Corporation|Lockheed]] as a [[test pilot]] for the [[Lockheed U-2|U-2]], and later as a helicopter pilot for [[Los Angeles]] news station [[KNBC]]. He [[1977 Encino helicopter crash|died in 1977]], when the KNBC helicopter he was flying crashed.
+
+==Early life and education==
+Powers was born August 17, 1929, in [[Jenkins, Kentucky]],<ref name=spyspectacular>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19600810-01.2.138 |title=Nikita's Spy Spectacular—Last of a Series Russia Primes Spy Trial for Propaganda |date=1960-08-10|access-date=2025-12-14|publisher=The Rocky Mountain News}}</ref> the son of Oliver, a [[coal miner]], and his wife Ida. Powers was the only boy among the family's six children.<ref name=spyspectacular/> Oliver, who often struggled to make ends meet, wanted his son to be a physician. When Powers was fourteen, he rode in a [[Piper Cub]] airplane at a state fair in West Virginia, sparking his fascination with aviation.{{sfn|Powers|Gentry|2004|pp=3–4}}
+
+During [[World War II]], the Powers family briefly moved to [[Detroit]], where Oliver had taken a job at a defense plant, before returning to [[Grundy, Virginia]], where Powers finished high school.<ref name=spyspectacular/> Powers then entered [[Milligan College]] as a [[pre-med]] student, but switched majors to biology and chemistry in his third year. He graduated with a [[Bachelor of Science]] degree in 1950.{{sfn|Powers|Gentry|2004|pp=5–6}}
+
+==United States Air Force==
+Powers enlisted in the [[United States Air Force]] in October 1950, initially working as a photo lab technician. He was accepted for flight training in November 1951, and was [[Officer (armed forces)|commissioned]] as a [[second lieutenant]] in December 1952 after completing advanced training on [[Lockheed T-33|T-33]] and [[Lockheed P-80 Shooting Star|F-80]] aircraft at [[Williams Air Force Base]] in Arizona. While assigned to gunnery school at [[Luke Air Force Base]], a bout of [[appendicitis]] delayed his training, and the [[Korean War]] ended by the time he graduated.{{sfn|Powers|Gentry|2004|p=7}}
+
+Powers was then assigned to the [[468th Strategic Fighter Squadron]] at [[Turner Air Force Base]], Georgia, as a [[Republic F-84 Thunderjet]] pilot. In October 1953, Powers was trained at [[Sandia Base]] in loading and dropping nuclear weapons from fighter aircraft, and in July 1954, was promoted to [[first lieutenant]]. Powers hoped to become a commercial airline pilot when his enlistment ended in December 1955, but decided to stay in the Air Force when he discovered he was, at the age of 26-and-a-half, at the age limit for commercial training.{{sfn|Powers|Gentry|2004|p=8}}
+
+==U-2 incident==
+{{Main|1960 U-2 incident}}
+
+[[File:Летчик Фрэнсис Гэри Пауэрс у американского высотного самолета У-2.jpg|thumb|Powers next to a U-2]]
+In January 1956, Powers was recruited by the CIA, and on May 13, 1956,<ref name="oo14">{{harvnb|Powers|Gentry|2004|p=14}}</ref> he was discharged from the Air Force at the rank of [[Captain (U.S. Air Force)|captain]],{{sfn|Powers|Gentry|2004|p=291}} becoming a civilian employee of the CIA with the grade of [[General Schedule (US civil service pay scale)|GS-12]].{{sfn|Powers|Gentry|2004|p=24}}
+
+In May 1956, Powers began U-2 training at [[Area 51|Watertown Strip]], Nevada. His training was complete by August 1956, and his unit, the Second Weather Observational Squadron (Provisional) or Detachment 10-10, was deployed to [[Incirlik Air Base]] in [[Turkey]].{{sfn|Powers|Gentry|2004|pp=19–24}}
+
+U-2 pilots flew [[espionage]] missions at altitudes above {{convert|70,000|ft|km}},<ref>{{cite web|url=http://www.lockheedmartin.com/us/products/u2/u-2-specifications.html |title=U-2 Specifications |publisher=Lockheed Martin |access-date=November 16, 2015}}</ref><ref>{{cite web|title = U-2 Dragon Lady|url = http://www.military.com/equipment/u-2-dragon-lady|website = Military.com|access-date = November 16, 2015|first = John|last = Harper}}</ref> above the reach of Soviet air defenses until 1960.<ref name=":1">{{cite web|title = American U-2 spy plane shot down – May 01, 1960 |url = http://www.history.com/this-day-in-history/american-u-2-spy-plane-shot-down|website = History.com| date=November 13, 2009 |access-date = November 16, 2015}}</ref> The U-2 was equipped with a state-of-the-art camera<ref name=":1" /> designed to take high-resolution photos from the [[stratosphere]] over hostile countries, including the [[Soviet Union]]. U-2 missions systematically photographed military installations and other important sites.{{sfn|Powers|Gentry|2004|p=41}} By 1960, Powers was already a veteran of many covert aerial reconnaissance missions.{{sfn|Powers|Gentry|2004|pp=6–9,14–15, 24, 50–51, 55–56, 95}} Family members believed he was a [[NASA]] [[weather reconnaissance]] pilot.<ref name="michael20120902">{{cite web |last=Michael |first=Tal |date=September 2, 2012 |title=The Israeli Air Force : Mysterious Spyplane Revealed |url=https://www.iaf.org.il/4385-39415-en/IAF.aspx |access-date=June 6, 2020 |website=Israeli Air Force}}{{dead link|date=December 2024}}</ref>
+
+===Reconnaissance mission===
+[[File:RIAN archive 35172 Powers Wears Special Pressure Suit.jpg|thumb|Powers in 1960, wearing his special [[pressure suit]] for [[Stratosphere|stratospher]]ic flying]] 
+The primary mission of the U-2s was to overfly the Soviet Union. Soviet intelligence had been aware of encroaching U-2 flights at least since 1958, if not earlier{{sfn|Powers|Gentry|2004|pp=47, 59}} but lacked effective countermeasures until 1960.<ref>{{Cite news|title = Fifty Years Later, Gary Powers and U-2 Spy Plane Incident Remembered |url = https://www.rferl.org/a/Fifty_Years_Later_Gary_Powers_and_U2_Spy_Plane_Incident_Remembered/2029269.html |newspaper = RadioFreeEurope/RadioLiberty |date = April 30, 2010|access-date = November 16, 2015|first = Vladimir|last = Abarinov}}</ref> On May 1, 1960, Powers' U-2A, ''56-6693'', departed from a military airbase in [[Peshawar]], [[Pakistan]],{{sfn|Powers|Gentry|2004|p=53}} with support from the U.S. Air Station at [[Badaber]] ([[Peshawar Air Station]]). This was to be the first attempt "to fly all the way across the Soviet Union," Powers wrote, "but it was considered worth the gamble. The planned route would take us deeper into Russia than we had ever gone, while traversing important targets never before photographed."{{sfn|Powers|Gentry|2004|pp=53–54}}
+
+===Shot down===
+[[File:U2 Powers Senate model.jpg|thumb|right|Wooden U-2 model used by Powers when he testified to the Senate Committee. The wings and tail are detached to demonstrate the aircraft's breakup.]]
+On 1 May 1960, Powers was shot down by an [[S-75 Dvina]] (SA-2 "Guideline") surface-to-air missile<ref>{{cite web |url=http://www.astronautix.com/lvs/s75.htm |title=S-75 |publisher=Astronautix.com |access-date=August 31, 2012 |url-status=dead |archive-url=https://web.archive.org/web/20121005194237/http://astronautix.com/lvs/s75.htm |archive-date=October 5, 2012 }}</ref> over [[Yekaterinburg|Sverdlovsk]]. A total of 14 missiles were launched,<ref>{{cite book |last1=Polmar |first1=Norman |title=Spyplane: The U-2 History Declassified |date=2001 |publisher=Zenith Press |location=Osceola, WI |isbn=0760309574 |page=137}}</ref> one of which hit a [[MiG-19]] jet fighter that was sent to intercept the U-2 but could not reach a high enough altitude. Its pilot, [[Sergei Safronov (fighter pilot)|Sergei Safronov]], ejected but died of his injuries. Another Soviet aircraft, a newly manufactured [[Su-9]] on a transit flight, also attempted to intercept Powers. The unarmed Su-9 was directed to ram the U-2 but missed because of the large differences in speed.<ref>{{Cite web |date=2024-12-31 |title=U-2 Incident {{!}} Summary, Significance, Timeline, & Facts {{!}} Britannica |url=https://www.britannica.com/event/U-2-Incident |access-date=2025-01-16 |website=www.britannica.com |language=en}}</ref>
+
+As Powers flew near Kosulino in the [[Ural (Russian administrative region)|Ural region]], three S-75 Dvinas were launched at his U-2, with the first one hitting the aircraft. "What was left of the plane began spinning, only upside down, the nose pointing upward toward the sky, the tail down toward the ground." According to his book ''Operation Overflight'', Powers delayed activating the camera's self-destruct mechanism until he made sure he could exit the cockpit before the charges detonated.  When ''g''-forces unexpectedly threw him from the spinning aircraft, he could no longer reach the destruct switches. While descending under his parachute, Powers had time to scatter his escape map, and rid himself of part of his suicide device, a silver dollar coin suspended around his neck containing a poison-laced injection pin, though he kept the poison pin.<ref>{{cite web |last1=Dobbs |first1=Michael |title=Gary Powers Kept a Secret Diary With Him After He Was Captured by the Soviets |url=https://www.smithsonianmag.com/smithsonian-institution/gary-powers-secret-diary-soviet-capture-180956939/#yilEojcaVQvIj9qc.99 |website=Smithsonian |language=en}}</ref> "Yet I was still hopeful of escape." He hit the ground hard, and was immediately captured and taken to [[Lubyanka Building|Lubyanka Prison]] in [[Moscow]].{{sfn|Powers|Gentry|2004|pp=61–63, 67–71, 76}} Powers did note seeing a second chute after landing on the ground, "some distance away and very high, a lone red and white parachute".{{sfn|Powers|Gentry|2004|p=69}}
+
+===Attempted deception by the U.S. government===
+When the U.S. government learned of Powers' disappearance over the Soviet Union, they lied that a "weather plane" had strayed off course after its pilot had "difficulties with his oxygen equipment". What CIA officials did not realize was that the plane crashed almost fully intact and that the Soviets had recovered its pilot and much of the plane's equipment, including its new top-secret high-altitude camera. Powers was interrogated extensively by the [[KGB]] for months before he made a confession and a public apology for his part in [[espionage]].<ref>{{cite web |url=http://www.history.com/this-day-in-history.do?action=tdihVideoCategory&id=52645&HPF_rid=9121459&HPF_mid=1180_T1_Url3 |title=This Day in History – What Happened Today in History |publisher=History.com |access-date=August 31, 2012 }}{{dead link|date=October 2017 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+===Portrayal in U.S. media===
+Following admission by the White House that Powers had been captured alive, American media depicted Powers as an all-American pilot hero, who never smoked or touched alcohol. In fact, Powers smoked and drank socially.<ref name=Reel>{{Cite book |last=Reel |first=Monte |title=A Brotherhood of Spies: The U-2 and the CIA's Secret War |date=2018 |isbn=978-0-385-54020-9 |publisher=Doubleday |location=New York |oclc=1015258913}}</ref>{{rp|201}} The CIA urged that his wife Barbara be given sedatives before speaking to the press and gave her talking points that she repeated to the press to portray her as a devoted wife. Her broken leg, according to the CIA disinformation, was the result of a water-skiing accident, when in fact it happened after she had had too much to drink and was dancing with another man.<ref name=Reel />{{rp|198–99}}<ref>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19600509-01.2.36 |title=Pilot's Wife Doesn't Believe He Was a Spy |date=1960-05-09|access-date=2025-12-14|publisher=The Rocky Mountain News}}</ref>
+
+In the course of his trial for espionage in the Soviet Union, Powers confessed to the charges against him and apologized for violating Soviet airspace to spy on the Soviets. In the wake of his apology, American media often depicted Powers as a coward and even as a symptom of the decay of the United States' "moral character."<ref name=Reel />{{rp|235–36}}
+
+===Pilot testimony compromised by newspaper reports===
+Powers tried to limit the information he shared with the KGB to that which could be determined from the remains of his plane's wreckage. He was hampered by information appearing in the western press. A KGB major stated "There's no reason for you to withhold information. We'll find it out anyway. Your Press will give it to us." However, he limited his divulging of CIA contacts to one individual, with a [[pseudonym]] of "Collins". At the same time, he repeatedly stated the maximum altitude for the U-2 was {{convert|68,000|ft|km}}, lower than its actual flight ceiling.{{sfn|Powers|Gentry|2004|pp=127–128}}<ref name=powerstellsall>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19600818-01.2.11 |title=Powers Tells All at Russian Trial |date=1960-08-18|access-date=2025-12-14|publisher=The Rocky Mountain News}}</ref>
+
+During the trial, Powers' defense attorney focused on portraying him as the humble son of a coal mining family who had joined the U-2 program to make money, and shared a photograph of the family's farm. Powers testified to the court on how the [[Adana]], Turkey, U-2 group was organized under Col. William Shelton and that the base was visited by high-profile military leaders, including Generals [[Thomas D. White]] and [[Frank F. Everest]]. He also described prior U-2 flights taken from Adana to Norway, skirting the border of the Soviet Union. The Soviet Union took great lengths to accommodate the press during the trial, providing translation in four languages, and the trial was also attended by the daughter of Nikita Khrushchev.<ref name=powerstellsall/>
+
+===Political consequence===
+The incident set back talks between Khrushchev and Eisenhower. Powers' interrogations ended on June 30, and his solitary confinement ended on July 9. On August 17, 1960, his trial began for espionage before the [[Military Collegium of the Supreme Court of the Soviet Union]]. Lieutenant General Borisoglebsky, Major General Vorobyev, and Major General Zakharov presided. [[Roman Rudenko]] acted as prosecutor in his capacity of [[Procurator General of the Soviet Union]]. Mikhail I. Grinev served as Powers' defense counsel in the trial. In attendance were his parents and sister, and his wife Barbara and her mother. His father brought along his attorney Carl McAfee, while the CIA provided two additional attorneys.{{sfn|Powers|Gentry|2004|pp=110, 114, 119–20, 142–43, 148, 157–58, 162, 188, 220}}<ref name=powerstellsall/>
+
+===Conviction===
+[[File:RIAN archive 35174 American Spy Pilot Francis Gary Powers.jpg|thumb|right|upright|Powers while he was in Soviet custody]]
+On August 19, 1960, Powers was convicted of espionage, "a grave crime covered by Article 2 of the Soviet Union's law 'On Criminality Responsibility for State Crimes{{'"}}. His sentence consisted of 10 years' confinement, three of which were to be in a prison, with the remainder in a [[labor camp]].<ref name=expectingparole>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19610804-01.2.47 |title=Powers Expecting Work Camp Parole |date=1961-08-04|access-date=2025-12-14|publisher=The Rocky Mountain News}}</ref> The US Embassy "News Bulletin" stated, according to Powers, "as far as the government was concerned, I had acted in accordance with the instructions given [to] me and would receive my full salary while imprisoned".{{sfn|Powers|Gentry|2004|pp=157–61}}
+
+He was held in [[Vladimir Central Prison]], about {{convert|150|mi|km}} east of Moscow, in building number 2 from September 9, 1960, until February 8, 1962. His cellmate was Zigurds Krūmiņš, a Latvian political prisoner. Powers kept a diary and a journal while confined. Additionally, he learned carpet weaving from his cellmate to pass the time. He could send and receive a limited number of letters to and from his family.<ref name=expectingparole/> The prison now contains a small museum with an exhibit on Powers, who allegedly developed a good rapport with Soviet prisoners there. Some pieces of the plane and Powers's uniform are on display at the [[Central Air Force Museum|Monino Airbase museum]] near Moscow.<ref>{{cite web|url=http://www.moninoaviation.com/33a.html|title=Air Force Museum – Monino, Russia|website=www.moninoaviation.com|access-date=March 29, 2018|archive-url=https://web.archive.org/web/20180403143214/http://moninoaviation.com/33a.html|archive-date=April 3, 2018|url-status=dead}}</ref>
+
+===Prisoner exchange===
+====CIA opposition to exchange====
+The CIA, in particular chief of [[CIA Counterintelligence]] [[James Jesus Angleton]], opposed exchanging Powers for Soviet KGB [[Colonel]] [[Rudolf Abel|William Fisher]], known as "Rudolf Abel", who had been caught by the [[FBI]] in the [[Hollow Nickel Case]] and tried and jailed for espionage.<ref name="auto">{{citation |url=https://www.fbi.gov/about-us/history/famous-cases/hollow-nickel/rudolph-ivanovich-abel-hollow-nickel-case/ |title=Famous Cases: Rudolph Ivanovich Abel (Hollow Nickel Case)|work=FBI |archive-url=https://web.archive.org/web/20160121132429/https://www.fbi.gov/about-us/history/famous-cases/hollow-nickel/rudolph-ivanovich-abel-hollow-nickel-case/ |archive-date=January 21, 2016 |publisher= [[Federal Bureau of Investigation]]}}</ref><ref name=Reel />{{rp|236–37}} First, Angleton believed that Powers might have deliberately [[defection|defected]] to the Soviet side. CIA documents released in 2010 indicate that U.S. officials did not believe Powers's account of the incident at the time, because it was contradicted by a [[classified information|classified]] [[National Security Agency]] (NSA) report which alleged that the U-2 had descended from {{convert|65,000|to|34,000|ft|km}} before changing course and disappearing from radar. The NSA report remained classified as of 2022.<ref>{{cite news|url=http://www.timesonline.co.uk/tol/news/world/us_and_americas/article7113512.ece |archive-url=https://web.archive.org/web/20110918040157/http://www.timesonline.co.uk/tol/news/world/us_and_americas/article7113512.ece |url-status=dead |archive-date=September 18, 2011 |title=CIA documents show US never believed Gary Powers was shot down |publisher=Timesonline.co.uk |access-date=August 31, 2012}}</ref>
+
+However, Barbara Powers, Gary's wife, was allegedly often drinking and having affairs. On June 22, 1961, she was pulled over by the police after driving erratically and was caught [[driving under the influence]].<ref name=Reel />{{rp|251}} To avoid bad publicity for the wife of the well-known CIA operative, doctors tasked by the CIA to keep Barbara out of the limelight arranged to have her committed to a psychiatric ward in [[Augusta, Georgia]], under strict supervision.<ref name=Reel />{{rp|251–51}} She was eventually released to the care of her mother. However, the CIA feared that Gary Powers, languishing in Soviet prison, might learn of Barbara's plight and, as a result, reach a state of desperation, causing him to reveal to the Soviets whatever secrets he had not already revealed. Thus, Barbara unwittingly may have aided the cause of the approval of the prisoner exchange involving her husband and William Fisher.<ref name=Reel />{{rp|253}} Angleton and others at the CIA still opposed the exchange but President [[John F. Kennedy]] approved it.<ref name=Reel />{{rp|257}}
+
+====The exchange====
+On February 10, 1962, Powers was exchanged, along with U.S. student [[Frederic Pryor]], for Soviet KGB Colonel [[Rudolf Abel]]. Due to political differences between the [[Soviet Union]] and [[East Germany]] at the time, Pryor was turned over to American authorities in [[West Berlin]] at [[Checkpoint Charlie]], before the exchange of Powers for Abel was allowed to proceed on the [[Glienicke Bridge]].<ref>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19620211-01.2.10 |title=Powers Is Flown Home in Secret |date=1962-02-11|access-date=2025-12-15|publisher=The Rocky Mountain News}}</ref>
+
+Powers credited his father with the swap idea. When released, Powers' total time in captivity was 1 year, 9 months, and 10 days.{{sfn|Powers|Gentry|2004|pp=237–40}}
+
+==Aftermath==
+[[File:KellyJohnsonandGaryPowers.jpg|thumb|upright=1.2|[[Clarence Johnson]] and Francis Gary Powers in front of a U-2]]
+
+Powers initially received a cold reception on his return home. He was criticized for not activating his aircraft's self-destruct charge to destroy the camera, photographic film, and related classified parts. He was also criticized for not using an optional CIA-issued "suicide pin" to kill himself. Powers wore a hollowed-out silver dollar on a chain around his neck that disguised within it a grooved needle embedded with deadly [[saxitoxin|shellfish toxin]] designed to kill by pricking the skin. Powers decided against doing so.<ref>{{cite news |last=Kinzer |first=Steven|date=10 February 2020 |title=This Unassuming Chemist Was the CIA's Poisoner in Chief |url=https://www.historynet.com/unassuming-chemist-was-the-cias-poisoner-in-chief/ |work=HistoryNet |location= |access-date=25 December 2024}}</ref>
+
+He was debriefed extensively by the CIA,<ref name="CIA0000009451">{{cite web |title = Report of the board of inquiry into the case of Francis Gary Powers (sanitized copy) |publisher = Central Intelligence Agency |url = http://www.foia.cia.gov/sites/default/files/document_conversions/89801/DOC_0000009451.pdf |date = February 27, 1962 |access-date = July 12, 2010 |page = 1 |archive-date = February 11, 2013 |archive-url = https://web.archive.org/web/20130211222200/http://www.foia.cia.gov/sites/default/files/document_conversions/89801/DOC_0000009451.pdf |url-status = dead }}</ref> [[Lockheed Corporation]], and the Air Force, after which a statement was issued by CIA director [[John McCone]] that "Mr. Powers lived up to the terms of his employment and instructions in connection with his mission and in his obligations as an American."<ref name="nydn62">''New York Daily News''. March 7, 1962. p. 2</ref> On March 6, 1962, he appeared before a Senate Armed Services Select Committee hearing chaired by Senator [[Richard Russell Jr.]] which included Senators [[Prescott Bush]], [[Leverett Saltonstall]], [[Robert Byrd]], [[Margaret Chase Smith]], [[John Stennis]], [[Strom Thurmond]], and [[Barry Goldwater]]. During the hearing, Senator Saltonstall stated, "I commend you as a courageous, fine young American citizen who lived up to your instructions and who did the best you could under very difficult circumstances." Senator Bush declared, "I am satisfied he has conducted himself in exemplary fashion and in accordance with the highest traditions of service to one's country, and I congratulate him upon his conduct in captivity." Senator Goldwater sent him a handwritten note: "You did a good job for your country."{{sfn|Powers|Gentry|2004|pp=264, 270–80}} In a March 1964 speech, former [[CIA Director]] [[Allen Dulles]] said of Powers, "He performed his duty in a very dangerous mission and he performed it well, and I think I know more about that than some of his detractors and critics know, and I am glad to say that to him tonight."{{sfn|Powers|Gentry|2004|pp=295–96}}
+
+Powers officially resigned from the CIA on October 6, 1962.<ref>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19621103-01.2.103 |title=U2 Pilot Gary Powers Resigns CIA |date=1962-11-03|access-date=2025-12-14|publisher=The Rocky Mountain News}}</ref>  In ''Operation Overflight'', Powers wrote that upon joining the CIA in 1956, he had cosigned a document with Secretary of the Air Force [[Donald A. Quarles]], guaranteeing Powers could return to the Air Force at his previous rank after his CIA service ended, with his CIA service time credited toward his Air Force retirement. He wrote that the CIA kept the sole copy of this document, and that upon his return from captivity in the USSR, his six-and-a-half years of CIA service time was not honored because of the bad publicity of the U-2 incident, and was a major factor in his decision not to rejoin the Air Force.<ref name="oo14" />{{sfn|Powers|Gentry|2004|pp=290–291}}
+
+===Divorce and remarriage===
+[[File:Francis Gary Powers with wife 1962.jpg|thumb|upright=1.2|Powers with first wife, Barbara, in 1962]]
+Powers married Barbara Gay Moore in [[Newnan, Georgia]], on April 2, 1955.<ref name=spyspectacular/><ref>''Newnan-Coweta Magazine'', Sep/Oct 2011, p. 78, https://issuu.com/debwilli/docs/ncom_0910_11_all_lo/78 {{Webarchive|url=https://web.archive.org/web/20220508091833/https://issuu.com/debwilli/docs/ncom_0910_11_all_lo/78 |date=May 8, 2022 }}</ref> Their marriage was rocky, and Powers filed for divorce on August 14, 1962, citing Barbara's infidelity and alcoholism.<ref>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19620421-01.2.30 |title=U2 Pilot's Wife Ill After Pill Overdose |date=1962-04-21|access-date=2025-12-15|publisher=The Rocky Mountain News}}</ref><ref>{{Cite news|url=http://www.suwanneedemocrat.com/community/remembering-the-people-and-events-that-shaped-suwannee-county-history/article_7e83104e-7f25-11e5-9a26-570f0db36611.html|title=Remembering the people and events that shaped Suwannee County history: Barbara Moore – part 2|last=Musgrove|first=Eric|work=Suwannee Democrat|archive-url=https://web.archive.org/web/20170207033145/http://www.suwanneedemocrat.com/community/remembering-the-people-and-events-that-shaped-suwannee-county-history/article_7e83104e-7f25-11e5-9a26-570f0db36611.html|access-date=August 10, 2018|archive-date=February 7, 2017|language=en}}</ref><ref>{{cite news |title=Mrs. Gary Powers Files Counter Divorce Suit |url=https://newspaperarchive.winona.edu/?a=is&oid=TWN19620930-01&type=staticpdf |access-date=23 April 2023 |work=Winona Sunday News |agency=AP |author=<!--not stated--> |date=30 September 1962 |location=Milledgeville, Georgia |page=4 |language=en}}</ref>
+
+In January 1963, a jury in [[Milledgeville, Georgia]], granted the divorce, awarding Barbara a $5,000 lump settlement ({{Inflation|US|5000|1963|fmt=eq|r=-3}}) and $500 for lawyer fees. Powers testified that while in captivity, he sometimes went as long as 45 days without a letter from her and "the only persons who ever mistreated me while I was in prison in Russia, was my wife, Barbara." Barbara countered that she suffered "just as much as Gary did when he was in prison" and that he returned a changed man "void of all feeling" except bitterness toward her.<ref>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19630117-01.2.3 |title=Ex-U2 Pilot Powers Divorce OKd by Jury |date=1963-01-17|access-date=2025-12-15|publisher=The Rocky Mountain News}}</ref>
+
+Powers married Claudia Edwards "Sue" Downey, whom he had met at CIA Headquarters, on October 26, 1963. Powers adopted Downey's daughter from a previous marriage, Claudia Dee. Their son Francis Gary Powers Jr. was born on June 5, 1965.{{sfn|Powers|Gentry|2004|pp=292–93}} The marriage proved to be a happy one and Sue worked hard to preserve her husband's legacy after his death.<ref>{{Cite news|url=https://www.latimes.com/archives/la-xpm-2004-jun-25-me-powers25-story.html|title=Claudia 'Sue' Powers, 68; Wife of Spy Plane Pilot Downed During Cold War|last=Writer|first=a Times Staff|date=June 25, 2004|work=Los Angeles Times|access-date=August 10, 2018|language=en-US|issn=0458-3035}}</ref>
+
+===Later career===
+[[File:Francis Gary Powers for KGIL, 1973.jpg|thumb|Powers in 1973, reporting for KGIL]]
+Powers worked for Lockheed as a test pilot from 1962 to 1970, though the CIA paid his salary.<ref>{{cite web |title=May Day Over Moscow: The Francis Gary Powers Story |url=https://www.cia.gov/stories/story/may-day-over-moscow-the-francis-gary-powers-story/ |access-date=2026-03-24 |website=[[Central Intelligence Agency]]}}</ref> In 1970, he co-wrote the book ''Operation Overflight: A Memoir of the U-2 Incident'' with [[Curt Gentry]];<ref name="Book">{{cite book|last1=Powers|first1=Francis Gary|last2=Gentry|first2=Curt|title=Operation Overflight: The U-2 pilot tells his story for the first time|url=https://books.google.com/books?id=e_xoAAAAMAAJ&q=operation%20overflight|location=New York|publisher=Holt, Rinehart and Winston|publication-date=May 1970|isbn=0030830451|access-date=20 Aug 2023}} [https://archive.org/details/operationoverfli00powe Alt URL]</ref> this resulted in Lockheed firing him because "the book's publication had ruffled some feathers at [[George Bush Center for Intelligence|Langley]]."<ref name=diesincoptercrash>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19770802-01.2.4 |title=Former U2 spy plane pilot dies in copter crash |date=1977-08-02|access-date=2025-12-15|publisher=The Rocky Mountain News}}</ref>
+
+Powers struggled to find employment after being laid off from Lockheed, which he attributed to his tarnished reputation from the U-2 incident.<ref name=diesincoptercrash/>  He was eventually able to find work as a traffic reporting airplane pilot for Los Angeles radio station [[KKAR|KGIL]].<ref>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19710722-01.2.8 |title=Powers practicing specialty |date=1971-07-22|access-date=2025-12-14|publisher=The Rocky Mountain News}}</ref><ref name=diesincoptercrash/> In November 1976, he was hired as a helicopter news reporter for [[KNBC]] television.<ref>{{Cite web |title=May Day Over Moscow: The Francis Gary Powers Story - CIA |url=https://www.cia.gov/stories/story/may-day-over-moscow-the-francis-gary-powers-story/ |access-date=2023-02-19 |website=www.cia.gov}}</ref><ref name=diesincoptercrash/>
+
+==Death==
+{{Main|1977 Encino helicopter crash}}
+
+Powers was piloting a [[Bell 206]] JetRanger helicopter for Los Angeles TV station KNBC Channel 4 over the [[San Fernando Valley]] on August 1, 1977.<ref name=diesincoptercrash/> The duo had been recording video after brush fires in [[Santa Barbara County]] and were heading back to [[Burbank Airport]].<ref>{{cite news |title=Widow of U-2 pilot Powers dies |url=https://news.google.com/newspapers?id=RDxOAAAAIBAJ&pg=6093%2C248587 |publisher=The Spokesman-Review |date=August 2, 1974}}</ref><ref name="diesincoptercrash" /> The aircraft ran out of fuel and crashed at the [[Sepulveda Dam]] recreational area in [[Encino, California]], several miles short of the airport. It is surmised that, at the last moment, he noticed children playing in the area and directed the helicopter elsewhere to avoid landing on them. He might have landed safely if not for the last-second deviation, which compromised his [[Autorotation|autorotative]] descent.<ref name="gary" />
+
+The [[National Transportation Safety Board]] report stated that pilot error probably caused the crash.<ref name="autogenerated1">{{cite web |url=https://www.ntsb.gov/_layouts/ntsb.aviation/brief.aspx?ev_id=45694&key=0&queryId=53a485b6-1e88-45e0-a89d-b405d7400afb&pgno=7&pgsize=50 |title=NTSB Identification: LAX77FA060 |author= |date= |website=ntsb.gov |access-date=January 17, 2022}}</ref> Powers' son later said that an aviation mechanic had repaired a faulty fuel gauge without informing Powers, who subsequently misread it.<ref name="gary">{{cite web|url=http://garypowers.org/1962-spy-exchange-of-powers-for-abel/|title=The 1962 Spy Exchange of Powers for Abel|website=garypowers.org|publisher=World Press|access-date=February 22, 2017|archive-url=https://web.archive.org/web/20140519123233/http://garypowers.org/1962-spy-exchange-of-powers-for-abel/|archive-date=May 19, 2014|url-status=dead|df=mdy-all}}</ref>
+
+As an eligible Air Force veteran, Powers was buried in [[Arlington National Cemetery]].<ref name="Arlington">{{cite web | title=Francis Gary Powers – Captain, United States Air Force Pilot, CIA | work=Arlington National Cemetery | url=https://www.arlingtoncemetery.net/francisg.htm#:~:text=Powers%20will%20be%20buried%20with%20her%20husband%20in,by%20a%20Russian%20missile%20on%20May%201%2C%201960 | date=January 10, 2023 | last1=Patterson | first1=Michael Robert | access-date=January 14, 2023 | archive-date=January 14, 2023 | archive-url=https://web.archive.org/web/20230114083940/https://www.arlingtoncemetery.net/francisg.htm#:~:text=Powers%20will%20be%20buried%20with%20her%20husband%20in,by%20a%20Russian%20missile%20on%20May%201%2C%201960 | url-status=dead }}</ref><ref>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19770809-01.2.67 |title=U2 pilot Powers buried at Arlington |date=1977-08-09|access-date=2025-12-14|publisher=The Rocky Mountain News}}</ref>
+
+==Legacy==
+Powers' son, Francis Gary Powers Jr., founded [[the Cold War Museum]] in 1996. Originally affiliated with the [[Smithsonian Institution]], it began as a traveling exhibit on the U-2 Incident until it found a permanent home at a former Army communications base in [[Warrenton, Virginia]], in 2011.<ref>{{cite web |url=http://www.coldwar.org |title=Cold War Museum |publisher=Coldwar.org |access-date=July 13, 2014 |archive-url=https://web.archive.org/web/20140630084058/http://www.coldwar.org/ |archive-date=June 30, 2014 |url-status=dead }}</ref>
+
+In the 2015 film ''[[Bridge of Spies (film)|Bridge of Spies]]'', which dramatized the negotiations to repatriate him, Powers is portrayed by [[Austin Stowell]], with [[Tom Hanks]] starring as negotiator [[James B. Donovan]].<ref>{{cite web |last1=McNary |first1=Dave |title=Tom Hanks-Steven Spielberg Cold War Thriller Set for Oct. 16, 2015 |url=https://variety.com/2014/film/news/tom-hanks-steven-spielberg-cold-war-thriller-set-for-oct-16-2015-1201221269/ |website=Variety |publisher=Variety Media, LLC. |access-date=5 June 2014 |date=16 June 2014}}</ref>
+
+==Decorations==
+{| style="margin:1em auto; text-align:center;"
+|colspan="3"|
+|-
+|colspan="3"|{{Ribbon devices|number=|type=oak|ribbon=Silver_Star_ribbon.svg|width=110}} {{Ribbon devices|number=|type=oak|other_device=|ribbon=Distinguished Flying Cross ribbon.svg|width=110}}
+|-
+|{{ribbon devices|number=0|type=oak|name=Prisoner of War ribbon|width=110}}
+|{{ribbon devices|number=0|ribbon=National Defense Service Medal ribbon.svg|width=110}}
+|{{ribbon devices|number=|type=oak|other_device=|ribbon=CIAIS.svg|width=110}}
+|}
+
+{| class="wikitable" style="margin:1em auto; text-align:center;"
+|-
+!1st row
+| colspan="4"|[[Silver Star]]
+| colspan="4"|[[Distinguished Flying Cross (United States)|Distinguished Flying Cross]]
+|-
+!2nd row
+| colspan="3"|[[Prisoner of War Medal]]
+| colspan="3"|[[National Defense Service Medal]]
+| colspan="3"|[[Intelligence Star]]
+|}
+
+Powers was awarded the CIA's [[Intelligence Star]] on April 20, 1965.<ref>{{cite news | url=https://www.coloradohistoricnewspapers.org/?a=d&d=RMD19650506-01.2.230 |title=N.Y. Paper Says U-2 Pilot Given CIA Medal |date=1965-05-06|access-date=2025-12-14|publisher=The Rocky Mountain News}}</ref> On May 1, 2000, he was posthumously awarded the Distinguished Flying Cross, the Prisoner of War Medal, the National Defense Service Medal, and the [[Awards and decorations of the United States government#Central Intelligence Agency|CIA Director's Award]].<ref name="medals">{{cite book |last1=Powers Jr. |first1=Francis |last2=Sturdevant |first2=Christopher |date=2024 |title=Cold War Virginia |url=https://www.google.com/books/edition/Cold_War_Virginia/6zsyEQAAQBAJ?hl=en&gbpv=1&pg=PT129&printsec=frontcover |location=Charleston, South Carolina |publisher=The History Press |pages=129–130 |isbn=978-1-4671-5665-3 |access-date=2025-08-19}}</ref> On June 15, 2012, he was also awarded the Silver Star for demonstrating "exceptional loyalty" while enduring nearly two years of harsh interrogation and imprisonment in Moscow.<ref>{{cite web |url=https://www.defense.gov/News/Advisories/Advisory/AdvisoryID/3450/ |title=Press Advisory: Silver Star to be Posthumously Presented to Capt. Francis Gary Powers |publisher=United States Department of Defense |access-date=August 31, 2012 |url-status=dead |archive-url=https://web.archive.org/web/20121012185541/http://www.defense.gov//advisories/advisory.aspx?advisoryid=3450 |archive-date=October 12, 2012 }}</ref> Air Force Chief of Staff General [[Norton Schwartz]] presented the decoration to Powers' grandchildren, Trey Powers and Lindsey Berry, in ceremony at [[the Pentagon]].<ref>{{cite web|url=https://abcnews.com/blogs/politics/2012/06/u-2-pilot-gary-powers-receives-silver-star/ |title=U-2 Pilot Gary Powers Receives Silver Star |publisher=Abcnews.go.com |date=June 15, 2012 |access-date=August 31, 2012}}</ref><ref>{{cite news|url=http://www.cnn.com/2012/06/09/us/silver-star-award/index.html?hpt=hp_t1 |title=Cold War pilot Francis Gary Powers to get Silver Star |publisher=CNN.com |access-date=August 31, 2012}}</ref>
+
+==See also==
+{{Portal|Biography}}
+* [[Rudolf Anderson]]
+* [[Cuban Missile Crisis]]
+
+==References==
+===Citations===
+{{reflist}}
+
+===Bibliography===
+*{{Cite book |last=Rich |first=Ben |title=Skunk Works |publisher=Little, Brown and Company |year=1994 |isbn=0316743305  |url=https://archive.org/details/skunkworks00benr/page/162 }}
+* {{cite book|last1=Powers |first1=Francis Gary |last2=Gentry |first2=Curt |title=Operation Overflight: A Memoir of the U-2 Incident |url=https://archive.org/details/operationoverfli0000powe_p1a2/mode/2up?view=theater |year=2004 |publisher=Brassey's |location=Dulles, Virginia |isbn=1-574-88-422-0}}
+
+===Notes===
+{{notelist}}
+
+==Further reading==
+* {{cite book |last1=Khrushchev |first1=Sergei |title=Nikita Khrushchev and the Creation of a Superpower |date=2000 |publisher=Pennsylvania State University Press |location=University Park, Pa. |isbn=978-0-271-01927-7}}
+* {{cite book |last1=West |first1=Nigel |title=Seven Spies Who Changed the World |date=1991 |publisher=Secker & Warburg |location=London |isbn=978-0436566035 |type=Hardcover}}
+* {{cite book |last1=Powers |first1=Francis Gary |title=The Trial of the U2 |publisher=Translation World Publishers |edition=First |oclc=ocm00506919}}
+* {{cite book |last1=Powers Jr |first1=Francis Gary |last2=Dunnavant |first2=Keith |title= Spy Pilot: Francis Gary Powers, the U-2 Incident, and a Controversial Cold War Legacy |url=http://www.spypilotbook.com |year=2019 |publisher=Prometheus Books, Inc. |isbn=978-1-6338-8468-7}}
+* {{cite book |last1=Powers Jr |first1=Francis Gary |last2=Campbell |first2=Doug |title= Letters from a Soviet Prison: The Personal Journal and Private Correspondence of CIA U-2 Pilot Francis Gary Powers |url=https://www.wvxu.org/post/letters-soviet-prison#stream/0 |year=2017 |publisher= LULU, Inc. |isbn=978-0-3597-0742-3}}
+* {{cite book |last=Pickett |first=William B. |author-link=William B. Pickett |editor1-last= Clifford |editor1-first= J. Garry |editor2-last= Wilson |editor2-first= Theodore A. |title= Presidents, Diplomats, and Other Mortals: Essays Honoring Robert H. Ferrell |url=https://archive.org/details/presidentsdiplom00clif |url-access=limited |location=Columbia, Missouri |publisher=University of Missouri Press |date= 2007 |pages=[https://archive.org/details/presidentsdiplom00clif/page/n149 137]–153 |chapter=Eisenhower, Khrushchev, and the U-2 Affair: A Forty-six Year Retrospective |isbn=978-0-8262-1747-9}}
+
+==External links==
+{{Commons category}}
+{{Wikisource|ru|Приговор по делу Гэри Пауэрса Военной коллегией Верховного суда СССР|Francis Gary Powers}}
+* [http://www.garypowers.com Family webpage on Gary Powers]
+* [http://www.coldwar.org Info on The Cold War Museum]
+* {{Deprecated archive|url=https://archive.today/20131215005438/http://www.foia.cia.gov/search-results?search_api_views_fulltext=Gary+Powers&field_collection=|title=CIA FOIA documents on Gary Powers|sec=el}}
+* [http://vault.fbi.gov/Francis%20Gary%20Powers FBI Records: The Vault – Francis Gary Powers]
+* [http://eisenhower.archives.gov/research/online_documents/u2_incident.html Documents and Photographs regarding the U-2 Spy Plane Incident of 1960, Dwight D. Eisenhower Presidential Library] {{Webarchive|url=https://web.archive.org/web/20131020105753/http://eisenhower.archives.gov/research/online_documents/u2_incident.html |date=October 20, 2013 }}
+* [http://www.check-six.com/Crash_Sites/Powers-N4TV.htm Check-Six.com ''The Francis Gary Powers Helo Crash'']
+* [http://www.oldgazette.ru/lib/pauers/index.html Transcripts of the Soviet court trial]{{Webarchive|url=https://web.archive.org/web/20170724002211/http://www.oldgazette.ru/lib/pauers/index.html |date=July 24, 2017 }} {{in lang|ru}}
+* [http://news.bbc.co.uk/onthisday/hi/dates/stories/february/10/newsid_2731000/2731827.stm 1962 Russia frees US spy plane pilot]
+* [http://voicesunderberlin.com/Stamps3.html View images of the ''Francis Gary Powers U-2 Pilot'' Cinderella stamps on the artist's webSite.]
+* [https://www.imdb.com/title/tt0074545/ IMDB page for the 1976 TV movie.]
+* [https://ancexplorer.army.mil/publicwmv/#/arlington-national/search/results/1/CgZQb3dlcnMSB0ZyYW5jaXM-/ ANC Explorer]
+{{Authority control}}
+
+{{DEFAULTSORT:Powers, Francis Gary}}
+[[Category:1929 births]]
+[[Category:1977 deaths]]
+[[Category:American people convicted of spying for the United States]]
+[[Category:American people imprisoned in the Soviet Union]]
+[[Category:American prisoners of war]]
+[[Category:American spies against the Soviet Union]]
+[[Category:Aviators killed in aviation accidents or incidents in the United States]]
+[[Category:Burials at Arlington National Cemetery]]
+[[Category:CIA agents convicted of crimes]]
+[[Category:Films about shot-down aviators]]<!--This remains here until Lee Majors film has its own page-->
+[[Category:Inmates of Vladimir Central Prison]]
+[[Category:Lockheed people]]
+[[Category:Milligan University alumni]]
+[[Category:Military personnel from Kentucky]]
+[[Category:Military personnel from Virginia]]
+[[Category:People from Jenkins, Kentucky]]
+[[Category:People from Pound, Virginia]]
+[[Category:Recipients of the Distinguished Flying Cross (United States)]]
+[[Category:Recipients of the Intelligence Star]]
+[[Category:Recipients of the Silver Star]]
+[[Category:Reconnaissance pilots]]
+[[Category:Shot-down aviators]]
+[[Category:United States Air Force officers]]
+[[Category:Victims of aviation accidents or incidents in 1977]]
+[[Category:Victims of helicopter accidents or incidents in the United States]]

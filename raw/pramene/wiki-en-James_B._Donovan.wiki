@@ -1,0 +1,118 @@
+{{Short description|American lawyer and US Navy officer}}
+{{Use American English|date=January 2026}}
+{{Use mdy dates|date=June 2025}}
+{{Infobox person
+| name               = James Donovan
+| image              = James B. Donovan 1962.jpg
+| image_size         = 
+| caption            = 
+| birth_name         = James Britt Donovan
+| birth_place        = [[New York City]], [[U.S.]]
+| birth_date         = {{Birth date|1916|02|29}}
+| death_date         = {{Death date and age|1970|01|19|1916|02|19}}
+| death_place        = [[New York City]], [[U.S.]]
+| occupation         = {{hlist|Lawyer|naval officer}}
+| education          = {{ubl|[[Fordham University]] (BA)|[[Harvard University]] (LLB)}}
+| known_for          = Negotiating the 1962 exchange of [[Francis Gary Powers]] &  [[Frederic Pryor]] for [[Rudolf Abel]]
+| spouse             = {{Marriage|Mary McKenna|1941}}
+| children           = 4
+| website            = 
+| module      = {{Infobox military person
+| embed          = yes
+| branch         = [[United States Navy]]
+| service_years  = 1943–1945
+| rank           = [[Commander (United States)|Commander]]
+| service_number =
+| units          = 
+| commands       = 
+| battles        = 
+| battles_label  = 
+| awards         =  
+}}
+}}
+
+'''James Britt Donovan''' (February 29, 1916 – January 19, 1970)<ref>[http://socialarchive.iath.virginia.edu/xtf/view?docId=donovan-james-b-james-britt-1916-1970-cr.xml Donovan, James B.] {{webarchive|url=https://archive.today/20140617125135/http://socialarchive.iath.virginia.edu/xtf/view?docId=donovan-james-b-james-britt-1916-1970-cr.xml |date=2014-06-17 }}, socialarchive.iath.virginia.edu, access date 5 June 2015</ref><ref>[http://jfk.hood.edu/Collection/White%20Materials/Security-CIA/CIA%200255.pdf Dr. James B. Donovan, 53, Dies], ''[[New York Times]]'', January 20, 1970, access date June 5, 2015</ref> was an American lawyer and [[United States Navy]] officer in the [[Office of Scientific Research and Development]] and the [[Office of Strategic Services]] (OSS, predecessor of the [[Central Intelligence Agency]]), ultimately becoming [[General Counsel]] of the OSS, and an international diplomatic negotiator.<ref name="Fordham News">{{cite news|last1=Stellabotte|first1=Ryan|title=Metadiplomat: The Real-Life Story of Bridge of Spies Hero James B. Donovan|url=https://news.fordham.edu/fordham-magazine/metadiplomat-the-real-life-story-of-bridge-of-spies-hero-james-b-donovan|publisher=Fordham News|date=16 October 2015}}</ref>
+
+Donovan is widely known for negotiating the 1960–1962 exchange of captured American [[Lockheed U-2|U-2]] pilot [[Francis Gary Powers]] and American student [[Frederic Pryor]] for Soviet spy [[Rudolf Abel]], and for negotiating the 1962 release and return of 9,703 prisoners held by Cuba after the failed [[Bay of Pigs Invasion]].<ref name="NEGOTIATOR" /><ref name="NATION" /> Donovan was portrayed by [[Tom Hanks]] in the 2015 feature film ''[[Bridge of Spies (film)|Bridge of Spies]]''.
+
+==Early life and early career==
+James Britt Donovan<ref name="Bigger2006">{{cite book|author=Philip J. Bigger|title=Negotiator: The Life and Career of James B. Donovan|url=https://books.google.com/books?id=J5UFGXcT8H4C&pg=PA244|year=2006|publisher=Lehigh University Press|isbn=978-0-934223-85-0|page=244}}</ref> was born on February 29, 1916, in [[the Bronx]], New York City, to Harriet (née O'Connor), a piano teacher, and John J. Donovan, a surgeon. His brother was [[New York State Senate|New York state senator]] [[John J. Donovan Jr.]] Both sides of the family were of [[Irish people|Irish]] descent. He attended the Catholic [[All Hallows High School|All Hallows Institute]]. In 1933, he began his studies at [[Fordham University]], where he completed a [[Bachelor of Arts]] degree in English in 1937. He wanted to become a journalist but his father convinced him to study law at [[Harvard Law School]], beginning in autumn of 1937, where he completed his [[Bachelor of Laws]] degree in 1940.<ref name="NEGOTIATOR"/>
+
+After graduating from law school, Donovan started work at a private lawyer's office. He was a [[Commander (United States)|commander]] in the Navy during World War II. In 1942, he became associate general counsel at the [[Office of Scientific Research and Development]]. From 1943 to 1945, he was [[general counsel]] at the [[Office of Strategic Services]]. In 1945, he became assistant to United States Chief Prosecutor [[Robert H. Jackson]] at the [[Nuremberg trials]] in Germany.<ref>[http://avalon.law.yale.edu/imt/prosecu.asp Nuremberg Trial Proceedings Vol. 1 : Prosecution Counsel], avalon.law.yale.edu, accessed June 5, 2015.</ref>
+
+Donovan was the presenter of visual evidence at the trial. While he prepared for the trials he also worked as an advisor for the documentary feature ''[[The Nazi Plan]]''.
+
+In 1950, Donovan became a [[Partner (business rank)|partner]] in the New York-based law office of Watters and Donovan, specializing in insurance law.<ref name="Fordham News"/>
+<ref>{{Cite web |url=http://www.marshalldennehey.com/media/pdf-articles/O%20389%20by%20D.%20McDermott%20%2810.19.15%29%20National%20Law%20Journal.com_.pdf |title=Op-Ed: Hanks' Latest Film Is One Firm's History |access-date=2018-09-13 |archive-url=https://web.archive.org/web/20180914022700/http://www.marshalldennehey.com/media/pdf-articles/O%20389%20by%20D.%20McDermott%20(10.19.15)%20National%20Law%20Journal.com_.pdf |archive-date=2018-09-14 |url-status=dead }}</ref>
+
+==Release of Gary Powers==
+In 1957, Donovan defended the Soviet spy [[Rudolf Abel]] in what was known as the [[Hollow Nickel Case]] after many other lawyers refused.<ref name="TMJ">[https://news.google.com/newspapers?nid=1499&dat=19620216&id=V_4pAAAAIBAJ&sjid=-iYEAAAAIBAJ&pg=4788,2957770 The Man Who 'Sprung' Powers] {{Webarchive|url=https://web.archive.org/web/20200413211431/https://news.google.com/newspapers?nid=1499&dat=19620216&id=V_4pAAAAIBAJ&sjid=-iYEAAAAIBAJ&pg=4788,2957770 |date=13 April 2020 }}. ''The Milwaukee Journal'', 16 February 1962, page 8</ref> He later brought in [[Thomas M. Debevoise]] to assist him.<ref>{{cite news |date=February 9, 1995 |title=Thomas Debevoise, Prosecutor, 65, Dies |url=https://www.nytimes.com/1995/02/09/obituaries/thomas-debevoise-prosecutor-65-dies.html |newspaper=New York Times |location=New York, NY}}</ref> Abel was convicted at trial, but Donovan was successful in persuading the court not to impose a death sentence. He appealed Abel's case to the [[Supreme Court of the United States|Supreme Court]], which in ''[[Abel v. United States]]'' was rejected by a 5–4 vote.  Donovan's argument was that evidence used against his client had been seized by the [[FBI]] in violation of the [[Fourth Amendment to the United States Constitution|Fourth Amendment]].<ref>{{cite web|title=Abel v. United States (1960)|url=https://caselaw.findlaw.com/us-supreme-court/362/217.html|website=FindLaw|publisher=Thomson Reuters|access-date=11 October 2015}}</ref> Chief Justice of the United States [[Earl Warren]] praised him and publicly expressed the "gratitude of the entire court" for his taking the case.<ref name="TMJ" />
+
+In 1962, Donovan, who was lead negotiator, and CIA lawyer [[Milan C. Miskovsky]]<ref name=justice>{{Cite web |url=https://www.cia.gov/news-information/featured-story-archive/milan-miskovsky.html |title=The People of the CIA … Milan Miskovsky: Fighting for Justice |archive-url=https://web.archive.org/web/20100324152903/https://www.cia.gov/news-information/featured-story-archive/milan-miskovsky.html |archive-date=March 24, 2010  |publisher=Central Intelligence Agency }}</ref> negotiated with Soviet mediators to free captured American pilot [[Francis Gary Powers]]. Donovan successfully negotiated for the exchange of Powers, along with American student [[Frederic Pryor]], for the still-imprisoned Rudolf Abel, whom Donovan had defended five years earlier.<ref name="EOK">[https://books.google.com/books?id=PEojQDou7MIC&pg=PA193 Donovan, James Britt] in: ''Encyclopedia of the Kennedys: The People and Events That Shaped America.'', page 193, ABC-CLIO, 2012, {{ISBN|978-1-59884-538-9}}</ref>
+
+This negotiation and preceding events were dramatized by the 2015 historical thriller ''[[Bridge of Spies (film)|Bridge of Spies]]'', by Steven Spielberg.
+
+==Involvement in Cuba==
+[[File:President John F. Kennedy with Senatorial Candidate from New York, James B. Donovan.jpg|thumb|right|Donovan with [[President of the United States|President]] [[John F. Kennedy]] in 1962]] 
+In June 1962, Donovan was contacted by Cuban exile Pérez Cisneros, who asked him to support the negotiations to free the 1,113<ref name=":0">{{Cite news |title = Bay of Pigs survivors on US-Cuba thaw: 'Two American presidents betrayed us'|url = https://www.theguardian.com/us-news/2014/dec/23/bay-of-pigs-survivors-veterans-betrayal-cuba-us|newspaper=[[The Guardian]] |access-date = 2015-12-22|first = Richard Luscombe in|last = Miami}}</ref> prisoners of the failed [[Bay of Pigs Invasion]].<ref name="NATION">{{cite magazine |url=http://www.thenation.com/article/173756/us-cuban-diplomacy-nation-style |title=US-Cuban Diplomacy, 'Nation' Style |last=Kornbluh |first=Peter |newspaper=The Nation |date=10 April 2013 |access-date=9 December 2015}}</ref><ref name="FGBK">[http://www.fg-berlin-kuba.de/index.php?option=com_content&view=article&id=53%3Afbk-dokumentation-nr-9&catid=11%3Afbk-dokumentationen&Itemid=17&limitstart=3 FBK-Dokumentation Nr. 9 – Seite 4] {{webarchive|url=https://web.archive.org/web/20151222080704/http://www.fg-berlin-kuba.de/index.php?option=com_content&view=article&id=53%3Afbk-dokumentation-nr-9&catid=11%3Afbk-dokumentationen&Itemid=17&limitstart=3 |date=2015-12-22 }}, fg-berlin-kuba.de, access date 23 June 2015</ref> Donovan offered ''[[pro bono]]'' legal service for the Cuban Families Committee of prisoners' relatives.<ref name="FGBK" /> A few months later, he traveled to Cuba for the first time. Donovan managed to create confidence with Castro, who was pleased that Donovan's teenage son traveled with him to Cuba.<ref name="NATION" />
+
+On December 21, 1962, Castro and Donovan signed an agreement to exchange all 1,113 prisoners for $53 million in food and medicine,<ref name=":0" /> sourced from private donations and from companies expecting tax concessions.<ref name="EOK" /> Donovan had the idea to exchange the prisoners for medicine after he had found out that the Cuban medicine did not help him with his own [[bursitis]].<ref>{{cite magazine |title=James Britt Donovan |date=1963 |magazine=[[Der Spiegel]] |issue=23 |page=82 |url=https://www.spiegel.de/politik/james-britt-donovan-a-9d28449e-0002-0001-0000-000045143788?context=issue}}</ref> By the end of the negotiations, July 3, 1963, Donovan had secured the release of 9,703 men, women and children from Cuban detention.<ref>{{Cite book|title = Encyclopedia of the Kennedys: The People and Events That Shaped America|url = https://books.google.com/books?id=PEojQDou7MIC|publisher = ABC-CLIO|date = 2012-09-07|isbn = 9781598845396|first = Joseph M.|last = Siracusa }}</ref> Donovan was once again teamed up with CIA lawyer [[Milan C. Miskovsky]] on these negotiations.<ref name=justice /> For his work, Donovan received the [[Distinguished Intelligence Medal]].
+
+==Later life and death==
+From 1961 to 1963, Donovan was vice president of the New York Board of Education, and from 1963 until 1965, he was the president of the board. In June 1962, his alma mater Fordham presented Donovan with an honorary degree. In 1962, he was the Democratic nominee for [[1962 United States Senate election in New York|U.S. Senate in New York]] but lost in November 1962 to Republican incumbent [[Jacob K. Javits]].<ref>[http://www.ourcampaigns.com/RaceDetail.html?RaceID=30176 NY US Senate – November 06, 1962], ourcampaigns.com, access date 5. June 2015</ref> In 1968, Donovan was appointed president of [[Pratt Institute]]. He died of a heart attack on January 19, 1970, in Brooklyn's [[NewYork-Presbyterian Brooklyn Methodist Hospital|Methodist Hospital]] in New York, after being treated for [[influenza]].<ref name="OBIT">{{cite news |date=20 January 1970 |title=Dr. James B. Donovan, 53, Dies; Lawyer Arranged Spy Exchange |newspaper=The New York Times |url=https://www.nytimes.com/1970/01/20/archives/dr-james-b-donovan-53-dies-lawyer-arranged-spy-exchange-president.html |archive-url=https://web.archive.org/web/20171024180040/http://www.nytimes.com/1970/01/20/archives/dr-james-b-donovan-53-dies-lawyer-arranged-spy-exchange-president.html |archive-date=24 October 2017 |access-date=9 December 2015 }} [http://jfk.hood.edu/Collection/White%20Materials/Security-CIA/CIA%200255.pdf Alt URL]</ref>
+
+== Personal life ==
+{{Unreferenced section|date=November 2018}}
+In 1941, Donovan married Mary E. McKenna, who was also an [[Irish American]]. The couple had a son and three daughters, and lived in [[Brooklyn]], New York, while also maintaining seasonal residences in [[Spring Lake, New Jersey|Spring Lake]] on the [[Jersey Shore]], [[New Jersey]], and [[Lake Placid, New York|Lake Placid]], [[New York State]], where Donovan is buried alongside his wife and daughter. He was a rare book collector, golfer, tennis player and gin rummy player. A collection of his papers is held at [[Stanford University]]'s Hoover Library & Archives.
+
+== In popular culture ==
+The story of the Abel trial and defense, followed by the negotiation and prisoner exchange, was the basis for the book ''Strangers on a Bridge: The Case of Colonel Abel and Francis Gary Powers'', written by Donovan and [[ghost writer]] Bard Lindeman, which was published in 1964.<ref name="NEGOTIATOR">{{cite book |last=Bigger |first=Philip J. |date=2006 |title=Negotiator: The Life and Career of James B. Donovan }}</ref> Several similar works would come later, but ''Strangers'' was the definitive work and was widely critically acclaimed.<ref name="STRANGERS">{{cite book |url=http://books.simonandschuster.com/Strangers-on-a-Bridge/James-Donovan/9781501118784 |title=Strangers on a Bridge |date=August 2015 |publisher=Simon & Schuster |isbn=9781501118784 |access-date=9 December 2015|last1=Donovan |first1=James }}</ref><ref name="MISKOVSKY">{{cite web |url=https://www.cia.gov/library/center-for-the-study-of-intelligence/kent-csi/vol9no3/html/v09i3a12p_0001.htm |archive-url=https://web.archive.org/web/20080312070709/https://www.cia.gov/library/center-for-the-study-of-intelligence/kent-csi/vol9no3/html/v09i3a12p_0001.htm |url-status=dead |archive-date=12 March 2008 |title=Strangers on a Bridge by James B. Donovan. Book review by M. C. Miskovsky |last=Miskovsky |first=M. C. |date=22 September 1993 |website=Central Intelligence Agency |access-date=9 December 2015}}</ref> The book was re-released by Simon & Schuster in August 2015.<ref name="STRANGERS" /><ref name="BESTSELLER">{{cite web |url=https://www.nytimes.com/best-sellers-books/2015-12-13/espionage/list.html |title=The New York Times: Best Sellers: Espionage |date=December 2015 |website=The New York Times |access-date=9 December 2015}}</ref> In 1967, Donovan published his second book, ''Challenges: Reflections of a Lawyer-at-Large''.
+
+[[James Gregory (actor)|James Gregory]] played Donovan in the 1976 TV movie ''[[Francis Gary Powers]]: The True Story of the U-2 Spy Incident'', based on Powers' biography (written with [[Curt Gentry]]). [[Lee Majors]] played Powers.<ref>{{Cite web|url=https://www.imdb.com/title/tt0074545/|title=Francis Gary Powers: The True Story of the U-2 Spy Incident (TV Movie 1976) - IMDb|via=www.imdb.com}}</ref> In 2006, Philip J. Bigger published a biography of Donovan, ''Negotiator: The Life and Career of James B. Donovan''.,<ref name="NEGOTIATOR" /> which was re-released in paperback in January 2017.
+
+Though not officially the basis for the movie ''[[Bridge of Spies (film)|Bridge of Spies]]'', Donovan's ''Strangers on a Bridge'' is the closest, and is the only first-hand narrative to the dramatic events in the Oscar-winning movie. The 1964 New York Times Best Seller repeated itself in 2015, becoming #1 on the New York Times Best Seller list for espionage books. The book has been widely acclaimed, including by [[Steven Spielberg]] and [[Tom Hanks]]. The reissue coincided with the pre-release promotion for the movie, directed by Spielberg and written by [[Matt Charman]] and the [[Coen Brothers]], which was released on October 16, 2015. Hanks plays the role of Donovan, with [[Amy Ryan]] as his wife, Mary.<ref>[https://variety.com/2014/film/news/tom-hanks-steven-spielberg-cold-war-thriller-set-for-oct-16-2015-1201221269/ Tom Hanks-Steven Spielberg Cold War Thriller Set for Oct. 16, 2015], variety.com, access date 5 June 2014</ref>
+
+== Honors ==
+In October 2016, [[Fordham University]] inducted Donovan into its Hall of Honor <ref>{{citation|title=Fordham University Hall of Honor|url=https://www.fordham.edu/info/26211/hall_of_honor/9523/james_b_donovan|access-date=4 October 2019}}</ref> in conjunction with its Dodransbicentennial, the 175th anniversary of the school, in a mass at St. Patrick's Cathedral with Cardinal Timothy Dolan, who was also named a founder of the school. Fordham was founded by Archbishop Hughes, who is an ancestor of Donovan.<ref name="Fordham News"/> Also in October 2016, Donovan was inducted into the All Hallows School Hall of Fame.<ref>{{citation|title=All Hallows High School Hall of Fame Inductees|url=https://www.allhallows.org/m/pages/index.jsp?uREC_ID=180461&type=d&termREC_ID=&pREC_ID=364588&hideMenu=1|access-date=4 October 2019}}</ref>
+
+== Works ==
+* Donovan, James Britt (1964). ''Strangers on a Bridge, The Case of Colonel Abel.'' Atheneum. {{ISBN|978-1299063778}} 
+* Donovan, James B. (1967). ''Challenges: Reflections of a Lawyer-at-Large.'' Atheneum, with a preface by former Dean of Harvard Law School, Erwin Griswold.
+* Bigger, Philip. (2005). ''Negotiator: The Life and Career of James B. Donovan.'' Lehigh University Press.
+
+== References ==
+{{reflist|2}}
+
+== Further reading ==
+* {{cite book|last=Bigger|first= Philip J. |date=2006|title=Negotiator: The Life And Career of James B. Donovan|place= Bethlehem|publisher= Lehigh University Press|isbn=978-0-934-22385-0}}
+
+== External links ==
+* [http://www.oac.cdlib.org/findaid/ark:/13030/tf8s2006kw/ Register of the James B. Donovan Papers] and [https://digitalcollections.hoover.org/objects/63369 selected documents online] at the [http://www.hoover.org/library-archives/ Hoover Institution Archives] at [[Stanford University]]
+
+{{s-start}}
+{{s-ppo}}
+{{succession box|title= Democratic Nominee for [[U.S. Senator from New York]] (Class 3) | before = [[Robert F. Wagner, Jr.]] <br />1956 |after = [[Paul O'Dwyer]] <br />1968 | years = [[1962 United States Senate election in New York|1962]]}}
+{{s-bef|before=[[Robert F. Wagner Jr.]]}}
+{{s-ttl|title=[[Liberal Party of New York|Liberal]] nominee for [[United States Senator|U.S. Senator]] from [[New York (state)|New York]]<br />([[Classes of United States senators|Class 3]])|years=[[1962 United States Senate election in New York|1962]]}}
+{{s-aft|after=[[Jacob Javits]]}}
+{{s-end}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Donovan, James B.}}
+[[Category:1916 births]]
+[[Category:1970 deaths]]
+[[Category:American people of Irish descent]]
+[[Category:Fordham University alumni]]
+[[Category:Harvard Law School alumni]]
+[[Category:People of the Central Intelligence Agency]]
+[[Category:Recipients of the Distinguished Intelligence Medal]]
+[[Category:United States Navy officers]]
+[[Category:Lawyers from the Bronx]]
+[[Category:Military personnel from the Bronx]]
+[[Category:Presidents of Pratt Institute]]
+[[Category:School board members in New York (state)]]
+[[Category:20th-century American lawyers]]
+[[Category:O'Donovan family|James B.]]
+[[Category:United States Navy personnel of World War II]]
+[[Category:20th-century American academics]]

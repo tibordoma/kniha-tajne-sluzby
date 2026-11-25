@@ -1,0 +1,293 @@
+{{short description|2015 film by Steven Spielberg}}
+{{Use American English|date=February 2022}}
+{{Use mdy dates|date=February 2022}}
+{{Infobox film
+| name           = Bridge of Spies
+| image          = Bridge of Spies poster.jpg
+| alt            = 
+| caption        = Theatrical release poster
+| director       = [[Steven Spielberg]]
+| producer       = {{plainlist|
+* [[Marc Platt (producer)|Marc Platt]]
+* Steven Spielberg
+* [[Kristie Macosko Krieger]]
+}}
+| writer         = {{plainlist|
+* [[Matt Charman]]
+* [[Coen brothers|Ethan Coen<br/> Joel Coen]]
+}}
+| starring       = {{plainlist|
+* [[Tom Hanks]]
+* [[Mark Rylance]]
+* [[Amy Ryan]]
+* [[Alan Alda]]
+}}
+| music          = [[Thomas Newman]]
+| cinematography = [[Janusz Kamiński]]
+| editing        = [[Michael Kahn (film editor)|Michael Kahn]]
+| studio         = {{Plainlist|
+* [[DreamWorks Pictures]]<ref name="wdsm_press_kit">{{cite web |url=http://www.wdsmediafile.com/media/BridgeOfSpies/writen-material/BridgeOfSpies5612b524385f6.pdf |title=Bridge of Spies Press Kit |website=wdsmediafile.com |publisher=The Walt Disney Studios |access-date=December 14, 2015 |archive-url=https://web.archive.org/web/20151214044559/http://www.wdsmediafile.com/media/BridgeOfSpies/writen-material/BridgeOfSpies5612b524385f6.pdf |archive-date=December 14, 2015 |url-status=dead }}</ref>
+* [[Fox 2000 Pictures]]<ref name="afi"/>
+* [[Reliance Entertainment]]<ref name="afi">{{cite web|url=https://catalog.afi.com/Catalog/MovieDetails/70770|title=Bridge of Spies (2015)|work=[[AFI Catalog of Feature Films]]|access-date=October 23, 2019}}</ref>
+* [[Participant Media]]<ref name="afi"/>
+* Afterworks Limited<ref name="afi"/>
+* [[Studio Babelsberg]]<ref name="afi"/>
+* [[Amblin Entertainment]]<ref name="afi"/>
+* [[Marc Platt Productions]]<ref name="afi"/>
+}}
+| distributor    = {{plainlist|
+* [[Walt Disney Studios Motion Pictures]]{{efn|name=Disney|Distributed by [[Walt Disney Studios Motion Pictures]] through the [[Touchstone Pictures]] banner.<ref name=DisneyFox/>}} (United States/Canada)
+* [[20th Century Fox]]<ref name=DisneyFox/> (International)
+}}
+| released       = {{Film date|2015|10|4|[[New York Film Festival]]|2015|10|16|United States|2015|11|26|Germany|2015|11|27|United Kingdom}}
+| runtime        = 141 minutes<!--Theatrical runtime: 141:10--><ref>{{cite web | url=https://www.bbfc.co.uk/releases/bridge-spies-film | archive-url=https://archive.today/20151015012453/http://www.bbfc.co.uk/releases/bridge-spies-film | url-status=dead | archive-date=October 15, 2015 | title=''BRIDGE OF SPIES'' (12A) | publisher=[[British Board of Film Classification]] | date=October 13, 2015 | access-date=October 13, 2015}}</ref><ref name="variety 2015">{{cite news|last1=Debruge|first1=Peter|title=Film Review: 'Bridge of Spies'|url=https://variety.com/2015/film/reviews/bridge-of-spies-film-review-1201609677/|access-date=October 6, 2015|work=Variety|date=October 4, 2015}}</ref>
+| country        = {{plainlist|
+* United States<ref name="filmportal">{{cite web|url=https://www.filmportal.de/en/movie/bridge-of-spies-der-unterhandler_|title=Bridge of Spies - Der Unterhändler|website=[[Filmportal.de]]|access-date=16 February 2025}}</ref>
+* India<ref name="filmportal"/>
+* Germany<ref name="filmportal"/>
+* United Kingdom<ref name="filmportal"/>
+}}
+| language       = {{plainlist|
+* English
+* German
+* Russian
+}}
+| budget         = $40 million<ref name="boxoffice">{{cite web|url=https://www.hollywoodreporter.com/news/box-office-preview-goosebumps-could-831790|title=Box-Office Preview: 'Goosebumps' Could Out-Spook 'Crimson Peak,' 'Bridge of Spies'|author=Pamela McClintock|work=[[The Hollywood Reporter]] |date=October 13, 2015|access-date=October 14, 2015}}</ref>
+| gross          = $165.5 million<ref name="BOM">{{cite web |url=https://www.boxofficemojo.com/release/rl1313506817/ |title=Bridge of Spies (2015) |website=Box Office Mojo |access-date=March 10, 2016}}</ref>
+}}
+
+'''''Bridge of Spies''''' is a 2015 [[historical drama|historical drama film]] directed and co-produced by [[Steven Spielberg]], written by [[Matt Charman]] and the [[Coen brothers]], and starring [[Tom Hanks]] in the lead role, [[Mark Rylance]], [[Amy Ryan]], and [[Alan Alda]]. Set during the [[Cold War]], the film tells the story of lawyer [[James B. Donovan]], who is entrusted with negotiating the release of [[Francis Gary Powers]]—a convicted [[Central Intelligence Agency]] pilot whose [[Lockheed U-2|U-2]] spy plane was [[1960 U-2 incident|shot down over the Soviet Union]] in 1960—in exchange for [[Rudolf Abel]], a convicted Soviet [[KGB]] spy held by the United States, whom Donovan represented at trial. The name of the film refers to the [[Glienicke Bridge]], which connects [[Potsdam]] with [[Berlin]], where the prisoner exchange took place. The film was an [[international co-production]] of the [[United States]], [[India]], [[Germany]] and the [[United Kingdom]].<ref name="filmportal"/><ref name="variety 2014">{{cite news|last=Barraclough |first=Leo |url=https://variety.com/2014/film/global/steven-spielberg-to-shoot-scenes-for-cold-war-thriller-in-poland-report-1201337186/|title=Steven Spielberg to Shoot Scenes for Cold War Thriller in Poland: Report|work=[[Variety (magazine)|Variety]]|location=Los Angeles|date=October 23, 2014|access-date=April 7, 2016}}</ref>
+
+''Bridge of Spies'' was shot under the working title of ''St. James Place''. [[Principal photography]] began on September 8, 2014, in [[Brooklyn]], [[New York City]], and the production proceeded at [[Babelsberg Studio]]s in [[Potsdam]]. The film was distributed by [[Walt Disney Studios Motion Pictures]] through the [[Touchstone Pictures]] label on October 16, 2015, in the United States and Canada and by [[20th Century Fox]] in other countries.<ref>{{cite news|last1=Lang|first1=Brent|title=Spielberg-Hanks Cold War Film Titled 'Bridge of Spies,' John Williams Won't Compose Score|url=https://variety.com/2015/film/news/bridge-of-spies-steven-spielberg-tom-hanks-john-williams-score-1201455424/|access-date=March 19, 2015|work=Variety|date=March 18, 2015}}</ref> It received critical acclaim for its screenplay, the performances of Hanks and Rylance, Spielberg's direction, [[Thomas Newman]]'s musical score, and the production values.
+
+The film was a box office success, grossing $165 million worldwide on a $40 million budget, and received six [[Academy Awards|Academy Award]] nominations including [[Academy Award for Best Picture|Best Picture]] and [[Academy Award for Best Original Screenplay|Best Original Screenplay]], and won [[Academy Award for Best Supporting Actor|Best Supporting Actor]] for Rylance.
+
+==Plot==
+In 1957 [[New York City]], [[Rudolf Abel]] is arrested and charged with spying for the [[Soviet Union]]. Lawyer [[James B. Donovan]], formerly [[general counsel]] to the [[Office of Strategic Services]] but now in private practice in insurance law, is appointed to be Abel's legal counsel. Committed to the principle that the accused deserves a vigorous defense, he mounts the best defense of Abel he can, declining along the way to cooperate in the attempts of the [[Central Intelligence Agency]] (the successor to his former employer, the OSS) to induce him to violate the confidentiality of his communications with his client.
+
+Abel is convicted, but Donovan convinces the judge to spare him the [[Capital punishment|death penalty]] because he had been serving his country honorably, and he might prove useful for a future prisoner exchange; Abel is sentenced to 30 years. Donovan [[Abel v. United States|appeals the conviction]] to the [[Supreme Court of the United States|Supreme Court]] based on the lack of a search warrant for the seizure of Abel's ciphers and photography equipment. For his principled stand, Donovan and his family are harassed, including shots being fired at their home. The conviction is upheld in a very close margin.
+
+In 1960, [[Francis Gary Powers]], a pilot in the CIA's top-secret [[U-2 spy plane]] program, is [[1960 U-2 incident|shot down over the USSR]]. He is captured and sentenced to ten years' confinement, including three years in prison.
+
+Donovan receives a letter from [[East Germany]], purportedly sent by Abel's wife, thanking him and urging him to get in contact with their lawyer, whose name is [[Wolfgang Vogel|Vogel]]. The CIA thinks this is a [[Track II diplomacy|back-channel message]] hinting that the USSR is willing to swap Powers for Abel. They unofficially ask Donovan to go to [[Berlin]] to negotiate the exchange; he arrives just as the [[Berlin Wall]] is going up. Crossing into [[East Berlin]], he meets with a [[KGB]] officer in the Soviet Embassy and is then directed to Vogel, who represents the Attorney General of the [[German Democratic Republic]] (East Germany). The Attorney General seeks to swap Abel for an American graduate student named [[Frederic Pryor]], who had been arrested in East Germany; in the process, the GDR hopes to gain official recognition by the United States.
+
+The CIA wants Donovan to disregard Pryor, but he insists that both Pryor and Powers be swapped for Abel. In a message to the Attorney General, he bluffs that they will either release Pryor with Powers or there will be no deal. The exchange of Powers and Abel is to take place at the [[Glienicke Bridge]], with Pryor to be released simultaneously at [[Checkpoint Charlie]]. Tension builds as Pryor fails to arrive. The CIA, still primarily concerned with Powers, tell Abel he can go, but Abel, out of respect for Donovan's dedication to both his own case and securing Pryor's release, refuses to move. It is confirmed that Pryor has been released, and the exchange takes place.
+
+The next day, back in the United States, the government publicly acknowledges Donovan for negotiating the deal, rehabilitating his public image. The closing text reveals Abel was reunited with his wife and daughter, that he was never "publicly acknowledged" as a Soviet Union spy, and that Donovan was asked by President [[John F. Kennedy]] to undertake further negotiations on behalf of the United States.
+
+==Cast==
+{{castlist|
+* [[Tom Hanks]] as [[James B. Donovan]]
+* [[Mark Rylance]] as [[Rudolf Abel]]
+* [[Scott Shepherd (actor)|Scott Shepherd]] as Hoffman
+* [[Amy Ryan]] as Mary McKenna Donovan, James's wife
+* [[Sebastian Koch]] as [[Wolfgang Vogel]]
+* [[Alan Alda]] as Thomas Watters Jr.
+* [[Austin Stowell]] as [[Francis Gary Powers]]
+* [[Billy Magnussen]] as Doug Forrester
+* [[Eve Hewson]] as Carol Donovan, James and Mary's first daughter
+* [[Jesse Plemons]] as Joe Murphy
+* [[Michael Gaston]] as Agent Williams
+* [[Peter McRobbie]] as [[Allen Dulles]]
+* [[Domenick Lombardozzi]] as Agent Blasco
+* [[Noah Schnapp]] as Roger Donovan, James and Mary's son
+* Jillian Lebling as Peggy Donovan, James and Mary's second daughter
+* Will Rogers as [[Frederic Pryor]]
+* [[Dakin Matthews]] as Judge [[Mortimer W. Byers]]
+* [[Burghart Klaußner]] as Harald Ott
+* [[Mikhail Gorevoy]] as Ivan Schischkin
+* [[Stephen Kunken]] as [[William F. Tompkins (New Jersey politician)|William F. Tompkins]]
+}}
+
+==Production==
+===Development===
+''Bridge of Spies'' is an American-Indian-German-British co-production based on a script written by [[Matt Charman]] and the [[Coen brothers]].<ref name="variety 2014"/><ref>{{cite press release |url=https://www.wroclaw.pl/en/steven-spielberg-in-wroclaw |title=Steven Spielberg in Wrocław |location=[[Wrocław]] |publisher=City of Wrocław|date=October 24, 2014 |access-date=April 7, 2016 }}</ref> [[Babelsberg Studio|Studio Babelsberg]] co-produced and oversaw production services for the film.<ref>{{cite web |url=https://variety.com/2014/artisans/news/studio-babelsberg-braces-for-3-million-annual-loss-1201384711/ |title=Studio Babelsberg Braces for $3 Million Annual Loss |last=Meza |first=Ed |work=[[Variety (magazine)|Variety]] |date=December 22, 2014 |access-date=April 8, 2016 }}</ref> James Donovan wrote an account of the incident in 1964 under the title ''Strangers on a Bridge: The Case of Colonel Abel and Francis Gary Powers''.<ref>{{Deprecated archive|url=https://archive.today/20151015012453/http://www.bbfc.co.uk/releases/bridge-spies-film|title="''BRIDGE OF SPIES'' (12A)"}}. ''[[British Board of Film Classification]]''. October 13, 2015. Retrieved October 13, 2015.</ref> The historical background to the [[Lockheed U-2|U-2]] incident and the story of former [[West Berlin]] CIA chief [[William King Harvey]] and [[Operation Gold]] was published in [[Rory MacLean]]'s ''Berlin: Portrait of a City Through the Centuries'' (2014).<ref name="variety 2015"/> Soviet intelligence officer [[Rudolf Abel]], who lived and operated in [[Brooklyn Heights]], did [[dead drop]]s of stolen documents in [[Prospect Park (Brooklyn)|Prospect Park]]. His arrest and history were discussed by [[Truman Capote]], another Heights resident at the time, in his book ''[[Brooklyn Heights: A Personal Memoir|A House on the Heights]]''.
+
+Charman became interested in Donovan's story after reading a footnote about him in ''An Unfinished Life: John F. Kennedy, 1917–1963''.<ref name="Bloomenthal">{{cite web|url=https://creativescreenwriting.com/bridge-of-spies-spielberg-the-coens-and-tom-hanks/|title=Bridge of Spies: Spielberg, the Coens and Tom Hanks|last=Bloomenthal|first=Andrew|date=October 27, 2015|publisher=Creative Screenwriting|access-date=October 28, 2015}}</ref> After meeting with Donovan's son in New York City, Charman [[Pitch (filmmaking)|pitched]] the story to several studios and [[DreamWorks Pictures|DreamWorks]] bought it. Studio co-founder [[Steven Spielberg]] became interested in the script, and decided to direct the film,<ref>{{cite magazine | last = Siegel | first = Tatiana | title = Novice Screenwriter on Selling His First Script to Steven Spielberg: 'Exhilarating and Nerve-Racking' | magazine = The Hollywood Reporter | date = July 24, 2014 | url = https://www.hollywoodreporter.com/news/novice-screenwriter-selling-his-first-720344?mobile_redirect=false | access-date = November 5, 2014}}</ref> because his own father traveled to Moscow on a business trip at the time and saw and photographed the wreckage of Powers's plane on public display.<ref>{{cite web | url=https://www.hollywoodreporter.com/movies/movie-features/how-steven-spielbergs-cold-war-840896/ | title=How Steven Spielberg's Cold War Childhood Inspired 'Bridge of Spies' | website=[[The Hollywood Reporter]] | date=November 20, 2015 }}</ref> [[Marc Platt (producer)|Marc Platt]] and [[Kristie Macosko Krieger]] attached themselves as producers along with Spielberg. [[Coen brothers|Joel and Ethan Coen]] revised Charman's original script.<ref name="Dreamworks">{{cite web | title = Four Cast in Steven Spielberg's Untitled Cold War Spy Thriller | publisher = Dreamworks Studio | date = July 21, 2014 | url = https://www.dreamworksstudios.com/news/four-cast-in-steven-spielbergs-untitled-cold-war-spy-thriller | access-date = November 5, 2014 | archive-url = https://web.archive.org/web/20141006092453/http://www.dreamworksstudios.com/news/four-cast-in-steven-spielbergs-untitled-cold-war-spy-thriller | archive-date = October 6, 2014 | url-status=dead }}</ref> According to Charman, the brothers "were able to really punch up the negotiations on the back end of the movie, then they handed the baton back to me to do a pass after they did their pass, to make the movie just sit in a place we all wanted it to. The flavor they brought is so fun and enjoyable. It needed to be entertaining but truthful."<ref name="Bloomenthal"/>
+
+In May 2014, it was announced that [[Tom Hanks]] would star as [[James B. Donovan|James Donovan]], with [[Mark Rylance]] co-starring as Abel; Rylance had previously been offered a role in Spielberg's 1987 war film ''[[Empire of the Sun (film)|Empire of the Sun]]'', but he declined.<ref name="Higgins">{{cite news|last=Higgins|first=Charlotte|title=Mark Rylance: 'Theatre is a thousand times more enjoyable than film'|url=https://www.theguardian.com/stage/2022/jan/08/mark-rylance-theatre-is-a-thousand-more-times-enjoyable-than-film|access-date=January 9, 2022|work=[[The Guardian]]|publisher=[[Guardian Media Group|Guardian News & Media Limited]]|date=January 8, 2022}}</ref> Rylance considered the Coen brothers' revisions to the screenplay to have substantially improved his part, stating that {{nowrap|"[l]ooking}} at the two versions, it was like looking at the [[Hamlet Q1|first]] and [[Hamlet Q1#Relation to Q2|second quartos]] of ''[[Hamlet]]''."<ref name="Higgins"/> [[Amy Ryan]], [[Alan Alda]], [[Billy Magnussen]], and [[Eve Hewson]] were reported to star in the film as well.<ref name="June14dates">{{cite news|last1=Bahr|first1=Lindsey|title=Steven Spielberg's Cold War thriller and 'The BFG' snag release dates|url=https://ew.com/article/2014/06/16/steven-spielberg-cold-war-bfg/|access-date=June 16, 2014|newspaper=[[Entertainment Weekly]]|date=June 16, 2014}}</ref><ref>{{cite news|title=Amy Ryan, Alan Alda Join Tom Hanks in Steven Spielberg's Cold War found Thriller|url=https://variety.com/2014/film/news/amy-ryan-alan-alda-join-tom-hanks-in-steven-spielbergs-cold-war-thriller-1201266172/|access-date=July 21, 2014|work=Variety |date=July 21, 2014}}</ref> [[Participant Media]] co-produced the film.<ref>{{cite news|title=Participant Joins DreamWorks On Spielberg Cold War Pic & 'The Light Between Oceans'|url=https://deadline.com/2014/08/participant-dreamworks-spielberg-cold-war-pic-light-between-oceans-825141/|website=Deadline Hollywood}}</ref> Francis Gary Powers Jr., founder of [[The Cold War Museum]] and the pilot's son, was brought on as a technical consultant and has a cameo in the film.
+
+In June 2014, [[Fox 2000 Pictures]] agreed to co-finance the film with DreamWorks and [[Participant (company)|Participant Media]], with the film's distribution rights being divided between Disney and Fox.<ref name=DisneyFox>{{cite news|last1=Ge|first1=Linda|title=Fox to Co-Finance Steven Spielberg's Cold War Thriller Starring Tom Hanks|url=https://www.thewrap.com/fox-to-co-finance-steven-spielbergs-cold-war-thriller-starring-tom-hanks/|access-date=August 23, 2014|work=The Wrap|date=June 20, 2014}}</ref> During a March 3, 2015, interview with ''[[The Daily Pennsylvanian]]'', Platt revealed the title to be ''Bridge of Spies''; it was shot under the working title of ''St. James Place''.<ref>{{cite news|last1=CONNAUGHTON|first1=CLARE|title=Hollywood producer Marc Platt talks upcoming projects, Pitch Perfect and his time at Penn|url=https://www.thedp.com/article/2015/03/q-and-a-with-marc-platt|access-date=March 4, 2015|newspaper=[[The Daily Pennsylvanian]]|date=March 3, 2015}}</ref> The film also received funds of €3.7 million, from the German Federal Film Fund (DFFF).<ref>{{cite press release |url=https://dfff-ffa.de/index.php?aid=52&amp;newsdetail=20141208-1_st-james-place |title=Hollywood-Dreh in Deutschland: St James Place |language=de|location=Berlin |publisher=Deutscher Filmförderfonds |date=December 8, 2014 |access-date=April 7, 2016 }}</ref>
+
+===Filming===
+[[Principal photography]] began on September 8, 2014, in [[Brooklyn]], [[New York City]].<ref>{{cite news|title=Steven Spielberg's Untitled Cold War Thriller is filming in Brooklyn this weekend|url=https://onlocationvacations.com/2014/09/12/steven-spielbergs-untitled-cold-war-thriller-is-filming-in-brooklyn-this-weekend/|access-date=September 14, 2014|publisher=onlocationvacations.com|date=September 12, 2014|archive-date=September 14, 2014|archive-url=https://web.archive.org/web/20140914093141/http://www.onlocationvacations.com/2014/09/12/steven-spielbergs-untitled-cold-war-thriller-is-filming-in-brooklyn-this-weekend/|url-status=dead}}</ref> On September 14, filming took place in [[Dumbo, Brooklyn|Dumbo]], a Brooklyn neighborhood, where crews transformed Anchorage Street to appear as it did in the 1960s.<ref>{{cite news|last1=Frost|first1=Mary|title=DUMBO transformed for Spielberg Film|url=https://brooklyneagle.com/articles/2014/10/08/dumbo-transformed-for-spielberg-film/|access-date=August 5, 2020|work=Brooklyn Eagle |date=October 8, 2014}}</ref><ref>{{cite news|title=Untitled Steven Spielberg Cold War movie films on Anchorage Street in DUMBO|url=http://brooklyn.news12.com/news/untitled-steven-spielberg-cold-war-movie-films-on-anchorage-street-in-dumbo-1.9310452|access-date=September 18, 2014|publisher=news12.com|date=September 14, 2014|archive-url=https://web.archive.org/web/20141006115803/http://brooklyn.news12.com/news/untitled-steven-spielberg-cold-war-movie-films-on-anchorage-street-in-dumbo-1.9310452|archive-date=October 6, 2014|url-status=dead}}</ref> On September 15, filming took place in [[Astoria, Queens|Astoria]], between [[Astoria Park]] and [[Ditmars Boulevard]]. Filming was done on 18 Street and 26 Avenue in Astoria, where Spielberg was spotted transforming the 5 Corners Deli into a 1950s grocery store.<ref name=weheartastoria>{{cite web|author=megc |url=https://weheartastoria.com/2014/09/spielbergs-st-james-place-is-filming-in-astoria/ |title=Spielberg's "St. James Place" is Filming in Astoria |date=September 14, 2014 |publisher=Weheartastoria.com |access-date=September 19, 2015}}</ref><ref>{{cite news|title=Steven Spielberg spotted on the set of 'St James Place' in Astoria|url=https://onlocationvacations.com/2014/09/16/steven-spielberg-spotted-on-the-set-of-st-james-place-in-astoria/|access-date=September 18, 2014|publisher=onlocationvacations.com|date=September 16, 2014|archive-date=September 22, 2014|archive-url=https://web.archive.org/web/20140922062950/http://www.onlocationvacations.com/2014/09/16/steven-spielberg-spotted-on-the-set-of-st-james-place-in-astoria/|url-status=dead}}</ref> On September 26, filming took place on 44th Street in Manhattan, as evidenced by crews stationed on 44th Street, between Madison and 6th Avenues. On September 27, Hanks was spotted filming scenes on [[Wall Street]] among extras wearing 1960s costumes.<ref name="PHOTOS">{{cite news|title=PHOTOS: Tom Hanks shoots 'St. James Place' on Wall St.|url=https://www.nydailynews.com/2014/09/27/photos-tom-hanks-shoots-st-james-place-on-wall-st/|access-date=October 12, 2014|work=New York Daily News |url-access=limited|date=September 27, 2014}}</ref> On September 28, filming of some day and night scenes took place on the corner of [[Henry Street (Manhattan)|Henry Street]] and Love Lane in the [[Brooklyn Heights]] neighborhood of Brooklyn, where the block was set with vintage cars, street signs, rain machines, and spotlights.<ref>{{cite news|last1=Bindelglass|first1=Evan|title=Tom Hanks, Steven Spielberg Film 'St. James Place' In Brooklyn Heights|url=http://brooklynnews.net/2014/09/tom-hanks-steven-spielberg-film-st-james-place-in-brooklyn-heights/|access-date=October 12, 2014|publisher=brooklynnews.net|date=September 29, 2014|archive-url=https://web.archive.org/web/20141015193203/http://brooklynnews.net/2014/09/tom-hanks-steven-spielberg-film-st-james-place-in-brooklyn-heights/|archive-date=October 15, 2014|url-status=dead}}</ref> On September 29, filming took place on [[Hicks Street Line|Hicks Street]] and Pineapple Street, where a shop, Perfect Paws, was transformed into a 1960s dress shop named Brooklyn Pearl,<ref>{{cite news|last1=Fink|first1=Homer|title=Spielberg Transforms Perfect Paws into a 1960s Dress Shop and He Will Make It Rain Monday Night in Brooklyn Heights|url=http://brooklynheightsblog.com/archives/70887|access-date=October 12, 2014|publisher=brooklynheightsblog.com|date=September 29, 2014}}</ref> and at the [[New York Supreme Court, Appellate Division|New York State Appellate Division]] courthouse on Monroe Place and Pierrepont Street. On October 6, Hanks and the crew were spotted on the same location on Hicks Street.<ref>{{cite news|last1=Croghan|first1=Lore|last2=Frost|first2=Mary|title=Tom Hanks lights up the night on Hicks Street|url=https://brooklyneagle.com/articles/2014/10/08/tom-hanks-lights-up-the-night-on-hicks-street/|access-date=August 5, 2020 |work=Brooklyn Eagle |date=October 8, 2014}}</ref> The scene in the court hallway in which Donovan, to Watters' consternation, announces his intention to appeal the guilty verdict, was filmed on the first floor on the Queens County Supreme Courthouse at 88–11 Sutphin Blvd., [[Jamaica, Queens|Jamaica]], New York.
+
+In early October, after filming wrapped in New York City, further production began at [[Babelsberg Studio]]s in [[Berlin]] and [[Potsdam]], Germany, and would continue there through the end of November.<ref name="VarietyWroclaw"/><ref>{{cite news|last1=Blaney|first1=Martin|title=Race producers plan to re-team|url=https://www.screendaily.com/territories/europe/race-producers-plan-to-re-team/5078146.article|access-date=October 10, 2014|newspaper=SCREENDAILY|date= October 1, 2014}}</ref> Filming in Berlin began with shooting at the former [[Berlin Tempelhof Airport|Tempelhof Airport]] in October, for scenes that actually took place there, such as Donovan's descending from a historic [[C-54 Skymaster]].<ref>{{cite news|title=Hier wärmt sich Hanks für den Kalten Krieg auf (Tom Hanks is warming himself up here for the cold war)|url=https://www.bz-berlin.de/leute/hier-waermt-sich-hanks-fuer-den-kalten-krieg-auf|access-date=October 26, 2014|publisher=[[BZ Berlin]]|date=October 26, 2014}}</ref> The [[prisoner exchange]] scene was filmed on the [[Glienicke Bridge]] (the so-called "Bridge of Spies"), where the historical exchange actually took place in 1962.<ref>{{cite news|title=Glienicker Brücke als Filmkulisse|url=https://www.berlin.de/ba-steglitz-zehlendorf/aktuelles/pressemitteilungen/2014/pressemitteilung.195785.php|access-date=October 10, 2014|newspaper=Berlin Steglitz-Zehlendorf|date=October 6, 2014|archive-date=October 16, 2014|archive-url=https://web.archive.org/web/20141016003316/http://www.berlin.de/ba-steglitz-zehlendorf/aktuelles/pressemitteilungen/2014/pressemitteilung.195785.php|url-status=dead}}</ref><ref>{{cite news|title=Pressrelease|url=https://www.medienboard.de/presse?mode=cms3224307&cHash=0bf300761c149ea89ba47eb21c83cb43|access-date=October 10, 2014|newspaper=Medienboard Berlin-Brandenburg|date=September 29, 2014}}</ref> The bridge spans the Havel narrows between Berlin and Potsdam, and was closed to traffic for filming over the last weekend of November.<ref>{{cite news|title=Agentenaustausch an der Glienicker Brücke|url=https://www.tagesspiegel.de/berlin/tom-hanks-in-berlin-agentenaustausch-an-der-glienicker-bruecke/10997726.html|access-date=November 26, 2014|newspaper=Tagesspiegel|date=November 19, 2014}}</ref><ref>{{cite news|title=Pressrelease|url=https://www.studiobabelsberg.com/unternehmen/presse-news/#c2208|access-date=November 26, 2014|newspaper=Studio Babelsberg|date=November 18, 2014}}</ref> Then [[Chancellor of Germany|German Chancellor]] [[Angela Merkel]] and former president [[Bill Clinton]] visited the set to watch the filming of these scenes.<ref>{{cite web|url=https://www.morgenpost.de/berlin/article134825500/Merkel-besucht-Spielberg-und-Hanks-auf-Glienicker-Bruecke.html |title=Dreharbeiten – Merkel besucht Spielberg und Hanks auf Glienicker Brücke – Berlin – Aktuelle Nachrichten – Berliner Morgenpost |language=de|publisher=Morgenpost.de |date=November 28, 2014 |access-date=September 19, 2015}}</ref> Other filming locations included [[Berlin-Hohenschönhausen Memorial]] and [[Marquardt Palace]]. In the second half of November, filming moved to [[Wrocław]], Poland, which doubled for East Berlin in sequences showing the construction of the [[Berlin Wall]].<ref name="VarietyWroclaw">{{cite news|last=Barraclough|first=Leo|title=Steven Spielberg to Shoot Scenes for 'St. James Place' in Poland: Report|url=https://variety.com/2014/film/news/steven-spielberg-to-shoot-scenes-for-st-james-place-in-poland-report-1201337186/|access-date=October 24, 2014|work=Variety |date=October 23, 2014}}</ref><ref>{{cite news|title=Spielberg to shoot spy thriller in Wroclaw|url=http://archiwum.thenews.pl/1/11/Artykul/184998|access-date=October 24, 2014|publisher=thenews.pl|date=October 22, 2014}}</ref> Principal photography officially ended on December 4, back at Berlin Tempelhof. During mid-December, filming took place at [[Beale Air Force Base]], located near [[Marysville, California]].<ref>{{cite news|title=Action! Spielberg filming U-2 movie at Beale|url=https://www.appeal-democrat.com/news/action-spielberg-filming-u--movie-at-beale/article_99bb88d4-8686-11e4-b0bb-131e843da970.html|access-date=January 10, 2015|publisher=appeal-democrat.com|date=December 18, 2014}}</ref> The film was shot on 35mm motion picture film, including [[List of motion picture film stocks#Vision3 color negative (ECN-2 process 2007%E2%80%93present)|Kodak Vision3]] 250D color negative film 5207 and Vision3 500T color negative film 5219.<ref>{{Cite web | url = https://www.kodak.com/en/motion/page/shot-on-film| title = Shot on Film {{!}} Kodak | publisher = Kodak | access-date = August 5, 2020}}</ref>
+
+<gallery>
+File:Glienicker Brücke Film (9).JPG|[[Glienicke Bridge]] in [[Potsdam]]/Berlin during filming
+File:St. James Place cars.jpg|Period vehicles on Monroe Place in [[Brooklyn Heights]] during filming
+File:St. James Place filming.jpg|Sprinklers during filming in Brooklyn Heights
+</gallery>
+
+==Soundtrack==
+{{Main|Bridge of Spies (soundtrack)}}
+Frequent Spielberg collaborator [[John Williams]] was originally announced to compose the film's score. However, Williams had to drop out of production due to a health issue.<ref name="Dist"/> [[Thomas Newman]] was then contacted by Spielberg to replace him, marking Spielberg's first film without Williams' music since 1985's ''[[The Color Purple (1985 film)|The Color Purple]]'', which was scored by [[Quincy Jones]].<ref>{{cite news |last1=Grieving |first1=Tim |date=October 17, 2015 |title=When John Williams Can't Go, Whom Does Spielberg Call? Thomas Newman |publisher=NPR |url=https://www.npr.org/2015/10/17/449417429/composer-thomas-newman-teams-with-spielberg-for-bridge-of-spies |access-date=October 26, 2015}}</ref> [[Hollywood Records]] released the film's soundtrack on October 16, 2015.<ref>{{cite news |date=September 30, 2015 |title='Bridge of Spies' Soundtrack Details |work=Film Music Reporter |url=http://filmmusicreporter.com/2015/09/30/bridge-of-spies-soundtrack-details/ |access-date=October 6, 2015}}</ref>
+
+==Release==
+The theatrical poster for the film was released on June 4, 2015,<ref>{{cite news|last1=Bullock|first1=Paul|title=Bridge of Spies poster revealed|url=http://fromdirectorstevenspielberg.tumblr.com/post/120712954835/official-poster-for-bridge-of-spies|access-date=June 6, 2015|work=From Director Steven Spielberg|date=June 6, 2015}}</ref> with the first [[Trailer (promotion)|trailer]] appearing online the following day.<ref>{{cite news|last1=Gettell|first1=Oliver|title='Bridge of Spies' trailer: Spielberg, Hanks tackle Cold War intrigue|url=https://www.latimes.com/entertainment/movies/moviesnow/la-et-mn-bridge-of-spies-trailer-tom-hanks-steven-spielberg-tackle-cold-war-20150605-story.html|access-date=October 27, 2015|work=Los Angeles Times|date=June 5, 2015}}</ref> It was distributed in the United States and Canada by [[Walt Disney Studios Motion Pictures]], through the [[Touchstone Pictures]] banner.<ref name="Dist">{{cite magazine|last1=Labrecque|first1=Jeff|title=Steven Spielberg's Cold War thriller titled 'Bridge of Spies'|url=https://www.ew.com/article/2015/03/18/steven-spielberg-bridge-of-spies|access-date=March 19, 2015|magazine=Entertainment Weekly|date=March 18, 2015}}</ref><ref>{{cite news|last1=Keegan|first1=Rebecca|title=Spielberg, Hanks and Rylance talk about the Cold War, geopolitics and 'Bridge of Spies'|url=https://www.latimes.com/entertainment/movies/la-ca-mn-1011-bridge-of-spies-20151011-story.html|work=[[Los Angeles Times]]|date=October 9, 2015|access-date=December 10, 2015}}</ref> Disney held the film's world premiere on October 4, 2015<ref>{{cite web|last=Hammond |first=Pete |url=https://deadline.com/2015/09/new-york-film-festival-oscar-race-1201548605/ |title=As New York Film Festival Opens, How Is Oscar Race Taking Shape? |website=Deadline Hollywood |date=September 25, 2015 |access-date=September 27, 2015}}</ref> at the 53rd annual [[New York Film Festival]].<ref>{{cite news|url=https://artsbeat.blogs.nytimes.com/2015/08/12/spielberg-coens-drama-bridge-of-spies-gets-new-york-film-festival-premiere/|title=Spielberg-Coens Drama 'Bridge of Spies' Gets New York Film Festival Premiere|newspaper=[[The New York Times]]|date=August 12, 2015 |access-date=September 27, 2015}}</ref><ref>{{cite news|last1=Tapley|first1=Kristopher|title='Bridge of Spies' Could Bring Steven Spielberg a Step Closer to an Oscar Record|url=https://variety.com/2015/film/in-contention/bridge-of-spies-could-bring-steven-spielberg-a-step-closer-to-an-oscar-record-1201609873/|access-date=October 26, 2015|work=Variety|date=October 4, 2015}}</ref> The film went into general theatrical release in the United States on October 16, 2015.<ref>{{cite news|last1=McNary|first1=Dave|title=Tom Hanks-Steven Spielberg Cold War Thriller Set for Oct. 16, 2015|url=https://variety.com/2014/film/news/tom-hanks-steven-spielberg-cold-war-thriller-set-for-oct-16-2015-1201221269/|access-date=June 6, 2014|newspaper=[[Variety (magazine)|Variety]]|date=June 16, 2014}}</ref> [[20th Century Fox]] distributed the film in the remaining international territories.<ref name="Dist"/>
+
+==Home media==
+The film was released by [[Walt Disney Studios Home Entertainment]] (under the Touchstone Home Entertainment banner) on [[Blu-ray]], [[DVD-Video|DVD]], and [[Digital distribution|digital download]] in North America on January 12, 2016, and by [[20th Century Fox Home Entertainment]] in other territories.{{Citation needed|date=January 2024}}
+
+==Reception==
+===Box office===
+''Bridge of Spies'' grossed $72.3 million in North America and $93.3 million in other territories for a worldwide total of $165.6 million, against a budget of $40 million.<ref name="BOM"/>
+
+In the United States and Canada, pre-release tracking predicted ''Bridge of Spies'' to open to around $15–20 million from 2,811 theaters.<ref name="box office">{{cite web|url=https://www.latimes.com/entertainment/envelope/cotown/la-et-ct-movie-projector-martian-goosebumps-bridge-of-spies-crimson-peak-woodlawn-20151013-story.html |title='The Martian' may lose top spot in crowded weekend at box office |work=Los Angeles Times|date=October 13, 2015 }}</ref><ref>{{cite web|url=https://www.boxofficemojo.com/article/ed4133487620/|title=Forecast: 'Goosebumps', 'Spies' & 'Crimson Peak' Jostle for Audience Attention|author=Brad Brevet|work=[[Box Office Mojo]]|date=October 15, 2015|access-date=October 16, 2015}}</ref> The film opened alongside ''[[Goosebumps (film)|Goosebumps]]'', ''[[Crimson Peak]]'', and ''[[Woodlawn (film)|Woodlawn]]'' on October 16, 2015, facing particular competition from the former, and also from ''[[The Martian (film)|The Martian]]'', which was entering its third week.<ref name="proj">{{cite web|url=https://deadline.com/2015/10/goosebumps-crimson-peak-bridge-of-spies-steven-spielberg-the-martian-box-office-1201581325/|title='Goosebumps' Set To Freak Out, But 'The Martian' Could Scare It Away – Box Office Preview|author=Anthony D'Alessandro|work=[[Deadline Hollywood]]|date=October 14, 2015|access-date=October 15, 2015}}</ref> The film made $500,000 from its early Thursday night showings and $5.3 million on its first day.<ref name="Thursday">{{cite web|url=https://www.hollywoodreporter.com/news/box-office-crimson-peak-creeps-832523|title=Box Office: 'Crimson Peak' Creeps to $855K, 'Goosebumps' Raises $600K Thursday Night|author=Rebecca Ford|work=[[The Hollywood Reporter]]|date=October 16, 2015|access-date=October 16, 2015}}</ref><ref>{{cite web|url=https://www.forbes.com/sites/scottmendelson/2015/10/17/friday-box-office-goosebumps-tops-with-scary-good-7-4m-crimson-peak-nabs-scary-bad-5-2m/|title=Friday Box Office: 'Goosebumps' Tops With Scary Good $7.4M, 'Crimson Peak' Nabs Scary Bad $5.2M|author=Scott Mendelson|work=[[Forbes]]|date=October 17, 2015|access-date=October 18, 2015}}</ref> In its opening weekend, the film grossed $15.4 million, finishing third at the box office behind ''Goosebumps'' ($23.5 million) and ''The Martian'' ($21.5 million).<ref name="CinemaScore"/> Its biggest international markets have been Italy ($12.1 million) and United Kingdom ($11.0 million).<ref>{{Cite web|url=https://www.boxofficemojo.com/releasegroup/gr3764802053/|title=Bridge of Spies (2015) – International Box Office Results – Box Office Mojo|website=Box Office Mojo|access-date=December 10, 2016}}</ref>
+
+===Critical response===
+''Bridge of Spies'' received critical acclaim. On [[Rotten Tomatoes]], the film has a rating of 91%, based on 316 reviews, with an average rating of 7.70/10. The site's critical consensus reads, "''Bridge of Spies'' finds new life in Hollywood's classic Cold War espionage thriller formula, thanks to reliably outstanding work from Steven Spielberg and Tom Hanks".<ref>{{cite web |url=https://www.rottentomatoes.com/m/bridge_of_spies/|title=Bridge of Spies |website=[[Rotten Tomatoes]] |access-date=March 7, 2021}}</ref> On [[Metacritic]], the film has a score of 81 out of 100, based on 48 critics, indicating "universal acclaim".<ref>{{cite web |url=https://www.metacritic.com/movie/bridge-of-spies|title=Bridge of Spies reviews |website=[[Metacritic]] |access-date=November 25, 2015}}</ref> On [[CinemaScore]], audiences gave the film an average grade of "A" on an A+ to F scale.<ref name="CinemaScore">{{cite web|url=https://deadline.com/2015/10/goosebumps-bridge-of-spies-crimson-peak-weekend-box-office-1201585023/ |title='Goosebumps' Raises Hair At The B.O., While 'Crimson Peak's Recedes |website=Deadline Hollywood|date=October 18, 2015 }}</ref>
+
+[[Richard Roeper]] of ''[[Chicago Sun-Times]]'' gave the film four out of four stars and praised Spielberg's direction, saying: "Spielberg has taken an important but largely forgotten, and hardly action-packed slice of the Cold War, and turned it into a gripping character study, and thriller that feels a bit like a [[John le Carré|John Le Carre]] adaptation if [[Frank Capra]] were at the controls".<ref>{{cite web|last1=Roeper|first1=Richard|title='Bridge of Spies': Spielberg Finds the Thrills, Action in Cold War Crisis|url=https://chicago.suntimes.com/movies/bridge-spies-spielberg-finds-thrills-action-cold-war-crisis/|work=Chicago Sun Times|access-date=December 29, 2015|archive-url=https://web.archive.org/web/20151216050554/http://entertainment.suntimes.com/movies/bridge-spies-spielberg-finds-thrills-action-cold-war-crisis/|archive-date=December 16, 2015|url-status=dead}}</ref> [[Michael Phillips (critic)|Michael Phillips]] of ''[[Chicago Tribune]]'' called the film "a confident, slightly square, highly satisfying example of old-school Hollywood craftsmanship, starring a major movie star brandishing a briefcase, and a handkerchief, rather than a pistol".<ref>{{cite web|last1=Phillips|first1=Michael|title='Bridge of Spies' review: I'll trade you one Soviet spy for...|url=https://www.chicagotribune.com/entertainment/movies/sc-bridge-spies-review-mov-1012-20151012-column.html|work=Chicago Tribune|date=October 15, 2015 |access-date=December 29, 2015}}</ref> ''[[The A.V. Club]]''{{'s}} [[Ignatiy Vishnevetsky]] described it as "one of the most handsome movies of Spielberg's latter-day phase, and possibly the most eloquent [...] ''Bridge of Spies'' turns a secret prisoner exchange between the CIA and the KGB into a tense and often disarmingly funny cat-and-mouse game".<ref>{{Cite web|title = Steven Spielberg's superb Bridge Of Spies pits Tom Hanks against the Cold War|url = https://www.avclub.com/review/steven-spielbergs-superb-bridge-spies-pits-tom-han-226527|work=The A.V. Club| date=October 12, 2015 |access-date = November 17, 2015}}</ref> Thomas Sotinel of the French newspaper ''[[Le Monde]]'' praised the film for harkening back to "[[Classical Hollywood cinema|classic American cinema]]", noting Spielberg's virtuosic illustration of the mechanisms of Cold War politics.<ref>{{cite news|last=Sotinel|first=Thomas|title=" Le Pont des espions " : la guerre froide, à chaude voix|trans-title="The Bridge of Spies": the cold war, in a warm voice|url=https://www.lemonde.fr/cinema/article/2015/12/01/la-guerre-froide-a-chaude-voix_4821014_3476.html|access-date=February 3, 2021|work=[[Le Monde]]|publisher=Sociéte Éditrice du Monde|date=November 30, 2015|language=French}}</ref>
+
+On the other hand, Mike Scott of the ''[[The Times-Picayune/The New Orleans Advocate|New Orleans Times-Picayune]]'', had a more mixed reaction, saying: "''Bridge of Spies'', with its stop-and-go momentum, is also more merely interesting than it is full-on riveting. It's still quite good stuff, but despite its impressive pedigree&nbsp;... it doesn't feel as if it's quite the sum of all of its parts".<ref>{{cite web|last1=Scott|first1=Mike|title='Bridge of Spies' movie review: Steven Spielberg, Tom Hanks reteam for Cold War drama|url=https://www.nola.com/entertainment_life/movies_tv/article_421127cb-f932-5c31-abee-b7226b706f7b.html|work=The Times-Picayune|date=October 13, 2015 |location=New Orleans|access-date=December 29, 2015}}</ref> Preston Jones of ''[[Fort Worth Star-Telegram]]'' gave the film two-and-a-half stars out of five. Jones wrote that "For all Spielberg, his star-packed cast, led by Tom Hanks, and his on-screen and off-screen team (Joel and Ethan Coen co-wrote the screenplay) bring to the table, ''Bridge of Spies'' is remarkable only for how stuffy and surprisingly inert the film becomes".<ref>{{cite web|last1=Jones|first1=Preston|title=Movie review: 'Bridge of Spies'|url=https://www.star-telegram.com/entertainment/2015/10/15/1040851/movie-review-bridge-of-spies.html|work=Fort Worth Star-Telegram|access-date=December 29, 2015}}{{Dead link|date=April 2024 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+==Accolades==
+{{main|List of accolades received by Bridge of Spies (film)}}{{Excerpt|List of accolades received by Bridge of Spies (film)|paragraphs=3|hat=no}}
+
+==Historical accuracy==
+Commentators have noted that the shortening of timespans in the film at times gives a misleading impression.<ref name="HvH">{{cite web|url=https://www.historyvshollywood.com/reelfaces/bridge-of-spies/|title=Bridge of Spies|website=historyvshollywood.com|access-date=December 29, 2015|archive-url=https://web.archive.org/web/20160514092210/http://www.historyvshollywood.com/reelfaces/bridge-of-spies|archive-date=May 14, 2016|url-status=dead}}</ref><ref name="vT">{{cite web|url=https://www.theguardian.com/film/2015/dec/22/reel-history-bridge-of-spies-steven-spielberg-tom-hanks-mark-rylance|title=I spy dramatic licence under Bridge of Spies|website=The Guardian |date=December 22, 2015 |access-date=December 29, 2015}}</ref> [[Frederic Pryor]] stated in an interview that various details of the plot related to his involvement were incorrect. He did not cross the Berlin wall during its construction, as he was on vacation in Denmark at the time. He was detained after his return, when he crossed into East Berlin to visit a friend's sister, without knowing that she had fled to West Berlin using "some sort of passport manipulation", and that her apartment was under surveillance to catch anyone attempting to retrieve its contents.<ref name="swarthmore">{{cite web|url=https://www.swarthmore.edu/news-events/economist-frederic-pryor-recounts-life-a-spy|title=Economist Frederic Pryor Recounts Life as a 'Spy'|last=Dougherty|first=Ryan|work=News & Events|publisher=[[Swarthmore College]]|date=October 21, 2015|access-date=November 22, 2016|quote=The portrayal of Wolfgang Vogel, my East German lawyer who was negotiating the communist side, was unfair. They made him out to be a total apparatchik, and one of the villains. He wasn't. He was a quiet, well-spoken man. The movie made it out to be a political thing, him trying to get the U.S. to publicly recognize the East German government. But it was more a waiting game the East Germans played to show the Russians they had the upper hand. Vogel was actually a very nice guy, whom I later visited several times.}}</ref>
+
+Pryor also stated that the film's depiction of [[Wolfgang Vogel]] was unfair, describing Vogel as a nice, quiet, well-spoken man with whom he later became friends and frequently visited.<ref name="swarthmore"/>
+
+Donovan did not see Berlin Wall escapees being shot. The only similar incident, the [[killing of Peter Fechter]], happened the summer ''after'' the Powers/Abel exchange on the [[Glienicke Bridge]].<ref name="HvH"/><ref name="vT"/> Donovan was threatened, but he was not shot at in his home, and he did not have his overcoat stolen.<ref name="HvH"/><ref name="vT"/> The film also changed the location of Donovan's suggestion to the judge to spare Abel for the sake of a possible exchange, which was made in court.<ref name="Brody">{{cite magazine|url=https://www.newyorker.com/culture/richard-brody/spielbergs-airtight-bridge-of-spies|title=Spielberg's Airtight "Bridge of Spies"|magazine=The New Yorker|access-date=December 28, 2015}}</ref><ref name="vT"/>
+
+Donovan is presented in the film as a private practice attorney with no mention of any prior association with the United States' intelligence services. However, during WWII Donovan served as the [[general counsel]] of the [[Office of Strategic Services]] (OSS), shortly before it was re-organized as the CIA.<ref>{{cite news|last1=Stellabotte|first1=Ryan|title=Metadiplomat: The Real-Life Story of Bridge of Spies Hero James B. Donovan|url=https://news.fordham.edu/fordham-magazine/metadiplomat-the-real-life-story-of-bridge-of-spies-hero-james-b-donovan|access-date=August 5, 2017|publisher=Fordham News|date=October 16, 2015}}</ref>
+
+When interviewed by the ''[[Harvard Gazette]]'' in 2016, Donovan's granddaughter Beth Amorosi described as "artistic license" the movie's portrayal of his rather antagonistic relationship with his CIA handler ("an amalgam" of several CIA people), whereas he "actually had a very good relationship with the CIA agent he worked with, [[Milan C. Miskovsky|M.C. Miskovsky]]".<ref name=HarvardGazette2016-03_01a>{{cite web|last1=|first1=|title=Star negotiator|url=https://news.harvard.edu/gazette/story/2016/03/star-negotiator/|publisher=[[Harvard Gazette]]|access-date=30 September 2021|date=March 2016|quote=GAZETTE: The movie also portrays his relationship with his CIA handler [in the Berlin swap] as somewhat antagonistic. Was that for dramatic effect? AMOROSI: That was some artistic license. He actually had a very good relationship with the CIA agent he worked with, M.C. Miskovsky. The actor didn't play one specific person, but more an amalgam of personalities at the CIA.}}</ref> After the spy swap in February 1962, the two again worked successfully together to free 1,200 prisoners from Cuba in December 1962.<ref name=CIA-Miskovsky01a>{{cite web|title=The People of the CIA ... Milan Miskovsky: Fighting for Justice|url=https://www.cia.gov/news-information/featured-story-archive/milan-miskovsky.html|website=Central Intelligence Agency|accessdate=6 June 2014|archive-url=https://web.archive.org/web/20100324152903/https://www.cia.gov/news-information/featured-story-archive/milan-miskovsky.html |archive-date=March 24, 2010}}</ref>
+
+There was some controversy over Rylance's decision to portray Abel with a Scottish accent, despite Abel having been born and educated entirely within the [[Tyneside]] region of north east England where the [[Geordie]] accent is prevalent.<ref name="bbcnews">{{cite news |last1=Masters |first1=Tim |title=Mark Rylance: From Bridge of Spies to BFG |url=https://www.bbc.co.uk/news/entertainment-arts-34811138 |work=BBC News |date=November 26, 2015 |access-date=December 15, 2019}}</ref><ref name="express">{{cite web |last1=Paul |first1=David |title=Sting scolds Mark Rylance over accent in Bridge of Spies |url=https://www.express.co.uk/celebrity-news/629573/Sting-scolds-Mark-Rylance-accent-Bridge-of-Spies |website=Express |date=December 27, 2015 |access-date=December 15, 2019}}</ref>
+
+The film depicts Powers' U2 plane being hit by a volley of three [[Surface-to-air missile|SAMs]]. In reality, his plane was only hit by the first of three, and more than 14 were launched during the incident. A [[MiG-19]] fighter that was scrambled to intercept the plane was also shot down by [[friendly fire]] during this salvo, killing the pilot [[Sergei Safronov (fighter pilot)|Sergei Safronov]].<ref>{{cite book |last=Burrows |first=William E. |title=Deep Black: Space Espionage and National Security |year=1986 |publisher=Random House |location=New York |isbn=978-0-394-54124-2}}</ref>
+
+==See also==
+* [[Bridge of Spies (book)|''Bridge of Spies'']], a 2010 historical book of the same name that focuses more on the prisoner exchanges
+* [[Hollow Nickel Case]]
+
+==Notes==
+<!-- DO NOT REMOVE THIS NOTE -->
+{{notelist}}
+
+==References==
+
+{{Reflist}}
+
+==External links==
+{{Commons category}}
+{{Wikiquote}} 
+* {{Official website|https://www.dreamworksstudios.com/films/bridge-of-spies}}
+* {{IMDb title|3682448}}
+* {{Mojo title|bridgeofspies}}
+* {{Rotten Tomatoes|bridge_of_spies}}
+
+{{Steven Spielberg}}
+{{Navboxes
+|title = [[List of accolades received by Bridge of Spies (film)|Awards for ''Bridge of Spies'']]
+|list =
+{{David di Donatello Best Foreign Film}}
+{{Saturn Award for Best Thriller Film}}}}
+{{Berlin Wall}}
+{{Authority control}}
+{{DEFAULTSORT:Bridge Of Spies (film)}}
+[[Category:2015 American films]]
+[[Category:2015 British films]]
+[[Category:2015 German films]]
+[[Category:2015 Indian films]]
+[[Category:2015 English-language films]]
+[[Category:2015 German-language films]]
+[[Category:2015 historical drama films]]
+[[Category:2010s historical thriller films]]
+[[Category:2010s political drama films]]
+[[Category:2010s political thriller films]]
+[[Category:2015 Russian-language films]]
+[[Category:2010s spy films]]
+[[Category:2015 films]]
+[[Category:2015 thriller films]]
+[[Category:20th Century Fox films]]
+[[Category:Amblin Entertainment films]]
+[[Category:American courtroom films]]
+[[Category:2010s courtroom films]]
+[[Category:American historical drama films]]
+[[Category:American legal drama films]]
+[[Category:American legal thriller films]]
+[[Category:American political drama films]]
+[[Category:American political thriller films]]
+[[Category:American spy drama films]]
+[[Category:Babelsberg Studio films]]
+[[Category:BAFTA winners (films)]]
+[[Category:British courtroom films]]
+[[Category:British historical drama films]]
+[[Category:British political drama films]]
+[[Category:British political thriller films]]
+[[Category:British spy drama films]]
+[[Category:British spy thriller films]]
+[[Category:Cold War aviation films]]
+[[Category:Cold War spy films]]
+[[Category:Drama films based on actual events]]
+[[Category:DreamWorks Pictures films]]
+[[Category:English-language German films]]
+[[Category:English-language historical drama films]]
+[[Category:English-language historical thriller films]]
+[[Category:English-language Indian films]]
+[[Category:English-language political drama films]]
+[[Category:English-language political thriller films]]
+[[Category:Films about aviation accidents or incidents]]
+[[Category:Films about diplomats]]
+[[Category:Films about lawyers]]
+[[Category:Films about security and surveillance]]
+[[Category:Films about shot-down aviators]]
+[[Category:Films about the Berlin Wall]]
+[[Category:Films about the Central Intelligence Agency]]
+[[Category:Films about the KGB]]
+[[Category:Films about the United States Air Force]]<!-- Francis Gary Powers-->
+[[Category:Films directed by Steven Spielberg]]
+[[Category:Films featuring a Best Supporting Actor Academy Award–winning performance]]
+[[Category:Films produced by Marc Platt]]
+[[Category:Films produced by Steven Spielberg]]
+[[Category:Films scored by Thomas Newman]]
+[[Category:Films set in 1957]]
+[[Category:Films set in 1960]]
+[[Category:Films set in Berlin]]
+[[Category:Films set in Brooklyn]]
+[[Category:Films set in East Germany]]
+[[Category:Films set in New York City]]
+[[Category:Films set in Pakistan]]
+[[Category:Films set in the Soviet Union]]
+[[Category:Films set in Washington, D.C.]]
+[[Category:Films shot at Babelsberg Studios]]
+[[Category:Films shot in Berlin]]
+[[Category:Films shot in California]]
+[[Category:Films shot in Germany]]
+[[Category:Films shot in New York City]]
+[[Category:Films shot in Poland]]
+[[Category:Films with screenplays by the Coen brothers]]
+[[Category:German courtroom films]]
+[[Category:German historical drama films]]
+[[Category:German political drama films]]
+[[Category:German political thriller films]]
+[[Category:German spy drama films]]
+[[Category:German spy thriller films]]
+[[Category:German-language American films]]
+[[Category:German-language historical drama films]]
+[[Category:German-language historical thriller films]]
+[[Category:Indian courtroom films]]
+[[Category:Indian historical drama films]]
+[[Category:Indian legal drama films]]
+[[Category:Indian legal thriller films]]
+[[Category:Indian political drama films]]
+[[Category:Indian political thriller films]]
+[[Category:Indian spy thriller films]]
+[[Category:Participant (company) films]]
+[[Category:Political drama films based on actual events]]
+[[Category:Political thriller films based on actual events]]
+[[Category:Reliance Entertainment films]]
+[[Category:Russian-language Asian films]]
+[[Category:Russian-language European films]]
+[[Category:Russian-language American films]]
+[[Category:Russian-language German films]]
+[[Category:Russian-language British films]]
+[[Category:Russian-language historical drama films]]
+[[Category:Saturn Award–winning films]]
+[[Category:Spy thriller films based on actual events]]
+[[Category:Touchstone Pictures films]]

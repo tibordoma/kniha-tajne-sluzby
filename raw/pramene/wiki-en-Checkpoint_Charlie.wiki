@@ -1,0 +1,163 @@
+{{Short description|Crossing point in the Berlin Wall}}
+{{More citations needed|date=March 2022}}
+{{Use dmy dates|date=February 2019}}
+{{Infobox port-of-entry
+| name                   = Checkpoint Charlie
+| image                  = Berlin - Checkpoint Charlie 1963.jpg
+| image_alt              = 
+| image_size             = 
+| image_caption          = A view of Checkpoint Charlie in 1963, from the American sector
+| country                = [[East Germany]]
+| location               = [[Friedrichstraße]] at Zimmerstraße and Mauerstraße at the [[West Berlin]]–[[East Berlin]] border
+| coordinates            = {{coord|52|30|27|N|13|23|25|E|type:landmark_scale:10000_region:DE-BE|display=inline,title}}
+| coordinates_footnotes  = 
+| opened                 = 13 August 1961
+| closed                 = [[German reunification|3 October 1990]]
+| passengertraffic       = 
+| embedded               = 
+}}
+[[File:Berlin-wall-map en.svg|thumb|300px|Map of Berlin Wall with location of Checkpoint Charlie]]
+
+'''Checkpoint Charlie''' (or "'''Checkpoint C'''") was the [[Western Bloc]]'s name for the best-known [[Berlin Wall]] crossing point between [[East Berlin]] and [[West Berlin]] during the [[Cold War]] (1947–1991),<ref>{{cite web |url=https://www.historyextra.com/period/20th-century/checkpoint-charlie-berlin-history-facts-when-built-escape-visit/ |title=A brief history of Checkpoint Charlie |access-date=19 March 2022 |archive-date=19 March 2022 |archive-url=https://web.archive.org/web/20220319140032/https://www.historyextra.com/period/20th-century/checkpoint-charlie-berlin-history-facts-when-built-escape-visit/ |url-status=live}}</ref> becoming a symbol of the Cold War, representing the separation of East and West.
+
+[[East German]] leader [[Walter Ulbricht]] agitated and maneuvered to get the [[Soviet Union]]'s permission to construct the Berlin Wall in 1961 to prevent [[Human capital flight|brain drain]], [[Emigration from the Eastern Bloc|emigration and defection]] from East Berlin and the wider [[East Germany|German Democratic Republic]] into West Berlin.<ref name="thackeray1882">{{Harvnb|Thackeray|2004|p=188}}</ref> 
+
+Soviet and American tanks briefly faced each other at the location during the [[Berlin Crisis of 1961]]. On 26 June 1963, U.S. President [[John F. Kennedy]] visited Checkpoint Charlie and looked from a platform onto the Berlin Wall and into East Berlin, the same day he gave his famous [[Ich bin ein Berliner]] speech.<ref>[[Andreas Daum]], Kennedy in Berlin. New York: Cambridge University Press, 2008, pp. 134‒35.</ref>
+
+After the dissolution of the [[Eastern Bloc]] and the [[German reunification|reunification of Germany]], the American guard house at Checkpoint Charlie became a tourist attraction. It is now located in the [[Allied Museum]] in the [[Dahlem (Berlin)|Dahlem]] neighborhood of [[Berlin]].
+
+==Background==
+[[File:CheckpointCharlieSign1981.jpg|thumb|upright|Sign at Checkpoint Charlie on the way into West Berlin, as it appeared in 1981]]
+
+===Emigration restrictions, the Inner German border and Berlin===
+{{further information|Eastern Bloc emigration and defection|Inner German border|}}
+Between 1949 and 1961, over 2½ million East Germans fled to the West.<ref name="Gedmin">{{cite book |last=Gedmin |first=Jeffrey |title=The hidden hand: Gorbachev and the collapse of East Germany |publisher=American Enterprise Institute |series=AEI studies |volume=554 |pages=35 |chapter=The Dilemma of Legitimacy |isbn=978-0-8447-3794-2 |year=1992}}</ref> The numbers increased during the three years before the Berlin Wall was erected,<ref name="Gedmin" /> with 144,000 in 1959, 199,000 in 1960 and 207,000 in the first seven months of 1961 alone.<ref name="Gedmin" /><ref name="dowty123">{{Harvnb|Dowty|1989|p=123}}</ref> The 3.5&nbsp;million East Germans who had left by 1961 totaled approximately 20% of the entire East German population.<ref name="dowty122">{{Harvnb|Dowty|1989|p=122}}</ref>
+
+The emigrants tended to be young and well educated,<ref name="thackeray188">{{Harvnb|Thackeray|2004|p=188}}</ref> including many professionals&nbsp;— engineers, technicians, physicians, teachers, lawyers and skilled workers.<ref name="dowty122"/> The [[brain drain]] became damaging to the political credibility and economic viability of East Germany.<ref name="pearson75">{{Harvnb|Pearson|1998|p=75}}</ref>
+
+By the early 1950s, the [[Soviet Union|Soviet]] method of restricting [[Eastern Bloc emigration and defection|emigration]] was emulated by most of the rest of the [[Eastern Bloc]], including [[East Germany]].<ref name="dowty114">{{Harvnb|Dowty|1989|p=114}}</ref> However, in [[occupied Germany]], until 1952, the lines between East Germany and the western occupied zones remained easily crossed in most places.<ref name="dowty121">{{Harvnb|Dowty|1989|p=121}}</ref> Subsequently, the [[inner German border]] between the two German states was closed and a barbed-wire fence erected.
+
+Even after closing of the inner German border officially in 1952,<ref name="harrison99">{{Harvnb|Harrison|2003|p=99}}</ref> the city sector border in between [[East Berlin]] and [[West Berlin]] remained considerably more accessible than the rest of the border because it was administered by all four occupying powers,<ref name="dowty121"/> so Berlin became the main route by which East Germans left for the West.<ref>{{cite book |last=Maddrell |first=Paul |title=Spying on Science: Western Intelligence in Divided Germany 1945–1961 |url=https://archive.org/details/spyingonsciencew00madd_920 |url-access=limited |pages=[https://archive.org/details/spyingonsciencew00madd_920/page/n70 56] |publisher=[[Oxford University Press]] |year=2006 |isbn=978-0-19-926750-7}}</ref>
+
+===Berlin Wall constructed===
+{{main article|Eastern Bloc emigration and defection|Berlin Wall}}
+On 13 August 1961, a barbed-wire barrier that would become the [[Berlin Wall]] separating East and West Berlin was erected by the East Germans.<ref name="pearson75"/> Two days later, police and army engineers began to construct a more permanent concrete wall.<ref name="dowty124">{{Harvnb|Dowty|1989|p=124}}</ref> Along with the wall, the 830-mile (1336&nbsp;km) zonal border became 3.5 miles (5.6&nbsp;km) wide on its East German side in some parts of Germany with a tall steel-mesh fence running along a "death strip" bordered by mines, as well as channels of ploughed earth, to slow escapees and more easily reveal their footprints.<ref name="black141">{{Harvnb|Black|English|Helmreich|McAdams|2000|p=141}}</ref>
+
+==Checkpoint==
+[[File:Checkpoint Charlie2.jpg|thumb|right|Soviet Zone from Checkpoint Charlie observation post, 1982]]
+Checkpoint Charlie was a crossing point in the [[Berlin Wall]] located at the junction of {{lang|de|[[Friedrichstraße]]}} with {{lang|de|Zimmerstraße}} and {{lang|de|Mauerstraße}} (which for older historical reasons coincidentally means Wall Street). It is in the [[Friedrichstadt (Berlin)|Friedrichstadt]] district. Checkpoint Charlie was the only "designated crossing point for foreign tourists and dignitaries and for members of the Allied armed forces",<ref name="britannica/Checkpoint-Charlie">{{cite web |title=Checkpoint Charlie |url=https://www.britannica.com/topic/Checkpoint-Charlie |website=[[Britannica]] |access-date=25 October 2025 |language=en}}</ref> who were not allowed to use the other sector crossing point designated for use by foreigners, the [[Berlin Friedrichstraße station|Friedrichstraße]] railway station.
+
+<blockquote>"The [[GDR]] had closed the border in Berlin ten weeks earlier and created a border crossing at the corner of Friedrichstrasse and Zimmerstrasse. It was meant to be used exclusively by Western Allied military personnel, diplomats and people from abroad. The Western Allies protested against this restriction on their freedom of movement, which was guaranteed to them through the city’s four-power status. But eventually they accepted it and set up their own checkpoint on the West Berlin side."<ref name="stiftung-berliner-mauer/charlie/crossing">{{cite web |title=Checkpoint Charlie > Historical Site > The Border Crossing |url=https://www.stiftung-berliner-mauer.de/en/checkpoint-charlie/historical-site/border-crossing-friedrichstrasse |website=www.stiftung-berliner-mauer.de {{!}} Berlin Wall Foundation |access-date=25 October 2025 |language=en}}</ref></blockquote>
+
+The name Charlie came from the letter C in the [[NATO phonetic alphabet]]; similarly for other Allied checkpoints on the ''[[Autobahn]]'' from the West: [[Helmstedt–Marienborn border crossing|Checkpoint Alpha]] at [[Helmstedt]] and its counterpart [[Checkpoint Bravo]] at Dreilinden, [[Wannsee]], in the south-west corner of Berlin. The [[Soviet Union|Soviets]] simply called it the ''{{lang|de|Friedrichstraße}} Crossing Point'' ({{lang|ru|КПП Фридрихштрассе}}, {{lang|ru-Latn|KPP Fridrikhshtrasse}}). The [[East Germany|East Germans]] referred officially to Checkpoint Charlie as the {{lang|de|Grenzübergangsstelle}} ("Border Crossing Point") {{lang|de|Friedrich-/Zimmerstraße}}.{{Citation needed|date=March 2022}}
+
+As the most visible Berlin Wall checkpoint, Checkpoint Charlie was featured in movies<ref>{{cite web |last=Blau |first=Christine |title=Insider's Guide to Cold War Berlin |url=https://www.nationalgeographic.com/travel/intelligent-travel/2014/11/06/insiders-guide-to-cold-war-berlin/ |website=National Geographic |date=6 November 2014 |access-date=2 November 2018 |archive-date=20 October 2022 |archive-url=https://web.archive.org/web/20221020005044/https://www.nationalgeographic.com/travel/article/insiders-guide-to-cold-war-berlin |url-status=dead}}</ref> and books. A famous cafe and viewing place for Allied officials, armed forces and visitors alike, {{lang|de|Cafe Adler}} ("Eagle Café"), was situated right on the checkpoint.
+
+The development of the infrastructure around the checkpoint was largely asymmetrical, reflecting the contrary priorities of East German and Western border authorities. During its 28-year active life, East Germany significantly expanded its infrastructure to include not only the wall, watchtowers, and zig-zag barriers, but also a multi-lane shed where guards checked cars and their occupants. Nevertheless, the Allied authority never erected any permanent buildings. A wooden shed, initially used as the guardhouse, was replaced in May 1976 with a larger metal container, now displayed at the Allied Museum in western Berlin. They reasoned that they did not consider the inner Berlin sector boundary an international border and did not treat it as such.<ref>{{Cite web |last=Hendrix |first=Thomas L. |date=2010-10-22 |title=Standoff in Berlin, October 1961 |url=https://www.army.mil/article/46993/standoff_in_berlin_october_1961 |access-date=2025-11-13 |website=www.army.mil |publisher=U.S. Army |language=en-US |quote="The American leadership-General Lucius Clay, in Berlin as the envoy of President John F. Kennedy; the U.S. Commander in Berlin, Major General Albert Watson; and Allan Lightner, Jr., the senior State Department representative-were determined not to recognize the East German border guards as having any authority in Berlin. Repeated Soviet-instigated efforts to restrict access by American personnel to the Soviet sector continued, substantially increasing tensions in Berlin."}}</ref><ref>{{Cite web |title=The Border Crossing {{!}} Berlin Wall Foundation |url=https://www.stiftung-berliner-mauer.de/en/checkpoint-charlie/historical-site/border-crossing-friedrichstrasse |access-date=2025-11-13 |website=www.stiftung-berliner-mauer.de |publisher=Berlin Wall Foundation (Stiftung Berliner Mauer) |language=en |quote="The Allied checkpoint underwent structural changes too. The wooden guardhouse was enlarged and then replaced by a metal container in the mid-1970s. But it always remained an impermanent structure in the middle of Friedrichstrasse as a way for the United States to demonstrate its non-recognition of the city’s division."}}</ref><ref>{{Cite web |last=Kasperski |first=Edmund |date=20 May 1976 |title=Aufbau des neuen US-Kontrollhauses am Checkpoint Charlie |url=https://www.mauer-fotos.de/fotos/f-015015/ |access-date=2025-11-14 |website=www.mauer-fotos.de |publisher=Stiftung Berliner Mauer (Berlin Wall Foundation) |language=de-DE |publication-place=Berlin |quote=Ein neues größeres US-Kontrollhaus wird am Checkpoint Charlie aufgebaut, mit einem Kran wurde ein Element mit US-Nationalflagge auf die Straße gesetzt. Ein weiteres Element steht auf einem Tieflader für den Aufbau bereit. Fotografen und Schaulustige beobachten das Geschehen. Im Hintergrund ist der Kommandoturm der Grenzübergangsstelle zu sehen. |trans-quote=A new, larger US guardhouse is being erected at Checkpoint Charlie. A crane has lifted one section, adorned with the US flag, onto the road. Another container segment is on a carrier, ready for assembly. Photographers and passersby are looking on. The East German border watchtower is visible in the background.}}</ref>
+
+==Related incidents==
+
+===Stand-off between Soviet and U.S. tanks in October 1961===
+{{main article|Berlin Crisis of 1961}}
+
+[[File:US Army tanks face off against Soviet tanks, Berlin 1961.jpg|left|thumb|US [[M48 Patton]] tanks facing Soviet [[T-55]] tanks at Checkpoint Charlie in October 1961]]
+Soon after the construction of the [[Berlin Wall]] in August 1961, a stand-off occurred between US and Soviet tanks on either side of Checkpoint Charlie. It began on 22 October as a dispute over whether East German border guards were authorized to examine the travel documents of a US diplomat based in West Berlin named Allan Lightner heading to East Berlin to watch an opera show.
+
+According to the agreement between all four Allied powers occupying Germany, there was to be free movement for Allied forces in all of Berlin, and no German military forces from either West Germany or East Germany were to be based in the city. The Western Allies also did not initially recognise the East German state and its right to remain in its self-declared capital of East Berlin, and only recognised the authority of the Soviets over East Berlin.
+
+By 27 October, ten Soviet and an equal number of American tanks stood 100 yards apart on either side of the checkpoint. This stand-off ended peacefully on 28 October following a US-Soviet understanding to withdraw tanks and reduce tensions. Discussions between US Attorney General [[Robert F. Kennedy]] and Soviet intelligence officer [[Georgi Bolshakov]] played a vital role in realizing this tacit agreement.<ref>{{cite book |last=Kempe |first=Frederick |title=Berlin 1961 |year=2011 |publisher=Penguin Group (USA) |isbn=978-0-399-15729-5 |pages=[https://archive.org/details/berlin1961kenned0000kemp/page/478 478–479] |url=https://archive.org/details/berlin1961kenned0000kemp/page/478}}</ref>
+
+===Early escapes===
+The Berlin Wall was erected with great speed by the East German government in 1961, but there were initially many means of escape that had not been anticipated. For example, Checkpoint Charlie was initially blocked only by a gate, and a citizen of the GDR ([[East Germany]]) smashed a car through it to escape, so a strong pole was erected. Another escapee approached the barrier in a convertible, the windscreen removed prior to the event, and slipped under the barrier. This was repeated two weeks later, so the East Germans duly lowered the barrier and added uprights.<ref>{{cite news |last=Dearden |first=Lizzie |title=Berlin Wall: What You Need To Know About the Barrier That Divided East and West |url=https://www.independent.co.uk/life-style/history/berlin-wall-what-you-need-to-know-about-the-barrier-that-divided-east-and-west-9847347.html |work=The Independent |date=7 November 2014 |access-date=16 September 2017 |archive-date=4 April 2018 |archive-url=https://web.archive.org/web/20180404010323/https://www.independent.co.uk/life-style/history/berlin-wall-what-you-need-to-know-about-the-barrier-that-divided-east-and-west-9847347.html |url-status=live}}</ref>
+
+===Death of Peter Fechter===
+[[File:Body of Peter Fechter lying next to Berlin Wall.jpg|thumb|Fechter's body lying next to the [[Berlin Wall]] after being shot in 1962 while trying to escape to the West]]
+
+On 17 August 1962, a teenaged East German, [[Peter Fechter]], was shot in the pelvis by East German guards while trying to escape from East Berlin. His body lay tangled in a barbed wire fence as he bled to death in full view of the world's media. He could not be rescued from West Berlin because he was a few metres inside the Soviet sector. East German border guards were reluctant to approach him for fear of provoking Western soldiers, one of whom had shot an East German border guard just days earlier. More than an hour later, Fechter's body was removed by the East German guards. A spontaneous demonstration formed on the West German side of the checkpoint, protesting against the action of the East and the inaction of the West.<ref>{{Cite web |title=Media battle ensues following the death of Peter Fechter |url=https://www.axelspringer.com/en/inside/media-battle-ensues-following-the-death-of-peter-fechter |access-date=2023-09-06 |website=www.axelspringer.com |language=en-GB}}</ref>
+
+A few days later, a crowd threw stones at Soviet buses driving towards the [[Soviet War Memorial (Tiergarten)|Soviet War Memorial]], located in the [[Großer Tiergarten|Tiergarten]] in the British sector; the Soviets tried to escort the buses with [[armoured personnel carrier]]s (APCs). Thereafter, the Soviets were only allowed to cross via the Sandkrug Bridge crossing (which was the nearest to Tiergarten) and were prohibited from bringing APCs. Western units were deployed in the middle of the night in early September with live armaments and vehicles, in order to enforce the ban.{{Citation needed|date=July 2015}}
+
+==Today==
+[[File:Bundesarchiv Bild 183-1989-1110-018, Berlin, Checkpoint Charlie, Nacht des Mauerfalls.jpg|thumb|left|On the night of 9 November 1989 when a part of the Wall was opened]]
+Although the wall was opened in November 1989 and the checkpoint booth removed on 22 June 1990,<ref>{{cite web |url=https://abcnews.go.com/Archives/video/june-22-1990-checkpoint-charlie-closes-13828673 |title=June 22, 1990: Checkpoint Charlie Closes |work=[[ABC News (United States)|ABC News]] |access-date=21 June 2011 |archive-date=2 February 2012 |archive-url=https://web.archive.org/web/20120202142335/http://abcnews.go.com/Archives/video/june-22-1990-checkpoint-charlie-closes-13828673 |url-status=dead }}</ref> the checkpoint remained an official crossing for foreigners and diplomats until [[German reunification]] in October 1990.
+
+Checkpoint Charlie has since become one of Berlin's primary [[tourist attraction]]s, where some original remnants of the border crossing blend with reconstructed parts, memorial and tourist facilities.
+
+The guard house on the American side was removed in 1990; it is now on display in the open-air museum of the [[Allied Museum]] in Berlin-[[Zehlendorf (Berlin)|Zehlendorf]].<ref>{{cite web |url=http://www.alliiertenmuseum.de/en/3_1_2.php |title=Allied Museum Berlin |url-status=dead |archive-url=https://web.archive.org/web/20080621035305/http://www.alliiertenmuseum.de/en/3_1_2.php |archive-date=21 June 2008}}</ref> A copy of the guard house and the sign that once marked the border crossing was reconstructed later on roughly the same site. It resembles the first guard house erected during 1961, behind a sandbag barrier toward the border. Over the years this was replaced several times by guard houses of different sizes and layouts. The one removed in 1990 was considerably larger than the first one and did not have sandbags.
+
+[[File:Checkpoint_Charlie_Tourist.jpg|thumb|right|Tourist and child posing at the replica US Army guardhouse.]]
+
+Tourists used to be able to have their photographs taken for a fee with actors dressed somewhat as Allied [[military police]] standing in front of the guard house, but Berlin authorities banned the practice in November 2019, stating that the actors had been exploiting tourists by demanding money for photos at the attraction.{{Citation needed|date=March 2022}}
+
+The course of the former wall and border is now marked in the street with a line of cobblestones.{{Citation needed|date=March 2022}}  An open-air exhibition was opened during the summer of 2006. Gallery walls along Friedrichstraße and Zimmerstraße give information about escape attempts, how the checkpoint was expanded, and its significance during the [[Cold War]], including the confrontation of Soviet and American tanks in 1961, and an overview of other important memorial sites and museums about the [[History of Germany since 1945#The division of Germany|division of Germany]] and the wall.{{Citation needed|date=March 2022}}
+
+[[File:Berlin Wall Location plaque.jpg|thumb|Former Berlin Wall marker]]
+
+Developers demolished the last surviving major original Checkpoint Charlie structure, the East German watchtower, in 2000, to make way for offices and shops. The city tried to save the tower but failed, as it was not classified as a historic landmark,{{Citation needed|date=March 2022}} but the development was never realised.
+
+New plans since 2017 for a hotel on the site stirred a professional and political debate about appropriate development of the area. After the final listing of the site as a protected heritage area in 2018, plans were changed towards a more heritage-friendly approach,<ref>{{cite news |last=Eddy |first=Melissa |title=At Checkpoint Charlie, Cold War History Confronts Crass Commercialism |newspaper=The New York Times |date=5 February 2019 |url=https://www.nytimes.com/2019/02/04/world/europe/checkpoint-charlie-berlin-cold-war.html |access-date=11 February 2019 |archive-date=11 February 2019 |archive-url=https://web.archive.org/web/20190211020448/https://www.nytimes.com/2019/02/04/world/europe/checkpoint-charlie-berlin-cold-war.html |url-status=live}}</ref> but the area between Zimmerstraße and Mauerstraße/Schützenstraße remains vacant, providing space for a number of temporary tourist and memorial uses.
+
+===BlackBox Cold War Exhibition===
+The "BlackBox Cold War" exhibition has illuminated the division of Germany and Berlin since 2012. The free open-air exhibition offers original Berlin Wall segments and information about the historic site. However, the indoor exhibition (entrance fee required) illustrates Berlin's contemporary history with 16 media stations, a movie theatre and original objects and documents. It is run by the NGO ''Berliner Forum fuer Geschichte und Gegenwart e.V..''<ref>{{cite web |url=https://www.berlin.de/mauer/en/sites/museums-and-exhibitions/black-box-exhibition-on-the-cold-war/ |title=Black Box Cold War |date=25 May 2016 |website=www.berlin.de |access-date=15 October 2019 |archive-date=15 October 2019 |archive-url=https://web.archive.org/web/20191015213130/https://www.berlin.de/mauer/en/sites/museums-and-exhibitions/black-box-exhibition-on-the-cold-war/ |url-status=live}}</ref>
+
+===Checkpoint Charlie Museum===
+[[File:Berlin-Mauermuseum am Checkpoint Charlie.jpg|thumb|[[Checkpoint Charlie Museum]]]]
+Near the location of the guard house is the ''[[Checkpoint Charlie Museum|Haus am Checkpoint Charlie]]''. The "Mauermuseum - Museum Haus am Checkpoint Charlie" was opened on 14 June 1963{{Citation needed|date=March 2022}} in the immediate vicinity of the Berlin Wall. It shows photographs and fragments related to the separation of Germany. The border fortifications and the "assistance of the protecting powers" are illustrated. In addition to photos and documentation of successful escape attempts, the exhibition also showcases escape devices including a hot-air balloon, escape cars, chair lifts, and a mini-submarine.
+
+From October 2004 until July 2005, the [[Freedom Memorial]], consisting of original wall segments and 1,067 commemorative crosses, stood on a leased site.<ref>{{cite news |url=https://www.npr.org/templates/story/story.php?storyId=4730106 |title=Berlin Council Targets 'Checkpoint Charlie' Memorial |publisher=NPR |access-date=5 April 2018 |archive-date=26 January 2018 |archive-url=https://web.archive.org/web/20180126185235/https://www.npr.org/templates/story/story.php?storyId=4730106 |url-status=live}}</ref><ref>[https://www.orte-der-einheit.de/en/checkpoint-charlie ''Checkpoint Charlie: Between Memorials and Snack Bars''.] In: [https://www.orte-der-einheit.de/en/ Sites of Unity] ([[Haus der Geschichte]]), 2022.</ref>
+
+The museum is operated by the ''Arbeitsgemeinschaft 13. August e. V.'', a registered association founded by Dr. Rainer Hildebrandt. The director is [[Alexandra Hildebrandt]], the founder's widow. The museum is housed in part in the "House at Checkpoint Charlie" building by architect [[Peter Eisenman]].{{Citation needed|date=March 2022}}
+
+With 850,000 visitors in 2007, the Checkpoint Charlie Museum is one of the most visited museums in Berlin and in Germany.<ref>{{cite web |url=https://www.berlin.de/tourismus/fotos/sehenswuerdigkeiten-fotos/3331172-1355138.gallery.html?page=4 |title=Museen in Berlin: Die Top Ten – 4. Platz 4: Mauermuseum - Haus am Checkpoint Charly |date=4 July 2014 |website=www.berlin.de |access-date=6 November 2017 |archive-date=7 November 2017 |archive-url=https://web.archive.org/web/20171107010959/https://www.berlin.de/tourismus/fotos/sehenswuerdigkeiten-fotos/3331172-1355138.gallery.html?page=4 |url-status=live}}</ref>
+
+== Trivia ==
+At the border crossing from [[Hyder, Alaska|Hyder]] in [[Alaska]], [[United States|USA]] to [[Stewart, British Columbia|Stewart]] in [[British Columbia]], [[Canada]], there is a humorous imitation of the Checkpoint Charlie sign with the inscription "You are leaving the American Sector" in English, French, and German, as well as a sign reading "Eastern Sektor",<ref>{{Citation |last=McGuire |first=Richard |title=Checkpoint Charlie |date=2016-06-02 |url=https://www.flickr.com/photos/richardmcguire/27682725001/ |access-date=2023-12-27}}</ref> as Stewart is located east of Hyder. Hyder is the only place in the USA that can be legally entered without any border control. The sign was erected in 2015 as a protest after the Canadian administration announced plans to close the border control at night.<ref>{{cite web|access-date=2023-12-27|first=Dan|last= Levin|date= July 4, 2016|language=en|title=In Hyder, roaming grizzlies, no police and large doses of Canada|url=https://www.adn.com/alaska-news/2016/07/03/in-hyder-roaming-grizzlies-no-police-and-large-doses-of-canada/}}<!-- auto-translated by Module:CS1 translator --></ref>
+
+During the 1950s and 1960s the [[Portas do Cerco]] was also referred to as ''Far Eastern Checkpoint Charlie'' with a major border incident happening in 1952 with Portuguese African Troops exchanging fire with Chinese Communist border guards.<ref>{{cite book |last=Wordie |first=Jason |date=2013 |title=Macao – People and Places, Past and Present |location=Hong Kong |publisher=Angsana Limited |isbn=978-988-12696-0-7 | pages =6–7 | chapter=1. Portas do Cerco }}</ref> According to reports, the exchange lasted for one and three quarter hours leaving one dead and several dozens injured on the Macau side and more than 100 casualties claimed on the Communist Chinese side.<ref>{{cite news |date=1952-07-31 |title=Macao Portuguese Fire Over Border |url=http://nla.gov.au/nla.news-article49044158 |newspaper=The West Australian |location=Perth |publisher=Perth, W. A. : A. Davidson, for the West Australian, 1879 |accessdate=2013-12-02 }}</ref>
+
+==See also==
+* [[List of tourist attractions in Berlin]]
+
+==References==
+{{reflist}}
+
+===Sources===
+*{{citation |last1=Black |first1=Cyril E. |last2=English |first2=Robert D. |last3=Helmreich |first3=Jonathan E. |last4=McAdams |first4=James A. |title=Rebirth: A Political History of Europe since World War II |publisher=Westview Press |year=2000 |isbn=0-8133-3664-3}}
+*[[Andreas Daum|Daum, Andreas]], ''Kennedy in Berlin''. New York: Cambridge University Press, 2008, {{ISBN|978-0-521-85824-3}}.
+*{{citation |last=Dowty |first=Alan |title=Closed Borders: The Contemporary Assault on Freedom of Movement |publisher=[[Yale University Press]] |year=1989 |isbn=0-300-04498-4}}
+*{{citation |last=Dowty |first=Alan |title=The Assault on Freedom of Emigration |journal=World Affairs |year=1988 |volume=151 |issue=2}}
+*{{citation |last=Harrison |first=Hope Millard |title=Driving the Soviets Up the Wall: Soviet-East German Relations, 1953–1961 |publisher=[[Princeton University Press]] |year=2003 |isbn=0-691-09678-3}}
+*{{citation |last=Pearson |first=Raymond |title=The Rise and Fall of the Soviet Empire |publisher=Macmillan |year=1998 |isbn=0-312-17407-1}}
+*{{citation |last=Thackeray |first=Frank W. |title=Events that changed Germany |publisher=[[Greenwood Publishing Group]] |year=2004 |isbn=0-313-32814-5 |url-access=registration |url=https://archive.org/details/eventsthatchange00fran}}
+
+==External links==
+{{External media
+|image1=[https://www.gwu.edu/~nsarchiv/nsa/publications/berlin_crisis/bcp1.gif Tanks at 1961 checkpoint]
+|image2=[http://www.western-allies-berlin.com/installations/checkpoints/charlie/charlie Western Allies Berlin website images]
+|video1=[https://web.archive.org/web/20070704090813/http://www.e-cityvisit.com/berlin/checkpointcharlie/index.html Virtual e-Tour] (Shockwave Player required)
+|video2={{Internet Archive short film |id=gov.archives.arc.68514 |name="Berlin Documentary (1961)"}}
+|video3={{Internet Archive short film |id=gov.dod.dimoc.30140 |name="U.S. Army In Berlin: Checkpoint Charlie (1962)"}}
+}}
+*{{Commons-inline}}
+<!-- *[http://alanwolan.blogs.com/photos/ballsy_moments/checkpoint_charlie.html Current Owner of Check Point Charlie Sign] -->
+*[https://www.mauermuseum.de/ Museum Haus am Checkpoint Charlie]
+*[https://www.youtube.com/watch?v=WX5xLkxS1eY The Rise and Fall of the Berlin Wall: Checkpoint Charlie] at Imperial War Museum
+
+{{Berlin Wall}}
+{{Visitor attractions in Berlin}}
+{{Authority control}}
+
+[[Category:Berlin Wall]]
+[[Category:1990 disestablishments in West Germany]]
+[[Category:Berlin border crossings]]
+[[Category:Allied occupation of Germany]]
+[[Category:Checkpoints]]
+[[Category:Cold War sites in Germany]]
+[[Category:Buildings and structures in Mitte]]
+[[Category:Buildings and structures in Friedrichshain-Kreuzberg]]
+[[Category:1961 establishments in East Germany]]
+[[Category:Rebuilt buildings and structures in Berlin]]
+[[Category:Tourist attractions in Berlin]]
+[[Category:1990 disestablishments in East Germany]]
+[[Category:1961 establishments in West Germany]]
+[[Category:Friedrichstraße]]
