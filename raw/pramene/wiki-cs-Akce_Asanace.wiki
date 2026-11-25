@@ -1,0 +1,250 @@
+'''Akce Asanace''' byl krycí název pro operaci [[Státní bezpečnost|StB]] z přelomu 70. a 80 let 20. století, pomocí které chtěl [[komunistický režim v Československu]] donutit nepohodlné lidi, zejména signatáře [[Charta 77|Charty 77]], k odchodu z [[Československo|Československa]]. Při akci byly použity různé formy psychického i fyzického nátlaku a vydírání.<ref>{{Citace elektronického periodika
+ | příjmení = Navara
+ | jméno = Luděk
+ | titul = Abeceda komunistických zločinů: Od „androše“ k Asanaci
+ | periodikum = Dnes
+ | odkaz na periodikum = iDnes
+ | den vydání = 3
+ | měsíc vydání = ledna
+ | rok vydání = 2009
+ | datum přístupu = 2010-05-04
+ | url = http://zpravy.idnes.cz/abeceda-komunistickych-zlocinu-od-androse-k-asanaci-fhn-/domaci.asp?c=A090102_155231_domaci_ton
+}}
+</ref> V rámci akce Asanace byli k emigraci nuceni např. [[Milan Hlavsa]], [[Jaroslav Hutka]], [[Svatopluk Karásek]], [[Václav Malý]], [[Karol Sidon]], [[Karel Trinkewitz]], [[Petr Cibulka]], [[Pavel Landovský]], [[Radko Pavlovec]] nebo [[František Maxera]].
+
+== Vznik a průběh akce ==
+[[21. prosinec|21. prosince]] [[1977]] vydal tehdejší ministr vnitra [[Jaromír Obzina]] rozkaz „Docílit úplného rozložení a izolace hlavních organizátorů akce Charta 77 od ostatních signatářů, u vytipovaných organizátorů této akce dosáhnout vystěhování z ČSSR.“ StB se zaměřovala zejména na mladší a méně známé disidenty, protože ti nebyli tolik na očích a jejich perzekuce nevyvolávala takové protesty.<ref name="abeceda">{{Citace monografie
+ | příjmení = Navara
+ | jméno = Luděk
+ | odkaz na autora = Luděk Navara
+ | příjmení2 = Albrecht
+ | jméno2 = Josef
+ | titul = Abeceda komunismu
+ | vydavatel = HOST
+ | místo = Brno
+ | rok = 2010
+ | počet stran = 235
+ | kapitola = A
+ | strany = 16
+ | isbn = 978-80-7294-340-1
+}}</ref> Obvyklé metody nátlaku bylo [[mučení|fyzické násilí]] a [[vydírání]].<ref name="abeceda" /> Těm, kdo se nakonec rozhodli emigrovat, StB zajistila bezproblémové vyřízení všech potřebných formalit.<ref name="abeceda" /> Nejintenzivnější nátlak vyvíjela StB v letech 1980–1981, kdy se obávala spojení Charty 77 s polskou [[Solidarita (Polsko)|Solidaritou]].<ref name="abeceda" />
+
+Tímto způsobem bylo donuceno k emigraci 280 signatářů Charty 77, tj. asi 15 % z celkového počtu.<ref name="abeceda" /> Mezi nimi byli například [[Vratislav Brabenec]], [[Jaroslav Hutka]] či [[Svatopluk Karásek]].
+
+Oběťmi akce byli i někteří disidenti, kteří nebyli signatáři Charty 77, např. [[Radko Pavlovec (politický vězeň)|Radko Pavlovec]], vyznamenaný účastník protifašistického odboje, 1952–1960 vězněn v Jáchymovských lágrech a v roce 1968 okresní tajemník Klubu bývalých politických vězňů [[Klub 231|K 231]]. Akce Asanace skončila v roce [[1984]]. Na ni navázala podobná operace, nazývaná [[Akce Klín]].<ref>{{Citace elektronického periodika
+| titul = Ministerstvo vnitra
+| periodikum = cibulka.com
+| url = http://cibulka.com/stblist/klin.html
+| datum přístupu = 2021-09-10
+| url archivu = https://web.archive.org/web/20190527021130/http://www.cibulka.com/stblist/klin.html
+| datum archivace = 2019-05-27
+}}</ref>
+
+{{Pahýl část}}
+
+== Soudy s viníky ==
+Po roce 2001 začali být někteří příslušníci StB trestně stíhání za činy, kterých se dopustili v souvislosti s akcí Asanace. Ministr vnitra Jaromír Obzina, který dal k celé akci rozkaz, nebyl odsouzen, protože v lednu [[2003]] zemřel. Další viníci dostali převážně podmíněné tresty.
+
+Mezi příslušníky StB, obviněnými v souvislosti s akcí Asanace z trestného činu zneužívání pravomoci veřejného činitele, jsou např. níže uvedení; tresty jsou z rozsudků, které nabyly právní moci:
+{| class="wikitable"
+! Jméno
+! Funkce
+! Datum
+! Trest
+! Důvod
+|-
+| [[Jaromír Obzina]]
+| ministr vnitra
+| 
+| stíhání zastaveno
+| obžalovaný zemřel
+|-
+| Josef Kafka
+| vyšetřovatel StB
+| [[1999]]
+| 10 měsíců [[odnětí svobody]] [[podmíněný odklad|podmíněně]], pokuta
+| za týrání [[Vlastimil Třešňák|Vlastimila Třešňáka]] při vyšetřování v roce 1981<ref>Blechová Silvie: Soud poslal dva estébáky do vězení za týrání disidentů in Lidové Noviny ([http://www.cesky-dialog.net/clanek.php?idcl=401&aidci= neautorizovaná kopie] {{Wayback|url=http://www.cesky-dialog.net/clanek.php?idcl=401&aidci= |date=20100802145350 }}). 12. únor 2002</ref><ref>Bezr Ondřej: [http://www.reflex.cz/Clanek30459.html Vlastimil Třešňák] {{Wayback|url=http://www.reflex.cz/Clanek30459.html |date=20080615003940 }} in Reflex 01/2008.</ref>
+|-
+| Petr Žák
+| bývalý šéf odboru boje s vnitřním nepřítelem na krajské správě v [[Hradec Králové|Hradci Králové]]
+| prosinec [[2003]]
+| 3 roky podmíněně
+| za týrání manželů Čeřovských<ref name="ihned" />
+|-
+| Jiří Šimák
+| vyšetřovatel StB
+| leden [[2006]]
+| 4 roky
+| za zbití [[Zina Freundová|Ziny Freundové]] a Zbyňka Benýška<ref name="ihned">{{Citace elektronického periodika
+ | příjmení            = Blažek
+ | jméno               = Vojtěch
+ | příjmení2 = Sehnoutka
+ | jméno2 = Petr
+ | titul               = Obhájci oddálili konečný verdikt za Asanaci
+ | periodikum          = iHNed.cz
+ | odkaz na periodikum = iHNed
+ | datum vydání        = 30. března 2006
+ | datum přístupu      = 2010-12-05
+ | url                 = http://hn.ihned.cz/c1-18139780
+ | issn                = 1213-7693
+}}
+</ref>
+|-
+| Zbyněk Dudek
+|  
+| duben [[2006]]
+| 4 roky
+| 
+|-
+| Michael Ulbrich
+| 
+| únor [[2007]]
+| 3 roky podmíněně
+| 
+|-
+| Zdeněk Wiederlechner
+| náčelník správy SNB pro boj s vnitřním nepřítelem (1982–1988)
+| 15. března [[2002]]
+| 3 roky podmíněně
+| <ref name="udv">{{Citace elektronické monografie
+ | příjmení = Žáček 
+ | jméno = Pavel
+ | odkaz na autora = Pavel Žáček 
+ | titul = Úřad dokumentace a vyšetřování zločinů komunismu
+ | url = http://www.ustrcr.cz/data/pdf/clanky/udv.pdf
+ | datum přístupu = 2008-12-16
+ | vydavatel = Úřad dokumentace a vyšetřování zločinů komunismu
+ | místo = Praha
+}}
+</ref>
+|-
+| Vladimír Stárek 
+| náčelník správy SNB pro boj s vnitřním nepřítelem (1974–1982)
+| 21. října [[2002]]
+| 3 roky podmíněně
+| <ref name="udv" />
+|-
+| Zdeněk Němec
+| Náčelník správy StB Praha (1977–1981)
+| 1. října [[2002]]
+| 3 roky podmíněně
+| <ref name="udv" />
+|-
+| Oldřich Mézl
+| zástupce náčelníka správy SNB pro boj s vnitřním nepřítelem (1979–1981), náčelník správy StB Praha (1981–1987)
+| 13. června [[2003]]
+| 3 roky podmíněně
+| <ref name="udv" />
+|-
+| Jan Puklický
+| zástupce náčelníka krajské správy SNB v [[Brno|Brně]]<ref>{{Citace elektronického periodika
+| titul = Represivní aparát ČSSR k 17
+| periodikum = www.cibulka.net
+| url = https://www.cibulka.net/nnoviny/nn1992/nn3192/obsah/reprapr.htm
+| datum přístupu = 2021-09-10
+| url archivu = https://web.archive.org/web/20190526122051/http://www.cibulka.net/nnoviny/nn1992/nn3192/obsah/reprapr.htm
+| datum archivace = 2019-05-26
+}}</ref>
+| 15. prosince [[2003]]
+| 3 roky podmíněně
+| <ref name="udv" />
+|-
+| Zdeněk Hanák
+| náčelník 2. odboru StB v [[Ústí nad Labem]]<ref>{{Citace elektronického periodika
+| titul = Cesky a slovensky svet
+| periodikum = www.svet.czsk.net
+| url = http://www.svet.czsk.net/clanky/cr/stbusoudu.html
+| datum přístupu = 2021-09-10
+}}</ref>
+| 5. prosince [[2003]]
+| 3 roky podmíněně
+| <ref name="udv" />
+|-
+| Miroslav Marek
+| 
+| 
+| 
+| <ref>{{Citace elektronického periodika
+| titul = Krajští šéfové StB pro nemoc nepřišli
+| periodikum = iDNES.cz
+| url = https://www.idnes.cz/zpravy/domaci/krajsti-sefove-stb-pro-nemoc-neprisli.A020526_212616_domaci_was
+| datum vydání = 2002-05-27
+| datum přístupu = 2021-09-10
+}}</ref>
+|-
+| Miloš Bata
+| vyšetřovatel StB
+| 
+| vinen, nepotrestán (promlčení)
+| za bití Petra Pospíchala<ref name="ihned" /> 
+|-
+| František Vlach
+| vyšetřovatel StB
+| 
+| 3 roky podmíněně
+| Za pronásledování manželů Tominových<ref name="ihned" /> 
+|-
+| Jan Dolanský
+| vyšetřovatel StB
+| 
+| 6 měsíců podmíněně
+| za týrání [[Václav Malý|Václava Malého]]<ref name="ihned" /> 
+|-
+|}
+
+V září 2021 soud uznal další 4 bývalé pracovníky StB (Karla Hájka, Rudolfa Peltana, Zbyňka Dudka a Jiřího Šimáka) vinnými z toho, že šikanovali signatáře Charty 77 Janu Převratskou a Jiřího Chmela, člena hudební skupiny [[The Plastic People of the Universe]] [[Vratislav Brabenec|Vratislava Brabence]] a zpěváka skupiny [[Extempore]] [[Jaroslav Jeroným Neduha|Jaroslava Neduhu]] a že je nutili k emigraci. Verdikt nebyl pravomocný.<ref>{{Citace elektronického periodika
+ | příjmení = ČTK
+ | jméno = 
+ | odkaz na autora = ČTK
+ | titul = Soud uznal vinnými čtyři bývalé příslušníky StB. Šikanovali disidenty a nutili je k emigraci
+ | periodikum = iROZHLAS
+ | odkaz na periodikum = iROZHLAS
+ | vydavatel = Český rozhlas
+ | odkaz na vydavatele = Český rozhlas
+ | datum vydání = 9. září 2021
+ | datum přístupu = 9. září 2021
+ | url = https://www.irozhlas.cz/zpravy-domov/soud-uznal-ctyri-byvale-prislusniky-stb-asanace-sikana-disidentu_2109091306_piv
+ | issn = 
+}}</ref>
+
+V roce 2025 zažádalo o finanční odškodnění v souvislosti s asanací dvacet disidentů.<ref>{{Citace elektronického periodika
+| příjmení = Golasovská
+| jméno = Kateřina
+| titul = Oběti akce Asanace mohou žádat o odškodnění
+ | periodikum = ČT24
+ | odkaz na periodikum = ČT24
+ | vydavatel = Česká televize
+ | odkaz na vydavatele = Česká televize
+| url = https://ct24.ceskatelevize.cz/clanek/domaci/disidenti-mohou-zadat-o-odskodneni-akce-asanace-364816
+| jazyk = cs
+| datum přístupu = 2025-09-08
+}}</ref>
+
+== Užívání v přeneseném smyslu ==
+Původní termín „akce Asanace“ bývá také používán v přeneseném smyslu. Příkladem je občanská aktivita Asanace2, reagující na problematiku příležitostného postihu tzv. [[growshop]]ů.<ref>{{Citace elektronického periodika |titul=Archivovaná kopie |url=http://www.asanace2.cz/ |datum přístupu=2016-06-20 |url archivu=https://web.archive.org/web/20160810160740/http://www.asanace2.cz/ |datum archivace=2016-08-10 |nedostupné=ano }}</ref>
+
+== Odkazy ==
+
+=== Reference ===
+<references />
+
+=== Literatura ===
+
+* PREISS, Marek, DOUBKOVÁ Nikola a HEISSLER, Radek. ''Ve vyhnanství: Transgenerační vnímání akce Asanace.'' Praha: Academia, 2025. ISBN 978-80-200-3637-7. 
+
+=== Externí odkazy ===
+* [https://www.ceskatelevize.cz/porady/10419676635-fenomen-underground/413235100221009/ Fenomén Underground: Na cestě] (video)
+* Akce Asanace na zpravodajském serveru iDNES:
+** [http://zpravy.idnes.cz/byvaly-estebak-dostal-podminku-za-akci-asanace-fqd-/krimi.asp?c=A070212_151851_krimi_rez Bývalý estébák dostal podmínku za akci Asanace - iDNES.cz]
+** [http://zpravy.idnes.cz/soud-zprisnil-trest-za-muceni-disidentu-pri-asanaci-fyu-/krimi.asp?c=A060414_151622_krimi_cen Soud zpřísnil trest za mučení disidentů při Asanaci - iDNES.cz]
+** [http://zpravy.idnes.cz/domaci.asp?r=domaci&c=A031205_093424_domaci_has Za Asanaci padlo deset trestů - iDNES.cz]
+** [http://zpravy.idnes.cz/domaci.asp?r=domaci&c=A030929_093512_domaci_has Šéfové StB se zodpovídají za Asanaci - iDNES.cz]
+** [https://www.idnes.cz/zpravy/cerna-kronika/statni-bezpecnost-asanace-marecek-sikana-emigrace-rozsudek.A210511_062832_krimi_iri Bývalý důstojník StB jde za mříže. Páchal zločiny před revolucí i po ní - iDNES.cz]
+
+{{Autoritní data}}
+{{Portály|Komunistický režim v Československu}}
+
+[[Kategorie:Operace Státní bezpečnosti]]
+[[Kategorie:Normalizace]]
+[[Kategorie:Politické represe v komunistickém Československu]]
+[[Kategorie:Charta 77]]

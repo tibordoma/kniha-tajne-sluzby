@@ -1,0 +1,84 @@
+{{Súradnice|48.152448|17.137744|display=title}}
+{{Infobox Spoločnosť
+ | Názov spoločnosti   = Ústav pamäti národa
+ | Logo spoločnosti    = Logo Ústavu pamäti národa.png
+ | Právna forma        = verejnoprávna inštitúcia
+ | Odvetvie            = Štátna správa
+ | Založená            = [[2002]]
+ | Zakladateľ          = 
+ | Sídlo               = [[Miletičova ulica|Miletičova]] 21<br />820 18 Bratislava
+ | Štát sídla          = Slovensko
+ | Pôvod               = 
+ | Vedenie             = Jerguš Sivoš<br /><small>predseda Správnej rady</small>
+ | Územný rozsah       = 
+ | Priemysel           = 
+ | Produkcia           = 
+ | Výnosy              = 
+ | Zisk                = 
+ | Prevádzkový príjem  = 
+ | Člen skupiny        = 
+ | Počet zamestnancov  = 
+ | Divízie             = 
+ | Dcérske spoločnosti = 
+ | Vlastník            = 
+ | Slogan spoločnosti  = 
+ | Domáca stránka      = {{URL|http://www.upn.gov.sk}}
+ | Zánik               = 
+ | Poznámka            = 
+}}
+[[Súbor:Sídlo ÚPN, Miletičova 21, Bratislava.jpg|náhľad|Sídlo ÚPN na Miletičovej 21 v Bratislave]]
+'''Ústav pamäti národa''' (skratka '''ÚPN''') je špecializovaná dokumentačná, archívna a vedecko-výskumná verejnoprávna inštitúcia, ktorá zhromažďuje a spracováva všetky druhy informácií, vzťahujúce sa na dobu neslobody v rokoch [[1939]] až [[1989]] a sprístupňuje dokumenty po bývalých bezpečnostných zložkách štátu.
+
+Ústav bol založený a riadi sa zákonom č. 553/2002 Z. z. o sprístupnení dokumentov o činnosti bezpečnostných zložiek štátu 1939{{--}}1989 a o založení Ústavu pamäti národa a o doplnení niektorých zákonov (zákon o pamäti národa).<ref name="533/2002zz">{{Citácia elektronického dokumentu | titul = Zákon č. 553/2002 Z. z. o sprístupnení dokumentov o činnosti bezpečnostných zložiek štátu 1939 – 1989 a o založení Ústavu pamäti národa a o doplnení niektorých zákonov (zákon o pamäti národa) | url = https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2002/553/ | vydavateľ = Ministerstvo spravodlivosti SR | dátum vydania = 2002-08-19 | dátum aktualizácie = | dátum prístupu = 2019-11-09 | miesto = Bratislava}}</ref> Iniciatíva zriadiť na Slovensku tento typ inštitúcie pochádzala od vtedajšieho poslanca [[Národná rada Slovenskej republiky|Národnej rady SR]] a aktéra [[Nežná revolúcia|Nežnej revolúcie]] [[Ján Langoš|Jána Langoša]],<ref name="PS">{{Citácia knihy | priezvisko = Šútovec | meno = Milan | odkaz na autora = Milan Šútovec | titul = Politické Slovensko : encyklopedická príručka : aktéri, dokumenty, inštitúcie, politické strany, udalosti | odkaz na titul = Politické Slovensko | vydanie = 1 | typ vydania = slov. | miesto = Bratislava | vydavateľ = SLOVART | rok = 2019 | isbn = 978-80-556-3894-2 | počet strán = 487 | strany = 425}}</ref><ref name="upn-langos">{{Citácia elektronického dokumentu | priezvisko = | meno = | autor = | odkaz na autora = | titul = Ing. Ján Langoš | url = https://www.upn.gov.sk/sk/ing-jan-langos/ | vydavateľ = Ústav pamäti národa | dátum vydania = | dátum aktualizácie = | dátum prístupu = 2019-11-09 | miesto = Bratislava | jazyk = }}</ref> ktorý následne až do svojej smrti v roku [[2006]] pôsobil aj ako predseda jeho Správnej rady.<ref name="upn-predchadzajuci-predsedovia" />
+
+Prvoradou úlohou ÚPN je v zmysle zákona:
+* úplné a nestranné hodnotenie doby neslobody, predovšetkým analyzovanie príčin a spôsobov straty slobody, prejavy fašistického a komunistického režimu a ich ideológií, účasť domácich a zahraničných osôb na nich,
+* sprístupňovať prenasledovaným osobám dokumenty o ich prenasledovaní
+* zverejňovať údaje o vykonávateľoch tohto prenasledovania a ich činnosti.<ref name="533/2002zz" />
+
+Myšlienka vzniku podobne špecializovanej inštitúcie sa vynorila už v súvislosti s koncipovaním federálneho [[Lustračný zákon|lustračného zákona]]. Ústav mal od začiatku veľké existenčné/priestorové a personálne problémy, napriek tomu sprístupnil verejnosti viaceré základné materiály evidencie orgánov [[Slovenská republika (1939 – 1945)|Slovenského štátu]] a orgánov [[Česko-Slovensko v rokoch 1948 až 1989|totalitného Česko-Slovenska]].<ref name="PS"/>
+
+ÚPN medzinárodne spolupracuje s obdobnými inštitúciami z krajín strednej a východnej Európy, akými sú napr. [[Ústav pre štúdium totalitných režimov]] v [[Česko|Česku]], [[Ústav národnej pamäti]] v [[Poľsko|Poľsku]] alebo [[Národná rada pre štúdium archívov Securitate]] v [[Rumunsko|Rumunsku]].<ref>{{Citácia elektronického dokumentu | priezvisko = | meno = | autor = | odkaz na autora = | titul = Výročná správa Ústavu pamäti národa za rok 2011 | url = https://www.upn.gov.sk/data/upn-vyrocna-sprava-2011.pdf | vydavateľ = Ústav pamäti národa | dátum vydania = 2012 | dátum aktualizácie = | dátum prístupu = 2019-11-09 | miesto = Bratislava | jazyk = }}</ref>
+
+== Predsedovia Správnej rady ==
+* 2003{{--}}2006: Ing. [[Ján Langoš]] <ref name="upn-predchadzajuci-predsedovia">{{Citácia elektronického dokumentu | titul = Predchádzajúci predsedovia Správnej rady ÚPN | url = https://www.upn.sk/sk/predchadzajuci-predsedovia-spravnej-rady-upn/ | vydavateľ = upn.sk | dátum vydania =  | dátum aktualizácie =  | dátum prístupu = 2019-11-09 | miesto =  | url archívu = https://web.archive.org/web/20191109200148/https://www.upn.sk/sk/predchadzajuci-predsedovia-spravnej-rady-upn/ | dátum archivácie = 2019-11-09 }}</ref><ref name="upn-langos" />
+* 2007{{--}}2013: [[Ivan Petranský|Ivan A. Petranský]], PhD. <ref>{{Citácia periodika | priezvisko = | meno = | autor = ČTK; SITA; TASR | odkaz na autora = | titul = Novým šéfom ÚPN Ivan Petranský | periodikum = SME | odkaz na periodikum = SME | url = https://domov.sme.sk/c/3123417/novym-sefom-upn-ivan-petransky.html | issn = 1335-4418 | vydavateľ = Petit Press | miesto = Bratislava | dátum = 2007-01-31 | dátum prístupu = 2019-11-09}}</ref><ref name="upn-predchadzajuci-predsedovia" />
+* 2013{{--}}2017: PaedDr. ThDr. [[Ondrej Krajňák (dokumentarista)|Ondrej Krajňák]], PhD. <ref>{{Citácia periodika | priezvisko = | meno = | autor = TASR | odkaz na autora = | titul = Za nového šéfa ÚPN zvolili Ondreja Krajňáka, podporila ho aj opozícia | periodikum = teraz.sk | odkaz na periodikum = | url = http://www.teraz.sk/slovensko/upn-ondrej-krajnak-zvolenie-opozicia/37479-clanok.html | issn = | vydavateľ = TASR | miesto = Bratislava | dátum = 2013-02-13 | dátum prístupu = 2019-11-09}}</ref><ref>{{Citácia elektronického dokumentu | priezvisko = | meno = | autor = | odkaz na autora = | titul = Odstupujúci predseda ÚPN: O zneužívaní značky ÚPN, a o snahách bývalých komunistov, nacionalistov a sekecii pravdy | url = https://www.omediach.com/tlacove-spravy/11956-odstupujuci-predseda-upn-o-zneuzivani-znacky-upn-a-o-snahach-byvalych-komunistov-nacionalistov-a-sekecii-pravdy | vydavateľ = omediach.com | dátum vydania = 2017-10-30 | dátum aktualizácie = | dátum prístupu = 2019-11-09 | miesto = Bratislava | jazyk = }}</ref><ref name="upn-predchadzajuci-predsedovia" />
+* 2018{{--}}2018: Mgr. Mgr. [[Andrea Kluknavská]], PhD., LL.M. <ref>{{Citácia periodika | priezvisko = | meno = | autor = TASR | odkaz na autora = | titul = Predsedníčkou Správnej rady ÚPN sa stala Andrea Kluknavská | periodikum = teraz.sk | odkaz na periodikum = | url = http://www.teraz.sk/slovensko/upn-predsednickou-spravnej-rady-sa-stala/302526-clanok.html | issn = | vydavateľ = TASR | miesto = Bratislava | dátum = 2018-01-12 | dátum prístupu = 2019-11-09 }}</ref><ref name="upn-predchadzajuci-predsedovia" />
+* 2019{{--}}2022: Ing. arch. Mgr. [[Ján Pálffy (1974)|Ján Pálffy]], PhD. <ref>{{Citácia periodika | priezvisko = | meno = | autor = SITA | odkaz na autora = | titul = Správnu radu Ústavu pamäti národa povedie Ján Pálffy | periodikum = SME | odkaz na periodikum = SME | url = https://domov.sme.sk/c/22076185/predsedom-spravnej-rady-ustavu-pamati-naroda-je-jan-palffy.html | issn = 1335-4418 | vydavateľ = Petit Press | miesto = Bratislava | dátum = 2019-03-15 | dátum prístupu = 2019-11-09 }}</ref><ref>{{Citácia elektronického dokumentu | priezvisko = | meno = | autor = | odkaz na autora = | titul = Ing. arch. Mgr. Ján Pálffy, PhD. (1974) | url = https://www.upn.gov.sk/sk/ing-arch-mgr-jan-palffy-phd-1974/ | vydavateľ = Ústav pamäti národa | dátum vydania = | dátum aktualizácie = | dátum prístupu = 2019-11-09 | miesto = Bratislava | jazyk = }}</ref>
+* Od 2022: [[Jerguš Sivoš]], PhD.
+
+== Obdobné inštitúcie v iných krajinách ==
+
+* [[Česko]] – [[Ústav pre štúdium totalitných režimov]]
+* [[Poľsko]] – [[Ústav národnej pamäti|Instytut Pamięci Narodowej – Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu, IPN]]
+* [[Ukrajina]] - [[Ukrajinský ústav národnej pamäti|Український Інститут Національної Пам’яті, UINM]]
+
+== Referencie ==
+{{referencie}}
+
+== Literatúra ==
+* {{Citácia knihy | priezvisko = Petranský | meno = Ivan A | autor = | odkaz na autora = | titul = 10 rokov Ústavu pamäti národa | vydanie = 1 | vydavateľ = Ústav pamäti národa | miesto = Bratislava | rok = 2012 | počet strán = 192 | url = | isbn = 978-80-89335-58-9}}
+
+== Pozri aj ==
+* [[Slovenská republika (1939 – 1945)]]
+* [[Česko-Slovensko v rokoch 1948 až 1989]]
+* [[arizácia]]
+* [[februárový prevrat]]
+* [[vpád vojsk Varšavskej zmluvy do Česko-Slovenska]]
+* [[Nežná revolúcia]]
+* [[Štátna bezpečnosť]]
+* [[železná opona]]
+
+== Iné projekty ==
+{{Projekt}}
+
+== Externé odkazy ==
+* [http://www.upn.gov.sk/ Oficiálna stránka]
+* [https://www.upn.gov.sk/sk/casopis-pamat-naroda/ ''Pamäť národa''] – časopis vydávaný ústavom
+* [https://www.upn.gov.sk/sk/publikacie/ Publikácie] vydané ústavom (veľká časť k dispozícii aj v online forme)
+
+[[Kategória:Ústav pamäti národa| ]]
+[[Kategória:Vládne a štátne ústavy]]
+[[Kategória:Organizácie založené v 2002]]
+[[Kategória:Vedecké organizácie na Slovensku]]

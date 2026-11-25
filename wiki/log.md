@@ -208,3 +208,7 @@
 ## [2026-11-25] kapitola | Kap. 17 Ilegáli napísaná
 - Autor schválil plán (dutý nikel: príbeh tu, technika v kap. 24) a poslal 3 AI ilustrácie. Rešerš: Hollow Nickel, Häyhänen, Abel/Fisher, Molodyj, Portlandská sieť, Cohenovci, Wynne, Mŕtva sezóna, Illegals Program, Chapmanová, Skripaľ, Ankara 2024, Krasikov, Dulcevovci (výťah z vyhľadávania – raw/pramene/dulcevovci-2024.txt), The Americans, Guillaume. Stránky FBI nedostupné (403). Nové stránky: osoby/abel, pripady/portland-1961, pripady/ilegali-2010-2024, pramene/kap17-pramene.
 - typst/kapitoly/ch17.typ, include v main.typ, mapa 17.1, 4 fotografie, styl.typ (nedeliteľné mená). Kniha 327 strán, bez varovaní.
+
+## [2026-11-25] kapitola | Kap. 18 Za železnou oponou napísaná
+- Autor schválil plán, poslal 3 AI ilustrácie a rozhodol: Romeovia tu, Koecher tu, spolupracovníkov ŠtB nemenovať. Rešerš: Jandečková (Paměť a dějiny 2013/02, ÚSTR), Lukeš (Studies in Intelligence 2011, CIA), cs/sk/en Wikipédia (Kámen, Asanace, ŠtB, Köcher, Wolf, HVA, Zersetzung, Romeo spy, Gast, Stasi, BStU, Stasimuseum, Hohenschönhausen, Životy tých druhých), Deutsches Spionagemuseum, GHDI, Tagesspiegel 2007. Wikimedia obmedzovala sťahovanie (429). Nové stránky: pripady/akcia-kamen, pripady/asanacia, technika/pachove-konzervy, organizacie/stb, organizacie/stasi-hva, osoby/koecher, pramene/kap18-pramene.
+- typst/kapitoly/ch18.typ, include v main.typ, mapa 18.1 (nastroje/mapa_ch18_opona.py, raw/mapy/ndr-1949-1990.geojson), 3 fotografie, styl.typ (nedeliteľné mená). Kniha 341 strán, bez varovaní.

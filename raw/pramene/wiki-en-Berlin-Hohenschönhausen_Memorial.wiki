@@ -1,0 +1,123 @@
+{{Use dmy dates|date=February 2023}}
+{{short description|Museum and memorial located at former Stasi prison in Berlin}}
+{{For|the Stasi memorial in Lichtenberg|Stasi Museum}}
+
+{{Coord|52|32|30.3|N|13|30|5.4|E|display=title}}
+
+[[File:HSH Fence-Stannik.JPG|right|thumb|250px|Hohenschönhausen Prison Complex]]
+{{Location map|Berlin
+|float = right
+|alt = Berlin-Hohenschönhausen Memorial
+|label = Berlin-Hohenschönhausen Memorial
+|caption = Berlin-Hohenschönhausen Memorial, Berlin
+|position = right
+}}
+The '''Berlin-Hohenschönhausen Memorial''' ({{langx|de|link=no|Gedenkstätte Berlin-Hohenschönhausen}}) is a museum and memorial located in [[Lichtenberg, Berlin|Lichtenberg district, Berlin]] in the locality of [[Alt-Hohenschönhausen]], part of the former borough of [[Hohenschönhausen]]. It was opened in 1994 on the site of the main [[political prisoner|political prison]] of the former East German Communist Ministry of State Security, the [[Stasi]].
+
+Unlike many other government and military institutions in [[East Germany]], Hohenschönhausen prison was not stormed by demonstrators after the fall of the [[Berlin Wall]], allowing prison authorities to destroy evidence of the prison's functions and history. Because of this, today's knowledge of the functioning of the prison comes mainly from eyewitness accounts and documents sourced from other East German institutions.
+
+The prison was depicted in the 2006 film ''[[The Lives of Others]]'', in 2017 TV series ''[[The Same Sky (TV series)|The Same Sky]]'', in 2018 [[Amazon Prime]] series ''[[Deutschland 86]]'', and in the 2020 series ''[[The Defeated]]''. It is a member organisation of the [[Platform of European Memory and Conscience]].<ref name="Platform">{{cite web|url=http://www.memoryandconscience.eu/2011/10/20/czech-prime-minister-petr-necas-the-years-of-totalitarianism-were-years-of-struggle-for-liberty/|title=Czech Prime minister Petr Nečas: The years of totalitarianism were years of struggle for liberty|date=14 October 2011|publisher=[[Platform of European Memory and Conscience]]|access-date=14 October 2011|archive-url=https://web.archive.org/web/20120330062517/http://www.memoryandconscience.eu/2011/10/20/czech-prime-minister-petr-necas-the-years-of-totalitarianism-were-years-of-struggle-for-liberty/|archive-date=30 March 2012|url-status=dead}}</ref>
+
+==History==
+
+===Pre-World War II===
+The Hohenschönhausen area was largely industrial prior to World War II. The area later occupied by the main building housed a factory manufacturing supplies for the [[soup kitchen]]s of the [[National Socialist People's Welfare]] organization. That red-brick building was completed in 1939.<ref name=c3>{{cite web
+ |url=http://en.stiftung-hsh.de/document.php?nav_id=CAT_233&subcat_id=CAT_251&recentcat=CAT_233&back=1&special=0 
+ |title=Special Camp 3 
+ |author=Gedenkstätte Berlin-Hohenschönhausen 
+ |access-date=9 August 2011 |url-status=dead 
+ |archive-url=https://web.archive.org/web/20111002001520/http://en.stiftung-hsh.de/document.php?nav_id=CAT_233&subcat_id=CAT_251&recentcat=CAT_233&back=1&special=0 
+ |archive-date=2 October 2011 }}</ref>
+
+===Special Camp No. 3===
+In June 1945, at the conclusion of [[World War II]], the Soviet [[NKVD]] took over the Hohenschönhausen area of [[Lichtenberg, Berlin|Lichtenberg]] and transformed it into a detention and transit camp, called Special Camp No. 3. The camp served as both a prison and transfer point. Over 20,000 people passed through Special Camp No. 3 on their way to other Soviet camps, including [[Heinrich George]], who was brought to the [[NKVD special camp Nr. 7|Special Camp No. 7]] in Sachsenhausen in 1946 where he died shortly afterwards.<ref name=hist>{{cite web
+ |url=http://en.stiftung-hsh.de/document.php?cat_id=CAT_233&special=0 
+ |title=Historical Location 
+ |author=Gedenkstätte Berlin-Hohenschönhausen 
+ |access-date=9 August 2011 |url-status=dead 
+ |archive-url=https://web.archive.org/web/20110727175811/http://en.stiftung-hsh.de/document.php?cat_id=CAT_233&special=0 
+ |archive-date=27 July 2011 }}</ref>
+
+Living conditions in the camp were deplorable, with death from malnutrition, disease, or common cold. Although official statistics list 886 deaths at the camp between July 1945 and October 1946, independent estimates put the toll as high as 3,000. Bodies were disposed of in local bomb craters.<ref name = c3/>
+
+The camp was closed and prisoners relocated to other camps in October 1946.<ref name = c3/> After the closing of Special Camp No. 3, the Hohenschönhausen compound served as a Soviet prison during the winter of 1946–1947. The former cafeteria was converted to the underground prison area ("submarine") by prison labour.<ref name=soviet>{{cite web
+ |url=http://en.stiftung-hsh.de/document.php?nav_id=CAT_233&subcat_id=CAT_252&recentcat=CAT_233&back=1&special=0 
+ |title=Soviet Prison 
+ |author=Gedenkstätte Berlin-Hohenschönhausen 
+ |access-date=9 August 2011 |url-status=dead 
+ |archive-url=https://web.archive.org/web/20111002001527/http://en.stiftung-hsh.de/document.php?nav_id=CAT_233&subcat_id=CAT_252&recentcat=CAT_233&back=1&special=0 
+ |archive-date=2 October 2011 }}</ref>
+
+===Stasi Prison===
+The prison was reopened by the East German Ministry of State Security (MfS), also known as the [[Stasi]], in 1951.<ref name = hist/> The Stasi added a new prison building (using prisoner labour) in the late 1950s. The new building included 200 prison cells and interrogation rooms. After the construction of the [[Berlin Wall]] in 1961, the prison was primarily used to house those who wished or attempted to leave East Germany, although political prisoners were also held there. The prison was used until ''[[die Wende]]'' in 1989 and officially closed on 3 October 1990.<ref name=remand>{{cite web
+ |url=http://en.stiftung-hsh.de/document.php?nav_id=CAT_233&subcat_id=CAT_253&recentcat=CAT_233&back=1&special=0 
+ |title=The Ministry of State Security (MfS) Remand Prison 
+ |author=Gedenkstätte Berlin-Hohenschönhausen 
+ |access-date=9 August 2011 |url-status=dead 
+ |archive-url=https://web.archive.org/web/20110727175133/http://en.stiftung-hsh.de/document.php?nav_id=CAT_233&subcat_id=CAT_253&recentcat=CAT_233&back=1&special=0 
+ |archive-date=27 July 2011 }}</ref>
+
+The main prison also included a hospital wing, built in the 1950s and expanded in 1972. The hospital treated prisoners from all three Berlin prisons and sometimes from regional Stasi prisons as well. The hospital had up to 28 beds (in cells), an X-ray ward, treatment, operating rooms, a morgue, and outdoor exercise cells (called "tiger cages" by prisoners). In 1989, shortly before its closure, the hospital was run by Dr. Herbert Vogel with 28 full-time Stasi staff.<ref name=hosp>{{cite web
+ |url=http://en.stiftung-hsh.de/document.php?nav_id=CAT_233&subcat_id=CAT_254&recentcat=CAT_233&back=1&special=0 
+ |title=Ministry of State Security (MfS) prison hospital 
+ |author=Gedenkstätte Berlin-Hohenschönhausen 
+ |access-date=9 August 2011 |url-status=dead 
+ |archive-url=https://web.archive.org/web/20111002001544/http://en.stiftung-hsh.de/document.php?nav_id=CAT_233&subcat_id=CAT_254&recentcat=CAT_233&back=1&special=0 
+ |archive-date=2 October 2011 }}</ref>
+
+==Political oppression==
+Hohenschönhausen was a very important part of East Germany's system of political oppression.
+
+Although torture and physical violence were commonly employed at Hohenschönhausen (especially in the 1950s),<ref name = remand/> psychological intimidation was the main method of political repression<ref name = remand/> and techniques including sleep deprivation, total isolation, threats to friends and family members, and the use of cells that could be filled with water to prevent the prisoner from sitting or sleeping.<ref>{{Cite web|url=https://thefulcrum.ca/features/human-cost-torture/|title = The Human Cost of Torture|date = 11 September 2014}}</ref>
+
+A suggested reason why the torture of East Germany's own citizenry was permitted for so long was the Hohenschönhausen exclusion zone. The prison was located in a large restricted area bordered by a large military town. Additionally, it officially did not exist during many of the years it operated, being left off all maps. These two measures combined meant that few people who did not work there knew what occurred inside. Because it was not well known, the prison was not stormed by demonstrators after the fall of the Wall. This allegedly allowed prison authorities to destroy much of the evidence of their activities. Today, much knowledge comes from former prisoners' personal accounts and documentation from other East German institutions.<ref>[http://www.awayplan.com/germany/berlin/things-to-do/hohenschoenhausen-prison History of Hohenschönhausen Prison] {{Webarchive|url=https://web.archive.org/web/20141024133309/http://www.awayplan.com/germany/berlin/things-to-do/hohenschoenhausen-prison |date=24 October 2014 }} AwayPlan <sup>[dead link]</sup></ref>
+
+==Memorial==
+The Hohenschönhausen Memorial (''Gedenkstätte'') was founded in the early 1990s by former inmates.<ref name=foundhist>{{cite web
+ |url=http://en.stiftung-hsh.de/document.php?nav_id=CAT_231&subcat_id=CAT_241&recentcat=CAT_231&back=1&special=0 
+ |title=Foundation History 
+ |author=Gedenkstätte Berlin-Hohenschönhausen 
+ |access-date=9 August 2011 |url-status=dead 
+ |archive-url=https://web.archive.org/web/20111002001716/http://en.stiftung-hsh.de/document.php?nav_id=CAT_231&subcat_id=CAT_241&recentcat=CAT_231&back=1&special=0 
+ |archive-date=2 October 2011 }}</ref> The prison was listed as a historical site in 1992, and welcomed its first visitors in 1994. The Foundation is funded equally by both the German federal government and the Berlin state government.<ref name = foundhist/>
+
+The Foundation was initially headed by Gabriele Camphausen, then by [[Mechthild Günther]], who served as provisional director until September 2000. [[Hubertus Knabe]] has since served as executive director.<ref name = foundhist/>
+
+The Foundation is open year-round, with hourly tours between 11:00 and 15:00 (10:00 – 16:00 at weekends). English-speaking tours are conducted three times a day (currently at 10:40, 12:40, and 14:40), year-round except some holidays. Visitors may tour in groups only, entrance fees range from €1, for students, to €6, the normal admission price.
+
+==Photos==
+<gallery>
+Image:GedenkstätteBerlin-Hohenschönhausen_car.jpg|Prison transport
+Image:GedenkstätteBerlin-Hohenschönhausen_u-boot-door_01.jpg|"U-Boot" Cell door
+Image:HSH Courtyard Stannik.JPG
+Image:HSH Hallway-Stannik.JPG
+Image:Clp 20080821 Gedenkstätte Berlin-Hohenschönhausen Eingang.jpg|Berlin-Hohenschönhausen Memorial
+Image:Stasi Small Cell.jpg|Prison cell
+</gallery>
+
+==See also==
+{{portal|East Germany}}
+* [[Memorial and Education Centre Andreasstrasse]]
+
+==References==
+{{reflist}}
+
+==Further reading==
+* Susanne Buckley-Zistel: 'Detained in the Memorial Hohenschönhausen: Heterotopias, Narratives and Transitions from the Stasi Past in Germany.' in Buckley-Zistel, Susanne/Schäfer, Stefanie (Hgs.): [https://web.archive.org/web/20140714213051/http://www.intersentia.com/searchDetail.aspx?bookId=102879&authors=Susanne+Buckley-Zistel+%28ed.%29,+Stefanie+Sch%C3%A4fer+%28ed.%29&title=Memorials+in+Times+of+Transition ''Memorials in Times of Transition'']. Intersentia Series on Transitional Justice, Cambridge, Antwerp, Portland, 2014, S. 97–124. {{ISBN|978-1-78068-211-2}} 
+
+==External links==
+{{Commons}}
+* {{Official website|URL=https://www.stiftung-hsh.de/en}} {{in lang|de|en|fr}}
+
+{{Visitor attractions in Berlin}}
+{{Anti-communism in Europe since 1989}}
+{{Authority control}}
+
+{{DEFAULTSORT:Berlin-Hohenschonhausen Memorial}}
+[[Category:Stasi]]
+[[Category:Buildings and structures in Lichtenberg]]
+[[Category:Defunct prisons in Germany|Berlin Hohenschonhausen]]
+[[Category:Platform of European Memory and Conscience]]
+[[Category:Museums in Berlin]]
+[[Category:Prison museums in Germany]]
+[[Category:History museums in Germany]]

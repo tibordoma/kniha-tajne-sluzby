@@ -1,0 +1,100 @@
+{{For|the other Stasi memorial in Lichtenberg|Berlin-Hohenschönhausen Memorial}}
+{{use dmy dates |date=June 2019 }}
+{{short description|Museum in former Stasi headquarters}}
+{{Infobox museum
+| name = Stasimuseum
+| native_name = Stasimuseum
+| native_name_lang = de
+| logo = 
+| logo_upright = 
+| logo_alt = 
+| logo_caption = 
+| image = Main entrance to the Stasi Museum October 2015.jpg
+| image_upright = 
+| alt = 
+| caption = The main entrance to the Stasimuseum
+| pushpin_map = 
+| pushpin_relief = 
+| pushpin_map_size = 
+| pushpin_caption = 
+| coordinates = {{Coord|52|30|52|N|13|29|15|E|display=inline,title|type:landmark_region:DE-BE_source:dewiki}}
+| former_name = 
+| established = {{Start date|1990}}
+| dissolved = <!-- {{End date|YYYY|MM|DD|df=y}} -->
+| location = Germany
+| type = 
+| accreditation = 
+| key_holdings = 
+| collections = 
+| collection_size = 
+| visitors = 100,000 in 2017<ref name=visitors/>
+| founder = 
+| executive_director = 
+| leader_type = 
+| leader = 
+| director = 
+| president = 
+| ceo = 
+| chairperson = 
+| curator = 
+| architect = 
+| historian = 
+| owner = 
+| public_transit = 
+| website = {{URL|stasimuseum.de}}
+}}
+
+The '''Stasimuseum''' (also known in [[German language|German]] as the {{lang|de|Forschungs- und Gedenkstätte Normannenstraße}})<ref>{{cite web |archiveurl=https://web.archive.org/web/20110719085556/http://www.stasi-museum.de/media/Konzeption.pdf |url=http://www.stasi-museum.de/media/Konzeption.pdf |archivedate=19 July 2011 |title=Haus 1 des Ministeriums für Staatssicherheit in Berlin – ein Zentrum der Aufarbeitung kommunistischer Diktatur in Deutschland. |trans-title=Outline of the concept of the museum |page=4 |language=de |work=stasi-museum.de }}</ref> is a research and memorial centre concerning the political system of the former [[East Germany]].  It is located in the [[Lichtenberg (locality)|Lichtenberg locality]] of [[Berlin]], in the former headquarters of the [[Stasi]] (officially the ''Ministerium für Staatssicherheit''), on Ruschestraße, near [[Frankfurter Allee]] and [[Magdalenenstraße (Berlin U-Bahn)|U-Bahn station Magdalenenstraße]].
+
+== History == 
+
+The centrepiece of the exhibition is the office and working quarters of the former Minister of State Security – i.e. head of the Stasi – [[Erich Mielke]].  The museum is operated by the ''Antistalinistische Aktion Berlin-Normannenstraße'' (ASTAK),<ref>{{cite web |archiveurl=https://web.archive.org/web/20110719085606/http://www.stasi-museum.de/media/Satzung.pdf |url=http://www.stasi-museum.de/media/Satzung.pdf |archivedate=19 July 2011 |title=Satzung des Vereins "Antistalinistische Aktion Berlin-Normannenstraße" e.V. (ASTAK)|trans-title=ASTAK's charter |language=de |accessdate=7 June 2019 }}</ref> which was founded by civil rights [[activism|activists]] in Berlin in 1990.<ref name="traeger">[http://www.stasi-museum.de/verein.htm Trägerverein ASTAK e.V.] From the home page. {{in lang|de}}</ref><ref>[http://www.havemann-gesellschaft.de/index.php?id=88 C.2. "Antistalinistische Aktion Berlin-Normannenstraße" e. V. (ASTAK)] [[Robert Havemann]] Society. {{in lang|de}}</ref><ref name="indy">{{cite news|url=https://www.independent.co.uk/news/world/europe/why-berlin-cannot-forget-the-stasi-2002600.html|title=Why Berlin cannot forget the Stasi|first=Tony|last=Paterson|newspaper=[[The Independent]]|date=17 June 2010}}</ref> It aims to foster the development of the museum as a "centre for the collection, preservation, documentation, rehabilitation and exhibition of evidence and research materials relating to East Germany".<ref name="traeger"/>
+
+In 2010 the German government announced its intention to take over the Stasimuseum, which led to a three-way dispute between ASTAK, local government in Lichtenberg, and the German national government over the future of the site.<ref name="indy" /><ref>{{cite magazine |last=Hollersen |first=Wiebke |title=Fighting Over the Past: Former Stasi Headquarters Provide Headache for Berlin |date=6 March 2010 |magazine=[[Der Spiegel]] |url=https://www.spiegel.de/international/germany/fighting-over-the-past-former-stasi-headquarters-provide-headache-for-berlin-a-698267.html}}</ref><ref>[http://www.mz-web.de/servlet/ContentServer?pagename=ksta/page&atype=ksArtikel&aid=1269159417399 Mielkes Machtzentrale wird saniert] ''Mitteldeutsche Zeitung'', 21 March 2010. {{in lang|de}}</ref> ASTAK subsequently announced that Building 1 of the Stasi headquarters, the museum's original location, would be reconstructed and renovated, and the museum would be temporarily moved to Building 22.<ref>[http://www.stasi-museum.de/en/enindex.htm StasiMuseum Berlin] Home page, as announced on 3 August 2010.</ref>
+
+The museum has approximately 100,000 visitors per year.<ref name=visitors>{{cite news |url=https://www.tagesspiegel.de/berlin/stasi-zentrale-in-lichtenberg-die-nachmieter-des-erich-mielke/19251382.html |title=Stasi-Zentrale in Lichtenberg: Die Nachmieter des Erich Mielke |language=de |first=Andreas |last=Austilat |date=25 March 2017 |accessdate=7 June 2019 }}</ref>
+
+== Gallery ==
+
+<gallery>
+Stasi-Museum_front_view.png
+Stasi-Museum_entrance.jpg
+Stasi-Museum_entrance_2.jpg
+Stasimuseum_Treppenhaus.jpg
+Stasi-Museum_exhibition_room_1.jpg
+Stasi-Museum_exhibition_room_2.jpg
+Stasi-Museum_exhibition_room_3.jpg
+Stasi-Museum_office_room.jpg
+Stasi-Museum_telefon.jpg
+</gallery>
+
+=== Erich Mielke's office ===
+<gallery>
+Berlin-MfS-2-2007.jpg
+Berlin-MfS-3-2007.jpg
+Schreibtisch von Erich Mielke.JPG
+Stasimuseum Individueller Arbeitsbereich Mielkes.jpg
+Stasimuseum Kasino.jpg
+</gallery>
+
+==See also==
+{{portal|East Germany}}
+*[[Memorial and Education Centre Andreasstrasse]] (Erfurt)
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commonscat|Stasimuseum, Berlin}}
+*[https://stasimuseum.de/en/enindex.htm Home page in English]
+
+{{Authority control}}
+{{Visitor attractions in Berlin}}
+
+[[Category:Museums in Berlin]]
+[[Category:Museums established in 1990]]
+[[Category:Museums of communism]]
+[[Category:Buildings and structures in Lichtenberg]]
+[[Category:Cold War museums in Germany]]
+[[Category:1990 establishments in Germany]]
+[[Category:Intelligence agency headquarters]]

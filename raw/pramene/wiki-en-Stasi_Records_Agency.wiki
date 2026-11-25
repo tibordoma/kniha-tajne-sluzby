@@ -1,0 +1,129 @@
+{{Short description|Administration organisation in Germany}}
+{{Use dmy dates|date=December 2025}}
+{{Infobox government agency
+| name                 = Stasi Records Agency
+| native_name          = {{lang|de|Stasi-Unterlagen-Behörde}}
+| type                 = Archives
+| logo                 = BStU Logo.svg
+| logo_size            = 240px
+| logo_caption         =
+| logo_alt             =
+| image                =
+| image_size           =
+| image_caption        =
+| image_alt            =
+| formed               = 29 December 1991
+| preceding1           = '''[[Stasi|Ministry for State Security]]''' ({{langx|de|Ministerium für Staatssicherheit}}, commonly known as the '''{{lang|de|Stasi}}''')
+| dissolved            = 17 June 2021
+| superseding1         =
+| agency_type          = Former Secret Police Archive
+| jurisdiction         =
+| status               = Dissolved, now part of the [[German Federal Archives]]
+| headquarters         = [[Karl-Liebknecht-Straße]]{{nbsp}}31/33<br>[[Lichtenberg (locality)|Berlin-Lichtenberg]], Germany
+| coordinates          = {{Coord|52|31|32.74|N|13|24|48.78|E|display=title|region:DE-BE_type:landmark_source:dewiki}}
+| motto                =
+| employees            = 1,313 ({{as of|2020|12|31}})<ref>{{cite web |url=https://www.bstu.de/ueber-uns/bstu-in-zahlen/ |work=BStU |title=Das Stasi-Unterlagen-Archiv in Zahlen |trans-title=The Stasi documents archive in numbers | language = de |access-date=2021-03-22 | quote = Beim BStU arbeiten 1.313 (Stand 1. Januar 2021) Beschäftige an 14 Standorten. | trans-quote = Work at the BStU1,313 (as of 1 January 2021) employees at 14 locations . | df = dmy-all }}</ref>
+| budget               =
+| chief1_name          = [[Roland Jahn]]
+| chief1_position      = Federal Commissioner for the Stasi Records
+| parent_department    =
+| parent_agency        = 
+| website              = {{URL|https://www.bundesarchiv.de/en/stasi-records-archive/}} (in English)
+| agency_id            =
+| map                  = {{Location map|Berlin|caption=|float=center|alt=Map of Berlin with the location of the Stasi Records Agency|lat_deg=52|lat_min=31|lat_sec=32.74|lat_dir=N|lon_deg=13|lon_min=24|lon_sec=48.78|lon_dir=E}}
+| map_size             =
+| map_caption          = Location on a map of Berlin.
+| map_alt              =
+| footnotes            =
+| embed                =
+}}
+
+The '''Stasi Records Agency''' ({{langx|de|Stasi-Unterlagen-Behörde}}) was the organisation that administered the archives of the [[Stasi|Ministry for State Security]] (Stasi) of the former [[German Democratic Republic]] (East Germany). It was a government agency of the [[Federal Republic of Germany]]. It was established when the Stasi Records Act came into force on 29 December 1991. Formally it was called the '''Federal Commissioner for the Records of the State Security Service of the former German Democratic Republic''' ({{langx|de|Bundesbeauftragter für die Unterlagen des Staatssicherheitsdienstes der ehemaligen Deutschen Demokratischen Republik}}); the official German abbreviation was '''BStU'''. On 17 June 2021, the BStU was absorbed into the [[German Federal Archives]] (''Bundesarchiv'').
+
+The Stasi was established on 8 February 1950.<ref>{{cite web |url=https://www.bstu.de/en/the-stasi/the-founding-of-the-mfs/ |work=BStU.The Stasi. |title=The Founding of the MfS |access-date=21 August 2019 |archive-date=20 August 2019 |archive-url=https://web.archive.org/web/20190820084425/https://www.bstu.de/en/the-stasi/the-founding-of-the-mfs/ |url-status=dead }}</ref> It functioned as the [[secret police]], [[intelligence agency]] and crime investigation service of the German Democratic Republic (GDR). It grew to have around 270,000 people working for it, including about 180,000 informers, or "[[unofficial collaborator]]s".<ref>{{cite book |last1=Voit |first1=Jochen |title=Gendenkstätte Andreasstraße: Haft, Diktatur und Revolution in Erfurt |date=2016 |publisher=Ch. Links Verlag|location=Berlin |isbn=978-3-86153-885-1 }}</ref> It was renamed the "Office for National Security" ({{langx|de|Amt für Nationale Sicherheit}}) on 17 November 1989.<ref>{{cite book | editor-last=Maser| editor-first=Peter| editor2-last=Veen| editor2-first=Hans-Joachim|title=Haft, Diktatur, Revolution - Thüringen 1949-1989. Das Buch zur Gedenk- und Bildungsstätte Andreasstraße Erfurt |date=2015 | publisher=Stiftung Ettersberg |location=Weimar / Erfurt|isbn=978-3-943098-13-6 }}</ref> It was dissolved on 13 January 1990.<ref>{{cite book|first=Antonella Colonna|last=Vilasi|title=The History of the Stasi|date=2015|publisher=[[AuthorHouse]]|location=Bloomington, Indiana|isbn=9781504937054|url=https://books.google.com/books?id=AIRGCgAAQBAJ&pg=PT124 |access-date=1 August 2019}}</ref>
+
+The Stasi spied on almost every aspect of East Germans' daily lives, and it carried out international espionage. It kept files on about 5.6 million people and amassed an enormous archive.<ref>{{cite news |last=Schaer |first=Cathrin |date=10 July 2009 |url=https://www.spiegel.de/international/germany/the-world-from-berlin-stasi-files-reveal-east-germany-s-dirty-reality-a-635486.html |title=The World from Berlin Stasi Files Reveal East Germany's 'Dirty Reality' |work=[[Spiegel Online]] |access-date=20 August 2019 }}</ref><ref name=huggler>{{cite news |last=Huggler |first=Justin |date=9 January 2015 |url=https://www.telegraph.co.uk/news/worldnews/europe/germany/11336288/East-German-Stasi-files-open-to-public-online-for-first-time.html |title=East German Stasi files open to public online for first time |work=[[The Telegraph (London)|The Telegraph]] |access-date=20 August 2019 }}</ref> The archive holds {{convert|111|km}} of files in total.<ref name=pidd>{{cite news |last=Pidd |first=Helen |date=28 December 2011 |work=[[The Guardian]] |url=https://www.theguardian.com/world/2011/dec/28/stasi-files-row-britain-germany |title=Stasi files row as Britain refuses to return documents to Germany |access-date=23 February 2025 }}</ref> About half of the material is held in the Stasi Records Agency's headquarters in Berlin, and the rest is in its 12 regional offices. As well as written documentation, the archive has audio-visual material such as photos, slides, film, and sound recordings.<ref>{{cite web |url=https://www.bstu.de/en/archives/about-the-archives/ |work=Stasi Records Agency |title=About the Archive |access-date=20 August 2019 |archive-date=7 January 2019 |archive-url=https://web.archive.org/web/20190107194035/https://www.bstu.de/en/archives/about-the-archives/ |url-status=dead }}</ref> The Stasi also had an archive of hair, saliva, blood, sweat, urine, stool and body odour samples which its officers collected during interrogations and incarcerations.<ref>{{cite news |last=Hairsine |first=Kate |date=23 May 2007 |url=https://www.dw.com/en/the-stasi had-a-giant-smell-register-of-dissidents/a-2555053 |title=The Stasi Had a Giant Smell Register of Dissidents |work=[[DW.com]] |access-date=18 April 2019 }}</ref> In addition, Stasi agents broke into people’s homes and workplaces to steal dirty laundry, underwear, and socks.<ref>{{cite web |url=https://www.linkedin.com/pulse/why-east-german-secret-police-stole-peoples-underwear-siobhan-o-shea }}</ref>
+
+==Name==
+The agency was formally known by the title of its lead official, the "Federal Commissioner for the Records of the State Security Service of the former German Democratic Republic" ({{langx|de|links=no|Der Bundesbeauftragte für die Unterlagen des Staatssicherheitsdienstes der ehemaligen Deutschen Demokratischen Republik}}). Due to the unwieldy name, the Commissioner was usually referred to as the "Federal Commissioner for the Stasi Records" (German: ''Der Bundesbeauftragte für die Stasi-Unterlagen''), abbreviated as "BStU".<ref>{{cite web |url=https://www.bstu.de/en/ |work=The Federal Commissioner for the Records of the State Security Service of the former German Democratic Republic (BStU) |title=About the Archive |access-date=20 August 2019 |archive-date=21 July 2018 |archive-url=https://web.archive.org/web/20180721221252/https://www.bstu.de/en/ |url-status=dead }}</ref> The agency itself was commonly referred to using the last name of the sitting federal commissioner, i.e. "[[Joachim Gauck|Gauck]]-", "[[Marianne Birthler|Birthler]]-", and "[[Roland Jahn|Jahn]] Agency" ({{langx|de|Gauck-, Birthler-, & Jahn-Behörde}}).
+
+It has also been called the ''Stasi-Unterlagen-Behörde'' ("Stasi Records Agency" ).<ref>{{cite news |last=Tatke |first=Sukhada |date=7 August 2017 |url=https://psmag.com/social-justice/the-giant-puzzle-the-stasi-left-behind |title=The Minds Solving the Giant Puzzle the Stasi Left Behind |work=[[Pacific Standard]] |access-date=20 August 2019 }}</ref>
+
+==Organisation==
+[[File:-115 Erfurt-Altstadt Zitadelle Petersberg Untere Kaserne-Kaserne 3.jpg|thumb|Former Stasi Records Agency, [[Erfurt]], housed in a 17th-century barracks at [[Petersberg Citadel]].]] The former head office of the Stasi Records Agency was in the central suburb of [[Lichtenberg (locality)|Lichtenberg]] in [[Berlin]], in what was part of the sprawling former [[Stasi headquarters]] compound. In addition to providing access to files, it also has exhibitions, tours and public events related to the Stasi and the history of the GDR.<ref name=history>{{cite web |url=https://www.bstu.de/assets/bstu/en/Downloads/BStU-Image2018-EN_O.pdf |work=Stasi Records Agency |title=History of the Records |access-date=15 August 2019 }}</ref>
+
+There were also 12 regional offices of the organisation in [[Dresden]], [[Erfurt]], [[Frankfurt-an-der-Oder]], [[Halle (Saale)]], [[Chemnitz]], [[Gera]], [[Leipzig]], [[Magdeburg]], [[Neubrandenburg]], [[Rostock]], [[Schwerin]] and [[Suhl]].<ref>{{cite web |url=https://www.bstu.de/assets/bstu/de/Downloads/organigramm.pdf |work=Stasi Records Agency |title=Stasi Records Agency Organigramm |access-date=15 August 2019 }}</ref>
+
+The offices in Dresden, Erfurt, Frankfurt-an-der-Oder and Halle all had permanent and changing exhibitions, offer tours to the public and host events and educational programmes relating to the activities of the Stasi in their region.<ref name=history />
+
+The agency was a member of the [[Platform of European Memory and Conscience]], an organisation founded in October 2011 which brings together public and private institutions in 20 countries which focus on history of the totalitarian regimes in 20th century Europe<ref>{{cite web |url=https://www.memoryandconscience.eu/about-the-platfor/about-the-platform/ |work=Platform of European Memory and Conscience |title=About the platform |date=December 2014 |access-date=15 August 2019 }}</ref>
+
+===Federal Commissioners===
+The agency was headed by a Federal Commissioner, elected by the [[Bundestag]].
+* [[Joachim Gauck]] (1991–2000)
+* [[Marianne Birthler]] (2000–2011)
+* [[Roland Jahn]] (2011–2021)
+
+==History==
+[[File:Runde Ecke Leipzig.jpg|thumb|Memorial Site "Runde Ecke", [[Leipzig]], 1990. Former Stasi district headquarters in Leipzig, now a Stasi museum.]]
+After the Central Committee of the [[Socialist Unity Party of Germany|Socialist Unity Party]] stepped down on 3 December 1989, the [[Stasi]] became the last bastion of the dictatorship. Citizens were alert to the fact that the Stasi might try to destroy files and records, in order to cover up its activities. On the morning of 4 December, dark smoke was seen coming from the chimneys of the Stasi district headquarters in [[Erfurt]], and it was deduced that files were being burned. With the help of other citizens, a women's group, "Women for Change" (German: ''Frauen für Veränderung'') occupied the building and the neighbouring [[Memorial and Education Centre Andreasstraße|Stasi remand prison]], where they stored files for safekeeping.<ref name=gs>{{cite web |last=Stötzer |first=Gabriele |date=10 April 2018 |url=https://www.bpb.de/geschichte/deutsche-geschichte/stasi/261039/fuer-angst-blieb-keine-zeit |title=Für Angst blieb keine Zeit |work=[[Bundeszentrale für politische Bildung]] |access-date=6 August 2019 }}</ref><ref>{{cite web |url=http://www.gesellschaft-zeitgeschichte.de/geschichte/1-stasi-besetzung-1989-in-erfurt/der-4-dezember-1989-in-erfurt/ |work=Gesellschaft für Zeitgeschichte |title=Der chronologische Ablauf der Ereignisse am 4. Dezember 1989 |access-date=20 August 2019 }}</ref>
+
+This instigated the take over of Stasi buildings all over [[East Germany]]. Citizens gained access to the Stasi headquarters in [[Berlin]] on 15 January 1990.<ref>{{cite news |url=https://www.thelocal.de/20141204/how-ordinary-people-smashed-the-stasi |title=How ordinary people smashed the Stasi |website=[[The Local|The Local.de]] |date=4 December 2014 |access-date=25 July 2019 }}</ref>
+
+After [[German Reunification]] in October 1990, [[Joachim Gauck]] was appointed Special Commissioner for the Stasi Records. When Stasi Records Act was passed in December 1991, he became first Federal Commissioner for the Stasi Records, heading the newly created Stasi Records Agency.<ref>{{cite web |url=https://www.bstu.de/en/the-agency/tasks-of-the-bstu/ |website=Stasi Records Agency |title=Tasks of the BStU |access-date=21 August 2019 |archive-date=20 August 2019 |archive-url=https://web.archive.org/web/20190820084340/https://www.bstu.de/en/the-agency/tasks-of-the-bstu/ |url-status=dead }}</ref> The act sets out the rights of people to view Stasi Records, which they were first able to do on 2 January 1992.<ref name=history />
+
+Following [[Helmut Kohl]]'s implication in the [[CDU donations scandal]], a {{ill|2004 decision|de|Fall Kohl}} of the administrative court of Berlin established that the legislature had been empowered to authorize the release of files pertaining to historical, political or public figures, but the reason for access and the nature of the information were relevant to the fundamental rights of the subjects of the files.<ref name="BfDI1">{{citation|title=Die Regelungen des Stasi-Unterlagen-Gesetzes zur Zulässigkeit der Zurverfügungstellung von Unterlagen über Amtsträger und Personen der Zeitgeschichte an Forschung und Presse sind verfassungskonform auszulegen (Fall Kohl II) (BVerwG)|url=http://www.bfdi.bund.de/DE/GesetzeUndRechtsprechung/Rechtsprechung/EinzelneRechtsgebiete/Artikel/230604_StasiUnterlagenGesetz.html?nn=408918|publisher=[[Federal Commissioner for Data Protection and Freedom of Information]]|access-date=2025-12-08|archive-url=https://web.archive.org/web/20111105075624/http://www.bfdi.bund.de/DE/GesetzeUndRechtsprechung/Rechtsprechung/EinzelneRechtsgebiete/Artikel/230604_StasiUnterlagenGesetz.html?nn=408918|archive-date=2011-11-05|url-status=dead|lang=de}}</ref> Access for research was authorized as long as the material was kept confidential and the individual subject was not identified.<ref name="BfDI1" /> However, access to recordings or transcripts of private conversations was not authorized, even for research purposes.<ref name="BfDI1" /> In general, access for journalism was not authorized, because of the likelihood that the files contained information obtained through surveillance or other rights violations.<ref name="BfDI1" /> However, files that apparently came from public statements or information reported elsewhere could be released to the press.<ref name="BfDI1" />
+
+As of January 2015, over 7 million people had applied to view their own Stasi files. In January 2015 the Stasi Records Agency created a digital portal and made files available online, although for privacy reasons no files of living people are available digitally. The website includes information about the [[1953 East German Uprising|1953 uprising in East Germany]] and the events leading to the [[fall of the Berlin Wall]].<ref name=huggler /><ref>{{cite web |url=https://www.stasi-mediathek.de/ |title=Stasi |website=Mediathek Stasi Records Agency's Online Archive |language=de |access-date=20 August 2019 }}</ref>
+
+===Controversy===
+Controversy arose after an investigation, whose report had been leaked to the media, found out that the BStU at one point employed at least 79 former Stasi members and still employed 52 as of 2009. The great majority of these were hired from the "bodyguards" branch of the Stasi; some were former archivists and some were just technicians. There was suspicion that some of these former Stasi officers managed to manipulate records, so a rule was put in place that no former Stasi officers are allowed to enter the Stasi Archives by themselves. The report recommended, for several reasons besides the issue of former Stasi officers working for the BStU, to integrate the BStU into the [[German Federal Archives]]. It also reported there was a constitutionally questionable situation.{{Citation needed|date=July 2023}} In summer 2008, the [[Bundestag|German Parliament]] decided to found an expert commission to analyze the role and future of the BStU.{{Citation needed|date=August 2019}}
+
+==Reconstruction of destroyed files==
+In the early 1990s the BStU began work on reconstructing documents that had been destroyed by [[Stasi]] officers and staff before the archives were secured by citizens occupying Stasi offices.<ref name=oltermann>{{cite news |last=Oltermann |first=Philip |date=3 January 2018 |url=https://www.theguardian.com/world/2018/jan/03/stasi-files-east-germany-archivists-losing-hope-solving-worlds-biggest-puzzle |title=Stasi files: scanner struggles to stitch together surveillance state scraps |work=The Guardian |access-date=20 August 2019 }}</ref><ref name="ba-current">{{cite web |title=The Reconstruction of Torn Documents |url=https://www.bundesarchiv.de/en/stasi-records-archive/the-reconstruction-of-torn-documents/ |publisher=Federal Archives of Germany |access-date=29 August 2024}}</ref> The destruction had initially been performed using [[Industrial shredder|industrial shredders]], but these soon broke down and officers resorted to tearing files by hand before stuffing the pieces into bags that were then meant to be burned or chemically treated.<ref name=connolly>{{cite news |last1=Connolly |first1=Kate |title=The machine that is putting together the Stasi's 600m-piece spy jigsaw |url=https://www.theguardian.com/world/2007/may/10/germany.kateconnolly1 |access-date=29 August 2024 |work=The Guardian |date=10 May 2007}}</ref><ref name="bowlby">{{cite news |last1=Bowlby |first1=Chris |title=Stasi files: The world's biggest jigsaw puzzle |url=https://www.bbc.co.uk/news/magazine-19344978 |access-date=29 August 2024 |work=BBC News |publisher=British Broadcasting Corporation |date=14 September 2012}}</ref> Approximately 16,000 such bags came to be held by the BStU, which estimated that each contained between 2,500 and 3,500 document fragments.<ref name="ba-current" /> By early 2007 the contents of around 350 of these bags had been manually reconstructed by a small team of full-time workers,<ref name=connolly /> a task that is being continued by the [[German Federal Archives|Federal Archives]] since it absorbed the BStU.<ref name="ba-current" /> According to the archives, an additional "few thousand" bags containing very finely shredded paper were also secured by the BStU, but these were all disposed of by the agency in 1991 and so cannot be the subject of any attempts at reconstruction.<ref name="ba-current" />
+
+As part of an effort to increase the speed of reconstruction, the {{Interlanguage link|Fraunhofer Institute for Production Systems and Design Technology|de|Fraunhofer-Institut für Produktionsanlagen und Konstruktionstechnik}} was awarded a contract in 2003 to develop a computerised system for document reconstruction, which it refers to as "ePuzzler" and which it first deployed in 2007.<ref name="bowlby" /><ref name="msm-ap">{{cite news |url=https://www.spiegel.de/international/germany/puzzling-together-the-past-new-computer-program-to-reassemble-shredded-stasi-files-a-482136.html |title=Puzzling Together the Past: New Computer Program to Reassemble Shredded Stasi Files |work=Spiegel Online |date=10 May 2007 |access-date=29 August 2024 }}</ref> This pilot project attempted reconstruction on the contents of 400 bags and demonstrated that the concept worked in principle,<ref name="bowlby" /><ref name="ba-current" /> but a wider deployment was not undertaken due to limitations in scanner technology and concerns over cost efficiency.<ref name=oltermann /><ref name="ba-current" />
+
+==Rosenholz files==
+The [[Rosenholz files]] are a collection of microfilmed [[Stasi]] files that have information on [[Main Directorate for Reconnaissance|East Germany's foreign intelligence service]] employees and informers. They contain 320,000 agent cards and 57,000 spy reports.<ref name=elkins>{{cite news |last=Elkins |first=Ruth |date=31 July 2003 |url=https://www.independent.co.uk/news/world/europe/german-party-leader-is-named-as-stasi-informant-in-files-studied-by-cia-98365.html |archive-url=https://ghostarchive.org/archive/20220524/https://www.independent.co.uk/news/world/europe/german-party-leader-is-named-as-stasi-informant-in-files-studied-by-cia-98365.html |archive-date=2022-05-24 |url-access=subscription |url-status=live |title=German party leader is named as Stasi informant in files studied by CIA |newspaper=[[The Independent]] |access-date=20 August 2019 }}</ref> They were acquired by the [[CIA]] shortly after the fall of the [[Berlin Wall]] in unclear circumstances.<ref name=pidd/>  Between 2001 and 2003 the [[United States]] gave the files it had, which were on 380 CD-ROMs, to the Stasi Records Agency. Since July 2003, these have been available for viewing.<ref>{{cite news |last=Paterson |first=Tony |date=8 July 2003 |url=https://www.independent.co.uk/news/world/europe/cia-to-unmask-50000-ex-stasi-spies-95193.html |archive-url=https://ghostarchive.org/archive/20220524/https://www.independent.co.uk/news/world/europe/cia-to-unmask-50000-ex-stasi-spies-95193.html |archive-date=2022-05-24 |url-access=subscription |url-status=live |title=CIA to unmask 50,000 ex-Stasi spies |website=Independent.co.uk }}</ref> They provide an insight into the Stasi's spying activities in western countries.<ref>{{cite book |url=https://www.bstu.de/informationen-zur-stasi/publikationen/publikation/rosenholz/ |title="Rosenholz": Eine Quellenkritik |access-date=20 August 2019 |first=Helmut |last=Müller-Enbergs |year=2007 |publisher=Die Bundesbeauftragte für die Unterlagen des Staatssicherheitsdienstes der ehemaligen Deutschen Demokratischen Republik, Abteilung Bildung und Forschung |isbn=9783942130691 }}</ref> They have been used to identify Stasi spies and informers, including [[Lothar Bisky]], the chairman of the [[Party of Democratic Socialism (Germany)|Party of Democratic Socialism]]<ref name=elkins /> and its successor [[The Left (Germany)|Party of The Left]].
+
+The CIA passed on some of the material to the [[United Kingdom]] and other countries. In 2011, the German government asked the UK's [[MI5]] to return the files they have, but they refused due to concerns that British Stasi spies could be exposed.<ref name=pidd/>
+
+==See also==
+{{portal|East Germany}}
+* [[Memorial and Education Centre Andreasstraße]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+{{refbegin|2}}
+* {{cite book | last1 = Ash | first1 = Timothy Garton | author-link1 = Timothy Garton Ash | date = 1997-01-01 | title = The file: A personal history | url = https://archive.org/details/filepersonalhist00gart_0 | url-access = registration | language = en | edition = 1st | publisher = [[HarperCollins]] | isbn = 978-0002558235 | lccn = 98026444 | oclc = 476569163 | ol = OL366078M | via = [[Internet Archive]] |df = dmy-all}}
+* {{cite news | author = <!--Staff writer(s)/no by-line.--> | date = 2021-03-19 | title = Meckel sieht Chancen in Auflösung der bisherigen Behörde | trans-title = Meckel sees opportunities in the dissolution of the previous authority | url = https://www.deutschlandfunk.de/stasi-unterlagen-meckel-sieht-chancen-in-aufloesung-der.2932.de.html?drn:news_id=1239431 | url-status = dead | work = [[Deutschlandfunk]] | language = de | archive-url = https://web.archive.org/web/20210322190154/https://www.deutschlandfunk.de/stasi-unterlagen-meckel-sieht-chancen-in-aufloesung-der.2932.de.html?drn%3Anews_id=1239431 | archive-date = 2021-03-22 | access-date = 2021-03-22 | quote = | df = dmy-all }}
+{{refend}}
+
+==External links==
+{{Commons category|Bundesbeauftragter für die Stasi-Unterlagen}}
+* {{official website|https://www.bundesarchiv.de/en/stasi-records-archive/}} (in English)
+* {{YouTube|id=Wy8J37X7umY|title=Germany's records of repression - People & Power}} via [[Al Jazeera English]]
+* [https://www.stasi-mediathek.de/ Stasi Mediathek] The Stasi Records Agency's Online Archive (in German)
+* Stasi records used in a witness report of a former Stasi prisoner: [https://thie.me/stasiprison Stasi Prison - with original Stasi records 1985-1986]
+
+{{Anti-communism in Europe since 1989}}
+{{Authority control}}
+
+[[Category:1991 establishments in Germany]]
+[[Category:2021 disestablishments in Germany]]
+[[Category:Archives in Germany]]
+[[Category:German federal agencies]]
+[[Category:Government agencies established in 1991]]
+[[Category:Government agencies disestablished in 2021]]
+[[Category:Stasi]]
+[[Category:History of East Germany]]
+[[Category:Mass surveillance by country]]
+[[Category:Platform of European Memory and Conscience]]
+[[Category:Privacy in Germany]]
+[[Category:History organisations based in Germany]]
+[[Category:Human rights abuses in Germany]]
+[[Category:Archives established in the 1990s]]
+[[Category:Archives disestablished in the 21st century]]
