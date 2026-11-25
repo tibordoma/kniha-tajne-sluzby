@@ -200,3 +200,7 @@
 ## [2026-11-23] doplnok | Filmové rámčeky v kap. 10, 12, 15; AI 16-12 nová
 - Na pokyn autora doplnené filmy tam, kde sa hodia: kap. 10 Operácia Mincemeat (2021) + Muž, ktorý nikdy nežil (1956); kap. 12 Atentát (1964) pridaný do rámčeka Anthropoid; kap. 15 Cambridge Spies (2003) a A Spy Among Friends (2022). Kap. 1 a 4 bez filmu (nijaký vhodný). Kap. 16 dostane Most špiónov (2015).
 - AI 16-12 vymenená (opravené strany výmeny, Powers 32-ročný).
+
+## [2026-11-25] kapitola | Kap. 16 Berlín: tunel, Glienický most a múr napísaná
+- Autor poslal 3 AI ilustrácie (16-12 opravená). Rešerš: operácia Gold (en, de, článok CIA Engineering the Berlin Tunnel – PDF v raw/pramene/cia), Harvey, Blake, múr, Checkpoint Charlie, Teufelsberg, Spojenecké múzeum, Glienický most, Abel – Powers – Pryor – Donovan, Ščaranskij, Koecher, le Carré, Most špiónov. Nové stránky: pripady/operacia-gold, pripady/glienicky-most, osoby/blake, pramene/kap16-pramene.
+- typst/kapitoly/ch16.typ a ch16-schemy.typ, include v main.typ, mapa 16.1 z OSM (BBBike Berlin.osm.pbf, nastroje/osm_berlin.py, mapa_ch16_berlin.py), 5 fotografií, styl.typ (nedeliteľné mená). Kniha 315 strán, bez varovaní.

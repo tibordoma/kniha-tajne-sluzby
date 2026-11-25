@@ -1,6 +1,6 @@
 # Kapitola 16 – Berlín: tunel, Glienický most a múr
 
-**Stav:** plán schválený 2026-11-23 (autor poslal 3 AI ilustrácie); otvorené: film-box Most špiónov, Koecher len v rámčeku, nový prompt 16-12.
+**Stav:** napísaná 2026-11-25, čaká na posúdenie autorom (plán schválený 2026-11-23).
 **Súbor:** typst/kapitoly/ch16.typ
 **Časť:** IV – Studená vojna: ľudia a služby.
 **Typ / etalón:** dokumentárny príbeh 20. storočia → kap. 7.
@@ -20,3 +20,12 @@ AI (3): 16-10 objav tunela (scéna), 16-11 Blake odovzdáva zápisnicu v londýn
 Kap. 16 dostane film-box Most špiónov (2015). Poznámky k AI: 16-10 – tunel ako banská štôlňa s výdrevou a vrecami piesku; skutočný tunel mal pravdepodobne oceľovú výstuž (overiť) → popis „Ako to mohlo vyzerať“. 16-11 – miesto stretnutia nedoložené, Big Ben len ako znak Londýna. 16-12 – chyba v prompte: strany výmeny sú obrátené (Abel prichádza zo sovietskej strany) a Powers vyzerá starší ako 32 rokov → nový obrázok 2026-11-23 v poriadku, len auto na americkej strane má červenú hviezdu na maske.
 
 Rešerš: tunel (en Operation Gold, de Spionagetunnel), Blake, Glienicker Brücke, výmeny 1962/1985/1986, Koecher, Berlínsky múr, Checkpoint Charlie 1961, Teufelsberg, Spojenecké múzeum, le Carré, film Most špiónov (2015).
+
+## Ako je napísaná (2026-11-25)
+Podkapitoly: Mesto štyroch sektorov · Tunel · „Diomid“ · Múr · Most jednoty. Okolo 3 900 slov textu (s rámčekmi viac).
+Prvky: scéna (objav tunela v noci z 21. na 22. 4. 1956, tabuľa „Vstup zakázaný na rozkaz veliaceho generála“), mapa 16.1 (plán Berlína zo štvrtí OSM, nastroje/mapa_ch16_berlin.py), schéma 16.2 rez tunelom (ch16-schemy.typ, podľa článku CIA), 3 AI ilustrácie, fotografie (vnútro tunela – CIA; zosilňovače 24. 4. 1956 – Bundesarchiv; milície pri Brandenburskej bráne 13. 8. 1961 – Bundesarchiv; tanky pri Checkpoint Charlie – US Army; Glienický most – Uwca), slovník „ďalekopis“, ako to funguje (napojenie na kábel, ozvena šifrátorov = postranný kanál, odkaz na kap. 26), Čo by ste usúdili (KGB 1953), karta agenta Blake, mýtus (tunel bol zbytočný), kniha-box (Ten, kto prišiel z chladu), film-box (Most špiónov), medzitým (Koecher z Bratislavy a Javorský 1986), na cestách (Spojenecké múzeum, Teufelsberg, most), na zamyslenie (kto vyhral), zhrnutie.
+Overené a opravené: tunel mal oceľové platne a vrecia s pieskom (CIA), nie výdrevu; Blake bol na porade, zápisnicu viesť nie je doložené (podkapitola nie „Zapisovateľ“, ale „Diomid“); objav – východonemeckí telefonisti (CIA) / sovietski a NDR vojaci (en) – v scéne bez určenia; Donovan rokoval „so sovietskymi sprostredkovateľmi“ (cesta do východného Berlína len vo filme); zamínovaný celý tunel (en), nie len úsek (de). Vypustené: električka cez hranicu, odraz signálov od ruského kolesa, „O niekoľko týždňov“ pri Blakeovom úteku, otvorenie mosta pre autá 1989, foto 16-06 (tlač pri tuneli) – nadbytočné.
+Poznámka k AI 16-10: tunel ako štôlňa s výdrevou; skutočný mal oceľové prstence (vrecia s pieskom a drevená koľajnica sedia) – popis „Ako to mohlo vyzerať“.
+Most von → kap. 17: kto bol muž, ktorého poznali ako Rudolfa Abela (William Fisher, Newcastle) – v kap. 16 neprezradené.
+
+**Súvisiace stránky:** [[pripady/operacia-gold]], [[osoby/blake]], [[pripady/glienicky-most]], [[pramene/kap16-pramene]]
