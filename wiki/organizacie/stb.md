@@ -8,7 +8,7 @@
 - Kopřivov rozkaz č. 36 (1951): viazanie pod hrozbou bez kompromitujúceho materiálu, „i fyzické násilie“.
 - Metódy 50. rokov: mučenie, nedostatok spánku, drogy; sovietski poradcovia od 1949. Smrť po výsluchu: Josef Toufar (1950), Jan Patočka (1977).
 - Aktívne opatrenia: podľa Bittmana 85 % času, špionáž 15 % (sk wiki – v texte opatrne).
-- Margolius 1951: traja príslušníci ŠtB prezlečení za Mikuláša, anjela a čerta prezreli byt námestníka Rudolfa Margolia (správa ŠtB; Commons SLEDOVANI.png, PD-CzechGov); Margolius o rok zatknutý, 1952 popravený v procese so Slánskym. (Overiť popis – len popis súboru na Commons.)
+- Margolius 1951: traja príslušníci ŠtB prezlečení za Mikuláša, anjela a čerta prezreli byt námestníka Rudolfa Margolia (správa ŠtB; Commons SLEDOVANI.png, PD-CzechGov); Margolius o rok zatknutý, 1952 popravený v procese so Slánskym. Overené na dokumente (5. 12. 1951): ide o návrh na schválenie, nie o hlásenie; v kap. 18 ako „navrhol“.
 - Po 1989: lustračné zákony 451/1991 a 279/1992 (ČR); 1992 odsúdení Lorenc (4 r.), Vykypel, Kincl; ÚPN (zákon 553/2002, Ján Langoš), v rokoch 2007 – 2020 zverejnil mená 4 628 príslušníkov na Slovensku; v ČR ÚSTR a ABS.
 - Mená spolupracovníkov v texte nepoužívať (rozhodnutie autora 2026-11-25).
 

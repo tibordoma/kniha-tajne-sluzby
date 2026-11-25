@@ -20,7 +20,7 @@
 
 ## Nezískané
 - de: Leonore Sütterlin, Margarete Höke, Besetzung der Stasi-Zentrale, Stasi-Unterlagen-Archiv (404/429). cs Pouta (film) – presmerovanie, film-box len Životy tých druhých.
-- Commons: „Karl and Hana Koecher.jpg“ (CC BY-SA 4.0, Kessler 1987) a „SLEDOVANI.png“ (správa ŠtB o Margoliovi 1951, PD-CzechGov) – sťahovanie zlyhalo na 429; doplniť neskôr.
+- Commons „Karl and Hana Koecher.jpg“ a „SLEDOVANI.png“ – nestiahnuté (429), poslal ich autor 2026-11-25 → 18-04, 18-05. SLEDOVANI: návrh veliteľa sektoru 3 (npor. Pavlíček) z 5. 12. 1951, pečiatka Státní ústřední archiv v Praze; Margolius zatknutý 10. 1. 1952, popravený 3. 12. 1952 (wiki-cs-Rudolf_Margolius).
 
 ## Obrázky
 18-01 pachové konzervy (Appaloosa, CC BY-SA 3.0), 18-02 centrála Stasi 15. 1. 1990 (Bundesarchiv 183-1990-0115-034, CC BY-SA 3.0 DE), 18-03 Wolf 1989 (Bundesarchiv 183-1989-1208-420, CC BY-SA 3.0 DE), 18-09 mapa (nastroje/mapa_ch18_opona.py), 18-10/11/12 AI. Licencie raw/licencie/18-0*.json.
