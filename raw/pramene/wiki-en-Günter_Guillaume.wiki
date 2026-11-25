@@ -1,0 +1,89 @@
+{{Short description|Stasi officer (1927–1995)}}
+{{more citations needed|date=January 2013}}
+{{Use dmy dates|date=November 2020}}
+{{Infobox person
+| name                      = Günter Guillaume
+| image                     = Willy Brandt Guillaume.jpg
+| image_size                = 
+| alt                       = 
+| caption                   = Guillaume (right) with West German chancellor Willy Brandt, 1972–1974
+| birth_name                = Günter Karl Heinz Guillaume
+| birth_date                = {{Birth date|1927|02|01|df=y}}
+| birth_place               = [[Berlin]], [[Prussia]], [[Weimar Republic]]
+| death_date                = {{Death date and age|1995|04|10|1927|02|01|df=y}}
+| death_place               = [[Petershagen-Eggersdorf]], [[Brandenburg]], [[Germany]]
+| resting_place             = {{Interlanguage link|Parkfriedhof Marzahn|de|vertical-align=sup}}
+| resting_place_coordinates = {{coord|52.5485|13.5415|type:landmark|display=inline}}, Berlin
+| occupation                = [[Intelligence (information gathering)|Intelligence]] agent; secretary of West German chancellor [[Willy Brandt]]
+| known_for                 = Infiltration of West German government
+| years_active              = 1956–1974
+| political_party           = [[Nazi Party|NSDAP]] (1944–45)<br>[[Socialist Unity Party of Germany|SED]] (from 1952)<br>[[Social Democratic Party of Germany|SPD]] (from 1957)
+| criminal_charge           = [[Treason]]<ref name=spiegel-55-1988>{{cite news |date=26 December 1988 |title=Guillaume: Wer war der Schurke? |newspaper=[[Der Spiegel]] |location=Hamburg |pages=14–21 |url= https://www.spiegel.de/politik/guillaume-wer-war-der-schurke-kanzlerspion-guenter-guillaume-war-a-c81805c6-0002-0001-0000-000013532034?context=issue |access-date=21 June 2016 |language=German |trans-title=Guillaume: Who was that scoundrel?}}</ref>
+| criminal_penalty          = 13 years in prison
+| criminal_status           = Pardoned 1 October 1981<ref name=spiegel-55-1988/>
+| spouse                    = {{plainlist|
+* {{marriage|[[Christel Boom|Christel Guillaume]]|1951|1981|end=div}}
+* {{marriage|Elke Bröhl<br>|1990}}
+}}
+| children                  = {{Interlanguage link|Pierre Boom|de|vertical-align=sup}}
+| signature                 = 
+| module                    = {{Infobox military person
+| embed         = yes
+| allegiance    = {{flag|Nazi Germany|name=Greater German Reich}}<br>{{flag|East Germany|name=German Democratic Republic}}
+| branch        = [[Luftwaffe]]
+| rank          = [[Oberst]]
+| service_years = 1944–1945<br>1956–1990
+| battles       = [[World War II]]
+| awards        = [[Order of Karl Marx]]
+}} 
+}}
+
+[[File:Bundesarchiv B 145 Bild-F042453-0011, Niedersachsen, Brandt im Wahlkampf.jpg|thumb|[[Willy Brandt]] with Guillaume, 1974]]
+'''Günter Guillaume''' (1 February 1927 – 10 April 1995) was an East German spy who gathered [[intelligence (information gathering)|intelligence]] as an agent for [[East Germany]]'s secret service, the [[Stasi]], in [[West Germany]]. Guillaume became West German chancellor [[Willy Brandt]]'s secretary, and his discovery as a spy in 1973 led to Brandt's downfall in the [[Guillaume affair]].
+
+==Early life==
+Günter Karl Heinz Guillaume was born on 1 February 1927 at 31 Choriner Straße in [[Prenzlauer Berg]], then a working-class district of Berlin. He was the only child of Karl Ernst Guillaume, a pianist who played in bars and theatres, where he provided background music for silent films, and Johanna Old Pauline ({{nee|Loebe}}), a [[hairdresser]]. His parents, who had married four months before Günter's birth, were both native to Berlin. Due to the combination of the Great Depression and the introduction of [[sound film]]s, the Guillaumes suffered financial hardship. These experiences made the extremist policies being presented by [[Adolf Hitler]] and [[Nazi Party]] attractive to Karl Guillaume, and he joined in March 1934.{{sfn|Michels|2013|p=20}} Guillaume was conscripted as a ''[[Luftwaffenhelfer|Flakhelfer]]'' in 1944.<ref>{{cite book |title=Strategic Intelligence in the Cold War and Beyond |first=Jefferson |last=Adams |page=58 |url=https://books.google.com/books?id=CzSDBAAAQBAJ&pg=PT58 |publisher=Routledge |date=2014 |isbn=9781317637684}}</ref> On 17 January 1944, Guillaume applied for admission to the NSDAP and was admitted on 20 April of the same year (membership number 9,709,880).
+
+==Career==
+In 1956, he and his wife [[Christel Boom|Christel]], also a Stasi agent, [[emigrate]]d to [[West Germany]] on Stasi orders to penetrate and spy on West Germany's political system. Rising through the hierarchy of the [[Social Democratic Party of Germany]], he became a close aide to West German chancellor [[Willy Brandt]]. In 1974, West German authorities discovered that Guillaume was spying for the East German government. The resulting scandal, the [[Guillaume Affair]], led to Brandt's resigning the chancellorship. On 15 December 1975, Guillaume was sentenced to 13 years in prison for [[treason]]; his wife Christel, to eight years.<ref name="spiegel-55-1988"/>
+
+In 1981, Guillaume was returned to East Germany in exchange for Western spies caught by the [[Eastern Bloc]]. Christel, who had returned earlier that year, divorced him. He was awarded the [[Order of Karl Marx]]. In East Germany, Guillaume was received and celebrated as a hero, worked as a spy trainer, and in 1988 published his autobiography ''Die Aussage'' ("The Statement").<ref>''Die Aussage'' means ''The Statement'', or ''My Stated View'': Oxford Duden German Dictionary {{ISBN|0-19-864171-0}}</ref>
+
+In 1990, Guillaume married his second wife, nurse Elke Bröhl. Guillaume and East German spymaster [[Markus Wolf]] said that Willy Brandt's downfall was not intended, and that the affair was among the Stasi's biggest mistakes. After ''[[Die Wende]]'' and [[German reunification]], the reunified Germany granted Guillaume [[Legal immunity|immunity]] from any further prosecutions. Guillaume was called as a witness for the prosecution in Markus Wolf's trial for treason in 1993.<ref>{{cite news |title=Gunter Guillaume, 68, Is Dead; Spy Caused Willy Brandt's Fall |first=Craig R. |last=Whitney |work=[[The New York Times]] |date=12 April 1995 |url=https://www.nytimes.com/1995/04/12/obituaries/gunter-guillaume-68-is-dead-spy-caused-willy-brandt-s-fall.html |url-access=subscription |access-date=6 March 2024}}</ref> In his testimony, he claimed he "could barely remember details of events stretching back over forty years" and in response to most questions put by the prosecution and the presiding judge, Guillaume only referred them to his autobiography.<ref>{{cite news |title=Court reunion for German spy and his master: Former East Berlin agent meets his old boss Markus Wolf after 20 years |last=Bridge |first=Adrian |work=[[The Independent]] |date=30 June 1993 |url=https://www.independent.co.uk/news/world/europe/court-reunion-for-german-spy-and-his-master-former-east-berlin-agent-meets-his-old-boss-markus-wolf-after-20-years-1482126.html |url-access=registration |access-date=6 March 2024}}</ref>
+
+==Death==
+Guillaume died of a heart attack and a stroke on 10 April 1995 in Petershagen/Eggersdorf, near Berlin. Guillaume's first wife died on 20 March 2004.
+
+==In culture==
+The Brandt-Guillaume story is told in the play ''[[Democracy (play)|Democracy]]'' by [[Michael Frayn]]. It follows Brandt's political career as West Germany's first left-leaning chancellor in 40 years, and his fall because of his assistant. It portrays Guillaume as in conflict by spying on Brandt while growing to admire him.
+
+==Notes and references==
+
+===Notes===
+{{Reflist}}
+
+===References===
+{{refbegin}}
+* {{cite book |url=https://books.google.com/books?id=HiwH6VwtIPkC&pg=PA27 |title=Guillaume, der Spion: eine deutsch-deutsche Karriere |trans-title=Guillaume, the spy: a German-German career |last=Michels |first=Eckar |year=2013 |publisher=Ch. Links Verlag |location=Berlin |language=German |isbn=978-3-86153-708-3 }}
+{{refend}}
+
+==External links==
+{{Portal|Germany|East Germany|Biography}}
+* {{cite web |url=http://www.willy-brandt.de/bwbs_biografie/Guenter_Guillaume_B411.html |title=Willy Brandt Biography: May 1974: Günter Guillaume |publisher=Federal Chancellor Willy Brandt Foundation |access-date=20 May 2009 |url-status=dead |archive-url=https://web.archive.org/web/20070928223556/http://www.willy-brandt.de/bwbs_biografie/Guenter_Guillaume_B411.html |archive-date=28 September 2007 }}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Guillaume, Gunter}}
+[[Category:1927 births]]
+[[Category:1995 deaths]]
+[[Category:Stasi officers convicted of crimes]]
+[[Category:People from Pankow]]
+[[Category:Nazi Party members]]
+[[Category:Deaths from cancer in Germany]]
+[[Category:Deaths from kidney cancer]]
+[[Category:Police officers convicted of treason]]
+[[Category:Luftwaffenhelfer]]
+[[Category:Nazis convicted of crimes]]
+[[Category:West German people convicted of spying for East Germany]]
+[[Category:Recipients of the Order of Karl Marx]]
+[[Category:20th-century German police officers]]

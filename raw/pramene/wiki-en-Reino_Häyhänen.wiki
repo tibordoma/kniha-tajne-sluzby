@@ -1,0 +1,77 @@
+{{Short description|KGB officer who defected to US (1920–1961)}}
+{{Use American English|date=March 2013}}
+{{Infobox military person
+| honorific_prefix   =
+| name               = Reino Häyhänen
+| honorific_suffix   = 
+| native_name        = Рейно Хейханен
+| native_name_lang   = 
+| image              = Reino Häyhänen.png
+| caption            = Undated photograph of Reino Häyhänen
+| birth_date         = {{Birth date|1920|05|14}}
+| death_date         = {{Death date and age|1961|2|17|1920|05|14}}
+| birth_place        = Kaskisaari, [[Saint Petersburg Governorate]], [[Russian SFSR]]
+| death_place        = [[Pennsylvania]], United States
+| burial_place       = 
+| burial_coordinates = <!-- {{Coord|LAT|LONG|display=inline,title}} -->
+| nickname           = 
+| birth_name         = 
+| allegiance         = {{flag|Soviet Union|23px}} (1939–1957)
+| branch             = [[NKVD]] (1939–1946)<br> [[Ministry of State Security (Soviet Union)|MGB]] (1946–1954) <br> [[KGB]] (1954–1957)
+| service_years      = 
+| rank               = [[Lieutenant Colonel]]
+| service_number     = 
+| units              = 
+| commands           = 
+| battles            = [[World War II]]
+*[[Winter War]]
+| battles_label      = 
+| awards             = 
+| relatives          = 
+| other_work         = 
+| signature          =  
+}}
+'''Reino Häyhänen''' ({{Langx|ru|Рейно Хейханен}}; May 14, 1920 – February 17, 1961) was a [[Soviet]] [[intelligence officer]] of the [[KGB]] who [[Eastern Bloc emigration and defection#Defectors|defected from the Soviet Union]] to the [[United States]] in May 1957.<ref name=fbi>{{USGovernment|cite web |url=https://www.fbi.gov/history/famous-cases/hollow-nickel-rudolph-abel |title=Rudolph Ivanovich Abel |quote=Häyhänen was born near Leningrad on May 14, 1920. His parents were peasants. Despite his modest background, Häyhänen was an honor student and, in 1939, obtained the equivalent of a certificate to teach high school. |publisher=[[FBI]] |access-date=2008-07-01}}</ref> Häyhänen surrendered information on Soviet [[espionage]] activities that solved the [[Hollow Nickel Case]] for the [[FBI]], and led to the arrest of his KGB partner [[Rudolf Abel]] and other Soviet spies in the United States and [[Canada]].
+
+== Early life ==
+Reino Häyhänen was born on May 14, 1920, in the village of Kaskisaari in [[Saint Petersburg Governorate]], [[Russian Soviet Federative Socialist Republic]], into an [[Ingrian Finns|Ingrian Finnish]] [[peasant]] family. Häyhänen rose above his modest background to become an [[honor student]] and, in 1939, obtained the equivalent of a certificate to teach in [[high school]], and in September was appointed to the faculty of a [[primary school]] in the village of Lipitsy. However, two months later, Häyhänen was [[conscripted]] by the [[NKVD]], the [[secret police]] of the [[Soviet Union]], following the Soviet invasion of [[Finland]] starting the [[Winter War]]. Häyhänen was assigned as an [[interpreter]] for an NKVD group due to his Finnish background and fluency in the [[Finnish language]], and sent to the combat zone to translate captured Finnish documents and interrogate Finnish prisoners. At the end of the Winter War in March 1940, Häyhänen was assigned to check the loyalty and reliability of workers in the occupied territory of [[Karelia]], and to develop informants and sources of information in their midst. His primary objective was to identify pro-Finnish and pro-Capitalist elements among the [[intelligentsia]].<ref name=fbi/>
+
+Häyhänen became a respected expert in Finnish intelligence matters and in May 1943, was accepted into membership in the [[Communist Party of the Soviet Union]]. Following [[World War II]], Häyhänen rose to the rank of senior operative authorized representative of the Segozerski district section of the [[People's Commissariat for State Security]] (NKGB) and, with headquarters in the village of Padany in the [[Karelian ASSR]], set about the task of identifying [[dissident]] elements among the local citizens.<ref name=fbi/>
+
+In the summer of 1948, Häyhänen was called to [[Moscow]] by the [[Ministry of State Security (Soviet Union)|Ministry of State Security]] (MGB), the successor agency of the NKVD, where he met his wife, Akulina Pavlova. The Soviet intelligence service had a new assignment for Häyhänen - one which would require him to sever relations with his family, to study the [[English language|English]] language, and to receive special training in photographing documents, as well as to encode and decode messages.<ref name=fbi/>
+
+While his training continued, Häyhänen worked as a mechanic in the city of [[Valga, Estonia|Valga]], [[Estonian Soviet Socialist Republic|Estonia]]. In the summer of 1949, Häyhänen entered Finland via the Soviet naval base in [[Porkkalanniemi|Porkkala]] as Eugene Nicolai Mäki, an [[United States|American]]-born [[laborer]], and would later be stationed in the United States.<ref name=fbi/>
+
+== Defection ==
+Häyhänen [[Eastern Bloc emigration and defection|defected from the Soviet Union]] in [[Paris]] on the way back to Moscow after being recalled from the United States for good. In May 1957, Häyhänen telephoned the [[Embassy of the United States, Paris|United States Embassy in Paris]] and arrived at the Embassy for an interview. He said: "I'm an officer in the Soviet intelligence service. For the past five years, I have been operating in the United States. Now I need your help." He had been ordered to return to Moscow, after five years in the United States, and now wanted to defect.<ref name=fbi/>
+
+=== Hollow Nickel Case ===
+Häyhänen's defection allowed the [[Federal Bureau of Investigation]] (FBI) to solve the [[Hollow Nickel Case]], which had been opened in June 1953: the [[Nickel (United States coin)|nickel]] contained [[Microform#Microfilm|microfilm]] with a series of numbers on it, but the FBI had been unable to discover its provenance or decode the numbers. With Häyhänen's help, the FBI was able to link the nickel to agents of the [[KGB]], the successor agency of the MGB, including Mikhail Nikolaevich Svirin (a former [[United Nations]] employee) and [[Rudolf Abel|Vilyam Genrikhovich Fisher]], a.k.a. Rudolph Ivanovich Abel. The deciphered message in the nickel turned out to be worthless: a personal message to Häyhänen from the KGB in Moscow welcoming him to the U.S. and instructing him on getting set up. However, Häyhänen would give the FBI the information that it needed to crack the [[cipher]], uncover the identity of his two main contacts in [[New York City]] (Svirin and Fisher), and a nearly identically-made [[Finnish markka|Finnish 50 mark coin]].<ref name=fbi/> In addition to Svirin and Fisher (code name "Mark"), Häyhänen (code name "Vic") told the FBI about Vitali G. Pavlov, onetime Soviet embassy official in [[Ottawa]], [[Canada]]; [[Aleksandr Mikhaylovich Korotkov|Aleksandr Mikhailovich Korotkov]]; and [[United States Army]] Sergeant, [[Roy Rhodes]] (code name "Quebec"), who had once worked in the garage of the U.S. embassy in Moscow. The KGB was able to get to Rhodes because it had [[kompromat|"compromising materials"]] about him. Häyhänen and Fisher were in the United States mainly looking for information on the [[Manhattan Project]] and [[United States Navy]] [[submarine]] information.<ref name=TIME-1957-08-19>{{Deprecated archive|url=https://archive.today/20120918005340/http://www.time.com/time/printout/0,8816,809717,00.html|title="Artist in Brooklyn"}}. - [[Time (magazine)|''TIME'']]. - August 19, 1957. - Retrieved: 2008-07-03</ref><ref name=TIME-1957-10-28>[https://content.time.com/time/printout/0,8816,810029,00.html "Pudgy Finger Points"]. - [[Time (magazine)|''TIME'']]. - October 28, 1957. - Retrieved: 2008-07-03</ref> [[James B. Donovan]], the lawyer of Rudolf Abel, referred to Häyhänen as a "a professional liar, a pathological [[Alcoholism|alcoholic]], a [[Bigamy|bigamist]], and a thief" during his defence in court. Häyhänen avoided charges of [[espionage]] despite efforts from Donovan, and later lived in [[New Hampshire]] under |the protection of the [[Central Intelligence Agency]] (CIA).
+
+== Death ==
+Häyhänen died in a car crash on the [[Pennsylvania Turnpike]] on February 17, 1961. The ''[[New York Journal-American]]'' and other newspapers published [[obituaries]] for Häyhänen stating that he died in an accident in [[Pennsylvania]], but author Phillip J. Bigger described the circumstances as "mysterious" in his book ''Negotiator: The Life and Career of James B. Donovan''. Häyhänen's death has been theorized to be an [[assassination]] committed by Soviet intelligence agencies.
+
+== See also ==
+{{portal|Biography}}
+*[[VIC cipher]]
+*[[Hollow Nickel Case]]
+*[[Rudolf Abel]]
+*[[List of Eastern Bloc defectors]]
+
+== References ==
+{{reflist}}
+
+{{Soviet Spies}}
+{{Authority control}}
+
+{{DEFAULTSORT:Hayhanen, Reino}}
+[[Category:1920 births]]
+[[Category:1961 deaths]]
+[[Category:Military personnel from Saint Petersburg]]
+[[Category:KGB officers]]
+[[Category:Soviet intelligence personnel who defected to the United States]]
+[[Category:Soviet military personnel of the Winter War]]
+[[Category:Soviet people of Finnish descent]]
+[[Category:Soviet spies against the United States]]
+[[Category:People of Ingrian Finnish descent]]
+[[Category:Road incident deaths in Pennsylvania]]

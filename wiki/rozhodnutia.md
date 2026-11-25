@@ -62,3 +62,5 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-20 – Jazyk pre celú knihu: „Mária Stuartovná“ (nie Stuartovna); „radista“ s krátkym a; „Pearl Harbor“ sa neskloňuje; krycie mená a prezývky v úvodzovkách aj v nadpisoch. – Autor rozhodol.
 - 2026-11-20 – drift.md doplnený o príznaky z kontroly Časti III (dátum na začiatku vety, most ako formulka, tá istá morálka naprieč kapitolami, úvod prezradí odpoveď na rámček Čo by ste usúdili, doplnok k neistote). – Autor súhlasil s návrhom.
 - 2026-11-20 – Lint wiki (Časti I – III) pred písaním kap. 14; výsledok [[kontroly/lint-2026-11-20]]. – Autor súhlasil.
+- 2026-11-23 – Filmové rámčeky doplniť do hotových kapitol tam, kde sa film hodí (kap. 10 Operácia Mincemeat, kap. 12 Atentát, kap. 15 Cambridge Spies a A Spy Among Friends; kap. 16 Most špiónov). – Autor súhlasil.
+- 2026-11-25 – Dutý nikel: príbeh (Abel, Brooklyn 1953) v kap. 17, kap. 24 len vysvetlí techniku dutých predmetov s odkazom späť. – Autor súhlasil.

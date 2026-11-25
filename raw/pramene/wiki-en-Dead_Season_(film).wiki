@@ -1,0 +1,79 @@
+{{Infobox film
+| name           = Dead Season<br>(Мёртвый сезон)
+| image          = Dead_Season.jpg
+
+| caption        =
+| director       = [[Savva Kulish]]
+| producer       =
+| writer         = [[Aleksandr Shlepyanov]]<br />[[Vladimir Vajnshtok]]
+| narrator       =
+| starring       = [[Donatas Banionis]]<br />[[Rolan Bykov]]<br />Sergei Kurilov
+| music          = [[Andrei Volkonsky]]
+| cinematography = [[Aleksandr Chechulin]]
+| editing        =
+| studio         = [[Lenfilm]]
+| distributor    =
+| released       = {{Film date|1968|12|20|df=y}}
+| runtime        = 138 minutes
+| country        = Soviet Union
+| language       = Russian
+| budget         =
+| gross          =
+}}
+'''''Dead Season''''' ({{langx|ru|Мёртвый сезон}}, [[Transliteration|translit.]]&nbsp;Myortvyy sezon) is a 1968 [[Soviet Union|Soviet]] [[spy film]] directed by [[Savva Kulish]] based on a screenplay by [[Aleksandr Shlepyanov]] and [[Vladimir Vajnshtok]] and featuring [[Donatas Banionis]] and [[Rolan Bykov]].
+
+==Plot==
+A connection between Dr. Hass and the West German intelligence was killed at an airport in one of the European countries. Encryption was discovered in the pocket of the murdered person for the purchase of raw material for mass production of RH gas.
+
+The possibilities of gas are such that in small doses it stimulates the intellectual potential of a person, in large ones it turns them into a joyous idiot and a laborer-robot. The case of Hass is handled by the Soviet intelligence colonel Konstantin Ladeynikov. The main difficulty is that Ladeynikov has fallen into the sight of the intelligence services, but the intelligence officer asks for permission from his leadership to stay in the country and continue work.
+
+However, Ladeynikov has no portrait of Hass so he needs a person who can identify him. The [[KGB]] leadership appeals to the actor of the children's theater, the father of two children, Ivan  Savushkin, with a request to draw a portrait of Hass. In 1944, Savushkin fled from a [[Nazi concentration camp]], where Hass conducted his fatal experiments, turning people into meaningless animals. Over time, Savushkin understands how much he depends on him in the operation with Hass and agrees to go to help Ladeynikov. In addition, he knows German well.
+
+==Cast==
+* [[Donatas Banionis]] as Ladeynikov / Lonsfield (voiced by [[Alexander Demyanenko]])
+* [[Rolan Bykov]] as Savushkin 
+* [[Gennadi Yukhtin]] as Muravyov
+* [[Bruno Freindlich]] as Valery Petrovich
+* Svetlana Korkoshko as Ellis
+* [[Jüri Järvet]] as Professor O'Reilly
+* Laimonas Noreika as Nicholls
+* Stepan Krylov as former prisoner of concentration camp
+* [[Ants Eskola]] as Smith
+* [[Leonhard Merzin]] as Father Mortimer
+* Einari Koppel as Drayton
+* Mauri Raus as Greban
+* Vladimir Erenberg as Professor Born / Hass
+* [[Anda Zaice]] as Catrine
+
+==Trivia==
+* Film features a scene of exchange of the spies on the [[Glienicke Bridge]].
+* [[Vladimir Putin]] once stated that Banionis' part in the film was the reason why he joined the [[KGB]].<ref name="death">{{cite news|url=http://www.thedailybeast.com/articles/2014/09/05/how-the-actor-donatas-banionis-inspired-vladimir-putin-to-become-a-spy.html|title=How the Actor Donatas Banionis Inspired Vladimir Putin to Become a Spy|newspaper=The Daily Beast|date=5 September 2014|publisher=The Daily Beast.com|accessdate=5 September 2014|last1=Suebsaeng|first1=Asawin}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+*{{IMDb title|0063332|Dead Season}}
+
+[[Category:1968 films]]
+[[Category:1968 black-and-white films]]
+[[Category:Lenfilm films]]
+[[Category:Cold War spy films]]
+[[Category:Spy drama television films]]
+[[Category:1960s adventure drama films]]
+[[Category:1960s spy drama films]]
+[[Category:1968 spy films]]
+[[Category:Films set in Germany]]
+[[Category:Soviet spy drama films]]
+[[Category:Soviet adventure drama films]]
+[[Category:Soviet black-and-white films]]
+[[Category:Television episodes about Nazis]]
+[[Category:Films about biological weapons]]
+[[Category:Films about Nazi fugitives]]
+[[Category:Films about the KGB]]
+[[Category:Films set in West Germany]]
+[[Category:1968 Soviet films]]
+[[Category:1968 Russian-language films]]
+
+
+{{1960s-USSR-film-stub}}
