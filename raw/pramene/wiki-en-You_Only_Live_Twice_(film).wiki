@@ -1,0 +1,427 @@
+{{short description|1967 film directed by Lewis Gilbert}}
+{{good article}}
+{{Use British English|date=December 2016}}
+{{Use dmy dates|date=July 2024}}
+{{Infobox film
+| name           = You Only Live Twice
+| image          = You Only Live Twice - UK cinema poster.jpg
+| alt            = Cinema poster showing Sean Connery as James Bond sitting in a pool of water and being attended to by eight black-haired Japanese women
+| caption        = Theatrical release poster by [[Robert McGinnis]] and [[Frank McCarthy (artist)|Frank McCarthy]]
+| starring       = [[Sean Connery]]
+| based_on       = {{based on|''[[You Only Live Twice (novel)|You Only Live Twice]]''|[[Ian Fleming]]}}
+| screenplay     = [[Roald Dahl]] {{Infobox|decat=yes|child=yes|label1=Additional story material by|data1={{Ubl|[[Harold Jack Bloom]]}}}}
+| cinematography = [[Freddie Young]]
+| director       = [[Lewis Gilbert]]
+| producer       = [[Harry Saltzman]]<br />[[Albert R. Broccoli]]
+| music          = [[John Barry (composer)|John Barry]]
+| editing        = [[Peter R. Hunt]]
+| studio         = [[Eon Productions|Eon Productions Limited]]
+| distributor    = [[United Artists]]
+| released       = {{film date|df=y|1967|6|12|London, premiere|1967|6|13|United Kingdom and United States}}
+| runtime        = 117 minutes
+| country        = United Kingdom<ref>{{cite web |title=You Only Live Twice |website=[[Lumiere (database)|Lumiere]] |publisher=[[European Audiovisual Observatory]] |url=http://lumiere.obs.coe.int/web/film_info/?id=13608 |access-date=9 October 2020 |archive-date=21 September 2020 |archive-url=https://web.archive.org/web/20200921061231/http://lumiere.obs.coe.int/web/film_info/?id=13608 |url-status=live}}</ref><br />United States<ref>{{cite web |url=https://catalog.afi.com/Catalog/moviedetails/23251 |title=You Only Live Twice (1967) |access-date=2 February 2021 |archive-date=2 February 2021 |archive-url=https://web.archive.org/web/20210202142653/https://catalog.afi.com/Catalog/moviedetails/23251 |url-status=live}}</ref>
+| language       = English<br />Japanese<br />Russian
+| budget         = $9.5&nbsp;million<ref name="The 300-Year-Old Title: You Only Live Twice">{{cite magazine |last=Abrahams |first=Stephanie |title=The 300-Year-Old Title: "You Only Live Twice" |url=https://entertainment.time.com/2012/10/04/james-bond-declassified-50-things-you-didnt-know-about-007/slide/you-only-live-twice/ |url-status=live |magazine=Time |date=October 2012 |access-date=17 April 2020 |archive-url=https://web.archive.org/web/20200810002551/https://entertainment.time.com/2012/10/04/james-bond-declassified-50-things-you-didnt-know-about-007/slide/you-only-live-twice/ |archive-date=10 August 2020}}</ref>
+| gross          = $111.6&nbsp;million
+}}
+
+'''''You Only Live Twice''''' is a 1967 [[spy film]] and the fifth film in the [[List of James Bond films|''James Bond'' series]] produced by [[Eon Productions]]. The film's screenplay was written by [[Roald Dahl]], and was loosely based on [[Ian Fleming]]'s 1964 novel ''[[You Only Live Twice (novel)|You Only Live Twice]]''. It is the first of three ''Bond'' films to be directed by [[Lewis Gilbert]], and is the first ''Bond'' film to discard most of Fleming's plot, using only a few characters and locations from the book as the background for an entirely new story.
+
+''You Only Live Twice'' stars [[Sean Connery]] as the fictional [[Secret Intelligence Service|MI6]] agent [[James Bond filmography|James Bond]], who is dispatched to [[Japan]] after American and Soviet spacecraft vanish mysteriously, each nation blaming the other amidst the [[Cold War]]. Bond travels to a remote island to find the perpetrators, and comes face-to-face with [[Ernst Stavro Blofeld]], the head of [[SPECTRE]], an organisation that is  working for the government of an unnamed Asian power, implied to be [[China]], to provoke war between the United States and the Soviet Union.<ref>{{cite book |last=Black |first=Jeremy |author-link=Jeremy Black (historian) |year=2005 |title=The Politics of James Bond: From Fleming's Novels to the Big Screen |publisher=[[University of Nebraska Press]] |isbn=978-0-8032-6240-9 |page=[https://archive.org/details/politicsofjamesb0000blac/page/122 122] |url=https://archive.org/details/politicsofjamesb0000blac/page/122}}</ref><ref>{{cite web |url=http://www.britmovie.co.uk/films/You-Only-Live-Twice |title=''You Only Live Twice'' |website=Britmovie.co.uk |access-date=15 February 2011 |archive-url=https://web.archive.org/web/20160529131200/http://www.britmovie.co.uk/films/You-Only-Live-Twice/ |archive-date=29 May 2016 |url-status=dead}}</ref> Although the character Blofeld played a role in previous films, ''You Only Live Twice'' is the first film to show his face.
+
+During the filming in Japan, it was announced that Sean Connery would leave the role of Bond, but after one film's absence, he returned in 1971's ''[[Diamonds Are Forever (film)|Diamonds Are Forever]]'' and later in 1983's non-Eon Bond film ''[[Never Say Never Again]]''. ''You Only Live Twice'' received positive reviews and grossed over $111&nbsp;million (equivalent to ${{inflation|US|0.111|1967|r=1}}&nbsp;billion in {{inflation/year|US}}) in worldwide box office. However, it was the first ''Bond'' film to see a decline in box-office revenue, primarily owing to the oversaturation of the spy film genre from ''Bond'' imitators, including a competing ''Bond'' film, ''[[Casino Royale (1967 film)|Casino Royale]]'', from [[Columbia Pictures]] (1967). The series continued with ''[[On Her Majesty's Secret Service (film)|On Her Majesty's Secret Service]]'' in 1969, the first official ''Bond'' film without Connery in the lead role.
+
+== Plot ==
+American [[NASA]] [[spacecraft]] [[Project Gemini|Jupiter 16]] is hijacked from orbit by an unidentified spaceship. The United States suspects  the [[Soviet Union]], but the British suspect Japanese involvement since the spacecraft landed in the [[Sea of Japan]]. To investigate, [[Secret Intelligence Service|MI6]] operative [[James Bond (literary character)|James Bond]] is sent to [[Tokyo]], after faking his own death in Hong Kong and being [[buried at sea]] from {{HMS|Tenby|F65|6}}.
+
+While attending a [[sumo]] tournament, Bond is approached by Japanese secret service agent [[Aki (James Bond)|Aki]]. She takes him to meet local MI6 operative Dikko Henderson who claims to have critical evidence about the spacecraft, but a hitman kills him before he can elaborate. Bond kills the assailant, taking his clothing as a disguise, and is driven in the getaway car to Osato Chemicals. Once there, he subdues the driver and breaks into the office safe of the company's president, Mr. Osato. After obtaining secret documents, Bond is pursued by security and rescued by Aki, who flees to a secluded subway station. Bond chases her, but falls through a trap door leading to the office of the head of the Japanese secret service, [[List of James Bond allies#Tiger Tanaka|Tiger Tanaka]]. The documents include a photograph of the cargo ship ''Ning-Po'', with a [[microdot]] message saying the tourist who took the photo was killed as a security precaution.
+
+Bond, masquerading as a potential buyer, returns to Osato Chemicals. He briefly meets with Osato, who orders his secretary, Helga Brandt, to kill him; both are [[SPECTRE]] agents. Once outside, assassins open fire on Bond before Aki rescues him. They drive to [[Kobe]], where ''Ning-Po'' is docked. They learn that the ship was delivering elements for [[rocket fuel]]. After being discovered, Bond eludes the henchmen while Aki escapes. He is captured and awakens in Brandt's cabin on ''Ning-Po''. Brandt interrogates before seducing him then flies him to Tokyo the next day, but en route she sets off a flare inside the plane, seals him in his seat, and bails out. Bond manages to land the plane and flees before it explodes.
+
+Bond discovers where ''Ning-Po'' unloaded. He flies over the area in an armed [[autogyro]] created by [[Q (James Bond)|Q]]. Near a [[volcano]], Bond is attacked by and destroys four helicopters, confirming his suspicions of a nearby base. A Soviet spacecraft is captured in orbit by another unidentified craft, heightening tensions with the United States. The mysterious spaceship lands in a base hidden inside the volcano, operated by [[Ernst Stavro Blofeld]] of SPECTRE, who has been hired by an unnamed [[great power]] to start a Soviet-American war. Blofeld summons Osato and Brandt to his quarters for not having killed Bond; Osato blames Brandt, and Blofeld drops her into a pool filled with [[piranha]]s.
+
+[[File:Château de Himeji02.jpg|thumb|The [[Himeji Castle]], location of the ninjas' training.]]
+
+In Kyoto, Bond prepares to conduct a closer investigation of the island by training with Tanaka's ninjas and donning a Japanese disguise, which will include a staged marriage to an [[Ama diver]], performed by an agent known on the island. While still in Kyoto, Aki is killed when she is poisoned in her sleep by a SPECTRE agent targeting Bond, who is asleep next to her.
+
+Bond is introduced to Tanaka's student, [[Kissy Suzuki]], who will perform the role of his wife. Acting on a lead, the pair reconnoitre a cave booby-trapped with [[phosgene]] gas, which leads to the volcano with the secret rocket base. Bond slips inside while Kissy goes to alert Tanaka. He locates and frees the captured American and Soviet astronauts and, with their help, steals a [[space suit]] to infiltrate the SPECTRE spacecraft, ''Bird One''. However, Blofeld spots and detains him while ''Bird One'' is launched. He is taken into the control room, where he meets Blofeld.
+
+''Bird One'' closes in on an American space capsule, and U.S. forces prepare to launch a nuclear attack on the Soviet Union. Meanwhile, Tanaka's ninjas approach the base's entrance, but are detected and fired upon. Bond distracts Blofeld and lets in the ninjas. Blofeld kills Osato for his failure to eliminate Bond and prepares to execute him as well, but is stopped by Tanaka and flees. Bond fights his way back to the control room, kills Blofeld's bodyguard Hans, and activates ''Bird One''{{'s}} [[self-destruct]] before it reaches the American capsule. As the Americans stand down their forces, Blofeld activates the base's self-destruct system and escapes. Bond, Kissy, Tanaka, and the surviving ninjas leave before the eruption destroys the base, and are picked up by the [[Japan Maritime Self-Defense Force]] and the British Secret Service.
+
+== Cast ==
+[[File:007volcanocrater blofeld.jpg|alt=Large, underground missile silo with a missile pointing out the hole toward the sky next to a support structure. Five characters stand in the foreground.|thumb|The sets of Blofeld's hideout at [[Pinewood Studios]]. From left, [[Lois Maxwell]], [[Akiko Wakabayashi]], [[Sean Connery]], [[Karin Dor]] and [[Mie Hama]] examine the set during a break in filming. Spacecraft ''Bird One'' is in the background.]]
+* [[Sean Connery]] as [[James Bond filmography|James Bond]], an MI6 agent
+<!-- starring opening credits -->
+* [[Akiko Wakabayashi]] as [[Aki (James Bond)|Aki]], an agent with the Japanese secret service who assists Bond
+* [[Tetsurō Tamba]] as [[List of James Bond allies#Tiger Tanaka|Tiger Tanaka]], head of Japanese secret service (voice dubbed by [[Robert Rietti|Robert Rietty]]).
+* [[Mie Hama]] as [[Kissy Suzuki]], an [[Ama (diving)|''ama'' girl]] agent who marries Bond as an undercover ploy; she is never referred to by name (voice dubbed by [[Nikki van der Zyl]] (''uncredited''))
+* [[Teru Shimada]] as Mr. Osato, a Japanese industrialist secretly affiliated to SPECTRE
+* [[Karin Dor]] as Helga Brandt/No. 11, a SPECTRE assassin
+<!-- with -->
+* [[Lois Maxwell]] as [[Miss Moneypenny]], M's secretary
+* [[Desmond Llewelyn]] as [[Q (James Bond)|Q]], head of MI6 technical department
+* [[Charles Gray (actor)|Charles Gray]] as [[Dikko Henderson]], British contact living in Japan. Gray would later play Blofeld in ''[[Diamonds Are Forever (film)|Diamonds Are Forever]]'', also opposite Sean Connery.
+* [[Bernard Lee]] as [[M (James Bond)|M]], the head of MI6
+<!-- and -->
+* [[Donald Pleasence]] as [[Ernst Stavro Blofeld]], the megalomaniacal head of the terrorist syndicate known as [[SPECTRE]]
+<!-- end opening credits -->
+<!-- closing credits only
+* [[Francesca Tu]] (''uncredited'') as Mr. Osato's secretary
+* [[Tsai Chin (actress)|Tsai Chin]] as Chinese Girl (Hong Kong), Ling, undercover MI6 agent<ref>{{cite book |last=Black |first=Jeremy |title=The Politics of James Bond: From Fleming's Novels to the Big Screen |year=2005 |publisher=Bison Books |chapter=The Brosnan films |page=167}}</ref>
+* [[Peter Maivia|Peter Fanene Maivia]] as Car Driver, one of Osato's henchmen, who fights Bond in Osato's office
+* [[Burt Kwouk]] as Spectre Number 3, one of Blofeld's henchmen. Kwouk had previously played the Chinese agent Mr. Ling in ''[[Goldfinger (film)|Goldfinger]]''.
+* [[Michael Chow (restaurateur)|Michael Chow]] as Spectre Number 4, one of Blofeld's henchmen and Mr Osato's secretary
+* [[Ronald Rich]] as Blofeld's bodyguard, Hans
+* [[David Toguri]] as Assassin (Bedroom), one of Osato's henchmen, who kills Aki
+* [[John Stone (actor)|John Stone]] as Submarine Captain
+* [[Norman Jones (actor)|Norman Jones]] as Astronaut – 1st American Spacecraft
+* Paul Carson as Astronaut – 1st American Spacecraft
+* Laurence Herder as Cosmonaut – Soviet Spacecraft
+* [[Richard Graydon]] as Cosmonaut – Soviet Spacecraft
+* Bill Mitchell as Astronaut – 2nd American Spacecraft
+* [[George Roubicek]] as Astronaut – 2nd American Spacecraft
+* [[Alexander Knox]] as the US President
+* [[Ed Bishop]] (''uncredited'') as NASA Hawaii technician, who warns 1st American spacecraft of approaching unidentified craft.<ref>{{cite web |url=https://www.imdb.com/title/tt0062512/fullcredits?ref_=tt_ql_1 |title=''You Only Live Twice (1967) – Full Cast and Crew'' |website=imdb.com |access-date=6 September 2019 |archive-date=8 March 2021 |archive-url=https://web.archive.org/web/20210308140221/https://www.imdb.com/title/tt0062512/fullcredits?ref_=tt_ql_1 |url-status=live}}</ref> Bishop would later play the also uncredited role of Klaus Hergersheimer in ''[[Diamonds Are Forever (film)|Diamonds Are Forever]]''.
+* [[Frazer Hines]] (''uncredited'') as Spectre Number 4 (Mr. Osato's Secretary) (voice)
+* [[Shane Rimmer]] (''uncredited'') as NASA Hawaii technician. This was Rimmer's first contribution to the Bond franchise, as he would later appear as Tom in ''[[Diamonds Are Forever (film)|Diamonds Are Forever]]'' (''uncredited''), ''[[Live and Let Die (film)|Live and Let Die]]'' (albeit as a voice and uncredited) and as Commander Carter in ''[[The Spy Who Loved Me (film)|The Spy Who Loved Me]]''.
+* [[Richard Marner]] (''uncredited'') as Soviet Controller
+* [[Anthony Ainley]] (''uncredited'') as Hong Kong Policeman
+-->
+
+== Production ==
+[[File:TOYOTA 2000GT Bond vehicles.jpg|alt=A roadster with headlights retracted and a smooth, moulded design.|thumb|[[Aki (James Bond)|Aki]]'s [[Toyota 2000GT]] Open-Top was ranked by ''[[Complex (magazine)|Complex]]'' in 2011 as the seventh-best car in the ''James Bond'' series.<ref name=complex>[https://web.archive.org/web/20111204205841/http://www.complex.com/rides/2011/11/the-complete-guide-to-james-bonds-cars-video/bond-7 7. The "Modern" Car — The Complete Guide To James Bond's Cars (Video) | Complex]</ref>]]
+''[[On Her Majesty's Secret Service (film)|On Her Majesty's Secret Service]]'' was the intended next film after ''[[Thunderball (film)|Thunderball]]'' (1965), but the producers decided to adapt ''You Only Live Twice'' instead because ''OHMSS'' would require searching for high and snowy locations.<ref name="MGM documentary" /> [[Lewis Gilbert]] originally declined the offer to direct, but accepted after producer [[Albert R. Broccoli]] called him saying: "You can't give up this job. It's the largest audience in the world." [[Peter R. Hunt]], who edited the first five Bond films, recalled that the producers had contracts with several directors, and Gilbert was simply assigned to the film.<ref>{{cite web |url=http://debrief.commanderbond.net/lofiversion/index.php/t14306.html |title=Peter Hunt Interview |publisher=Commanderbond.net |access-date=15 February 2011 |archive-url=https://web.archive.org/web/20120415031554/http://debrief.commanderbond.net/topic/14306-peter-hunt-interview/ |archive-date=15 April 2012}}</ref> [[Ted Moore]], the director of photography on the first four films, was unavailable because he was filming ''[[A Man for All Seasons (1966 film)|A Man for All Seasons]]'' and was replaced by [[Freddie Young]].<ref name=":0">{{Cite book|last=Field|first=Matthew|title=Some kind of hero : 007 : the remarkable story of the James Bond films|date=2015|others=Ajay Chowdhury|isbn=978-0-7509-6421-0|location=Stroud, Gloucestershire|oclc=930556527}}</ref>
+
+Gilbert, Young, producers Broccoli and [[Harry Saltzman]], and production designer [[Ken Adam]] then went to Japan, spending three weeks searching for locations. [[SPECTRE]]'s shore fortress headquarters was changed to an extinct volcano after the team learned that the Japanese do not build castles by the sea. The group was due to return to the UK on a [[British Overseas Airways Corporation|BOAC]] [[Boeing 707]] flight ([[BOAC Flight 911]]) on 5 March 1966, but cancelled after being told they had a chance to watch a ''[[ninja]]'' demonstration.<ref name="MGM documentary" /> That flight crashed 25 minutes after takeoff, killing all on board.<ref>{{cite news |url=http://news.bbc.co.uk/onthisday/hi/dates/stories/march/5/newsid_2515000/2515321.stm |publisher=[[BBC News]] |title=1966: Passenger jet crashes into Mount Fuji |access-date=17 November 2007 |date=5 March 1966 |archive-date=11 November 2013 |archive-url=https://web.archive.org/web/20131111015548/http://news.bbc.co.uk/onthisday/hi/dates/stories/march/5/newsid_2515000/2515321.stm |url-status=live}}</ref> In Tokyo, the crew also found Hunt, who decided to go on holiday after having his request to direct declined. Hunt was invited to direct the [[second unit]] for ''You Only Live Twice'' and accepted the job.<ref>{{cite AV media |people=[[Peter R. Hunt]] |section=On Her Majesty's Secret Service [[audio commentary]] |title=On Her Majesty's Secret Service ''Ultimate Edition'' |at=Disc 1 |publisher=MGM Home Entertainment}}</ref>
+
+Unlike most James Bond films, which usually feature various locations around the world, almost the entire film is set in one country, and several minutes are devoted to an elaborate Japanese wedding. This is in keeping with Fleming's original novel, which also devoted a number of pages to the discussion of Japanese culture. [[Toho Studios]] provided soundstages, personnel, and the female Japanese stars to the producers.<ref>Kalat, David, ''A Critical History and Filmography of Toho's Godzilla Series''. [[McFarland & Company]], 2007. p. 89</ref>
+
+=== Writing ===
+[[File:Little Nellie.jpg|alt=Small, one man, open-cockpit helicopter on a lawn about the size of a car next to it, with a man sitting in it.|thumb|The ''Little Nellie'' [[Wallis WA-116 Agile|WA-116]] [[autogyro]] with its constructor and pilot, [[Ken Wallis]]]]
+The first draft was written by [[Sydney Boehm]] based closely on the original novel.<ref name=":0" /> The producers had [[Harold Jack Bloom]] come to Japan with them to write a screenplay. His work was ultimately rejected, but since several of his ideas were used in the final script, he was given the credit of "Additional Story Material".<ref name=tcm/> Among these elements were the opening with Bond's fake death and burial at sea, and the ninja attack.<ref name=starlog>Soter, Tom. [http://www.tomsoter.com/?q=node/829 Roald Dahl] {{webarchive |url=https://web.archive.org/web/20160307043753/http://www.tomsoter.com/?q=node%2F829 |date=7 March 2016}}. ''[[Starlog]]'', August 1991. Retrieved 15 February 2011.</ref> As the screenwriter of the previous Bond films, [[Richard Maibaum]], was unavailable, [[Roald Dahl]] (a close friend of Ian Fleming) was chosen to write the adaptation, despite having no prior experience writing a screenplay except for the uncompleted ''[[Death, Where is Thy Sting-a-ling-ling?|The Bells of Hell Go Ting-a-ling-a-ling]]''.<ref name="MGM documentary" />
+
+Dahl said that the original novel was "Fleming's worst book, with no plot in it which would even make a movie",<ref name=starlog/> and compared it to a [[Travel literature|travelogue]],<ref>{{cite book |last1=Cork |first1=John |last2=Scivally |first2=Bruce |year=2006 |title=James Bond: The Legacy 007 |publisher=[[Abrams Books|Harry N. Abrams]] |isbn=978-0-8109-8252-9 |page=[https://archive.org/details/jamesbond0000cork/page/100 100] |url=https://archive.org/details/jamesbond0000cork/page/100}}</ref> stating that he had to create a new plot though "I could retain only four or five of the original story's ideas."<ref>{{cite book |title=The complete James Bond movie encyclopedia |first=Steven Jay |last=Rubin |publisher=Contemporary Books |year=2003 |isbn=978-0-07-141246-9 |page=97}}</ref> On creating the plot, Dahl said he "did not know what the hell Bond was going to do" despite having to deliver the first draft in six weeks, and decided to do a basic plot similar to ''[[Dr. No (film)|Dr. No]]''.<ref name=starlog/> He was inspired by the story of a missing [[Nuclear weapons of the United Kingdom|nuclear-armed]] [[United States Air Force|U.S. Air Force]] [[bomber]] over [[Francoist Spain|Spain]] and by the Soviet Union and the United States' recent first [[Extravehicular activity|spacewalks]] from [[Voskhod 2]] and [[Gemini 4]].<ref name=":0" /> Dahl was given a free rein on his script, except for the character of Bond and "the girl formula", involving three women for Bond to seduce&nbsp;– an ally and a henchwoman who both get killed, and the main Bond girl. While the third involved a character from the book, Kissy Suzuki, Dahl had to create Aki and Helga Brandt to fulfil the rest.<ref>{{cite journal |title=007's Oriental Playfuls |journal=[[Playboy]] |author=Dahl, Roald |pages=86–87 |issue=June 1967 |author-link=Roald Dahl}}</ref>
+
+Gilbert was mostly collaborative with Dahl's work, as the writer declared: "He not only helped in script conferences, but had some good ideas and then left you alone, and when you produced the finished thing, he shot it. Other directors have such an ego that they want to rewrite it and put their own dialogue in, and it's usually disastrous. What I admired so much about Lewis Gilbert was that he just took the screenplay and shot it. That's the way to direct: You either trust your writer or you don't."<ref name=starlog/>
+
+=== Casting ===
+[[File:Blofeld by Jan Werich.jpg|alt=Upper body shot of a middle aged man with short, greying hair, moustache and goatee, holding a cat in his arms.|thumb|[[Jan Werich]] as Blofeld]]
+When the time came to begin ''You Only Live Twice'', the producers were faced with the problem of a disenchanted star. Sean Connery had stated that he was tired of playing James Bond and all of the associated commitment (time spent filming and publicising each movie), together with finding it difficult to do other work, which would potentially lead to [[Typecasting (acting)|typecasting]].<ref name=tcm/><ref>[http://www.alternative007.co.uk/7.htm In Praise of George Lazenby] {{webarchive |url=https://web.archive.org/web/20150325000000/http://www.alternative007.co.uk/7.htm |date=25 March 2015}}&nbsp;– Alternative 007</ref> Saltzman and Broccoli were able to persuade Connery by increasing his fee for the film, but geared up to look for a replacement.
+
+[[Jan Werich]] was originally cast by producer [[Harry Saltzman]] to play Blofeld. Upon his arrival at the [[Pinewood Studios|Pinewood]] set, both producer [[Albert R. Broccoli]] and director [[Lewis Gilbert]] felt that he was a poor choice, resembling a "poor, benevolent [[Santa Claus|Father Christmas]]". Nonetheless, in an attempt to make the casting work, Gilbert continued filming. After several days, both Gilbert and Broccoli determined that Werich was not menacing enough, and recast Blofeld with [[Donald Pleasence]] in the role.<ref name="MGM documentary" /> Pleasence's ideas for Blofeld's appearance included a [[Kyphosis|hump]], a limp, a beard, and a lame hand, before he settled on the scar.<ref>{{cite news |author=Ian Nathan |title=Unseen Bond |work=[[Empire (magazine)|Empire]] |date=October 2008 |page=100}}</ref> He found it uncomfortable, though, because of the glue that attached it to his eye.<ref name="commentary" /> [[Helmut Qualtinger]] was also considered for the role of Blofeld.<ref>{{cite magazine |title=Der Grosse Nullnull |date=1966 |magazine=[[Der Spiegel]] |issue=35 |access-date=13 March 2013 |url=https://www.spiegel.de/politik/der-grosse-nullnull-a-5231ca97-0002-0001-0000-000046414071?context=issue}}</ref>
+
+Many European models were tested for Helga Brandt, including German actress [[Eva Renzi]] who passed on the film,<ref>{{cite book |last1=Lisanti |first1=Tom |last2=Paul |first2=Louis |title=Film Fatales: Women in Espionage Films and Television, 1962–1973 |page=252 |publisher=McFarland & Company |year=2002 |isbn=978-0786411948}}</ref> with German actress [[Karin Dor]] being cast. Dor performed the stunt of falling into a pool to depict Helga's demise, without the use of a double.<ref>{{cite AV media |people=[[Karin Dor]] |title=You Only Live Twice Commentary track |publisher=MGM Home Entertainment Inc |year=2000}}</ref> Dor was dubbed by a different actress for the German release.<ref>[http://www.synchronkartei.de/index.php?action=show&type=film&id=2064 Deutsche Synchronkartei] {{webarchive |url=https://web.archive.org/web/20120724042601/http://www.synchronkartei.de/index.php?action=show&type=film&id=2064 |date=24 July 2012}}</ref>
+
+Actress [[Tsai Chin (actress)|Tsai Chin]] played Ling, the Bond Girl who helped fake Bond's death. She would appear as Madame Wu in the 2006 James Bond thriller ''[[Casino Royale (2006 film)|Casino Royale]]''.
+
+UA CEO Bud Ornstein met with [[Toshiro Mifune]] in the [[Canary Islands]] to try to convince him to play Tiger Tanaka, but he was already committed to appear in ''[[Grand Prix (1966 film)|Grand Prix]]''.<ref name=":0" /> Gilbert had chosen [[Tetsurō Tamba]] after working with him in ''[[The 7th Dawn]]''. A number of martial arts experts were hired as the ninjas. The two Japanese female parts proved difficult to cast, due to most of the actresses tested having little English. [[Akiko Wakabayashi]] and [[Mie Hama]], both [[Toho|Toho Studios]] stars, were eventually chosen and started taking [[English language|English]] classes in the UK. Hama, initially cast in the role of Tanaka's assistant, had difficulty with the language. Initially the producers were going to fire her, but after Tamba suggested she would commit suicide if they did so instead switched her role with Wakabayashi, who had been cast as Kissy, a part with less dialogue. Wakabayashi only requested that her character name, "Suki", be changed to "Aki".<ref name="MGM documentary" />
+
+=== Filming ===
+Filming of ''You Only Live Twice'' lasted from July 1966 to March 1967.<ref name=booklet>{{cite AV media notes |title=You Only Live Twice Ultimate Edition DVD |year=2006}}</ref>
+
+The film was shot primarily in Japan, and most of the locations are identifiable.
+
+In summary:<mapframe text="James Bond's Japan in ''You Only Live Twice''" latitude="34.161818" longitude="135.021973" zoom="5" width="300" height="200" align="right">{
+  "type": "FeatureCollection",
+  "features": [
+
+   {
+      "type": "Feature",
+      "properties": {
+          "title": "[[Hotel New Otani Tokyo]]",
+          "description": "Osato Chemicals headquarters<br />[[File:Hotel-New-Otani-The-Main-01.jpg|150px]]",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.734082, 35.681223]
+      }
+    },
+
+   {
+      "type": "Feature",
+      "properties": {
+          "title": "[[Himeji Castle]]",
+          "description": "Ninja training school<br />[[File:Himeji castle in may 2015.jpg|150px]]",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [134.693983, 34.839395]
+      }
+    },
+
+   {
+      "type": "Feature",
+      "properties": {
+          "title": "[[Shinmoedake]]",
+          "description": "Blofeld's lair<br />[[File:Mount Shinmoe and Mount Takachihonomine 2012-11-18 (8337230446).jpg|150px]]",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [130.882868, 31.911423]
+      }
+    },
+
+   {
+      "type": "Feature",
+      "properties": {
+          "title": "[[Seiganto-ji]]",
+          "description": "James and Kissy's wedding<br />[[File:Seigantoji01.JPG|150px]]",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [135.889894, 33.669241]
+      }
+    },
+
+   {
+      "type": "Feature",
+      "properties": {
+          "title": "Tenpozanchō, [[Kagoshima]]",
+          "description": "Q's workshop",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [130.561754, 31.571798]
+      }
+    },
+
+   {
+      "type": "Feature",
+      "properties": {
+          "title": "[[Nakano-shimbashi Station]]",
+          "description": "Entrance to Tanaka's office<br />[[File:Nakano-shimbashi-building.jpg|150px]]",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.674363, 35.692514]
+      }
+    },
+
+ {
+      "type": "Feature",
+      "properties": {
+          "title": "[[Kuramae Kokugikan]]",
+          "description": "Sumo fight<br />[[File:Kuramae Kokugikan January 1950.jpg|150px]]",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.788773, 35.697604]
+      }
+    },
+
+ {
+      "type": "Feature",
+      "properties": {
+          "title": "Good Fukuhisa Restaurant",
+          "description": "Dikko Henderson's house",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.736925, 35.584252]
+      }
+    },
+
+ {
+      "type": "Feature",
+      "properties": {
+          "title": "Shigetomi-so",
+          "description": "Tiger Tanaka's house",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [130.572891, 31.608241]
+      }
+    },
+
+ {
+      "type": "Feature",
+      "properties": {
+          "title": "Bonotsucho Akime",
+          "description": "Ama village and Kissy's house<br />[[File:Bounotsu-cho Akime, Minamisatsuma.JPG|150px]]",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [130.199487, 31.359155]
+      }
+    },
+
+   {
+      "type": "Feature",
+      "properties": {
+          "title": "[[Port of Kobe]]",
+          "description": "Dock fight",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [135.214344, 34.691884]
+      }
+    },
+
+   {
+      "type": "Feature",
+      "properties": {
+          "title": "Okiakime Island",
+          "description": "Cave entrance to volcano<br />[[File:Okiakime Islands 2020.JPG|150px]]",
+          "marker-symbol": "cinema",
+          "marker-size": "medium",
+          "marker-color": "06C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [130.160749, 31.353277]
+      }
+    },
+
+  ]
+}</mapframe>
+* Tokyo: After arriving in Japan at Akime, Bond goes to Tokyo. The initial scenes are set in and around the [[Ginza]] area. The [[Hotel New Otani Tokyo]] served as the outside for Osato Chemicals, and the hotel's gardens were used for scenes of the [[ninja]] training. A car chase using the [[Toyota 2000GT#2000GT Open-Top, the "Bond Model"|Toyota 2000GT]] and a [[Toyota Crown#S40|Toyota Crown]] was largely filmed in the area around the [[Olympic Stadium, Tokyo|Olympic Stadium]] used previously for the [[1964 Summer Olympics]]. [[Tokyo Tower]] and the centre of Tokyo can be briefly seen in a sequence where the villains' car is dropped in Tokyo Bay. Tanaka's private subway station was filmed at the [[Tokyo Metro]]'s [[Nakano-shimbashi Station]]. A sumo wrestling match was filmed at Tokyo's sumo hall, the [[Kuramae Kokugikan]]; this has since been demolished.
+* [[Port of Kobe|Kobe Docks]] appears in a sequence when Bond investigates the ship ''Ning-Po'', and is involved in a fight.
+* Bond's wedding at a Shinto shrine was filmed in [[Nachikatsuura|Nachi]].
+* [[Himeji Castle]] in [[Hyōgo Prefecture]] was depicted as Tanaka's ninja training camp.
+* The village of [[Minamisatsuma|Bonotsucho Akime]] was where Bond and his Ama wife lived and where the Ama scenes were shot.
+* The ryokan Shigetomi-so (now known as Shimazu Shigetomisoh Manor) was used as the exterior of Tanaka's house.
+* [[Kagoshima Prefecture]] was the location for various scenes depicting Little Nellie.
+* Mount [[Shinmoedake|Shinmoe-dake]] in [[Kyushu|Kyūshū]] was used for the exteriors of SPECTRE's headquarters.<ref name="MGM documentary">{{cite AV media |title=Inside You Only Live Twice: An Original Documentary |medium=Television |people=Production Staff |publisher =MGM Home Entertainment Inc |year=2000}}</ref><ref name="On Location With Ken Adam">{{cite AV media |title=On Location With Ken Adam |publisher=MGM Home Entertainment}} You Only Live Twice: Ultimate Edition DVD (Disc 2)</ref><ref name="exotic">{{cite AV media |title=Exotic Locations |publisher=MGM Home Entertainment}} You Only Live Twice: Ultimate Edition DVD (Disc 2)</ref>
+
+Most of the interiors were shot at Pinewood. The opening sequence in Hong Kong used some location footage of a street in [[Kowloon]]. Hong Kong's Victoria Harbour is also shown, but the at-sea burial of Bond and the retrieval of the corpse was filmed off Gibraltar and the Bahamas. The scenes with the light aircraft ferrying Bond to his supposed death were shot over very English-looking countryside in Buckinghamshire, whereas this was supposed to be Japan.{{citation needed|date=January 2026}}
+
+Large crowds were present in Japan to see the shooting. A Japanese fan began following Sean Connery with a camera, and police had to deal with fan incursions several times during shooting.<ref name="MGM documentary" /><ref name="commentary">{{cite AV media |title=You Only Live Twice [[audio commentary|Commentary track]] |medium=DVD |publisher=MGM Home Entertainment Inc |year=2000}}</ref>
+
+The heavily armed [[Wallis WA-116 Agile|WA-116]] [[autogyro]] "Little Nellie" was included after Ken Adam heard a radio interview with its inventor, [[Royal Air Force|RAF]] Wing Commander [[Ken Wallis]]. Little Nellie was named after music hall star [[Nellie Wallace]], who has a similar surname to its inventor. Wallis piloted his invention, which was equipped with various mock-up armaments by [[John Stears]]' special effects team, during production.<ref name=booklet/>
+
+"Nellie"'s battle with helicopters proved to be difficult to film. The scenes were initially shot in [[Miyazaki Prefecture|Miyazaki]], first with takes of the gyrocopter, with more than 85 take-offs, five hours of flight and Wallis nearly crashing into the camera several times. A scene filming the helicopters from above created a major [[Vertical draft|downdraft]], and cameraman John Jordan's foot was severed by the craft's rotor. It was surgically reattached by surgeons visiting the country, and then amputated in London when the surgery was deemed to have been flawed.<ref>{{cite web |last1=Clarke |first1=Roger |title=Story of the Scene: You Only Live Twice (1967) |url=https://www.independent.co.uk/arts-entertainment/films/features/story-of-the-scene-you-only-live-twice-1967-1758895.html |website=[[The Independent]] |date=23 July 2009 |access-date=28 December 2019 |archive-date=28 December 2019 |archive-url=https://web.archive.org/web/20191228205823/https://www.independent.co.uk/arts-entertainment/films/features/story-of-the-scene-you-only-live-twice-1967-1758895.html |url-status=live}}</ref> Jordan would continue work for the Bond series with a prosthetic foot. The concluding shots involved explosions, which the Japanese government did not allow in a national park; hence, the crew moved to [[Torremolinos]], Spain, which was found to resemble the Japanese landscape.<ref name="MGM documentary" />  The shots of the volcano were filmed at [[Shinmoedake]] on [[Kyushu]] Island.<ref>{{cite web |url=http://www.nydailynews.com/news/world/2011/01/27/2011-01-27_mount_shinmoedake_scene_of_sean_connery_you_only_live_twice_james_bond_movie_eru.html?r=news |title=Japan volcano Mount Shinmoedake, scene of Sean Connery 'You Only Live Twice' James Bond film, erupts |work=[[New York Daily News]] |date=27 January 2011 |access-date=2012-08-19 |archive-date=4 April 2011 |archive-url=https://web.archive.org/web/20110404155257/http://www.nydailynews.com/news/world/2011/01/27/2011-01-27_mount_shinmoedake_scene_of_sean_connery_you_only_live_twice_james_bond_movie_eru.html?r=news |url-status=dead}},</ref>
+
+The sets of SPECTRE's volcano base, including operative heliport and monorail, were constructed at a lot inside [[Pinewood Studios]], at a cost of $1&nbsp;million.<ref name="MGM documentary" /><ref name="On Location With Ken Adam" /> The {{convert|45|m|ft|0|abbr=on}} tall set could be seen from {{convert|5|km|mi|0|abbr=off}} away, and attracted many people from the region.<ref name="cork-livetwice">{{cite AV media |people=John Cork |title=You Only Live Twice Commentary track |publisher=MGM Home Entertainment Inc |year=2000}}</ref> Locations outside Japan included using the [[Royal Navy]] frigate {{HMS|Tenby|F65|6}}, then in [[Gibraltar]], for the sea burial,<ref>[http://www.jeffmays.talktalk.net/007.htm HMS Tenby Association] {{webarchive |url=https://web.archive.org/web/20160304072907/http://www.jeffmays.talktalk.net/007.htm |date=4 March 2016}}. Jeffmays.talktalk.net. Retrieved 15 February 2011.</ref> Hong Kong for the scene where Bond fakes his death, and Norway for the Soviet radar station.<ref name="MGM documentary" /><ref name="exotic" /><ref name="cork-livetwice" />
+
+Sean Connery's then-wife [[Diane Cilento]] performed the swimming scenes for at least five Japanese actresses, including Mie Hama.<ref name="MGM documentary" /> Martial arts expert [[Donn F. Draeger]] provided martial arts training, and also doubled for Connery.<ref name=MAT>{{cite book |last=Corcoran |first=John |title=Martial Arts: Traditions, History, People |publisher=W.H. Smith Publishers Inc. |year=1988 |isbn=0-8317-5805-8 |page=[https://archive.org/details/martialartstradi00fark/page/320 320] |url-access=registration |url=https://archive.org/details/martialartstradi00fark/page/320}}</ref> Lewis Gilbert's regular editor, [[Thelma Connell]], was originally hired to edit the film. However, after her initial, almost three-hour cut received a terrible response from test audiences, Peter R. Hunt was asked to re-edit the film. Hunt's cut proved a much greater success, and he was awarded the director's chair on the next film as a result.<ref name=tcm>{{cite web |url=https://www.tcm.com/this-month/article/235281 |title=You Only Live Twice |publisher=[[Turner Classic Movies]] |access-date=25 January 2011}}</ref>
+
+=== Music ===
+{{main|You Only Live Twice (soundtrack)}}
+The soundtrack was the fourth of the series to be composed by [[John Barry (composer)|John Barry]]. He tried to incorporate the "elegance of the Oriental sound" with Japanese music-inspired tracks.<ref name="barry">{{cite AV media |people=[[John Barry (composer)|John Barry]] |title=You Only Live Twice [[audio commentary|Commentary track]] |medium=DVD |publisher=MGM Home Entertainment Inc |year=2000}}</ref> The theme song, "[[You Only Live Twice (song)|You Only Live Twice]]", was composed by Barry and lyricist [[Leslie Bricusse]], and sung by [[Nancy Sinatra]] after her father [[Frank Sinatra]] passed on the opportunity.<ref name="James Bond 2014">Burlingame, Jon. ''The Music of James Bond''. [[Oxford University Press]], 2014. {{ISBN|978-0199358854}}</ref> Nancy Sinatra was reported to be very nervous while recording&nbsp;– first she wanted to leave the studio; then she claimed to sometimes "sound like [[Minnie Mouse]]".<ref>{{cite AV media |people=[[Nancy Sinatra]] |title=You Only Live Twice [[audio commentary|Commentary track]] |medium=DVD |publisher=MGM Home Entertainment Inc |year=2000}}</ref> Barry declared that the final song uses 25 different takes.
+
+There are two versions of the song "You Only Live Twice", sung by Nancy Sinatra, one directly from the movie soundtrack, and a second one for record release arranged by [[Billy Strange]].<ref>{{cite web | title=Billy Strange : James Bond Double Feature -- You Only Live Twice & Casino Royale (LP, Vinyl record album) | url=https://www.dustygroove.com/item/656558/Billy-Strange:James-Bond-Double-Feature-You-Only-Live-Twice-Casino-Royale }}</ref> The movie soundtrack song is widely recognised for its striking opening bars and oriental flavour, and was far more popular on radio. The record release reached No. 44 on the ''Billboard'' charts in the US, and No. 11 in the UK. Both versions of the title song are available on CD.
+
+A different title song was originally recorded by [[Julie Rogers]], but eventually discarded.<ref name="James Bond 2014"/> Only two lines from that version were kept in the final lyrics, and the orchestral part was changed to fit Sinatra's vocal range. Rogers' version only appeared in a [[The Best of Bond... James Bond#30th Anniversary Collection Limited Edition|James Bond 30th Anniversary CD]], with no singer credit.<ref>{{cite web |url=https://www.mi6-hq.com/sections/articles/yolt_song_history |title=You Only Sing Twice |publisher=[[Mi6-HQ.com]] |date=17 July 2007 |access-date=11 April 2017 |archive-date=12 April 2017 |archive-url=https://web.archive.org/web/20170412062752/https://www.mi6-hq.com/sections/articles/yolt_song_history |url-status=live}}</ref><ref>{{cite web |url=https://www.mi6-hq.com/sections/articles/interview_julie_rogers.php3 |title=Julie Rogers Interview |publisher=Mi6-HQ.com |date=27 June 2007 |access-date=11 April 2017 |archive-date=12 April 2017 |archive-url=https://web.archive.org/web/20170412062924/https://www.mi6-hq.com/sections/articles/interview_julie_rogers.php3 |url-status=live}}</ref><ref>{{cite web |url=http://www.tjbd.co.uk/content/james-bond-soundtracks/you-only-live-twice-soundtrack.htm |title=You Only Live Twice soundtrack |publisher=The James Bond Dossier |access-date=23 May 2010 |date=27 February 2010 |archive-date=31 May 2010 |archive-url=https://web.archive.org/web/20100531132212/http://www.tjbd.co.uk/content/james-bond-soundtracks/you-only-live-twice-soundtrack.htm |url-status=live}}</ref> In the 1990s, an alternative example of a possible theme song (also called "You Only Live Twice" and sung by [[Lorraine Chandler]]) was discovered in the vaults of [[RCA Records]]. It became a very popular track with followers of the [[Northern soul]] scene (Chandler was well known for her high-quality soul output on RCA) and can be found on several RCA soul compilations.<ref>{{cite web |url={{AllMusic |class=artist |id=p185122/biography |pure_url=yes}} |title=Biography&nbsp;– Lorraine Chandler |publisher=[[AllMusic]] |access-date=2 February 2008}}</ref>
+
+== Promotion ==
+[[File:You Only Live Twice (1967), trailer.webm|thumb|thumbtime=178|upright=1.5|Original theatrical trailer for ''You Only Live Twice''.]]
+To promote the film, [[United Artists Television]] produced a one-hour colour television programme titled ''Welcome to Japan, Mr. Bond'', which first aired on 2 June 1967 in the United States on [[NBC]].<ref>{{cite magazine |last=Shayon |first=Robert Lewis|title=TV and Radio |magazine=[[Saturday Review (U.S. magazine)|Saturday Review]] |volume=50 |issue=25 |page=49 |date=24 June 1967}}</ref> Bond regulars Lois Maxwell and Desmond Llewelyn appeared, playing respectively Miss Moneypenny and Q. [[Kate O'Mara]] appears as Miss Moneypenny's assistant.<ref>{{cite web |url=http://www.007magazine.co.uk/fleming/kentish08.htm |title=From Kent, With Love |publisher=007 Magazine |access-date=12 December 2012 |archive-date=28 August 2013 |archive-url=https://web.archive.org/web/20130828200253/http://www.007magazine.co.uk/fleming/kentish08.htm |url-status=live}}</ref> The programme shows clips from ''You Only Live Twice'' and the then four existing Bond films, and contained a storyline of Moneypenny trying to establish the identity of Bond's bride.<ref>{{cite news |title=Sean Connery Stars in 'Welcome to Japan, Mr. Bond' |newspaper=[[Milwaukee Sentinel]] |date=2 June 1967 |page=8 |url=https://news.google.com/newspapers?nid=1368&dat=19670602&id=-WAqAAAAIBAJ&pg=7003,207639 |via=[[Google News Archive]]}}{{Dead link|date=August 2024 |bot=InternetArchiveBot |fix-attempted=yes}}</ref>
+
+== Release and reception ==
+''You Only Live Twice'' premiered at the [[Odeon Leicester Square]] in London on 12 June 1967, with Queen [[Elizabeth II]] in attendance.<ref name=premiere>{{cite web |url=https://www.mi6-hq.com/sections/articles/yolt_premiere |title=Premiere & Press |work=MI6-HQ.com |date=12 June 2017 |access-date=10 May 2020 |archive-date=8 March 2021 |archive-url=https://web.archive.org/web/20210308102225/https://www.mi6-hq.com/sections/articles/yolt_premiere |url-status=live}}</ref> The film opened the following day in the United Kingdom and United States, set an opening day record at the Odeon Leicester Square, and went to number one in the United States with a weekend gross of $600,000.<ref name=premiere/> It grossed $7&nbsp;million from 161 theatres in the United States in its first three weeks,<ref name=premiere/> and was number one for seven weeks.<ref>{{cite magazine |magazine=[[Variety (magazine)|Variety]] |page=4 |title=National Boxoffice Survey |date=9 August 1967}}</ref> The film grossed $43&nbsp;million in the United States and over $68&nbsp;million worldwide.<ref>{{cite web |url=http://the-numbers.com/movies/1967/0YOLT.php |title=You Only Live Twice |work=The Numbers |publisher=Nash Information Service |access-date=31 January 2008 |archive-date=5 February 2008 |archive-url=https://web.archive.org/web/20080205102542/http://www.the-numbers.com/movies/1967/0YOLT.php |url-status=live}}</ref>
+
+Apart from the film reception, the title sequence of the film received praise with critic [[Pauline Kael]] mentioning that it had an unexpected element, that of "finding death in space lyrical."<ref>{{Cite book |last=Kael |first=Pauline |url=https://books.google.com/books?id=tkShTL84MrcC |title=The Age of Movies: Selected Writings of Pauline Kael: A Library of America Special Publication |date=2011-10-27 |publisher=Library of America |isbn=978-1-59853-171-8 |pages=229 |language=en}}</ref>
+
+=== Contemporary reviews ===
+[[Roger Ebert]] of the ''[[Chicago Sun-Times]]'' awarded the film two-and-a-half stars out of four, in which he criticised the focus on gadgets, declaring "the formula fails to work its magic. Like its predecessor ''Thunderball'', another below-par entry, this one is top-heavy with gadgets but weak on plotting and getting everything to work at the same time."<ref>{{cite news |last=Ebert |first=Roger |url=https://www.rogerebert.com/reviews/you-only-live-twice-1967 |title=You Only Live Twice review |date=19 June 1967 |work=[[Chicago Sun-Times]] |access-date=29 April 2020 |author-link=Roger Ebert |via=[[RogerEbert.com]] |archive-date=25 April 2020 |archive-url=https://web.archive.org/web/20200425131709/https://www.rogerebert.com/reviews/you-only-live-twice-1967 |url-status=live}}</ref> [[Bosley Crowther]], reviewing for ''[[The New York Times]]'', felt "there's enough of the bright and bland bravado of the popular British super-sleuth mixed into this melee of rocket-launching to make it a bag of good Bond fun. And there's so much of that scientific clatter – so much warring of super-capsules out in space and fussing with electronic gadgets in a great secret underground launching pad&nbsp;– that this way out adventure picture should be the joy and delight of the youngsters and give pleasure to the reasonable adults who can find release in the majestically absurd."<ref>{{cite news |last=Crowther |first=Bosley |url=https://www.nytimes.com/1967/06/14/archives/screen-sayonara-007connery-is-at-it-again-as-whatshisname.html |title=Screen: Sayonara, 007 |work=[[The New York Times]] |page=40 |date=14 June 1967 |access-date=29 April 2020 |archive-date=25 September 2020 |archive-url=https://web.archive.org/web/20200925033405/https://www.nytimes.com/1967/06/14/archives/screen-sayonara-007connery-is-at-it-again-as-whatshisname.html |url-status=live}}</ref> [[Charles Champlin]] of the ''[[Los Angeles Times]]'' wrote the film was "a fast, funny, no-holds-barred piece of outrageous nonsense."<ref>{{cite news |last=Champlin |first=Charles |url=https://www.newspapers.com/clip/119457452/charles-champlins-review-of-you-only/ |title=James Bond-San Is Back Again |work=Los Angeles Times |at=Part IV, p. 10 |date=16 June 1967 |access-date=22 February 2023 |archive-url=https://web.archive.org/web/20230222172338/https://www.newspapers.com/clip/119457452/charles-champlins-review-of-you-only/ |archive-date=22 February 2023 |via=[[Newspapers.com]] |url-status=live}} {{Open access}}</ref>
+
+''[[Variety (magazine)|Variety]]'' stated more positively: "As entertainment [''You Only Live Twice''] compares favourably in quality and is replete with as many fights, gadgets, and beauties as its predecessors".<ref>{{cite news |url=https://variety.com/1966/film/reviews/you-only-live-twice-1200421183/ |title=Film Reviews: You Only Live Twice |work=Variety |date=14 June 1967 |access-date=29 April 2020 |archive-date=15 July 2020 |archive-url=https://web.archive.org/web/20200715104151/https://variety.com/1966/film/reviews/you-only-live-twice-1200421183/ |url-status=live}}</ref> ''[[Time (magazine)|Time]]'' magazine was sharply critical of the film, claiming the franchise had become "the victim of the same misfortune that once befell [[Frankenstein]]: there have been so many flamboyant imitations that the original looks like a copy." The review later derided that "the effects are ineffective. The outer-space sequences would be more appropriate in a grade school educational short entitled Our Amazing Universe, and the volcanic climax is a series of clumsy process shots that no one took the trouble to fix. Even Connery seems uncomfortable and fatigued..."<ref>{{cite magazine |url=http://content.time.com/time/magazine/article/0,9171,837071,00.html |title=Cinema: 006-3/4 |magazine=[[Time (magazine)|Time]] |page=73 |date=30 June 1967 |access-date=29 April 2020 |archive-date=27 January 2021 |archive-url=https://web.archive.org/web/20210127224001/http://content.time.com/time/magazine/article/0,9171,837071,00.html |url-status=live}}</ref> Clifford Terry of the ''[[Chicago Tribune]]'' remarked that "a large percentage of ''You Only Live Twice'' is disappointing, lacking the wit and zip, the pacing and punch, of its predecessors, especially the first three. Roald Dahl's script is larded with sex-slanted jokes that are either pathetically feeble or sophomorically coarse, Bond's patented puns are punier and even Connery's enthusiasm for his shrewd, suave, and sensual character seems to have waned."<ref>{{cite news |last=Terry |first=Clifford |url=https://www.newspapers.com/clip/63687258/clifford-terrys-review-of-you-only/ |title=Budget Goes Up in Bond Venture |work=Chicago Tribune |at=Section 2, p. 22 |date=18 June 1967 |archive-url=https://web.archive.org/web/20210128164651/https://www.newspapers.com/clip/63687258/clifford-terrys-review-of-you-only/ |archive-date=28 January 2021 |access-date=29 April 2020 |via=Newspapers.com |url-status=live}} {{Open access}}</ref>
+
+=== Retrospective reviews ===
+On the [[review aggregator|review aggregation]] website [[Rotten Tomatoes]], the film holds an approval rating of 73% based on 52 reviews with an average rating of 6.71/10. The website's critical consensus reads, "With exotic locales, impressive special effects, and a worthy central villain, ''You Only Live Twice'' overcomes a messy and implausible story to deliver another memorable early Bond flick."<ref>{{cite web |url=https://www.rottentomatoes.com/m/you_only_live_twice |title=You Only Live Twice (1967) |work=[[Rotten Tomatoes]] |publisher=[[Fandango Media]] |access-date=17 February 2026 |archive-date=28 April 2020 |archive-url=https://web.archive.org/web/20200428023717/https://www.rottentomatoes.com/m/you_only_live_twice |url-status=live}}</ref> [[James Berardinelli]] of ''ReelViews'' said that the first half was good, but "It's only during the second half, as the plot escalates beyond the bounds of preposterousness, that the film starts to fragment", criticising Blofeld's appearance and stating "rockets that swallow up spacecraft are a bit too extravagant."<ref>{{cite web |url=http://preview.reelviews.net/movies/y/you_only.html |title=You Only Live Twice |last=Berardinelli |first=James |year=1996 |publisher=ReelViews |access-date=4 March 2008 |archive-date=25 April 2020 |archive-url=https://web.archive.org/web/20200425214914/https://preview.reelviews.net/movies/y/you_only.html |url-status=live}}</ref> Ali Barclay of ''BBC Films'' lightly criticized Dahl's script, writing that Dahl had "clearly helped thrust Bond into a whole new world of villainy and technology, maybe his concepts were slightly ahead of themselves, or maybe he just tried too hard."<ref>{{cite web |title=You Only Live Twice (1967) |url=https://www.bbc.co.uk/films/2001/06/27/you_only_live_twice_1967_review.shtml |publisher=[[BBC]] |access-date=7 March 2008 |archive-date=11 December 2005 |archive-url=https://web.archive.org/web/20051211200537/http://www.bbc.co.uk/films/2001/06/27/you_only_live_twice_1967_review.shtml |url-status=live}}</ref> Leo Goldsmith lauded the volcano base as "the most impressive of Ken Adam's sets for the franchise."<ref>{{cite web |last=Goldsmith |first=Leo |title=You Only Live Twice |url=http://www.notcoming.com/reviews/youonlylivetwice/ |publisher=NotComming.com |access-date=7 March 2008 |archive-date=26 October 2007 |archive-url=https://web.archive.org/web/20071026024436/http://notcoming.com/reviews/youonlylivetwice/ |url-status=live}}</ref> [[Danny Peary]] wrote that ''You Only Live Twice'' "should have been about twenty minutes shorter" and described it as "not a bad Bond film, but it doesn't compare to its predecessors&nbsp;– the formula had become a little stale."<ref>Danny Peary, ''Guide for the Film Fanatic'' ([[Simon & Schuster]], 1986) p.482</ref>
+
+Jim Smith and Stephen Lavington, in their 2002 retrospective, ''Bond Films'', judged Ken Adam's production design "astonishing".<ref>{{cite book |last1=Smith |first1=Jim |last2=Lavington |first2=Stephen |title=Bond Films |date=2002 |publisher=Virgin Books |location=London |isbn=0-7535-0709-9 |pages=89}}</ref> They conclude: "''You Only Live Twice'' is a loving tribute to the idea that nothing succeeds like excess. ... It's more Fleming pastiche than actual Fleming, with elements of previous Eon Bond films sprinkled through a mechanical (yet inspired) screenplay. ... This is pop art, delivered with punch and panache."<ref>Smith; Lavington 89</ref>
+
+''[[IGN]]'' ranked ''You Only Live Twice'' as the fourth-best ''Bond'' film,<ref>{{cite web |url=http://movies.ign.com/articles/746/746573p4.html |title=James Bond's Top 20 |publisher=IGN |date=17 November 2006 |access-date=4 March 2008 |archive-date=11 November 2007 |archive-url=https://web.archive.org/web/20071111211155/http://movies.ign.com/articles/746/746573p4.html |url-status=live}}</ref> and ''[[Entertainment Weekly]]'' as the second-best, considering that it "pushes the series to the outer edge of coolness".<ref>{{cite magazine |url=https://ew.com/article/2006/12/01/countdown-ranking-bond-films/ |title=Ranking the Bond Films |author=Benjamin Svetkey, Joshua Rich |magazine=[[Entertainment Weekly]] |date=15 November 2006 |access-date=4 March 2008 |archive-date=31 December 2007 |archive-url=https://web.archive.org/web/20071231044923/http://www.ew.com/ew/article/0,,1560072_21,00.html |url-status=live}}</ref> However, Norman Wilner of [[MSN]] chose it as the fifth-worst, criticising the plot, action scenes and lack of screentime for Blofeld.<ref>{{cite web |url=http://movies.sympatico.msn.ca/features/ArticleNormanWilner.aspx?cp-documentid=436189 |archive-url=https://web.archive.org/web/20080119210839/http://movies.sympatico.msn.ca/features/ArticleNormanWilner.aspx?cp-documentid=436189 |archive-date=19 January 2008 |title=Rating the Spy Game |publisher=MSN |author=Norman Wilner |access-date=4 March 2008}}</ref> Literary critic Paul Simpson called the film one of the most colourful of the series and credited the prefecture of [[Kagoshima]] for adding "a good flavour" of Japanese influence on the film,<ref>{{cite book |last=Simpson |first=Paul |title=The Rough Guide to James Bond |year=2003 |publisher=Rough Guides |isbn=1-84353-142-9 |page=[https://archive.org/details/roughguidetojame0000unse/page/266 266] |url=https://archive.org/details/roughguidetojame0000unse/page/266}}</ref> but he panned the depiction of Blofeld as a "let-down", "small, bald and a whooping scar".<ref>Simpson 71</ref> Simon Winder said that the film is "perfect" for parodies of the series.<ref>{{cite book |last=Winder |first=Simon |edition=reprint |title=The Man Who Saved Britain: A Personal Journey into the Disturbing World of James Bond |year=2007 |publisher=Picador |isbn=978-0-312-42666-8 |page=226}}</ref> [[John Brosnan]], in his book ''James Bond in the Cinema'', compared the film to an episode of ''[[Thunderbirds (TV series)|Thunderbirds]]'' due to its reliance on gadgetry, but he admitted it had pace and spectacle. [[Christopher Null]] considered the film to be one of James Bond's most memorable adventures but that the plot was  "protracting and quite confusing".<ref>{{cite web |url=http://www.filmcritic.com/misc/emporium.nsf/reviews/You-Only-Live-Twice |title=You Only Live Twice |last=Null |first=Christopher |publisher=Filmcritic.com |access-date=3 March 2008 |archive-url=https://web.archive.org/web/20081208095346/http://www.filmcritic.com/misc/emporium.nsf/reviews/You-Only-Live-Twice |archive-date=8 December 2008}}</ref>
+
+The film is recognised by the [[American Film Institute]] in these lists:
+* 2003: [[AFI's 100 Years...100 Heroes & Villains]]:
+** [[Ernst Stavro Blofeld]]&nbsp;– Nominated Villain<ref>{{cite web |url=http://www.afi.com/Docs/100Years/handv400.pdf |title=AFI's 100 Years...100 Heroes & Villains Nominees |date=2005 |access-date=25 October 2020 |url-status=dead |archive-url=https://web.archive.org/web/20190805075814/http://www.afi.com/Docs/100Years/handv400.pdf |archive-date=5 August 2019}}</ref>
+
+== See also ==
+* [[Outline of James Bond]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Wikiquote}}
+{{commons category}}
+* {{official website|https://www.007.com/the-films/you-only-live-twice/}}
+* {{IMDb title| 0062512}}
+* {{Screenonline title| 741899}}
+* {{TCMDb title| 24266}}
+* {{AFI film| 23251}}
+* {{Rotten Tomatoes| you_only_live_twice}}
+* {{Mojo title| youonlylivetwice}}
+
+{{James Bond films}}
+{{SPECTRE stories}}
+{{Roald Dahl}}
+{{Lewis Gilbert}}
+{{Harry Saltzman|state=autocollapse}}
+{{Portal bar|1960s|Film|United Kingdom}}
+{{Authority control}}
+
+[[Category:1967 action films]]
+[[Category:1967 British films]]
+[[Category:1967 English-language films]]
+[[Category:1960s spy thriller films]]
+[[Category:1967 spy films]]
+[[Category:1967 films]]
+[[Category:Articles containing video clips]]
+[[Category:British sequel films]]
+[[Category:British spy thriller films]]
+[[Category:Cold War spy films]]
+[[Category:Eon Productions films]]
+[[Category:Films about terrorism in Europe]]
+[[Category:Films about World War III]]
+[[Category:Films directed by Lewis Gilbert]]
+[[Category:Films produced by Albert R. Broccoli]]
+[[Category:Films produced by Harry Saltzman]]
+[[Category:Films scored by John Barry (composer)]]
+[[Category:Films set in Hong Kong]]
+[[Category:Films set in Japan]]
+[[Category:Films set on islands]]
+[[Category:Films shot at Pinewood Studios]]
+[[Category:Films shot in England]]
+[[Category:Films shot in Norway]]
+[[Category:Films shot in Gibraltar]]
+[[Category:Films shot in Spain]]
+[[Category:Films shot in Tokyo]]
+[[Category:Films shot in the Bahamas]]
+[[Category:Films shot in Hong Kong]]
+[[Category:Films shot in Virginia]]
+[[Category:Films with screenplays by Harold Jack Bloom]]
+[[Category:Films with screenplays by Roald Dahl]]
+[[Category:James Bond films]]
+[[Category:Japan in non-Japanese culture]]
+[[Category:Ninja films]]
+[[Category:United Artists films]]
+[[Category:You Only Live Twice (film)]]
+[[Category:English-language action adventure films]]
+[[Category:English-language thriller films]]
+[[Category:Japanese-language American films]]

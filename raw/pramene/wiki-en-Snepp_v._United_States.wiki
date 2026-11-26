@@ -1,0 +1,99 @@
+{{Short description|American journalist and whistleblower (born 1943)}}
+{{redirect|Decent Interval|the general historiographical concept|decent interval}}
+{{Infobox person
+| name        = Frank Snepp
+| image       = Frank Snepp on Neon Tommy.jpg
+| caption     = Snepp speaks in 2013
+| birth_name  = Frank Warren Snepp III
+| birth_date  = May 3, 1943
+| birth_place = [[Kinston, North Carolina]]
+| education   = [[Columbia University]] ([[Bachelor of Arts|BA]], [[Master of International Affairs|MIA]])
+| occupation  = investigative journalist, author
+| employer    =
+| known_for   = former chief [[CIA]] analyst in the [[United States Embassy, Saigon]], whistleblower
+| awards      = [[Intelligence Medal of Merit]] (1975)<br>[[Emmy Award]] (1997)<br>[[Peabody Award]] (2006) 
+}}
+'''Frank Warren Snepp, III''' (born May 3, 1943)<ref name="ency" /> is an American journalist and former chief analyst of North Vietnamese strategy for the [[Central Intelligence Agency]] (CIA) in [[Saigon]] during the [[Vietnam War]]. For five out of his eight years as a CIA officer, he worked as interrogator, agent debriefer, and chief strategy analyst in the [[United States Embassy, Saigon]]; he was awarded the [[Intelligence Medal of Merit]] for his work.<ref name="ency" /> Snepp is a former producer for [[KNBC-TV]] in [[Los Angeles, California]]. He was one of the first [[whistle blowers]] who revealed the inner workings, secrets and failures of the [[secret service|national security services]] in the 1970s. As a result of a loss in a 1980 court case brought by the CIA, all of Snepp's publications require prior approval by the CIA.<ref name="CNN" />
+
+==Background==
+Born in [[Kinston, North Carolina]],<ref name=Rabinowitz>Ted Rabinowitz, [http://www.college.columbia.edu/cct/fall13/alumni_profiles1 Frank Snepp ’65, ’68 SIPA Chases the Truth From Saigon to Los Angeles] {{Webarchive|url=https://web.archive.org/web/20131211134825/http://www.college.columbia.edu/cct/fall13/alumni_profiles1 |date=2013-12-11 }}, ''Columbia College Today'', Fall 2013</ref> Snepp studied Elizabethan literature at [[Columbia University]], graduating in 1965.<ref name=Rabinowitz/> After spending a year at [[CBS News]], he returned to Columbia's [[School of International and Public Affairs, Columbia University|School of International and Public Affairs]], from which he graduated in 1968.<ref name=Rabinowitz/>
+
+==Career==
+
+===CIA (1968–1976)===
+Snepp was recruited to the CIA in 1968, by the Associate Dean of the [[School of International and Public Affairs, Columbia University]], [[Philip Mosely]].<ref name=Rabinowitz/> Initially working on [[NATO]] and European security, he was sent to [[Saigon]] in 1969.<ref name=ency>Glenn P. Hastedt (2011), ''[https://books.google.com/books?id=91FyAJDjAvQC&pg=PA711 Spies, Wiretaps, and Secret Operations: A-J]'', [[ABC-CLIO]], p711-2</ref> Here Snepp worked as an analyst and counter-intelligence officer, coordinating agent networks and interrogation of captured enemy forces as well as preparing strategic estimates regarding the enemy.<ref name=ency/> Snepp rejected the usual 2-year rotation, and stayed in Vietnam until the US was forced out in 1975.<ref name=Rabinowitz/> Snepp wrote in 2009 that he was "still haunted" by the "[[psychological manipulation]] and torment of a prisoner" he was involved with as a CIA interrogator.<ref>Frank Snepp, ''[[Los Angeles Times]]'', 27 April 2009, [https://www.latimes.com/archives/la-xpm-2009-apr-27-oe-snepp27-story.html Tortured by the past]</ref>
+
+Snepp was on hand for the [[Fall of Saigon]] and was one of the last Americans to leave the [[US Embassy, Saigon]] before the city fell to the North Vietnamese on April 30, 1975.<ref name=ency/>  Snepp was evacuated with other American personnel in [[Operation Frequent Wind]]. On his return to the US Snepp was awarded the [[Intelligence Medal of Merit]] in December 1975, but he resigned from the Agency in January 1976, upset at its refusal to rescue Vietnamese left behind in the pull-out, and its refusal to acknowledge mistakes made.<ref name=ency/><ref name=onsnepp/>
+
+===Memoir===
+Snepp wrote a memoir, ''Decent Interval'', about the evacuation of US personnel from Saigon. It was published in 1977 without prior approval from the CIA Publications Review Board.<ref name=ency/> Prior to publication, and while still employed at the CIA, Snepp attempted to tell the inspector general about the problems surrounding the evacuation, but was told that it "could not deal with anything so controversial".<ref name=McGory/>
+
+After the book was published, CIA Director [[Stansfield Turner]] pushed for Snepp to be sued and, despite the objections of some [[United States Department of Justice|Department of Justice]] officials, Turner prevailed. Since publication of the book could not be stopped under the constitutional law forbidding [[prior restraint]] of the press, the CIA sued Snepp for [[breach of contract]]. Snepp was accused of violating the [[non-disclosure agreement]] he had signed when he joined the agency that forbade publication of any material about CIA operations without the prior consent of the agency.<ref name=McGory>{{cite journal|last=McGory|first=Mary|title=Whistle Blower Under Fire|journal=Boca Raton News|date=7 March 1978|pages=4|url=https://news.google.com/newspapers?nid=1291&dat=19780307&id=cZgzAAAAIBAJ&pg=3410,1237679}}</ref> Ironically, President [[Jimmy Carter]] permitted the lawsuit against Snepp at the same time he had proposed the creation of a special unit to provide protection for civil service whistle blowers. In a press conference, Carter said that Snepp did not qualify as a whistleblower as he did not "reveal anything that would lead to an improvement in our security apparatus or the protection of Americans' civil rights." Carter also claimed that Snepp had "revealed our nation's utmost secrets", a charge which was not part of the government's suit.<ref name=McGory/>
+
+Snepp enlisted the help of the [[American Civil Liberties Union]] in his defense. The CIA won a court verdict against Snepp, with the US Supreme Court ruling that Snepp's book had caused "irreparable harm" to national security due to creating an appearance of a breakdown of discipline in the CIA.<ref name=ency/> The royalties from ''Decent Interval'' (amounting to $300,000 by the time Snepp lost in front of the Supreme Court<ref name=Rabinowitz/>) were surrendered to the CIA, and Snepp forced to clear all future publications with the CIA.<ref name=ency/><ref name=CNN>Frank Snepp, ''[[CNN]]'', 3 July 2013, [https://edition.cnn.com/2013/07/03/opinion/snepp-journalists-espionage/index.html?hpt=us_mid Snowden and a muzzled free press]</ref> Snepp described the court decision as a "ticking time-bomb" which exploded when the cigarette manufacturer [[Brown & Williamson]] used the precedent to force [[CBS]] not to air an interview with whistleblower [[Jeffrey Wigand]].<ref name=CNN />
+
+In 2001 Snepp published a second book, ''Irreparable Harm'', about his court battle with the CIA.<ref name=ency/><ref>[[James Bamford]], ''[[The New York Times]]'', July 18, 1999, [https://www.nytimes.com/books/99/07/18/reviews/990718.18bamfort.html Spy vs. Spies]</ref>
+
+===Journalism (1980–present)===
+In 1980, following the Supreme Court decision against him, Snepp became an investigative journalist, contributing to publications including ''[[The New York Times]]'', ''[[The Washington Post]]'', the ''[[Village Voice]]'' and others.<ref name=Rabinowitz/>
+
+During the late 1980s, he taught a Journalism and the Law course at California State University, Long Beach. He was a technical consultant for the comedy film ''[[Spies Like Us]]'' and was interviewed on his Vietnam War experiences for [[Ken Burns]]'s series ''[[The Vietnam War (TV series)|The Vietnam War]] and  [[Vietnam: The Ten Thousand Day War]]''.
+
+Snepp worked in television for ABC's ''[[ABC World News|World News Tonight]]'' (1987–92), CBS (2003–05) and NBC from 2005.<ref name="Rabinowitz" /> At ''[[ABC World News|World News Tonight]]'' he got [[Eugene Hasenfus]] to confirm that he had signed a government secrecy agreement, confirming the government's involvement in the [[Iran-Contra affair]].<ref name="Rabinowitz" />
+
+Snepp won an [[Emmy Award]] in 1997 for an investigation into Mexican drug trafficking. He won a [[Peabody Award]] in 2006 as producer on an investigation for [[KNBC-TV]]-Los Angeles of a Los Angeles housing development sited on a toxic landfill.<ref name=Rabinowitz/><ref>[[KNBC-TV]]-Los Angeles, 11 April 2006, [https://web.archive.org/web/20070927015049/http://www.knbc.com/station/8506056/detail.html KNBC Wins Peabody Award For 'Burning Questions']</ref>
+
+Snepp sued KNBC-TV for age discrimination after he was dismissed from his job in 2012. A [[Hung jury|jury deadlocked]] in 2015, and the case was settled in March 2016.<ref>{{Cite web|url=https://www.courthousenews.com/journalist-settles-age-bias-suit-against-nbc/|title=Journalist Settles Age Bias Suit Against NBC|last=Reynolds|first=Matt|date=2016-05-11|website=Courthouse News Service|language=en-US|access-date=2019-11-20}}</ref>
+
+==Quotes==
+<blockquote>
+"Disinformation is most effective in a very narrow context."
+
+''[[Christian Science Monitor]]'', February 26, 1985
+</blockquote>
+
+<blockquote>
+"We always leave the last war thinking we have all the answers, but we end up having more questions."
+
+[[University of California, Irvine]], May 12, 2005
+</blockquote>
+
+==Books==
+* [[iarchive:decentintervalin00snep|''Decent Interval: An Insider's Account of Saigon's Indecent End Told by the CIA's Chief Strategy Analyst in Vietnam'']] by Frank Snepp (1977) {{ISBN|0-7006-1213-0}}
+* ''Irreparable Harm: A Firsthand Account of How One Agent Took on the CIA in an Epic Battle Over Free Speech'' by Frank Snepp, with foreword by [[Anthony Lewis]] (1999) {{ISBN|0-7006-1091-X}}
+
+==Awards==
+* [[Intelligence Medal of Merit]] (16 December 1975)<ref name=ency/><ref name=onsnepp>franksnepp.com, [http://franksnepp.com/cia-on-snepp/ CIA on Snepp] {{Webarchive|url=https://web.archive.org/web/20190403162300/http://franksnepp.com/cia-on-snepp/ |date=2019-04-03 }}</ref>
+* [[Emmy Award]] (1997)<ref name=Rabinowitz/>
+* [[Peabody Award]] (2006)<ref name=Rabinowitz/>
+
+== See also ==
+* [[Philip Agee]]
+* [[Ralph McGehee]]
+* [[Lindsay Moran]]
+* [[John Stockwell (CIA officer)|John Stockwell]]
+
+==References==
+{{Reflist|2}}
+
+==External links==
+* [http://www.franksnepp.com Frank Snepp's Official Website]
+* [https://www.law.cornell.edu/supremecourt/text/444/507 US v Snepp], US Supreme Court, Feb 19, 1980
+* {{IMDb name|id=1046831}}
+*[https://www.youtube.com/channel/UCCzpM-owwI_CQBLlx6RZjkA Frank Snepp's YouTube Channel]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Snepp, Frank}}
+[[Category:1943 births]]
+[[Category:Living people]]
+[[Category:American male journalists]]
+[[Category:American spies]]
+[[Category:American whistleblowers]]
+[[Category:Analysts of the Central Intelligence Agency]]
+[[Category:Historians of the Central Intelligence Agency]]
+[[Category:CIA personnel of the Vietnam War]]
+[[Category:Peabody Award winners]]
+[[Category:Recipients of the Intelligence Medal of Merit]]
+[[Category:School of International and Public Affairs, Columbia University alumni]]
+[[Category:Columbia College, Columbia University alumni]]

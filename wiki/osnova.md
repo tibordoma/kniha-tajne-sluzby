@@ -33,7 +33,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 18. Za železnou oponou – ŠtB a Stasi: Akcia Kameň, Asanácia, pachové konzervy, Romeovia Markusa Wolfa ★ ✔ napísaná
 19. Krtkovia – Penkovskij, Gordijevskij a útek Pimlico, Ames, Hanssen (📖 Clancy: Kardinál z Kremľa) ✔ napísaná
 20. ★ Mossad – Eichmann, Boží hnev, Lillehammer (📖 Forsyth: Spis Odessa) ✔ napísaná
-21. ★ Špióni s perom – Maugham, Fleming, Greene, le Carré, Dahl, Forsyth: spisovatelia, ktorí slúžili
+21. ★ Špióni s perom – Maugham, Fleming, Greene, le Carré, Dahl, Forsyth: spisovatelia, ktorí slúžili ✔ napísaná
 
 ## Časť V – Remeslo a technika
 22. ★ Ako sa verbuje – peniaze, ideológia, vydieranie, ego; „lastovičky“ a Romeo agenti

@@ -222,3 +222,8 @@
 - Autor schválil plán, poslal 3 AI ilustrácie a rozhodol: medzitým = Eichmann a deportácie zo Slovenska, koniec 1979, odsúdených agentov v Lillehammeri menovať. Kap. 19: nová AI 19-10 (zatvorený kufor), pôvodná ponechaná ako v1; chyba s čipsami v prompte (neoverený detail z pamäti) – prompty odteraz len z overených faktov.
 - Rešerš: Haaretz 2010 (cez HNN), Wisliceny UK-81, ÚPN (Holokaust na Slovensku), Calahan 1995, en Wikipédia. Nové stránky: pripady/eichmann-1960, eichmann-slovensko-1942, bozi-hnev-lillehammer, pramene/kap20-pramene.
 - typst/kapitoly/ch20.typ, include v main.typ, mapa 20.1 (nastroje/mapa_ch20_mossad.py), 4 fotografie, styl.typ. Kniha 373 strán, bez varovaní.
+
+## [2026-11-26] kapitola | Kap. 21 Špióni s perom napísaná – Časť IV hotová
+- Autor schválil plán a 3 AI ilustrácie (jemné duplicity s kap. 8, 10, 15, 16, 20 prípustné; bez medzitým, len zmienka Dominika Dána; scéna A – Forsyth v NDR).
+- Rešerš: AFP a NPR 2015 (Forsyth, The Outsider), en Wikipédia (Fleming, 30AU, Goldeneye, Bondove vzory, Dahl, BSC, Žiješ len dvakrát, Greene, Havana, Human Factor, le Carré, Mackenzie, Spycatcher, Snepp, OSA 1989), sk Wikipédia (Dán). Nové stránky osôb a pramene/kap21-pramene.
+- typst/kapitoly/ch21.typ, include v main.typ, mapa 21.1, 5 fotografií (Dahl sa napokon stiahol), styl.typ (nedeliteľné mená). Kniha 387 strán, bez varovaní.

@@ -1,0 +1,63 @@
+{{Short description|Allied stay-behind plan in Spain during WWII}}
+{{Other uses|Goldeneye (disambiguation){{!}}Goldeneye}}
+
+'''Operation Goldeneye''' was an [[Allies of World War II|Allied]] [[stay-behind]] plan during the [[Second World War]] to monitor Spain after a possible alliance between [[Francisco Franco]] and the [[Axis powers]], and to undertake sabotage operations.  The plan was formed by Commander [[Ian Fleming]] of the [[Naval Intelligence Division (United Kingdom)|Naval Intelligence Division]] (NID). No German takeover of Spain took place, nor an invasion of [[Gibraltar]], and the plan was shelved in 1943. Fleming later used the name for [[Goldeneye (estate)|his Jamaican home]] where he wrote the [[List of James Bond novels and short stories|James Bond stories]].
+
+==Background==
+[[File:Map of Gibraltar in World War II.jpg|right|thumb|200px|1939 map of the [[Strait of Gibraltar]] from ''[[The Illustrated London News]]'']]
+The aim of the operation was to ensure that Britain could continue to communicate with [[Gibraltar]] if Spain joined, or was invaded by, the Axis powers,{{sfn|Lycett|1996|p=125}} and to carry out limited sabotage.{{sfn|Hart-Davis|2012|p=203}}{{sfn|Macintyre|2008|p=54}} In August 1940, Lieutenant Commander Ian Fleming of the NID was assigned the responsibility for drawing up the plan.{{sfn|Hart-Davis|2012|p=203}} Of particular concern to Fleming was the possible installation of Axis radar equipment and infrared cameras in the [[Strait of Gibraltar]], which would have been a threat to the Navy's Mediterranean strategy{{sfn|Haining|2007|p=29}} and to Allied shipping interests in the Atlantic Ocean.{{sfn|Lycett|1996|p=125}}
+
+Under cover of a courier's passport, Fleming travelled to Gibraltar on 16 February 1941.<ref name="passport" /> On his arrival, he liaised closely with [[Alan Hillgarth]], the British naval attaché in Madrid. Hillgarth provided much of the background to the plan for the guerrilla campaign and sabotage that would follow German presence on the Iberian peninsula.{{sfn|Macintyre|2010|p=148}}{{efn|The sabotage was to have been carried out by Section H of the [[Special Operations Executive]].{{sfn|Hart-Davis|2012|p=207}}}} Fleming's presence in Gibraltar was primarily to set up a secure cipher link between London and the Goldeneye liaison office, the latter under the control of H. L. Greensleeves, an NID agent.{{sfn|Lycett|1996|p=125}} A Tangier office was also set up by Fleming to assume the activities of the Gibraltar office should the Germans occupy Gibraltar.{{sfn|Hart-Davis|2012|p=203}} During the course of his visit, Fleming also met with [[William J. Donovan]] from the American [[Office of Strategic Services]], who was on a fact-finding tour.{{sfn|Hart-Davis|2012|p=203}} Fleming returned to London on 26 February 1941.<ref name="passport" />
+
+A precursor to visiting the United States, Fleming discussed Goldeneye with the various intelligence organisations in Lisbon on 20 May 1941 to ensure their smooth coordinated operations.{{sfn|Lochery|2011|p=126}} He also undertook an assessment of the facilities and equipment for Goldeneye.{{sfn|Lycett|1996|p=131}} He suggested that an Anglo-American Intelligence Committee be set up to coordinate the gathering and evaluating of intelligence from North Africa and the Iberian peninsula.{{sfn|Lycett|1996|p=131}}
+
+In 1942 Goldeneye moved into a state of alert prior to the implementation of [[Operation Torch]], the Allied invasion of North Africa, to monitor and counter the stepped up surveillance and sabotage activities by the Axis powers who suspected that some type of military action would occur in the Mediterranean area. The [[Decima Flottiglia MAS|10th Light Flotilla]], an elite unit of Italian navy frogmen, would use wrecked ships in Gibraltar to launch attacks on [[Allies of World War II|Allied shipping]].{{sfn|Lycett|1996|p=145}}{{efn|The frogmen used the below-the-waterline trapdoor of an Italian tanker to avoid detection, a scenario Fleming later used in his novel [[Thunderball (novel)|''Thunderball'']].{{sfn|Lycett|1996|p=145}}}}
+
+The reduced risk of Nazi occupation of Spain brought about the shutdown of Goldeneye in August 1943, along with the associated plan, [[Operation Tracer, Gibraltar|Operation Tracer]].{{sfn|Cabell|2008|p=38}}
+
+==Post-war legacy==
+[[File:GoldeneyeEstate.jpg|thumb|right|200px|Fleming's [[Goldeneye (estate)|Goldeneye]] estate, where he wrote all the Bond novels]]
+Fleming later named his Jamaican estate "[[Goldeneye (estate)|Goldeneye]]",{{sfn|Macintyre|2008|p=171}} and began writing his series of [[List of James Bond novels and short stories|James Bond novels]] there.{{sfn|Bennett|Woollacott|2003|p=1}} The name was also used for the title of the seventeenth James Bond film, ''[[GoldenEye]]'' starring [[Pierce Brosnan]] as [[James Bond filmography|Bond]].{{sfn|Cabell|2008|p=34}}
+
+== Notes and references ==
+'''Notes'''
+{{notes}}
+
+'''References'''
+{{reflist
+| 2
+| refs =
+
+<ref name="passport">
+{{cite news|title=Real 'Goldeneye' passport to be auctioned|url=https://news.bbc.co.uk/2/hi/uk_news/627598.stm|newspaper=[[BBC News]]|date=1 February 2000}}</ref>
+
+}}
+
+== Bibliography ==
+{{Refbegin|colwidth=40em}} 
+* {{cite book|last1=Bennett|first1=Tony|last2=Woollacott|first2=Janet|contribution=The Moments of Bond|editor-last=Lindner|editor-first=Christoph|title=The James Bond Phenomenon: A Critical Reader|year=2003|publisher=[[Manchester University Press]]|location=Manchester|isbn=978-0-7190-6541-5}}
+* {{cite book|last=Cabell|first=Craig|title=Ian Fleming's Secret War|year=2008|publisher=[[Pen and Sword Books]]|location=Barnsley|isbn=978-1-84415-773-0}}
+* {{cite book|last= Haining |first= Peter |author-link= Peter Haining (author) | title= The Mystery of Rommel's Gold: The Search of the Legendary Nazi Treasure |url= https://books.google.com/books?id=f5EjJ7qNWRgC&pg=PP1 |year=2007|publisher=[[Anova Books]]|location=London|isbn= 978-1-84486-053-1 }}
+*{{cite book|last=Hart-Davis|first=Duff|author-link=Duff Hart-Davis|title=Man of War|url= https://books.google.com/books?id=tUC99nZORNoC&pg=PP1 |year=2012|publisher=[[Random House]]|location=London|isbn=978-1-84605-971-1}}
+* {{cite book|last= Lochery |first= Neill |author-link=Neill Lochery | title= Lisbon: War in the Shadows of the City of Light, 1939–1945 |url= https://books.google.com/books?id=j-8S3UZ9eiMC&pg=PP1 |year=2011|publisher=[[PublicAffairs]]|location=New York|isbn= 978-1-58648-879-6 }}
+* {{cite book|last=Lycett|first=Andrew|author-link=Andrew Lycett|title=Ian Fleming|year=1996|publisher=Phoenix|location=London|isbn=978-1-85799-783-5}}
+* {{cite book|last=Macintyre|first=Ben|author-link=Ben Macintyre|title=For Your Eyes Only|year=2008|publisher=[[Bloomsbury Publishing]]|location=London|isbn=978-0-7475-9527-4}}
+* {{cite book|last=Macintyre|first=Ben|author-link=Ben Macintyre| title=Operation Mincemeat: The True Spy Story That Changed the Course of World War II |url=https://archive.org/details/operationminceme0000maci|url-access=registration|year=2010|publisher=[[Bloomsbury Publishing]]|location=London|isbn=978-1-4088-0921-1}}
+
+{{Refend}}
+{{Ian Fleming|state=collapsed}}
+
+{{DEFAULTSORT:Goldeneye, Operation}}
+[[Category:1940 establishments in the United Kingdom]]
+[[Category:1943 disestablishments in the United Kingdom]]
+[[Category:Cancelled military operations of World War II]]
+[[Category:Gibraltar in World War II]]
+[[Category:GoldenEye|Operation Goldeneye]]
+[[Category:Ian Fleming|Operation Goldeneye]]
+[[Category:Intelligence operations]]
+[[Category:Non-combat military operations]]
+[[Category:Spain in World War II]]
+[[Category:Spain–United Kingdom military relations]]
+[[Category:Stay-behind organizations]]
+[[Category:World War II deception operations]]
+[[Category:World War II espionage]]

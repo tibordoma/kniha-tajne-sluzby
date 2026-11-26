@@ -1,0 +1,79 @@
+{{About|the novel|derived works|Our Man in Havana (disambiguation)}}
+{{Short description|1958 novel by Graham Greene}}
+{{Use British English|date=July 2020}}
+{{Use dmy dates|date=July 2020}}
+{{Infobox book| 
+| name          = Our Man in Havana
+| original_title =
+| image         = Our Man In Havana (novel) cover.jpg
+| caption       = First edition
+| author        = [[Graham Greene]]
+| cover_artist  =
+| publication_place = United Kingdom
+| language      = English
+| genre         = [[Novel]]
+| publisher     =[[Heinemann (book publisher)|Heinemann]]
+| published     = 24 October 1958<ref>{{cite journal |date=24 October 1958 |title=Books Today |journal=[[The New York Times]] |page=29 }}</ref>
+| media_type    = Print (hardcover)
+| pages         = 273 
+| preceded_by   = <!-- Preceding novel in series -->
+| followed_by   = [[A Burnt-Out Case]]
+}}
+'''''Our Man in Havana''''' (1958) is a novel set in Cuba by the English author [[Graham Greene]]. Greene uses the novel to mock intelligence services, especially the British [[MI6]], and their willingness to believe reports from their local informants.
+
+The novel was adapted into a [[Our Man in Havana (film)|film of the same name]] in 1959, directed by [[Carol Reed]] and starring [[Alec Guinness]]. In 1963, it was adapted into [[Our Man in Havana (opera)|an opera]] by [[Malcolm Williamson]] to a [[libretto]] by [[Sidney Gilliat]], who had worked on the film. In 2007, it was adapted into a play by [[Clive Francis]], which has toured the UK several times and been performed in various parts of the world.
+
+== Background ==
+Greene joined MI6 in August 1941.<ref>Christopher Hawtree (10 February 1999). [https://www.theguardian.com/news/1999/feb/10/guardianobituaries "A Muse on the Tides of History: Elisabeth Dennys"]. ''The Guardian''. Retrieved 16 April 2011.</ref><ref>{{Cite web|author=Robert Royal|author-link=Robert Royal (author)|url=http://www.firstthings.com/article.php3?id_article=3226|title=The (Mis)Guided Dream of Graham Greene|work=[[First Things]]|date=November 1999|access-date=2 June 2010|archive-date=30 September 2008|archive-url=https://web.archive.org/web/20080930224500/http://www.firstthings.com/article.php3?id_article=3226|url-status=dead}}</ref><ref>{{cite news|url=https://www.bbc.co.uk/bbcfour/documentaries/features/graham-greene.shtml |archive-url=https://web.archive.org/web/20041029124915/http://www.bbc.co.uk/bbcfour/documentaries/features/graham-greene.shtml |url-status=dead |archive-date=29 October 2004 |title=BBC – BBC Four Documentaries – Arena: Graham Greene |work=BBC News  |date=3 October 2004 |access-date=2 June 2010}}</ref> In London, Greene had been appointed to the subsection dealing with counter-espionage in the [[Iberian Peninsula]], where he had learnt about German agents in Portugal relaying fictitious reports to their superiors, which garnered them expenses and bonuses to add to their basic salary.<ref name="Hulme">Peter Hulme, University of Essex: [https://web.archive.org/web/20120617014603/https://culturalstudies.ucsc.edu/EVENTS/Spring09/Hulme-NWIG.pdf ''Graham Greene And Cuba: Our Man in Havana?'' An analysis]. Retrieved 31 August 2011</ref>
+
+One of the agents was "[[Juan Pujol (alias Garbo)|Garbo]]", a Spanish double agent in [[Lisbon]], who gave his German handlers [[disinformation]], by pretending to control a ring of agents all over England. In fact, he invented armed forces movements and operations from maps, guides and standard military references. Garbo was the main inspiration for Wormold, the protagonist of ''Our Man in Havana''.<ref>[[Denis Smyth|Smyth, Denis]] (1991). "Our Man in Havana, Their Man in Madrid: Literary Invention in Espionage Fact and Fiction". [[Wesley K. Wark]], ed. ''Spy Fiction, Spy Films and Real Intelligence''. London: Frank Cass. pp. 117–135.</ref>
+
+Remembering the German agents in Portugal, Greene wrote the first version of the story in 1946, as an outline for a film script, with the story set in [[Estonia]] in 1938. The film was never made, and Greene soon realised that Havana, which he had visited several times in the early 1950s, would be a much better setting, with the absurdities of the [[Cold War]] being more appropriate for a comedy.<ref name="Hulme"/>
+
+== Plot ==
+The novel, a [[black comedy]], is set in [[Havana]] during the [[Fulgencio Batista]] regime. James Wormold, a vacuum cleaner retailer, is approached by Hawthorne, who tries to recruit him for the [[Secret Intelligence Service]] (MI6). Wormold's wife had left him and now he lives with his beautiful 17-year-old daughter Milly, who is devoutly Catholic, but also headstrong and demanding. Since Wormold does not make enough money to pay for Milly's extravagances, he accepts the offer of a side job in espionage. Because he has no information to send to London, Wormold [[Fabricator (intelligence)|fabricates]] his reports using information found in newspapers and invents a fictitious network of agents. Some of the names in his network are those of real people (most of whom he has never met), but some are made up. Wormold tells only his friend and [[World War I]] veteran, Dr. Hasselbacher, about his spy work, hiding the truth from Milly.
+
+He decides to make his reports "exciting" by sending to London sketches of what he describes as a secret military installation in the mountains, actually vacuum cleaner parts scaled to a large size. In London, nobody except Hawthorne, the only one to know that Wormold sells vacuum cleaners, doubts this report. However, Hawthorne keeps quiet for fear of losing his job. In the light of the new developments, London sends Wormold a secretary, Beatrice Severn, and a radio assistant codenamed "C" with much spy paraphernalia.
+
+On arriving, Beatrice tells Wormold she has orders to take over his contacts. Her first request is to contact the pilot Raúl. Under pressure, Wormold develops an elaborate plan for his fictitious agent "Raúl". However, to his surprise, a real person with the same name is killed in an apparent car accident. From then on, Wormold's manufactured universe overlaps with reality, with threats made to his "contacts". Together, Beatrice, who still believes the contacts to be real, and Wormold try to save the real people who share names with his fictional agents.
+
+Meanwhile, London passes on the information that an unspecified enemy, implied to be a [[Soviet Union|Soviet]] contact, intends to poison Wormold at a trade association luncheon, where he is the speaker. It would seem that his information has worried local operatives who now seek to remove him. London is pleased by this, as that validates his work. Wormold goes to the function and sees Dr. Hasselbacher, who loudly warns him of the threat. Wormold continues to the dinner where he manages to refuse the meal that is offered and eats another one. Across the table sits a fellow vacuum cleaner salesman he had met earlier, Carter, who offers him whisky. Suspicious, Wormold knocks over the glass, which is then drunk by the headwaiter's dachshund, which soon dies. In retaliation for the failure, Carter kills Dr. Hasselbacher.
+
+Captain Segura, a military strongman in love with Milly and intending to marry her, has a list of all of the spies in Havana, which Wormold would like to send to London to partially redeem his employment. He tells Segura that he is going to his house to discuss Segura's plans about Milly. Once there, Wormold proposes they play a game of [[Checkers|draughts]] using [[miniature (alcohol)|miniature bottles]] of Scotch and bourbon as the game pieces, where each piece taken has to be drunk at once. Eventually, Segura, who is a much better player, ends up drunk and falls asleep. Wormold takes his gun and photographs the list using a [[microdot]] camera. To avenge the murder of Dr. Hasselbacher, Wormold convinces Carter to accompany him on a drive and, at a local brothel and after some hesitation, shoots him with Segura's pistol. He misses Carter and is about to leave. Carter shoots back, but Wormold shoots and kills him. Wormold sends the agent list as a microdot photograph on a postage stamp to London, but it proves blank when processed.
+
+Wormold confesses everything to Beatrice, who surprisingly admires his doings. Captain Segura then gets Wormold deported from Cuba by reporting him to London. Wormold and Beatrice are summoned to headquarters, where Beatrice is posted to [[Jakarta]] and Wormold's situation is considered. To avoid embarrassment and silence him from speaking to the press, MI6 offers Wormold a teaching post at headquarters and recommends him for the [[OBE|Order of the British Empire]]. Afterwards, Beatrice comes to Wormold's hotel, and they decide to marry. Milly is surprisingly accepting of their decision, and she is to go to a Swiss [[finishing school]], paid for by Wormold's scam earnings.
+
+== Cuba's attitude ==
+The revolutionary government of Cuba allowed the [[Our Man in Havana (film)|film version of ''Our Man in Havana'']] to be filmed in the Cuban capital, but [[Fidel Castro]] complained that the novel did not accurately portray the brutality of the [[Fulgencio Batista|Batista]] regime.
+
+In his autobiography, ''[[Ways of Escape]]'', Greene commented:
+<blockquote>Alas, the book did me little good with the new rulers in Havana. In poking fun at the British Secret Service, I had minimized the terror of Batista's rule. I had not wanted too black a background for a light-hearted comedy, but those who suffered during the years of dictatorship could hardly be expected to appreciate that my real subject was the absurdity of the British agent and not the justice of a revolution.<ref>{{Cite book |last=Greene |first=Graham |url=https://books.google.com/books?id=QAOYxKXdgXIC&source=gbs_book_other_versions_r&cad=2 |title=Ways of Escape |date=1980 |publisher=Penguin Books |isbn=978-0-14-005801-7 |pages=257 |language=en}}</ref></blockquote>
+
+Greene returned to [[Havana]] between 1963 and 1966.
+
+== References ==
+{{reflist|30em}}
+
+== External links ==
+* [https://savidgereads.wordpress.com/2010/10/24/our-man-in-havana-–-graham-greene/ Savidge Reads (24 October 2010): ''Our Man in Havana – Graham Greene'' – Review by Simon Savidge.] Retrieved 2011-08-31
+* [http://heliologue.com/2011/02/13/our-man-in-havana/ A Modest Construct (13 February 2011): ''Our Man in Havana'' – a review.] {{Webarchive|url=https://web.archive.org/web/20160304214615/http://heliologue.com/2011/02/13/our-man-in-havana/ |date=4 March 2016 }} Retrieved 2011-08-31
+
+{{Graham Greene}}
+{{Authority control}}
+{{DEFAULTSORT:Our Man in Havana}}
+[[Category:1958 British novels]]
+[[Category:1958 English-language novels]]
+[[Category:1950s comedy novels]]
+[[Category:British spy novels]]
+[[Category:British comedy novels]]
+[[Category:Novels set in London]]
+[[Category:Novels set in Jamaica]]
+[[Category:Novels set in Havana]]
+[[Category:Fiction about MI6]]
+[[Category:British novels adapted into films]]
+[[Category:British novels adapted into plays]]
+[[Category:British novels adapted into operas]]
+[[Category:Spy novels adapted into films]]
+[[Category:Comedy novels adapted into films]]
+[[Category:Novels by Graham Greene]]
+[[Category:Heinemann (publisher) books]]

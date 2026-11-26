@@ -104,8 +104,9 @@
 #include "kapitoly/ch18.typ"      // Za železnou oponou: akcia Kameň, ŠtB, Koecher, Asanácia, Stasi, Wolf a Romeovia
 #include "kapitoly/ch19.typ"      // Krtkovia: Penkovskij, Gordijevskij a Pimlico, Ames, Howard, Hanssen
 #include "kapitoly/ch20.typ"      // Mossad: Eichmann, proces, Wisliceny na Slovensku, Mníchov, Boží hnev, Lillehammer
+#include "kapitoly/ch21.typ"      // Špióni s perom: Mackenzie, Fleming, Dahl, Greene, le Carré, Forsyth
 
-// Časť IV sa píše (Časti I -- III sú hotové). Kapitola 26 (technický etalón) vznikla mimo
+// Časti I -- IV sú hotové. Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
 #counter("part").update(4)
 #part[Remeslo a technika]

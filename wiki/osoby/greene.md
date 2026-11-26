@@ -1,0 +1,9 @@
+# Henry Graham Greene (2. 10. 1904 Berkhamsted – 3. 4. 1991 Vevey)
+- Balliol, Oxford; ako študent pár týždňov v komunistickej strane (pre výlet do Moskvy) → v 50. rokoch mu USA odopreli vstup.
+- 1935 Libéria (_Journey Without Maps_). 1941 ho do MI6 naverbovala sestra Elisabeth, ktorá tam pracovala; do MI6 v auguste 1941. Sierra Leone (Freetown) za vojny. V Londýne podsekcia kontrarozviedky pre Pyrenejský polostrov (sekcia V), nadriadený a priateľ Kim Philby. Odišiel z MI6 1944.
+- Zistil, že nemeckí agenti v Portugalsku posielali vymyslené hlásenia pre náhrady a prémie; Garbo – hlavný vzor Wormolda. Prvá verzia 1946 ako námet filmu, Estónsko 1938; Havanu niekoľkokrát navštívil začiatkom 50. rokov.
+- _Náš človek v Havane_ (1958): predavač vysávačov Wormold, verbovaný Hawthornom; vymyslená sieť agentov, nákresy „tajného zariadenia v horách“ = zväčšené časti vysávača; v Londýne pochybuje len Hawthorne, mlčí zo strachu o miesto. Film 1959 (Carol Reed, Alec Guinness), opera 1963.
+- Úvod k Philbyho pamätiam _My Silent War_ (1968). 40 rokov korešpondencia s Johnom Cairncrossom (Boston College). Návšteva Philbyho v Moskve 1987 (hra Bena Browna _A Splinter of Ice_, 2021). Ďalšie návštevy neoverené.
+- _The Human Factor_ (1978): Maurice Castle, starnúci úradník africkej sekcie MI6, prezradí veci Sovietom z vďaky za záchranu manželky z JAR; koniec v Moskve medzi prebehlíkmi; Greene: chcel špionážny román „bez konvenčného násilia, ktoré napriek Jamesovi Bondovi nebolo črtou britskej tajnej služby“, službu „neromanticky ako spôsob života, mužov, ktorí chodia denne do kancelárie zarobiť si na penziu“; Castle podľa Greena nie je Philby. Film 1979 (Preminger, Stoppard).
+- Tretí muž (1949) – scenár.
+Pramene: wiki-en-Graham_Greene (scratchpad greene.txt), wiki-en-Our_Man_in_Havana, wiki-en-The_Human_Factor_(novel).
