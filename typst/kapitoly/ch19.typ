@@ -10,7 +10,7 @@
 #figure(
   placement: auto,
   image("../obrazky/ch19/19-10-hranica-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: britské diplomatické autá na sovietsko-fínskej hranici v júli 1985. V skutočnosti bol kufor, v ktorom sa skrýval Gordijevskij, zatvorený a dieťa prebaľovali na jeho veku. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to mohlo vyzerať: na sovietsko-fínskej hranici v júli 1985 prebaľujú dieťa na kufri auta, v ktorom sa skrýva Gordijevskij, a pohraničník odvádza psa. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:hranica-ai>
 
 Keď sa z reproduktorov ozvala Sibeliova _Finlandia_, Oleg Gordijevskij, plukovník KGB, ktorý jedenásť rokov pracoval pre britskú tajnú službu MI6, pochopil, že je vo Fínsku. MI6 ho prepašovala podľa plánu, ktorý mala pripravený sedem rokov. Za to, že sa vôbec musel zachraňovať, mohol podľa všetkého muž, ktorého v tom čase nikto nepodozrieval: dôstojník CIA, ktorý mal sovietskych špiónov odhaľovať.
