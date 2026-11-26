@@ -21,7 +21,7 @@ body = [
     (7.45, 46.95, "Bern", 0, -9, "center", False, TMAVA),
     (8.54, 47.37, "Zürich", 6, -4, "left", False, TMAVA),
     (14.42, 50.08, "Praha", 0, 9, "center", True, CERVENA),
-    (16.37, 48.21, "Viedeň (Philby 1934)", 6, -5, "left", False, TMAVA),
+    (16.37, 48.21, "Viedeň (Philby 1933 – 1934)", 6, -5, "left", False, TMAVA),
     (37.62, 55.75, "Moskva", 0, 9, "center", True, CERVENA),
     (50.10, 53.20, "Kujbyšev", -2, -9, "center", False, TMAVA),
     (28.98, 41.01, "Istanbul (Volkov, 1945)", 7, -5, "left", True, CERVENA),
@@ -36,7 +36,7 @@ m.nazov(40, 50.5, "Sovietsky zväz", velkost=9, farba=TMAVA)
 m.nazov(37.5, 37.9, "Turecko", velkost=7.5, farba=TMAVA)
 m.nazov(34.5, 43.3, "Čierne\nmore", velkost=7.5, voda=True)
 m.nazov(18.5, 34.5, "Stredozemné more", velkost=7.5, voda=True)
-m.legenda([("Útek Burgessa a Macleana, máj 1951", CERVENA, "-"),
+m.legenda([("útek Burgessa a Macleana, máj 1951", CERVENA, "-"),
            ("Philbyho útek loďou Dolmatova, január 1963 (podľa jeho slov)", TMAVA, "--")],
           poloha="lower left")
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch15", "15-09-mapa-patka.svg"))

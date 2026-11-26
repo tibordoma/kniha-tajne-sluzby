@@ -15,7 +15,7 @@ body = [
     (-73.95, 40.65, "New York\n(Abel 1948 – 1957;\nMurphyovci, Chapmanová 2010)", 6, -16, "left", True, CERVENA),
     (-71.21, 46.81, "Quebec", -6, 3, "right", False, TMAVA),
     (-0.13, 51.51, "Londýn (Lonsdale,\nKrogerovci)", -6, 8, "right", True, CERVENA),
-    (-2.43, 50.55, "Portland", -6, -6, "right", False, TMAVA),
+    (-2.43, 50.55, "Portland", -6, 2, "right", False, TMAVA),
     (2.35, 48.86, "Paríž (Häyhänen 1957)", 2, -13, "center", False, TMAVA),
     (14.42, 50.08, "Praha", 6, 5, "left", False, TMAVA),
     (13.40, 52.52, "Berlín (výmeny\n1962, 1964)", -6, 8, "right", False, TMAVA),

@@ -64,8 +64,8 @@ def obrys(g, **kw):
 obrys(berlin.buffer(0), color="#9C9284", linewidth=0.8, linestyle=(0, (4, 2)), zorder=4)
 obrys(zapad, color=CERVENA, linewidth=2.0, zorder=5)
 
-m.nazov(13.25, 52.60, "Francúzsky\nsektor", velkost=7.5, farba=TMAVA)
-m.nazov(13.17, 52.555, "Britský\nsektor", velkost=7.5, farba=TMAVA)
+m.nazov(13.285, 52.588, "Francúzsky\nsektor", velkost=7.5, farba=TMAVA)
+m.nazov(13.205, 52.545, "Britský\nsektor", velkost=7.5, farba=TMAVA)
 m.nazov(13.33, 52.425, "Americký\nsektor", velkost=7.5, farba=TMAVA)
 m.nazov(13.56, 52.53, "Sovietsky sektor\n(Východný Berlín)", velkost=7.5, farba=TMAVA)
 m.nazov(13.72, 52.64, "NDR", velkost=8, farba=TEXT)
@@ -73,7 +73,7 @@ m.nazov(13.12, 52.362, "Potsdam", velkost=7, farba=TEXT)
 
 body = [
     (13.5283, 52.4122, "tunel operácie Gold\n(Rudow – Altglienicke)", 7, -9, "left", True, CERVENA),
-    (13.3903, 52.5075, "Checkpoint Charlie", 7, 4, "left", True, CERVENA),
+    (13.3903, 52.5075, "Checkpoint Charlie", 7, 9, "left", True, CERVENA),
     (13.0901, 52.4134, "Glienický most", 0, 10, "center", True, CERVENA),
     (13.2411, 52.4975, "Teufelsberg", 7, 3, "left", False, TMAVA),
     (13.2725, 52.4558, "Spojenecké múzeum", 7, -2, "left", False, TMAVA),

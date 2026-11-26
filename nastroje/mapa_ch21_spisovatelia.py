@@ -18,8 +18,8 @@ with open(os.path.join(KOREN, "raw", "mapy", "ndr-1949-1990.geojson")) as f:
 m._polygon(ndr, facecolor=ZVYRAZNENIE, edgecolor=TMAVA, linewidth=0.6, zorder=2)
 body = [
     (-0.13, 51.51, "Londýn", -6, -9, "right", True, CERVENA),
-    (7.10, 50.73, None, 0, 0, "left", False, TMAVA),
-    (9.99, 53.55, "Hamburg a Bonn (le Carré)", 3, 14, "left", False, TMAVA),
+    (7.10, 50.73, "Bonn", 0, -12, "center", False, TMAVA),
+    (9.99, 53.55, "Hamburg (le Carré)", 3, 8, "left", False, TMAVA),
     (13.74, 51.05, "Drážďany\n(Forsyth 1973)", 5, -12, "left", True, CERVENA),
     (37.62, 55.75, "Moskva (Greene\nu Philbyho 1987)", 5, -4, "left", False, TMAVA),
     (23.73, 37.98, "Atény\n(Mackenzie 1916)", 5, -7, "left", False, TMAVA),
