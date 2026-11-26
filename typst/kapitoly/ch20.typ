@@ -1,0 +1,146 @@
+#import "@preview/bookly:5.3.0": *
+#import "../styl.typ": *
+
+= Mossad: Eichmann, Boží hnev a Lillehammer
+
+#uvodna-scena[
+  V stredu 11. mája 1960 sa nad San Fernandom, robotníckym predmestím na severe Buenos Aires, stmievalo o niečo skôr, pretože na južnej pologuli sa blížila zima. Na hlavnej ceste stál čierny Chevrolet a v ňom traja muži, ktorí nespúšťali oči z autobusovej zastávky. O kúsok ďalej, na blatistej poľnej ceste, ktorá v mestskom pláne niesla meno Garibaldiho ulica, stál čierny Buick s otvorenou kapotou. Dvaja muži sa skláňali nad motorom, akoby sa im pokazilo auto, ďalší dvaja sedeli vnútri. Neďaleko stál osamelý domček, v ktorom svietili petrolejové lampy, pretože elektrinu do tejto štvrte ešte nedotiahli. Muž, na ktorého čakali, vystupoval z autobusu číslo 203 každý večer o 19.40 a po tme prešiel s baterkou asi sto metrov domov. V ten večer autobus prišiel načas, ale nezastavil. Minúty sa naťahovali a každá z nich zvyšovala riziko, že si sedem cudzincov v dvoch autách niekto všimne. O 20.04 sa v tme objavili svetlá ďalšieho autobusu. Vystúpil z neho štíhly muž s plešinou a v okuliaroch a vykročil po ceste. „To je on,“ povedal vodič Chevroletu a rozsvietil reflektory, aby ho oslepil. Muž s baterkou zabočil k domu a priblížil sa k Buicku. Jeden z mužov pri kapote sa vystrel a urobil krok k nemu. „Un momentito, señor,“ povedal po španielsky.
+]
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch20/20-10-garibaldi-ai.jpg", width: 100%),
+  caption: [Ako to mohlo vyzerať: muž sa 11. mája 1960 vracia od autobusu na Garibaldiho ulicu, kde stojí auto s otvorenou kapotou. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:garibaldi-ai>
+
+Muž, ktorý o niekoľko sekúnd neskôr ležal na zadnom sedadle Buicka so zviazanými rukami a s tmavými okuliarmi na očiach, pracoval v argentínskej továrni Mercedes-Benz pod menom Ricardo Klement (obrázok~@fig:klement). V skutočnosti to bol Adolf Eichmann, bývalý podplukovník SS, ktorý v Hlavnom ríšskom bezpečnostnom úrade organizoval transporty, ktorými nacisti vyvážali Židov z celej Európy do vyhladzovacích táborov. Muži, ktorí ho chytili, pracovali pre izraelské tajné služby a takmer všetci prišli za vojny o niekoho z rodiny.
+
+V tejto kapitole sa pozrieme na tajnú službu štátu, ktorý vznikol v roku 1948 a ktorý si za cieľ zobral niečo, čo iné služby nerobili. Uvidíme, ako izraelská rozviedka Mossad našla na druhom konci sveta jedného z hlavných organizátorov holokaustu a dostala ho pred súd v Jeruzaleme. Potom sa presunieme o dvanásť rokov ďalej, do Mníchova, kde palestínski teroristi zavraždili jedenásť izraelských športovcov, a k tajnej odvete, ktorá po ňom nasledovala, od ulíc Ríma a Paríža až po nórske mestečko Lillehammer, kde agenti Mossadu zastrelili nesprávneho človeka (mapa~@map:mossad).
+
+#mapa(
+  image("../obrazky/ch20/20-09-mapa-mossad.svg", width: 100%),
+  [Miesta z tejto kapitoly: Eichmannov let do Izraela v máji 1960 (len schematicky), proces v Jeruzaleme, Mníchov 1972 a miesta, kde Mossad po Mníchove zabíjal, a Bratislava, kde pôsobil Eichmannov zástupca Dieter Wisliceny],
+  placement: auto,
+) <map:mossad>
+
+#minitoc
+
+== Ricardo Klement
+
+Na konci vojny zajali Eichmanna Američania, no nespoznali ho, pretože sa vydával za iného. Z tábora utiekol, niekoľko rokov žil pod falošným menom v Dolnom Sasku a v roku 1950 sa s cestovným dokladom Medzinárodného červeného kríža na meno Ricardo Klement dostal do Argentíny. Prezident Juan Perón vtedy ochotne prijímal Nemcov a pomoc nacistom pri úteku mala v Taliansku a Argentíne svojich organizátorov. Eichmann pracoval najprv v provincii Tucumán, v roku 1952 si do Buenos Aires priviedol manželku a troch synov a vystriedal niekoľko slabo platených miest, kým nenastúpil do automobilky Mercedes-Benz.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch20/20-01-klement-preukaz.jpg", width: 70%),
+  caption: [Služobný preukaz automobilky Mercedes-Benz Argentina na meno Ricardo Klement s dátumom nástupu 8. apríla 1959. Voľné dielo, Wikimedia Commons],
+) <fig:klement>
+
+Lothar Hermann, nevidiaci nemecký Žid, ktorý pred nacistami utiekol do Argentíny, mal dcéru Sylviu, a tá sa v polovici päťdesiatych rokov stretávala s mladíkom menom Klaus Eichmann. Klaus sa pred ňou chválil, čo jeho otec robil za vojny, a tak stopu k nemu nechtiac poskytol vlastný syn. Hermann si dal dve a dve dokopy a napísal Fritzovi Bauerovi, generálnemu prokurátorovi spolkovej krajiny Hesensko. Bauer bol Žid, ktorého nacisti v roku 1933 zavreli do koncentračného tábora, a správu neposunul nemeckým úradom, ale odovzdal ju Izraelu. Neskoršie odtajnené americké dokumenty ukázali, že západonemecká rozviedka i CIA poznali Eichmannovo krycie meno už v roku 1958, ale mlčali, aby proces s ním nepoškodil Hansa Globkeho, šéfa úradu kancelára Adenauera s nacistickou minulosťou.
+
+#co-by-ste-usudili[
+  Je jar 1960. Viete, že v Buenos Aires žije pod cudzím menom jeden z hlavných organizátorov holokaustu. Argentína nacistov ochotne prijímala a v jej armáde aj polícii majú dodnes mnoho priateľov. Keby ste požiadali o vydanie, muž sa pravdepodobne dozvie, že ho hľadáte, a zmizne. Medzi Izraelom a Argentínou nepremáva nijaká pravidelná letecká linka. Ako by ste ho dostali pred súd?
+]
+
+Izraelský premiér David Ben Gurion schválil únos. Šéf Mossadu Isser Harel poslal do Buenos Aires vyšetrovateľa Cviho Aharoniho, ktorý mal Eichmanna s istotou identifikovať. Tím zistil, že rodina sa presťahovala do domčeka v San Fernande, ktorý kúpila žena menom Veronica Catarina Liebl de Fichmann, teda s menom, ktoré sa od Eichmannovej manželky líšilo jediným písmenom. Rozhodujúci bol 21. marec 1960. Pozorovatelia v ten deň videli, že sa v Klementovom dome oslavuje, a podľa spisu, ktorý mal Mossad o Eichmannovi, to bolo presne dvadsiate piate výročie jeho svadby.
+
+#ako-to-funguje[
+  Kto žije pod cudzím menom, môže si zmeniť doklady, prácu aj bydlisko, no ťažko si zmení všetko naraz. Aharoni preto nehľadal jeden dôkaz, ale skladal mnoho malých zhôd. Mená a vek manželky a starších synov sedeli s rodinou Eichmannovcov, priezvisko na kúpnej zmluve domu sa líšilo o jedno písmeno a výročie svadby padlo na deň, keď sa u Klementovcov oslavovalo. Pozorovatelia potom muža tajne odfotografovali a porovnali snímky so starými fotografiami zo spisu. Konečnú istotu však mali až po zajatí, keď mu prezreli jazvy známe zo spisu a on sám im povedal svoje členské čísla v strane a v SS. Každý údaj osve mohol byť náhoda, všetky spolu sotva.
+]
+
+Operáciu viedol v Buenos Aires Harel osobne a pokyny rozdával z kaviarenských stolíkov, ktoré sa každý deň menili. Do operácie bolo zapojených tridsať ľudí, ktorí prilietali v malých skupinách z rôznych krajín a prenajali si niekoľko domov a áut. Väčšina mužov, ktorí mali Eichmanna chytiť, nepatrila k Mossadu, ale k Šin Bet, izraelskej kontrarozviedke, nad ktorou mal Harel tiež dohľad. Plán, ako Eichmanna chytiť, navrhol Peter Malkin: auto bude stáť pri ceste, akoby sa pokazilo, a Eichmann pôjde tesne okolo neho. Keby sa zľakol a ušiel, akcia sa zruší a on si bude myslieť, že sa mu to len zdalo. Keď ho Malkin oslovil, Eichmann sa pokúsil ujsť, no bolo neskoro. Malkin ho chytil a zvalil na zem, ďalší agent mu chytil nohy a za necelú pol minútu ho mali v aute. Malkin mal na rukách rukavice (obrázok~@fig:rukavice). Neskôr vysvetlil, že sa ho nechcel dotknúť holou rukou.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch20/20-03-rukavice.jpg", width: 56%),
+  caption: [Bronzový odliatok rukavíc, v ktorých Peter Malkin chytil Eichmanna. Foto Biosketch, CC0, Wikimedia Commons],
+) <fig:rukavice>
+
+== Let El Al
+
+Deväť dní strážili Eichmanna v prenajatej vile na predmestí. Ležal pripútaný k posteli, s tmavými okuliarmi, aby nevidel tváre strážcov, a tí s ním nesmeli hovoriť. Hneď prvý večer vypočúvajúcemu Aharonimu nadiktoval svoje číslo v SS aj v nacistickej strane a priznal, kto je. Harel nariadil, že keby do domu vtrhla polícia, veliteľ akcie Rafi Eitan sa k Eichmannovi pripúta, zahodí kľúč a polícii povie, koho drží. Prevoz načasovali na oslavy, ktoré Mossad poznal vopred. Argentína v máji 1960 oslavovala sto päťdesiat rokov od revolúcie, ktorá ju vymanila spod Španielska, a Izrael na oslavy posielal oficiálnu delegáciu zvláštnym lietadlom izraelskej spoločnosti El Al.
+
+Lietadlo pristálo v Buenos Aires 19. mája. Na druhý deň večer dostal Eichmann injekciu, ktorá ho omámila, a agenti ho obliekli do uniformy posádky El Al (obrázok~@fig:elal-ai). Pas mal na meno Rafael Arnon, člena posádky, pre ktorého izraelskí spolupracovníci vopred narafičili autonehodu, a lekárske potvrdenie z nemocnice, že môže letieť pod dohľadom lekára. Argentínski úradníci na letisku videli unaveného, trochu zmäteného letca, ktorého podopierajú kolegovia. O polnoci lietadlo odletelo. Doma medzitým Eichmannova manželka nahlásila na polícii, že jej manžel zmizol, a stovky nacistov z nemeckej komunity celý týždeň prehľadávali stanice, prístavy a letiská.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch20/20-11-elal-ai.jpg", width: 100%),
+  caption: [Ako to mohlo vyzerať: agenti vedú v noci z 20. na 21. mája 1960 omámeného Eichmanna v uniforme posádky El Al do lietadla. Skutočné lietadlo a vzhľad väzňa sa na ilustrácii nemusia zhodovať so skutočnosťou. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:elal-ai>
+
+V Knesete Ben Gurion o niekoľko dní neskôr oznámil, že Adolf Eichmann je v izraelskom väzení a čoskoro stanie pred súdom. Argentína protestovala a obrátila sa na Bezpečnostnú radu OSN. Izrael tvrdil, že Eichmanna uniesla „skupina dobrovoľníkov“, a vyjadril poľutovanie nad porušením argentínskej zvrchovanosti. Bezpečnostná rada v rezolúcii z 23. júna 1960 konštatovala, že izraelská vláda o pláne vedela a schválila ho, Eichmann však zostal v Izraeli. Únos vyvolal medzi nacistami v Argentíne paniku. Lekár z Osvienčimu Josef Mengele, ktorého Izraelčania tiež sledovali, ušiel do Paraguaja a potom do Brazílie. Nemecký filozof Karl Jaspers napísal, že zatknutie v Argentíne porušilo medzinárodné právo, ale z morálneho a politického hľadiska bolo oprávnené.
+
+== Proces v Jeruzaleme
+
+Proces sa začal 11. apríla 1961 v jeruzalemskej kultúrnej sále Beit Ha'am, ktorú na to prestavali. Eichmann sedel v nepriestrelnej sklenenej kabíne, aby ho nemohol nikto zastreliť (obrázok~@fig:eichmann-sud). Generálny prokurátor Gideon Hausner predvolal stodvanásť svedkov, väčšinou ľudí, ktorí prežili tábory, hoci len štrnásti z nich videli za vojny Eichmanna na vlastné oči. Chcel, aby súd nebol len procesom s jedným mužom. Proces nahrávala televízia a vysielali ho do mnohých krajín. Pre mladšiu generáciu Izraelčanov bol prvým stretnutím s tým, čo zažili ich rodičia a susedia.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch20/20-02-eichmann-sud.jpg", width: 46%),
+  caption: [Adolf Eichmann na procese v Jeruzaleme v roku 1961. Government Press Office, Izrael, voľné dielo],
+) <fig:eichmann-sud>
+
+Eichmann sa obhajoval tým, že len plnil rozkazy a o ničom nerozhodoval. Filozofka Hannah Arendtová, ktorá proces sledovala pre časopis _The New Yorker_, v ňom videla úradníka bez vlastných myšlienok a jej formulka o „banalite zla“ sa stala jedným z najznámejších slovných spojení storočia. Historička Bettina Stangnethová však neskôr na základe nahrávok a poznámok z rozhovorov, ktoré Eichmann v päťdesiatych rokoch v Argentíne poskytol holandskému nacistickému novinárovi Willemovi Sassenovi, ukázala, že pred súdom hral rolu bezduchého úradníka a v skutočnosti bol presvedčeným nacistom a antisemitom. Súd ho v decembri 1961 uznal vinným a odsúdil na smrť. Obesili ho tesne po polnoci 1. júna 1962 vo väznici v Ramle, telo spopolnili a popol rozsypali do mora za hranicou izraelských výsostných vôd. Bola to jediná poprava podľa izraelského zákona o potrestaní nacistov a ich pomocníkov a zároveň posledný rozsudok smrti, ktorý Izrael kedy vykonal.
+
+#medzitym[
+  Eichmannov úrad mal svojho človeka aj v Bratislave. Dieter Wisliceny, s ktorým si Eichmann tykal, pôsobil v rokoch 1940 – 1944 na nemeckom vyslanectve ako poradca slovenskej vlády pre židovské otázky a pravidelne Eichmannovi posielal hlásenia. Od 25. marca do 20. októbra 1942 vypravil Slovenský štát podľa Ústavu pamäti národa desiatky transportov do okupovaného Poľska a za každého vysťahovaného Žida zaplatil Nemecku „osídľovací poplatok“ päťsto ríšskych mariek. V lete 1942 Wisliceny na žiadosť slovenskej vlády zisťoval v Berlíne, či by slovenská komisia mohla navštíviť vysťahovaných. Eichmann mu podľa jeho výpovede pred Norimberským tribunálom odpovedal, že Slováci svojich Židov už neuvidia, pretože už nežijú. Wislicenyho vydali po vojne do Československa a v roku 1948 ho v Bratislave popravili. Holokaust si zo Slovenska vyžiadal asi sedemdesiattisíc obetí.
+]
+
+== Boží hnev
+
+Počas olympijských hier v Mníchove vnikli ráno 5. septembra 1972 ôsmi ozbrojenci palestínskej organizácie Čierny september do bytov izraelskej výpravy v olympijskej dedine na Connollyho ulici 31. Dvoch Izraelčanov zabili na mieste, deviatich vzali ako rukojemníkov a žiadali prepustenie stoviek väzňov, predovšetkým Palestínčanov z izraelských väzníc. Zásah bavorskej polície na letisku Fürstenfeldbruck sa v noci skončil katastrofou. Zahynuli všetci rukojemníci, nemecký policajt a päť útočníkov. Troch, ktorí prežili, nemecké úrady o necelé dva mesiace prepustili, keď palestínski únoscovia uniesli lietadlo Lufthansy a žiadali ich výmenu (obrázok~@fig:mnichov).
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch20/20-04-mnichov-tabula.jpg", width: 70%),
+  caption: [Pamätná tabuľa jedenástim izraelským športovcom na budove Connollyho ulice 31 v Mníchove, kde bývala izraelská výprava. Foto High Contrast, CC~BY~3.0~DE, Wikimedia Commons],
+) <fig:mnichov>
+
+Premiérka Golda Meirová zostavila malý tajný výbor, ktorému sa neskôr hovorilo Výbor X, a ten rozhodol, že všetci, ktorí sa na útoku podieľali alebo ho pripravovali, zomrú. Šéf Mossadu Cvi Zamir dostal za úlohu zostaviť zoznam, ktorý mal podľa rôznych zdrojov dvadsať až tridsaťpäť mien, a Mike Harari zorganizoval tímy, ktoré mali ľudí z neho nájsť. Akcie mali vyzerať tak, aby sa nedali s Izraelom priamo spojiť, a mali vyvolať strach. Bývalý zástupca šéfa Mossadu David Kimche to po rokoch vysvetlil tak, že nejde ani tak o pomstu, ako o to, aby sa palestínski teroristi neustále obzerali cez plece. Neskôr sa celej akcii začalo hovoriť Boží hnev.
+
+Prvou obeťou bol v októbri 1972 v Ríme Wael Zuajtir, zástupca Organizácie pre oslobodenie Palestíny v Taliansku. Agenti naňho čakali, a keď sa vracal z večere, zastrelili ho dvanástimi ranami. Izraelský novinár Aaron Klein, ktorý operáciu podrobne skúmal, napísal, že informácie o Zuajtirovi boli nepotvrdené a jeho zabitie bolo chybou. V decembri 1972 zavolal v Paríži Mahmúdovi Hamšarímu muž, ktorý sa vydával za talianskeho novinára a chcel s ním urobiť rozhovor. Keď Hamšarí zdvihol telefón a ohlásil sa, jeho spoločníci na diaľku odpálili bombu, ktorú predtým ukryli pod stolík s telefónom. Hamšarí zomrel o niekoľko týždňov.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch20/20-12-bejrut-ai.jpg", width: 100%),
+  caption: [Ako to mohlo vyzerať: izraelskí vojaci v civile a jeden z nich prestrojený za ženu v uliciach Bejrútu v noci z 9. na 10. apríla 1973. Ilustrácia vytvorená umelou inteligenciou],
+) <fig:bejrut-1973-ai>
+
+Na plážach pri Bejrúte sa v noci z 9. na 10. apríla 1973 vylodili z rýchlych člnov izraelskí vojaci z jednotky Sajeret Matkal. Na parkovisku na nich čakali agenti Mossadu v autách, ktoré si deň predtým prenajali, a odviezli ich do mesta. Vojaci boli oblečení ako turisti a niektorí, aby skupina mužov o polnoci nebudila podozrenie, ako ženy. Veliteľ Ehud Barak, neskorší izraelský premiér, bol prestrojený za brunetu (obrázok~@fig:bejrut-1973-ai). Agentka Mossadu, ktorá v Bejrúte niekoľko mesiacov žila ako autorka scenára o anglickej cestovateľke, predtým nafotila domy, v ktorých bývali traja vysokí predstavitelia OOP. Všetkých troch vojaci v ich bytoch zastrelili. Zahynuli aj libanonskí policajti, susedia a dvaja izraelskí vojaci.
+
+== Lillehammer
+
+Hlavným cieľom zostával Ali Hasan Salámeh, ktorého Izrael pokladal za jedného z organizátorov Mníchova. V lete 1973 dostal Mossad správu, že Salámeh pracuje ako čašník v Lillehammeri, malom nórskom mestečku, kde sa príchod viac ako desiatky cudzincov nedal prehliadnuť. Do mesta prišlo pätnásť ľudí z Mossadu a s nimi aj Zamir a Harari. Tím sledoval palestínskeho kuriéra na mestskej plavárni, kde sa náhodou rozprával s marockým čašníkom Ahmedom Bouchikhim. Bouchikhi sa na Salámeha na fotografiách podobal. Jedna z agentiek skočila do bazéna, aby počula, akou rečou hovorí, a keď hovoril po francúzsky, tím usúdil, že Salámeh ovláda jazyky a že je to on.
+
+Bouchikhi išiel 21. júla 1973 večer so svojou tehotnou manželkou Torill do kina a domov sa vracali autobusom. Keď kráčali od zastávky k domu, zastavilo pri nich auto, vystúpili dvaja muži a pred očami jeho ženy ho zastrelili trinástimi ranami. V Lillehammeri sa vtedy tridsaťšesť rokov nestala vražda. To, že zabili nesprávneho človeka, sa Izraelčania dozvedeli z novín na druhý deň. Väčšina tímu vrátane strelcov stihla z Nórska ujsť, no šiestich zatkla polícia. Dvaja z nich jazdili v tom istom aute, ktoré použili pri vražde, a so zachovanou poznávacou značkou. Jeden z agentov trpel klaustrofóbiou a za presun do väčšej cely s oknom rozprával. U zadržaných našli kľúč od úkrytu Mossadu v Paríži, francúzska polícia v ňom objavila ďalšie kľúče a celá európska sieť izraelskej rozviedky bola zrazu na stole.
+
+Súd vo februári 1974 odsúdil piatich zo šiestich: Sylviu Rafaelovú, Abrahama Gehmera, Dana Ærta, Marianne Gladnikoffovú a Cviho Steinberga, na tresty od jedného do päť a pol roka. Všetkých do roku 1975 prepustili. Golda Meirová operáciu zastavila, po roku 1977 ju však nový premiér Menachem Begin obnovil. Salámeha Mossad zabil 22. januára 1979 v Bejrúte bombou v zaparkovanom aute, ktorá zabila aj osem ďalších ľudí. Nórsko v roku 1998 vydalo na Mika Harariho medzinárodný zatykač a o rok neskôr prípad uzavrelo. Izrael zodpovednosť za smrť Ahmeda Bouchikhiho nikdy oficiálne neprevzal. V roku 1996 však zaplatil jeho vdove a dcére odškodné a vyjadril nad jeho „nešťastnou“ smrťou poľutovanie, nie ospravedlnenie.
+
+#mytus[
+  Vo filmoch a románoch sa nacisti po vojne skrývali pod ochranou tajnej organizácie bývalých príslušníkov SS s menom ODESSA, ktorá mala peniaze, falošné pasy a ľudí po celom svete. Meno skutočne vzniklo. Prvý raz sa objavilo v roku 1946 v správe americkej armádnej kontrarozviedky, ktorá ho zachytila v internačnom tábore pre príslušníkov SS. Historici však nijakú organizáciu tohto mena nenašli. Utečencom pomáhali rôzne skupiny, cirkevní hodnostári v Ríme, Červený kríž, ktorého cestovný doklad dostal aj Eichmann, a predovšetkým argentínska vláda prezidenta Peróna. Argentínsky historik Uki Goñi napísal, že archívy neukazujú organizáciu s menom Odessa, no to, čo ukazujú, je aj tak zlovestné.
+]
+
+#kniha-box("Frederick Forsyth: Spis Odessa (1972)")[
+  Román sa odohráva v Nemecku na jeseň 1963. Mladý novinár Peter Miller dostane denník Žida, ktorý prežil rižské geto, a vydá sa po stope jeho veliteľa Eduarda Roschmanna, „mäsiara z Rigy“, ktorý žije pod falošným menom. Pomôže mu Simon Wiesenthal aj tajná skupina, za ktorou stoja izraelskí agenti, a Miller prenikne do ODESSY. Forsyth vymyslel postavu novinára aj podrobnosti zápletky, ale Roschmann bol skutočný a skutočne sa skrýval v Argentíne. Román sa stal svetovým bestsellerom a v Nemecku dvanásť týždňov viedol rebríček najpredávanejších kníh. Pozornosť, ktorú kniha a film z roku 1974 Roschmannovi priniesli, prispela k tomu, že z Argentíny ušiel do Paraguaja, kde v roku 1977 zomrel.
+]
+
+#film-box("Mníchov (2005) a Operácia Finále (2018)")[
+  Steven Spielberg natočil _Mníchov_ podľa knihy kanadského novinára Georgea Jonasa _Vengeance_ (Pomsta, 1984), ktorá vychádzala z výpovede muža vydávajúceho sa za veliteľa jedného z tímov. Film získal päť nominácií na Oscara, no bývalí dôstojníci Mossadu ho tvrdo kritizovali. Tímy podľa nich nepracovali ako osamelá skupina dobrovoľníkov odrezaná od služby, Golda Meirová nikoho osobne neverbovala a agenti o tom, čo robia, nepochybovali tak ako Spielbergovi hrdinovia. Niektoré scény, napríklad telefonát pred výbuchom v Paríži, sa však skutočnosti držia. Film _Operácia Finále_ Chrisa Weitza rozpráva o Eichmannovom zajatí očami Petra Malkina, ktorého hrá Oscar Isaac. Eichmanna hrá Ben Kingsley. Film sa opiera o Malkinove spomienky, v ktorých opisuje rozhovory s väzňom vo vile, hoci podľa rozkazu s ním nesmel prehovoriť ani slovo.
+]
+
+#na-cestach[
+  Na budove Connollyho ulice 31 v mníchovskej olympijskej dedine pripomína jedenásť zavraždených športovcov pamätná tabuľa (obrázok~@fig:mnichov). Pas na meno Ricardo Klement, ktorý Eichmannova manželka v roku 1960 odovzdala polícii, keď hlásila jeho zmiznutie, je od roku 2007 vystavený v Múzeu holokaustu v Buenos Aires. V Bratislave sa dá zastaviť pri Pamätníku holokaustu na Rybnom námestí, kde kedysi stála veľká synagóga.
+]
+
+Eichmannov únos aj Boží hnev sa stali látkou pre romány a filmy. Frederick Forsyth premenil lov na nacistov na bestseller a Spielberg z Božieho hnevu urobil drámu o svedomí. Medzi autormi, ktorí o špiónoch písali, však boli aj takí, ktorí tajné služby poznali zvnútra, lebo im sami slúžili. Ako sa z dôstojníkov rozviedky stávali spisovatelia a čo z vlastných skúseností preniesli do svojich kníh?
+
+#na-zamyslenie[
+  Izrael porušil zvrchovanosť Argentíny, aby postavil pred súd muža, ktorý spoluorganizoval vyvraždenie miliónov ľudí, a väčšina sveta mu to odpustila. Po Mníchove už svojich nepriateľov pred súd nepostavil, ale zabíjal ich, raz omylom aj čašníka, ktorý s ničím nemal nič spoločné. Kde je hranica medzi spravodlivosťou, ktorá si poradí bez súhlasu cudzích štátov, a pomstou? A kto by o tej hranici mal rozhodovať?
+]
+
+#zhrnutie[
+  - *Adolf Eichmann*, organizátor transportov do vyhladzovacích táborov, žil od roku 1950 v Argentíne ako *Ricardo Klement*. Stopu dal nevidiaci Lothar Hermann, ktorého dcéra sa stretávala s Eichmannovým synom, a prokurátor *Fritz Bauer* ju odovzdal Izraelu.
+  - Izraelskí agenti ho chytili 11. mája 1960 na Garibaldiho ulici v Buenos Aires a 20. mája ho omámeného, v uniforme posádky, vyviezli lietadlom El Al. V Jeruzaleme ho súdili v roku 1961 a v roku 1962 popravili.
+  - Jeho zástupca *Dieter Wisliceny* pôsobil v Bratislave. Slovenský štát v roku 1942 deportoval desiatky tisíc Židov a za každého platil Nemecku päťsto ríšskych mariek.
+  - Po vražde jedenástich izraelských športovcov v *Mníchove* v roku 1972 nariadila Golda Meirová zabiť ľudí zodpovedných za útok. Mossad zabíjal v Ríme, Paríži a v roku 1973 v Bejrúte.
+  - V *Lillehammeri* agenti 21. júla 1973 zastrelili nevinného čašníka Ahmeda Bouchikhiho, ktorého si pomýlili s Alim Hasanom Salámehom. Päť agentov odsúdil nórsky súd, Izrael v roku 1996 zaplatil odškodné.
+]

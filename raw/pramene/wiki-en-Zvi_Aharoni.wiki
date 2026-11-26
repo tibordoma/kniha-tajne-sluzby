@@ -1,0 +1,54 @@
+{{Short description|Israeli Mossad agent (1921–2012)}}
+{{Infobox person
+| name               = Zvi Aharoni<!-- include middle initial, if not specified in birth_name -->
+| image              = Change of command ceremony of the Mossad, 1968. III (Zvi Aharoni).jpg
+| nocat_wdimage      = yes
+| alt                = 
+| caption            = 
+| native_name        = {{Nobold|{{Script/Hebrew|צבי אהרוני}}}}
+| birth_name         = Hermann Arndt
+| birth_date         = {{Birth date|1921|02|06|df=y}}
+| birth_place        = [[Frankfurt (Oder)]], [[Germany]]
+| death_date         = {{Death date and age|2012|05|26|1921|02|06|df=y}}
+| death_place        = [[England]], [[United Kingdom]]
+| native_name_lang   = he
+| other_names        = 
+| occupation         = 
+| known_for          = Capture of [[Adolf Eichmann]]
+}}
+'''Zvi Aharoni''' ({{langx|he|צבי אהרוני}}; 6 February 1921&nbsp;– 26 May 2012) was an Israeli [[Shin Bet]] agent instrumental in the capture of [[Adolf Eichmann]].<ref name="jweekly">{{cite news|url=http://blogs.jta.org/eulogizer/article/2012/05/29/3096706/zvi-aharoni-israeli-spy-who-first-spotted-eichmann-dies-at-91/|title=Zvi Aharoni, Israeli spy who spotted Eichmann|date=May 31, 2012|publisher=[[J. The Jewish News of Northern California]]|access-date=15 June 2012|archive-date=11 March 2013|archive-url=https://web.archive.org/web/20130311015608/http://blogs.jta.org/eulogizer/article/2012/05/29/3096706/zvi-aharoni-israeli-spy-who-first-spotted-eichmann-dies-at-91|url-status=dead}}</ref> He was portrayed by [[Michael Aronov]] in [[Operation Finale]], a 2018 film about Eichmann's capture.<ref>{{Cite web |last=Gerard |first=Jeremy |date=2017-09-14 |title=‘Oslo’ Tony Winner Michael Aronov Joins Cast Of Eichmann Film ‘Operation Finale’ |url=https://deadline.com/2017/09/michael-aronov-joins-cast-of-eichmann-film-operation-finale-1202169675/ |access-date=2026-01-16 |website=Deadline |language=en-US}}</ref>
+
+==Biography==
+Hermann Aronheim (later Zvi Aharoni) was born in [[Frankfurt (Oder)|Frankfurt an der Oder]], [[Germany]]. He [[aliyah|immigrated]] to [[Mandatory Palestine]] in 1938 with his mother and younger brother Michael.<ref>{{Cite book |last=Aharoni |first=Ṣevî |title=Der Jäger: Operation Eichmann: was wirklich geschah |last2=Dietl |first2=Wilhelm |date=1996 |publisher=Deutsche Verlags-Anstalt |isbn=3421050317 |edition= |series= |location=Stuttgart |pages=9ff}}</ref> His older brother [[Yohanan Aharoni|Yohanan]] had immigrated to Palestine in 1933.
+
+Aharoni enlisted in the [[British Army]] during [[World War II]] and was trained as a POW interrogator. He served in North Africa and Italy. In 1946 he was discharged from the British Army. He then joined the [[Haganah]] and fought in the [[Israel Defense Forces]] during the [[1948 Arab-Israeli War]], serving as an officer in the [[Carmeli Brigade]].
+
+Aharoni subsequently joined [[Shin Bet]] and spent 20 years working for Shin Bet and the [[Mossad]]. He was the agent who identified "Ricardo Klement" as Eichmann.<ref>[https://www.amazon.com/Operation-Eichmann-Cmp-Zvi-Aharoni/dp/0304352012 Operation Eichmann, Pursuit and Capture]</ref> Aharoni flew to [[Buenos Aires]] and tracked down the family's house in a remote neighborhood on the outskirts of town. On 19 March 1960 he spotted Eichmann. In his account of the capture, Aharoni wrote: "I saw him about two o'clock in the afternoon ... a man of medium size and build, about fifty years old, with a high forehead and partially bald, collecting the washing."{{cn|date=March 2024}} His assistant photographed Eichmann using a camera hidden in a bag.<ref>{{Cite web|url=http://www.sanfranciscosentinel.com/?p=72420|title=SF Sentinel|website=www.sanfranciscosentinel.com|access-date=August 31, 2019|archive-date=October 9, 2018|archive-url=https://web.archive.org/web/20181009193220/http://www.sanfranciscosentinel.com/?p=72420|url-status=dead}}</ref><ref>{{cite web|url=https://www.telegraph.co.uk/news/obituaries/military-obituaries/special-forces-obituaries/9481084/Zvi-Aharoni-and-Yaakov-Meidad.html |title=Zvi Aharoni and Yaakov Meidad |work=The Daily Telegraph |date=2012-08-16 |access-date=2013-07-27}}</ref>
+
+After retiring from intelligence work in 1970, Aharoni moved to [[Hong Kong]], where he married a British woman named Valerie after his first wife died in 1973. After five years in Hong Kong, he returned to Israel and established a [[polygraph]] institute before selling it in 1980 and moving to [[China]] to work with [[Shaul Eisenberg]] for another five years. In 1985, he retired and shortly after that moved to England along with his wife Valerie. At his death in 2012, aged 91, he was survived by Valerie and by a son and daughter from his previous marriage.
+
+==Published works==
+*{{cite book|author=Aharoni, Zvi  |author-link=Zvi Aharoni|title=Operation Eichmann: The Truth about the Pursuit, Capture, and Trial|url= http://www.goodreads.com/book/show/55862.Operation_Eichmann|year=1997|publisher=Wiley-Blackwell|asin=B0015GWWPO}}
+
+==References==
+{{Commons category}}
+{{reflist}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Aharoni, Zvi}}
+[[Category:1921 births]]
+[[Category:2012 deaths]]
+[[Category:Adolf Eichmann]]
+[[Category:British Army personnel of World War II]]
+[[Category:Haganah members]]
+[[Category:German Zionists]]
+[[Category:Jewish emigrants from Nazi Germany to Mandatory Palestine]]
+[[Category:German emigrants to Mandatory Palestine]]
+[[Category:Mandatory Palestine military personnel of World War II]]
+[[Category:Israeli military personnel of the 1948 Arab–Israeli War]]
+[[Category:People from the Province of Brandenburg]]
+[[Category:People from Frankfurt (Oder)]]
+[[Category:People of the Mossad]]
+[[Category:Nazi hunters]]
+[[Category:Immigrants of the Fifth Aliyah]]

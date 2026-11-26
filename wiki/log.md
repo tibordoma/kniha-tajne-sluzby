@@ -217,3 +217,8 @@
 ## [2026-11-26] kapitola | Kap. 19 Krtkovia napísaná
 - Autor schválil plán a tri rozhodnutia (Ogorodnik a Tolkačov → kap. 23, Penkovskij celý tu, Howard stručne → kap. 25) a poslal 3 AI ilustrácie. Rešerš: správa Senátu o Amesovi (1994), správa OIG ministerstva spravodlivosti o Hanssenovi (2003), recenzia Macintyra v Studies in Intelligence (2019), Telegraph 2024, en/ru Wikipédia. Nové stránky: osoby/penkovskij, gordijevskij, ames, hanssen, pramene/kap19-pramene.
 - typst/kapitoly/ch19.typ, include v main.typ, mapa 19.1 (nastroje/mapa_ch19_pimlico.py), 5 fotografií, styl.typ (nedeliteľné mená). Kniha 359 strán, bez varovaní.
+
+## [2026-11-26] kapitola | Kap. 20 Mossad napísaná
+- Autor schválil plán, poslal 3 AI ilustrácie a rozhodol: medzitým = Eichmann a deportácie zo Slovenska, koniec 1979, odsúdených agentov v Lillehammeri menovať. Kap. 19: nová AI 19-10 (zatvorený kufor), pôvodná ponechaná ako v1; chyba s čipsami v prompte (neoverený detail z pamäti) – prompty odteraz len z overených faktov.
+- Rešerš: Haaretz 2010 (cez HNN), Wisliceny UK-81, ÚPN (Holokaust na Slovensku), Calahan 1995, en Wikipédia. Nové stránky: pripady/eichmann-1960, eichmann-slovensko-1942, bozi-hnev-lillehammer, pramene/kap20-pramene.
+- typst/kapitoly/ch20.typ, include v main.typ, mapa 20.1 (nastroje/mapa_ch20_mossad.py), 4 fotografie, styl.typ. Kniha 373 strán, bez varovaní.
