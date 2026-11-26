@@ -68,3 +68,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-25 – Gabriele Gastová (žijúca, súdne odsúdená, príbeh sama zverejnila) ostáva v kap. 18 menovaná. – Autor rozhodol.
 - 2026-11-26 – Kap. 19: Ogorodnik a Tolkačov len ako Amesove obete, ich príbehy v kap. 23; Penkovskij celý príbeh v kap. 19, kubánska kríza jednou vetou s odkazom na kap. 27; Edward Lee Howard stručne v kap. 19, útek s figurínou v kap. 25. – Autor súhlasil.
 - 2026-11-26 – Kap. 20: rámček Medzitým u nás = Eichmann a deportácie zo Slovenska 1942; kapitola končí rokom 1979 (Salameh), Dubaj 2010 v kap. 25, operácie proti Iránu v Časti VI; v Lillehammeri menovať aj žijúcich agentov, ak boli súdne odsúdení. – Autor rozhodol.
+- 2026-11-26 – Kap. 21: jemné duplicity s kap. 8, 10, 15, 16 a 20 sú prípustné; bez rámčeka Medzitým u nás, len zmienka o Dominikovi Dánovi (bývalý policajt, dnes spisovateľ); scéna A – Forsyth v NDR. – Autor rozhodol.
