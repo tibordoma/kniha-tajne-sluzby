@@ -227,3 +227,6 @@
 - Autor schválil plán a 3 AI ilustrácie (jemné duplicity s kap. 8, 10, 15, 16, 20 prípustné; bez medzitým, len zmienka Dominika Dána; scéna A – Forsyth v NDR).
 - Rešerš: AFP a NPR 2015 (Forsyth, The Outsider), en Wikipédia (Fleming, 30AU, Goldeneye, Bondove vzory, Dahl, BSC, Žiješ len dvakrát, Greene, Havana, Human Factor, le Carré, Mackenzie, Spycatcher, Snepp, OSA 1989), sk Wikipédia (Dán). Nové stránky osôb a pramene/kap21-pramene.
 - typst/kapitoly/ch21.typ, include v main.typ, mapa 21.1, 5 fotografií (Dahl sa napokon stiahol), styl.typ (nedeliteľné mená). Kniha 387 strán, bez varovaní.
+
+## [2026-11-26] obrázky | Doplnené chýbajúce fotografie z Commons
+- Autor poslal Welbike (kap. 11, 11-05, PD-USGov) a portrét Schulmeistera (kap. 5, 05-06, PD-Art). Licencie v raw/licencie/. Kniha 387 strán, bez varovaní.
