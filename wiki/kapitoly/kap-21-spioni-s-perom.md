@@ -1,6 +1,6 @@
 # Kapitola 21 – Špióni s perom
 
-**Stav:** napísaná 2026-11-26, skontrolovaná (Časť IV, opravy A), čaká na body B a posúdenie.
+**Stav:** napísaná 2026-11-26, skontrolovaná (Časť IV: 7 rolí, opravy A aj B podľa rozhodnutí autora 2026-11-26), čaká na posúdenie autorom.
 **Súbor:** typst/kapitoly/ch21.typ
 **Časť:** IV – Studená vojna: ľudia a služby (posledná kapitola časti).
 **Typ / etalón:** dokumentárny príbeh 20. storočia → kap. 7.
@@ -27,3 +27,8 @@ AI (3): 21-10 hranica NDR (scéna, Forsyth), 21-11 Greene u Philbyho v Moskve, 2
 **Kontrola faktov:** vypustené neoverené: Skorzenyho vzor a počty 30AU, presný dátum začiatku Casino Royale (15. 1. vs 17. 2.), rok stavby Goldeneye (1945/1946), Greenov rok vo Freetowne, obsah balíčka, model Triumphu; „kritici“ namiesto „čitatelia“ pri Greeneland; Mackenzie: Greek Memories 1932, súd 1933.
 **Drift:** odstránené úderné vety („Necestoval nenápadne.“, „Za vojny bol stíhacím pilotom.“, „Greene si ten príbeh zapamätal.“), odseky začínajúce dátumom, dvojaké prirovnanie Fleming vs. iný autor (ostalo len pri le Carrém), morálka mýtu vypustená zo zhrnutia, koniec sekcie s Dánom doplnený o myšlienku.
 **Pramene:** [[pramene/kap21-pramene]]; nové stránky osoby/fleming, dahl, greene, le-carre, forsyth, mackenzie.
+
+## Po kontrole Časti IV (2026-11-26, body B5, B6)
+- Scéna sa končí odovzdaním balíčka na toaletách Albertina; popis k nej priznáva, že návrat z Drážďan nepoznáme. Rámček Čo by ste usúdili sa pýta, čo smie bývalý dôstojník použiť zo svojej práce.
+- Nový odsek o E. Howardovi Huntovi (CIA 1949 – 1970, Guatemala 1954, vyše 70 kníh, Watergate) a Julianovi Semionovovi (Andropov koncom 60. rokov, rozhovor 1968, archívy KGB, _Sedemnásť zastavení jari_ za necelé dva týždne). Pramene: wiki-en-E._Howard_Hunt, wiki-en-Julian_Semyonov, wiki-en-Seventeen_Moments_of_Spring.
+- Most končí vymenovaním motívov („peniazmi, presvedčením, strachom alebo lichôtkou“); rekapitulácia ponechaná podľa autora. Obr. 21.5 (Greene u Philbyho) presunutý pred rámček Náš človek v Havane, aby nezaplával do podkapitoly o le Carrém.

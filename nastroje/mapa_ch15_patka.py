@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from mapy import Mapa, CERVENA, TMAVA, KOREN
 
 m = Mapa("+proj=lcc +lat_1=38 +lat_2=54 +lon_0=20 +lat_0=45 +datum=WGS84", (-7, 31, 52, 58), velkost=(16, 11))
-m.podklad()
+m.podklad_dobovy()
 # Máj 1951: Southampton – Saint-Malo – Rennes – Paríž – Bern – Zürich – Praha – Moskva
 m.trasa([(-1.40, 50.90), (-2.02, 48.65), (-1.68, 48.11), (2.35, 48.86), (7.45, 46.95), (8.54, 47.37),
          (14.42, 50.08), (37.62, 55.75)], farba=CERVENA, sirka=1.3)
@@ -26,13 +26,13 @@ body = [
     (50.10, 53.20, "Kujbyšev", -2, -9, "center", False, TMAVA),
     (28.98, 41.01, "Istanbul (Volkov, 1945)", 7, -5, "left", True, CERVENA),
     (35.50, 33.89, "Bejrút (Philby, 1963)", 7, -3, "left", True, CERVENA),
-    (30.73, 46.48, "Odesa", 6, 3, "left", False, TMAVA),
+    (30.73, 46.48, "Odesa", 0, 9, "center", False, TMAVA),
 ]
 for lon, lat, t, dx, dy, ha, v, f in body:
     m.bod(lon, lat, t, dx=dx, dy=dy, ha=ha, velky=v, tucne=v, farba=f)
 m.nazov(-3.6, 56.0, "Británia", velkost=7.5, farba=TMAVA)
 m.nazov(0.6, 46.4, "Francúzsko", velkost=7.5, farba=TMAVA)
-m.nazov(40, 50.5, "Sovietsky zväz", velkost=9, farba=TMAVA)
+m.nazov(40, 50.5, "ZSSR", velkost=9, farba=TMAVA)
 m.nazov(37.5, 37.9, "Turecko", velkost=7.5, farba=TMAVA)
 m.nazov(34.5, 43.3, "Čierne\nmore", velkost=7.5, voda=True)
 m.nazov(18.5, 34.5, "Stredozemné more", velkost=7.5, voda=True)

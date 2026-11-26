@@ -64,3 +64,7 @@ Kniha 387 strán, bez varovaní.
 **B14 – Sadzba (S-16 – S-19, S-21).** Nízke rozlíšenie obr. 14.8 a 20.2; strana s listom z Bejrútu; záhlavie na nepárnych stranách so začiatkom podkapitoly; karty Ames vs. „Ramon“; slovník (rezidentúra, zväzok, Mossad). **Návrh: zmenšiť obrázky, heslá doplniť, záhlavie ponechať.**
 
 **B15 – Jazykové konvencie (J-20, J-27, J-30, J-82, J-87, J-88, J-101, J-132, J-142, J-177, J-52).** „blízkostný zapaľovač“; tajná polícia vs. tajná služba pre NKVD/NKGB; Východné/východné Nemecko; desaťročia číslom či slovom; zápis falošných mien; „legenda“ v odbornom význame; Arťom Dulcev; Berlínsky/berlínsky múr; krycie mená „Hrdina“, „Jóga“ bez originálu; Boží hnev v pôvodnom znení; Forsterov citát dvakrát v kap. 15. **Návrh: rozhodnúť konvencie raz pre celú knihu a zapísať do jazyk.md.**
+
+## Vykonanie bodov B (2026-11-26)
+Podľa rozhodnutí autora (pozri [[rozhodnutia]]) zapracované B1 – B13 a B15; B14 len slovník (rezident, zväzok, Mossad) a karty, záhlavia ostali, ako boli. Mapy celej knihy pregenerované so svetlým lemom popisov, 15.1 a 20.1 s dobovými hranicami (ZSSR, ČSR, Juhoslávia, NDR/SRN), časová os v kap. 14.
+Nezmenené: O-31 (kritika filmu Mníchov – názory kritikov sa v prameňoch projektu nedali overiť), Č-43 (skrátenie právneho rámčeka v kap. 21 – nebolo súčasťou návrhu B5), SM-6 (prílet do Lodu ostáva „máj 1960“, presný dátum v prameňoch nie je).

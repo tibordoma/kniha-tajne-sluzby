@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from mapy import Mapa, CERVENA, TMAVA, KOREN, TEXT
 
 m = Mapa("+proj=lcc +lat_1=35 +lat_2=60 +lon_0=15 +lat_0=47 +datum=WGS84", (-12, 28.5, 44, 64), velkost=(16, 12.5))
-m.podklad(zvyraznit=("ISR",))
+m.podklad_dobovy(zvyraznit=("ISR",))
 m.trasa([(-12, 34.0), (34.88, 32.0)], farba=CERVENA, sirka=1.4, styl="--", sipka=True)
 body = [
     (34.88, 32.0, "Lod (prílet, máj 1960)", -7, -12, "right", True, CERVENA),

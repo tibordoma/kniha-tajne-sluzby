@@ -54,3 +54,13 @@ Opakujúce sa chyby, na ktoré si dať pozor. Nie sú to štýlové pravidlá, l
 - Vokalizácia pred skratkou podľa vysloveného písmena: zo SS, vo FBI; pred samohláskou bez vokalizácie: z Ultry.
 - Abwehr je mužského rodu (preň, mal).
 - Pozor na vety, kde činiteľom je vec namiesto človeka („telo nemuselo zomrieť“, „jazyk nebol zrozumiteľný jazykom“, „stroj vedeli čítať“).
+
+## Z kontroly Časti IV (autor schválil 2026-11-26)
+- Desaťročia číslom: v 30. rokoch, začiatkom 80. rokov (nie „v tridsiatych rokoch“); zjednotené v celej knihe.
+- Neoficiálne názvy štátov malým písmenom: východné Nemecko, západné Nemecko (oficiálne NDR, SRN); vlastné meno Berlínsky múr veľkým, samotné „múr“ malým.
+- Sovietske NKVD, NKGB, MGB, KGB: „sovietska tajná služba“ (nie „tajná polícia“); prehľad služieb je v pojme „sovietske tajné služby“ v kap. 14.
+- Falošné meno na doklade aj totožnosť ilegála bez úvodzoviek (Gordon Lonsdale, Emil Goldfus, Rudolf Ivanovič Abel); krycie meno v úvodzovkách s originálom a prekladom („Hero“, čiže Hrdina).
+- Operácie s ustáleným prekladom (Boží hnev) pri prvom výskyte aj s pôvodným, prípadne anglickým názvom.
+- „legenda“ v odbornom význame (vymyslený životopis) pri prvom výskyte vysvetliť.
+- Mená s nevyslovovaným -e aj pri Greeneovi a francúzskych klasikoch (Greenea, Racinea).
+- Hraničný priechod (nie prechod), bezdotykový zapaľovač, „Foto: Autor“ s dvojbodkou v celej knihe.

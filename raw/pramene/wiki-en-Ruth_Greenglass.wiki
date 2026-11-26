@@ -1,0 +1,78 @@
+{{short description|American spy for the Soviet Union (1924–2008)}}
+{{Use American English|date=October 2026}}
+{{Use mdy dates|date=August 2020}}
+{{Infobox person
+|name=Ruth Greenglass
+|image=Ruth Greenglass.jpg
+|image_size=
+|caption=
+|birth_name=Ruth Leah Printz
+|birth_date= {{Birth date|1924|4|30}}
+|birth_place= [[New York City]], U.S.
+|death_date= {{Death date and age|2008|4|7|1924|4|30}}
+|death_place= New York City, U.S.
+|known_for= Spy for the Soviet Union
+|spouse= {{marriage 
+|[[David Greenglass]]|1942}}
+| children = 2 
+| relatives= [[Ethel Rosenberg]] (sister-in-law)
+}}
+
+'''Ruth Leah Greenglass''' (née '''Printz'''; April 30, 1924 – April 7, 2008) was an American citizen who acted as a spy for the [[Soviet Union]] along with her husband, [[David Greenglass]].
+
+==Early life==
+[[File:David and Ruth Greenglass.jpg|thumb|upright=1.1|David and Ruth Greenglass]]
+Ruth Leah Printz was born to a Jewish family on April 30, 1924, in [[New York City]] to Max Printz and Tillie Leiter.<ref name=times/><ref name=obit/> She grew up in the same neighborhood, the [[Lower East Side]], as her future husband, David Greenglass. She graduated with honors from [[Seward Park High School]] at 16. Although quite young, she and Greenglass wanted to marry before he was drafted to serve in [[World War II]]. They married in late November 1942 when he was 20 and she was 18. They shared an interest in politics and joined the [[Young Communist League USA|Young Communist League]].<ref name=r1/>
+
+==Espionage==
+[[Julius Rosenberg]] became a Soviet agent, working under [[Aleksandr Feklisov|Alexander Feklissov]]. In September 1944, Rosenberg suggested to Feklissov to consider recruiting his brother-in-law, David, and his wife. Feklissov met the couple and on September 21, he reported to Moscow: "They are young, intelligent, capable, and politically developed people, strongly believing in the cause of communism and wishing to do their best to help our country as much as possible. They are undoubtedly devoted to us (the Soviet Union)."<ref name=r1>Feklissov, Alexander  (September 21, 1944) [https://spartacus-educational.com/USAgreenglassR.htm report on David and Ruth Greenglass]</ref>
+
+David wrote to his wife, "My darling, I most certainly will be glad to be part of the community project (espionage) that Julius and his friends (the Russians) have in mind."<ref>{{cite book |last1=Andrew |first1=Christopher M. |first2=Vasili |last2=Mitrokhin |year=1999 |title=The Mitrokhin Archive: the KGB in Europe and the West |location=London |publisher=Allen Lane |isbn=978-0-7139-9358-5 |page=169 }}</ref>
+
+After her husband was drafted and inducted into the Army in 1943, Ruth continued to visit him. In November 1944, she visited him in [[Albuquerque, New Mexico]], where he was working as a machinist on the [[Manhattan Project]] at [[Los Alamos National Laboratory#The Manhattan Project|Los Alamos]]. During that visit, she asked him to forward any information on the project to his brother-in-law, Julius.
+
+==Rosenberg trial==
+When the [[FBI]] questioned him about suspected espionage activities, David agreed to confess to his activities and to testify against [[Julius and Ethel Rosenberg]] in exchange for immunity for his wife so that she could remain at home with their two children.
+
+At the trial, Ruth implicated Ethel in the espionage ring by testifying that Ethel had typed the notes that David had provided. Ruth testified that both Rosenbergs had urged her to persuade her husband to become involved in espionage. Ruth's testimony was crucial in securing Ethel's conviction.
+
+==Later life==
+She rejoined her husband after his release from prison in 1960, and they lived in [[New York City]] under assumed names with their children.<ref name=obit/>
+
+She died on April 7, 2008, at the age of 83, a fact that became widely known only when the government, numbering her among the deceased witnesses, released her grand jury testimony a few weeks later. David Greenglass died in 2014, aged 92.<ref name=times>{{cite news|title=Ruth Greenglass: pivotal figure in Rosenberg espionage case|url=http://www.timesonline.co.uk/tol/comment/obituaries/article4310415.ece|work=[[Times Online]]|date=July 11, 2008|accessdate=July 10, 2008|location=London, UK}}{{dead link|date=September 2024|bot=medic}}{{cbignore|bot=medic}}</ref><ref name=obit>{{cite news|first=Dennis|last=Hevesi|title=Ruth Greenglass, Key Witness in Trial of Rosenbergs|url=https://www.nytimes.com/2008/07/09/us/09greenglass.html|work=[[New York Times]]|date=July 9, 2008|accessdate=July 9, 2008}}</ref>
+
+==Reliability==
+The truth of Ruth Printz Greenglass's testimony at the Rosenberg trial has been questioned.<ref>Roberts, Sam (2003) ''The Brother: The Untold Story of the Rosenberg Case''. New York: Random House, {{ISBN|0-375-76124-1}}</ref>
+
+In September 2008, her grand jury transcripts were released and showed that when testifying before the grand jury in August 1950, she was asked, "Didn't you write the information down on a piece of paper?" She replied, "Yes, I wrote the information down on a piece of paper and Julius Rosenberg took it with him."<ref>Eley, Tom (September 13, 2008) [https://www.wsws.org/en/articles/2008/09/rose-s13.html The trial of Julius and Ethel Rosenberg]</ref>
+
+At the trial, she testified that Ethel had typed the notes about the atomic bomb.<ref>{{cite news|first=Holly|last=Watt|title=Witness Changed Her Story During Rosenberg Spy Case|url=https://www.washingtonpost.com/wp-dyn/content/article/2008/09/11/AR2008091103887.html|newspaper=[[Washington Post]]|date=September 12, 2008|accessdate=September 12, 2008}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons|Rosenberg trial}}
+{{Commons category|Ruth Greenglass}}
+* [https://www.wilsoncenter.org/wilson-center-ondemand-has-moved An Interactive Rosenberg Espionage Ring Timeline and Archive]
+*{{Citation | last = Vassiliev | first = Alexander | title = Alexander Vassiliev's Notes on Anatoly Gorsky's December 1948 Memo on Compromised American Sources and Networks  | year = 2003  | url = http://www.wilsoncenter.org/event/alexander-vassilievs-notebooks-and-the-documentation-soviet-intelligence-operations-the-unit-0 | accessdate = April 21, 2012 }}
+* Douglas Linder, ''A Trial Account'' (2001)
+* [http://alsos.wlu.edu/qsearch.aspx?browse=people/Greenglass,+Ruth, Annotated bibliography for Ruth Greenglass from the Alsos Digital Library for Nuclear Issues]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Greenglass, Ruth}}
+[[Category:1924 births]]
+[[Category:2008 deaths]]
+[[Category:Cold War spies]]
+[[Category:Soviet spies]]
+[[Category:Soviet female spies]]
+[[Category:Julius and Ethel Rosenberg]]
+[[Category:20th-century American Jews]]
+[[Category:American communists]]
+[[Category:American spies for the Soviet Union]]
+[[Category:People from the Lower East Side]]
+[[Category:Seward Park High School alumni]]
+[[Category:21st-century American Jews]]
+[[Category:Jewish communists]]
+[[Category:World War II spies for the Soviet Union]]

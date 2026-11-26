@@ -1,6 +1,6 @@
 # Kapitola 20 – Mossad: Eichmann, Boží hnev a Lillehammer
 
-**Stav:** napísaná 2026-11-26, čaká na posúdenie autorom (plán schválený 2026-11-26).
+**Stav:** napísaná 2026-11-26, skontrolovaná (Časť IV: 7 rolí, opravy A aj B podľa rozhodnutí autora 2026-11-26), čaká na posúdenie autorom.
 **Súbor:** typst/kapitoly/ch20.typ
 **Časť:** IV – Studená vojna: ľudia a služby.
 **Typ / etalón:** dokumentárny príbeh 20. storočia → kap. 7.

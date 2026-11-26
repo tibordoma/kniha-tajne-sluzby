@@ -9,6 +9,7 @@ import matplotlib
 matplotlib.use("svg")
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
+from matplotlib import patheffects
 from shapely.geometry import shape, box, LineString
 from shapely.ops import unary_union, transform
 from pyproj import Transformer
@@ -30,6 +31,8 @@ VODA = "#F4F6F8"
 ZVYRAZNENIE = "#F3DEDC"
 TEXT = "#3A3A3A"
 VODA_TEXT = "#8A9BAA"
+# svetlý lem okolo popisov bodov: čiary (hranice, trasy), ktoré popis pretnú, ho neprečiarknu
+HALO = [patheffects.withStroke(linewidth=2.2, foreground="white", alpha=0.75)]
 
 
 def nacitaj(nazov):
@@ -91,6 +94,32 @@ class Mapa:
         for f in nacitaj("ne_50m_lakes"):
             self._polygon(shape(f["geometry"]), facecolor=VODA, edgecolor="none", zorder=3)
 
+    def podklad_dobovy(self, zvyraznit=(), zvyraznenie=None, nemecko_rozdelene=True):
+        """Podklad s hranicami studenej vojny: ZSSR, Československo, Juhoslávia, NDR a SRN.
+        zvyraznit môže obsahovať kódy štátov aj skupín "ZSSR", "CSR", "JUH", "NDR", "SRN"."""
+        k = krajiny()
+        skupiny = {"ZSSR": ["RUS", "UKR", "BLR", "EST", "LVA", "LTU", "MDA", "GEO", "ARM", "AZE",
+                            "KAZ", "UZB", "TKM", "KGZ", "TJK"],
+                   "CSR": ["CZE", "SVK"],
+                   "JUH": ["SVN", "HRV", "BIH", "SRB", "MNE", "MKD", "KOS"]}
+        clenovia = {c for v in skupiny.values() for c in v}
+        if nemecko_rozdelene:
+            clenovia.add("DEU")
+        tvary = {kod: g for kod, g in k.items() if kod not in clenovia}
+        for nazov, kody in skupiny.items():
+            tvary[nazov] = unary_union([k[c] for c in kody if c in k])
+        if nemecko_rozdelene:
+            with open(os.path.join(RAW, "ndr-1949-1990.geojson")) as f:
+                ndr = shape(json.load(f)["features"][0]["geometry"])
+            tvary["NDR"] = ndr
+            tvary["SRN"] = k["DEU"].difference(ndr.buffer(0.02))
+        for kod, g in tvary.items():
+            farba = (zvyraznenie or ZVYRAZNENIE) if kod in zvyraznit else SUS
+            self._polygon(g, facecolor=farba, edgecolor=TMAVA if kod in zvyraznit else SUS_HRANICA,
+                          linewidth=0.8 if kod in zvyraznit else 0.35, zorder=2 if kod in zvyraznit else 1)
+        for f in nacitaj("ne_50m_lakes"):
+            self._polygon(shape(f["geometry"]), facecolor=VODA, edgecolor="none", zorder=3)
+
     def podklad_10m(self):
         """Podrobná súš (Natural Earth 1:10m) bez hraníc -- pre malé výrezy (pobrežia, zálivy)."""
         for f in nacitaj("ne_10m_land"):
@@ -144,7 +173,7 @@ class Mapa:
         if popis:
             self.ax.annotate(popis, (x, y), xytext=(dx, dy), textcoords="offset points",
                              ha=ha, va="center", fontsize=7.5, color=TEXT, zorder=9,
-                             fontweight="bold" if tucne else "normal")
+                             fontweight="bold" if tucne else "normal", path_effects=HALO)
 
     def krizik(self, lon, lat, popis=None, dx=7, dy=0, ha="left"):
         x, y = self.p(lon, lat)

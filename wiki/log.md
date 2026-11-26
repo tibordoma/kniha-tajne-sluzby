@@ -235,3 +235,8 @@
 - Správy wiki/kontroly/cast-4-*.md, prehľad [[kontroly/cast-4-prehlad]]. Úloha Venona správna, nič pod 7 pt.
 - Opravy A v ch14 – ch21 (fakty, technika, objektivita, čitateľ, asi 190 jazykových), ch16-schemy.typ, mapy 14.1 – 21.1 pregenerované (Západný Berlín na 18.1, trasa 19.1, popisy 20.1, podklady), styl.typ (delenie mien, zoznamy), kredity fotografií, wiki (Minox, Glienický, Asanácia, kap-16). Stará AI 19-10 v1 → raw/obrazky-stare/. Kniha 387 strán, bez varovaní.
 - Body B (15 skupín) čakajú na autora.
+
+## [2026-11-26] úprava | Časť IV (kap. 14 – 21): body B podľa autora
+- B1 Ethel Rosenbergová (Lane, Hoover, imunita Ruth Greenglassovej, Vasiljev, Sobell); B2 gardisti a četníci, Pracovná skupina a úplatky; B3 akcia K, prešovský sobor, Gojdič, lustrácie na Slovensku; B4 súkromné osoby bez mien (Koecherova manželka, Hanssenova rodina, Schneider); B5 kap. 21 (scéna, Čo by ste usúdili, Hunt a Semionov, rekapitulácia ponechaná); B6 mosty a úvody bez šablóny; B7 – B13 podľa návrhov (presuny rámčekov, technika, sporné fakty, objektivita, čitateľ, mapy); B15 jazyk. Záhlavia bez zmeny.
+- mapy.py: svetlý lem popisov (HALO), podklad_dobovy; všetky mapy knihy pregenerované. styl.typ: delenie ďalších mien. Nové stránky [[pripady/akcia-k-1950]], doplnky [[pripady/rosenbergovci]], [[pripady/eichmann-slovensko-1942]], [[kapitoly/kap-21-spioni-s-perom]]. Pramene v raw/pramene (Gehlen, Gouzenko, Able Archer, Hunt, Semionov, Fleischmannová, Weissmandl, akcia K, lustračné zákony a ďalšie).
+- Nezmenené: O-31, Č-43, SM-6. Kniha 387 strán, bez varovaní.

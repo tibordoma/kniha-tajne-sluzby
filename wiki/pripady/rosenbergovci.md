@@ -6,5 +6,6 @@ Pramene: [[pramene/kap14-pramene]] (raw wiki-en-Julius_and_Ethel_Rosenberg, wiki
 - Feklisov: Julius „nerozumel atómovej bombe nič a nemohol nám pomôcť“; atómové materiály od nich mali malú cenu, inde (radar, zapaľovač, P-80) rozsiahle.
 - Kampaň za milosť: Einstein, Urey, Picasso, pápež Pius XII.; Eisenhower milosť odmietol. Sovietska organizácia časti kampane.
 - Synovia Michael a Robert Meeropolovci: neskôr uznali Juliusovu účasť, Ethelinu nevinu tvrdia.
+- Ethel (B1, 2026-11-26): prokurátor Myles Lane pred súdom, že prípad proti nej „nie je príliš silný“; Hoover, že jej stíhanie „poslúži ako páka“ na Juliusa; Ruth Greenglassová dostala imunitu a nikdy ju neobžalovali. Venona ju nevedie ako agentku s krycím menom; podľa Vasiljevových poznámok ju KGB pokladala za podporovateľku; Morton Sobell v roku 2008: vedela, ale nezúčastnila sa. Trest smrti pre ňu zostáva najspornejšou časťou prípadu. (wiki-en-Ethel_Rosenberg, wiki-en-Ruth_Greenglass)
 
 Kapitola: [[kapitoly/kap-14-atomovi-spioni]]

@@ -1,0 +1,140 @@
+{{Short description|Intelligence agency}}
+{{use dmy dates|date=March 2025}}
+{{Infobox government agency
+| name                 = Gehlen Organization
+| native_name          = 
+| native_name_a        = 
+| native_name_r        = 
+| type                 = 
+| seal                 = 
+| seal_size            = 
+| seal_caption         = 
+| seal_alt             = 
+| logo                 = 
+| logo_size            = 
+| logo_caption         = 
+| logo_alt             = 
+| image                = 
+| image_size           = 
+| image_caption        = 
+| image_alt            = 
+| formed               = June 1946
+| preceding1           = 
+| preceding2           = 
+| dissolved            = {{start date and age|1 April 1956}}
+| superseding1         = [[BND]]
+| superseding2         = 
+| agency_type          = 
+| jurisdiction         = 
+| status               = 
+| headquarters         = Germany
+| coordinates          = 
+| motto                = 
+| employees            = 
+| budget               = 
+| minister_type        = 
+| minister1_name       = 
+| minister1_pfo        = 
+| minister2_name       = 
+| minister2_pfo        = 
+| deputyminister_type  = 
+| deputyminister1_name = 
+| deputyminister1_pfo  = 
+| deputyminister2_name = 
+| deputyminister2_pfo  = 
+| chief1_name          = Head of the Org
+| chief1_position      = [[Reinhard Gehlen]]
+| chief2_name          = 
+| chief2_position      = 
+| parent_department    = 
+| parent_agency        = [[US Army]] [[Military Intelligence Corps|Intelligence]]
+| parent_agency_type   = 
+| child1_agency        = 
+| child2_agency        = 
+| keydocument1         = 
+| website              = 
+| agency_id            = 
+| map                  = 
+| map_size             = 
+| map_caption          = 
+| map_alt              = 
+| footnotes            = 
+| embed                = 
+}}
+The '''Gehlen Organization''' or '''Gehlen Org''' (often referred to as '''The Org''') was an intelligence agency established in June 1946 by U.S. occupation authorities in the [[Allied-occupied Germany#American Zone|United States zone]] of post-war occupied Germany, and consisted of former members of the 12th Department of the German Army General Staff ([[Foreign Armies East]], or FHO). It was headed by [[Reinhard Gehlen]] who had previously been a [[Wehrmacht]] [[Major General]] and head of the Nazi German [[military intelligence]] in the [[Eastern Front (World War II)|Eastern Front]] during [[World War II]].
+
+The agency was a precursor to the ''[[Bundesnachrichtendienst]]'' (BND or Federal Intelligence Service) which was formed in 1956.
+
+== Establishment ==
+[[File:Bundesarchiv Bild 183-27237-0001, Reinhard Gehlen.jpg|thumb|[[Reinhard Gehlen]] in 1943]]
+After World War II, Reinhard Gehlen acted under the tutelage of US Army G-2 (intelligence), but he wished to establish an association with the [[Central Intelligence Agency]] (CIA). In 1947, in alliance with the newly created CIA, the military orientation of the organization turned increasingly toward political, economic and technical espionage against the [[Eastern bloc]] and the moniker "Pullach" became synonymous with secret service intrigues.<ref>Höhne & Zolling, p. 86</ref>
+
+According to one report, the Org was for many years "the only eyes and ears of the CIA on the ground in the [[Eastern Bloc|Soviet Bloc]] nations" during the [[Cold War]]. The CIA kept close tabs on the Gehlen group: the Org supplied the manpower while the CIA supplied the material needs for clandestine operations, including funding, cars and airplanes.{{citation needed|date=November 2022}}
+
+Every German POW returning from Soviet captivity to [[West Germany]] between 1947 and 1955 was interviewed by Org agents. Those returnees who were forced to work in Soviet industries and construction, and who were willing to participate, represented an incomparable source of information: a post-war, up-to-date picture of the Soviet Union as it evolved.<ref>Höhne & Zolling, p. 76</ref>
+
+== Main operations ==
+{{main|Operation Jungle}}
+The Org had close contacts with East European émigré organizations. Unheralded tasks, such as observations of the operation of Soviet rail systems, airfields, and ports were as important as infiltration in the Baltic States using former ''[[Kriegsmarine]]'' [[E-boat]]s,<ref>Höhne & Zolling, p. 82</ref> manned by German crews and skippered by Lieutenant-Commander {{ill|Hans-Helmut Klose|de}}.<ref>{{cite book |last=Dorril |first=Stephen |author-link=Stephen Dorril |year=2002 |title=MI6: Inside the Covert World of Her Majesty's Secret Intelligence Service |publisher=Simon and Schuster |pages=[https://archive.org/details/mi6insidecovertw00dorr/page/190 190–91] |isbn=0-743-21778-0 |url-access=registration |url=https://archive.org/details/mi6insidecovertw00dorr/page/190 }}</ref> Another mission by the Gehlen Organization was Operation Rusty, which carried out counter-espionage activities directed against dissident German organizations in Europe.
+
+[[File:EasternBloc BorderChange38-48.svg|thumb|300px|The anticommunist espionage networks of the Gehlen Organization remained in place after the Red Army's conquest and the consolidation of Soviet hegemony in the east of Europe.]]
+The Org's Operation Bohemia was a major counter-espionage success. By penetrating a [[Czechoslovakia|Czech]]-run operation, the Org uncovered another network – a spy ring run by the [[Yugoslav secret service]] in several cities in western Europe.<ref>Höhne & Zolling, p. 157</ref> The Gehlen Organization was also successful in discovering a secret Soviet assassination unit functioning under the umbrella of [[SMERSH]]. An Org informant in Prague reported that the [[Red Army]] had been issued an advanced, multi-usage detonator of Czech design but manufactured in a defense plant in [[Kharkiv]]. The CIA showed interest. Several weeks later, the Org's couriers presented the detonator, with complete technical data, to the CIA liaison staff at [[Pullach]]. Just afterwards, the Czech engineer and his family were smuggled across the frontier into West Germany and on to the United States.<ref>Höhne & Zolling, p. 139</ref> By identifying people who suffered under the new communist regimes in eastern Europe, the Org recruited many agents who "wished nothing more than to drive the Bolsheviks from Europe".<ref>Höhne & Zolling, p. 141</ref>
+
+In 1948, the Gehlen Organization had an annual budget of US$1,500,000 (inflation adjusted US${{Inflation|US|1.5|1948|r=1}} million present day).<ref name="Critchfield2003">[[James H. Critchfield]]: Partners at Creation: The Men Behind Postwar Germany's Defense and Intelligence Establishments. Annapolis: [[Naval Institute Press]], 2003. {{ISBN|1-591-14136-2}}.</ref>
+
+The Gehlen Org employed hundreds of former members of the Nazi Party,<ref>Höhne & Zolling, p. 31</ref> which was defended by the CIA. [[James Critchfield]], former chief of the CIA's Near East and South Asia division, stated to ''[[The Washington Post]]'' in 2001, "I've lived with this for 50 years," and that, "Almost everything negative that has been written about Gehlen, in which he has been described as an ardent ex-Nazi, one of Hitler's war criminals – this is all far from the fact."<ref name="auto">Bernstein, Adam. [https://www.washingtonpost.com/archive/local/2003/04/24/cia-official-james-critchfield-dies-at-86/c7d100ef-0aed-4dc1-b1a9-83c9435754f7/ "CIA Official James Critchfield dies at 86 "], ''[[The Washington Post]]'', Washington, D.C., 24 April 2003. Retrieved on 12 December 2016.</ref>
+
+Gehlen discussed the Organization's work in his memoirs, published in 1977, entitled ''The Service: The Memoirs of General Reinhard Gehlen''.<ref>{{cite web | url=https://www.cia.gov/library/center-for-the-study-of-intelligence/kent-csi/vol16no3/html/v16i3a06p_0001.htm | archive-url=https://web.archive.org/web/20100327044932/https://www.cia.gov/library/center-for-the-study-of-intelligence/kent-csi/vol16no3/html/v16i3a06p_0001.htm | url-status=dead | archive-date=March 27, 2010 | title=The Service: The Memoirs of General Reinhard Gehlen by Reinhard Gehlen. Book review | publisher=[[Central Intelligence Agency]] | work=Center for the Study of Intelligence | date=2 July 1996 | access-date=December 17, 2019}}</ref>
+
+== Criticism ==
+Once the Org emerged into the public eye, Gehlen and his group drew criticism from both sources in the West and the East. An article by [[Sefton Delmer]], senior correspondent for London's ''[[Daily Express]]'' on 17 March 1952, made Gehlen public. Two and half years later, on 10 August 1954, Delmer wrote that "Gehlen and his Nazis are coming" implying in his story that a continuation of nothing less than [[Hitler]]'s aims was at hand through the Org's "monstrous underground power in Germany".<ref>Höhne & Zolling, p. 172</ref> Mi5 documents held at the UK's National Archives suggest that members of the Gehlen Organization had spied on Delmer from at least September 1954.<ref>{{Cite web |last=Silvera |first=Ian |title=The Shadow General, The Press Baron and The CIA - a Cold War Story |url=https://www.news-future.com/p/the-shadow-general-the-press-baron |access-date=2025-11-12 |website=www.news-future.com |language=en}}</ref>
+
+In 2006, after reviewing selected declassified CIA documents on the Gehlen Org, a ''[[The Guardian|Guardian]]'' article offered a new perspective on this attempt to fight communism with some ex-Nazis "... for all the moral compromises involved [in hiring former Nazis], it was a complete failure in intelligence terms. The Nazis were terrible spies".<ref name="guardian.co.uk">There was no discussion of the largely-SS-manned East German intelligence service. [https://www.theguardian.com/international/story/0,,1792559,00.html "Why Israel's capture of Eichmann caused panic at the CIA"], ''[[The Guardian]]'', 8 June 2006.</ref> Communist groups and governments castigated Gehlen's group as fanatical and virulent agents of revenge and of [[American imperialism]].<ref>Höhne & Zolling, Introduction, [[H.R. Trevor-Roper]]</ref>
+
+[[Alois Brunner]], alleged to be an Org operative, was formerly responsible for the [[Drancy internment camp]] near Paris and linked to the murders of 140,000 Jews during the Holocaust.<ref name="Bio">{{Cite web|url=http://www.us-israel.org/jsource/Holocaust/Brunner.html|archive-url=https://web.archive.org/web/20010329235400/http://www.us-israel.org/jsource/Holocaust/Brunner.html|url-status=dead|title=Biography: Alois Brunner | publisher=[[Jewish Virtual Library]]|archive-date=March 29, 2001}}</ref> According to [[Robert Wolfe]], historian at the [[National Archives and Records Administration|US National Archives]], "US Army intelligence accepted Reinhard Gehlen's offer to furnish alleged expertise on the Red Army – and was bilked by the many mass murderers he hired".<ref name="guardian.co.uk"/> James Critchfield later went on to say in an interview with a reporter, "There's no doubt that the CIA got carried away with recruiting some pretty bad people."<ref name="auto"/>
+
+The American National Security Archive states that Gehlen "employed numerous former Nazis and known war criminals".<ref name="auto1">{{cite web | url=https://nsarchive2.gwu.edu/NSAEBB/NSAEBB146/index.htm | title=The CIA and Nazi War Criminals, Released Under Nazi War Crimes Disclosure Act | publisher=[[National Security Archive]] | work=Electronic Briefing Book No. 146 | date=February 4, 2005 | access-date=December 17, 2019 | editor=Feinstein, Tamara }}</ref> An article in ''[[Der Spiegel]]'' featured this headline on 16 February 2011: "The Nazi Criminals Who Became German Spooks". The article states:<ref name="Wiegrefe">{{Cite news |last=Wiegrefe |first=Klaus |date=2011-02-16 |title=Intelligence Agency's Murky Past: The Nazi Criminals Who Became German Spooks |language=en |work=Der Spiegel |url=https://www.spiegel.de/international/germany/intelligence-agency-s-murky-past-the-nazi-criminals-who-became-german-spooks-a-745640.html |access-date=2022-11-09 |issn=2195-1349}}</ref> <blockquote>"CIA documents turned up by the BND's historical department show that the Bundestag, Germany's parliament, was also informed about the matter. According to these documents, Reinhard Gehlen, head of the Org and later president of the BND, told the Bundestag's Committee on European Defense on Dec. 11, 1953, that around 40 of his employees came from the SS and SD. ... If there was ignorance on the matter, it was only because no one wanted to know – not Gehlen, not Adenauer, not Globke and presumably many others as well.</blockquote>
+
+An article in ''[[The Independent]]'' on 29 June 2018 made this statement about some of the Org and BND employees:<ref>{{Cite web |date=2018-06-29 |title=Himmler's daughter worked for Germany's foreign intelligence agency in 1960s, officials admit |url=https://www.independent.co.uk/news/world/europe/himmler-daughter-germany-bnd-foreign-intelligence-ss-nazi-hitler-war-criminals-evaded-justice-a8422726.html |access-date=2022-11-09 |website=The Independent |language=en}}</ref> <blockquote>"Operating until 1956, when it was superseded by the BND, the Gehlen Organisation was allowed to employ at least 100 former Gestapo or SS officers. ... Among them were Adolf Eichmann’s deputy Alois Brunner, who would go on to die of old age despite having sent more than 100,000 Jews to ghettos or internment camps, and ex-SS major Emil Augsburg. ... Many ex-Nazi functionaries including Silberbauer, the captor of Anne Frank, transferred over from the Gehlen Organisation to the BND. ... Instead of expelling them, the BND even seems to have been willing to recruit more of them – at least for a few years".</blockquote>
+
+The authors of the book ''A Nazi Past: Recasting German Identity in Postwar Europe'' state that Reinhard Gehlen simply did not want to know the backgrounds of the men that the BND hired in the 1950s.<ref>{{Cite book |last1=Messenger |first1=David A. |url=https://books.google.com/books?id=MrONBwAAQBAJ&dq=Reinhard+gehlen+nazis&pg=PA288 |title=A Nazi Past: Recasting German Identity in Postwar Europe |last2=Paehler |first2=Katrin |date=2015-04-21 |publisher=University Press of Kentucky |isbn=978-0-8131-6057-3 |language=en}}</ref>
+
+The American [[National Security Archive]] states that Gehlen "employed numerous former Nazis and known war criminals".<ref name="auto1"/>
+
+On the other hand, Gehlen himself was cleared by the CIA's [[James H. Critchfield]], who worked with the Gehlen Organization from 1949 to 1956. In 2001, he said that "almost everything negative that has been written about Gehlen, as an ardent ex-Nazi, one of Hitler's war criminals ... is all far from the fact," as quoted in ''[[The Washington Post]]''. Critchfield added that Gehlen hired former [[Sicherheitsdienst]] (Security Service of the Reichsführer-SS) men "reluctantly, under pressure from German Chancellor Konrad Adenauer to deal with 'the avalanche of subversion hitting them from East Germany'"<ref>{{Cite news |last=Jr |first=George Lardner |date=2001-03-18 |title=CIA Declassifies Its Records On Dealings With Ex-Nazis |language=en-US |newspaper=Washington Post |url=https://www.washingtonpost.com/archive/politics/2001/03/18/cia-declassifies-its-records-on-dealings-with-ex-nazis/2fa93bad-62ee-42f2-833a-b1d04bc63079/ |access-date=2022-11-09 |issn=0190-8286}}</ref>
+
+=== Soviet penetration of the Org ===
+There were also reports of "moles" within the agency, which undermined its credibility. In fact, a CIA document published some years later spoke of a "catastrophic" Soviet penetration of the Gehlen Organization.<ref>{{Cite news |last=Shane |first=Scott |date=2006-06-06 |title=Documents Shed Light on C.I.A.'s Use of Ex-Nazis |language=en-US |work=The New York Times |url=https://www.nytimes.com/2006/06/06/washington/06cnd-nazi.html |access-date=2022-11-09 |issn=0362-4331}}</ref><ref>{{cite book | url=https://books.google.com/books?id=Ng7myCguewAC&dq=moles+in+the+Gehlen+org&pg=PA136 | title=Spy Wars: Moles, Mysteries, and Deadly Games | publisher=Yale University Press | author=Bagley, Tennent H. | year=2007 | pages=136–137 | isbn=978-0300134780}}</ref> Most of the moles were ex-Nazis recruited by the MGB.<ref name=NYT7Jul2006>{{citation|url=https://www.nytimes.com/2006/06/07/world/americas/07nazi.html|title=C.I.A. Knew Where Eichmann Was Hiding, Documents Show|work=The New York Times|date=7 June 2006|first1=Scott|last1=Shane}}</ref> The [[Wolnosc i Niezawislosc|WIN]] {{Explain|reason=relevance of WiN to Gehlen Org|date=September 2023}} mission to Poland was a failure due to the compromising of the mission by counter-spies; as it turned out, the so-called Fifth Command of WIN organization within Poland had been created by the Soviet intelligence services.<ref>{{Cite book |last=Duthel |first=Heinz |url=https://books.google.com/books?id=I84rBQAAQBAJ&pg=PA344 |title=Global Secret and Intelligence Services I: Hidden Systems that deliver Unforgettable Customer Service |date=2014-11-03 |publisher=BoD – Books on Demand |isbn=978-3-7386-0771-0 |language=en}}</ref>
+
+Since the early 1950s, the Soviets were getting reports from Org insiders [[Heinz Felfe]], [[Johannes Clemens|Hans Clemens]] and [[Erwin Tiebel]].<ref>{{Cite book |last=Richelson |first=Jeffery T. |url=https://books.google.com/books?id=s2aN5ETA_GQC&dq=moles+in+the+Gehlen+org&pg=PA273 |title=A Century of Spies: Intelligence in the Twentieth Century |date=1997-07-17 |publisher=Oxford University Press |isbn=978-0-19-976173-9 |language=en}}</ref> All three were finally discovered in 1961 and tried for treason; they were convicted in 1963. Clemens and Felfe had admitted to having transmitted great amounts of secret information to the Soviets, including 15,000 classified documents.<ref>{{cite book | url=https://books.google.com/books?id=1-Sc_FtXhJoC&dq=Hans+Clemens+trial+convicted%2C&pg=PA41 | title=Historical Dictionary of International Intelligence | publisher=[[Scarecrow Press]] | author=West, Nigel | author-link=Nigel West | year=2006 | pages=41 | isbn=0810864932}}</ref><ref>{{cite news | title = Trial of 3 as Soviet Spies Opens in West Germany | work = [[The New York Times]] | date = July 9, 1963 |url=https://www.cia.gov/library/readingroom/docs/CIA-RDP70-00058R000200090037-0.pdf |archive-url=https://web.archive.org/web/20170123102752/https://www.cia.gov/library/readingroom/docs/CIA-RDP70-00058R000200090037-0.pdf |url-status=dead |archive-date=January 23, 2017 |via=cia.gov }}</ref>
+
+There were also Communists and their sympathizers within the CIA and the SIS ([[MI6]]), especially [[Kim Philby]], himself a Soviet secret agent.{{citation needed|date=November 2022}} As such information appeared, Gehlen, personally, and the Gehlen Organisation, officially, were attacked by the governments of the Western powers. The British government was especially hostile towards Gehlen, and the politically liberal British press ensured full publication of the existence of the Gehlen Organisation, which compromised the operation.<ref>Höhne & Zolling, p. 172.</ref>
+
+== Reorganization ==
+On 1 April 1956, the Gehlen Org was formally superseded by the ''[[Bundesnachrichtendienst]]'' (or Federal Intelligence Service)<ref name="Wiegrefe"/> of the Federal Republic of Germany, which still exists. Reinhard Gehlen was the first president; he stepped down in 1968 after reaching retirement age.
+
+==In popular media==
+The Gehlen Organization featured in the 2023 political thriller series ''[[Bonn – Alte Freunde, neue Feinde]]'', set in 1954.<ref name=cineuropa2022>{{cite web | title=High-end historical series Bonn now in post-production | website=Cineuropa | date=23 March 2022 | url=https://cineuropa.org/en/newsdetail/423643/ | access-date=1 March 2025}}</ref>
+
+==References==
+{{reflist|2}}
+
+===Sources===
+* {{Cite book |last1=Höhne |first1=Heinz | author-link1=Heinz Höhne |last2=Zolling |first2=Hermann |title=The General Was a Spy: The Truth about General Gehlen and his Spy Ring |location=New York |publisher=[[Coward, McCann & Geoghegan]] |year=1972 |isbn=978-0-698-10430-3|url= https://books.google.com/books?id=kp0eAAAAIAAJ}}
+* {{Cite book |last=Ben Redjeb |first=Badis | author-link=Badis Ben Redjeb |title=The Gehlen Organization and the Nazis |location=New York |publisher=[[Routledge]] |year=2025 |isbn=9780367721183|url= https://www.google.com/books/edition/_/jFVI0QEACAAJ?sa=X&ved=2ahUKEwi7_rrMhfqPAxX-TqQEHW4XANAQre8FegQIIBAG}}
+
+==Further reading==
+* {{cite web|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/kent-csi/vol16no3/html/v16i3a06p_0001.htm|archive-url=https://web.archive.org/web/20100327044932/https://www.cia.gov/library/center-for-the-study-of-intelligence/kent-csi/vol16no3/html/v16i3a06p_0001.htm|url-status=dead|archive-date=March 27, 2010|title=The Service: The Memoirs of General Reinhard Gehlen by Reinhard Gehlen. Book review|date=2 July 1996|work=CIA Historical Review Program (Release in Full)|publisher=[[CIA]]}}
+* {{cite journal |last1=Legge |first1=Jerome S |title=Collaboration, Intelligence, and the Holocaust: Ferdinand Ďurčanský, Slovak Nationalism, and the Gehlen Organization |journal=Holocaust and Genocide Studies |date=2018 |volume=32 |issue=2 |pages=224–248 |doi=10.1093/hgs/dcy029|s2cid=149804874 }}
+
+{{Authority control}}
+
+[[Category:Defunct German intelligence agencies]]
+[[Category:Cold War spies]]
+[[Category:Cold War organizations]]
+[[Category:Cold War history of Germany]]
+[[Category:German organisations established in 1946]]
+[[Category:1956 disestablishments in Europe]]
+[[Category:Federal Intelligence Service]]
+[[Category:Government agencies disestablished in 1956]]
+[[Category:Government agencies established in 1946]]

@@ -57,7 +57,7 @@ m.nazov(11.5, 54.75, "Baltské more", velkost=7.5, voda=True)
 
 body = [
     (12.99, 49.34, "Všeruby (falošná\nhranica 1948)", 9, 0, "left", True, CERVENA),
-    (12.42, 50.08, "Cheb – Svätý Kríž", -6, 2, "right", False, TMAVA),
+    (12.42, 50.08, "Cheb (Svatý Kříž)", -6, 2, "right", False, TMAVA),
     (14.42, 50.08, "Praha", 6, 4, "left", True, CERVENA),
     (17.11, 48.15, "Bratislava", 6, -2, "left", False, TMAVA),
     (13.49, 52.51, "Berlín\n(centrála Stasi)", 6, -17, "right", True, CERVENA),

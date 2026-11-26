@@ -3,7 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from mapy import Mapa, CERVENA, TMAVA, KOREN
 
-m = Mapa("+proj=lcc +lat_1=33 +lat_2=45 +lon_0=-96 +lat_0=39 +datum=WGS84", (-124, 27, -57, 50), velkost=(16, 10))
+m = Mapa("+proj=lcc +lat_1=33 +lat_2=45 +lon_0=-96 +lat_0=39 +datum=WGS84", (-124, 27, -58, 47.5), velkost=(16, 9))
 m.podklad()
 m.hranice_statov("USA", sirka=0.4)
 # Fuchs → Gold → New York (zjednodušene)
