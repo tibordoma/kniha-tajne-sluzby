@@ -66,3 +66,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-25 – Dutý nikel: príbeh (Abel, Brooklyn 1953) v kap. 17, kap. 24 len vysvetlí techniku dutých predmetov s odkazom späť. – Autor súhlasil.
 - 2026-11-25 – Romeovia Markusa Wolfa: príbehy v kap. 18, kap. 22 len vysvetlí metódu s odkazom späť. Koecher podrobne v kap. 18 (nie v 19). Spolupracovníkov ŠtB nemenovať, ak nejde o verejne známe prípady uzavreté súdom alebo historikmi; žijúcich ľudí nie. – Autor súhlasil.
 - 2026-11-25 – Gabriele Gastová (žijúca, súdne odsúdená, príbeh sama zverejnila) ostáva v kap. 18 menovaná. – Autor rozhodol.
+- 2026-11-26 – Kap. 19: Ogorodnik a Tolkačov len ako Amesove obete, ich príbehy v kap. 23; Penkovskij celý príbeh v kap. 19, kubánska kríza jednou vetou s odkazom na kap. 27; Edward Lee Howard stručne v kap. 19, útek s figurínou v kap. 25. – Autor súhlasil.
