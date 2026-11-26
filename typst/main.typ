@@ -102,6 +102,7 @@
 #include "kapitoly/ch16.typ"      // Berlín: tunel (operácia Gold), Blake, múr, Glienický most
 #include "kapitoly/ch17.typ"      // Ilegáli: Abel, Lonsdale a Krogerovci, Illegals Program 2010, Ankara 2024
 #include "kapitoly/ch18.typ"      // Za železnou oponou: akcia Kameň, ŠtB, Koecher, Asanácia, Stasi, Wolf a Romeovia
+#include "kapitoly/ch19.typ"      // Krtkovia: Penkovskij, Gordijevskij a Pimlico, Ames, Howard, Hanssen
 
 // Časť IV sa píše (Časti I -- III sú hotové). Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.

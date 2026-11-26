@@ -1,0 +1,12 @@
+# Oleg Gordijevskij (1938 – 2025)
+
+- Syn dôstojníka NKVD, brat Vasilij (ilegál, upil sa); MGIMO; v KGB od 1962; Berlín 8/1961 (múr ho otriasol); Kodaň (podpora ilegálov) – rozčarovanie z Maďarska 1956 a ČSSR 1968; klasická hudba.
+- Dáni (PET) a MI6 (tip od spolužiaka Standu Kaplana, ktorý zbehol); MI6 ho získala 1973/74 v Kodani; krycie mená SUNBEAM, NOCTON (Londýn), CIA TICKLE, po úteku OVATION. 1978 – 1982 v Moskve (bez kontaktu). Plán úteku Pimlico z roku 1978 (Valerie Pettitová), autom k fínskej hranici; MI6 ho pravidelne nacvičovala.
+- Londýn 6/1982; MI6 mu „odpratávala“ nadriadených (vyhostenie Titova 1983) a dávala mu neškodné informácie. Operácia RYaN, strach Kremľa z prvého úderu, Able Archer 11/1983 (Sovieti nakladali jadrové hlavice na lietadlá 4. leteckej armády); Gorbačov ako budúci líder.
+- Rezident v Londýne koniec apríla 1985; Ames ponúkol služby KGB 12 dní predtým; CIA (Burton Gerber) dala Amesovi úlohu zistiť, kto je TICKLE – do 3/1985 zistil. Telegram 16./17. 5. 1985, 19. 5. odletel do Moskvy; výsluch s brandy s drogou, sanatórium, sledovanie. Ames 13. 6. 1985 menoval 25 agentov vrátane Gordijevského (CIA review).
+- Signál: v stanovený deň o 19.30 na rohu ulice s taškou Safeway; dôstojník MI6 s taškou Harrods a tyčinkou Mars (Wiki). Odkaz: „Som pod silným podozrením… potrebujem exfiltráciu čo najskôr. Pozor na rádioaktívny prach a autonehody“ (CIA review). Thatcherová musela schváliť.
+- 19. 7. 1985 (piatok) beh, zbavil sa sledovania, vlak do Leningradu, stretnutie južne od Vyborgu; dve autá britských diplomatov (striasli tri autá KGB); v kufri Fordu Sierra (sedan, en wiki), v spodnej bielizni, pod tepelnou izolačnou fóliou; dvaja diplomati s manželkami a dieťaťom; pri psoch (dva vlčiaky) prebaľovanie dieťaťa nad kufrom (Telegraph 2024); kazeta Dr. Hook – po hranici Sibeliova Finlandia (CIA review). Hranica – CIA review: nedeľa 21. 7. ráno (?) – v texte bez dňa. Cez Fínsko do Nórska, letecky do Británie; Fort Monckton, výsluchy 4 mesiace.
+- 11/1985 odsúdený na smrť v neprítomnosti. Manželka Leila a dcéry (5 a 3 roky) v Moskve až do 9/1991 (Bakatin), 1993 rozvod.
+- 21. 7. 1987 u Reagana v Oválnej pracovni (foto 19-03). Zomrel 4. 3. 2025 v Godalmingu.
+
+**Pramene:** wiki-en-Oleg_Gordievsky, raw/pramene/cia/review-spy-and-traitor.txt (Foy, Studies in Intelligence 63/1, 2019, recenzia Macintyre), raw/pramene/clanky/yahoo-telegraph-gordievsky-escape.txt (Telegraph 2024), wiki-en-Able_Archer_83.

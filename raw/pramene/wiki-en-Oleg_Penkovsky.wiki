@@ -1,0 +1,154 @@
+{{Short description|Soviet military intelligence officer and Western spy (1919–1963)}}
+{{Use dmy dates|date=May 2023}}
+{{Infobox spy
+| name             = Oleg Penkovsky<br/>{{Nobold|{{Lang|ru|Оле́г Влади́мирович Пенько́вский}}}}
+| image            = Oleg_Penkovsky_CIA.png
+| image_size       = 
+| image_caption    = 
+| birth_date       = {{birth date|1919|04|23|df=y}}
+| birth_place      = [[Vladikavkaz]], [[Mountainous Republic of the Northern Caucasus]]
+| death_date       = {{death date and age|1963|5|16|1919|04|23|df=y}}
+| death_place      = [[Butyrka Prison]], [[Moscow]], [[Russian SFSR]], [[Soviet Union]]
+| criminal_charge  = Treason
+| criminal_penalty = Death
+| occupation       = 
+| service_branch   = [[GRU (Soviet Union)|GRU]]
+| service_years    = 1953–1963
+| rank             = Colonel
+| allegiance       = [[United States]] and [[United Kingdom]]
+| education        = [[Frunze Military Academy]]
+| country          = [[Soviet Union]]
+| spouse           = Vera Gapanovich
+| code_name        = YOGA, HERO
+| death_cause      = [[Capital punishment|Execution]]
+}}
+'''Oleg Vladimirovich Penkovsky''' ({{langx|ru|link=no|Оле́г Влади́мирович Пенько́вский}}; 23 April 1919 – 16 May 1963), [[Code name|codenamed]] '''Hero''' by the [[Central Intelligence Agency|CIA]] and '''Yoga''' by [[Secret Intelligence Service|MI6]],{{sfn|Schecter|Deriabin|Penkovsky|1992|p=284}} was a [[Soviet Union|Soviet]] [[military intelligence]] officer and colonel in the [[GRU (Soviet Union)|GRU]] who supplied intelligence to the United States and the United Kingdom during the early 1960s.
+
+Penkovsky provided extensive information about Soviet military capabilities, including technical information about Soviet ballistic missile systems and evidence that the Soviet [[intercontinental ballistic missile]] (ICBM) force was less capable than Soviet public claims had suggested. During the [[Cuban Missile Crisis]], United States intelligence assessments combined material supplied by Penkovsky, codenamed IRONBARK, with [[Lockheed U-2|U-2]] reconnaissance photography to identify Soviet missile systems deployed in Cuba and assess their operational readiness.<ref name="FRUSIronbark">{{cite web |title=Foreign Relations of the United States, 1961–1963, Volume XI, Cuban Missile Crisis and Aftermath, Document 30 |publisher=Office of the Historian, United States Department of State |url=https://history.state.gov/historicaldocuments/frus1961-63v11/d30 |access-date=25 August 2026}}</ref>
+
+Penkovsky was one of the highest-ranking Soviet officials to provide intelligence to the West up to that time. He was arrested by Soviet authorities in October 1962, tried for treason, and executed in May 1963.
+
+== Early life and military career ==
+{{unsourced section|date=December 2025}}
+Penkovsky was a baby when his father was killed while fighting as an officer in the [[White Army]] during the [[Russian Civil War]]. Brought up in the North Caucasus, Penkovsky graduated from the Kiev Artillery Academy with a diploma in [[military engineering]] and was promoted to the rank of [[lieutenant]] in 1939. After taking part in the [[Winter War]] against Finland and in [[World War II]], he reached the rank of [[lieutenant colonel]].
+
+In 1944, he was assigned to the headquarters of Colonel-General [[Sergey Varentsov]], commander of artillery on the 1st Ukrainian Front, who became his patron. Penkovsky was wounded in action in 1944, at about the same time as Varentsov, who appointed him his liaison officer. In 1945, Penkovsky married the teenage daughter of Lieutenant-General Dmitri Gapanovich, thereby acquiring another high-ranking patron.{{sfn|Duns|2014|p=37}} On Varentsov's recommendation, he enrolled at the [[Frunze Military Academy]] in 1945 and graduated in 1948 with a degree in [[military science]]. Following his education, he worked as a staff officer for the Soviet Army.
+
+Penkovsky joined the [[GRU (Soviet Union)|GRU]] as an officer in 1953. In 1955, he was appointed [[military attaché]] in [[Ankara]], Turkey, but was recalled after reporting his superior officer, and later other GRU personnel, for breaches of regulations, which made him unpopular within the department. Relying once again on Varentsov's patronage, he spent nine months studying rocket artillery at the [[Dzerzhinsky Military Academy]]. He was subsequently selected for the post of military attaché in India, but the [[KGB]] uncovered the circumstances of his father's death and Penkovsky was suspended, investigated, and assigned in November 1960 to the State Committee for Science and Technology. He later worked at the Soviet Committee for Scientific Research.
+
+== Overtures to CIA and MI6 ==
+Penkovsky approached American students on the [[Bolshoy Moskvoretsky Bridge]] in Moscow in July 1960 and gave them a package in which he offered to spy for the United States. He asked them to deliver it to an intelligence officer at the US Embassy. The [[Central Intelligence Agency|CIA]] initially delayed contacting him.{{sfn|Schecter|Deriabin|Penkovsky|1992|p=33}} When the US Embassy in Moscow declined to cooperate, fearing an international incident, the CIA contacted [[Secret Intelligence Service|MI6]] for assistance.{{sfn|Schecter|Deriabin|Penkovsky|1992|pp=35, 445}}
+
+[[Greville Wynne]], a British salesman of industrial equipment who regularly travelled to countries behind the [[Iron Curtain]], was recruited by MI6 to communicate with Penkovsky.<ref>{{cite book |last=Wynne |first=Greville |title=The Man from Moscow |url=https://archive.org/details/manfrommoscowsto0000wynn |url-access=registration |publisher=Hutchinson & Co. |location=London |year=1967}}</ref>
+
+The first meeting between Penkovsky and two American and two British intelligence officers occurred during a visit by Penkovsky to London in April 1961. For the following 18 months, Penkovsky supplied a large volume of information to a joint CIA–MI6 team of handlers, including documents indicating that the Soviet nuclear arsenal was substantially smaller than [[Nikita Khrushchev]] publicly claimed and that the Soviets were not yet capable of producing large numbers of ICBMs.{{sfn|Schecter|Deriabin|Penkovsky|1992|pp=276–280}} His reporting subsequently became important in United States assessments of Soviet capabilities during the Cuban Missile Crisis.
+
+[[Peter Wright (MI5 officer)|Peter Wright]], a former British [[MI5]] officer and critic of the leadership of British intelligence during much of the Cold War, believed that Penkovsky may have been a Soviet-controlled agent. Wright noted that, unlike [[Igor Gouzenko]] and some earlier defectors, Penkovsky did not reveal the names of Soviet agents in the West but primarily supplied organisational and military information. He also regarded the provision of some original documents as suspicious, believing that they would have been difficult for Penkovsky to remove from their sources. In his memoir ''[[Spycatcher]]'', Wright argued that Soviet intelligence may have exploited what he regarded as weaknesses in British counterintelligence by deliberately presenting Penkovsky as a genuine Western source.
+
+In ''Spycatcher'', written with journalist [[Paul Greengrass]], Wright recalled a response from [[Maurice Oldfield]], who was later Chief of MI6:
+
+{{Quote|When I first wrote my Penkovsky analysis [[Maurice Oldfield]] (later Chief of MI6 in the 1970s), who played a key role in the Penkovsky case as Chief of Station in Washington, told me: 'You've got a long row to hoe with this one, Peter, there's a lot of K's [knighthoods] and Gongs [medals] riding high on the back of Penkovsky' he said, referring to the honours heaped on those involved in the Penkovsky operation.<ref>''Spycatcher'', [https://archive.org/details/spycatcher00wrig/page/212 p. 212]</ref>}}
+
+Other intelligence officers and defectors regarded Penkovsky as genuine. KGB defector Vladimir Sakharov wrote that Penkovsky's case had contributed to an internal KGB reorganisation, stating: "I knew about the ongoing KGB reorganisation precipitated by Oleg Penkovsky's case and [[Yuri Nosenko]]'s defection. The party was not satisfied with KGB performance ... I knew many heads in the KGB had rolled again, as they had after Stalin".<ref>{{cite book |last=Sakharov |first=Vladimir |title=High Treason |publisher=Ballantine Books |year=1980 |page=[https://archive.org/details/hightreason00sakh_0/page/177 177] |isbn=0-345-29698-2}}</ref>
+
+A later CIA review of the operation stated that a comprehensive internal study completed in 1978 had established that Penkovsky was not under Soviet control during his work for Western intelligence and that the information he supplied was genuine and highly valuable, although uncertainty remained over how he was eventually compromised.<ref name="Moles">{{cite web |title=Of Moles and Molehunters: A Review of Counterintelligence Literature, 1977–92 |publisher=Central Intelligence Agency |url=https://www.cia.gov/resources/csi/static/Of-Moles-and-Molehunters-1.pdf |access-date=25 August 2026}}</ref>
+
+In a meeting with [[Leon Panetta]], then director of the CIA, the head of Russia's [[Foreign Intelligence Service (Russia)|Foreign Intelligence Service]], [[Mikhail Fradkov]], identified Penkovsky as Russia's greatest intelligence failure when Panetta asked him what he regarded as the country's worst intelligence setback.<ref name="schwirtz">{{cite news |last1=Schwirtz |first1=Michael |last2=Barry |first2=Ellen |title=A Spy Story: Sergei Skripal Was a Little Fish. He Had a Big Enemy |url=https://www.nytimes.com/2018/09/09/world/europe/sergei-skripal-russian-spy-poisoning.html?referringSource=articleShare |access-date=15 September 2020 |work=The New York Times |date=9 September 2018 |archive-date=20 May 2021 |archive-url=https://web.archive.org/web/20210520182002/https://www.nytimes.com/2018/09/09/world/europe/sergei-skripal-russian-spy-poisoning.html?referringSource=articleShare |url-status=live}}</ref>
+
+== Cuban Missile Crisis ==
+{{See also|Cuban Missile Crisis}}
+
+The Soviet leadership began secretly deploying nuclear-capable ballistic missiles to Cuba in 1962 as part of [[Operation Anadyr]]. On 14 October, a US U-2 reconnaissance flight photographed Soviet missile installations under construction in western Cuba. Analysis of the photographs provided the first verified evidence that Soviet offensive ballistic missiles were being deployed on the island.<ref>{{cite web |title=Foreign Relations of the United States, 1961–1963, Volume XI, Cuban Missile Crisis and Aftermath, Document 16 |publisher=Office of the Historian, United States Department of State |url=https://history.state.gov/historicaldocuments/frus1961-63v11/d16 |access-date=25 August 2026}}</ref>
+
+Penkovsky had previously supplied Western intelligence with extensive technical information about Soviet missile systems, including operating manuals for the SS-4 and SS-5 ballistic missiles. This material enabled US analysts to compare the U-2 photographs with known Soviet missile configurations and contributed to assessments of the type, capabilities, and readiness of the missiles being installed in Cuba.<ref name="Absher2009">{{cite book |last=Absher |first=Kenneth Michael |title=Mind-Sets and Missiles: A First Hand Account of the Cuban Missile Crisis |publisher=Strategic Studies Institute, U.S. Army War College |location=Carlisle, Pennsylvania |year=2009 |url=https://www.loc.gov/item/2009438710/}}</ref> An intelligence evaluation issued on 18 October was explicitly based in part on IRONBARK material supplied by Penkovsky as well as U-2 photography.<ref name="FRUSIronbark" />
+
+Penkovsky's reporting had also indicated that the Soviet strategic nuclear arsenal was less capable than Soviet public claims had suggested, providing the Kennedy administration with additional information for assessing the balance of strategic forces during the crisis. Former GRU captain [[Viktor Suvorov]], who defected to the United Kingdom in 1978, later credited Penkovsky's intelligence with helping to prevent the crisis from escalating into nuclear war.<ref>{{cite book |last=Suvorov |first=Viktor |title=Soviet Military Intelligence |publisher=Grafton Books |year=1986 |page=155 |isbn=0-586-06596-2}}</ref>
+
+Penkovsky was arrested on 22 October 1962, the same day that President [[John F. Kennedy]] publicly announced the discovery of Soviet offensive missiles in Cuba.
+
+== Arrest and death ==
+Penkovsky was arrested by Soviet authorities on 22 October 1962. On 2 November, eleven days after his arrest, his Western handlers in Moscow received signals previously agreed upon with Penkovsky to indicate that one of his [[dead drop]]s had been loaded: two voiceless telephone calls and a chalk mark on a telephone or street-light pole.<ref name="Absher2009" />
+
+CIA officer Richard Jacob, who was serving at the United States Embassy under diplomatic cover, went to collect the material. The dead drop contained a letter ostensibly from Penkovsky, but Jacob was ambushed and arrested by the KGB while servicing the drop.<ref name="Absher2009" /> Because Penkovsky was already in Soviet custody, the signalling sequence and letter were evidently being operated under KGB control. The operation exposed Jacob as one of Penkovsky's Western contacts. Jacob was subsequently declared ''[[persona non grata]]'' and expelled from the Soviet Union.<ref name="Absher2009" />
+
+Penkovsky and [[Greville Wynne]] were tried together in Moscow in May 1963. Penkovsky was convicted of treason and sentenced to death. His appeal was rejected, and the sentence was carried out on 16 May 1963. Alexander Zagvozdin, the chief KGB interrogator involved in the case, later stated that Penkovsky was shot and that his body was subsequently cremated.{{sfn|Schecter|Deriabin|Penkovsky|1992|pp=413–414}}
+
+A competing account alleged that Penkovsky had instead been burned alive in a crematorium. Soviet sculptor [[Ernst Neizvestny]] told the authors of ''The Spy Who Saved the World'' that the director of the Donskoye Cemetery crematorium had described to him how Penkovsky had been "executed by fire". Neizvestny said that he believed the account, while acknowledging that it may have acquired elements of a "folk story".{{sfn|Schecter|Deriabin|Penkovsky|1992|p=414}} The account that Penkovsky was shot and subsequently cremated is therefore distinct from the later allegation that he was burned alive.
+
+== Possible compromise and the "Zepp" incident ==
+Former CIA counterintelligence officer [[Tennent H. Bagley]] argued in his 2007 book ''Spy Wars: Moles, Mysteries, and Deadly Games'' that the KGB had learned of Penkovsky's espionage within weeks of his recruitment by the CIA and MI6 in April 1961. Bagley's conclusion was based in part on an episode involving the name "Zeph" or "Zepp".<ref name="Bagley2007">{{cite book |last=Bagley |first=Tennent H. |title=Spy Wars: Moles, Mysteries, and Deadly Games |publisher=Yale University Press |location=New Haven |year=2007 |pages=15–16, 150–155 |isbn=978-0-300-12198-8}}</ref>
+
+About two weeks after Penkovsky's recruitment in London, [[Greville Wynne]] and Penkovsky had a conversation in a Moscow restaurant that was secretly recorded by the KGB. During the conversation Wynne asked Penkovsky, "How's Zeph?" The name referred to Stephanie, a woman whom Wynne and Penkovsky had met in London during Penkovsky's visit. After Wynne's arrest in 1962, his KGB interrogators played him the recording and repeatedly asked him to identify the person they heard as "Zepp".<ref name="Bagley2007" />
+
+Bagley considered this significant because several months before Penkovsky's arrest, while Bagley and CIA officer [[George Kisevalter]] were interviewing KGB officer [[Yuri Nosenko]] in Geneva in June 1962, Nosenko had independently mentioned the name "Zepp". Nosenko said that "Zepp" was an Indonesian military attaché whose conversation with American military attaché [[Leo Dulacki]] had been secretly recorded by the KGB. Bagley later concluded that Nosenko's story about the Indonesian officer was a fabrication and that Nosenko's reference to "Zepp" was actually connected to the earlier recording of Wynne and Penkovsky.<ref name="Bagley2007" />
+
+From this, Bagley inferred that the KGB had attached significance to the Wynne–Penkovsky conversation well before Penkovsky's arrest. He further reasoned that Wynne's question about a woman they had met in London would have appeared innocuous unless the KGB already suspected Penkovsky. Bagley therefore hypothesized that Penkovsky had been betrayed by a source within the CIA, MI6, or another part of Western intelligence, and that the KGB subsequently kept Penkovsky under surveillance while constructing a case against him that would not reveal the source of its original information.<ref name="Bagley2007" />
+
+Bagley's interpretation formed part of his broader belief that Nosenko was a KGB-controlled false defector. This interpretation was controversial within the CIA. A comprehensive CIA review completed in 1978 concluded that Penkovsky had not been under Soviet control during his work for the West and that the intelligence he supplied was genuine and valuable, while acknowledging uncertainty over precisely how he had been compromised.<ref name="Moles" />
+
+[[Jack Dunlap]], a United States Army sergeant assigned to the [[National Security Agency]] (NSA) who spied for the Soviet Union, also had access to some intelligence derived from Penkovsky. A later CIA historical account noted that Dunlap saw some Penkovsky-derived material, although it is uncertain whether the information available to him was sufficient to identify Penkovsky as its source.<ref>{{cite journal |title=The Courier |journal=Studies in Intelligence |volume=66 |number=1 |publisher=Central Intelligence Agency |date=March 2022 |url=https://www.cia.gov/resources/csi/static/StudiesExtracts-March2022-Vol66No1-4.pdf}}</ref> Claims that Dunlap directly betrayed Penkovsky have been disputed; a CIA review of intelligence literature described the assertion that Penkovsky was "sold out" by Dunlap and another Soviet source as "unlikely" and "undocumented".<ref>{{cite journal |title=The Intelligence Officer's Bookshelf |journal=Studies in Intelligence |volume=51 |number=3 |publisher=Central Intelligence Agency |date=September 2007 |url=https://www.cia.gov/resources/csi/static/studies-Unclass-Extracts-51-3-Sep-2007.pdf}}</ref>
+
+Bagley instead argued that Penkovsky had been betrayed by an unidentified source within Western intelligence and that the KGB deliberately delayed his arrest while building a "discovery case" that would conceal how he had originally been compromised.<ref>{{cite book |last=Bagley |first=Tennent H. |title=Spymaster: Startling Cold War Revelations of a Soviet KGB Chief |publisher=Skyhorse Publishing |year=2013 |isbn=978-1-62636-065-5}}</ref> The identity and even the existence of such an additional source remain uncertain.
+
+== Repercussions ==
+The Soviet public was first told of Penkovsky's arrest more than seven weeks later, when ''[[Pravda]]'' named Wynne and Jacob as his contacts, without naming anyone else.<ref>{{cite book |last1=Absher |first1=Kenneth Michael |title=Mind-Sets and Missiles: A First Hand Account of the Cuban Missile Crisis |date=September 2009 |publisher=Strategic Studies Institute |pages=75–76 |url=https://archive.org/details/Mind-Sets-and-Missiles-a-First-Hand-Account-of-the-Cuban-Missile-Crisis-2009}} [https://cdn.ymaws.com/cicentre.com/resource/resmgr/articles/mindsets_and_missiles.pdf PDF file] {{Webarchive|url=https://web.archive.org/web/20240330105805/https://cdn.ymaws.com/cicentre.com/resource/resmgr/articles/mindsets_and_missiles.pdf |date=30 March 2024}}</ref>
+
+In May 1963, after Penkovsky's trial, ''[[Izvestia]]'' reported that Varentsov, who had by then reached the rank of Chief Marshal of Artillery and served as Commander-in-Chief of the Rocket Forces and as a candidate member of the [[Central Committee of the Communist Party of the Soviet Union|Central Committee]], had been demoted to Major General. In June, he was expelled from the Central Committee for "having relaxed his political vigilance". Three other officers were also disciplined.<ref>{{cite book |last1=Tatu |first1=Michel |title=Power in the Kremlin: From Khrushchev to Kosygin |date=1969 |publisher=Viking Press |location=New York |isbn=978-0-670-57028-7 |pages=324–325 |url=https://archive.org/details/powerinkremlin0000unse_1969/page/324/mode/2up |url-access=registration}}</ref>
+
+The head of the GRU, [[Ivan Serov]], was dismissed during the same period. According to [[Oleg Gordievsky]] and [[Christopher Andrew (historian)|Christopher Andrew]], Serov had been on friendly terms with Penkovsky, a connection they identify as a likely factor in his fall.<ref>[[Oleg Gordievsky]] and [[Christopher Andrew (historian)|Christopher Andrew]] (1990). ''KGB: The Inside Story.'' Hodder & Stoughton. {{ISBN|0-340-48561-2}}; cited from Russian edition of 1999, pp. [https://archive.org/details/kgbinsidestoryof00chri/page/476 476–479]</ref>
+
+== Portrayal in popular culture ==
+Penkovsky was portrayed by Christopher Rozycki in the 1985 [[BBC Television]] serial ''Wynne and Penkovsky''. His spying career was the subject of the first episode of the 2007 BBC Television docudrama ''[[Nuclear Secrets]]'', titled "The Spy from Moscow", in which he was portrayed by [[Mark Bonnar]]. The programme featured original covert KGB footage showing Penkovsky photographing classified information and meeting [[Janet Chisholm]], a British MI6 officer stationed in Moscow. It was broadcast on 15 January 2007.<ref>{{cite news |url=https://www.imdb.com/title/tt0944172 |title=Nuclear Secrets: The Spy From Moscow |work=IMDb |access-date=16 January 2007 |date=15 January 2007 |archive-date=2 February 2007 |archive-url=https://web.archive.org/web/20070202061648/http://www.imdb.com/title/tt0944172/ |url-status=live}}</ref>
+
+Penkovsky was referred to in four of [[Tom Clancy]]'s [[Jack Ryan (Tom Clancy character)|Jack Ryan]] espionage novels: ''[[The Hunt for Red October]]'' (1984), ''[[The Cardinal of the Kremlin]]'' (1988), ''[[The Bear and the Dragon]]'' (2000), and ''[[Red Rabbit]]'' (2002). In the Jack Ryan universe, he is described as the agent who recruited Colonel Mikhail Filitov as a CIA agent, code-named CARDINAL, and as having urged Filitov to betray him in order to solidify Filitov's position as the West's senior spy in the Soviet hierarchy. The "cremated alive" hypothesis also appears in several Clancy novels, although Clancy did not identify Penkovsky as the executed spy. Penkovsky's fate is also mentioned in the [[Nelson DeMille]] spy novel ''[[The Charm School (novel)|The Charm School]]'' (1988). A summary of Penkovsky’s spycraft, as well as its historical context, is covered in three paragraphs near the beginning of Chapter Four of ''[[The Devil’s Alternative]]'' (1979), a spy thriller by Frederick Forsyth.
+
+Penkovsky was portrayed by Eduard Bezrodniy in the 2014 Polish thriller ''[[Jack Strong (film)|Jack Strong]]'', about [[Ryszard Kukliński]], another [[Cold War]] spy. His execution is depicted in the film's opening scene. Penkovsky was portrayed by [[Merab Ninidze]] in the 2020 British film ''[[The Courier (2020 film)|The Courier]]'', in which [[Benedict Cumberbatch]] played Greville Wynne.
+
+== See also ==
+* [[Gervase Cowell]]
+* [[George Kisevalter]]
+* [[Oleg Gordievsky]]
+* [[List of KGB defectors]]
+
+== References ==
+{{reflist}}
+
+== Sources ==
+* {{cite book |last=Duns |first=Jeremy |url=https://books.google.com/books?id=4x2e_BJv1jUC&dq=sergei+varentsov&pg=PA1937 |title=Dead Drop: The True Story of Oleg Penkovsky and the Cold War's Most Dangerous Operation |publisher=Simon & Schuster |date=2014 |isbn=9781849839297 |location=London |author-link=Jeremy Duns}}
+* {{cite book |last1=Schecter |first1=Jerrold L. |last2=Deriabin |first2=Peter S. |last3=Penkovsky |first3=Oleg V. |author2-link=Peter Deriabin |author3-link=Oleg Penkovsky |title=The Spy Who Saved the World: How a Soviet Colonel Changed the Course of the Cold War |date=1992 |publisher=[[Charles Scribner's Sons]] |location=New York City |isbn=978-0-684-19068-6 |url=https://archive.org/details/spywhosavedworld00jerr |language=English |oclc=909016158}}
+
+== Further reading ==
+* {{cite book |last1=Forsyth |first1=Frederick |title=The Deceiver |date=1992 |publisher=Corgi |isbn=978-0-552-13823-9 |id=(Novel) |page=[https://archive.org/details/deceiver00fred/page/43 43], fourth line |url=https://archive.org/details/deceiver00fred/page/n483/mode/2up |url-access=registration}}
+* {{cite book |last1=Penkovsky |first1=Oleg |title=The Penkovsky Papers: The Russian Who Spied for the West |date=1965 |publisher=[[Doubleday (publisher)|Doubleday]] |location=[[Garden City, New York]] |language=English |oclc=749223763 |others=Introduction and commentary by [[Frank Gibney]]; foreword by [[Edward Crankshaw]] |translator=[[Peter Deriabin]]}}
+** The book was commissioned by the [[Central Intelligence Agency]].
+*** See: {{cite book |url=https://archive.org/details/isbn_9780471789826/page/151 |title=American Spy |access-date=19 March 2019 |isbn=978-0-471-78982-6 |last=Hunt |first=E. Howard |date=26 February 2007 |publisher=John Wiley & Sons}}.
+** A 1976 Senate commission stated that "the book was prepared and written by witting agency assets who drew on actual case materials."
+*** See: {{cite web |url=http://www.aarclibrary.org/publib/church/reports/book1/html/ChurchB1_0101b.htm |last=Church |first=Frank |title=Book I: Foreign and Military Intelligence: X. The domestic impact of foreign clandestine operations: the CIA and academic institutions, the media and religious institutions, Appendix B |date=23 April 1976 |publisher=U.S. Government Printing Office, Senate, Report 94-755, [[Church Committee]] |access-date=3 April 2010}}
+** Author [[Frank Gibney]] denied that the CIA had forged the source material, an assessment also shared by [[Robert Conquest]]. Others have dismissed the book as propaganda or as having little historical value.{{citation needed|date=November 2015}}
+* Suvorov, Viktor (2011). ''Devil's Mother''. Sofia: Fakel Express {{in language|bg}}. {{ISBN|978-954-9772-76-0}}.
+* Wallace, Robert; Melton, H. Keith (2008). [https://archive.org/details/spycraftsecrethi00wall_0 ''Spycraft: The Secret History of the CIA's Spytechs, from Communism to al-Qaeda'']. With Henry R. Schlesinger. New York: [[E. P. Dutton|Dutton]]. {{ISBN|0-525-94980-1}}
+
+== External links ==
+{{Commons category|Oleg Penkovsky}}
+* {{Find a Grave|6880696}}
+* cia.gov [https://www.cia.gov/news-information/featured-story-archive/2010-featured-story-archive/colonel-penkovsky.html The Capture and Execution of Colonel Penkovsky, 1963] {{Webarchive|url=https://web.archive.org/web/20201221135647/https://www.cia.gov/news-information/featured-story-archive/2010-featured-story-archive/colonel-penkovsky.html |date=21 December 2020}}
+* Joseph J. Bulik. [http://www.gwu.edu/~nsarchiv/coldwar/interviews/episode-21/bulik1.html Oral History], Penkovsky's CIA case officer
+* {{cite web |title=Soviet Propaganda Film 14 (53234) |url=https://archive.org/details/53234-unknown-russian-film-14 |website=PeriscopeFilm |publisher=Periscope Film LLC via [[Internet Archive]] |access-date=23 May 2021 |location=[[Los Angeles]] |date=1963 |quote=Highlights: 00:09 Criminal case against Penkovski O.V. and Wynne G.M. concerning unlawful acts described by Articles 64, Article 65 of the USSR's RSFSR Criminal code. Article 64 is Treason, Article 65 is Espionage. This is 30 November 1962. <!-- Oleg Vladimirovich Penkovsky codenamed HERO, was a Soviet military intelligence (GRU) colonel during the late 1950s and early 1960s. Penkovsky is known for informing the UK about the Soviet emplacement of missiles in Cuba. He was arrested in October 1962 and tried and executed the following year. 00:15 The Supreme Court of the USSR 00:20 Penkovski 00:23 Greville Wynne. Wynne was a British engineer and businessman who was recruited by MI6 because of his frequent travel to Eastern Europe. He became known for acting as a courier to transport top-secret information to London from Penkovsky. He was sentenced to eight years at Lubyanka prison. 00:27 A camera team and the court audience, most certainly all are from the military and KGB. 00:30 Prosecutor, presumably V.V. Borisoglebsky "Were you a member of the two (opposing) intelligence agencies, simultaneously?" Penkovsky: "I decided to not make a choice, and worked with both intelligences." 00:43 The attorney, presumably, A.K. Apraksin. A detailed description of the court appearance. -->}}
+* ''Fatal Encounter'', BBC TV documentary, 3 May 1991, featuring KGB, MI6 and CIA officers involved in the Penkovsky case
+* {{cite web |title=Nonfiction Book Review: The Spy Who Saved the World: How a Soviet Colonel Changed the Course of the Cold War by Jerrold L. Schecter, Author, Peter S. Deriabin, With Scribner Book Company ISBN 978-0-684-19068-6 |url=https://www.publishersweekly.com/978-0-684-19068-6 |website=[[Publishers Weekly]] |access-date=22 May 2021 |language=en}}
+{{Authority control}}
+
+{{DEFAULTSORT:Penkovsky, Oleg}}
+[[Category:1919 births]]
+[[Category:1963 deaths]]
+[[Category:British spies against the Soviet Union]]
+[[Category:Soviet people executed for spying for the United States]]
+[[Category:People executed by the Soviet Union by firearm]]
+[[Category:GRU officers]]
+[[Category:People from Vladikavkaz]]
+[[Category:Russian people executed by the Soviet Union]]
+[[Category:Executed people from North Ossetia–Alania]]
+[[Category:Executed Soviet people from Russia]]
+[[Category:Military attachés for the Soviet Union]]
+[[Category:Double agents]]
+[[Category:20th-century spies]]

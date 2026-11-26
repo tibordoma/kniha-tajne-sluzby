@@ -1,0 +1,200 @@
+{{short description|2020 film directed by Dominic Cooke}}
+{{use dmy dates|date=July 2021}}
+{{Infobox film
+| name           = The Courier
+| image          = The Courier poster.jpeg
+| caption        = Theatrical release poster
+| director       = [[Dominic Cooke]]
+| writer         = Tom O’Connor
+| producer       = {{Plainlist|
+* Adam Ackland
+* Ben Browning
+* Ben Pugh
+* Rory Aitken 
+}}
+| starring       = {{Plainlist|
+* [[Benedict Cumberbatch]]
+* [[Merab Ninidze]]
+* [[Rachel Brosnahan]]
+* [[Jessie Buckley]]
+* [[Angus Wright (actor)|Angus Wright]]
+}}
+| music          = [[Abel Korzeniowski]]
+| cinematography = [[Sean Bobbitt]]
+| editing        = {{Plainlist|
+* [[Tariq Anwar (film editor)|Tariq Anwar]]
+* Gareth C. Scales
+}}
+| studio         = {{Plainlist|
+* 42
+* [[FilmNation Entertainment]]
+* SunnyMarch
+}}
+| distributor    = {{Plainlist|
+* [[Lionsgate Films|Lionsgate]]
+* [[Roadside Attractions]]
+}}
+| released       = {{Film date|df=y|2020|1|24|[[2020 Sundance Film Festival|Sundance]]|2021|3|19|United States|2021|8|13|United Kingdom}}
+| runtime        = 111 minutes<ref>{{cite web|url=https://www.sundance.org/projects/ironbark|title=Ironbark|website=[[Sundance Film Festival]]|access-date=24 January 2020|archive-date=25 September 2020|archive-url=https://web.archive.org/web/20200925173715/https://www.sundance.org/projects/ironbark|url-status=dead}}</ref>
+| country        = {{Plainlist|
+* United Kingdom
+* United States
+}}
+| language       = English
+| budget         = 
+| gross          = $26 million<ref name=BOM>{{cite Box Office Mojo|id=tt8368512|title= The Courier (2021) |website=[[Box Office Mojo]]|access-date= December 6, 2021}}</ref>
+}}
+
+'''''The Courier''''' is a 2020 [[historical fiction|historical]] [[spy film]] directed by [[Dominic Cooke]] and written by Tom O'Connor. The film stars [[Benedict Cumberbatch]] as [[Greville Wynne]], and is based on the true story of a British businessman who was recruited by the [[Secret Intelligence Service]] to be a message conduit with Russian spy source [[Oleg Penkovsky]] (played by [[Merab Ninidze]]) in the 1960s.<ref name="Announcement">{{cite web|last1=Wiseman|first1=Andreas|title=Benedict Cumberbatch To Star As Cold War Spy Greville Wynne In FilmNation Thriller 'Ironbark' — Hot Cannes Pic|url=https://deadline.com/2018/05/benedict-cumberbatch-to-star-as-cold-war-spy-greville-wynne-in-filmnation-thriller-ironbark-hot-cannes-pic-1202381812/|website=[[Deadline Hollywood]]|access-date=3 May 2018|date=3 May 2018}}</ref> [[Rachel Brosnahan]], [[Jessie Buckley]], and [[Angus Wright (actor)|Angus Wright]] also star.
+
+''The Courier'' had its world premiere under its original title '''''Ironbark''''' at the [[2020 Sundance Film Festival|Sundance Film Festival]] on 24 January 2020, and was theatrically released in the United States on 19 March 2021, and the United Kingdom on 13 August 2021. The film received generally favourable reviews from critics.
+
+==Plot==
+In 1960, [[Oleg Penkovsky]], a high-ranking Soviet official and [[GRU (Soviet Union)|GRU]] intelligence officer, with access to top secret nuclear information, is disillusioned with the leadership of [[Nikita Khrushchev]] in the light of the growing threat of a nuclear war with the United States. He contacts the [[Central Intelligence Agency|CIA]] and offers to provide information that could help de-escalate the situation. The CIA and [[MI6]] decide that it would be best to use an ordinary businessman as an intermediary, rather than an intelligence officer.
+
+They approach salesman [[Greville Wynne]] to go to Moscow under the pretense of exploring commercial opportunities. Wynne establishes seemingly normal business relations with Penkovsky and the latter makes arrangements with western intelligence agencies to feed them information. He asks that they continue to use Wynne as their regular courier, reasoning that he will be under the Soviets' radar. Initially opposed to the task, Wynne eventually agrees, partly because CIA officer Emily Donovan emphasizes that his efforts could help prevent a nuclear war, and also after Penkovsky visits Wynne at his home and tells him that he is betting his life on Wynne's success.
+
+Wynne uses his regular business travels to Moscow to carry messages and packages provided to the CIA by Penkovsky. However, that takes a toll on Wynne's personal life and he becomes agitated, leading his wife to think that he might be having an affair.
+
+Penkovsky learns that the Soviets want to turn Cuba into a nuclear threat to the United States, and relays that information, along with photographs and military plans, to the CIA, who eventually verify it using their own intelligence. The Americans are able to use that early lead to their advantage during the [[Cuban Missile Crisis]]. However, the Soviets, using their own double agents, realize they have an information vulnerability. In Moscow, Wynne realizes that his hotel room has been searched but leaves the country before he has a chance to warn Penkovsky.
+
+Worried about Penkovsky's fate should he be left behind, Wynne volunteers, against the advice of MI6, to go back to Moscow to help arrange Penkovsky's defection. However, the Soviets, having previously poisoned Penkovsky and searched his belongings while he was in the hospital, foil the plan and arrest both men.
+
+Wynne is sent to prison where he endures harsh conditions, which result in his health significantly deteriorating. He adamantly maintains his innocence, claiming that he knew Penkovsky only as a business client and did not know what was in the packages he had delivered. Several months later, Wynne is allowed a visit from his wife, who tells him that the Soviets have removed their missiles from Cuba, boosting his morale. He also gets to meet Penkovsky in prison while being interrogated. Wynne tells Penkovsky that his sacrifice has been worth it and the two men emotionally clutch hands.
+
+In April 1964, Wynne is released in exchange for the Soviet spy [[Konon Molody]] and returns to London. It is revealed that Penkovsky has been tried for treason and executed, and is buried in an unmarked grave, although his family are allowed to live in Moscow. The U.S. and Soviets establish a [[Moscow–Washington hotline|communications hotline]] between their leaders to help prevent future nuclear disasters.
+
+==Cast==
+<!--- Cast and order per closing tombstone credits, roles per closing credits scroll --->
+{{Cast listing|
+* [[Benedict Cumberbatch]] as [[Greville Wynne]]
+* [[Merab Ninidze]] as [[Oleg Penkovsky]]
+* [[Rachel Brosnahan]] as Emily Donovan / Helen Talbott, [[Central Intelligence Agency|CIA]] officer
+* [[Jessie Buckley]] as Sheila, Wynne's wife
+* [[Angus Wright (actor)|Angus Wright]] as [[Dick Franks|Dickie Franks]] / James Dobbing, [[Secret Intelligence Service|MI6]] officer 
+* [[Željko Ivanek]] as CIA Director [[John A. McCone]]
+* [[Kirill Pirogov]] as Oleg Gribanov, [[KGB]] officer and a chief of KGB's 3rd Directorate (Military Counterintelligence).
+* [[Anton Lesser]] as Bertrand
+* [[Maria Mironova]] as Vera Penkovskaya, Oleg's wife
+* Vladimir Chuprikov as [[Nikita Khrushchev]]
+}}
+
+==Production==
+On 1 May 2018, it was announced that [[FilmNation Entertainment]] was producing ''Ironbark'', a film about British spy [[Greville Wynne]] from a script by Tom O’Connor. [[Dominic Cooke]] was set to direct the film and produce alongside O’Connor, Ben Pugh, Rory Aitken, Adam Ackland, Josh Varney, and Leah Clarke. Production companies involved with the film include SunnyMarch.<ref name="Announcement"/><ref>{{cite web|last1=McNary|first1=Dave|title=Benedict Cumberbatch to Play Cold War Spy in Thriller 'Ironbark'|url=https://variety.com/2018/film/news/benedict-cumberbatch-thriller-ironbark-filmnation-1202796839/|website=[[Variety (magazine)|Variety]]|access-date=3 May 2018|date=3 May 2018}}</ref><ref>{{cite web|last1=Ritman|first1=Alex|title=Benedict Cumberbatch to Play Cold War Spy in FilmNation's 'Ironbark'|url=https://www.hollywoodreporter.com/news/benedict-cumberbatch-play-cold-war-spy-filmnations-ironbark-1108287|website=[[The Hollywood Reporter]]|access-date=3 May 2018|language=en|date=3 May 2018}}</ref><ref>{{cite web|last1=White|first1=James|title=Benedict Cumberbatch Playing A Spy In Ironbark|url=https://www.empireonline.com/people/benedict-cumberbatch/benedict-cumberbatch-playing-spy-ironbark/|website=[[Empire (magazine)|Empire]]|access-date=3 May 2018|language=en|date=3 May 2018}}</ref>
+
+Alongside the initial production announcement, it was confirmed that [[Benedict Cumberbatch]] had been cast as Greville Wynne.<ref name="Announcement"/> In October 2018, it was announced that [[Rachel Brosnahan]], [[Jessie Buckley]], [[Merab Ninidze]], [[Angus Wright (actor)|Angus Wright]], and [[Kirill Pirogov]] had joined the cast of the film.<ref>{{cite web |last1=N'Duka |first1=Amanda |title='Mrs. Maisel' Star Rachel Brosnahan Joins Benedict Cumberbatch In 'Ironbark' |url=https://deadline.com/2018/10/mrs-maisel-rachel-brosnahan-benedict-cumberbatch-ironbark-1202478377/ |website=[[Deadline Hollywood]] |access-date=8 October 2018 |date=8 October 2018}}</ref><ref>{{cite web|url=https://www.screendaily.com/news/jessie-buckley-joins-benedict-cumberbatch-rachel-brosnahan-in-ironbark-exclusive/5133552.article|title=Jessie Buckley joins Benedict Cumberbatch, Rachel Brosnahan in 'Ironbark' (exclusive)|website=[[Screen International|Screen Daily]]|first=Tom|last=Grater|date=11 October 2018|access-date=16 October 2018|url-access=limited}}</ref>
+
+Principal photography for the film commenced in [[London]] on 15 October 2018 and it lasted until 7 December 2018.<ref>{{cite web |title=Film and Television Industry Alliance - Production List: Ironbark |url=https://productionlist.com/production/ironbark/ |website=Production List |date=15 October 2018 |access-date=18 October 2018 |archive-url=https://web.archive.org/web/20181018041031/https://productionlist.com/production/ironbark/ |archive-date=18 October 2018}}</ref><ref>{{cite web |last1=Cook |first1=Laurence |title=Week in Review: Sky Takes 'Bold Step' With Major U.K. Drama Investment + More Industry News |url=https://www.backstage.com/magazine/article/week-in-review-sky-takes-bold-step-with-major-uk-drama-investmen-65614/ |website=[[Backstage (magazine)|Backstage]] |access-date=18 October 2018 |date=16 October 2018}}</ref>
+
+==Music==
+[[Abel Korzeniowski]] composed the score and [[Lakeshore Entertainment|Lakeshore Records]] released the soundtrack on 19 March 2021.<ref>{{Cite web|title='The Courier' Soundtrack Album Details {{!}} Film Music Reporter|url=http://filmmusicreporter.com/2021/03/18/the-courier-soundtrack-album-details/|access-date=2021-03-21|language=en-US}}</ref>
+
+Track listing and credits adapted from [[Soundtrack.Net]].<ref>{{Cite web|title=The Courier Soundtrack (2021)|url=https://www.soundtrack.net/album/the-courier-2021/|access-date=2021-03-21|website=www.soundtrack.net}}</ref>
+{{Track listing
+| headline     = ''The Courier (Original Motion Picture Soundtrack)''
+| extra_column = Composer(s)
+| total_length = 40:47
+| title1       = Spies and Typewriters 
+| length1      = 2:23
+| title2       = Iron Curtain
+| length2      = 2:22
+| title3       = First Contact
+| length3      = 2:01
+| title4       = Greville
+| length4      = 1:34
+| title5       = Secret Meeting
+| length5      = 2:15
+| title6       = Prelude
+| length6      = 1:30
+| title7       = It Has to Be You
+| length7      = 3:06
+| title8       = Eyes of the State
+| length8      = 2:07
+| title9       = Cigarettes
+| length9      = 2:08
+| title10      = Cuban Missiles
+| length10     = 1:05
+| title11      = Our Last Trip to Moscow
+| length11     = 4:02
+| title12      = I Have a Light Day
+| length12     = 1:18
+| title13      = Trenchcoats vs. KGB
+| length13     = 3:04
+| title14      = Arrested
+| length14     = 2:25
+| title15      = Cold Soup
+| length15     = 2:11
+| title16      = Breakdown
+| length16     = 1:32
+| title17      = When You Come Home
+| length17     = 1:04
+| title18      = Maybe We Are Only Two People
+| length18     = 4:40
+}}
+
+==Release==
+The film had its world premiere at the [[2020 Sundance Film Festival|Sundance Film Festival]] on 24 January 2020, under the title ''Ironbark''.<ref>{{cite web|url=https://www.hollywoodreporter.com/news/sundance-2020-unveils-female-powered-lineup-taylor-swift-gloria-steinem-films-1259538?|title=Sundance Unveils Female-Powered Lineup Featuring Taylor Swift, Gloria Steinem, Abortion Road Trip Drama|website=[[The Hollywood Reporter]]|first=Tatiana|last=Siegel|date=4 December 2019|access-date=4 December 2019}}</ref> Shortly after, [[Roadside Attractions]] and [[Lionsgate Films|Lionsgate]] acquired U.S. distribution rights to the film.<ref>{{cite web|url=https://deadline.com/2020/01/lionsgate-closing-u-s-deal-on-ironbark-sundance-1202842639/|title=Lionsgate Closing U.S. Deal On Benedict Cumberbatch Cold War Thriller 'Ironbark:' Sundance|website=[[Deadline Hollywood]]|first=Mike Jr.|last=Fleming|date=27 January 2020|access-date=27 January 2020}}</ref> Under the new name ''The Courier'', the film was given an original 28 August 2020 theatrical release in the United States.<ref>{{cite web|url=https://www.hollywoodreporter.com/news/benedict-cumberbatchs-courier-lands-august-release-theaters-1293643|title=Benedict Cumberbatch's 'The Courier' Lands August Release in Theaters|work=[[The Hollywood Reporter]]|date=6 May 2020|access-date=8 May 2020}}</ref> However, due to the [[COVID-19 pandemic]], it was delayed to 16 October 2020.<ref>{{cite web|url=https://www.vulture.com/2020/08/2020-fall-movies-38-films-were-excited-to-see.html|title=38 Movies We're Excited to See This Fall West Side Story, Dune, Kate Winslet and Saoirse Ronan in a seaside Romance. Will the movies come through?|website=[[New York (magazine)|Vulture]]|url-access=limited|first1=Allison|last1=Wilmore|first2=Bilge|last2=Ebri|date=August 31, 2020|access-date=August 31, 2020}}</ref> It was scheduled to be released in the United Kingdom on 30 October 2020.<ref>{{cite web|url=https://www.launchingfilms.com/release-schedule?filmSearch=the+courier|title=The Courier|website=Launching Films|access-date=7 July 2020}}</ref> It was delayed again to 19 March 2021,<ref>{{cite web|url= https://theplaylist.net/the-courier-trailer-20210127/|title= 'The Courier' Trailer: Benedict Cumberbatch & Rachel Brosnahan Star In A Spy Thriller Coming In March|website=The Playlist|first=Ned|last=Booth|date=January 27, 2021|access-date=January 27, 2021}}</ref> and was eventually released on 13 August 2021.
+
+== Reception ==
+=== Box office ===
+''The Courier'' grossed $6.6 million in the United States and Canada, and $19.4 million elsewhere, for a worldwide total of $26 million.<ref name="BOM" />
+
+In its domestic opening weekend, the film grossed $1.9 million from 1,433 theaters in its opening weekend, finishing third at the box office.<ref name=opening>{{cite news|last=D'Alessandro|first=Anthony|date=March 21, 2021|url= https://deadline.com/2021/03/weekend-box-office-kelly-marie-tran-los-angeles-raya-and-the-last-dragon-1234718593/ |title= L.A. Weekend Box Office Clears $1M+; Kelly Marie Tran & Carlos Lopez Estrada Welcome 'Raya' El Capitan Fans As Pic Posts Firm No. 1 Hold – Update |website= [[Deadline Hollywood]]|access-date=March 21, 2021}}</ref> The film made $1 million in its second weekend.<ref>{{cite web|url= https://variety.com/2021/film/box-office/box-office-bob-odenkirk-nobody-opening-weekend-1234939689/ |title= Box Office: Bob Odenkirk's 'Nobody' Debuts to No. 1 as 'Godzilla vs. Kong' Roars Overseas |author= Rebecca Rubin |work=[[Variety (magazine)|Variety]]|date= March 28, 2021|access-date=March 28, 2021}}</ref>
+
+===Critical response===
+On [[review aggregator]] [[Rotten Tomatoes]], the film holds an approval rating of {{RT data|score}} based on {{RT data|count}} reviews, with an average rating of {{RT data|average}}. The website's critics consensus reads: "''The Courier'' delivers a rousingly effective old-school spy adventure elevated by a thrilling fact-based story and Benedict Cumberbatch's nervy central performance."<ref>{{cite web |url=https://www.rottentomatoes.com/m/the_courier |title=The Courier (2020)|website=[[Rotten Tomatoes]] |publisher=[[Fandango Media|Fandango]] |access-date={{RT data|access date}} }}</ref> On [[Metacritic]], it has a weighted average score of 65 out of 100 based on reviews from 37 critics, indicating "generally favorable" reviews.<ref>{{cite web |url= https://www.metacritic.com/movie/the-courier-2020|title=The Courier (2021) Reviews |website=[[Metacritic]] |access-date= May 1, 2021 }}</ref> According to [[PostTrak]], 82% of audience members gave the film a positive score, with 62% saying they would definitely recommend it.<ref name="opening" />
+
+''[[The Washington Post]]''{{'}}s [[Ann Hornaday]] gave the film 3 out of 4 stars, saying: "''The Courier'' makes a smart, stylish stand for the kind of old-fashioned period spy thriller that is increasingly being turned into bingeable series for streaming services. Its modesty and carefully managed ambitions define its strong suit at a time when such films are scarcer every day."<ref>{{Cite news |last=Hornaday |first=Ann |author-link=Ann Hornaday |date=17 March 2021 |title= 'The Courier' is a throwback to the kind of solid yet fun spy thriller they don't make anymore |url=https://www.washingtonpost.com/goingoutguide/movies/the-courier-movie-review/2021/03/16/8173e2e4-860c-11eb-8a8b-5cf82c3dffe4_story.html |access-date=20 March 2021 |newspaper=[[The Washington Post]]}}</ref> Peter Debruge of ''[[Variety (magazine)|Variety]]'' called the film "solid if dull-by-definition espionage story" and said: "[''The Courier''{{'}}s] hook is that it's based on true events, and the underlying history deserves to be shared."<ref>{{Cite web |last=Debruge |first=Peter |author-link= |date=January 24, 2020 |title='Ironbark': Film Review |url= https://variety.com/2020/film/reviews/ironbark-review-benedict-cumberbatch-1203479560/ |access-date=March 16, 2022 |work=[[Variety (magazine)|Variety]] }}</ref>
+
+===Nominations===
+[[Merab Ninidze]] was nominated for Best Supporting Actor at the 2020 [[British Independent Film Awards]].<ref>{{cite web | title=Georgian actor Merab Ninidze nominated for British Independent Film Awards | website=Agenda.ge | url=https://agenda.ge/en/news/2020/3875 | access-date=2021-10-31}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{IMDb title|8368512}}
+
+{{Dominic Cooke}}
+
+{{DEFAULTSORT:Courier, The (2020 film)}}
+[[Category:2020 films]]
+[[Category:2020 thriller films]]
+[[Category:2020 American films]]
+[[Category:2020 British films]]
+[[Category:2020 English-language films]]
+[[Category:2020 historical drama films]]
+[[Category:2020s historical thriller films]]
+[[Category:2020s spy thriller films]]
+[[Category:American historical drama films]]
+[[Category:American historical thriller films]]
+[[Category:American spy thriller films]]
+[[Category:British historical drama films]]
+[[Category:British historical thriller films]]
+[[Category:British spy drama films]]
+[[Category:British spy thriller films]]
+[[Category:Cold War spy films]]
+[[Category:Cultural depictions of Nikita Khrushchev]]
+[[Category:Drama films based on actual events]]
+[[Category:FilmNation Entertainment films]]
+[[Category:Films postponed due to the COVID-19 pandemic]]
+[[Category:Films about couriers]]
+[[Category:Films about the Central Intelligence Agency]]
+[[Category:Films about the Cuban Missile Crisis]]
+[[Category:Films about MI6]]
+[[Category:Films about the KGB]]
+[[Category:Films set in 1960]]
+[[Category:Films set in 1962]]
+[[Category:Films set in 1963]]
+[[Category:Films set in London]]
+[[Category:Films set in Moscow]]
+[[Category:Films set in the Soviet Union]]
+[[Category:Films set in Langley, Virginia]]
+[[Category:Films shot in London]]
+[[Category:Lionsgate films]]
+[[Category:Roadside Attractions films]]
+[[Category:Spy thriller films based on actual events]]
+[[Category:English-language historical drama films]]
+[[Category:English-language historical thriller films]]
+[[Category:English-language spy thriller films]]
+[[Category:English-language spy drama films]]
