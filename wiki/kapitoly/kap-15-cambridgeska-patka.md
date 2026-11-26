@@ -5,7 +5,7 @@
 **Časť:** IV – Studená vojna: ľudia a služby.
 **Typ / etalón:** dokumentárny príbeh 20. storočia → kap. 7 (sľub z kap. 7: „O Philbym bude reč v kapitole o Cambridgeskej päťke“).
 **Most dnu (z kap. 14):** „Homer“ v depešiach Venony = Maclean; Philby nazeral Gardnerovi cez plece.
-**Most von → kap. 16 (Berlín – tunel, Glienickský most, múr).**
+**Most von → kap. 16 (Berlín – tunel, Glienický most, múr).**
 
 ## Plán (schválený)
 Scéna: piatok 25. 5. 1951 (Macleanove 38. narodeniny) – Burgess večer v Tatsfielde, nočná loď zo Southamptonu do Saint-Malo; v pondelok mal Macleana vypočúvať MI5.

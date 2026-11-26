@@ -230,3 +230,8 @@
 
 ## [2026-11-26] obrázky | Doplnené chýbajúce fotografie z Commons
 - Autor poslal Welbike (kap. 11, 11-05, PD-USGov) a portrét Schulmeistera (kap. 5, 05-06, PD-Art). Licencie v raw/licencie/. Kniha 387 strán, bez varovaní.
+
+## [2026-11-26] kontrola | Časť IV (kap. 14 – 21): 7 nezávislých rolí, opravy A
+- Správy wiki/kontroly/cast-4-*.md, prehľad [[kontroly/cast-4-prehlad]]. Úloha Venona správna, nič pod 7 pt.
+- Opravy A v ch14 – ch21 (fakty, technika, objektivita, čitateľ, asi 190 jazykových), ch16-schemy.typ, mapy 14.1 – 21.1 pregenerované (Západný Berlín na 18.1, trasa 19.1, popisy 20.1, podklady), styl.typ (delenie mien, zoznamy), kredity fotografií, wiki (Minox, Glienický, Asanácia, kap-16). Stará AI 19-10 v1 → raw/obrazky-stare/. Kniha 387 strán, bez varovaní.
+- Body B (15 skupín) čakajú na autora.

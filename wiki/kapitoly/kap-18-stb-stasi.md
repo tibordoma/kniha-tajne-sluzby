@@ -11,7 +11,7 @@
 Scéna: Akcia Kameň, koniec 40. rokov, západné Čechy – rodina v „americkej“ strážnici, výsluch, mená pomocníkov; skončiť pred odhalením, že hranica je falošná.
 1. Kameň – falošná hranica a kancelária (1948 – 1951), autor, obete.
 2. Štátna bezpečnosť – štruktúra, verbovanie, kategórie spolupracovníkov, odpočúvanie; rozviedka krátko; Koecher z Bratislavy (sľúbené v kap. 16).
-3. Asanácia (1977 – 1985) – nútená emigrácia signatárov Charty 77.
+3. Asanácia (1977 – 1984) – nútená emigrácia signatárov Charty 77.
 4. Pachové konzervy – Stasi aj ŠtB (overiť rozsah).
 5. Muž bez tváre – Markus Wolf, HVA, Romeovia (sekretárky v Bonne), Zersetzung.
 6. Papier, ktorý prežil – 1989/1990, obsadenie centrály Stasi, skladanie roztrhaných spisov; ÚPN.

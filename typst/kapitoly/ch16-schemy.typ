@@ -7,7 +7,7 @@
 // prízemí, tunel 1 476 stôp (450 m), priemer 6 stôp, oceľové vlnité platne,
 // vrecia s pieskom do polovice stien, drevená koľajnica; britská zvislá
 // šachta, odpočúvacia komora a miestnosť so zosilňovačmi pod cestou;
-// tri káble v jarku pri Schönefelder Chaussee. Nie v mierke.
+// tri káble v jarku pri Schönefelder Chaussee (necelý pol metra pod zemou). Nie v mierke.
 // ---------------------------------------------------------------------
 
 #let _popis(t, velkost: 0.66em, farba: black, zarovnaj: left) = text(size: velkost, fill: farba, align(zarovnaj, t))
@@ -71,17 +71,17 @@
     _na(11.05, 2.45, box(width: 1.3cm, _popis([odpočúvacia \ komora \ (britská \ šachta)], farba: p)))
 
     // cesta a káble
-    _obdlz(9.6, 1.45, 2.8, 0.15, luma(120), none)
-    _na(9.6, 0.85, box(width: 2.8cm, _popis([cesta Schönefelder Chaussee], zarovnaj: center)))
+    _obdlz(11.0, 1.45, 1.4, 0.15, luma(120), none)
+    _na(10.6, 0.55, box(width: 1.8cm, _popis([cesta Schönefelder \ Chaussee], zarovnaj: center)))
     for i in range(3) {
       place(dx: (10.35 + i * 0.2) * 1cm, dy: 1.85cm, circle(radius: 0.07cm, fill: black))
     }
-    _na(6.5, 1.75, box(width: 2.9cm, _popis([tri sovietske káble \ tesne pod povrchom], zarovnaj: right)))
+    _na(6.5, 1.75, box(width: 2.9cm, _popis([tri sovietske káble \ v jarku pri ceste], zarovnaj: right)))
     _sipka(9.55, 1.95, 10.25, 1.92, siva, hrubka: 0.7pt)
 
     // cesta signálov späť do skladu
     place(line(start: (9.85cm, 4.22cm), end: (2.72cm, 4.22cm), stroke: (paint: p, thickness: 1pt, dash: "dashed")))
     _sipka(2.72, 4.22, 2.72, 1.0, p, hrubka: 1pt, prerusovana: true)
-    _na(3.4, 3.55, _popis([hovory a ďalekopisy po kábloch v tuneli do skladu], farba: p))
+    _na(3.4, 3.55, box(fill: zem, outset: 1.5pt, _popis([hovory a ďalekopisy po kábloch v tuneli do skladu], farba: p)))
   })
 }

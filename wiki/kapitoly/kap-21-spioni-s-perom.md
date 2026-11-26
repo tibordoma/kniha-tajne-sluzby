@@ -1,6 +1,6 @@
 # Kapitola 21 – Špióni s perom
 
-**Stav:** napísaná 2026-11-26, čaká na posúdenie.
+**Stav:** napísaná 2026-11-26, skontrolovaná (Časť IV, opravy A), čaká na body B a posúdenie.
 **Súbor:** typst/kapitoly/ch21.typ
 **Časť:** IV – Studená vojna: ľudia a služby (posledná kapitola časti).
 **Typ / etalón:** dokumentárny príbeh 20. storočia → kap. 7.
