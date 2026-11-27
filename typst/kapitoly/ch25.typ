@@ -12,7 +12,7 @@
 #figure(
   placement: auto,
   image("../obrazky/ch25/25-10-teheran-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: „filmový štáb“ s kanadskými pasmi pri pasovej kontrole na teheránskom letisku Mehrabád 28. januára 1980. Nápisy sú dotvorené. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to mohlo vyzerať: „filmový štáb“ s kanadskými pasmi pri pasovej kontrole na teheránskom letisku Mehrabád 28. januára 1980. Štátny znak na prepážke je dotvorený, Irán ho prijal až v máji 1980. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:teheran-ai>
 
 Šiesti „Kanaďania“ boli americkí diplomati, ktorí ušli z veľvyslanectva v deň, keď ho obsadili, a takmer tri mesiace sa skrývali u kanadských diplomatov. Úradník na letisku sa o nich nezaujímal. Mendez neskôr napísal, že sa o to „nemohol zaujímať menej“: každého odpečiatkoval a zobral mu žltý lístok. Jeden z lístkov, ten, ktorý falšovali pre muža so zlatou retiazkou, odletel z pultu a zostal ležať na zemi. Mendez počkal, kým sa nikto nedíval, a strčil ho medzi svoje papiere.
@@ -98,7 +98,7 @@ Do Dubaja pricestoval 19. januára 2010 okolo tretej popoludní Mahmúd al-Mabh�
 #figure(
   placement: auto,
   image("../obrazky/ch25/25-12-dubaj-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: dvaja muži v tenisovom oblečení na chodbe hotela v Dubaji, ako ich zachytila bezpečnostná kamera. Časový údaj na ilustrácii je vymyslený. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to mohlo vyzerať: dvaja muži v tenisovom oblečení na chodbe hotela v Dubaji 19. januára 2010, ako ich mohla zachytiť bezpečnostná kamera. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:dubaj-ai>
 
 Dubajská polícia však mala niečo, čo ešte pred dvadsiatimi rokmi neexistovalo: tisíce hodín záznamov z kamier na letisku, v hoteloch, nákupných centrách a výťahoch. Z nich postupne poskladala cestu takmer tridsiatich ľudí, ktorí al-Mabhúha sledovali od letiska. Dvaja z nich, v tenisovom oblečení, šli za ním do hotela a zistili číslo jeho izby aj izby oproti. Šéf polície neskôr hovoril o šesťsto štyridsiatich ôsmich hodinách záznamov, na ktorých podozriví vystupujú. Polícia zverejnila fotografie a mená dvadsiatich šiestich podozrivých. Mali dvanásť britských, šesť írskych, štyri francúzske, jeden nemecký a tri austrálske pasy, všetky z krajín, ktorých občania nepotrebujú do Spojených arabských emirátov víza.
