@@ -102,14 +102,13 @@ Na opačnom konci stojí agent, ktorý peniaze nechce. Kim Philby slúžil Sovie
 
 Ana Belén Montesová sa na univerzite Johnsa Hopkinsa vo Washingtone, kde začiatkom 80. rokov študovala medzinárodné vzťahy, netajila tým, že americkú politiku v Strednej Amerike, najmä v Nikarague, odmieta. Bola dcérou armádneho lekára z portorickej rodiny a narodila sa v roku 1957 v americkej vojenskej nemocnici v Norimbergu. To si všimla jej spolužiačka, ktorá už vtedy podľa amerických žalobcov pracovala pre kubánsku rozviedku a vyhľadávala Američanov, ktorí by sa raz mohli dostať k tajomstvám. V decembri 1984 Montesová večerala v New Yorku so spolužiačkou a s kubánskym dôstojníkom a podľa neskorších vyšetrovateľov „bez váhania súhlasila“, že bude cez Kubáncov pomáhať Nikarague. Na jar 1985 odletela cez Madrid na Kubu na výcvik.
 
-// Fotografia čaká na stiahnutie (Commons File:Ana_Montes.jpg, voľné dielo FBI).
-// #figure(
-//   placement: auto,
-//   image("../obrazky/ch22/22-05-montes.jpg", width: 50%),
-//   caption: [Ana Montesová na policajnej fotografii po zatknutí v septembri 2001. Foto: FBI, voľné dielo],
-// ) <fig:montes>
+#figure(
+  placement: auto,
+  image("../obrazky/ch22/22-05-montes.jpg", width: 50%),
+  caption: [Ana Montesová na policajnej fotografii po zatknutí v septembri 2001. Foto: FBI, voľné dielo],
+) <fig:montes>
 
-Až potom sa uchádzala o miesto, ktoré jej Kubánci vybrali. Pomohli jej s prihláškou do vojenskej rozviedky DIA a v septembri 1985 v nej nastúpila ako začínajúca analytička. O niekoľko rokov patrila k jej hlavným odborníkom na Kubu, kolegovia jej hovorili „kráľovná Kuby“ a dostávala ocenenia. Nič z úradu nevynášala. Čo potrebovala, sa naučila naspamäť, doma to prepísala do počítača a odovzdala na zašifrovanej diskete. Pokyny dostávala večer z krátkovlnného rádia ako rady čísel, ktoré si zapisovala na papier rozpustný vo vode. Za šestnásť rokov prezradila Kube množstvo utajovaných informácií, medzi nimi aj mená štyroch amerických agentov na ostrove. Okrem náhrady niektorých výdavkov si za to podľa FBI nevzala ani dolár.
+Až potom sa uchádzala o miesto, ktoré jej Kubánci vybrali. Pomohli jej s prihláškou do vojenskej rozviedky DIA a v septembri 1985 v nej nastúpila ako začínajúca analytička. O niekoľko rokov patrila k jej hlavným odborníkom na Kubu, kolegovia jej hovorili „kráľovná Kuby“ (obrázok~@fig:montes) a dostávala ocenenia. Nič z úradu nevynášala. Čo potrebovala, sa naučila naspamäť, doma to prepísala do počítača a odovzdala na zašifrovanej diskete. Pokyny dostávala večer z krátkovlnného rádia ako rady čísel, ktoré si zapisovala na papier rozpustný vo vode. Za šestnásť rokov prezradila Kube množstvo utajovaných informácií, medzi nimi aj mená štyroch amerických agentov na ostrove. Okrem náhrady niektorých výdavkov si za to podľa FBI nevzala ani dolár.
 
 #karta-agenta(
   [Ana Montesová],
@@ -127,14 +126,13 @@ Zatkli ju 21. septembra 2001 v zasadačke DIA, desať dní po útokoch na New Yo
 
 == Fotografie z večierka
 
-Kompromitáciu poznáme najlepšie z filmov a, ako pripomína Burkett, aj z výcvikových filmov kontrarozviedky. Klasický prípad sa však naozaj odohral v Moskve v 50. rokoch. John Vassall bol nižší úradník britskej admirality, ktorého v roku 1952 poslali na veľvyslanectvo do Moskvy ako pomocníka námorného atašé. Bol osamelý, snobská spoločnosť diplomatov ho prehliadala a bol homosexuál, čo bolo v Británii aj v Sovietskom zväze trestné. Poľský zamestnanec veľvyslanectva ho zoznámil s moskovským podsvetím a v roku 1954 ho vzal na večierok, kde Vassall veľa vypil. KGB, ktorá večierok pripravila, ho fotografovala s niekoľkými mužmi a fotografie mu potom ukázala.
+Kompromitáciu poznáme najlepšie z filmov a, ako pripomína Burkett, aj z výcvikových filmov kontrarozviedky. Klasický prípad sa však naozaj odohral v Moskve v 50. rokoch. John Vassall bol nižší úradník britskej admirality, ktorého v roku 1952 poslali na veľvyslanectvo do Moskvy ako pomocníka námorného atašé. Bol osamelý, snobská spoločnosť diplomatov ho prehliadala a bol homosexuál, čo bolo v Británii aj v Sovietskom zväze trestné. Poľský zamestnanec veľvyslanectva ho zoznámil s moskovským podsvetím a v roku 1954 ho vzal na večierok, kde Vassall veľa vypil. KGB, ktorá večierok pripravila, ho fotografovala s niekoľkými mužmi a fotografie mu potom ukázala (obrázok~@fig:vassall).
 
-// Fotografia čaká na stiahnutie (Commons File:John_Vassall_1984.jpg, CC BY-SA 4.0, GrindtXX).
-// #figure(
-//   placement: auto,
-//   image("../obrazky/ch22/22-04-vassall.jpg", width: 40%),
-//   caption: [John Vassall v roku 1984, keď už žil pod menom John Phillips. Foto: GrindtXX, CC~BY-SA~4.0],
-// ) <fig:vassall>
+#figure(
+  placement: auto,
+  image("../obrazky/ch22/22-04-vassall.jpg", width: 36%),
+  caption: [John Vassall v roku 1984, keď už žil pod menom John Phillips. Foto: GrindtXX, CC~BY-SA~4.0],
+) <fig:vassall>
 
 Vassall pracoval pre Sovietov osem rokov, najprv v Moskve a od roku 1956 v Londýne, kde sa dostal do kancelárie civilného lorda admirality. Odovzdal tisíce dokumentov o radaroch, torpédach a zbraniach proti ponorkám. Pritom žil nápadne nad pomery, v drahom byte v Dolphin Square, s dovolenkami v cudzine a s tridsiatimi šiestimi oblekmi od londýnskych krajčírov zo Savile Row, a kolegom vysvetľoval, že zdedil. Je to ten istý príbeh, aký o štyridsať rokov skôr rozprával plukovník Redl, a ani tentoraz sa nikto nespýtal viac. Prezradili ho až sovietski prebehlíci a v roku 1962 dostal osemnásť rokov. Jeho motívy sa vykladajú rôzne, od strachu z vydierania po peniaze a túžbu po vlastnej dôležitosti. Spisovateľka Rebecca Westová odmietala vidieť v ňom len slabého a hlúpeho človeka, pretože podľa nej sedem rokov vykonával remeslo, ktoré si žiada neúnavnú pracovitosť a zručnosť v utajení.
 
@@ -164,8 +162,14 @@ Burkett preto navrhol skratku nahradiť inou. Namiesto toho, aby dôstojník hľ
   Charlie je dvadsaťšesťročná anglická herečka s radikálne ľavicovými názormi. Vyhliadne si ju izraelská tajná služba, ktorá chce vypátrať a zabiť palestínskeho atentátnika Chalíla, a jej riadiaci dôstojník Joseph s ňou cestuje po Európe ako Chalílov mladší brat Salim, ktorého služba predtým uniesla a zabila. Charlie má hrať Salimovu milenku a dostať sa do Chalílovej blízkosti. Hrá rolu tak dobre, že sa jej nakoniec zmocní: v palestínskom tábore začne rozumieť druhej strane, prejde výcvikom atentátničky a pod dohľadom Izraelčanov podloží bombu, ktorá Izraelčanov dovedie k Chalílovi. Le Carré v románe ukazuje verbovanie ako postupné zaväzovanie človeka, ktorého nepoháňajú peniaze ani strach, ale túžba hrať a byť niekým iným. Operácia sa podarí a Charlie sa z nej psychicky zrúti. Americký spisovateľ William F. Buckley o knihe napísal, že je o špiónoch asi tak, ako je _Pani Bovaryová_ o nevere. Podľa románu vznikol film s Diane Keatonovou (1984) a seriál s Florence Pughovou (2018).
 ]
 
+#figure(
+  placement: auto,
+  image("../obrazky/ch22/22-06-stonehouse.jpg", width: 26%),
+  caption: [John Stonehouse v decembri 1967 v Toulouse pri predstavení prototypu lietadla Concorde, keď bol členom britskej vlády. Foto: André Cros, Archives municipales de Toulouse, CC~BY-SA~4.0],
+) <fig:stonehouse>
+
 #medzitym[
-  Československá rozviedka mala v Británii agentov aj na miestach, o akých sa iným službám ani nesnívalo. V roku 1969 utiekol na Západ príslušník Štátnej bezpečnosti Josef Frolík, ktorý v rokoch 1964 až 1966 pôsobil na československej rezidentúre v Londýne. Briti od neho počuli, že Čechoslováci platili niekoľkých labouristických poslancov. Jeden z nich, Will Owen, sa v roku 1970 postavil pred súd, priznal, že od nich bral peniaze, no tvrdil, že nič tajné neprezradil, a porota ho oslobodila. Druhý bol John Stonehouse, v tom čase minister pôšt vo vláde Harolda Wilsona. Frolík tvrdil, že ho Čechoslováci získali po kompromitujúcej pasci v Prahe, no sám ho nikdy nestretol a doklad o pasci sa nenašiel. Stonehouse všetko poprel, Wilson mu uveril a vláda v parlamente vyhlásila, že nijaké dôkazy nie sú. V roku 1980 však ďalší prebehlík povedal, že Stonehouse bol od roku 1962 plateným agentom a ako námestník ministra letectva dodával informácie o lietadlách a vládnych plánoch. Prokurátor usúdil, že dôkazy na súd nestačia, a vláda Margaret Thatcherovej ho nechala na pokoji. Keď sa po roku 2008 otvorili archívy, ukázalo sa, že StB viedla o Stonehousovi pod krycím menom „Kolon“ stovky strán a že sa v nich jej dôstojníci sťažovali, že sa im vyhýba a len si pýta peniaze. Jeden z nich napísal: „Zaplatili sme mu veľa peňazí a nič sme od neho nedostali.“ Autorizované dejiny britskej kontrarozviedky MI5 ho v roku 2009 označili za jediného britského politika, o ktorom je známe, že bol agentom cudzieho štátu vo chvíli, keď sedel vo vláde. Jeho dcéra to dodnes popiera a tvrdí, že dôstojníci StB si úspechy vymýšľali. Stonehouse sa preslávil aj inak: v roku 1974 zinscenoval vlastnú smrť na floridskej pláži, aby unikol pred dlhmi a vyšetrovaním svojich firiem, a do Austrálie odcestoval s pasom na meno mŕtveho voliča, čiastočne podľa postupu z románu _Deň šakala_. Za podvody dostal sedem rokov. Za špionáž ho nikdy nesúdili.
+  Československá rozviedka mala v Británii agentov aj na miestach, o akých sa iným službám ani nesnívalo. V roku 1969 utiekol na Západ príslušník Štátnej bezpečnosti Josef Frolík, ktorý v rokoch 1964 až 1966 pôsobil na československej rezidentúre v Londýne. Briti od neho počuli, že Čechoslováci platili niekoľkých labouristických poslancov. Jeden z nich, Will Owen, sa v roku 1970 postavil pred súd, priznal, že od nich bral peniaze, no tvrdil, že nič tajné neprezradil, a porota ho oslobodila. Druhý bol John Stonehouse (obrázok~@fig:stonehouse), v tom čase minister pôšt vo vláde Harolda Wilsona. Frolík tvrdil, že ho Čechoslováci získali po kompromitujúcej pasci v Prahe, no sám ho nikdy nestretol a doklad o pasci sa nenašiel. Stonehouse všetko poprel, Wilson mu uveril a vláda v parlamente vyhlásila, že nijaké dôkazy nie sú. V roku 1980 však ďalší prebehlík povedal, že Stonehouse bol od roku 1962 plateným agentom a ako námestník ministra letectva dodával informácie o lietadlách a vládnych plánoch. Prokurátor usúdil, že dôkazy na súd nestačia, a vláda Margaret Thatcherovej ho nechala na pokoji. Keď sa po roku 2008 otvorili archívy, ukázalo sa, že StB viedla o Stonehousovi pod krycím menom „Kolon“ stovky strán a že sa v nich jej dôstojníci sťažovali, že sa im vyhýba a len si pýta peniaze. Jeden z nich napísal: „Zaplatili sme mu veľa peňazí a nič sme od neho nedostali.“ Autorizované dejiny britskej kontrarozviedky MI5 ho v roku 2009 označili za jediného britského politika, o ktorom je známe, že bol agentom cudzieho štátu vo chvíli, keď sedel vo vláde. Jeho dcéra to dodnes popiera a tvrdí, že dôstojníci StB si úspechy vymýšľali. Stonehouse sa preslávil aj inak: v roku 1974 zinscenoval vlastnú smrť na floridskej pláži, aby unikol pred dlhmi a vyšetrovaním svojich firiem, a do Austrálie odcestoval s pasom na meno mŕtveho voliča, čiastočne podľa postupu z románu _Deň šakala_. Za podvody dostal sedem rokov. Za špionáž ho nikdy nesúdili.
 ]
 
 == Prečo ľudia zrádzajú

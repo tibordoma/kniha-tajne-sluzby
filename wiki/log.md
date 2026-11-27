@@ -245,3 +245,4 @@
 - Plán schválený (scéna Dejean, Medzitým Stonehouse, Montesová a Lonetree menovaní – rozhodnutia.md). AI 22-10 – 22-12 od autora.
 - Rešerš: [[pripady/dejean-1958]], [[pripady/walker-1967-1985]], [[pripady/vydieranie-kgb]], [[pripady/stonehouse]], [[osoby/montes]], [[pojmy/verbovanie]]; pramene raw/pramene (ru/fr/en wiki, Burkett CIA 2013 v cia-studies-57-1-2013, LRB 2022, denik.cz, echo24, NPR, Hansard 1974).
 - typst/kapitoly/ch22.typ, ch22-schemy.typ (cyklus verbovania), main.typ. Kniha 401 strán, bez varovaní. Fotky Vassalla a Montesovej sa nedali stiahnuť (Commons 429) – zakomentované, čakajú na autora.
+- 2026-11-27 doplnené fotky kap. 22 (Vassall, Montesová od autora, Stonehouse výrez z Commons); kniha 403 strán.

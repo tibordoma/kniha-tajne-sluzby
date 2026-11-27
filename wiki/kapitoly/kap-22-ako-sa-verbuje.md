@@ -1,6 +1,6 @@
 # Kapitola 22 – Ako sa verbuje: peniaze, presvedčenie, vydieranie a ego
 
-**Stav:** napísaná 2026-11-27, čaká na posúdenie autorom (plán schválený 2026-11-27). Chýbajú 2 fotky (Vassall, Montesová) – v ch22.typ zakomentované.
+**Stav:** napísaná 2026-11-27, čaká na posúdenie autorom (plán schválený 2026-11-27).
 **Súbor:** typst/kapitoly/ch22.typ
 **Časť:** V – Remeslo a technika (prvá kapitola časti).
 **Typ / etalón:** zmiešaný → kap. 26 (technický) a kap. 7 (dokumentárny príbeh).
@@ -32,3 +32,6 @@ Overené a opravené pri písaní: Krotkov „s delegáciou“ vypustené; Popov
 Drift: odstránená dvojitá morálka (Dejean na konci 1. podkapitoly aj v závere), morálka vydierania (len raz: „nepodobá sa vydieraniu, ale priateľstvu“), encyklopedický vstup Montesovej, neistota „historici sa dodnes nezhodnú“ → Rebecca Westová, úderné začiatky odsekov („Mali na to dôvod.“, „Prezradila ho napokon rodina…“, „Potom nasledovala druhá…“), most bez „Moskovských pravidiel“ (názov overiť v kap. 23).
 Most von → kap. 23: agenta treba stretávať v meste, kde sleduje kontrarozviedka; CIA sa musela naučiť zistiť sledovanie a zmiznúť mu.
 Poznámka k AI 22-11: v pozadí Kapitol (zo 16. ulice nevidno) a sovietsky vojak pri bráne (nepravdepodobné) – popis „Ako to mohlo vyzerať“; autorovi navrhnutá oprava.
+
+## Fotografie (2026-11-27)
+Autor dodal 22-04-vassall.jpg (429 × 502) a 22-05-montes.jpg (960 × 720); 22-06-stonehouse.jpg – výrez z Commons 240 × 300 (André Cros, Archives municipales de Toulouse, CC BY-SA 4.0, 11. 12. 1967, predstavenie Concordu), autor schválil menšiu veľkosť (26 %). Kniha 403 strán.
