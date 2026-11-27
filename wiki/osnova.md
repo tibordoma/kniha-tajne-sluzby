@@ -54,7 +54,8 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 35. Špión vo vrecku – telefón, metadáta a Pegasus
 36. Kybernetické zbrane – Stuxnet a vojna v sieti
 37. Tajomstvá na očiach – OSINT a Bellingcat (MH17, Skripaľ, Navaľnyj)
-38. Čo príde – umelá inteligencia, deepfake, kvantové počítače, koniec utajenia?
+38. ★ Ukrajina: vojna rozviedok – varovanie pred inváziou, omyly FSB, telefóny vojakov, operácia Pavučina (2025) ako ústredný príbeh, ruská sabotáž v Európe (len doložené: vlády, súdy, nezávislé vyšetrovania; stav k uzávierke)
+39. Čo príde – umelá inteligencia, deepfake, kvantové počítače, koniec utajenia?
 
 Príloha: časová os, slovník špiónskeho žargónu, riešenia šifier („Vyskúšajte si“).
 

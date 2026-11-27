@@ -16,4 +16,4 @@ AI (dodané 2026-11-27): 28-10 Glomar Explorer (skutočná loď mala aj dve veľ
 Rozhodnutia autora: scéna A; bez rámčeka Medzitým u nás; v 6. podkapitole konkrétne prípady (Baltské more, Eagle S a i.) – len zistenia vyšetrovaní a súdov.
 Otvorené: Nord Stream (2022) – autor sa pýta, či je v knihe; v osnove nie je. Stav 2026-11: proces v Hamburgu od 14. 10. 2026 (jeden obžalovaný, nie odsúdený), Poľsko odmietlo vydať druhého podozrivého (10/2025), Chorvátsko schválilo vydanie (9/2026, odvolanie). Mená nepoužívať (žijúci, neodsúdení).
 
-Rozhodnutie autora 2026-11-27: Nord Stream ide do kap. 28 ako dlhšia samostatná podkapitola (vyšetrovania, proces v Hamburgu, Poľsko a Chorvátsko; mená podozrivých nie; stav k dátumu uzávierky). AI 28-10 autor pregeneruje (presnejšia Glomar Explorer).
+Rozhodnutie autora 2026-11-27: Nord Stream ide do kap. 28 ako dlhšia samostatná podkapitola (vyšetrovania, proces v Hamburgu, Poľsko a Chorvátsko; mená podozrivých nie; stav k dátumu uzávierky). AI 28-10 pregenerovaná 2026-11-27 (dve dokovacie nohy, otvorený dok v strede, heliport na korme) – prijatá.

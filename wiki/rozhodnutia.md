@@ -79,3 +79,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-27 – Ľahká štylistická redakcia Časti IV (kap. 14, 16 – 21) podľa analýzy štýlu: začiatky viet, dlhé súvetia, úvahové kĺby, konce podkapitol; fakty a rámčeky sa nemenia; kap. 1 – 13 a 15 bez zásahu; kap. 22 – 27 s kontrolou Časti V. – Autor súhlasil.
 - 2026-11-27 – Kap. 28: scéna Glomar Explorer (1974); bez rámčeka Medzitým u nás; v podkapitole o podmorských kábloch konkrétne prípady len so zisteniami vyšetrovaní a súdov. – Autor rozhodol.
 - 2026-11-27 – Kap. 28: Nord Stream ako dlhšia podkapitola (len zistenia vyšetrovaní a súdov, bez mien neodsúdených). – Autor rozhodol.
+- 2026-11-27 – Nová kap. 38 Ukrajina: vojna rozviedok (Časť VI); Čo príde sa posúva na kap. 39. Operácia Pavučina nie ako samostatná kapitola, ale ako ústredný príbeh kap. 38. – Autor súhlasil (Pavučina: „nasilu netreba“).
