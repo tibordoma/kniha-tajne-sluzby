@@ -1,0 +1,73 @@
+{{Short description|US intelligence analyst convicted of espionage (1941–2022)}}
+{{Use American English|date=January 2026}}
+{{Use mdy dates|date=July 2013}}
+{{Infobox criminal
+| name            = Ronald Pelton
+| image           = Ronald Pelton.jpg
+| alt             =
+| image_caption   = 
+| birth_name      = 
+| birth_date      = {{birth date|1941|11|18}}
+| birth_place     = [[Benton Harbor, Michigan]], U.S.
+| death_date      = {{death date and age|2022|9|6|1941|11|18}}
+| death_place     = [[Frederick, Maryland]], U.S.
+| death_cause     = 
+| alias           = 
+| motive          = 
+| convictions     = [[Espionage Act of 1917|Espionage (18 U.S.C. §&nbsp;794)]]<br />[[Espionage Act of 1917|Attempted espionage (18 U.S.C. §&nbsp;794)]]<br />[[Espionage Act of 1917|Conspiracy to commit espionage (18 U.S.C. §&nbsp;794)]]<br />[[Classified information in the United States|Unauthorized disclosure of classified information concerning communications intelligence (18 U.S.C. §&nbsp;798)]]
+| penalty         = 3 [[life sentences]] plus 10 years
+| occupation      = [[National Security Agency]] officer
+| spouse          = 
+| partner         = 
+| parents         = 
+| children        = 4
+| criminal_status = Deceased 
+}}
+
+'''Ronald William Pelton''' (November 18, 1941 – September 6, 2022) was a [[National Security Agency]] (NSA) [[intelligence analyst]] who was convicted in 1986 of [[Espionage|spying]] for and selling secrets to the Soviet Union. One such top secret operation he compromised was [[Operation Ivy Bells]].
+
+==Early life==
+Pelton was born in [[Benton Harbor, Michigan]], and graduated in 1960 in the upper 25 percent of his high school class.<ref>{{Cite web |last=Fraticelli |first=Ermelinda |date=May 11, 2016 |title=Ronald William Pelton |publisher=[[Pacific Architects and Engineers]] |url=https://security.pae.com/Documents/CounterIntelligence/Ronald%20Pelton.pdf |url-status=dead |archive-url=https://web.archive.org/web/20220415113348/https://security.pae.com/Documents/CounterIntelligence/Ronald%20Pelton.pdf |archive-date=April 15, 2022}}</ref>
+
+==Career==
+Prior to his employment by the NSA, Pelton served in the [[United States Air Force]]. He was taught Russian by the Air Force and served for a time in the early 1960s in [[Peshawar, Pakistan|Peshawar]], Pakistan, as a voice intercept processing specialist. After that 15-month tour, he was transferred to the National Security Agency, where he continued as a civilian employee upon discharge.
+
+Pelton filed for [[personal bankruptcy]] in 1979 and resigned from his $24,500-a-year job (${{Inflation|US|24500|1979|r=-2|fmt=c}} today) with the NSA A Group.<ref name="JTR_p393">{{Cite book |first=Jeffrey T. |last=Richelson |date=1997 |orig-year=1995 |chapter=The year of the spy |title=A century of spies: Intelligence in the twentieth century |publisher=Oxford University Press |isbn=978-0-19-511390-7 |chapter-url=https://books.google.com/books?id=HohPaIyc5G0C&pg=PA393 |page=393}}</ref> From 1980 to 1984 he held several jobs, none within the intelligence community.{{Citation needed|date=June 2026}} In 1984, Pelton faced financial difficulties due to increasing homeowners' taxes and a mounting series of necessary repairs on his private residence.<ref name="nsaarchive">{{cite web |url=https://nsarchive.wordpress.com/2013/07/12/not-quite-another-year-of-the-spy/ |last=Harper |first=Lauren |title=Not quite another 'year of the spy' |date=July 12, 2013 |website=Unredacted: The National Security Archive Blog |publication-place=Washington, DC |publisher=[[National Security Archive]] |access-date=November 25, 2015 |archive-date=February 13, 2023 |archive-url=https://web.archive.org/web/20230213101947/https://nsarchive.wordpress.com/2013/07/12/not-quite-another-year-of-the-spy/ |url-status=live}}</ref>
+
+===Defection to the Soviet Union===
+Pelton contacted the [[Embassy of Russia, Washington, D.C.|Soviet Embassy in Washington, D.C.]], on January 14, 1980, and arranged for a meeting at the embassy. The [[FBI]] had surveillance on the embassy and had tapped the phone. Therefore, it anticipated the arrival of the caller but was unable to observe him in time to determine his identity. He was debriefed by [[KGB]] officer [[Vitaly Yurchenko]] and disclosed Operation Ivy Bells, an NSA and [[United States Navy]] program to surreptitiously wiretap [[undersea communication cable]]s to monitor Soviet military communications and track Soviet submarines.<ref name="spymuseum">{{cite web |url=http://www.spymuseum.com/pages/agent-pelton-ronald.html |author=<!--Not stated--> |date=2007 |title=Ronald Pelton |website=SpyMuseum.com |publication-place=Brandywine, Maryland |publisher=Adscape International, LLC |access-date=December 27, 2010 |url-status=dead |archive-url=https://web.archive.org/web/20110326020129/http://www.spymuseum.com/pages/agent-pelton-ronald.html |archive-date=March 26, 2011}}{{better source needed|date=June 2026}}</ref>
+
+On trips to [[Vienna]] in 1980 and 1983, Pelton stayed at the residence of the Soviet Ambassador to Austria and underwent debriefing sessions that sometimes lasted eight hours a day with KGB officer Anatoly Slavnov. Even though Pelton had left the NSA, he may have continued to be valuable to the Soviets as an intelligence consultant, helping them interpret data obtained from other sources. Pelton had no classified documents to offer but relied on his excellent memory and encyclopaedic knowledge to provide information.<ref name="fas" /> He was paid about $37,000 ({{Inflation|index=US|value=37000|start_year=1980|r=-2|fmt=eq}}) by the Soviets.<ref name="JTR_p393" /><ref>{{cite magazine |url=https://time.com/archive/6673413/spies-spies-everywhere/ <!-- https://content.time.com/time/subscriber/article/0,33009,1074834-3,00.html --> |archive-url=https://web.archive.org/web/20080604201448/http://www.time.com/time/magazine/article/0,9171,1074834-3,00.html |url-status=live |archive-date=June 4, 2008 |title=Spies, spies everywhere |first=Jacob V. Jr. |last=Lamar |last2=Duffy |first2=Michael |last3=Wierzynski |first3=Gregory H. |date=December 9, 1985 |work=[[Time (magazine)|Time]] |volume=126 |issue=3 |pages=28–30 |publisher=[[Time Warner]] |issn=0040-781X |id={{EBSCOhost|db=f6h|57885655}}}}</ref>
+
+===Capture and incarceration===
+In 1985, KGB officer Vitaly Yurchenko defected to the United States and, among other things, recalled that he had met with a former NSA analyst in 1980 and described him as red-haired. The FBI scoured NSA personnel files until it had a pool of red-haired male analysts. They were thus able to identify Pelton's voice and began surveillance on him in October 1985. Despite bugging his car and his home, they were unable to find any incriminating evidence.
+
+Therefore, the FBI decided to confront Pelton directly, playing him the tape of his conversation with the Soviet embassy. Eventually Pelton revealed that he had provided answers to questions from the Soviets in return for $35,000. Pelton was tried and convicted of espionage in 1986 and sentenced to three concurrent [[Life imprisonment|life sentences]] plus ten years. He was also fined $100.<ref name="spymuseum" /><ref name="fas">{{cite web |url=https://fas.org/blogs/secrecy/2015/11/pelton-release/ |last=Aftergood |first=Steven |date=November 23, 2015 |title=Soviet spy Ronald W. Pelton to be released from prison |publisher=[[Federation of American Scientists]] |access-date=November 25, 2015 |archive-date=November 25, 2015 |archive-url=https://web.archive.org/web/20151125094701/http://fas.org/blogs/secrecy/2015/11/pelton-release/ |url-status=live}}</ref>
+
+Pelton was federal inmate number 22914-037, incarcerated at the [[Federal Correctional Institution, Allenwood Medium|Federal Correctional Institution, Allenwood]], a medium-security facility in [[Pennsylvania]]. Because the federal government still had [[Federal parole in the United States|parole]] at the time, he had the opportunity for release. Pelton was released from prison on November 24, 2015.<ref name="fas" /><ref name="usnews">{{cite magazine |url=https://www.usnews.com/news/politics/articles/2015/11/24/convicted-spy-ronald-pelton-to-be-freed-from-custody |access-date=November 25, 2015 |last=Tucker |first=Eric |date=November 24, 2015 |title=Ronald Pelton, convicted of spying for Soviets, freed from US custody 30 years after arrest |magazine=[[U.S. News & World Report]] |agency=[[Associated Press]] |archive-date=November 25, 2015 |archive-url=https://web.archive.org/web/20151125171330/http://www.usnews.com/news/politics/articles/2015/11/24/convicted-spy-ronald-pelton-to-be-freed-from-custody |url-status=live}}</ref><ref>{{cite web |title=Ronald Pelton, BOP Register Number: 22914-037 |type=Search result |website=Find an inmate |publisher=Federal Bureau of Prisons |url=https://www.bop.gov/inmateloc/}}</ref>
+
+==Death==
+Pelton died in [[Frederick, Maryland]], on September 6, 2022, at the age of 80.<ref>{{Cite web |date=2022 |title=Ronald William Pelton obituary Sep 6, 2022 |publication-place=Westminster, Maryland |publisher=Myers-Durboraw Funeral Home |url=https://www.myersdurborawfh.com/obituary/Ronald-Pelton}}</ref>
+
+==References==
+{{reflist}}
+
+== Further reading ==
+{{refbegin}}
+* {{cite AV media |title=Ronald Pelton |via=[[YouTube]] |url=http://vurl.web.archive.org/youtube/v/fy4bVPKAYUg |url-status=dead |archive-url=https://web.archive.org/web/20130717072555/http://vurl.web.archive.org/youtube/v/fy4bVPKAYUg |archive-date=July 17, 2013}}<!-- Linked from later archives of spymuseum citation. -->
+{{refend}}
+
+{{Soviet Spies}}
+
+{{DEFAULTSORT:Pelton, Ronald}}
+[[Category:1941 births]]
+[[Category:2022 deaths]]
+[[Category:American people convicted of spying for the Soviet Union]]
+[[Category:American prisoners sentenced to life imprisonment]]
+[[Category:Analysts of the National Security Agency]]
+[[Category:People convicted under the Espionage Act of 1917]]
+[[Category:United States Air Force airmen]]
+[[Category:People from Benton Harbor, Michigan]]
+[[Category:Military personnel from Berrien County, Michigan]]
+[[Category:Prisoners sentenced to life imprisonment by the United States federal government]]
+[[Category:People paroled from life sentence]]

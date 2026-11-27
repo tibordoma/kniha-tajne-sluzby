@@ -1,0 +1,88 @@
+{{Short description|Covert mission}}
+{{Coord|57.6|155.7|display=title}}
+{{Use American English|date=January 2026}}
+{{Use mdy dates|date=January 2026}}
+{{Location map|Russia Kamchatka Krai
+|border     = 1
+|caption    = Location of the Ivy Bells cable tap, off the [[Kamchatka Peninsula]]
+|relief     = yes
+|label      = Ivy Bells cable tap
+|lat_deg    = 57.6
+|lon_deg    = 155.7
+}}
+'''Operation Ivy Bells'''  was a 1971 joint [[United States Navy]], [[Central Intelligence Agency]] (CIA), and [[National Security Agency]] (NSA) mission whose objective was to place [[Telephone tapping|wire tap]]s on [[Soviet Union|Soviet]] [[Submarine communications cable|underwater communication lines]] during the [[Cold War]].<ref name="Hoffman2010"/>
+
+The operation was discovered by the Soviet Union in 1980, when NSA analyst [[Ronald Pelton]] defected and revealed the existence of the program.
+
+==Background==
+During the Cold War, the [[United States]] wanted to learn more about Soviet [[submarine]] and missile technology, specifically [[Intercontinental ballistic missile|ICBM]] test and [[Pre-emptive nuclear strike|nuclear first strike]] capability.
+
+In the early 1970s the U.S. government learned of the existence of an undersea communications cable in the [[Sea of Okhotsk]], which connected the major Soviet Pacific Fleet naval base at [[Petropavlovsk-Kamchatsky|Petropavlovsk]] on the [[Kamchatka Peninsula]] to the Soviet [[Pacific Fleet (Russia)|Pacific Fleet]]'s mainland headquarters at [[Vladivostok]].<ref name="SontagDrew2000" />{{rp|172}} At the time, the Sea of Okhotsk was claimed by the [[Soviet Union]] as [[territorial waters]], and was strictly off limits to foreign vessels, and the Soviet Navy had installed a network of sound detection devices along the seabed to detect intruders. The area also saw numerous surface and subsurface naval exercises.
+
+== Installation ==
+{{refimprove section|date=June 2015}}
+Despite these obstacles, the potential for an intelligence coup was considered too great to ignore, and in October 1971, the United States sent the purpose-modified submarine {{USS|Halibut|SSGN-587|6}} deep into the [[Sea of Okhotsk]]. Funds for the project were diverted secretly from the [[deep-submergence rescue vehicle]] (DSRV) program, and the modified submarines were shown with fake DSRV simulators attached to them. These were early [[Diving chamber|diver lockouts]]. US Navy Divers working from ''Halibut'' found the cable in {{convert|400|ft}} of water and installed a {{convert|20|ft|adj=on}} long device, which wrapped around the cable without piercing its casing and recorded all communications made over it. The large recording device was designed to detach if the cable was raised for repair.
+
+The tapping of the Soviet naval cable was so secret that most sailors involved did not have the [[security clearance]] needed to know about it. A cover story was thus created to disguise the actual mission: it was claimed that the spy submarines were sent to the Soviet naval range in the Sea of Okhotsk to recover the Soviet {{ship|SS-N-12|Sandbox||6}} supersonic anti-ship missile (AShM) debris so that countermeasures could be developed.
+
+Although created as a cover story, this mission was actually carried out with great success: U.S. Navy divers recovered all of the SS-N-12 debris, with the largest debris no larger than {{convert|6|in|spell=in||}}, and a total of more than two million pieces. The debris was taken to the U.S. and reconstructed at the [[United States Naval Research Laboratory|U.S. Naval Research Laboratory]]. Based on these pieces, at least one sample was [[reverse engineered]]. It was discovered that the SS-N-12 AShM was guided by radar only, and the infrared guidance previously suspected did not exist.<ref>{{cite book|last1 = Sontag|first1 = S.|last2 = Drew|first2 = C.|last3 = Drew|first3 = A. L.|display-authors = 1|date = 1999|title = Blind Man's Bluff: The Untold Story of American Submarine Espionage|url = https://archive.org/details/blindmansbluffun00sont|url-access = registration|location = New York|publisher = [[HarperCollins]]|page = [https://archive.org/details/blindmansbluffun00sont/page/188 188]|isbn = 9780061030048}}</ref>
+
+==Use==
+Each month, divers retrieved the recordings and installed a new set of tapes. The recordings were then delivered to the NSA for processing and dissemination to other U.S. intelligence agencies. The first tapes recorded revealed that the Soviets were so sure of the cable's security that the majority of the conversations made over it were unencrypted. The eavesdropping on the traffic between senior Soviet officers provided invaluable information on naval operations at [[Petropavlovsk-Kamchatsky|Petropavlovsk]], the [[Pacific Fleet (Russia)|Pacific Fleet's]] primary nuclear submarine base, home to [[Yankee-class submarine|Yankee]] and [[Delta-class submarine|Delta]] class nuclear-powered ballistic missile submarines.<ref name=SontagDrew2000 />{{rp|188}}
+
+Eventually, more taps were installed on Soviet lines in other parts of the world, with more advanced instruments built by [[American Telephone & Telegraph|AT&T]]'s [[Bell Laboratories]] that were [[radioisotope thermoelectric generator]]-powered and could store a year's worth of data.<ref name=SontagDrew2000 />{{rp|189}} Other submarines were used for this role, including {{USS|Parche|SSN-683}}, {{USS|Richard B. Russell|SSN-687}}, and {{USS|Seawolf|SSN-575}}. ''Seawolf'' was almost lost during one of these missions—she was stranded on the bottom after a storm and almost had to use her self-destruct charges to scuttle the ship with her crew.<ref name="friedman1994" />
+
+==Compromise==
+
+This operation was compromised by [[Ronald Pelton]], a 44-year-old veteran of the NSA, who was fluent in Russian. At the time, Pelton was $65,000 (${{inflation|US|65000|1980|fmt=c|r=-3}} today) in debt, and had filed for [[personal bankruptcy]] just three months before he resigned.  With only a few hundred dollars in the bank, Pelton walked into the Soviet embassy in [[Washington, D.C.]] in January 1980, and offered to sell what he knew to the [[KGB]] for money.
+
+No documents were passed from Pelton to the Soviets, as he had an extremely good memory: he reportedly received $35,000 from the KGB for the intelligence he provided from 1980 to 1983, and for the intelligence on the Operation Ivy Bells, the KGB gave him $5,000. The Soviets did not immediately take any action on this information; however, in 1981, surveillance satellites showed Soviet warships, including a salvage vessel, anchored over the site of the tap in the Sea of Okhotsk. [[USS Parche (SSN-683)|USS ''Parche'' (SSN-683)]] was dispatched to recover the device, but the American divers were unable to find it and it was concluded that the Soviets had taken it. In July 1985, [[Vitaly Yurchenko]], a KGB colonel who was Pelton's initial contact in Washington, D.C., defected to the United States and provided the information that eventually led to Pelton's arrest.<ref name="Hoffman2010" />
+
+{{asof|1999}}, the recording device captured by the Soviets was on public display at the [[Museum of the Great Patriotic War, Moscow|Great Patriotic War museum]] in [[Moscow]].<ref name="cambell1999" />
+
+==See also==
+* [[Espionage Act of 1917]] - The law under which Pelton was prosecuted.
+* [[NSA fiber-optic tapping]]
+
+==References==
+{{Reflist|refs=
+<ref name="Hoffman2010">{{cite book|author=David Hoffman|title=The Dead Hand: The Untold Story of the Cold War Arms Race and Its Dangerous Legacy|url=https://books.google.com/books?id=zR8DHu5A55YC&pg=PA200|access-date=20 April 2013|date=3 August 2010|publisher=Knopf Doubleday Publishing Group|isbn=978-0-307-38784-4|pages=200}}</ref>
+<ref name="SontagDrew2000">{{cite book|author1=Sherry Sontag|author2=Christopher Drew|title=Blind Man's Bluff: The Untold Story of American Submarine Espionage|url=https://books.google.com/books?id=HuxqngJNroMC|access-date=20 April 2013|date=3 October 2000|publisher=HarperCollins|isbn=978-0-06-097771-9}}</ref>
+<ref name="friedman1994">{{cite book|author=Norman Friedman|title=U.S. Submarines Since 1945: An Illustrated Design History|url=https://books.google.com/books?id=OJLiSJ1w6IYC&pg=PA98|access-date=20 April 2013|year=1994|publisher=Naval Institute Press|location=Annapolis, Md.|isbn=978-1-55750-260-5|page=98 |via=Google Books}}</ref>
+<ref name=cambell1999>{{cite web|last=Campbell|first=Duncan|title=Interception Capabilities 2000|url=https://fas.org/irp/eprint/ic2000/ic2000.htm#N_32_|work=www.fas.org|publisher=Federation of American Scientists|access-date=21 April 2013|date=April 1999|archive-date=25 March 2013|archive-url=https://web.archive.org/web/20130325092029/http://www.fas.org/irp/eprint/ic2000/ic2000.htm#N_32_|url-status=live}}</ref>
+}}
+
+==Further reading==
+* {{cite book|author1=Sherry Sontag|author2=Christopher Drew|title=[[Blind Man's Bluff: The Untold Story of American Submarine Espionage]]|date=3 October 2000|publisher=HarperCollins|isbn=978-0-06-097771-9}} Covers this incident and also includes a description of the [[Walker spy ring]] role in its dangerous compromise of technical secrets of some of the tactical capabilities of U.S. Navy nuclear submarines and critical covert intelligence gathering operations during the Cold War.
+* {{cite book|author=Roger C. Dunham|title=Spy Sub: Top-Secret Mission to the Bottom of the Pacific|url=https://books.google.com/books?id=KpTU_hW2icgC|access-date=20 April 2013|date=1 June 1997|publisher=Onyx|isbn=978-0-451-40797-9}}
+* {{cite book|author1=W. Craig Reed|title=[[Red November: Inside the Secret U.S.-Soviet Submarine War]]|date=4 May 2010|publisher=William Morrow & Company |isbn=978-0-06-180676-6}}
+* Robert Williscroft (23 September 2014) ''Operation Ivy Bells''.  Starman Press. {{ISBN|978-0982166277}} (a novel by one who was there.)
+* {{cite journal |first=Caitlin |last=Morris |title=Operation Ivy Bells: Lessons learned from an 'intelligence success' |journal=Journal of the Australian Institute of Professional Intelligence Officers |volume=20 |issue=3 |year=2012 |pages=17–29 |url=https://search.informit.com.au/documentSummary;dn=296641032846275;res=IELHSS }}
+
+==External links==
+* [http://www.randomhouse.com/features/spybook/spy/961219.html "Spy Book Fact of the Day: Ivy Bells"] from the ''Spy Book: The Encyclopedia of Espionage'' promotional site at [[Random House]]
+* [https://web.archive.org/web/20101207163630/http://www.specialoperations.com/Operations/ivybells.html "Operation Ivy Bells Sea of Okhotsk, Russia, 1970s-1981"] at ''Special Operations.com''
+* [https://web.archive.org/web/20140320042056/http://www.harpercollins.com/books/Red-November-W-Craig-Reed/?isbn=9780061806766 Red November, Inside the Secret U.S. Soviet Submarine War]
+
+<!-- although "CIA Ops" is in "Cold War" categ, this is wrong and must be fixed -->
+
+{{Cold War}}
+{{Soviet Union–United States relations|state=collapsed}}
+
+[[Category:American organizations established in 1971]]
+[[Category:1971 in the Soviet Union]]
+[[Category:1981 disestablishments in the United States]]
+[[Category:1981 in the Soviet Union]]
+[[Category:Non-combat military operations involving the United States|Ivy Bells]]
+[[Category:Soviet Union–United States military relations]]
+[[Category:National Security Agency operations|Ivy Bells]]
+[[Category:United States espionage scandals and incidents|Ivy Bells]]
+[[Category:Sea of Okhotsk]]
+[[Category:Signals intelligence]]
+[[Category:Cold War espionage|Ivy Bells]]
+[[Category:History of telecommunications]]
+[[Category:1981 in international relations]]
+[[Category:1970 in international relations]]
+[[Category:1971 in international relations]]
+[[Category:Clandestine operations]]
+[[Category:Espionage in the Soviet Union]]

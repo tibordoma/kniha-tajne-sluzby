@@ -1,0 +1,192 @@
+{{Short description|1984 thriller novel by Tom Clancy}}
+{{About|the 1984 novel|the film of the same name|The Hunt for Red October (film){{!}}''The Hunt for Red October'' (film)|other uses|The Hunt for Red October (disambiguation)}}
+{{Use American English|date=April 2026}}
+{{Use mdy dates|date=June 2020}}
+{{Infobox book
+| italic_title      = <!--(see above)-->
+| name              = The Hunt for Red October
+| image             = HuntForRedOctober.JPG
+| caption           = First edition cover
+| author            = [[Tom Clancy]]
+| audio_read_by     = 
+| publication_place = United States
+| language          = English
+| series            = Jack Ryan
+| release_number    = 1
+| genre             = {{flatlist|
+* [[Techno-thriller]]
+* [[Military fiction]]
+* [[Spy fiction]]
+* [[Historical fiction]]
+}}
+| publisher         = [[Naval Institute Press]]
+| publication_date  = October 1, 1984
+| media_type        = Print ([[hardcover]], [[paperback]])
+| pages             = 387
+| isbn              = 0870212850
+| followed_by       = [[Patriot Games]]
+}}
+
+'''''The Hunt for Red October''''' is the debut novel by American author [[Tom Clancy]], first published on October 1, 1984, by the [[Naval Institute Press]]. It depicts [[Soviet Union|Soviet]] submarine captain Marko Ramius as he seemingly goes rogue with his country's cutting-edge nuclear [[ballistic missile submarine]] ''Red October'', and marks the first appearance of Clancy's most popular fictional character, [[Jack Ryan (character)|Jack Ryan]], an analyst working for the [[Central Intelligence Agency]], as he must prove his theory that Ramius plans to defect to the United States.
+
+''The Hunt for Red October'' launched Clancy's career as a novelist, especially after US President [[Ronald Reagan]] remarked that he had enjoyed reading the book.<ref>{{cite web |last=Schwab |first=Nikki |title=Ronald Reagan Responsible For Tom Clancy's Rise |url=https://www.usnews.com/news/blogs/washington-whispers/2013/10/02/ronald-reagan-responsible-for-tom-clancys-rise |website=U.S. News |access-date=28 July 2018}}</ref> A [[The Hunt for Red October (film)|film adaptation]] was released on March 2, 1990 by [[Paramount Pictures]],<ref>{{Cite AV media |url=https://www.imdb.com/title/tt0099810/releaseinfo/ |title=The Hunt for Red October (1990) - Release info - IMDb |language=en-US |access-date=2025-01-11 |via=www.imdb.com}}</ref> and several [[Computer game|computer]] and [[video game]]s based on the book have been developed. The book was instrumental in bringing the book genre of [[techno-thriller]] into the mainstream.
+
+==Plot==
+During the [[Cold War]], [[Soviet Navy]] submarine commander Marko Ramius plans to [[Defection|defect]] to the United States with the {{sclass2|Typhoon|submarine|0}} ballistic missile submarine ''Red October''. It is equipped with a [[magnetohydrodynamic drive|"caterpillar drive"]], a cutting-edge silent propulsion system that makes audio detection by [[passive sonar]] difficult and enables the submarine to sneak its way into American territorial waters and launch [[nuclear missiles]] with little to no warning. As the sub leaves the shipyard at [[Russian Shipyard Number 10|Polyarny]], Ramius kills his [[Political commissar|political officer]] to ensure that he will not interfere. Ramius was ordered to conduct military exercises with Soviet {{sclass2|Alfa|submarine|0}} attack submarine ''[[Vladimir Konovalov|V. K. Konovalov]]'', commanded by his former student Viktor Tupolev, to test the effectiveness of the caterpillar drive. Instead, he plots a course for the North American coast, falsely informing the crew that they will be proceeding undetected to Cuba. Before sailing, Ramius sends a letter to Admiral Yuri Padorin stating his intention to defect to the United States and to give them ''Red October''; the [[Soviet Northern Fleet]] then sails out to sink ''Red October'' under the pretext of a search and rescue mission.
+
+''Red October'' passes near {{USS|Dallas|SSN-700|6}}, a {{Sclass|Los Angeles|submarine|2}} under the command of Bart Mancuso, which is patrolling the entrance of a route used by Soviet submarines in the [[Mid-Atlantic Ridge|Reykjanes Ridge]] off Iceland. ''Dallas''{{'}}s sonar operator hears the sound of the stealth drive, and, though he does not initially identify it as a submarine, comes to realize that it is the sound of a new propulsion system. After losing ''Red October'' in the underwater route, ''Dallas'' heads to the end of the route in hopes of reacquiring the ship when it emerges.
+
+At the same time, Jack Ryan, an analyst with the [[Central Intelligence Agency]] working in London as the CIA's liaison with the British [[MI6|Secret Intelligence Service]], returns to the United States to deliver secret photos of the new submarine. After conferring with submarine expert Skip Tyler, Ryan determines that the submarine's new construction variations house a stealth drive. Soon thereafter, the CIA's leadership receives word from a highly-placed Soviet agent [[The Cardinal of the Kremlin|CARDINAL]] informing them of Ramius' letter to Padorin and his intention to hand ''Red October'' over to the US. Due to a limited number of aircraft carriers in the northern Atlantic Ocean at that time, the United States enlists the aid of the [[Royal Navy]] in the search for ''Red October'', and Ryan is sent to the carrier {{HMS|Invincible|R05|6}} to coordinate their efforts.
+
+With the Soviet fleet stretched out along the American coast searching for ''Red October'', tensions between the US/UK and USSR fleets begin to mount. An Alfa-class submarine is lost when it sinks following a reactor meltdown while racing to the American coast, while two US [[Grumman F-14 Tomcat|F-14 Tomcats]]' attempt to scare a squadron of Soviet fighter jets with [[sonic boom]]s results in the Soviets accidentally firing missiles at the American aircraft. On board ''Red October'', tension also begins to mount with the crew after evidence is found of a [[sabotage|saboteur]] damaging the nuclear reactor and vital safety equipment. Ramius and his senior officers blame the sabotage on American spies who must have boarded the ship while it was in port. In [[Washington, D.C.]], the Soviet [[ambassador]] makes repeated trips to the [[White House]] to consult with the [[President of the United States|president of the United States]] about his fleet's search for their "missing" submarine, while one of the deputy directors of the CIA meets with a member of the [[United States Senate Select Committee on Intelligence|Senate Intelligence Committee]], who is inquiring about the Soviet presence. The deputy director [[Disinformation|falsely]] tells the senator the CIA has received classified information from [[Israel]] that states covert [[Poland|Polish]] intelligence agents operating at the Polyarny shipyards replaced the original orders onboard the ship, and faked the letter to Padorin to make it appear that Ramius was defecting. The senator repeats the story to his aide, an undercover Soviet [[Mole (espionage)|mole]] who is arrested shortly after relaying the information to his [[Agent handling|handler]].
+
+Meanwhile, Skip Tyler works with [[the Pentagon]] to develop a plan that would allow the United States to keep ''Red October'' without the Soviet Union knowing they have it. ''Dallas'' and ''Invincible'' locate ''Red October'', and, after making contact via Morse code, the three ships head to a designated spot to rendezvous with the decommissioned US ballistic missile submarine {{USS|Ethan Allen|SSBN-608|6}}. A helicopter carrying Russian-speaking US military officers is dispatched to meet with Ramius and carry out the covert plan, but it crashes into the ocean, killing all onboard. As a result, Ryan, along with Owen Williams, a Russian-speaking British [[Lieutenant]], is ordered by the president to board ''Red October'' and execute the plan instead.
+
+After Ramius fakes an even bigger reactor accident, Ryan and the US Navy evacuate ''Red October''{{'}}s crew using a [[deep-submergence rescue vehicle|DSRV rescue submarine]]. Ramius and his officers stay behind, claiming that they plan to [[scuttling|scuttle]] the submarine to prevent it from getting into the hands of the Americans. With the crew removed, Ramius and his officers formally request to defect, which Igor Loginov, an undercover [[GRU (Soviet Union)|GRU]] officer disguised as a cook who has secretly remained onboard, overhears. As ''Red October'' covertly moves out of the area and ''Ethan Allen'' is blown up in its place, Loginov fatally shoots Soviet [[Captain Lieutenant]] Kamarov and critically wounds Williams before attempting to rig one of the ship's missiles to explode. Ryan and Ramius attempt to stop him, resulting in a firefight, with Ramius being wounded and Ryan killing Loginov. Not knowing what booby traps Loginov has set on the missile, the area is cleared, and the missile is ejected into the sea.
+
+With the ship secure, Mancuso and a handful of ''Dallas'' crewmembers are brought onboard ''Red October'', while a doctor is flown in to treat Williams and Ramius. Ryan asks Mancuso to remove a depth gauge from the control panel of the ship, and ''Red October'' is escorted by ''Dallas'' and another submarine to hide in [[Pamlico Sound]] off [[North Carolina]]. The Soviet ambassador is informed by the White House that ''Red October'' had been found and most of the crew removed before it was unfortunately destroyed in a reactor meltdown. A Soviet agent is dispatched to board a US salvage craft to inspect the wreckage, where it "finds" the removed depth gauge as well as the ejected missile. Convinced ''Red October'' has been destroyed, the majority of the Soviet fleet is ordered home, with several Alfa-class submarines ordered to secretly remain behind to gather intelligence by spying on the American fleet.
+
+In the Soviet Union, the [[Politburo of the Communist Party of the Soviet Union|Politburo]] is informed that their American spy had learned the letter sent to Padorin was fake and the orders onboard the ship were changed without his knowledge, and the KGB is tasked to investigate whether Marko Ramius was a true defector or a loyal patriot. Several agents are sent on the flight to retrieve the rescued crew members, all of whom report when questioned that Ramius was a loyal Soviet captain who was outraged by the sabotage done to their ship and adamant he would not let the Americans have ''Red October''.
+
+After waiting two days for the Soviet fleet to clear the area, ''Dallas'' and the other American submarine begin escorting ''Red October'' to [[Norfolk, Virginia]]. ''Konovalov'', having been ordered to remain behind, happens upon them and begins to monitor them, initially believing it to be an American {{Sclass|Ohio|submarine|0}}. Based on its acoustic signature, Tupolev realizes that it is ''Red October,'' and gives the order to attack it, damaging it with a successful torpedo strike. The [[rules of engagement]] prevent the American submarines from firing on the Soviets unless they are fired upon first, leaving ''Red October'' to fight off the enemy submarine on its own despite having no torpedomen onboard. After blocking another torpedo attack by deliberately running into the torpedo before it had time to arm, ''Red October'' sinks ''Konovalov'' by ramming into it, killing Tupolev and his crew.
+
+The Americans escort ''Red October'' into [[dry dock]] in [[Norfolk, Virginia]], where it is analyzed by US military intelligence. Ramius and his crew are taken to a CIA [[safehouse]] and are given new identities, beginning their settlement into American lives. Ryan is commended and debriefed by his superiors and returns to his posting in [[London]].
+
+==Characters==
+
+===The Soviets===
+* [[Captain 1st rank]] '''Marko Aleksandrovich Ramius''': Soviet submarine captain who commands the ''Red October'', the [[Soviet Navy]]'s newest ballistic missile submarine. His decision to defect was spurred by personal factors. His wife, Natalia, had died at the hands of an intoxicated and incompetent doctor; however, the doctor escaped punishment because he was the son of a Politburo member. Natalia's untimely death, combined with Ramius's long-standing disillusionment with the callousness of Soviet rule and his fear of ''Red October''{{'}}s destabilizing effect on world affairs, exhausts his tolerance for the failings of the Soviet system.
+* [[Captain 2nd rank]] '''Viktor Aleksievich Tupolev''': Commanding officer of the {{sclass2|Alfa|submarine|0}} attack submarine ''[[Vladimir Konovalov|V. K. Konovalov]]'' and Ramius's former student.
+* Captain 2nd rank '''Vasily Borodin''': Executive officer of ''Red October''
+* Captain Lieutenant '''Gregoriy Kamarov''': Navigator of ''Red October''
+* Dr. '''Yevgeni Konstantinovich Petrov''': ''Red October''{{'}}s medical officer
+* '''Igor Loginov''': [[GRU (Soviet Union)|GRU]] intelligence officer, on duty aboard the ''Red October'' as a cook in order to prevent the defection or capture of the vessel
+* '''Alexei Arbatov''': Soviet ambassador to the United States
+* Captain 2nd rank '''Ivan Yurievich Putin''': [[Political commissar|Political officer]] (''zampolit'') aboard the ''Red October''. Killed by Ramius so that he will not interfere with his defection.
+* Admiral '''Yuri Ilyich Padorin''': Chief political officer for the Soviet Navy, Ramius's uncle-in-law and mentor
+
+===The Americans and the British===
+* Dr. '''[[Jack Ryan (character)|John Patrick "Jack" Ryan]]''': [[Central Intelligence Agency]] liaison to the [[Secret Intelligence Service]]; [[United States Marine Corps|former Marine]] lieutenant
+* Commander '''Bartolomeo Vito "Bart" Mancuso''', USN: Commanding officer of the {{Sclass|Los Angeles|submarine|2}} {{USS|Dallas|SSN-700|6}}
+* Sonar Technician 1st Class '''Ronald "Jonesy" Jones''', USN: Sonarman aboard ''Dallas'' who first identifies ''Red October'' and its silent drive.
+* Vice-Admiral '''John White, 8th Earl of Weston''': [[British Royal Navy]] officer commanding the aircraft carrier {{HMS|Invincible|R05|6}}; also a personal friend of Ryan.
+* Lieutenant '''Owen Williams''', RN British Royal Navy lieutenant serving aboard ''Invincible'' who accompanies Ryan to ''Red October'' because of his Russian language skills.
+* '''Oliver Wendell "Skip" Tyler''': Instructor at the [[United States Naval Academy]] in [[Annapolis, Maryland]] who does consulting work for the US Navy. A former naval officer, he was tasked by Ryan with identifying the construction variations in ''Red October'', which he determines to be housing a new, silent propulsion system.
+* Commander '''Robert Jefferson "Robby" Jackson''', USN: Commanding officer of [[Squadron (aviation)|Fighter Squadron]] VF-41 out of the [[aircraft carrier]] {{USS|John F. Kennedy|CV-67|6}}
+* Dr. '''Jeffrey Pelt''': [[National Security Advisor (United States)|National Security Advisor]] to the US President
+* Rear Admiral '''Charlie Davenport''': [[Director of Naval Intelligence, U.S. Navy]]
+* '''Arthur Moore''': [[Director of Central Intelligence]]
+* Vice Admiral '''James Greer''', USN: CIA Deputy Director (Intelligence)
+* '''Robert Ritter''': CIA Deputy Director (Operations)
+==Themes==
+''The Hunt for Red October'' introduced Tom Clancy's writing style, which included technical details about weaponry, submarines, espionage, and the military. The accurate nature of Clancy's writing was well known among the American military such that Clancy remarked in a 1986 interview: "When I met Navy Secretary [[John Lehman]] last year, the first thing he asked me about the book was, 'Who the hell cleared it?{{' "}}<ref>{{cite news |last=Bosman |first=Julie |title=Tom Clancy, Best-Selling Master of Military Thrillers, Dies at 66 |url=https://www.nytimes.com/2013/10/03/books/tom-clancy-best-selling-novelist-of-military-thrillers-dies-at-66.html?_r=0 |newspaper=The New York Times |access-date=21 Feb 2022|date=2013-10-03}}</ref>
+
+The novel shares elements with [[James Clavell]]'s works, particularly ''[[Shōgun (novel)|Shōgun]]'' (1975) and ''[[Noble House (book)|Noble House]]'' (1981), where political power is used instead of physical confrontation with an enemy. Clancy portrays the Soviets, especially Captain Ramius, sympathetically, and most characters are understandable in their actions and fears, while at the same time comparing and contrasting their philosophies and values against their American counterparts, who in turn are shown as more competent in their profession, this being explained by the US Navy being better equipped and trained than the Soviet sailors who are mostly conscripts.
+
+In the novel, the US and its service personnel are unmistakably the "good guys". The central theme of the US being flawed, but ultimately a force for good and hope in the world is something the author would explore more in his later novels. However, unlike ''The Hunt For Red October'', these later novels often include negative American characters, motivated by power or greed.
+
+In addition, ''The Hunt for Red October'' is considered a coming-of-age story regarding the main character Jack Ryan. However, instead of running away from responsibilities, a theme common in contemporary American literature, Clancy subverts the convention by having Ryan rushing toward the burdens of the adult world. Moreover, the book introduced Jack Ryan as a new archetype of the American hero – an everyman who uses his prior knowledge instead of physical power in solving a particular crisis.<ref>{{cite book |last=Greenberg |first=Martin H. |title=The Tom Clancy Companion |pages=6–11 |edition=Revised}}</ref>
+
+==Development==
+From a young age, Clancy was an avid reader of naval history and sea exploration but was later rejected from serving in the military because of his poor eyesight. Since graduating from high school and eventually earning an English major, he had always wanted to write a novel. He eventually worked as an insurance agent for a small business owned by his then-wife's family.<ref>{{cite web |title=PW Interviews Tom Clancy |url=https://www.publishersweekly.com/pw/by-topic/authors/interviews/article/59383-pw-interviews-tom-clancy.html |website=Publishers Weekly |access-date=3 August 2018}}</ref>
+
+In his spare time, Clancy started working on ''The Hunt for Red October'' on November 11, 1982, and finished it four months later on February 23, 1983.<ref>{{cite book |title=The Tom Clancy Companion |pages=3 |edition=Revised}}</ref> Clancy consulted technical manuals, discussions with former submariners and books like [[Norman Polmar]]'s ''Guide to the Soviet Navy'' and ''Combat Fleets of the World'' to maintain accuracy in describing Soviet submarines.<ref>{{cite news |last=McDowell |first=Edwin |title=AUTHOR OF 'RED OCTOBER' STIRS UP A 'RED STORM' |url=https://www.nytimes.com/1986/08/12/books/author-of-red-october-stirs-up-a-red-storm.html |newspaper=The New York Times |date=August 12, 1986 |access-date=3 August 2018}}</ref>
+
+He then submitted the first draft of the novel to the Naval Institute Press, where he previously wrote an article on the [[LGM-118 Peacekeeper|MX missile]] for their magazine ''Proceedings of the U.S. Naval Institute''.<ref>{{cite web |last1=Haglund |first1=David |title=How the Hunt for Red October Movie Revealed Classified Information About U.S. Submarines |url=http://www.slate.com/blogs/browbeat/2013/10/02/the_hunt_for_red_october_movie_revealed_classified_information_about_u_s.html |website=Slate.com |date=October 2, 2013 |access-date=3 August 2018}}</ref> Three weeks later, the publication company returned his manuscript, along with a request to cut about a hundred pages' worth of numerous technical details. After fixing his work, Clancy then sold ''The Hunt for Red October'' to the Naval Institute Press for a modest sum of $5,000.<ref>{{cite news |last=Kaltenbach |first=Chris |title=Clancy invented 'techno-thriller,' reflected Cold War fears |url=https://www.baltimoresun.com/2013/10/02/clancy-invented-techno-thriller-reflected-cold-war-fears/ |archive-url=https://web.archive.org/web/20250824070523/https://www.baltimoresun.com/2013/10/02/clancy-invented-techno-thriller-reflected-cold-war-fears/ |url-status=live |archive-date=August 24, 2025 |newspaper=[[The Baltimore Sun]] |url-access=subscription |access-date=3 August 2018 }}</ref>
+
+Having recently decided to publish fiction, the publication company made Clancy's work their first published novel. Editor Deborah Grosvenor later recalled convincing the publishers: "I think we have a potential best-seller here, and if we don't grab this thing, somebody else would." She believed Clancy had an "innate storytelling ability, and his characters had this very witty dialogue".<ref>{{Cite news |url=https://www.nytimes.com/2013/10/03/books/tom-clancy-best-selling-novelist-of-military-thrillers-dies-at-66.html|title=Tom Clancy, Best-Selling Master of Military Thrillers, Dies at 66 (Published 2013)|first=Julie|last=Bosman|date=October 2, 2013 |newspaper=NYTimes.com}}</ref>
+
+==Theories about source of the story==
+The 2005 book ''The Last Sentry: Valery Sablin and the True Hunt for Red October'' by Gregory D Young and Nate Braden suggests that the novel was based on the [[Valery Sablin|mutiny]] of the {{ship|soviet frigate|Storozhevoy}} in 1975.<ref>{{cite book|title=The Last Sentry: Valery Sablin and the True Hunt for Red October|author1=Gregory D. Young|author2=Nate Braden|publisher=[[Naval Institute Press]]|date=15 June 2005|isbn=9781591149927}}</ref> While Clancy was researching the mutiny, he read Young's master thesis about the incident. Clancy wrote to Young asking for a reference copy and permission to quote the thesis in the novel he was drafting. Clancy outlines ''The Hunt for Red October'' in considerable detail and concludes by asking Young for other reliable naval reference books.<ref>Clancy, Tom. [https://www.documentcloud.org/documents/25193436-tom_clancy_1982_letter_to_gregory_d_young Letter to Lt. Gregory D. Young USN]. November 12, 1982.</ref>
+
+The 2020 [[Muse Entertainment]] documentary ''The Real Hunt for Red October'' claims that the story of Red October is based on the loss of [[Soviet submarine K-129 (1960)|Soviet submarine K-129]], which was lost in 1968, and recovered by 1974's [[Project Azorian]].<ref>{{cite AV media |date= 2021|title=The Real Hunt for Red October |type=Television production |language= English |publisher=[[Muse Entertainment]]}}</ref>
+
+The 1976 defection of [[Viktor Belenko]] flying his MiG-25P "Foxbat" aircraft from the Soviet Union to Japan may also have influenced the work.<ref>{{cite web | url=https://theaviationist.com/2018/09/06/the-daring-defection-of-the-secret-soviet-super-fighter/ | title=The Daring Defection of the Secret Soviet Super Fighter | date=September 6, 2018 }}</ref>
+
+==Reception==
+
+===Critical===
+The book received critical acclaim, especially from the American government. U.S. President [[Ronald Reagan]] had pronounced the book, which was given to him as a Christmas gift, as "the perfect yarn" and "unputdownable"; his endorsement eventually boosted the novel's sales and solidified Clancy's reputation as a bestselling author.<ref>{{cite web |url=http://www.moria.co.nz/sf/redoctober.htm |title=The Hunt for Red October |access-date=2005-11-27 |archive-url=https://web.archive.org/web/20040609104403/http://www.moria.co.nz/sf/redoctober.htm |archive-date=June 9, 2004 }}</ref><ref>{{cite news |url=https://www.nytimes.com/1986/07/27/books/virtuous-men-and-perfect-weapons.html?&pagewanted=all |title=VIRTUOUS MEN AND PERFECT WEAPONS |date=27 July 1986 |author=Robert Lekachman |newspaper=[[The New York Times]] }}</ref> Regarding the reception, Clancy remarked: "I was thunderstruck, dumbfounded, bowled over, amazed. But I wasn't surprised."<ref>{{cite web | last=Mutter | first=John | title=PW Interviews Tom Clancy | website=PublishersWeekly.com | date=1986-08-08 | url=https://www.publishersweekly.com/pw/by-topic/authors/interviews/article/59383-pw-interviews-tom-clancy.html | access-date=2021-01-30}}</ref> Many members of the [[White House]] were fans of the book.<ref>{{cite web |last1=Merry |first1=Ronald W. |title=Tom Clancy and Ronald Reagan |url=https://nationalinterest.org/commentary/tom-clancy-ronald-reagan-9178 |website=The National Interest |date=October 3, 2013 |access-date=3 August 2018}}</ref>
+
+''The Hunt for Red October'' was also popular among the military. On a 1985 visit to {{USS|Hyman G. Rickover|SSN-709|6}}, Clancy discovered 26 copies of the novel among the crew.<ref>{{Cite news |url=https://www.nytimes.com/1986/08/12/books/author-of-red-october-stirs-up-a-red-storm.html|title=AUTHOR OF 'RED OCTOBER' STIRS UP A 'RED STORM' (Published 1986)|first=Edwin |last=McDowell|date=August 12, 1986|newspaper=NYTimes.com}}</ref> Reid Beddow of ''[[The Washington Post]]'' praised it as "the most satisfactory novel of a sea chase since [[C. S. Forester]] perfected the form" and "a tremendously enjoyable and gripping novel of naval derring-do."<ref>{{cite news |title='The Hunt for Red October': The Washington Post's original review from 1984 |url=https://www.washingtonpost.com/entertainment/books/the-hunt-for-red-october-the-washington-postsoriginal-review-from-1984/2013/10/02/7f7292d6-2b76-11e3-97a3-ff2758228523_story.html?noredirect=on |newspaper=The Washington Post |access-date=3 August 2018}}</ref>
+
+===Commercial===
+Due to an extensive marketing campaign by the [[Naval Institute Press]] for their first published work of fiction, which was initially aimed at the military, the book sold 45,000 copies by March 1985. Clancy said in a 1991 interview: "I thought we'd sell maybe five thousand or ten thousand hardcovers and that would be the end of it. I never really thought about making money."<ref>{{cite book |title=The Tom Clancy Companion |page=53 |edition=Revised}}</ref>
+
+After Reagan's endorsement, ''The Hunt for Red October'' topped the national bestseller lists, particularly ''[[The New York Times]]''. It eventually sold more than 365,000 copies in hardcover. After securing the paperback rights to [[Berkley Books]] for $49,500, the novel sold another 4.3 million copies.<ref>{{cite news |date=1988-05-01 |last=Anderson |first=Patrick |title=KING OF THE 'TECHNO-THRILLER' |url=https://www.nytimes.com/1988/05/01/magazine/king-of-the-techno-thriller.html |newspaper=[[The New York Times]] |access-date=3 August 2018 }}</ref>
+
+==Adaptations==
+
+===Film===
+{{Main|The Hunt for Red October (film)}}
+
+The novel was adapted as a [[The Hunt for Red October (film)|feature film]], which was released in the United States on March 2, 1990. Captain Marko Ramius was played by [[Sean Connery]], while [[Alec Baldwin]] played Jack Ryan. It serves as the first entry in the [[Jack Ryan (film series)|Jack Ryan film series]], which would later follow a chronological order differing from the novels. The movie is a nearly faithful depiction of the novel even though there are many deviations, including ''Red October'' traveling up the [[Penobscot River]] in Maine to dry dock, the omission of the [[Royal Navy]] task force including Ryan's time aboard {{HMS|Invincible|R05|6}}, and the "caterpillar drive" being described as a [[magnetohydrodynamic drive]] system, essentially, "a jet engine for the water", rather than a drive powered by a series of mechanical impellers inside flow tunnels. Although in both the novel and movie, the caterpillar drive was supposed to be undetectably silent.
+
+The film received mainly positive reviews from critics, holding an 88% rating from [[Rotten Tomatoes]] based on 74 reviews.<ref>{{cite web |title=The Hunt for Red October (1990) |url=https://www.rottentomatoes.com/m/hunt_for_red_october |website=Rotten Tomatoes |access-date=4 August 2018}}</ref> The IMDb rating is 7.5 / 10. It was the sixth top-grossing film of the year, generating $122 million in North America and more than $200 million worldwide in box office.<ref>{{cite web| title = The Hunt for Red October| website = Box Office Mojo| url =http://www.boxofficemojo.com/movies/?id=huntforredoctober.htm| access-date = 2007-12-03}}</ref> In a 1991 interview, Clancy remarked of the film's success: "It was reasonably true to the spirit of the book, although the movie had a lot of technical errors in it and some changes in the story which I do not think is necessary. But you have to remember that the printed word and visual representation on the screen are two different art forms and they have very different roles."<ref>{{cite book |title=The Tom Clancy Companion |page=58 |edition=Revised}}</ref>
+
+===Games===
+{{Main|The Hunt for Red October (1987 video game)|The Hunt for Red October (console game)|The Hunt for Red October (1990 video game)|The Hunt for Red October (board game)}}
+
+The novel also became the basis for three computer, video, and console games. [[The Hunt for Red October (1987 video game)|One version]], a combination of a submarine simulator and strategy game, was released in 1987 and received positive reviews. [[The Hunt for Red October (1990 video game)|Another game based on the movie]] was released in 1990. The [[The Hunt for Red October (console game)|console game]] was released in 1991 for the [[Nintendo Entertainment System]] and later for the [[Game Boy]] and [[Super Nintendo Entertainment System]]. In addition, a board game ''[[The Hunt for Red October (board game)|The Hunt for Red October]]'', published in 1988 by [[TSR, Inc.]] became one of the all time bestselling wargames.<ref name="history">{{cite web| url=http://www.wizards.com/dnd/DnDArchives_History.asp| title=The History of TSR| publisher=Wizards of the Coast| access-date=2005-08-20| archive-url=https://web.archive.org/web/20080924195557/http://www.wizards.com/dnd/DnDArchives_History.asp| url-status=dead| archive-date=2008-09-24}}</ref>
+
+In late 2015, River Horse announced it had acquired the rights and intended to crowdfund another game based on the intellectual property.<ref>{{cite web | title=River Horse Snap Up Rights To Hunt For Red October – OnTableTop – Home of Beasts of War | website=OnTableTop – Home of Beasts of War – A World of Tabletop Wargaming | url=http://www.beastsofwar.com/the-hunt-for-red-october/river-horse-snap-rights-hunt-red-october/ | access-date=2021-01-30}}</ref><ref>{{Cite web |url=http://riverhorse.eu/our-games/the-hunt-for-red-october/ |title=The Hunt for Red October |access-date=September 17, 2017 |archive-date=September 18, 2017 |archive-url=https://web.archive.org/web/20170918064748/http://riverhorse.eu/our-games/the-hunt-for-red-october/ |url-status=dead }}</ref>
+
+==Legacy==
+''The Hunt for Red October'' popularized the book genre of [[techno-thriller]] into the mainstream. "Tom Clancy defined an era, not just of thrillers but of pop culture in general," said [[Jon Land]], an author and marketing chair for the [[International Thriller Writers]]. "No one encapsulated the mindset and mentality of the Reagan era more, as the Cold War was heating up for the last time and we were entering a new age of modern warfare. Clancy's books tapped into our fears and helped define our psyches, even as he reinvigorated the thriller genre by bringing millions of new readers into the fold."<ref>{{Cite news |url=https://www.baltimoresun.com/2013/10/02/clancy-invented-techno-thriller-reflected-cold-war-fears-2/|archive-url=https://web.archive.org/web/20251021070426/https://www.baltimoresun.com/2013/10/02/clancy-invented-techno-thriller-reflected-cold-war-fears-2/|url-status=live|archive-date=October 21, 2025|title=Clancy invented 'techno-thriller,' reflected Cold War fears |author=Chris Kaltenbach |url-access=subscription|newspaper=[[The Baltimore Sun]] }}</ref>
+
+On April 20, 2018, ''The Hunt for Red October'' was included in the list of 100 most-loved books in the U.S., compiled by [[PBS]] as part of their new series and multi-platform initiative ''The Great American Read''.<ref>{{cite web |title=THE GREAT AMERICAN READ, a New Multi-Platform PBS Series, Reveals List of America's 100 Favorite Novels |url=https://www.pbs.org/about/about-pbs/blogs/news/the-great-american-read-reveals-americas-100-favorite-novels/ |website=PBS.org |access-date=6 August 2018}}</ref><ref>{{cite web |title=Books – The Great American Read |url=https://www.pbs.org/the-great-american-read/books/#/book/Hunt%20for%20Red%20October%2C%20The |website=PBS.org |access-date=6 August 2018}}</ref>
+
+==See also==
+* [[Jonas Pleškys]]
+* [[Valery Sablin]]
+* [[Crazy Ivan]]
+* [[Simas Kudirka]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+{{Further|Tom Clancy#Further reading}}
+* Gallagher, Mark. ''Action figures: Men, action films, and contemporary adventure narratives'' (Springer, 2006).
+* Griffin, Benjamin. "The good guys win: Ronald Reagan, Tom Clancy, and the transformation of national security" (MA thesis, U of Texas, 2015).  [https://repositories.lib.utexas.edu/bitstream/handle/2152/32361/GRIFFIN-MASTERSREPORT-2015.pdf?sequence=1 online]
+* Hixson, Walter L. "''Red Storm Rising'': Tom Clancy Novels and the Cult of National Security." ''Diplomatic History'' 17.4 (1993): 599–614.
+* Outlaw, Leroy B. "Red Storm Rising-A Primer for a Future Conventional War in Central Europe"" (Army War College, 1988). [https://apps.dtic.mil/dtic/tr/fulltext/u2/a195010.pdf online] {{Webarchive|url=https://web.archive.org/web/20190706053510/https://apps.dtic.mil/dtic/tr/fulltext/u2/a195010.pdf |date=July 6, 2019 }}
+* Payne, Matthew Thomas. ''Playing war: Military video games after 9/11'' (NYU Press, 2016).
+* Terdoslavich, William. ''The Jack Ryan Agenda: Policy and Politics in the Novels of Tom Clancy: An Unauthorized Analysis'' (Macmillan, 2005). [https://www.amazon.com/Jack-Ryan-Agenda-Politics-Unauthorized/dp/0765312476/ excerpt]
+
+==External links==
+* [https://calhoun.nps.edu/handle/10945/20269 Thesis] Mutiny Thesis by CDR Gregory Young US Naval Postgraduate School March 1982.  Courtesy of the Dudley Knox Library.
+* [https://calhoun.nps.edu/bitstream/handle/10945/20269/mutinyonstorozhe00youn.pdf?sequence=1&isAllowed=y Thesis]. Mutiny Thesis by CDR Gregory Young US Naval Postgraduate School March 1982.  Tom Clancy gives thanks to CDR Young in the book.
+* [https://www.colorado.edu/polisci/last-sentry-true-story-inspired-hunt-red-october The Last Sentry]. The true story that inspired ''The Hunt for Red October''
+* [http://www.fedpo.com/BookDetail.php/TheHuntForRedOctober First Edition Points], photos of the first edition of ''The Hunt for Red October''
+
+{{Jack Ryan fiction}}
+{{Authority control}}
+
+{{DEFAULTSORT:Hunt For Red October, The}}
+[[Category:1984 debut novels]]
+[[Category:1984 American novels]]
+[[Category:1984 science fiction novels]]
+[[Category:American science fiction novels]]
+[[Category:American historical novels]]
+[[Category:American war novels]]
+[[Category:American thriller novels]]
+[[Category:American spy novels]]
+[[Category:Cold War spy novels]]
+[[Category:Techno-thriller novels]]
+[[Category:Speculative crime and thriller fiction novels]]
+[[Category:Novels set during the Cold War]]
+[[Category:Novels about rebels]]
+[[Category:Novels about submarine warfare]]
+[[Category:Fiction about mutinies]]
+[[Category:Fiction about aircraft carriers]]
+[[Category:Submarines in fiction]]
+[[Category:Fiction about defection]]
+[[Category:American novels adapted into films]]
+[[Category:Science fiction novels adapted into films]]
+[[Category:Spy novels adapted into films]]
+[[Category:War novels adapted into films]]
+[[Category:Novels adapted into video games]]
+[[Category:Ryanverse novels]]
+[[Category:Novels by Tom Clancy]]
+[[Category:1984 English-language novels]]

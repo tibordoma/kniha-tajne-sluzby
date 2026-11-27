@@ -1,0 +1,187 @@
+{{short description|Deep-sea drillship platform used by the CIA to recover sunken Soviet submarine}}
+{{Use dmy dates|date=June 2024}}
+{{Infobox ship
+| display_title = ital
+|section1={{Infobox ship/image
+ | image = USNS Glomar Explorer (T-AG-193).jpg
+ | image_caption = 
+ }}
+
+|section2={{Infobox ship/career
+ | hide_header = 
+ | name = ''GSF Explorer''
+ | owner = Global Marine Development
+ | operator = 
+ | registry = [[Port Vila]], Vanuatu
+ | route = 
+ | builder =
+
+ | yard_number = 
+ | way_number = 
+ | christened = 
+ | acquired = 2010
+ | maiden_voyage =
+ | in_service = 
+ | out_of_service = 
+ | identification = * [[American Bureau of Shipping|ABS class no:]] 7310452
+                    * [[Call sign]]: YJQQ3
+                    * [[Det Norske Veritas|DNV ID:29748]]
+                    * {{IMO Number|7233292}}
+                    * [[Maritime Mobile Service Identity|MMSI no.:576830000]]
+ | fate = Scrapped, 2015
+ | notes = <ref name=abs>[http://www.eagle.org/safenet/record/record_vesseldetailsprinparticular?Classno=7310452&Accesstype=PUBLIC&ReferrerApplication=PUBLIC "ABS Record: ''GSF Explorer''."] {{Webarchive|url=https://web.archive.org/web/20180219210743/http://www.eagle.org/safenet/record/record_vesseldetailsprinparticular?Classno=7310452&Accesstype=PUBLIC&ReferrerApplication=PUBLIC |date=19 February 2018 }} ''American Bureau of Shipping,'' 2010. Retrieved: 25 December 2010.</ref>
+ }}
+
+|section3={{Infobox ship/career
+ | hide_header = title
+ | country = United States
+ | flag = {{USN flag|1976}}
+ | name = ''Hughes Glomar Explorer''
+ | namesake = [[Howard Hughes]]
+ | owner = [[Global Marine]]
+ | ordered = 
+ | builder = * [[Sun Shipbuilding & Drydock Company]]
+             * [[Chester, Pennsylvania]]<ref name=Exec1>[https://maritime-executive.com/features/grand-finale-for-infamous-glomar-explorer-part-1_1  Grand Finale for Infamous Glomar Explorer - Part 1], ''The Maritime Executive'', 16 June 2015, Tony Munoz</ref>
+ | original_cost = >$350 million (1974)
+(>${{formatprice|{{Inflation|US-GDP|350e6|1974}}}} in {{Inflation-year|US-GDP}} dollars.{{Inflation-fn|US-GDP}})
+ | operator = Global Marine for the [[Central Intelligence Agency]]
+ | laid_down = 1971
+ | launched = 4 November 1972
+ | acquired = 
+ | commissioned = 
+ | decommissioned = 
+ | in_service =
+ | maiden_voyage = 21 June 1974<ref name=Exec1 />
+ | completed = 1974
+ | out_of_service = 
+ | struck = 
+ | reclassified = 
+ | homeport = 
+ | fate = Mothballed in [[Suisun Bay]], [[California]] until repurposed
+ | renamed = USNS ''Glomar Explorer'' (T-AG-193), 1976 to 1997<ref name=Exec1 />
+ }}
+
+|label4=Renamed
+|data4=Converted to commercial use as the Global Marine ''Glomar Explorer'' 1998 to 2013<ref name=Exec2>[https://maritime-executive.com/features/grand-finale-for-infamous-glomar-explorer-part-1_1  Grand Finale for Infamous Glomar Explorer - Part 2], ''The Maritime Executive'', 18 June 2015, Tony Munoz</ref>
+
+|label5=Renamed
+|data5=After acquisition by [[Transocean]], it was the ''GSF Explorer'', after 2013
+
+|section6={{Infobox ship/characteristics
+ | hide_header = 
+ | header_caption = 
+ | type = [[Drillship]]
+ | displacement = {{convert|50500|LT|t|0|abbr=on}} light
+ | length = {{convert|619|ft|m|abbr=on}}
+ | beam = {{convert|116|ft|m|abbr=on}}
+ | draft = {{convert|38|ft|m|abbr=on}}
+ | depth = 
+ | hold_depth = 
+ | propulsion = *[[Diesel-electric]]
+                * 5 × Nordberg 16-cylinder [[diesel engine]]s driving 4,160 V AC generators turning 6 × {{convert|2200|hp|MW|abbr=on}} DC shaft motors, twin shafts
+ | speed = {{convert|10|kn|lk=in}}
+ | range = 
+ | complement = 160
+ | armament = 
+ | armor = 
+ | notes = <ref name=abs/>
+ }}
+}}
+
+'''''GSF Explorer''''', formerly '''USNS ''Hughes Glomar Explorer'' (T-AG-193)''', was a deep-sea [[drillship]] platform built for [[Project Azorian]], the secret 1974 effort by the [[Central Intelligence Agency]]'s [[Special Activities Division]] to recover the {{ship|Soviet submarine|K-129|1960|6|up=yes}}.<ref>Burleson 1997, p. 52.</ref><ref>[https://www.pbs.org/saf/1305/features/ship2.htm "Mysteries of the Deep: Raising Sunken Ships: The ''Glomar Explorer''."] {{Webarchive|url=https://web.archive.org/web/20151016085120/http://www.pbs.org/saf/1305/features/ship2.htm |date=16 October 2015 }}  ''Scientific American Frontiers (PBS),'' p. 2. Retrieved: 25 December 2010.</ref>
+
+==Construction==
+The ship was built as ''Hughes Glomar Explorer'' in 1971 and 1972 by [[Sun Shipbuilding & Drydock Company]] for more than {{US$|350 million}} (about ${{inflation|US-GDP|.350|1974|r=1}} billion in {{inflation/year|US-GDP}}) at the direction of [[Howard Hughes]] for use by his company, Global Marine Development Inc.<ref>Snieckus, Darius. [https://web.archive.org/web/20090228134919/http://www.oilonline.com/news/features/oe/20011101.and_anot.7847.asp "...and another thing... An offshore Hughes who... "] ''OilOnline,'' 1 November 2001. Retrieved: 25 December 2010.</ref>  It began operation on 20 June 1974.
+
+The ship's construction required a purpose-built [[crane ship]], ''[[Chesapeake 1000|Sun 800]]'', to lift its 630-ton  [[gimbal]] into place.<ref name="TME">{{cite web |title=The Biggest Crane Barge on the Baltimore Bridge Project Has a CIA Past |url=https://www.maritime-executive.com/article/crane-barge-on-baltimore-bridge-salvage-has-a-cia-past |website=The Maritime Executive |access-date=1 April 2024 |date=31 March 2024 |archive-date=1 April 2024 |archive-url=https://web.archive.org/web/20240401061905/https://maritime-executive.com/article/crane-barge-on-baltimore-bridge-salvage-has-a-cia-past |url-status=live }}</ref>
+
+Hughes told the media that the ship's purpose was to extract [[manganese nodule]]s from the [[Seabed|ocean floor]]. This [[marine geology]] cover story became surprisingly influential, causing many others to examine the idea.{{Citation needed|date=June 2025}}
+
+==Project Azorian==
+{{Main|Project Azorian }}
+The Soviet diesel-electric submarine ''[[Soviet submarine K-129 (1960)|K-129]]'' sank in the Pacific Ocean {{convert|1560|mi|km}} NW of Hawaii,<ref>{{Cite web |url=http://www.gwu.edu/~nsarchiv/nukevault/ebb305/index.htm |title=GWU National Security Archive |access-date=27 September 2012 |archive-date=2 July 2012 |archive-url=https://web.archive.org/web/20120702225452/http://www.gwu.edu/~nsarchiv/nukevault/ebb305/index.htm |url-status=live }}</ref> on 8 March 1968.  The [[USS Halibut (SSGN-587)|USS ''Halibut'']] identified the wreck site and the [[CIA]] crafted an elaborate and highly secret plan to recover the submarine for intelligence purposes.  As ''K-129'' had sunk in very deep water, at a depth of 16,500 feet ({{convert|3|mi|km|disp=or|sigfig=1}}), a large ship was required for the recovery operation. Such a vessel would be detected easily by Soviet vessels, which might then interfere with the operation, so an elaborate cover story was developed.  The [[Central Intelligence Agency|CIA]] contacted Hughes, who agreed to help.<ref>Phelan, James.  [https://select.nytimes.com/gst/abstract.html?res=FB0716FF395E157493C5AB1788D85F418785F9&scp=3&sq=Glomar%20Hughes&st=cse "An Easy Burglary Led to the Disclosure of Hughes-C.I.A. Plan to Salvage Soviet Sub".] {{Webarchive|url=https://web.archive.org/web/20140328010744/http://select.nytimes.com/gst/abstract.html?res=FB0716FF395E157493C5AB1788D85F418785F9&scp=3&sq=Glomar%20Hughes&st=cse |date=28 March 2014 }} ''The New York Times,'' 27 March 1975, p. 18.</ref>
+
+In 1974, the ship recovered a portion of ''K-129'', but as the section was being lifted to the surface, a mechanical failure in the grapple caused two-thirds of the recovered section to break off.<ref>Sontag  et al. 1998, p. 196.</ref> This lost section is said to have held many of the most-sought items, including the [[codebook]] and [[nuclear missile]]s. The recovered section held two nuclear-tipped torpedoes and some cryptographic machines, along with the bodies of six Soviet submariners, who were given a formal, filmed [[burial at sea]].<ref>{{cite web | title=Project AZORIAN - CIA | url=https://www.cia.gov/legacy/museum/exhibit/project-azorian/ | access-date=3 June 2025 | archive-date=2 June 2025 | archive-url=https://web.archive.org/web/20250602032118/https://www.cia.gov/legacy/museum/exhibit/project-azorian/ | url-status=live }}</ref>
+
+The operation became public in February 1975 when the ''[[Los Angeles Times]]'' published a story about "Project Jennifer". Other news organizations, including the ''[[New York Times]],'' added details. The CIA declined to either confirm or deny the reports, a tactic that became known as the [[Glomar response]] and subsequently used to confront all manner of journalistic and public inquiry, including [[Freedom of Information Act (United States)|Freedom of Information Act]] requests.<ref>{{cite web |url = http://www.radiolab.org/story/confirm-nor-deny/ |title = Neither Confirm Nor Deny |publisher = Radiolab, WNYC |date = 12 February 2014 |website = Radiolab |access-date = 18 February 2014 |archive-date = 25 February 2014 |archive-url = https://web.archive.org/web/20140225093136/http://www.radiolab.org/story/confirm-nor-deny/ |url-status = live }}</ref> The actual name, Project Azorian, became public only in 2010.
+
+In ''Red Star Rogue'' (2005), Kenneth Sewell claims "Project Jennifer" recovered virtually all of ''K-129'' from the ocean floor.<ref>Sewell 2005, pp. 128, 148.</ref><ref name="sewell-rsnf">Podvig 2001, p. 243.</ref>  Sewell states, "[D]espite an elaborate cover-up and the eventual claim that Project Jennifer had been a failure, most of ''K-129'' and the remains of the crew were, in fact, raised from the bottom of the Pacific and brought into the ''Glomar Explorer''".{{#tag:ref|''Minutes of the Sixth Plenary Session'', USRJC, Moscow, 31 August 1993.<ref>Sewell 2005, pp. 131, 261.</ref>|group=N}}
+
+A 2010 book by Michael White and Norman Polmar (''Project Azorian: The CIA and the Raising of the K-129'') revealed testimony from on-site crewmen and black-and-white video of the actual recovery operation. These sources indicate that only the forward {{cvt|38|ft||}} of the submarine were recovered.{{Citation needed|date=August 2025}}
+
+==After Project Azorian==
+===Mothballing===
+[[File:Glomar Explorer Suisun Bay CA.jpg|thumb|right|''Glomar Explorer'' mothballed in [[Suisun Bay]], [[California]] in June 1993]]
+While the ship had an enormous lifting capacity, there was little interest in operating the vessel because of her great cost. From March to June 1976, the [[General Services Administration]] (GSA) published advertisements inviting businesses to submit proposals for leasing the ship.<ref>[http://www.fas.org/sgp/news/2006/09/fr091406.html "Notice of Availability for Donation of the Test Craft Ex-Sea Shadow (IX-529) and Hughes Mining Barge (HMB-1)."] {{Webarchive|url=https://web.archive.org/web/20210604235255/https://fas.org/sgp/news/2006/09/fr091406.html |date=4 June 2021 }} ''Federal Register,'' Volume 71, Number 178, 14 September 2006, p. 54276.</ref> After four months, GSA had received a total of seven bids, including a US$2 offer submitted by Braden Ryan, a [[Lincoln, Nebraska]], college student,<ref name=". The Taking of K-129: How the CIA Used Howard Hughes to Steal a Russian Sub in the Most Daring Covert Operation in History. Dutton Caliber. {{ISBN|978-1101984451}}.">{{cite book |last1=Dean |first1=Josh |title=The Taking of K-129 : How the CIA used Howard Hughes to steal a Russian sub in the most daring covert operation in history |date=2018 |publisher=Dutton Caliber |isbn=978-1101984451}}</ref> and a US$1.98 million offer (${{inflation|US-GDP|1.98|1976|fmt=c|r=2}} million in {{inflation/year|US-GDP}}) from a man who said he planned to seek a government contract to salvage the nuclear reactors of two United States submarines. The [[Lockheed Missiles and Space Company]] submitted a proposal to lease the ship for two years for US$3 million (${{inflation|US-GDP|3|1976|r=2|fmt=c}} million in {{inflation/year|US-GDP}}) if the company could find financing. GSA had already extended the bid deadline twice to allow Lockheed to find financial backers for its project without success and the agency concluded there was no reason to believe this would change during the near future.
+
+The scientific community rallied to the defense of ''Hughes Glomar Explorer'', urging the president to  maintain the ship as a national asset. But no agency or department of the government wanted to assume the maintenance and operating cost.<ref>Toppan, Andrew. [http://w3.the-kgb.com/dante/military/mission.html "The Hughes Glomar Explorer's Mission."] {{Webarchive|url=https://web.archive.org/web/20230407151006/https://w3.the-kgb.com/dante/military/mission.html |date=7 April 2023 }} ''the-kgb.com.'' Retrieved: 25 December 2010.</ref> Subsequently, during September 1976, the GSA transferred ''Hughes Glomar Explorer'' to the Navy for [[reserve fleet|storage]], and during January 1977, after it was prepared for dry docking at a cost of more than $2 million, the ship became part of the Navy's [[Suisun Bay Reserve Fleet]].<ref name="fas">Pike, John. [http://www.fas.org/irp/program/collect/jennifer.htm "Project Jennifer: Hughes Glomar Explorer."] {{Webarchive|url=https://web.archive.org/web/20210516011657/https://fas.org/irp/program/collect/jennifer.htm |date=16 May 2021 }} ''Intelligence Resource Program'' via ''fas.org,'' 16 February 2010. Retrieved: 25 December 2010.</ref>
+
+===Lease, sale and disposal===
+In September 1978, Ocean Minerals Company consortium of [[Mountain View, California]], announced it had leased ''Hughes Glomar Explorer'' and that in November would begin testing a prototype [[deep-sea mining]] system in the [[Pacific Ocean]]. The consortium included subsidiaries of the [[Amoco|Standard Oil Company of Indiana]], [[Shell plc|Shell]] and [[Boskalis|Royal Boskalis]] of the Netherlands. The consortium's prime contractor was the [[Lockheed Missiles and Space Company]].
+
+In late 1996, the ship was towed from the mothball fleet in [[Suisun Bay]] to [[San Francisco Bay]], where much of the existing rig structure around the [[moon pool]], including the massive gimbal was removed.<ref name="SFGATE">{{cite web |last1=Nolte |first1=Carl |title=Spy Ship Gets New Life / Glomar Explorer to become a deep-sea drilling rig |url=https://www.sfgate.com/news/article/Spy-Ship-Gets-New-Life-Glomar-Explorer-to-2960291.php |website=SFGATE |date=6 November 1996 |access-date=1 March 2022 |archive-date=9 February 2022 |archive-url=https://web.archive.org/web/20220209104702/https://www.sfgate.com/news/article/Spy-Ship-Gets-New-Life-Glomar-Explorer-to-2960291.php |url-status=live }}</ref>  Following this, she was towed north to [[Portland, Oregon]], for drydocking, closing up much of the submarine-sized moon pool, and engine repairs, among other things.
+
+In June 1997, the ship departed Portland under its own power and sailed around South America and up to Atlantic Marine's shipyard in [[Mobile, Alabama]], for conversion to a [[Dynamic positioning|dynamically positioned]] deep sea drilling ship, capable of drilling in waters of {{convert|7500|ft}} and, with some modification, up to {{convert|11500|ft}}, which was {{convert|2000|ft}} deeper than any other existing rig at the time. The conversion cost more than $180 million (${{inflation|US-GDP|180|1998|r=0}} million in {{inflation/year|US-GDP}}) and was completed during the first quarter of 1998.{{citation needed|date=June 2021}}
+
+The conversion of the vessel from 1996 to 1998 was the start of a 30-year lease from the United States Navy to Global Marine Drilling at a cost of US$1 million per year (${{inflation|US-GDP|1|1998|fmt=c|r=1}} million per year in {{inflation/year|US-GDP}}). Global Marine merged with Santa Fe International Corporation during 2001 to become [[GlobalSantaFe Corporation]], which merged with [[Transocean]] in November 2007 and operated the vessel as ''GSF Explorer''.{{citation needed|date=June 2021}}
+
+In 2010, Transocean bought the vessel for {{US$|15 million}} (${{inflation|US-GDP|15|2010}} million in {{inflation/year|US-GDP}}) in cash.<ref>[http://google.brand.edgar-online.com/displayfilinginfo.aspx?FilingID=7393301-38324-158918&type=sect&TabIndex=2&companyid=794477&ppu=%252fdefault.aspx%253fsym%253drig "Transocean 10Q SEC Filing on 4 August 2010."] {{Webarchive|url=https://web.archive.org/web/20230407045722/https://google.brand.edgar-online.com/displayfilinginfo.aspx?FilingID=7393301-38324-158918&type=sect&TabIndex=2&companyid=794477&ppu=%2fdefault.aspx%3fsym%3drig |date=7 April 2023 }}''brand.edgar-online.com.'' Retrieved: 25 December 2010.</ref>
+
+The vessel was reflagged from [[Houston]] to [[Port Vila|Port Vila, Vanuatu]], in the third quarter of 2013.<ref>[http://www.rigzone.com/data/offshore_drilling_rigs/272/Drillship/Transocean_Ltd/GSF_Explorer ''rigzone.com''] {{Webarchive|url=https://web.archive.org/web/20131217221710/http://www.rigzone.com/data/offshore_drilling_rigs/272/Drillship/Transocean_Ltd/GSF_Explorer |date=17 December 2013 }} Retrieved: 17 December 2013.</ref>
+
+During her 18-year drilling career, she worked in the [[Gulf Of Mexico]], Nigeria, the [[Black Sea]], Angola, Indonesia and India, with various shipyards and port visits along the way, with numerous oil company clients. Crew members fondly referred to her as "The Mothership".
+
+Transocean announced in April 2015 that the ship would be scrapped.<ref>[http://www.oedigital.com/component/k2/item/8785-transocean-s-new-fleet-status-scraps-gsf-explorer "Transocean’s new fleet status, scraps GSF Explorer"] {{Webarchive|url=https://web.archive.org/web/20240615144550/https://www.oedigital.com/component/k2/item/8785-transocean-s-new-fleet-status-scraps-gsf-explorer |date=15 June 2024 }} ''Offshore Engineer'' Retrieved: 17 April 2015.</ref> The ship arrived at the [[Ship breaking|ship breakers]] at [[Zhoushan]], China, on 5 June 2015.<ref name="journal-world-ship-society">{{cite journal |last1=Schneider |first1=George |date=November 2015 |title=Significant Scrapping |url=https://gallery.mailchimp.com/a053599b3fc3b483fb38d4ae4/files/1511_nov.pdf |journal=Journal of the World Ship Society |volume=69 |issue=11 |pages=646 |doi= |access-date=13 November 2023 |archive-url=https://web.archive.org/web/20190812204130/https://gallery.mailchimp.com/a053599b3fc3b483fb38d4ae4/files/1511_nov.pdf |archive-date=12 August 2019 }}</ref><ref>Secret ship sold for scrap ''[[Ships Monthly]]'' January 2016 page 6</ref>
+
+==See also==
+* ''[[Glomar Challenger]]''
+* [[Hughes Mining Barge]]
+* [[Special Activities Division]]
+
+==References==
+===Notes===
+{{reflist|group=N}}
+
+===Citations===
+{{reflist}}
+
+===Bibliography===
+{{refbegin}}
+* Bennett, M. Todd. ''Neither Confirm nor Deny: How the Glomar Mission Shielded the CIA from Transparency'' ([[Columbia University Press]], 2023). {{ISBN|9780231193467}}
+* Burleson, Clyde W. ''The Jennifer Project.'' College Station, Texas: [[Texas A&M University Press]], 1997. {{ISBN|978-0-89096-764-5}}.
+* DeLuca, Marshall and William Furlow, eds. {{Deprecated archive|url=https://archive.today/20130130174621/http://www.offshore-mag.com/display_article/24245/120/ARTCL/none/none/2/Steeped-in-history,-Glomar-Explorer--finally-returns-to-industry/|title="Steeped in history, Glomar Explorer finally returns to industry, Converted vessel set to drill in record water depth."}} ''Offshore'' magazine, Volume 58, Issue 3, March 1998.
+* Dunham, Roger C. ''Spy Sub: Top Secret Mission To The Bottom Of The Pacific.'' New York: [[Penguin Books]], 1996.   {{ISBN|0-451-40797-0}}.
+* Podvig, Pavel, ed. ''Russian Strategic Nuclear Forces.'' Stanford, CA: Stanford University, 2001. {{ISBN|0-262-16202-4}}. (originally published by ''Center for Arms Control Studies'', Moscow Institute of Physics and Technology)
+* Polmar, Norman & Michael White. ''PROJECT AZORIAN-The CIA and the Raising of the K-129''.  [[Naval Institute Press]]. 2010. {{ISBN|978-1-59114-690-2}}.
+* Sewell, Kenneth. ''Red Star Rogue: The Untold Story of a Soviet Submarine's Nuclear Strike Attempt on the U.S.'' New York: [[Simon & Schuster]], 2005. {{ISBN|0-7432-6112-7}}.
+* {{cite book|last=Sharp|first=David|title=The CIA's Greatest Covert Operation: Inside the Daring Mission to Recover a Nuclear-Armed Soviet Sub|year=2012|publisher=[[University Press of Kansas]]|location=Lawrence, KS|isbn=978-0-7006-1834-7|pages=344|url=http://www.kansaspress.ku.edu/shacia.html|access-date=3 May 2012|archive-url=https://web.archive.org/web/20120728214106/http://www.kansaspress.ku.edu/shacia.html|archive-date=28 July 2012|url-status=dead}}
+* Sontag, Sherry, Christopher Drew with Annette Lawrence Drew. ''Blind Man's Bluff: The Untold Story of American Submarine Espionage.'' New York: [[HarperCollins]], 1998. {{ISBN|0-06-103004-X}}.
+* Varner, Roy and Wayne Collier. ''A Matter of Risk: The Incredible Inside Story of the CIA's Hughes Glomar Explorer Mission to Raise a Russian Submarine.'' New York: [[Random House]],  1978. {{ISBN|0-394-42432-8}}.
+{{refend}}
+
+==External links==
+{{Commons category|USNS Glomar Explorer (T-AG-193)}}
+* {{navsource|09/49/49193|USNS Glomar Explorer}}
+* [https://web.archive.org/web/20090205063115/http://projectjennifer.at/ AZORIAN The Raising of the K-129 / 2009 - 2 Part TV Documentary / Michael White Films Vienna]
+* [http://www.deepwater.com/ Transocean, Inc.]
+* [http://www.globalsantafe.com/fleet/rigfacts/Explorer.pdf New life as a Global Drilling]
+* [http://w3.the-kgb.com/dante/military/explpics.html Images of the ship]
+* [http://w3.the-kgb.com/dante/military/hmb1.html Images of HMB-1, the Hughes mining barge which held the recovery claw]
+* [http://w3.the-kgb.com/dante/military/mission.html Project overview]
+* [http://www.fas.org/irp/program/collect/jennifer.htm Overview of Project Jennifer] {{Webarchive|url=https://web.archive.org/web/20210516011657/https://fas.org/irp/program/collect/jennifer.htm |date=16 May 2021 }}
+* [http://maritime.org/tour/seashadow/ Virtual tour inside HMB-1 and Sea Shadow, 2011, includes HMB-1 operating manual.]
+* [http://maritime.org/doc/glomarexplorer/ ''Glomar Explorer'' Technical Description]
+* [https://www.bbc.co.uk/news/resources/idt-sh/deep_sea_mining ''The secret on the ocean floor''], BBC (2018).
+
+{{Transocean ultra-deepwater drilling rigs}}
+{{authority control}}
+
+{{DEFAULTSORT:Glomar Explorer}}
+[[Category:K-129 submarine sinking accident]]
+[[Category:Howard Hughes]]
+[[Category:1972 ships]]
+[[Category:Cold War auxiliary ships of the United States]]
+[[Category:Miscellaneous auxiliaries of the United States Navy]]
+[[Category:Drillships]]
+[[Category:Ships built by the Sun Shipbuilding & Drydock Company]]
+[[Category:Transocean]]
