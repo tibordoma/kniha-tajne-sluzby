@@ -51,11 +51,11 @@ Utajený bol celý systém vrátane mena a stavba sa robila pod krycím názvom 
 
 #figure(
   placement: auto,
-  image("../obrazky/ch28/28-12-sosus-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: analytici na stanici SOSUS čítajú lofargram, pás papiera, na ktorý prístroje zapisovali tóny zachytené hydrofónmi. Ilustrácia vytvorená umelou inteligenciou],
-) <fig:sosus-ai>
+  image("../obrazky/ch28/28-06-pracovisko.png", width: 80%),
+  caption: [Pracovisko pobrežnej stanice SOSUS: rady prístrojov, ktoré zapisovali lofargramy. Americké námorníctvo, CC0],
+) <fig:pracovisko>
 
-Na staniciach sa more ani tak nepočúvalo, ako skôr čítalo. Hydrofóny posielali zvuk do prístrojov, ktoré ho rozložili na jednotlivé tóny a zapisovali na pás elektrostatického papiera, podobného tomu, na ktorý kreslia hĺbku dna lodné echoloty. Výsledku sa hovorilo lofargram (obrázok~@fig:lofargram). Hluk oceánu na ňom vytvoril sivé pozadie a stroje ponorky, ktoré sa točia stále rovnako rýchlo, čiary s presnými frekvenciami. Každý typ ponorky mal vlastný vzor, akoby podpis, a operátori sa ho učili rozpoznávať ako ornitológ hlasy vtákov. Problém bol, že na začiatku nemali s čím porovnávať. Prvé stanice začali pracovať skôr, než niekto vedel, ako znie sovietska ponorka pod vodou.
+Na staniciach sa more ani tak nepočúvalo, ako skôr čítalo (obrázok~@fig:pracovisko). Hydrofóny posielali zvuk do prístrojov, ktoré ho rozložili na jednotlivé tóny a zapisovali na pás elektrostatického papiera, podobného tomu, na ktorý kreslia hĺbku dna lodné echoloty. Výsledku sa hovorilo lofargram (obrázok~@fig:lofargram). Hluk oceánu na ňom vytvoril sivé pozadie a stroje ponorky, ktoré sa točia stále rovnako rýchlo, čiary s presnými frekvenciami. Každý typ ponorky mal vlastný vzor, akoby podpis, a operátori sa ho učili rozpoznávať ako ornitológ hlasy vtákov. Problém bol, že na začiatku nemali s čím porovnávať. Prvé stanice začali pracovať skôr, než niekto vedel, ako znie sovietska ponorka pod vodou.
 
 #figure(
   placement: auto,
@@ -85,7 +85,13 @@ Pre tajné služby z toho plynulo poučenie, ktoré sa odvtedy opakuje pri každ
 
 == Ponorka, ktorá zmizla
 
-Zo základne Rybačij pri Petropavlovsku na Kamčatke vyplávala 24.~februára 1968 sovietska ponorka K-129. Bola to dieselelektrická ponorka triedy, ktorú NATO volalo Golf~II, a vo vysokej veži niesla tri balistické rakety s jadrovými hlavicami. Mala na palube deväťdesiatosem mužov a mala sa hlásiť, keď prekročí 180. poludník a keď dorazí do určenej oblasti. Nehlásila sa ani raz. V treťom marcovom týždni ju veliteľstvo vyhlásilo za nezvestnú a na more vyrazili lietadlá a lode. Pátrali na trase, kadiaľ ponorky tejto triedy zvyčajne chodili na hliadku.
+Zo základne Rybačij pri Petropavlovsku na Kamčatke vyplávala 24.~februára 1968 sovietska ponorka K-129 (obrázok~@fig:k129). Bola to dieselelektrická ponorka triedy, ktorú NATO volalo Golf~II, a vo vysokej veži niesla tri balistické rakety s jadrovými hlavicami. Mala na palube deväťdesiatosem mužov a mala sa hlásiť, keď prekročí 180. poludník a keď dorazí do určenej oblasti. Nehlásila sa ani raz. V treťom marcovom týždni ju veliteľstvo vyhlásilo za nezvestnú a na more vyrazili lietadlá a lode. Pátrali na trase, kadiaľ ponorky tejto triedy zvyčajne chodili na hliadku.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch28/28-05-k129.jpg", width: 75%),
+  caption: [Ponorka K-129 s číslom 722 na veži, ktoré niesla aj na poslednej plavbe. Vo vysokej veži boli šachty na tri rakety. Fotografia CIA, voľné dielo],
+) <fig:k129>
 
 Na pátranie sa pozerali aj Američania. Námorná rozviedka si všimla, že sa sovietske lode v severnom Pacifiku správajú nezvyčajne, a usúdila, že Sovieti stratili ponorku. Sovieti nemali nič podobné ako SOSUS a nevedeli, kde hľadať. Američania mali záznamy hydrofónov z celého oceánu.
 

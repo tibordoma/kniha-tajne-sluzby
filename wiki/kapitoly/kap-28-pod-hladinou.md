@@ -32,4 +32,5 @@ Fotky z Commons (navrhnuté autorovi): USNS Glomar Explorer (T-AG-193).jpg, USS 
 - 28-02-halibut.jpg – Commons „USS Halibut with diver lockout.jpg“, U.S. Navy, voľné dielo.
 - 28-03-lofargram.png – Commons „Lofargram.gif“, CC0 (len 300 px, sadzba na 55 %).
 - 28-04-hruda.jpg – Commons „Glomar Manganese Nodule Encased in Lucite.jpg“, CIA, voľné dielo.
-- Nedodané: „Watch floor.gif“ (licencia CC0 uvedená, súbor neprišiel), „Soviet ballistic missile submarine K-129.jpg“ (CIA, voľné dielo – súbor neprišiel).
+- 28-05-k129.jpg – Commons „Soviet ballistic missile submarine K-129.jpg“, CIA, voľné dielo (511 px, sadzba 75 %).
+- 28-06-pracovisko.png – Commons „Watch floor.gif“, CC0. Nahradilo AI 28-12 (súbor ostáva, v kapitole sa nepoužíva) – rovnaký prístup ako pri Glomari.
