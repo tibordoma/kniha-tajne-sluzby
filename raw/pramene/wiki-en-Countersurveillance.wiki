@@ -1,0 +1,146 @@
+{{Short description|Measures undertaken to prevent surveillance}}
+{{more citations needed|date=August 2013}}
+'''Countersurveillance''' refers to measures that are usually undertaken by the public to prevent [[surveillance]],<ref name="Book-1">{{Cite book|last=Walsh|first=James P.|title=The Handbook of Social Control|publisher=John Wiley & Sons Ltd.|year=2019|isbn=9781119372356|editor-last=Deflem|editor-first=Mathieu|pages=374–388|chapter=Countersurveillance}}</ref> including [[covert surveillance]]. Countersurveillance may include electronic methods such as technical surveillance counter-measures, which is the process of detecting surveillance devices. It can also include [[covert listening device]]s, visual surveillance devices, and countersurveillance software to thwart unwanted [[cybercrime]], such as accessing computing and mobile devices for various nefarious reasons (e.g. theft of financial, personal or corporate data). More often than not, countersurveillance will employ a set of actions (countermeasures) that, when followed, reduce the risk of surveillance. Countersurveillance is different from [[sousveillance]] (inverse surveillance), as the latter does not necessarily aim to prevent or reduce surveillance.
+
+== Types ==
+===Technical surveillance counter-measures===
+====Electronic countermeasures====
+
+Most [[Covert listening device|bug]]s emit some form of [[electromagnetic radiation]], usually [[radio wave]]s. The standard counter-measure for bugs is, therefore, to "sweep" for them with a receiver, looking for the radio emissions. Professional sweeping devices are very expensive. Low-tech sweeping devices are available through amateur electrical [[magazine]]s, or they may be built from circuit designs on the [[Internet]].
+
+Sweeping is not foolproof. Advanced bugs can be remotely operated to switch on and off, and some may even rapidly switch frequencies according to a predetermined pattern in order to make location with sweepers more difficult. A bug that has run out of power may not show up during a sweep, which means that the sweeper will not be alerted to the surveillance.  Also, some devices have no active parts, such as the Great Seal given to the [[Ambassadors of the United States|US Ambassador]] to Moscow which hid a device (the [[Thing (listening device)|Thing]]).
+
+====Software countermeasures====
+Amidst concerns over privacy, [[software]] countermeasures<ref>International Association of Privacy Professionals. [https://www.youtube.com/watch?v=2f5hQ4OSxmg "The Family of Technologies That Could Change The Privacy Dynamic"], presented by Daniel Wietzner, Director MIT Computer Science and Artificial Intelligence Laboratory, uploaded July 16, 2013</ref> have emerged to prevent cyber-intrusion, which is the unauthorized act of spying, snooping, and stealing [[personally identifiable information]] or other proprietary assets (e.g. images) through [[cyberspace]].
+
+Popular interest in countersurveillance has been growing given media coverage of [[privacy]] violations:<ref>Roose, Kevin. [http://nymag.com/daily/intelligencer/2013/07/surveillance-free-day-part-i.html "The Surveillance Free Day"], New York Magazine, July 29, 2013.</ref><ref>The Wall Street Journal. [https://www.wsj.com/article/PR-CO-20130710-909504.html "Information Security Expert to Host Seminar on Counter Surveillance"]{{Dead link|date=September 2022 |bot=InternetArchiveBot |fix-attempted=yes }} July 10, 2013</ref> 
+* [[2013 mass surveillance disclosures]] ([[Edward Snowden|Snowden]]/[[National Security Agency|NSA]] [[PRISM (surveillance program)|PRISM]]).<ref>{{cite news|last=Barton Gellman|author-link=Barton Gellman|title=Edward Snowden, after months of NSA revelations, says his mission's accomplished|url=https://www.washingtonpost.com/world/national-security/edward-snowden-after-months-of-nsa-revelations-says-his-missions-accomplished/2013/12/23/49fc36de-6c1c-11e3-a523-fe73f0ff6b8d_story.html|date=December 24, 2013|newspaper=[[The Washington Post]]|access-date=December 25, 2013|quote=Taken together, the revelations have brought to light a global surveillance system...}}</ref>
+* Cybercriminal who captured nude photos of Miss Teen USA 2013 by infiltrating through the webcam in her home.<ref>{{cite news |last=Kuruvilla |first=Carol |title=New Miss Teen USA claims she was the victim of an online extortion plot |date=August 14, 2013 |work=New York Daily News |url-access=limited |url=https://www.nydailynews.com/2013/08/13/new-miss-teen-usa-claims-she-was-the-victim-of-an-online-extortion-plot/|archive-url=https://web.archive.org/web/20231014003336/https://www.nydailynews.com/2013/08/13/new-miss-teen-usa-claims-she-was-the-victim-of-an-online-extortion-plot/|url-status=live|archive-date=October 14, 2023}}</ref>
+* [[ABC News (United States)|ABC News]] program baby monitor hacked in the bedroom of a Houston toddler.<ref>ABC-News Boston (WCVB-TV). [http://www.wcvb.com/news/local/boston-south/baby-monitor-hacked-in-toddlers-room/-/9848842/21462208/-/item/0/-/u449wg/-/index.html "Baby monitor hacked in toddler's room"] {{Webarchive|url=https://archive.today/20130822000425/http://www.wcvb.com/news/local/boston-south/baby-monitor-hacked-in-toddlers-room/-/9848842/21462208/-/item/0/-/u449wg/-/index.html |date=2013-08-22 }} Aug 14, 2013</ref>
+
+====Human countermeasures====
+{{main|Counterintelligence}}
+
+Most surveillance, and most countersurveillance, involves human methods rather than electronic methods since people are generally more vulnerable and more capable of reacting creatively to surveillance situations.
+
+Human [[countermeasure]]s include:
+* Evasion: avoiding risky locations, being discreet or circumspect, using code words
+* Being situation-aware ("looking over your shoulder")
+* Leaving the area without being seen or followed e.g. getting "lost in the crowd" so that followers lose contact
+* Hiding in secure locations
+* Concealing one's identity
+
+Such activities make it harder to track surveillance subjects. Following steady, easy-to-predict schedules before employing aforementioned countermeasures may make the surveillance detail complacent and thus easier to lose.
+
+==== Structural countermeasures ====
+Another strategy is to utilize a room for safe conversations with these requirements:
+* Strict [[access control]] with [[lock (security device)|locks]] and [[burglar alarm]]
+* Absence of [[window]]s or windows that cannot be reached by a [[laser microphone]]
+* [[Electromagnetic shielding]] through the realization of a [[Faraday cage]] which covers doors, windows and walls
+* No or little electronic equipment which must be sealed after being used
+* Few cables that can be easily controlled
+* Minimal furniture, preferably made of transparent materials
+* Prohibition of introduction of electronic equipment
+* Acoustic isolation
+* Regular inspections<ref>{{cite web |url=https://www.abhoerschutz24.at/abwehr/praevention/|title=Präventivmaßnahmen|access-date=6 September 2020 |language=de|trans-title=Preventive measures}}</ref><ref>{{cite web|url=https://www.bsi.bund.de/DE/Service/FAQ/Lauschabwehr/faq_node.html|title=Lauschabwehr|access-date=6 September 2020|language=de|trans-title=Eavesdropping|archive-date=20 October 2020|archive-url=https://web.archive.org/web/20201020152618/https://www.bsi.bund.de/DE/Service/FAQ/Lauschabwehr/faq_node.html|url-status=dead}}</ref>
+
+==== Network Counter‑Surveillance (NCSO) ====
+In cybersecurity, defenders can deploy ''Network Counter‑Surveillance Operations'' (NCSOs) to monitor and gather intelligence on an attacker '''without immediately shutting down''' the compromised system. Rather than disconnecting the system outright (which alerts the adversary and may destroy valuable insights), defenders covertly observe the attacker’s tools, techniques, and objectives; potentially learning more about the intrusion and associated threat actors.<ref>{{Cite book |title=2020 12th International Conference on Cyber Conflict (CyCon) |chapter=NATO Cooperative Cyber Defence Centre of Excellence (CCDCOE) |date=2020 |pages=i-ii |doi=10.23919/cycon49761.2020.9131709 |isbn=9789-949-9904-7-4 }}</ref>
+
+==Countersurveillance by countries==
+:''See [[List of counterintelligence organizations]]''
+
+===United States===
+'''TSCM''' ('''technical surveillance counter-measures''') is the original [[United States of America|United States]] Federal government [[abbreviation]] denoting the process of [[covert listening device|bug]]-sweeping or electronic countersurveillance. It is related to [[ELINT]], [[SIGINT]] and [[electronic countermeasures]] (ECM).<ref>{{Cite web |title=MSA Technical Surveillance Countermeasures |url=https://www.msasecurity.net/msa-technical-surveillance-countermeasures |access-date=2023-10-13 |website=www.msasecurity.net |language=en}}</ref>
+
+The [[United States Department of Defense]] defines a TSCM survey as a service provided by qualified personnel to detect the presence of technical [[surveillance]] devices and hazards and to identify technical security weaknesses that could aid in the conduct of a technical penetration of the surveyed facility.  A TSCM survey will provide a professional evaluation of the facility's technical security posture and normally will consist of a thorough visual, electronic, and physical examination in and about the surveyed facility.
+
+However, this definition lacks some of the technical scope involved. COMSEC (communications security), ITSEC  (information technology security) and physical security are also a major part of the work in the modern environment. The advent of multimedia devices and remote control technologies allow huge scope for removal of massive amounts of data in very secure environments by the staff employed within, with or without their knowledge.
+
+Technical Surveillance Countermeasures (TSCM) can best be defined as The systematic physical and electronic examination of a designated area by properly trained, qualified and equipped persons in an attempt to discover electronic eavesdropping devices, security hazards or security weaknesses.
+
+====Methodology====
+
+=====Radio frequencies=====
+Most bugs transmit information, whether data, video, or voice, through the air by using radio waves. The standard counter-measure for bugs of this nature is to search for such an attack with a [[radio frequency]] (RF) receiver. Lab and even field-quality receivers are very expensive and a good, working knowledge of RF theory is needed to operate the equipment effectively. Counter-measures like [[burst transmission]] and [[spread spectrum]] make detection more difficult.
+
+The timing of detection surveys and location scans is critical to success, and varies with the type of location being scanned. For permanent facilities, scans and surveys must take place during working hours to detect remotely switchable devices that are turned off during non-working hours to defeat detection.<ref>{{cite book|last1=Braunig|first1=Martha J.|title=The Executive Protection Bible|date=1993|publisher=ESI Education Development Corporation|location=Aspen, Colorado|isbn=0-9640627-0-4|page=147|edition=1993}}</ref>
+
+=====Devices that do not emit radio waves=====
+
+Instead of transmitting conversations, bugs may record them. Bugs that do not emit radio waves are very difficult to detect, though there are a number of options for detecting such bugs.
+
+Very sensitive equipment could be used to look for [[magnetic field]]s, or for the characteristic [[electrical noise]] emitted by the computerized technology in [[digital tape recorder]]s; however, if the place being monitored has many [[computer]]s, [[photocopier]]s, or other pieces of [[electrical equipment]] installed, it may become very difficult. Items such as audio recorders can be very difficult to detect using electronic equipment. Most of these items will be discovered through a physical search.
+
+Another method is using very sensitive [[thermal camera]]s to detect residual heat of a bug, or power supply, that may be concealed in a wall or ceiling. The device is found by locating a hot spot the device generates that can be detected by the thermal camera.
+
+A method does exist to find hidden recorders, as these typically use a well known frequency for the clock which can never be totally shielded. A combination of existing techniques and resonance sweeps can often pick up even a defunct or "dead" bug in this way by measuring recent changes in the electromagnetic spectrum.
+
+====Technology used====
+{{Expand section|date=June 2008}}
+Technology most commonly used for a bug sweep includes but is not limited to:
+<!-- New links in alphabetical order please -->
+* Broadband receivers to detect radiating hostile radio frequency transmissions in the near field.
+* [[Flashlight]] one of the most important tools to have beside a ladder for providing a competent sweep.
+* [[Scanner (radio)|Frequency scanner]] with a range of [[antenna (radio)|antenna]]s and [[electronic filter|filter]]s for checking the [[electromagnetic spectrum]] for signals that should not be there.
+* GSM detection equipment
+* [[Wi-Fi|WiFi]] and broadband detection equipment
+* Lens detectors to detect the lenses of wired or wireless concealed covert cameras.
+* [[Multimeter]]s for general measurements of power supplies and device components.
+* [[Nonlinear junction detector]] (NLJD) to detect components associated with hidden eavesdropping devices.
+* [[Oscilloscope]] for visualisation of signals.
+* [[Spectrum analyzer]] and [[vector signal analyzer]] for more advanced analysis of threatening and non threatening RF signals.
+* [[Thermography|Thermal imagers]] to help find hot spots and areas higher in temperature than the ambient area temperature. Finds heat generated from active electronic components.
+* [[Time-domain reflectometer]] (TDR) for testing the integrity of copper telephone lines and other communication cables.
+* [[Tool]]s for manual disassembling of objects and walls in order to visually check their content. This is the most important, most laborious, least glamorous and hence most neglected part of a check.
+* [[Video borescope|Videoscope]]s to inspect small or inaccessible spaces, such as wall spaces, HVAC components, vehicle crevices, etc.
+* Portable [[x-ray]] machine for checking the inside of objects and walls.
+* Electromagnetic pulse generators and directed energy uses high voltage and high current surges to temporarily disrupt or permanently disable electronic equipment.
+Many companies create the hardware and software necessary to engage in modern countersurveillance including Kestrel TSCM, SignalHound, 3&nbsp;dB Labs, Arcale, and many others.<ref>{{Cite web |title=SCEPTRE Signal Processing Software – 3dB Labs |url=https://3db-labs.com/rf-products/sceptre-signal-processing-software/ |access-date=2022-11-01 |language=en-US}}</ref>
+
+Spectrum monitoring can help identify radio-frequency activity and sources of interference. The National Institute of Standards and Technology has examined spectrum-monitoring requirements for industrial environments, including environments with radio-frequency activity and noise.<ref>{{cite report |url=https://doi.org/10.6028/NIST.IR.8195 |title=Requirements for Spectrum Monitoring in Industrial Environments |last1=Aksu |first1=Aksu |last2=Candell |first2=Richard |date=2017-11-16 |publisher=National Institute of Standards and Technology |number=8195}}</ref>
+
+=== Canada ===
+In 2011, Defence Minister [[Peter MacKay]] authorized a program to search telephone and internet usage for suspicious activities.<ref>{{cite news |last=Freeze |first=Colin |url=https://www.theglobeandmail.com/news/national/data-collection-program-got-green-light-from-mackay-in-2011/article12444909/ |title=Data-collection program got green light from MacKay in 2011 |work=The Globe and Mail |date=2013-06-10 |archive-url=https://web.archive.org/web/20130630202404/https://www.theglobeandmail.com/news/national/data-collection-program-got-green-light-from-mackay-in-2011/article12444909/ |archive-date=2013-06-30}}</ref> This program searches for and collects metadata of Canadians across the country.<ref>{{cite web|url=http://www.huffingtonpost.ca/2013/06/10/nsa-surveillance-canada-_n_3416730.html|title=Confirmed: Canada Has NSA-Style Surveillance Program|work=The Huffington Post|date=10 June 2013 }}</ref>
+
+==== Canadian Movements ====
+There are minimal anti-surveillance movements specifically targeted to Canada at present.
+
+Transparent Lives is a prominent Canadian organization that aims to "demonstrate dramatically just how visible we have all become to myriad organizations and what this means—for better or for worse—for how we conduct our everyday lives."<ref>{{Cite web|title = Welcome {{!}} Transparent Lives|url = http://www.surveillanceincanada.org|website = surveillanceincanada.org|access-date = 2015-11-26}}</ref>
+
+==== International movements currently active In Canada ====
+[[Amnesty International]] runs a campaign called #UnfollowMe that "calls on governments to ban mass surveillance and unlawful intelligence sharing", inspired by [[Edward Snowden]] leaking thousands of NSA documents that revealed information about [[mass surveillance in the United States|mass surveillance in the U.S.]] This campaign is active worldwide.
+
+==See also==
+{{Div col|colwidth=20em}}
+* [[Computer security]]
+* [[Communications security]]
+* [[Espionage]]
+* [[Privacy]]
+* [[Sousveillance]]
+* [[Dead drop]]
+* [[Cut-out (espionage)]]
+* [[Cyber security and countermeasure]]
+* [[Common Vulnerabilities and Exposures]]
+* [[Privacy-enhancing technologies]]
+* [[Personally identifiable information]]
+* [[Countermeasure (computer)]]
+* [[Covert listening device]]
+* [[Encryption]]
+* [[Interagency Training Center]], the U.S. government's TSCM training facility
+* [[Military intelligence]]
+* [[Secure telephone]]
+* [[Security engineering]]
+* [[Telephone tapping]]
+{{Div col end}}
+
+==References==
+{{Reflist}}
+
+{{Intelligence cycle management}}
+
+[[Category:Counterintelligence]]
+[[Category:Espionage techniques]]
+[[Category:Surveillance]]
+[[Category:Espionage]]
+[[Category:Covert listening devices]]
