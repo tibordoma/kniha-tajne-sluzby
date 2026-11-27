@@ -257,3 +257,4 @@
 - Plán schválený (Anschlagovci a Poeteray menovaní, pri Jelínkovi len ukradnuté meno – rozhodnutia.md). AI 24-10 – 24-12 od autora.
 - Rešerš: [[pripady/anschlagovci-2011]], [[pripady/jelinek-van-haarlem]], [[pojmy/spojenie-agenta]]; pramene wiki (en/de), CIA múzeum (bodec), Royden (SRAC), RFE/RL 2012 (kameň), numbers-stations.com (OLX), ciphermachines (Jelínek, mydlo).
 - ch24.typ (6 podkapitol), ch24-schemy.typ, main.typ, styl.typ (delenie mien). Kniha 425 strán, bez varovaní.
+- 2026-11-27 kap. 24: fotky mikrobodiek v obálke (NSA) a bodca (CIA) od autora; kniha 425 strán.

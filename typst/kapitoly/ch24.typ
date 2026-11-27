@@ -69,7 +69,13 @@ Kým rádio vysielalo pokyny agentom, opačným smerom, od agenta k centrále, p
 
 Myšlienka zmenšiť správu je staršia ako špionáž, ktorá ju preslávila. Keď v roku 1870 pruská armáda obliehala Paríž, do mesta sa správy dostávali najmä holubmi. Holub však unesie veľmi málo, a tak parížsky fotograf René Dagron, ktorý mal od roku 1859 prvý patent na mikrofilm, navrhol úradom, že správy zmenší. Fotografoval celé strany novín a správ a zmenšoval ich vyše štyridsaťkrát. Film s jednou stranou vážil asi päť stotín gramu a holub ich uniesol až dvadsať, zvinuté v trubičke na chvostových perách. V Paríži filmy premietali laternou magikou na stenu a pisári ich odpisovali. Do kapitulácie mesta koncom januára 1871 doručili holuby takto stopätnásťtisíc správ.
 
-Skutočnú mikrobodku predstavil v roku 1925 na fotografickom kongrese v Paríži Emanuel Goldberg, profesor v Drážďanoch. Stranu textu najprv odfotil na zmenšený negatív a ten potom premietol cez okulár upraveného mikroskopu na citlivú vrstvu tam, kde sa pri pozorovaní kladie preparát. Strana textu sa tak zmestila na stotinu štvorcového milimetra. V Nemecku sa mikrobodky medzi vojnami začali používať na tajné správy a za druhej svetovej vojny ich nemecká rozviedka posielala do celého sveta. Na fotografii americkej NSA je obálka, ktorú nemeckí agenti poslali z Mexika do Lisabonu a v ktorej mali mikrobodky prilepené pod štítkom, a FBI má vo svojej zbierke bábiku, v ktorej istý nemecký agent až do zatknutia v roku 1942 pašoval do Nemecka mikrobodky s fotografiami. Neskôr sa namiesto striebornej emulzie používal film s anilínovým farbivom, ktorý sa hľadal ešte ťažšie.
+Skutočnú mikrobodku predstavil v roku 1925 na fotografickom kongrese v Paríži Emanuel Goldberg, profesor v Drážďanoch. Stranu textu najprv odfotil na zmenšený negatív a ten potom premietol cez okulár upraveného mikroskopu na citlivú vrstvu tam, kde sa pri pozorovaní kladie preparát. Strana textu sa tak zmestila na stotinu štvorcového milimetra. V Nemecku sa mikrobodky medzi vojnami začali používať na tajné správy a za druhej svetovej vojny ich nemecká rozviedka posielala do celého sveta. Na fotografii americkej NSA je obálka, ktorú nemeckí agenti poslali z Mexika do Lisabonu a v ktorej mali mikrobodky prilepené pod štítkom (obrázok~@fig:mikrobodky), a FBI má vo svojej zbierke bábiku, v ktorej istý nemecký agent až do zatknutia v roku 1942 pašoval do Nemecka mikrobodky s fotografiami. Neskôr sa namiesto striebornej emulzie používal film s anilínovým farbivom, ktorý sa hľadal ešte ťažšie.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch24/24-04-mikrobodky-obalka.jpg", width: 80%),
+  caption: [Mikrobodky prilepené pod štítkom obálky, ktorú nemeckí agenti počas druhej svetovej vojny poslali z Mexika do Lisabonu. Spojenecká rozviedka obálku zachytila. Foto: NSA, voľné dielo],
+) <fig:mikrobodky>
 
 #figure(
   placement: auto,
@@ -91,6 +97,7 @@ Za studenej vojny sa schránky stali malým priemyslom. CIA používala dutý bo
 
 #karta-pristroja(
   [Bodec na mŕtvu schránku],
+  obrazok: image("../obrazky/ch24/24-05-bodec.jpg"),
   krajina: [Spojené štáty (CIA)],
   autor: [technické služby CIA],
   pouzivany: [od konca 60. rokov],
@@ -98,7 +105,7 @@ Za studenej vojny sa schránky stali malým priemyslom. CIA používala dutý bo
   napajanie: [nijaké],
   dosah: [nijaký, zásielku treba preniesť a vyzdvihnúť],
   odhalenie: [nevzbudzoval pozornosť, pretože vyzeral ako kolík z cintorína; jeden kus vystavuje múzeum CIA],
-)
+)[Na fotografii je bodec so skrutkovacím viečkom a kazetou filmu, ktorá sa doň zmestí. Foto: CIA, voľné dielo.]
 
 Schránka má svoju slabinu, ktorú žiadna technika neodstráni. Niekto ju musí naplniť a niekto vybrať, a obaja musia prísť na to isté miesto. Kto sleduje schránku, ktorú objavil, môže čakať, kým si po ňu niekto príde, tak ako KGB v roku 1977 pri Krasnolužskom moste čakala na Marthu Petersonovú. Tolkačov preto schránky odmietal a CIA mu v roku 1981 dala ako záložné spojenie zariadenie, ktoré slabinu aspoň zmenšovalo. Malý vysielač s krátkym dosahom poslal správu prijímaču dôstojníka CIA, ktorý stál na inom mieste, dosť blízko na spojenie, no dosť ďaleko na to, aby ich nikto nemohol vidieť spolu. Agent dal najprv znamenie, a či správu prijal, potvrdil tak, ako bolo v Moskve zvykom, inak zaparkovaným autom. Prvé zariadenie nefungovalo, výmena sa podarila až v marci 1982.
 
