@@ -15,7 +15,7 @@
 
 O tejto ceste Forsyth prvý raz verejne rozprával až v roku 2015 vo svojich spomienkach _The Outsider_ (Outsider) a noviny, ktoré z nich vopred uverejnili úryvky, ju predstavili ako senzáciu. Autor svetových bestsellerov priznal, že dvadsať rokov pomáhal britskej tajnej službe, a ako tvrdil, nedostal za to ani penny. Vieme o nej len z jeho vlastného rozprávania a britská tajná služba ju nikdy nepotvrdila ani nepoprela. Čo bolo v balíčku a ako ho previezol cez hranicu (obrázok~@fig:hranica-ndr-ai), z jeho rozprávania nevieme. Forsyth pritom nebol jediný. Medzi autormi, ktorí v 20. storočí písali o špiónoch, bolo prekvapivo veľa takých, ktorí tajným službám sami slúžili, a niektoré z najslávnejších postáv špionážnej literatúry vymysleli ľudia, ktorí krycie mená, hlásenia a spisy poznali z vlastnej práce.
 
-Ian Fleming, Roald Dahl, Graham Greene, John le Carré a Frederick Forsyth sa do tajných služieb dostali rôznymi cestami, a slúžili v nich na rôznych miestach sveta (mapa~@map:spisovatelia). Pre služby boli cennými pomocníkmi aj nepohodlnými svedkami, a tak sa ich dodnes snažia zákonmi a zmluvami udržať v hraniciach toho, čo smú napísať.
+Ian Fleming, Roald Dahl, Graham Greene, John le Carré a Frederick Forsyth sa do tajných služieb dostali rôznymi cestami a slúžili v nich na rôznych miestach sveta (mapa~@map:spisovatelia). Pre služby boli cennými pomocníkmi aj nepohodlnými svedkami, a tak sa ich dodnes snažia zákonmi a zmluvami udržať v hraniciach toho, čo smú napísať.
 
 #mapa(
   image("../obrazky/ch21/21-09-mapa-spisovatelia.svg", width: 100%),
