@@ -1,0 +1,155 @@
+{{Short description|German judge (1903–1968)}}
+{{About|the jurist|the German Olympic rower|Fritz Bauer (rowing)|the German computer scientist|Friedrich L. Bauer}}
+{{Use dmy dates|date=June 2018}}
+{{Infobox officeholder
+| honorific_prefix =
+| name             = Fritz Bauer
+| honorific_suffix = 
+| image            = Generalstaatsanwalt Fritz Bauer.jpg
+| image_size       = 
+| caption          = 
+| office           = 
+| term_start       = 
+| term_end         = 
+| office2          = 
+| term_start2      = 
+| term_end2        = 
+| nominator        = 
+| appointer        = 
+| predecessor2     = 
+| successor2       = 
+| party            = [[Social Democratic Party of Germany|Social Democratic Party]]
+| birth_date       = {{birth date|df=y|1903|7|16}}
+| birth_place      = [[Stuttgart]], [[Kingdom of Württemberg]], [[German Empire]]
+| death_date       = {{death date and age|df=y|1968|7|1|1903|7|16}}
+| death_place      = [[Frankfurt am Main]], [[Hesse]], [[West Germany]] 
+}}
+
+'''Fritz Bauer''' (16 July 1903 – 1 July 1968) was a [[German Jewish]] judge and prosecutor. He played an instrumental role in the post-war capture of former Holocaust planner [[Adolf Eichmann]], and in bringing about the [[Frankfurt Auschwitz trials]].
+
+==Early life and education==
+Bauer was born in [[Stuttgart]], to a [[History of the Jews in Germany|Jewish German]] family. His parents were Ella (Hirsch) and Ludwig Bauer.<ref>{{Cite web|url=http://www.humanistische-union.de/nc/wir_ueber_uns/geschichte/geschichtedetail/back/geschichte/article/fritz-bauer-stationen-eines-lebens/|title=Humanistische Union: Wir über uns: Geschichte: Geschichtedetail|website=www.humanistische-union.de}}</ref> Bauer's father was a successful businessman who ran a textile mill that provided him with an annual income of {{Reichsmark|40,000|link=yes}} by 1930 (for comparison, the annual income of a typical doctor in Germany in 1930 was {{Reichsmark|12,500}}).{{sfn|Steinke|2020|p=21}} His sister Margot called their childhood a "liberally Jewish one".{{sfn|Steinke|2020|p=23}} Though his family had [[Jewish assimilation|assimilated]] into the [[German culture]], his parents did not celebrate Christmas as a secular holiday – a common practice in Jewish homes in Stuttgart at the time – but insisted on celebrating [[Jewish holidays]].{{sfn|Steinke|2020|p=23}}
+
+Bauer attended [[Eberhard-Ludwigs-Gymnasium]] in Stuttgart,<ref>{{Cite book | last =Wojak | first =Irmtrud | title =Fritz Bauer 1903–1968: eine Biographie | publisher =C.H.Beck | date =2009 | location =Munich | pages =54 | url =https://books.google.com/books?id=jP0uMZLuN0wC&q=%22Berthold+Auerbach%22+Eberhard-Ludwigs-gymnasium&pg=PA54 | isbn =978-3-406-58154-0 }}</ref> and studied business and law at [[Heidelberg University]], the [[Ludwig-Maximilians-Universität München]], and the [[University of Tübingen]]. German universities were traditionally strongholds of the [[Völkisch movement|''völkisch'' movement]], and almost all [[Studentenverbindung|student fraternities]] in Germany under {{lang | de | völkisch}} influence refused to accept Jews as members. Accordingly, Bauer found himself joining the liberal Jewish fraternity FWV ({{lang | de |Freie Wissenschaftliche Vereinigung}} – Free Academic Union) in Heidelberg, to which he devoted much of his time.{{sfn|Steinke|2020|p=40}}
+
+==Career in the Weimar Republic==
+In 1928, after receiving his PhD in law (at 25, ''Doktor der Rechte'' [Jur.Dr.] in Germany), Bauer became an [[Gerichtsassessor|assessor judge]] in the Stuttgart local district court. By 1920, he already had joined the [[Social Democratic Party of Germany|Social Democratic Party]] (SPD). Bauer found himself feeling at home in Stuttgart, a city with a left-wing working class majority that had a reputation as a "progressive" city where [[Weimar culture]] flourished.{{sfn|Steinke|2020|p=51}} The city council of Stuttgart was dominated by the Social Democrats, while the Nazis won only 1.1% of the vote in the Stuttgart municipal election of 1928.{{sfn|Steinke|2020|p=51}} Bauer was the only judge in Württemberg who was a member of the SPD, and one of only two Jewish judges in Württemberg. As such, he was very much an outsider in the Württemberg judiciary.{{sfn|Steinke|2020|p=51}} Bauer recalled later about the other judges in Württemberg: "They came from the highly elitist student fraternities and members of the reserve officers' corps. Their entire outlook was conservative and authoritarian in spirit. The Kaiser had gone, but the generals, public officials and judges remained".{{sfn|Steinke|2020|p=52}}
+
+Bauer found himself appalled by the way that the other judges in Württemberg flagrantly favored the Nazis, always imposing the most lenient sentences on Nazis who engaged in violence and the harshest possible sentences on Communists and Social Democrats who did the same.{{sfn|Steinke|2020|p=52}} He believed that this favoritism towards the Nazis encouraged their violence.{{sfn|Steinke|2020|p=52}} Bauer felt the political biases of the judiciary—who had an unwritten rule under the Weimar republic that violence committed by the right was acceptable—was the "judicial overture" to their actions under the Nazi regime.{{sfn|Steinke|2020|p=53}} Bauer remembered that the judges of Württemberg almost down to a man loathed the Weimar Republic, which they believed was born of the ''[[stab-in-the-back myth]]'' of 1918 committed by "godless and unpatriotic scoundrels. The judges weren't at all fond of the republic and they used the guise of judicial independence to sabotage the new state".{{sfn|Steinke|2020|p=52}}
+
+In the early 1930s, Bauer was together with [[Kurt Schumacher]], one of the leaders of the SPD's [[Reichsbanner Schwarz-Rot-Gold|Reichsbanner]] defense league in Stuttgart. Bauer served as the chairman of the Stuttgart chapter of the ''Reichsbanner'' and from 1931 onward found himself engaged in a feud with [[Dietrich von Jagow]], the [[Sturmabteilung|SA]] leader for Southwestern Germany.{{sfn|Steinke|2020|p=51}} In late 1931, Bauer was demoted from a judge handling criminal cases to a judge handling civil cases following accusations from the Nazi journalist [[Adolf Gerlach]] in the local Stuttgart Nazi newspaper ''NS-Kurier'' that Bauer was biased because he was a Jew and a Social Democrat who discussed details of the trial with a journalist from the Social Democratic newspaper ''Tagwacht''.{{sfn|Steinke|2020|p=56}} At the hearing in response to Gerlach's complaint, Bauer argued the details of the case involving a local con-man on trial for cheating others of their money had already been discussed in court, so he had not violated any rules by speaking to a journalist and the case was not political.{{sfn|Steinke|2020|p=56}} At the hearing, the judges ruled that Bauer had failed to "comply with existing regulations", thereby implying that Gerlach's accusations were partly justified and only declined to dismiss him because it could not be proved that Bauer's actions were "politically motivated".{{sfn|Steinke|2020|p=56}}
+
+Following the demotion, Bauer contacted [[Kurt Schumacher]], a decorated World War One veteran, who had lost his arm and who served as the editor of the Social Democratic newspaper ''Schwäbische Tagwacht'', about the need to drum up an anti-Nazi movement.{{sfn|Steinke|2020|p=57}} Schumacher told Bauer: "We don't need intellectuals. Workers don't like intellectuals".{{sfn|Steinke|2020|p=57}} Finally, Schumacher agreed to send Bauer to speak at a SPD rally, where Bauer gave what he called "a talk which went down rather well, I must admit".{{sfn|Steinke|2020|p=57}} Bauer had a "deep, roaring voice" that electrified audiences and even a hostile Nazi account admitted he had "an accessible and very appealing style of expression".{{sfn|Steinke|2020|p=57}} Schumacher in turn was, despite his atypical appearance owing to his war wounds, one of the most popular Social Democrats in Württemberg, as one lawyer recalled: "He was like [[Winston Churchill|Churchill]], chain-smoking cigarettes and puffing on cigars. You could sense his resolve and unwavering belief in the absolute righteousness of his cause".{{sfn|Steinke|2020|p=57}} Schumacher and Bauer travelled across Württemberg giving speeches as Bauer recalled: "He and I spoke every weekend, sometimes three, four or five times. We were urging people to defend the [[Weimar Constitution]], but also combat the extremism of the Weimar era".{{sfn|Steinke|2020|p=58}} The rallies usually ended with people shouting ''Frei-Heil!'' (Hail Freedom!) which was intended to mock the Nazi slogan ''[[Sieg Heil!]]'' (Hail Victory!).{{sfn|Steinke|2020|p=58}}
+
+As Schumacher was also a Social Democratic member of the ''Reichstag'' (federal parliament), he had to spend much time in Berlin attending the sessions of the ''Reichstag'', causing him to resign as a chairman of the Stuttgart chapter of the ''Reichsbanner'' in favor of Bauer.{{sfn|Steinke|2020|p=59}} After the [[Harzburg Front]] was founded in October 1931, Bauer was one of the driving forces behind the creation of the [[Iron Front]], whose stated purpose was to defend democracy.{{sfn|Steinke|2020|p=59}}
+
+==Imprisonment in Nazi Germany==
+On 8 March 1933, Jagow was appointed police commissioner for Württemberg. On 23 March 1933, while Bauer was at work in his office, a group of policemen arrived to arrest him without charges.{{sfn|Steinke|2020|p=50-51}} In March 1933, soon after the Nazi seizure of power, a plan to organize a general strike against the Nazis in the Stuttgart region failed, and Schumacher and Bauer were arrested with others and taken to [[Lager Heuberg|Heuberg concentration camp]]. Bauer was tormented by the SA guards at Heuberg who found various ways to humiliate him and often beat him.{{sfn|Steinke|2020|p=65}} As a "third-class" prisoner (i.e. one considered especially dangerous to the German state), Bauer was singled out for abuse such as being forced to stand for hours facing a wall while SA men struck him in the knees with their [[Club (weapon)|nightstick]]s and banged his head against the wall.{{sfn|Steinke|2020|p=65}}
+
+Other than mentioning that he was forced to clean the camp's [[latrine]] on a daily basis, Bauer never spoke about his own experiences at Heuberg, which were too painful for him.{{sfn|Steinke|2020|p=66}} The man who Bauer consistently praised in his recollections of Heuberg was Schumacher, who, despite missing one of his arms and being in constant pain from his war wounds, was unyielding in his principles, taking abuse from the guards without complaint.{{sfn|Steinke|2020|p=65-66}} The more prominent and older Schumacher, who had been an outspoken opponent of the Nazis as an SPD deputy in the [[Reichstag (Weimar Republic)|Reichstag]], remained in [[concentration camp]]s (which destroyed his health) until the end of [[World War II]], whereas the young and largely unknown Bauer was released.
+
+In November 1933, Bauer was transferred from Heuberg to a newly founded prison, [[Oberer Kuhberg concentration camp]], located in former Army barracks in Ulm, where the guards were professional policemen instead of the SA, and conditions were better.{{sfn|Steinke|2020|p=66}} In 1933, it was possible for lesser political prisoners to be released if they signed a public declaration of loyalty to the Nazi regime.{{sfn|Steinke|2020|p=67}} On 13 November 1933, a letter appeared in the ''Ulmer Tagblatt'' newspaper from eight imprisoned Social Democrats proclaiming their loyalty to the new regime, which led to their release. One of the signatories was Bauer, who felt so humiliated that he never allowed discussion of this chapter of his life.{{sfn|Steinke|2020|p=67}} In accordance with the ''[[Law for the Restoration of the Professional Civil Service]]'' he was removed from office.<ref>{{Cite news |last=Walther |first=Rudolf |date=26 July 2014 |title=Erinnerung an einen Unvergessenen |work=[[Neues Deutschland]] |language=de |page= 17 }}</ref>
+
+Schumacher was also offered release if he signed such a declaration, which he refused, saying that he rather would stay in the concentration camps forever than betray his beliefs. Much of the praise that Bauer was later to offer Schumacher as a man who was always true to himself seems to have reflected feelings of guilt about his own actions in signing the declaration.{{sfn|Steinke|2020|p=66}}
+
+==Exile==
+In 1936, Bauer emigrated to [[Denmark]].
+
+While in Denmark, Bauer, after the deportation of his relatives, managed to get in contact with the Danish minister of justice, [[Karl Kristian Steincke|Steincke]], to plead with him to get a visa for his parents so that they could leave Germany and come to Denmark. Steincke, not thinking the situation was so dire, changed his mind after Bauer requested that his parents be given a visa to [[Greenland]].<ref>{{Cite book |last=Wojak |first=Irmtrud |url=https://books.google.com/books?id=4nb9R699vtUC&dq=%22fritz+bauers+gr%C3%B6nland&pg=PA139 |title=Fritz Bauer 1903-1968: Eine Biographie |date=2013-06-11 |publisher=C.H.Beck |isbn=978-3-406-62867-2 |language=de}}</ref> Steincke, realizing the severity of the situation anyone would be in to want to go there, as it was a cold and inhospitable place, granted the Bauers a visa to come to Denmark. The Bauers arrived in Denmark on 1 January 1940.
+
+Shortly after, Bauer was arrested by the Danish police on charges of having sex with a [[Male prostitution|male prostitute]].{{sfn|Steinke|2020|p=69}} Homosexuality was legal in Denmark, but [[soliciting]] the services of a prostitute of the same sex was not.{{sfn|Steinke|2020|p=69}} Bauer admitted to the police that he did have sex with the prostitute in question, but denied vehemently that he paid the man for sex.{{sfn|Steinke|2020|p=69}} After the German occupation, the Danish authorities revoked his [[residence permit]] in April 1940 and interned him in a camp for three months. On 1 December 1941, Bauer's first cousin, Erich Hirsch, and his aunt, Paula Hirsch, both of whom had remained in Stuttgart, were arrested by the Stuttgart police and were placed on a train together with 1,013 Stuttgart Jews.{{sfn|Steinke|2020|p=73}} The train went to [[Riga]], where all of the Jews were taken out to a field outside of Riga and shot by [[Latvia]]n [[Collaborationism|collaborationists]].{{sfn|Steinke|2020|p=73}} In October 1943, as Nazis began the deportation of Danish Jews to [[Theresienstadt Ghetto|Theresienstadt concentration camp]], he went underground. If Bauer was [[Persecution of homosexual men in Nazi Germany|homosexual, that would have placed him in even further peril should he remain in Germany or Nazi-occupied Denmark]].<ref>{{Cite journal |author=Ronen Steinke |year=2014 |title=On Fritz Bauer's alleged homosexuality |journal=Neue Justiz |language=de |page=515}}</ref> To protect himself, he formally married the Danish kindergarten teacher Anna Maria Petersen, in June 1943.<ref>{{Cite book|last=STEINKE|first=RONEN|title=Fritz Bauer|date=2020-04-07|publisher=Indiana University Press|isbn=978-0-253-04689-5|location=Bloomington, IN|pages=72f|doi=10.2307/j.ctvzgb8h5|s2cid=216447426 }}</ref> Although some authors, such as biographer [[Ronen Steinke]], argue that Bauer was probably homosexual, others consider this unproven.<ref>{{cite book |last1=Wölfel |first1=Ute |date=2022 |publisher=Edinburgh University Press |isbn=978-1-4744-4628-0 |pages=81, 93 fn 8 |language=en |title=Mediating War and Identity: Figures of Transgression in 20th- and 21st-century War Representation |chapter=The End of Transgression: Fritz Bauer as Traitor on the German Screen |quote=What links Bauer to homosexuality is a report by the Danish police from 1936, according to which Bauer was seen with homosexual men and admitted homosexual proclivities. While some critics stress that this is the only indication of a homosexual orientation, that there is no evidence of any other sexual activities before or after, and that none of Bauer's friends could ever confirm the assumption (Wojak 2015; Rautenberg 2014; Nelhiebel 2014a), others maintain that there is evidence enough and that those who fulminate at Bauer’s homosexuality are homophobic (Boll 2017; Renz 2017; Kramer 2014).}}</ref>
+
+In October 1943, he fled to [[Sweden]] after the Danish government resigned and the Nazis declared martial law, which endangered the Jewish population in Denmark. Bauer spent 8 days in hiding in a cellar and on the night of 13 October 1943 left Denmark in a Danish fishing boat that took him, his parents, sister, brother in law, and two nephews to Sweden.{{sfn|Steinke|2020|p=73}} Living for a time in Gothenburg before departing to Stockholm where Bauer founded, along with [[Willy Brandt]] and others, the periodical ''Sozialistische Tribüne'' ({{italics correction|''Socialist Tribune''}}).<ref>{{Cite web |title=Willy Brandt, Fritz Bauer and ''Sozialistische Tribüne'' |url=https://www.willy-brandt-biography.com/t/1940-1946/#1945 |access-date=10 October 2021 }}</ref>
+
+Learning to speak Swedish (albeit with a strong German accent) Bauer supported himself by teaching law students at [[Stockholm University|Stockholm university]] and archival work. In his spare time he wrote books, ranging in topics from economics{{sfn|Steinke|2020|p=74}} to [[Napoleon]].
+
+In 1945 his father, Ludwig, died from leukemia while living in [[Sävedalen]].
+
+==Return to Germany==
+Bauer returned to Germany in 1949, as the postwar [[Federal Republic of Germany|Federal Republic]] (West Germany) was being established, and once more entered the civil service in the justice system. At first he became director of the district courts, and later the equivalent of a U.S. [[district attorney]], in [[Brunswick (city)|Braunschweig]]. His mother, Ella Bauer, died in 1955.
+
+In 1956, he was appointed the ''Generalstaatsanwalt'' (state prosecutor) in [[Hessen]], based in Frankfurt. Bauer held this position until his death in 1968.
+
+In 1957, thanks to [[Lothar Hermann]], a former [[Nazi concentration camps|Nazi camps]] prisoner, Bauer relayed information about the whereabouts in Argentina of fugitive [[Holocaust]] planner [[Adolf Eichmann]] to Israeli Intelligence, the [[Mossad]]. Hermann's daughter Sylvia began dating a man named Klaus Eichmann in 1956 who boasted about his father's Nazi exploits, and Hermann alerted Fritz Bauer, at the time prosecutor-general of the [[States of Germany|Land]] of [[Hesse]] in [[West Germany]]. Hermann then tasked his daughter with investigating her new friend's family; she met with Eichmann himself at his house, who said that he was Klaus's uncle. Klaus arrived not long after, however, and addressed Eichmann as "Father".<ref>{{cite book |last=Lipstadt |first=Deborah E. |author-link=Deborah Lipstadt |title=The Eichmann Trial |year=2011 |publisher=Random House |location=New York |page=12 |isbn=978-0-8052-4260-7}}</ref>
+
+In 1957, Bauer passed the information to Mossad director [[Isser Harel]], who assigned operatives to undertake surveillance, but no concrete evidence was initially found.<ref>{{cite book |last=Cesarani |first=David |author-link=David Cesarani |title=Eichmann: His Life and Crimes |url=https://books.google.com/books?id=-buw-s1L5SQC |publisher=Vintage |location=London |year=2005 |orig-year=2004 |pages=223–224 |isbn=978-0-09-944844-0}}</ref> Bauer trusted neither Germany's police nor the country's legal system, as he feared that if he had informed them, they would likely have tipped off Eichmann.<ref>The [[CIA]] and German [[Federal Intelligence Service]] (BND) knew by 1958 that Eichmann was living in Argentina and knew an approximation of his cover name.{{cite news |url=http://www.nytimes.com/2006/06/07/world/americas/07nazi.html?ex=1307332800&en=a02770c9b542715e&ei=5090&partner=rssuserland&emc=rss |title=C.I.A. Knew Where Eichmann Was Hiding, Documents Show |last=Shane |first=Scott |newspaper=The New York Times |date=7 June 2006 |access-date=26 August 2021}}</ref> Thus he decided to turn directly to Israeli authorities. Moreover, when Bauer called on the German government in order to make efforts to get Eichmann extradited from Argentina, the German government immediately responded negatively.<ref>{{cite book |title=Fritz Bauer 1903-1968. Eine Biographie |publisher=C. H. Beck, Munich |last=Wojak |first=Irmtrud |year=2011 |language=de |isbn=978-3406623929 |page=302}}</ref>
+
+In 2021, it became known that much more instrumental to the capture of Eichmann was the geologist [[Gerhard Klammer]], who had worked with Eichmann in the early 1950s in a construction company in the Argentine [[Tucumán province]], who provided Bauer with Eichmann's exact address and a photograph of Eichmann alongside Klammer. Klammer was in contact with the German priest Giselher Pohl and bishop Hermann Kunst, to whom he sent the information with the photograph, from which Klammer's face was ripped. Kunst, in turn, passed the evidences to Bauer. Bauer's sources remained secret, and along with Klammer's recomposed picture were not revealed before 2021.<ref>{{Cite web |url=https://projekte.sueddeutsche.de/artikel/gesellschaft/der-mann-der-adolf-eichmann-enttarnte-e114499 |title=Der Mann der Adolf Eichmann enttarnte (The man who unmasked Adolf Eichmann) |date=20 August 2021 |language=de |access-date=25 August 2021}}</ref>
+
+Mossad's Isser Harel acknowledged the important role Fritz Bauer played in Eichmann's capture, and claimed that he pressed insistently for the Israeli authorities to organize an operation to apprehend and deport him to Israel. Shlomo J. Shpiro, in the introduction to Harel's book ''The House on Garibaldi Street'', stated that Bauer did not act alone but was discreetly helped by [[Hesse]] [[minister-president]] [[Georg-August Zinn]].<ref>{{cite book |title=The House on Garibaldi Street |last=Harel |first=Isser |publisher=Routledge |year=1997 |location=London |isbn=9781315036687}}</ref><ref>{{cite journal |title=Das haus in der Garibaldi Straße (The house on Garibaldi Street) |journal=Der Spiegel |url=https://www.spiegel.de/politik/das-haus-in-der-garibaldistrasse-a-2d4e4fd2-0002-0001-0000-000041471371?context=issue |language=de |date=6 July 1975 |access-date=28 August 2021}} In this article there was just a hint to Zinn ("Eine hochstehende Persönlichkeit von großer Integrität" - a very important person of great integrity), whose name and role were not clearly revealed before the aforementioned 1997 Shpiro's introduction.</ref>
+
+Bauer was active in the postwar efforts to obtain justice and compensation for victims of the Nazi regime. In 1958, he succeeded in getting a class action lawsuit certified, consolidating numerous individual claims in the [[Frankfurt Auschwitz trials]], which opened in 1963. As [[Gary J. Bass]] writes, "Bauer made a point of prosecuting not just senior camp leaders but also lower-ranked Germans, since every person operating the death camp contributed to mass murder."<ref>{{cite news |last=Bass |first=Gary J. |author-link=Gary J. Bass |title=He Fled the Nazis Before the War. He Came Back to Put His Country on Trial. |url=https://www.nytimes.com/2025/02/22/books/review/the-prosecutor-jack-fairweather.html |date=February 22, 2025 |newspaper=The New York Times}}</ref>
+
+Bauer also pressed for replacing the 1935 version of Paragraph 175 of the German penal code, which stipulated that the mere "expression of homosexuality" was illegal. It meant that for gay people even to come out of the closet and declare their sexuality was a criminal offense.{{sfn|Steinke|2020|p=166}} In West Germany, the 1935 version of Paragraph 175 stayed in effect until 1969, making the lives of gay people almost unbearable.{{sfn|Steinke|2020|p=167}} Perhaps reflecting concerns about drawing attention to his own sexuality, Bauer did not demand the abolition of Paragraph 175, but instead suggested reverting to the 1871 version of the paragraph that labeled homosexual sex a criminal offense.{{sfn|Steinke|2020|p=166}}
+
+In 1968, working with German journalist [[:de:Gerhard Szczesny|Gerhard Szczesny]], Bauer founded the [[Humanist Union]], a human rights organization. After Bauer's death, the Union donated money to endow the Fritz Bauer Prize. Another organization, the Fritz Bauer Institute, founded in 1995, is a nonprofit organization dedicated to civil rights that focuses on history and the effects of the Holocaust.
+
+Fritz Bauer's work contributed to the creation of an independent, democratic justice system in West Germany, as well as to the prosecution of Nazi war criminals and the reform of the criminal law and penal systems. Within the postwar German justice system, Bauer was a controversial figure due to his political engagements. He once said, "In the justice system, I live as I were in exile."
+
+== Death ==
+[[File:Grab Fritz Bauer.jpg|thumb|right|upright=0.8|Grave of Fritz Bauer and his parents in a Jewish cemetery in [[Gothenburg]], Sweden]]
+Bauer died in 1968 in [[Frankfurt am Main]], aged 64. He was found having drowned in his bathtub. A post-mortem examination stated he had consumed alcohol and taken sleeping pills.<ref>{{Cite web |url=http://www.independent.co.uk/news/world/europe/germany-finally-pays-tribute-to-the-first-nazi-hunter-fritz-bauer-auschwitz-nazism-adolf-eichmann-a6901756.html |title=Germany finally pays tribute to the first Nazi hunter |date=28 February 2016 |website=The Independent}}</ref><ref name=Spiegel042016>{{cite web |author=Matthias Bartsch |url=https://www.spiegel.de/geschichte/der-mann-der-die-nazis-jagte-a-3b1af4b1-0002-0001-0000-000145934233?context=issue |title=Der Mann, der die Nazis jagte |work=Erst 18 Jahre nach Kriegsende begann in Frankfurt am Main der Prozess gegen die Täter von Auschwitz. Zu verdanken war dies dem hartnäckigen Juristen Fritz Bauer. |volume=4/2016| date=26 July 2016 |access-date=8 December 2019}}</ref>
+
+After a wake by his friends on the 6th of July, his body was cremated and the ashes taken to Sweden and interred in his parents' grave in [[Örgryte Old Church|Örgryte Old Cemetery]].
+
+==Works==
+* ''Die Kriegsverbrecher vor Gericht'' ("War Criminals in Court"), with a postscript by Hans Felix Pfenninger. Neue Internationale Bibliothek, Europa, Zürich 1945.
+* ''Das Verbrechen und die Gesellschaft'' ("Crime and Society"). Ernst Reinhardt, Munich 1957.
+* ''Sexualität und Verbrechen. Beiträge zur Strafrechtsreform'' ("Sexuality and Crime"). Fischer, Frankfurt 1963.
+* ''Die neue Gewalt. Die Notwendigkeit der Einführung eines Kontrollorgans in der Bundesrepublik Deutschland'' ("The new Oppression"). Verlag der Zeitschrift Ruf und Echo, Munich 1964.
+* ''Widerstand gegen die Staatsgewalt. Dokumente der Jahrtausende'' ("Resistance to State Oppression"). Fischer, Frankfurt 1965.
+* ''Die Humanität der Rechtsordnung. Ausgewählte Schriften'' ("The Human Values of Legal Process; Selected Documents"). Joachim Perels and [[Irmtrud Wojak]], Campus Verlag, Frankfurt/New York 1998, {{ISBN|3-593-35841-7}}.
+
+==Biographies==
+* Irmtrud Wojak: ''Fritz Bauer. Eine Biographie, 1903–1968'', Munich: C.H. Beck, 2009, {{ISBN|3-406-58154-4}}.
+* Ronen Steinke: ''Fritz Bauer: oder Auschwitz vor Gericht'', Piper, 2013, {{ISBN|978-3492055901}}, translated into English as:
+**{{cite book |last1=Steinke |first1=Ronen |title=Fritz Bauer The Jewish Prosecutor Who Brought Eichmann and Auschwitz to Trial |date=2020 |publisher=Indiana University Press |location=Bloominton |isbn=978-0253046895}}
+* [[Jack Fairweather (writer)|Jack Fairweather]]: ''The Prosecutor: One Man's Battle to Bring Nazis to Justice'', New York: Crown, 2025, {{ISBN|978-0593238943}}. 
+Further reading: Bernhard Valentinitsch, "Der Staat gegen Fritz Bauer". In: Journal for Intelligence, Propaganda and Security Studies(=JIPSS). Vol. 10 (Graz 2016), pp.&nbsp;236–237.
+
+==See also==
+* ''[[The People vs. Fritz Bauer]]'', a 2015 German film
+* ''[[Labyrinth of Lies]]'', a 2014 German film
+
+== References ==
+{{Reflist|35em}}
+
+== External links ==
+{{Commons category|Fritz Bauer}}
+{{Wikiquote}}
+
+* [http://www.fritz-bauer-institut.de Fritz Bauer Institute] (German)
+* [http://www.fritz-bauer-film.de/en/index.htm Fritz Bauer – Tod auf Raten, Documentary], 2012
+* [http://upig.de/micro/im-labyrinth-des-schweigens.html ''Labyrinth of Lies'' (German)] ''Im Labyrinth des Schweigens'', 2014
+
+{{Authority control}}
+
+{{DEFAULTSORT:Bauer, Fritz}}
+[[Category:20th-century German judges]]
+[[Category:20th-century German non-fiction writers]]
+[[Category:20th-century German male non-fiction writers]]
+[[Category:German prosecutors]]
+[[Category:Jurists from Stuttgart]]
+[[Category:Jewish German judges]]
+[[Category:Jewish German non-fiction writers]]
+[[Category:Social Democratic Party of Germany politicians]]
+[[Category:German socialists]]
+[[Category:Jewish socialists]]
+[[Category:German anti-fascists]]
+[[Category:Jewish anti-fascists]]
+[[Category:Adolf Eichmann]]
+[[Category:Jewish concentration camp survivors]]
+[[Category:Reichsbanner Schwarz-Rot-Gold members]]
+[[Category:Heidelberg University alumni]]
+[[Category:LMU Munich alumni]]
+[[Category:University of Tübingen alumni]]
+[[Category:People educated at Eberhard-Ludwigs-Gymnasium]]
+[[Category:People from the Kingdom of Württemberg]]
+[[Category:German emigrants to Denmark]]
+[[Category:Deaths by drowning in Germany]]
+[[Category:Gay Jews]]
+[[Category:German gay men]]
+[[Category:20th-century German Jews]]
+[[Category:20th-century German LGBTQ people]]
+[[Category:1903 births]]
+[[Category:1968 deaths]]

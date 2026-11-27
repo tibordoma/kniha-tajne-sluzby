@@ -3,13 +3,13 @@ import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from mapy import Mapa, CERVENA, TMAVA, KOREN
 
-m = Mapa("+proj=lcc +lat_1=33 +lat_2=45 +lon_0=-96 +lat_0=39 +datum=WGS84", (-124, 27, -57, 50), velkost=(16, 10))
+m = Mapa("+proj=lcc +lat_1=33 +lat_2=45 +lon_0=-96 +lat_0=39 +datum=WGS84", (-124, 27, -58, 47.5), velkost=(16, 9))
 m.podklad()
 m.hranice_statov("USA", sirka=0.4)
 # Fuchs → Gold → New York (zjednodušene)
 m.trasa([(-105.94, 35.69), (-90, 40.5), (-74.01, 40.71)], farba=CERVENA, sirka=1.2, styl="--")
 body = [
-    (-106.30, 35.88, "Los Alamos (Fuchs, Hall, Greenglass)", -7, 9, "right", True, CERVENA),
+    (-106.30, 35.88, "Los Alamos\n(Fuchs, Hall, Greenglass)", -7, 13, "right", True, CERVENA),
     (-105.94, 35.69, "Santa Fe (Fuchs – Gold, 1945)", 7, -9, "left", False, TMAVA),
     (-106.65, 35.08, "Albuquerque\n(Gold – Greenglass)", -7, -10, "right", False, TMAVA),
     (-84.27, 36.01, "Oak Ridge (Koval)", 6, -6, "left", False, TMAVA),

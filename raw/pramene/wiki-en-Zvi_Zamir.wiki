@@ -1,0 +1,85 @@
+{{Short description|Director of the Mossad (1968–1974)}}
+{{pp-extended|small=yes}}
+{{Multiple issues|
+{{Primary sources|date=January 2024}}
+{{lead too short|date=January 2024}}
+{{more citations needed|date=January 2024}}
+{{expand Hebrew|צבי זמיר|date=January 2024|topic=gov}}
+}}
+{{Use dmy dates|date=January 2024}}
+{{Infobox spy
+|name           = Zvi Zamir
+|native_name    = {{Nobold|{{Script/Hebrew|צבי זמיר}}}}
+|nickname       = 
+|image          = Zvi Zamir 1960.jpg
+|caption        = Zamir in 1960
+|allegiance     = {{flag|Israel|name=State of Israel}}
+|service_branch = {{Plainlist|
+* [[Palmach]]
+* [[Israel Defense Forces]]
+* [[Mossad]]
+}}
+|birth_name     = Zvicka Zarzevsky
+|birth_date     = {{Birth date|1925|03|03|df=y}}
+|birth_place    = [[Łódź]], [[Second Polish Republic|Poland]]
+|death_date     = {{Death date and age|2024|01|02|1925|03|03|df=y}}
+|death_place    = [[Tel Aviv]], Israel
+|rank           = [[Major general]]
+|service_years  = {{Plainlist|
+* Palmach: 1942–1948
+* IDF: 1948–1968
+* Mossad: 1968–1974
+}}
+|occupation     = [[Mossad#Directors|Director of Mossad]]
+}}
+[[File:PikiWiki Israel 28632 Art of Israel.jpg|thumb|Zamir 2004]]
+'''Zvi Zamir''' ({{langx|he|צבי זמיר}}; born '''Zvicka Zarzevsky'''; 3 March 1925 – 2 January 2024) was a major general in the [[Israel Defense Forces]] and the director of the [[Mossad]] from 1968 to 1974.
+
+== Early life ==
+Born in Poland on 3 March 1925,<ref>[https://books.google.com/books?id=ihG7AAAAIAAJ&q=Zvi+Zamir+1925&dq=Zvi+Zamir+1925 Profile of Zvi Zamir]</ref><ref>{{Cite web|url=http://idfarchives.bloger.co.il/230297/|title=צבי זמיר|access-date=3 April 2018|archive-date=14 November 2020|archive-url=https://web.archive.org/web/20201114095835/http://idfarchives.bloger.co.il/230297/|url-status=dead}}</ref> Zamir immigrated with his family to the then [[Mandatory Palestine|British Mandate of Palestine]] when he was only seven months old. At the age of 18, Zamir began his military career, first as a soldier in the [[Haganah]]'s [[Palmach]], a unit that included future Israeli leaders such as [[Moshe Dayan]] and [[Yitzhak Rabin]]
+
+==Intelligence career==
+=== IDF posts ===
+During the [[1948 Arab–Israeli War]], Zamir fought in the newly created [[Israel Defense Forces]] as an infantry platoon leader. After the war he continued climbing the [[command hierarchy|chain of command]], becoming a licensed [[reconnaissance]] pilot for the Artillery branch, and was eventually promoted to the commander of the [[Israeli Southern Command|Southern Command]]. His final IDF post before being appointed Mossad director came in 1966, when he was appointed the [[military attaché]] to [[London]].
+
+=== Mossad ===
+During his tenure at the Mossad, he helped carry out an [[Mossad assassinations following the Munich massacre|assassination campaign]], the Israeli response to the [[Munich Massacre]], and dealt with the lead up and aftermath of the [[Yom Kippur War]] in 1973. After the [[West Germany|West German]] government refused to accept an Israeli [[special forces]] team during the Munich hostage crisis, Zamir was sent to observe activities.  He was at the [[Fürstenfeldbruck]] airbase the night that the failed rescue attempt left all nine remaining Israeli hostages dead. Zamir was interviewed about the incident in 1999 when he spoke with the producer of ''[[One Day in September]]'', a documentary on the massacre. In it he strongly criticized the German rescue effort for its complete lack of coordination. He had previously been interviewed on this subject for an [[NBC]] profile during their coverage of the [[1992 Barcelona Olympics]], and he discussed the massacre several times thereafter.
+
+== Later life ==
+Zamir was played by Ami Weinberg in [[Steven Spielberg]]'s 2005 movie ''[[Munich (2005 film)|Munich]]''.
+
+His memoirs were published in [[Hebrew]] in 2011 under the title ''With Open Eyes'' (''Be'einaim Pekuhot,'' {{Script/Hebrew|בעיניים פקוחות}}).<ref>{{Cite book| publisher = Oxford University Press| isbn = 978-0-19-934175-7| last1 = Bar-Joseph| first1 = Uri| last2 = McDermott| first2 = Rose| title = Intelligence Success and Failure: The Human Factor| date = 3 March 2017}}</ref>
+
+Zamir lived in [[Tzahala]], a neighborhood in the north of [[Tel Aviv]]. He died on 2 January 2024, at the age of 98.<ref>[https://www.jpost.com/breaking-news/article-780397 Zvi Zamir, Mossad director during Yom Kippur War, dies at 98]</ref>
+
+==References==
+{{reflist}}
+
+== Further reading ==
+* [http://www.ba.no/nyheter/urix/article1960706.ece "Preventive measures"] Zamir interview in 2006.
+* ''One Day in September'', (1999), a documentary by [[Kevin Macdonald (director)|Kevin Macdonald]].
+* Raviv, Dan and Melman, Yossi. ''Every Spy a Prince: The Complete History of Israel's Intelligence Community''. Boston: Houghton Mifflin Company, 1990. {{ISBN|0-395-47102-8}}  p.&nbsp;179
+
+==External links==
+* Itamar Eichner, [https://www.ynetnews.com/magazine/article/BJJBcbL0H Mossad chief in Yom Kippur War: Tell CIA No. 2 to kiss my ass], [[Yedioth Ahronoth]], 17 December 2019
+
+{{IsraelSouthernCommandChiefs}}
+{{Mossad Directors}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Zamir, Zvi}}
+[[Category:1925 births]]
+[[Category:2024 deaths]]
+[[Category:Directors of the Mossad]]
+[[Category:Israeli generals]]
+[[Category:Israeli Jews]]
+[[Category:Jews from Mandatory Palestine]]
+[[Category:Palmach members]]
+[[Category:Polish emigrants to Mandatory Palestine]]
+[[Category:Israeli people of Polish-Jewish descent]]
+[[Category:Israeli expatriates in the United Kingdom]]
+[[Category:People from Łódź]]
+[[Category:Israeli military personnel of the 1948 Arab–Israeli War]]
+[[Category:Prisoners and detainees of the British military]]
+[[Category:Prisoners and detainees of Mandatory Palestine]]

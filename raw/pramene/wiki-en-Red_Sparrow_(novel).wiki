@@ -1,0 +1,52 @@
+{{Short description|Novel by Jason Matthew}}
+{{about|the novel|the film|Red Sparrow}}
+{{Use mdy dates|date=March 2025}}
+{{Infobox book
+| name = Red Sparrow
+| image = Red_Sparrow_book_cover_-_Jason_Matthews_-_2013.tiff
+| caption = First edition
+| author = [[Jason Matthews (novelist)|Jason Matthews]]
+| genre = [[Spy fiction]], [[Mystery fiction|mystery]], [[thriller (genre)|thriller]]
+| published = 2013
+| publisher = [[Charles Scribner's Sons|Scribner]]
+| isbn = 978-1-476-70612-2
+| alt = Red Sparrow
+| pages = 434
+| website = {{URL|http://www.simonandschuster.com/books/Red-Sparrow/Jason-Matthews/9781476706139|Red Sparrow}}
+| awards = 
+* [[Edgar Award|Edgar Award for Best First Novel by an American Author]] (2014)
+* [[International Thriller Writers Awards|ITW Thriller Award for Best First Novel]] (2014)
+| followed_by = Palace of Treason<br>The Kremlin's Candidate
+}}
+'''''Red Sparrow''''' is a novel written by [[Jason Matthews (novelist)|Jason Matthews]], a former [[Central Intelligence Agency]] (CIA) operative, published by [[Charles Scribner's Sons|Scribner]], on June 4, 2013. The book describes the mundane aspects of the intelligence field, the techniques it employs, and Red Sparrow's unique ability to discern the nature of people by seeing their emotions in colors (through [[synesthesia]]).<ref name="WP"/>
+
+==Synopsis==
+{{More plot|date=February 2019}}
+Dominika Egorova, or "Red Sparrow,” is a former Russian ballerina who is forced, by her uncle, Colonel Egorov, to undergo espionage training for the Russian government at the Sparrow School, where people are trained to seduce their targets. Other key figures are Marble, a Russian [[double agent]] who provides intelligence to the CIA, and Nate Nash, a CIA internal-ops officer who recruits and handles intelligence assets for the agency.<ref name="WP">{{cite news|url=https://www.washingtonpost.com/entertainment/books/red-sparrow-a-fantastic-new-spy-thriller-by-former-cia-operative-jason-matthews/2013/10/15/3f7f9672-cc50-11e2-8845-d970ccb04497_story.html |title= 'Red Sparrow', a fantastic new spy thriller by former CIA operative Jason Matthews|newspaper= [[The Washington Post]]|date=October 14, 2013|accessdate=February 27, 2017}}</ref><ref>{{cite news| url=https://www.nytimes.com/2013/06/02/books/review/red-sparrow-by-jason-matthews.html |title=Sunday Book Review - Spy vs. Spy - 'Red Sparrow'|author= Jason Matthews|website= [[The New York Times]]|date=June 2, 2013|accessdate=February 27, 2017}}</ref> Each chapter, in the book, as well as its two sequels, includes a reference to a specific prepared food and ends with a recipe for it.<ref name="CIA">{{cite book|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol-58-no-1/red-sparrow.html |archive-url=https://web.archive.org/web/20140815060217/https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol-58-no-1/red-sparrow.html |url-status=dead |archive-date=August 15, 2014 |title=Intelligence in Public Literature - &nbsp;Red Sparrow|publisher= [[Central Intelligence Agency]]|author1=James Burridge|author2=Michael Bradford|date=May 1, 2014|accessdate=February 27, 2017}}</ref>
+
+==Reception==
+James Burridge and Michael Bradford, reviewing the book for the CIA's website, praised the novel for its authentic depiction of surveillance and countersurveillance techniques, calling it "accurate [and] richly detailed,” and positively comparing the book's plausibility to the work of [[John le Carré]]. Burridge and Bradford also praised the characters as having been richly drawn, and for the avoidance of clichés, though they felt that the Russian supporting characters were not as nuanced as their American counterparts. The reviewers noted the distracting nature of the recipes, at the end of each chapter, saying they could be easily skipped, and they cautioned readers about the most explicit sex scenes they had ever encountered in the espionage genre.<ref name=CIA/>
+
+In 2014, the book won two literary awards, [[International Thriller Writers Awards|ITW Thriller Award]] for Best First Novel<ref>{{Cite web|url=http://thrillerwriters.org/programs/thriller-awards/|title=International Thriller Writers – Past Nominees and Winners|website=thrillerwriters.org|language=en-US|accessdate=February 27, 2017}}</ref> and the [[Edgar Award]] for Best First Novel by an American Author.<ref>{{Cite web|url=http://theedgars.com/awards/category-list-best-first-novel/|title=Category List – Best First Novel {{!}} Edgars Database|website=theedgars.com|language=en-US|accessdate=February 27, 2017}}</ref> ''[[The Washington Post]]'' says of Matthews's skill as a writer, "Sly descriptions abound, from the 'poached-egg eye' of a Russian assassin to the 'grimy catechisms' of those Sparrow School lessons. And despite a tendency toward point-of-view whiplash shifts, the author inhabits voices and perspectives with an impressionist's aplomb, whether the rich patter of a CIA agent recounting an [[Istanbul]] adventure or those dry reports in the 'abbreviated style of the semiliterate Soviet'."<ref name="WP"/>
+
+==Sequels and film==
+{{main|Red Sparrow}}
+Before the book was published, Matthews sold the movie rights for ''Red Sparrow,'' for a seven-figure amount.  He was also awarded a contract for a sequel to the book.<ref name=CIA/> The sequel, named ''Palace of Treason,'' was published, in 2015.  He also wrote a third volume, named ''The Kremlin's Candidate,'' in 2018.
+
+A [[Red Sparrow|film adaptation]] of ''Red Sparrow'' was released, in 2018, starring [[Jennifer Lawrence]] and [[Joel Edgerton]].<ref name="Hollywood Reporter">{{cite web |url=http://www.hollywoodreporter.com/news/matthias-schoenaerts-jeremy-irons-joining-jennifer-lawrence-red-sparrow-952303 |title=Matthias Schoenaerts, Jeremy Irons Joining Jennifer Lawrence in 'Red Sparrow' (Exclusive) |last=Ford |first=Rebecca |date= December 6, 2016 |website=[[The Hollywood Reporter]] |accessdate=}}</ref>
+
+== References ==
+{{reflist|30em}}
+{{Authority control}}
+
+[[Category:2013 American novels]]
+[[Category:American spy novels]]
+[[Category:American mystery novels]]
+[[Category:American thriller novels]]
+[[Category:Novels about the Russian Mafia]]
+[[Category:American novels adapted into films]]
+[[Category:Spy novels adapted into films]]
+[[Category:Edgar Award–winning works]]
+[[Category:Charles Scribner's Sons books]]
+[[Category:Works about synesthesia]]
+[[Category:2013 English-language novels]]

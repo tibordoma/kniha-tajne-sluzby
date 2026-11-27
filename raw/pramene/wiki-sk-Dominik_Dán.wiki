@@ -1,0 +1,950 @@
+{{Infobox Spisovateľ
+ | meno               = Dominik Dán
+ | pseudonym          = Dominik Dán
+ | popis osoby        = slovenský spisovateľ
+ | obrázok            = 
+ | popis obrázka      = 
+ | rodné meno         = 
+ | dátum narodenia    = {{dnv|1955}}<ref name="autoritySNK"/>
+ | miesto narodenia   = 
+ | dátum úmrtia       = <!-- {{duv|rok úmrtia|MM|DD|rok narodenia|MM|DD}} -->
+ | miesto úmrtia      = 
+ | národnosť          = slovenská
+ | štátna príslušnosť = 
+ | alma mater         = 
+ | zamestnanie        = 
+ | manželka           = 
+ | partnerka          = 
+ | deti               = 
+ | vzťahy             = 
+ | žáner              = kriminálka
+ | obdobie            = [[90. roky 20. storočia|90. roky 20. stor.]], [[0. roky 21. storočia]], [[10. roky 21. storočia]]
+ | téma               = kriminálne príbehy
+ | hnutie             = 
+ | debut              = 
+ | významné práce     = 
+ | významné ocenenia  = 
+ | ovplyvnený         = 
+ | ovplyvnený skryť   = 
+ | ovplyvnil          = 
+ | ovplyvnil skryť    = 
+ | podpis             = 
+ | poznámky           = 
+ | web                = 
+ | portál1            = 
+ | portál2            = 
+}}
+
+'''Dominik Dán''' (* [[1955]])<ref name="autoritySNK">{{Citácia elektronického dokumentu | priezvisko =  | meno =  | autor =  | odkaz na autora =  | titul = Autorita Osobné meno : Dán, Dominik | url = https://autority.snk.sk/cgi-bin/koha/opac-authoritiesdetail.pl?authid=161150&marc=1 | vydavateľ = Slovenská národná knižnica | dátum vydania =  | dátum aktualizácie =  | dátum prístupu = 2023-02-09 | miesto = Martin | jazyk =  | url archívu = https://web.archive.org/web/20230209230527/https://autority.snk.sk/cgi-bin/koha/opac-authoritiesdetail.pl?authid=161150&marc=1 | dátum archivácie = 2023-02-09 }}</ref> je [[pseudonym]] [[slovensko|slovenského]] [[spisovateľ]]a [[detektívna literatúra|detektívnych]] [[román]]ov.<ref name="lic">{{Citácia elektronického dokumentu | priezvisko = | meno = | autor = | odkaz na autora = | titul = Dominik Dán | url = https://www.litcentrum.sk/autor/dominik-dan | vydavateľ = Literárne informačné centrum | dátum vydania = 2019-03-11 | dátum aktualizácie = | dátum prístupu = 2023-02-09 | miesto = Bratislava | jazyk = }}</ref>
+
+== Identita ==
+Po prvej desiatke kníh sa média začínali viac zaujímať o úspešného autora. Taktiež sa objavujú konšpirácie, že pseudonym je len značkou úspešných copywriterov. Autor začal komunikovať s verejnosťou cez rozhovory v elektronických médiách, v ktorých potvrdil, že je z radov kriminalistov. Tiež má najrozsiahlejšiu základňu na jeho facebookovej stránke z pomedzi slovenských autorov. Okrem najbližších spolupracovníkov a pracovníkov poznajú jeho identitu niektorí novinári. Svoju identitu si stráži aj z profesionálneho hľadiska. Dán sa viackrát vyjadril, že by vystúpil z anonymity, no zatiaľ to necháva tak ako je. Nepravý je aj rok narodenia, ktorý sa uvádza na prebale jeho kníh. Ak by sme autora stotožňovali s detektívom Richardom Krauzom, bol by jednoznačne mladší. Richard Krauz nastúpil k polícii v roku [[1985]]. Ku kriminálke nastúpil v roku [[1988]]. Vo viacerých knihách sa spomína presný vek detektíva. V románe Hriech náš každodenný je to štyridsiatka.
+
+V auguste 2020 bol prepustený z pracovnej pozície na tlačovom odd. pod [[Ministerstvo vnútra Slovenskej republiky|Ministerstvom vnútra]]. Do práce ho prijal ako poradcu vtedajší minister [[Robert Kaliňák]]. V hrubom mal podľa vyjadrenia ministra vnútra [[Roman Mikulec|Romana Mikulca]] ([[OBYČAJNÍ ĽUDIA a nezávislé osobnosti (OĽANO), NOVA, Kresťanská únia (KÚ), ZMENA ZDOLA|OĽaNO]]) zarábať viac než 2 000 eur, do práce mal však chodiť iba raz mesačne po výplatu.<ref name="sme-ministerstvo-vnutra-prepustilo-autora">{{Citácia periodika | priezvisko = Burčík | meno = Matúš | autor = | odkaz na autora = | titul = Ministerstvo vnútra prepustilo autora detektívok Dominika Dána | periodikum = SME | odkaz na periodikum = SME | url = https://domov.sme.sk/c/22463285/ministerstvo-vnutra-prepustila-autora-detektivok-dominika-dana.html | issn = 1335-4418 | vydavateľ = Petit Press | miesto = Bratislava | dátum = 2020-08-07 | dátum prístupu = 2020-08-07 }}</ref>
+
+== Dielo ==
+[[Obrázok:U dvoch levov.JPG|right|thumb|Budova polície ''U dvoch levov'', kde je kancelária hlavných hrdinov]]
+Autor vo svojich knihách rieši kriminálne prípady, ktoré sa stali v tzv. „Našom meste“. Toto mesto nie je nikde konkrétne pomenované. Po prečítaní viacerých románov je zrejmé, že autor sa zaoberá prípadmi súvisiacimi s Bratislavou. Kým v prvých románoch jednoducho šifroval ulice či známe postavy (Eliáš – Remiáš, biskup Ján Jastrab – Ján Sokol, Pekárska dolina – Mlynská dolina), neskôr otvorene a presne pomenúvava reálie Bratislavy.
+
+Hoci je jeho dielo monotematické a tieto prípady vždy riešia detektívi z oddelenia vrážd policajného zboru Nášho mesta, každá kniha je špecifická a písaná z iného uhlu pohľadu.
+
+Čitatelia Dominika Dána pravidelne očakávajú dve detektívky ročne. Na letné a na zimné obdobie. Každá kniha je písaná v inom časovom období. Debut – Popol všetkých zarovná sa odohráva v roku [[1996]], jeho desiata kniha Mucha v roku [[1990]], jeho dvadsiata kniha Jednou nohou v hrobe v roku [[1998]]. Po roku, alebo po dvoch Dán zvykne pokračovať v jednom zo starých námetov (Popol všetkých zarovná – Nehanebné neviniatko, Cela č. 17 – Žiješ iba dvakrát, Uzol – Básnik, Na podpätkoch – Nevinným sa neodpúšťa). Každá kniha je rozdelená do krátkych kapitol (30 – 70 kapitol v jednom románe). Spravidla rieši dva prípady, dejové línie, alebo na jeden prípad naviaže viacero ďalších mikropríbehov. Dej neplynie chronologicky, ale často sa príbeh jednej kapitoly odohráva časovo inak ako kapitola ďalšia.
+
+Autorsky spolupracoval pri tvorbe slovenského seriálu [[Kriminálka Staré Mesto]]. V roku [[2016]] bol natočený film ''Červený kapitán'' podľa rovnomennej knihy.
+
+Celkový predaj Dánových kníh v podobe tlačených kníh, e-kníh a audiokníh (vrátane slovenčiny, češtiny a ďalších prekladov) v roku 2025 pokoril hranicu dvoch miliónov.{{Bez citácie}} 
+
+=== Hlavné postavy ===
+* ''Richard Krauz'' – detektív oddelenia vrážd
+* ''Jozef Fischer – Chosé'' – detektív oddelenia vrážd
+* ''Edo Burger'' – detektív oddelenia vrážd
+* ''mjr. Jozef Majchrán – ''náčelník oddelenia násilnej kriminality
+* ''mjr. Alexander Mayor'' – šéf oddelenia vrážd
+* ''Ivan Mikovič – Tlstý Váňa'' – detektív oddelenia vrážd
+* ''Oto Hanzel'' – detektív oddelenia vrážd
+* ''Pavol Kukučka – Kuky'' – detektív oddelenia vrážd
+* ''Petra Pergnerová'' – detektívka oddelenia vrážd
+* ''Filip Kiss'' – detektív oddelenia vrážd
+* ''Ivan Canis'' – bývalý príslušník ŠtB, detektív na oddelení vrážd
+* ''Václav Voska – Billi Gates'' – počítačový technik
+* ''MUDr. Lengyel'' – súdny lekár
+* ''Lacibáči'' – asistent súdneho lekára
+* ''Viliam Novák – Jumbo'' – bývalý policajt, krčmár
+* ''Alenka'' – čašníčka v Jumbovej krčme
+* ''Sylvia Krauzová'' – manželka Richarda Krauza
+* ''Peter Fillo'' – policajný technik <!-- - kapitola "Pondelok" Popol všetkých zarovná-->
+* ''Erik Bergmann'' – zamestnanec tajnej služby
+* ''Kamil'' – občasný informátor z podsvetia
+* ''Boss Mirec'' – určité paralely s životom mafiána [[Miroslav Sýkora (1964)|Miroslava Sýkoru]]
+
+== Knihy zoradené podľa dátumu vydania ==
+* [[2005]] – ''[[Popol všetkých zarovná]]''
+** začiatok boja v podsvetí
+** kauza [[Zavlečenie Michala Kováča ml.|Zavlečenia Michala Kováča ml.]] do [[Rakúsko|Rakúska]]
+** vražda [[Róbert Remiáš|Róberta Remiáša]]
+** vražda dôchodkyne
+
+* [[2005]] – ''[[Nehanebné neviniatko]]''
+** pokračovanie románu ''[[Popol všetkých zarovná]]''
+** prípad smrti študentky architektúry a dcéry veľvyslanca vo Švédsku
+** vražda Bossa podsvetia [[6. február]]a [[1997]]
+** nástup Petry Pergnerovej a Filipa Kissa
+
+* [[2006]] – ''[[Beštia (román)|Beštia]]''
+** prípad sériového vraha [[Ondrej Rigo|Ondreja Riga]]
+
+* [[2006]] – ''[[Sára (román)|Sára]]''
+** prípad vraždy prominentného bankára
+** vražda na objednávku z radov polície
+
+* [[2007]] – ''[[Cela číslo 17]]''
+** prípad nespravodlivo odsúdeného matematického génia, profesora Kamila Puskailera
+** vražda na Vianoce v byte č. 17
+** obchod s deťmi, bielym mäsom, prostitúcia
+** vzostup a pád starostu mestskej časti Nášho Mesta
+
+* [[2007]] – ''[[Červený kapitán]]''
+** prípad starej vraždy kostolníka, za ktorú je pravdepodobne zodpovedná ŠtB
+** spolupráca biskupa Jána Jastraba s ŠtB
+** nástup Jozefa Fischera
+
+* [[2008]] – ''[[Hriech náš každodenný]]''
+** prípad na smrť utýraného chlapca
+** problémy v prominentných manželstvách a v sociálne slabších rodinách
+** šikanovanie na základnej škole
+** práca Cirkvi s mládežou
+** pouličné skupiny mladých vykrádačov áut
+** objavenie sa Chosého dcéry
+
+* [[2008]] – ''[[Knieža smrť]]''
+** pokračovanie románu ''[[Hriech náš každodenný]]''
+** pohreb manželky Ota Hanzela
+** prípad vraždy stavebného podnikateľa, ktorého našli s rozsekanou hlavou a prepichnutým hrudníkom
+** Nina Fischerová a Sylvia Krauzová a ich otcovia
+** stavanie a búranie v archeologicky dôležitej lokalite
+
+* [[2009]] – ''[[Noc temných klamstiev]]''
+** 24 hodinový román Dominika Dána
+** prípad Ivana Ivanoviča, prezidentovho syna a voľby prezidenta
+** deviaty román odohrávajúci sa v roku [[2009]], ktorý vyšiel v lete [[2009]]
+
+* [[2009]] – ''[[Mucha (kniha)|Mucha]]''
+** prípad nezvestného mladého dievčaťa
+** začiatok masového vraha Jozefa Slováka
+
+* [[2010]] – ''[[Mucholapka (kniha)|Mucholapka]]''
+** prípad masového vraha Jozefa Slováka, priame pokračovanie románu ''[[Mucha (kniha)|Mucha]]''
+
+* [[2010]] – ''[[Studňa (kniha)|Studňa]]''
+** kauza podvodu s pozemkami
+
+* [[2011]] – ''[[Žiješ iba dvakrát (román)|Žiješ iba dvakrát]]''
+** voľné pokračovanie knihy ''[[Cela číslo 17]]''
+** medzinárodný obchod s orgánmi
+** rakovina Kukyho matky
+** prípad domáceho násilia a policajta Vratka
+
+* [[2011]] – ''[[Na podpätkoch]]''
+** zásnuby detektívky Petry
+** prípad riaditeľky gymnázia
+** smrť a vybavovanie účtov v prostredí mafie
+
+* [[2012]] – ''[[Kožené srdce]]''
+** pohreb Otovej manželky a návrat jeho syna z Austrálie
+** príbeh týkajúci sa druhej svetovej vojny
+** prípad zavraždeného vysokopostaveného úradníka NKÚ pána Zachara
+
+* [[2012]] – ''[[Uzol (detektívny román)|Uzol]]''
+** nástup Richarda Krauza
+** praktiky ŠtB a vraždy vojenského pilota z politických dôvodov
+** akcia Rusalka a stráženie hraničného priechodu s Rakúskom
+** prvý prípad vraždy pracovníka v Slovnafte na ktorom Richard pracuje
+
+* [[2013]] – ''[[Kráska a netvor]]''
+** prípad brutálnej vraždy študentky Barbory nájdenej za hranicami Slovenska
+** pokus o vraždu bábätka
+
+* [[2013]] – ''[[Básnik (Dominik Dán)|Básnik]]''
+** pokračovanie románu ''[[Uzol (detektívny román)|Uzol]]''
+** prípad vrážd mladých dievčat
+** sviečková demonštrácia a socialistické tlaky na políciu
+
+* [[2014]] – ''[[Nevinným sa neodpúšťa]]''
+** voľné pokračovanie knihy ''[[Na podpätkoch]]''
+** prípad vraždy podnikateľa
+
+* [[2014]] – ''[[Jednou nohou v hrobe]]''
+** ďalšie pokračovanie knihy ''[[Na podpätkoch]]''
+** prípad odseknutej nohy na smetisku
+** Krauzov zubár, Chosého urológ a Váňov infarkt
+
+* [[2015]] – ''[[Krv nie je voda]]''
+** prípad upálenia mladej ženy a jej dieťaťa na Morave
+** porevolučná amnestia a prostitúcia
+** problematika nelegálneho umelého oplodnenia
+
+* [[2016]] – ''[[Nežná fatamorgána]]''
+** pokračovanie ''[[Uzol (detektívny román)|Uzol]]'' a ''[[Básnik (Dominik Dán)|Básnik]]''
+** prípad znásilnenia a uškrtenia mladých dievčat
+** nežná revolúcia
+
+* [[2016]] – ''[[Smrť na druhom brehu]]''
+** prípad nájdenej mŕtvoly na brehu Dunaja v značnom rozklade neďaleko kóty 21
+** Burgerova mladá susedka pracujúca v privat clube, výmetnice a práskač na kraji co zrádza akcie
+** prepojenie polície a mafie a osobné kontakty Riša s bossom
+
+* [[2017]] – ''[[Korene zla]]''
+** voľné pokračovanie románu ''[[Smrť na druhom brehu]]''
+
+* [[2017]] – ''[[Cigaretka na dva ťahy (román)|Cigaretka na dva ťahy]]''
+** vražda vodiča dodávky
+** trestná činnosť páchaná policajtmi
+** spolupráca SIS s mafiou – distribúcia drog
+
+* [[2018]] – ''[[Korene zla|List zo záhrobia]]''
+** prezidentská amnestia väzňov v januári 1990
+** prechod od Verejnej bezpečnosti k Policajnému zboru
+** recidíva amnestovaných väzňov
+** nový prípad s prepojením na dávno zabudnutý prípad riešený Edom Burgerom
+
+* [[2018]] – ''[[Venuša zo zátoky]]''
+** zohavené ľudské torzá
+** obchod s drogami a prostitúcia
+** zdravotné problémy kolegov z kriminálneho oddelenia
+
+* [[2019]] – ''[[Pochovaní zaživa]]''
+** záhadné úmrtia obyvateľov domova dôchodcov
+
+* [[2019]] – ''[[ Nevieš dňa, nevieš hodiny]]''
+** prípad podnikateľa zastreleného pár dní potom, čo bol dátum jeho smrti vytesaný na jeho hrob
+** podozrivá smrť mladého dievčaťa pri požiari v byte vysokopostaveného policajta
+
+* [[2020]] – ''[[Klbko zmijí]]''
+** prípad vraždy Ernesta Kučmu a okolností vedúcich k tejto vražde
+** Krauzové problémy s držbou citlivých materiálov získaných pri vyšetrovaní tejto vraždy
+
+* [[2020]] – ''[[V tieni]]''
+** nadviazanie na román Beštia avšak riešené prípady sú odbočkami do „slepých uličiek“
+** prípad chladnokrvnej vraždy v podaní bývalého kolegu
+
+* [[2021]] – ''[[Bremeno minulosti]]''
+** prípad nájdenia kostry a jeho prepojenie na odložený prípad hľadania stratených tínedžerov a šoféra z čias Burgerovych začiatkov. Vzhľadom na väzbu starých prípadov na tajomníka UV pána Wolfa a jeho manželku sa však tieto ďalej neriešili po tvrdej stopke z najvyšších miest. Aktuálny prípad však úzko súvisí s pánom Wolfom.
+** prípad vraždy profesora matematiky ústiaci do odhalenia jeho sexuálnej závislosti a organizovanej prostitúcie v jeho réžií na škole. Zapletenie jeho synovca a kolegu, ktorý je zároveň jeho susedom do daného prípadu.
+
+* [[2021]] – ''[[Mačacia stopa]]''
+** apríl 1995 pokračovanie románu [[Bremeno minulosti]] prípad tajomníka UV pána Wolfa a jeho manželky,
+** odchod Ivana Canisa.
+
+* [[2022]] – [[Tajomný závoj|''Tajomný závoj'']]
+** prípad ošetrovateľa údajne zavraždeného v ZOO tigrom,
+** prípad vraždy prostitútky a prostitúcia na výpadovke,
+** prípad samovraždy známeho hudobného skladateľa.
+
+* [[2022]] – ''[[Dáma kontra strelec]]''
+** rozuzlenie vraždy prostitútky z knihy Tajomný závoj po troch rokoch,
+** prípad vraždy bývalej reprezentantky.
+
+* [[2023]] – ''[[Reminiscencie]]''
+** prípady streľby na utekajúcich emigrantov na štátnej hranici s Rakúskom z roku 1952
+
+* [[2023]] – ''[[Konečne normálna vražda]]''
+** bizarný nález mŕtvoly mladého dievčaťa visiaceho na strome
+
+* [[2024]] – ''[[Kruhy na vode]]''
+** divoké 1990-te roky po bossovej smrti, súboj o nového bossa, spolupráca tajnej služby, podsvetia, účinkovanie vojenského spravodajstva 
+
+* [[2024]] – ''[[Vianočná nádielka]]''
+** Hanzelova služba na štedrý deň
+** muž s dýkou v chrbte
+** zmiznutie Klaudie
+** mŕtvola rozpleštená na chodníku
+
+* [[2025]] – ''[[Podaj prst]]''
+** Hanzelova svadba so Soňou
+** podozrivá dopravná nehoda, z ktorej sa vykľuje vražda policajta
+
+* [[2025]] – ''[[Veštica]]''
+* [[2026]] – ''[[Krv sa stane zábavou]]''
+* [[2026]] – ''[[Tri emócie]]''
+
+== Chronológia knižnej série ==
+'''osemdesiate roky'''
+
+* ''Uzol'' (16.) – marec [[1988]]
+** nástup Richarda Krauza
+** praktiky ŠtB a vraždy vojenského pilota z politických dôvodov
+** akcia Rusalka a stráženie hraničného priechodu s Rakúskom
+** prvý prípad vraždy pracovníka v Slovnafte na ktorom Richard pracuje
+
+* ''Básnik ''(18.) – marec a apríl [[1988]]
+** pokračovanie románu ''Uzol'' 
+** prípad vrážd mladých dievčat
+** sviečková demonštrácia a socialistické tlaky na políciu
+
+* ''Nežná fatamorgána'' (22.) – apríl [[1987]] a november [[1989]]
+** prípad znásilnenia a uškrtenia mladých dievčat
+** nežná revolúcia
+
+'''deväťdesiate roky'''
+
+* ''List zo záhrobia'' (26.) – január [[1990]]
+** prezidentská amnestia väzňov v januári 1990
+** prechod od Verejnej bezpečnosti k Policajnému zboru
+** recidíva amnestovaných väzňov
+** nový prípad s prepojením na dávno zabudntý prípad riešený Edom Burgerom
+
+* ''Mucha'' (10.) – jún [[1990]]
+** prípad nezvestného mladého dievčaťa
+** začiatok masového vraha Jozefa Slováka
+
+* ''Beštia'' (3.) – obdobie od júna [[1990]] do augusta [[1992]]
+** prípad sériového vraha Ondreja Riga
+
+* ''V tieni'' (31.) – január [[1991]]
+** nadviazanie na romány Mucha a Mucholapka avšak riešené prípady sú odbočkami do „slepých uličiek“
+** prípad chladnokrvnej vraždy v podaní bývalého kolegu
+
+* ''Bremeno minulosti'' (32.) – február [[1991]]
+** prípad nájdenia kostry a jeho prepojenie na odložený prípad hľadania stratených tínedžerov a šoféra z čias Burgerovych začiatkov. Vzhľadom na väzbu starých prípadov na tajomníka UV pána Wolfa a jeho manželku sa však tieto ďalej neriešili po tvrdej stopke z najvyšších miest. Aktuálny prípad však úzko súvisí s pánom Wolfom.
+** prípad vraždy profesora matematiky ústiaci do odhalenia jeho sexuálnej závislosti a organizovanej prostitúcie v jeho réžií na škole. Zapletenie jeho synovca a kolegu, ktorý je zároveň jeho susedom do daného prípadu.
+
+* ''Mucholapka'' (11.) – jún až december [[1991]]
+** prípad masového vraha Jozefa Slováka, priame pokračovanie románu ''[[Mucha]]''
+
+* ''Červený kapitán'' (6.) – jún [[1992]]
+** prípad starej vraždy kostolníka, za ktorú je pravdepodobne zodpovedná ŠtB
+** spolupráca biskupa Jána Jastraba s ŠtB
+** nástup Jozefa Fischera
+
+* ''Krv nie je voda'' (21.) – obdobie po auguste [[1992]]
+** prípad upálenia mladej ženy a jej dieťaťa na Morave
+** porevolučná amnestia a prostitúcia
+** problematika nelegálneho umelého oplodnenia
+
+* ''Tajomný závoj'' (34.) – máj [[1993]]
+** prípad ošetrovateľa údajne zavraždeného v ZOO tigrom,
+** prípad vraždy prostitútky a prostitúcia na výpadovke,
+** prípad samovraždy známeho hudobného skladateľa.
+
+* ''Veštica'' (41.) – november [[1993]]
+
+* ''Smrť na druhom brehu'' (23.) – jar [[1994]]
+** prípad nájdenej mŕtvoly na brehu Dunaja v značnom rozklade neďaleko kóty 21
+** Burgerova mladá susedka pracujúca v privat clube, výmetnice a práskač na kraji co zrádza akcie
+** prepojenie polície a mafie a osobné kontakty Riša s bossom
+
+* ''Korene zla'' (24.) – jar [[1994]]
+** voľné pokračovanie románu ''[[Smrť na druhom brehu]]''
+
+* ''Tri emócie'' (43) – jeseň [[1994]]
+* ''Cigaretka na dva ťahy'' (25.) – jar [[1994|1995]]
+** vražda vodiča dodávky
+** trestná činnosť páchaná policajtmi
+** spolupráca SIS s mafiou – distribúcia drog
+
+* ''Mačacia stopa'' (33.) – apríl [[1995]]
+** pokračovanie prípadu tajomníka UV pána  Wolfa
+
+* ''Popol všetkých zarovná'' (1.) – jeseň [[1996]]
+** začiatok boja v podsvetí
+** kauza [[Zavlečenie Michala Kováča ml.|Zavlečenia Michala Kováča ml.]] do [[Rakúsko|Rakúska]]
+** vražda [[Róbert Remiáš|Róberta Remiáša]]
+** vražda dôchodkyne
+
+* ''Dáma kontra strelec'' (35.) – máj [[1996]]
+** pokračovanie príbehu vraždy prostitútky z knihy [[Tajomný závoj]]
+** prípad vraždy bývalej športovkyňe
+
+* ''Nehanebné neviniatko'' (2.) – január [[1997]]
+** pokračovanie románu ''[[Popol všetkých zarovná]]''
+** prípad smrti študentky architektúry a dcéry veľvyslanca vo Švédsku
+** vražda Bossa podsvetia [[6. február]] a [[1997]]
+** nástup Petry Pergnerovej a Filipa Kissa
+
+* ''Kruhy na vode'' (38.)  – máj [[1997]]
+** divoké 1990-te roky po bossovej smrti, súboj o nového bossa, spolupráca tajnej služby, podsvetia, účinkovanie vojenského spravodajstva 
+
+* ''Na podpätkoch'' (14.) – február až máj [[1998]]
+** zásnuby detektívky Petry
+** prípad riaditeľky gymnázia
+** smrť a vybavovanie účtov v prostredí mafie
+
+* ''Jednou nohou v hrobe'' (20.) – august až november [[1998]]
+** pokračovanie knihy ''[[Na podpätkoch]]''
+** prípad odseknutej nohy na smetisku
+** Krauzov zubár, Chosého urológ a Váňov infarkt
+
+* ''Cela číslo 17'' (5.) – december [[1998]] až február [[1999]]
+** prípad nespravodlivo odsúdeného matematického génia, profesora Kamila Puskailera
+** vražda na Vianoce v byte č. 17
+** obchod s deťmi, bielym mäsom, prostitúcia
+** vzostup a pád starostu mestskej časti Nášho Mesta
+
+* ''Žiješ iba dvakrát'' (13.) – február [[1999]]
+** voľné pokračovanie knihy ''[[Cela číslo 17]]''
+** medzinárodný obchod s orgánmi
+** rakovina Kukyho matky
+** prípad domáceho násilia a policajta Vratka
+
+* ''Nevieš dňa, nevieš hodiny'' (29.) – december [[1999]] až január [[2000]]
+
+'''prvé desaťročie'''
+
+* ''Nevinným sa neodpúšťa'' (19.) – júl a august [[2001]]
+** voľné pokračovanie knihy ''[[Na podpätkoch]]''
+** prípad vraždy podnikateľa
+
+* ''Sára'' (4.) – február až apríl [[2002]]
+** prípad vraždy prominentného bankára
+** vražda na objednávku z radov polície
+
+* ''Studňa'' (12.) – prvá polovica príbehu v auguste [[2002]] a druhá polovica v máji [[2003]] (strany 1-165) 
+** kauza podvodu s pozemkami
+
+* ''Hriech náš každodenný'' (7.) – október a november [[2002]]
+** prípad na smrť utýraného chlapca
+** problémy v prominentných manželstvách a v sociálne slabších rodinách
+** šikanovanie na základnej škole
+** práca Cirkvi s mládežou
+** pouličné skupiny mladých vykrádačov áut
+** objavenie sa Chosého dcéry
+
+* ''Knieža smrť'' (8.) – apríl [[2003]]
+** pokračovanie románu ''[[Hriech náš každodenný]]''
+** pohreb manželky Ota Hanzela
+** prípad vraždy stavebného podnikateľa, ktorého našli s rozsekanou hlavou a prepichnutým hrudníkom
+** Nina Fischerová a Sylvia Krauzová a ich otcovia
+** stavanie a búranie v archeologicky dôležitej lokalite
+
+* ''Studňa'' (12.) – prvá polovica príbehu v auguste [[2002]] a druhá polovica v máji [[2003]] (od strany 166)
+** kauza podvodu s pozemkami
+
+* ''Kožené srdce'' (15.) – jún [[2003]]
+** pohreb Otovej manželky a návrat jeho syna z Austrálie
+** príbeh týkajúci sa druhej svetovej vojny
+** prípad zavraždeného vysokopostaveného úradníka NKÚ pána Zachara
+
+* ''Vianočná nádielka'' (39.) – december [[2003]]
+** Hanzelova služba na štedrý deň
+** muž s dýkou v chrbte
+** zmiznutie Klaudie
+** mŕtvola rozpleštená na chodníku
+
+* ''Podaj prst'' (40.) – marec [[2004]]
+** Hanzelova svadba so Soňou
+** podozrivá dopravná nehoda, z ktorej sa vykľuje vražda policajta
+*''Krv sa stane zábavou'' (42.) – október [[2005]]
+
+* ''Kráska a netvor'' (17.) – september [[2008]]
+** prípad brutálnej vraždy študentky Barbory nájdenej za hranicami Slovenska
+** pokus o vraždu bábätka
+
+* ''Reminescencie'' (36.) – september [[2008]]
+** krátko po vyšetrení vraždy študentky Barbory prichádza zvláštna úloha z Ústavu pamäti národa
+** tá ich zavedie až do 50. rokov minulého storočia
+
+* ''Konečne normálna vražda'' (37.) – jeseň [[2008]]
+** ešte neprišli podklady ohľadom predchádzajúceho prípadu a už je tu bizarný nález mŕtvoly mladého dievčaťa visiaceho na strome
+
+* ''Noc temných klamstiev'' (9.) – marec [[2009]]
+** 24 hodinový román Dominika Dána
+** prípad Ivana Ivanoviča, prezidentovho syna a voľby prezidenta
+** deviaty román odohrávajúci sa v roku [[2009]], ktorý vyšiel v lete [[2009]]
+
+* ''Venuša zo zátoky'' (27.) – august [[2009]]
+** zohavené ľudské torzá
+** obchod s drogami a prostitúcia
+** zdravotné problémy kolegov z kriminálneho oddelenia
+
+* ''Pochovaní zaživa'' (28.) – september [[2009]]
+** záhadné úmrtia obyvateľov domova dôchodcov
+
+* ''Klbko zmijí'' (30.) – október [[2009]]
+** prípad vraždy Ernesta Kučmu a okolností vedúcich k tejto vražde
+** Krauzové problémy s držbou citlivých materiálov získaných pri vyšetrovaní tejto vraždy
+
+== Audioknihy ==
+
+{| class="wikitable sortable"
+|-
+!Poradie podľa
+vydania kníh
+! Audiokniha !! Interpret !! Rok vydania
+audioknihy
+!Obdobie príbehu
+! Dĺžka
+|-
+|43
+|Tri emócie
+|Martin Mňahončák
+|2026
+|1994.09
+|11 hodín a 35 minút
+|-
+|42
+|Krv sa stane zábavou
+|Martin Mňahončák
+|2026
+|2005.10
+|10 hodín a 45 minút
+|-
+|41
+|Veštica
+|Martin Mňahončák
+|2025
+|1993.11
+|12 hodín a 46 minút
+|-
+|40
+|Podaj prst
+|Martin Mňahončák
+|2025
+|2004.03
+|10 hodín a 35 minút
+|-
+|39
+|Vianočná nádielka
+|Martin Mňahončák
+|2024
+|2003.12
+|11 hodín a 46 minút
+|-
+|9
+|Noc temných klamstiev
+|Martin Mňahončák
+|2024
+|2009.03
+|11 hodín a 18 minút
+|-
+|38
+|Kruhy na vode
+|Martin Mňahončák
+|2024
+|1997.05
+|11 hodín a 30 minút
+|-
+|12
+|Studňa
+|Martin Mňahončák
+|2024
+|2002.08
+|12 hodín a 11 minút
+|-
+|37
+|Konečne normálna vražda
+|Martin Mňahončák
+|2023
+|2008.11
+|13 hodín a 57 minút
+|-
+|17
+|Kráska a netvor
+|Martin Mňahončák
+|2023
+|2008.09
+|11 hodín a 32 minút
+|-
+|36
+|Reminiscencie
+|Martin Mňahončák
+|2023
+|2008.10
+|10 hodín a 51 minút
+|-
+|35
+|Dáma kontra strelec
+|Martin Mňahončák
+|2022
+|1996.05
+|13 hodín a 27 minút
+|-
+|15
+|Kožené srdce
+|Martin Mňahončák
+|2022
+|2003.06
+|13 hodín a 01 minút
+|-
+|34
+|Tajomný závoj
+|Martin Mňahončák
+|2022
+|1993.05
+|13 hodín a 25 minút
+|-
+|14
+|Na podpätkoch
+|Martin Mňahončák
+|2022
+|1998.02
+|10 hodín a 44 minút
+|-
+|33
+|Mačacia stopa
+|Martin Mňahončák
+|2021
+|1995.04
+|10 hodín a 45 minút
+|-
+|32
+|Bremeno minulosti
+|Martin Mňahončák
+|2021
+|1991.02
+|12 hodín a 05 minút
+|-
+|8
+|Knieža smrť
+|Martin Mňahončák
+|2021
+|2003.04
+|11 hodín a 11 minút
+|-
+|19
+|Nevinným sa neodpúšťa
+|Martin Mňahončák
+|2021
+|2001.07
+|10 hodín a 42 minút
+|-
+|31
+|V tieni
+|Martin Mňahončák
+|2020
+|1991.01
+|10 hodín a 03 minút
+|-
+|7
+|Hriech náš každodenný
+|Martin Mňahončák
+|2020
+|2002.10
+|11 hodín a 28 minút
+|-
+|30
+|Klbko zmijí
+|Martin Mňahončák
+|2020
+|2009.10
+|10 hodín a 54 minút
+|-
+|28
+|Pochovaní zaživa
+|Martin Mňahončák
+|2020
+|2009.09
+|11 hodín a 08 minút
+|-
+|27
+|Venuša zo zátoky
+|Martin Mňahončák
+|2020
+|2009.08
+|12 hodín a 10 minút
+|-
+|29
+|Nevieš dňa, nevieš hodiny
+|Martin Mňahončák
+|2020
+|1999.12
+|11 hodín a 29 minút
+|-
+|26
+| List zo záhrobia || Marián Geišberg || 2018 
+|1990.01|| 11 hodín a 10 minút
+|-
+|4
+| Sára || Marián Geišberg || 2018 
+|2002.02|| 11 hodín a 17 minút
+|-
+|25
+| Cigaretka na dva ťahy || Marián Geišberg || 2017 
+|1995.03|| 10 hodín a 23 minút
+|-
+|13
+| Žiješ iba dvakrát || Marián Geišberg || 2017 
+|1999.02|| 12 hodín a 35 minút
+|-
+|2
+| Nehanebné neviniatko || Marián Geišberg || 2017 
+|1997.01|| 13 hodín a 34 minút
+|-
+|24
+| Korene zla || Marián Geišberg || 2017 
+|1994.04|| 10 hodín a 45 minút
+|-
+|5
+| Cela číslo 17 || Marián Geišberg || 2017 
+|1998.12|| 11 hodín a 10 minút
+|-
+|23
+| Smrť na druhom brehu || Marián Geišberg || 2016 
+|1994.03|| 10 hodín a 41 minút
+|-
+|22
+| Nežná fatamorgána || Marián Geišberg || 2016 
+| 1989.10|| 9 hodín a 48 minút
+|-
+|20
+| Jednou nohou v hrobe || Marián Geišberg || 2016 
+|1998.08|| 11 hodín a 46 minút
+|-
+|10
+| Mucha || Marián Geišberg || 2015 
+|1990.06|| 11 hodín
+|-
+|11
+| Mucholapka || Marián Geišberg || 2015 
+|1991.06|| 10 hodín a 45 minút
+|-
+|21
+| Krv nie je voda || Marián Geišberg || 2015 
+|1992.09|| 10 hodín a 15 minút
+|-
+|16
+| Uzol || Marián Geišberg || 2015 
+|1988.03|| 10 hodín a 15 minút
+|-
+|1
+| Popol všetkých zarovná || Marián Geišberg || 2015 
+|1996.09|| 17 hodín a 53 minút
+|-
+|18
+| Básnik || Marián Geišberg || 2015 
+|1988.04|| 11 hodín a 42 minút
+|-
+| rowspan="2" |6
+| rowspan="2" |Červený kapitán
+|Martin Mňahončák
+|2023
+|1992.06
+|16 hodín a 08 minút
+|-
+| Jozef Vajda
+| 2010
+|1992.06
+| 15 hodín 47 minút
+|-
+| rowspan="2" |3
+| rowspan="2" |Beštia
+|Martin Mňahončák
+|2021
+|1990.07
+|11 hodín a 46 minút
+|-
+| Jozef Vajda
+| 2009
+|1990.07
+| 12 hodín 44 minút
+|}
+
+
+'''Audioknihy vydané v češtine'''
+{| class="wikitable sortable"
+|+
+!Poradie podľa
+vydania kníh
+!Audiokniha
+!Interpret
+!Rok vydania
+audioknihy
+!Obdobie príbehu
+!Dĺžka
+|-
+|1
+|Popel všechny zarovná
+|Martin Stránsky
+|2025
+|1996.09
+|17 hodín a 17 minút
+|-
+|21
+|Krev není voda
+|Martin Stránsky
+|2024
+|1992.09
+|10 hodín a 27 minút
+|-
+|32
+|Břemeno minulosti
+|Martin Stránsky
+|2024
+|1991.02
+|11 hodín a 25 minút
+|-
+|3
+|Bestie
+|Martin Stránsky
+|2023
+|1990.07
+|11 hodín a 21 minút
+|-
+|10
+|Moucha
+|Martin Stránsky
+|2023
+|1990.06
+|10 hodín a 46 minút
+|-
+|26
+|Dopis ze záhrobí
+|Martin Stránsky
+|2023
+|1990.01
+|11 hodín a 19 minút
+|-
+|22
+|Něžná fata morgána
+|Martin Stránsky
+|2022
+|1989.10
+|10 hodín a 08 minút
+|-
+|16
+|Uzel
+|Martin Stránsky
+|2021
+|1988.03
+|10 hodín a 15 minút
+|-
+|18
+|Básník
+|Martin Stránsky
+|2021
+|1988.04
+|10 hodín a 17 minút
+|-
+|6
+|Rudý kapitán
+|Martin Stránsky
+|2017
+|1992.06
+|14 hodín 40 minút
+|}
+
+== Film ''Červený kapitán'' ==
+{{Hlavný článok|Červený kapitán}}
+Detektívny thriller režiséra [[Michal Kollár|Michala Kollára]] odohrávajúci sa v roku [[1992]] v rozpadajúcom sa [[Československo|Československu]]. Predlohou filmu bola kniha ''Červený kapitán''. Film bol nakrútený v Bratislave v roku [[2016]] v slovensko-poľsko-českej koprodukcii.
+
+== Ocenenia a nominácie ==
+'''Panta Rhei Awards - Cena knižnej múzy'''
+{| class="wikitable" style="text-align:center;"
+!Rok
+!Nominovaná práca
+!Ocenenie
+! colspan="2"|Výsledok
+|-
+|2009
+|rowspan="2"|Dominik Dán
+|rowspan="2"|Najpredávanejší slovenský autor
+|{{won}}
+|<ref>{{Citácia elektronického dokumentu | titul = Panta Rhei Awards 2009 | url = https://www.litcentrum.sk/clanok/panta-rhei-awards-2009 | dátum vydania = 2013-08-06 | dátum prístupu = 2023-08-15 | vydavateľ = litcentrum.sk | jazyk = sk}}</ref>
+|-
+|rowspan="2"|2010
+|{{won}}
+|rowspan="2"|<ref>{{Citácia elektronického dokumentu | titul = Najúspešnejší autori Panta Rhei za rok 2010 | url = https://bratislava.dnes24.sk/najuspesnejsi-autori-panta-rhei-za-rok-2010-91332?do=openSignIn | dátum vydania = 2011-04-01 | dátum prístupu = 2023-08-15 | vydavateľ = DNES 24 Bratislava | jazyk = sk}}</ref>
+|-
+|Dominik Dán - ''Studňa''
+|Najpredávanejšia slovenská kniha
+|{{nom}}
+|-
+|rowspan="3"|2011
+|Dominik Dán
+|Najpredávanejší slovenský autor
+|{{won}}
+|<ref>{{Citácia elektronického dokumentu | titul = Najpredávanejšou knihou v sieti Panta Rhei sa stala Matkinovka Nie na ústa | url = https://hnonline.sk/style/kultura/464073-najpredavanejsou-knihou-v-sieti-panta-rhei-sa-stala-matkinovka-nie-na-usta | dátum vydania = 2012-03-30 | dátum prístupu = 2023-08-15 | vydavateľ = hnonline.sk | jazyk = sk}}</ref>
+|-
+|Dominik Dán - ''Na podpätkoch''
+|rowspan="2"|Najpredávanejšia slovenská kniha
+|{{nom}}
+|rowspan="2"|<ref>{{Citácia elektronického dokumentu | titul = Panta Rhei Awards 2011: Pozrite si nominácie na najlepšie knihy roka! | url = https://tlacovespravy.wordpress.com/2012/03/10/panta-rhei-awards-2011-pozrite-si-nominacie-na-najlepsie-knihy-roka/ | dátum vydania = 2012-03-10 | dátum prístupu = 2023-08-15 | vydavateľ = tlacovespravy.wordpress.com | jazyk = sk}}</ref>
+|-
+|Dominik Dán - ''Žiješ iba dvakrát''
+|{{nom}}
+|-
+|2012
+|rowspan="3"|Dominik Dán
+|Najpredávanejší slovenský autor
+|{{won}}
+|<ref>{{Citácia elektronického dokumentu | titul = Panta Rhei Awards 2012: Najpredávanejší slovenskí autori sú Táňa Keleová - Vasilková a Dominik Dán | url = https://tlacovespravy.wordpress.com/2013/04/01/anta-rhei-awards-2012-najpredavanejsi-slovenski-autori-su-tana-keleova-vasilkova-a-dominik-dan/ | dátum vydania = 2011-04-01 | dátum prístupu = 2023-08-15 | vydavateľ = DNES 24 Bratislava | jazyk = sk}}</ref>
+|-
+|2013
+|Slovenský top autor
+|{{won}}
+|<ref>{{Citácia elektronického dokumentu | titul = Panta Rhei Awards 2013 | url = https://www.litcentrum.sk/clanok/panta-rhei-awards-2013 | dátum vydania = 2014-04-09 | dátum prístupu = 2023-08-19 | vydavateľ = litcentrum.sk | jazyk = sk}}</ref>
+|-
+|rowspan="3"|2015
+|Slovenský autor roka
+|{{won}}
+|rowspan="3"|<ref>{{Citácia elektronického dokumentu | titul = Naše úspechy na Panta Rhei Awards | url = https://www.slovart.sk/ocenenia/nase-uspechy-na-panta-rhei-awards.html?page_id=26552 | dátum prístupu = 2023-08-15 | vydavateľ = www.slovart.sk | jazyk = sk}}</ref>
+|-
+|rowspan="2"|Dominik Dán - ''Krv nie je voda''
+|Najobľúbenejšia kniha zamestnancov Panta Rhei
+|{{won}}
+|-
+|Najpredávanejšia kniha roka
+|{{won}}
+|-
+|2016
+|rowspan="4"|Dominik Dán
+|rowspan="4"|Slovenský spisovateľ roka
+|{{won}}
+|-
+|2017
+|{{won}}
+|-
+|2018
+|{{won}}
+|-
+|rowspan="2"|2019
+|{{won}}
+|-
+|Dominik Dán - ''Nevieš dňa, nevieš hodiny''
+|Napredávanejšia kniha roka v Panta Rhei
+|{{won}}
+|-
+|rowspan="2"|2020
+|Dominik Dán
+|Slovenský spisovateľ roka
+|{{won}}
+|-
+|Dominik Dán - ''Klbko zmijí''
+|Napredávanejšia kniha roka v Panta Rhei
+|{{won}}
+|-
+|rowspan="2"|2021
+|Dominik Dán
+|Slovenský spisovateľ roka
+|{{won}}
+|-
+|Dominik Dán - ''Bremeno minulosti''
+|Napredávanejšia kniha roka v Panta Rhei
+|{{won}}
+|-
+|rowspan="2"|2022
+|Dominik Dán
+|Slovenský spisovateľ roka
+|{{won}}
+|-
+|Dominik Dán - ''Dáma kontra strelec''
+|Titul roka
+|{{won}}
+|-
+|}
+
+== Referencie ==
+{{Referencie}}
+
+== Externé odkazy ==
+* {{slc autor|dominik-dan}}
+* [https://www.litcentrum.sk/rozhovor/rozhovor-s-autorom-trilerov-dominikom-danom Bojím sa, že niektorí neuveria] – Knižná revue 25, 2007
+* [https://kultura.pravda.sk/kniha/clanok/39223-literarne-oko-je-dominik-dan-plagiator/ Literárne oko: Je Dominik Dán plagiátor?] – Pravda, 2010
+
+{{Dominik Dán (diela)}}
+{{Autoritné údaje}}
+
+{{DEFAULTSORT:Dán, Dominik}}
+[[Kategória:Dominik Dán| ]]
+[[Kategória:Slovenskí spisovatelia románov]]
+[[Kategória:Spisovatelia detektívok]]
+[[Kategória:Pseudonymy]]

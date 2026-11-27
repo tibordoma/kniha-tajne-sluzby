@@ -1,0 +1,78 @@
+{{Short description|1983 spy novel by John le Carré}}
+{{pp-extended|small=yes}}
+{{Use dmy dates|date=March 2025}}
+{{Infobox book | <!-- See Wikipedia:WikiProject_Novels or Wikipedia:WikiProject_Books -->
+| name         = The Little Drummer Girl
+| original_title = 
+| translator   = 
+| image        = Маленькая барабанщица.jpg
+| caption = First UK edition
+| author       = [[John le Carré]]
+| cover_artist = Jeffeson Godwin<ref>{{cite web |url=https://www.flickr.com/photos/boydehaas/5285309365/in/album-72157625652290628/ |title=Modern first editions: Le Carré 1983 |first=Boy |last=de Haas |date=23 December 2010 |website=[[Flickr]]}}</ref>
+| publication_place = United Kingdom
+| genre        = [[Spy fiction]] 
+| publisher    = [[Hodder & Stoughton]] (UK)
+| publication_date = 1 March 1983
+| media_type   = Print (hardback and paperback)
+| pages        = 430 (hardback edition)
+| isbn =  0-340-32847-9 |isbn_note= (UK hardback edition)
+| oclc= 9424294
+| congress = PR6062.E33 L43 1984
+| preceded_by  = 
+| followed_by  =
+}}
+'''''The Little Drummer Girl''''' is a [[spy novel]] by British writer [[John le Carré]], published in 1983. The story follows Charlie, an English actress and [[double agent]] working on behalf of the [[Mossad|Israeli intelligence agency]], and the manipulations of Martin Kurtz, an Israeli spymaster who intends to kill Khalil, a [[Palestinian political violence|Palestinian terrorist]] who masterminds bombings on [[Jewish]]-related targets in Europe.
+
+The novel has been adapted into a [[The Little Drummer Girl (film)|1984 film]] starring [[Diane Keaton]], and a [[The Little Drummer Girl (TV series)|2018 television series]] directed by [[Park Chan-wook]] and starring [[Florence Pugh]].
+
+==Plot summary==
+Martin Kurtz, an Israeli spy, recruits Charmian "Charlie" Ross, a 26-year-old radical left-wing English actress from a privileged background, as part of an elaborate scheme to eliminate Khalil, a [[Palestinian people|Palestinian]] terrorist. 
+
+As the first step in the plan, Kurtz's unit, abducts, interrogates, and kills Khalil's younger brother Salim. Joseph, Charlie's [[agent handling|case officer]], then impersonates Salim and travels around Europe with Charlie to make Khalil believe that Charlie and Salim are lovers. 
+
+Khalil discovers Salim is dead and believes that Charlie was having an affair with Salim before his death. He contacts Charlie and arranges for her to be taken to a [[Palestinian refugee camps|Palestinian refugee camp]]. She becomes more sympathetic to the Palestinian cause, and her divided loyalties bring her close to collapse. 
+
+Charlie trains as a bomber for Khalil's group, and is then sent on a mission to place a bomb at a lecture given by an Israeli moderate whose peace proposals are not to Khalil's liking. She carries out the mission under the Israelis' supervision, and as a result the Israelis are able to track Khalil down, enabling Joseph to kill him. 
+
+Charlie subsequently has a mental breakdown caused by the strain of her mission and her own internal contradictions, and the novel ends with Joseph, who has fallen in love with Charlie, contacting her once more.
+
+==Adaptations==
+===Film===
+{{Main|The Little Drummer Girl (film)|label1=''The Little Drummer Girl'' (film)}}
+''The Little Drummer Girl'' was made into a feature film by [[George Roy Hill]] in 1984. It starred [[Diane Keaton]] as Charlie, [[Yorgo Voyagis]] as Joseph and [[Klaus Kinski]] as Kurtz. The film changes Charlie from an English woman in her 20s to an American in her 30s. The film was released on DVD in 2006.
+
+===Television===
+{{Main|The Little Drummer Girl (TV series)|label1=''The Little Drummer Girl'' (TV series)}}
+A [[BBC]]/[[AMC (TV channel)|AMC]] [[The Little Drummer Girl (TV series)|serial]] adaptation was directed by [[Park Chan-wook]], starring [[Florence Pugh]], [[Alexander Skarsgård]], and [[Michael Shannon]].<ref>{{cite web |url=https://www.bbc.co.uk/mediacentre/latestnews/2018/little-drummer-girl-production |title=Production commences on The Little Drummer Girl |date= 8 February 2018 |publisher=BBC Media Centre}}</ref> It also stars [[Clare Holman]], Kate Sumpter, [[Charles Dance]], [[Simona Brown]], [[Michael Moshonov]], Amir Khoury, and [[Max Irons]]. The series debuted in November 2018.<ref>{{cite web |url=https://collider.com/little-drummer-girl-images-alexander-skarsgard-michael-shannon/#images |title=First 'The Little Drummer Girl' Images Show Off Alexander Skarsgard and a Mustachioed Michael Shannon |first=Vinnie |last=Mancuso |website=[[Collider (website)|Collider]] |date=30 July 2018}}</ref>
+
+==Reception==
+Some reviewers described ''The Little Drummer Girl'' as transcending the spy novel genre.<ref>{{cite news |url=https://www.nytimes.com/1983/02/25/books/books-of-the-times-253310.html |title=Books of the Times |first=Anatole |last=Broyard |date=25 February 1983 |newspaper=The New York Times}}</ref> "''The Little Drummer Girl'' is about spies", said [[William F. Buckley]], writing in ''[[The New York Times]]'', "as ''[[Madame Bovary]]'' is about adultery or ''[[Crime and Punishment]]'' about crime."<ref>{{cite news |url=https://www.nytimes.com/books/99/03/21/specials/lecarre-drummer.html |title=Terror and a Woman |first=William F. Jr |last=Buckley |date=13 March 1983 |newspaper=The New York Times}}</ref>
+
+[[John Grisham]], when queried by [[Bill Moyers]], picked ''The Little Drummer Girl'' as one of his favourite novels, saying,
+<blockquote>
+I love to read [[John le Carré]], the British guy who's really probably my favourite writer. ''The Little Drummer Girl'' is a book I read about every four or five years. It's just so clever and brilliantly plotted. It's the kinda book – and his writing is off the charts, the way he expresses himself and the way he describes people and dialogue – and every time I read that book, it inspires me to be better.<ref name="refname1" />
+</blockquote>
+
+==Inspiration==
+Several real-life people have been mentioned as inspirations for the character of Charlie:
+* British actress [[Vanessa Redgrave]], who at the time of writing the novel was controversial for expressing her [[Anti-Zionism|anti-Zionist]] views.
+* John Le Carré's half-sister, [[Charlotte Cornwell]], who was at the time a young actress with radical political views.<ref>{{cite news |url=https://www.thetimes.com/culture/tv-radio/article/john-le-carr-inspired-by-his-radical-half-sister-b38rhd2x6 |title=John Le Carré inspired by his 'radical' half-sister |first=Matthew |last=Moore |date=13 October 2018 |newspaper=[[The Times]]}}</ref>
+* American journalist, human rights advocate, and scholar of [[Arabic literature]] [[Janet Lee Stevens]], who was nicknamed "the little drummer girl" by Palestinians, and who gave John le Carré a tour of the [[Sabra and Shatila massacre|Sabra and Shatila]] refugee camps in Lebanon.<ref>{{cite book |title=The Good Spy: The Life and Times of Robert Ames |last1=Bird |first1=Kai |date=2014 |publisher=[[Crown Publishers]] |isbn=978-0-30788-975-1 |location=New York City |page=276 |url=https://archive.org/details/goodspylifedeath00bird/page/276}}</ref>
+
+==References==
+<references>
+<ref name="refname1">{{cite web |first=Bill |last=Moyers |title=Bill Moyers talks with John Grisham |url=https://www.pbs.org/moyers/journal/archives/grishamexcl_flash.html |publisher=PBS |access-date=6 November 2014}}</ref>
+</references>
+
+==External links==
+
+{{John le Carré}}
+{{DEFAULTSORT:Little Drummer Girl, The}}
+[[Category:1983 British novels]]
+[[Category:1983 English-language novels]]
+[[Category:British spy novels]]
+[[Category:Novels about terrorism]]
+[[Category:British novels adapted into films]]
+[[Category:Spy novels adapted into films]]
+[[Category:Novels by John le Carré]]
+[[Category:Hodder & Stoughton books]]

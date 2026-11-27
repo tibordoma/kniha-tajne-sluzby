@@ -1,0 +1,70 @@
+{{Short description|American economist (1933–2019)}}
+{{About|an economist freed during a 1962 spy swap|the cricket player|Frederick Pryor (cricketer)}}
+{{Use American English|date=July 2016}}
+{{Use mdy dates|date=September 2019}}
+{{Infobox academic
+| birth_name   = Frederic LeRoy Pryor
+| birth_date   = {{Birth date|1933|4|23}}
+| birth_place  = [[Owosso, Michigan]], U.S.
+| death_date   = {{Death date and age|2019|9|2|1933|4|23}}
+| death_place  = [[Newtown Square, Pennsylvania]], U.S.
+| occupation   = College professor
+| known_for    = involvement in Cold&nbsp;War "spy&nbsp;swap"
+| spouse       = Zora Prochazka
+| institutions = [[Swarthmore College]]
+| education    = {{Plainlist|
+*[[Oberlin College]] (BA)
+*[[Yale University]] (MA, PhD)
+*[[Free University of Berlin]]}}
+| discipline   = Economics
+| thesis_title = The Communist Foreign Trade System
+| thesis_year  = 1962
+}}
+
+'''Frederic LeRoy Pryor''' (April 23, 1933 – September 2, 2019)<ref name=":1">{{Cite web|author=Valerie Smith|url=https://www.swarthmore.edu/news-events/honor-professor-emeritus-economics-frederic-l-pryor|title=In Honor of Professor Emeritus of Economics Frederic L. Pryor|publisher=Swarthmore College|date=September 10, 2019}}</ref><ref name=Sandomir>Richard Sandomir, [https://www.nytimes.com/2019/09/11/world/europe/frederic-pryor-player-in-bridge-of-spies-case-dies-at-86.html Frederic Pryor, Player in 'Bridge of Spies' Case, Dies at 86], ''New York Times'' (September 11, 2019).</ref> was an American economist. While studying in Berlin during the [[Berlin Wall|partition of the city]] in 1961, he was imprisoned in [[East Germany]] for six months, then released in a [[Cold War]] "[[spy swap]]" that also involved [[1960 U-2 incident|downed American U-2]] pilot [[Francis Gary Powers]] and Soviet intelligence officer [[Rudolf Abel]]. He spent the bulk of his career as a member of the [[Swarthmore College]] faculty, as a professor of economics.
+
+== Early life and education ==
+Frederic LeRoy Pryor and his twin brother Millard were born in [[Owosso, Michigan]], but spent most of their childhood in [[Mansfield, Ohio]], where they graduated from [[Mansfield Senior High School]] in 1951.<ref>{{cite web |first=Valerie |last=Smith |title=In Honor of Professor Emeritus of Economics Frederic L. Pryor |url=https://www.swarthmore.edu/news-events/honor-professor-emeritus-economics-frederic-l-pryor |website=News & Events |publisher=Swarthmore College |date=September 10, 2019 |access-date=2026-09-17}}</ref> He attended [[Oberlin College]], where he received a [[bachelor's degree]] in [[chemistry]] in 1955. He then spent a year in [[South America]] and [[Europe]], which included three months living and working on a [[Intentional community|commune]] in [[Paraguay]].<ref name=":1" /><ref name=Sandomir/> He studied [[economics]] at [[Yale University]], where he received a [[master's degree]] in 1957, then undertook a [[doctorate]] program.<ref name=":1" />
+
+== Cold War incident ==
+In 1959, as part of his doctorate studies, Pryor went to Berlin, where he was finishing his doctoral thesis and also taking classes at the [[Free University of West Berlin]].<ref>Alan Glenn, [https://michigantoday.umich.edu/2016/01/21/the-spy-who-never-was/ The spy who never was], ''Michigan Today'', University of Michigan (January 21, 2016).</ref><ref name=ensnared>Jeff Gammage, [https://www.inquirer.com/philly/education/20151025_Swarthmore_prof_was_snared_in__Bridge_of_Spies__case.html Swarthmore prof was snared in 'Bridge of Spies' case], ''Philadelphia Inquirer'' (October 25, 2015).</ref> In August 1961, days after the [[Berlin Wall]] was erected, he visited [[East Berlin]] to deliver a copy of his dissertation to a professor there, and to contact a friend's sister, an engineer who – unknown to Pryor – in violation of East German law, had just [[Eastern Bloc emigration and defection|fled to West Germany]].<ref name=Sandomir/><ref name=":0"/> The [[Stasi]] (East German [[secret police]]) arrested Pryor on charges of aiding the woman's escape; after the police found a copy of Pryor's doctoral dissertation (an analysis of [[Soviet bloc]] foreign trade), he was accused of espionage and detained in [[Berlin-Hohenschönhausen Memorial|Hohenschönhausen prison]].<ref>{{Cite web|language=|url=https://michigantoday.umich.edu/2016/01/21/the-spy-who-never-was/|title=The spy who never was|author=|website=|date=2016-01-21|publisher=|access-date=2020-08-29|archive-date=2020-06-05|archive-url=https://web.archive.org/web/20200605024404/https://michigantoday.umich.edu/2016/01/21/the-spy-who-never-was/|url-status=live}}</ref><ref name=Sandomir/><ref name=":0">Ryan Dougherty, [http://www.swarthmore.edu/news-events/economist-frederic-pryor-recounts-life-a-spy Economist Frederic Pryor Recounts Life as a 'Spy'], Swarthmore College (October 21, 2015).</ref> Pryor's cell was directly above an East German torture room.<ref name=ensnared/> While jailed, Pryor was intensively interrogated,<ref name=Sandomir/> although not tortured.<ref name=ensnared/>
+
+On February 10, 1962, after almost six months of detention, Pryor was freed at [[Checkpoint Charlie]], just before American [[Lockheed U-2|U-2]] pilot [[Francis Gary Powers]] was swapped for Soviet Spy [[Colonel]] [[Rudolf Abel]] at the [[Glienicke Bridge]] between [[West Berlin]] and [[Potsdam]], [[East Germany]],<ref name=Sandomir/><ref name="TIME-1962-02-16">{{cite magazine|url=http://www.time.com/time/printout/0,8816,829027,00.html|title=Abel for Powers|last=|first=|date=February 16, 1962|magazine=[[Time (magazine)|Time]]|access-date=July 3, 2008}}{{dead link|date=July 2021|bot=medic}}{{cbignore|bot=medic}}</ref><ref>{{cite news|last1=Wicker|first1=Tom|title=Powers is Freed by Soviet in an Exchange for Abel; U-2 Pilot on Way to U.S.|url=https://www.nytimes.com/learning/general/onthisday/big/0210.html#article|accessdate=October 17, 2015|work=The New York Times|date=February 10, 1962}}</ref> as a result of negotiations conducted by [[James B. Donovan]].<ref name=Sandomir/>
+
+Pryor's involvement in this incident is dramatized as a subplot in the 2015 film ''[[Bridge of Spies (film)|Bridge of Spies]]'' starring [[Tom Hanks]] as Donovan.<ref name=":0" /> Actor Will Rogers depicted Pryor.<ref>Mark Jenkins, [https://www.npr.org/2015/10/15/448667560/spielberg-takes-on-the-cold-war-in-bridge-of-spies Spielberg Takes On The Cold War In 'Bridge Of Spies'], NPR (October 15, 2015).</ref> Pryor was not consulted for the film, about which he commented, "It was good. But they took a lot of liberties with it."<ref name=":0" />
+
+== Career ==
+Pryor received his doctorate from Yale in 1962, but his purported involvement in espionage and his imprisonment limited job opportunities in government—his preferred career—or industry.<ref name=":0" /><ref name=":1" /> Pryor did not want to teach but went to work in academia, as an economics instructor at the [[University of Michigan]] until 1964 and as a staff research economist at Yale until 1967. He joined the economics faculty at Swarthmore College in 1967;<ref name=Sandomir/> "Swarthmore didn't care" about his imprisonment, Pryor recalled. "In fact, I think the students kind of got a kick out of having an ex-con teaching them". He became a full professor, and chaired the department for three periods in the 1980s.<ref name=":1" /> Pryor specialized in [[comparative economics]];<ref name=":1"/><ref name=ensnared/> he retired from active work at the college in 1998, but remained a [[professor emeritus]].<ref name=Sandomir/><ref name=":1"/> Pryor published 13 books and more than 130 scholarly articles.<ref name=":1" /><ref>{{Cite web|last=L. Pryor|first=Frederic|date=6 March 2011|title=Web Page of Frederic L. Pryor|url=https://www.swarthmore.edu/SocSci/Economics/fpryor1/|access-date=19 June 2021|website=[[Swarthmore College]]}}</ref>
+
+Pryor worked as an economic advisor in [[Ukraine]] and [[Latvia]], was employed as a consultant to the World Bank in Africa, served as a Research Director to the Pennsylvania Tax Commission, and was a research associate at both the [[Hoover Institution]] in Palo Alto, California, and the [[Brookings Institution]] in Washington, D.C.<ref name=":1" /> He twice served as [[judge of elections]], a local elected position in Pennsylvania.<ref name=":1"/> He won research grants from the National Science Foundation, the National Council of Soviet and East European Studies, and the Carnegie Endowment for International Peace. He served as a trustee at [[Historically black colleges and universities|historically black colleges]] such as [[Miles College]], [[Wilberforce University]], and [[Tougaloo College]].<ref name=":1" />
+
+== Personal life ==
+On March 26, 1964, Pryor married Zora Prochazka, who was also an economist.<ref name=Sandomir/> They remained together until her death in 2008.<ref name=":1" />
+
+Pryor died on September 2, 2019, in [[Newtown Township, Delaware County, Pennsylvania|Newtown Square, Pennsylvania]], where he had lived the final 11 years of his life. He was survived by his son and three grandchildren.<ref name=":1" />
+
+==Works==
+* {{cite book|last=Pryor|first=Frederic|title=The Communist Foreign Trade System
+|year=1963|language=English|publisher=The M.I.T. Press|location=Cambridge, Massachusetts|isbn=9780262160087}}
+* Pryor, Frederic L. (1985).  ''A Guidebook to the Comparative Study of Economic Systems''.  Englewood Cliffs, New Jersey: Prentice-Hall, Inc. {{ISBN|0133688534}}.
+
+== References ==
+{{Reflist|30em}}
+
+== External links ==
+{{portal|Biography}}
+*[http://www.swarthmore.edu/SocSci/Economics/fpryor1/ Pryor's resume]
+* {{Internet Archive author |sname  = Frederic Pryor}}
+{{Authority control}}
+
+{{DEFAULTSORT:Pryor, Frederic}}
+[[Category:1933 births]]
+[[Category:2019 deaths]]
+[[Category:American economists]]
+[[Category:American people imprisoned in Germany]]
+[[Category:Oberlin College alumni]]
+[[Category:People from Owosso, Michigan]]
+[[Category:Prisoners and detainees of East Germany]]
+[[Category:Swarthmore College faculty]]
+[[Category:University of Michigan faculty]]
+[[Category:Yale Graduate School of Arts and Sciences alumni]]

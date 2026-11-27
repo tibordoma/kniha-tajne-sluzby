@@ -1,0 +1,66 @@
+{{Distinguish|Spy Dust (book)}}
+{{Chembox
+<!-- Images -->
+| ImageFile = Nitrophenyl pentadienal.svg
+| ImageSize = 200px
+| ImageAlt = 
+<!-- Names -->
+| PIN = (2''E'',4''E'')-5-(4-Nitrophenyl)penta-2,4-dienal
+| OtherNames = 
+<!-- Sections -->
+| Section1 = {{Chembox Identifiers
+| CASNo = 49678-09-3
+| CASNo1_Ref = {{cascite|correct|CAS}}
+| CASNo1 = 2608-48-2 
+| CASNo1_Comment = (non-specific) 
+| UNII_Ref = {{fdacite|correct|FDA}}
+| UNII = DY58Y5T5YN
+| PubChem = 5940153
+| ChemSpiderID = 4757534
+| SMILES = c1cc(ccc1/C=C/C=C/C=O)[N+](=O)[O-]
+| StdInChI = 1S/C11H9NO3/c13-9-3-1-2-4-10-5-7-11(8-6-10)12(14)15/h1-9H/b3-1+,4-2+
+| StdInChIKey = BKLWQDSDJBFRDF-ZPUQHVIOSA-N
+  }}
+| Section2 = {{Chembox Properties
+| C=11|H=9|N=1|O=3
+| Appearance = 
+| Density = 
+| MeltingPt = 
+| BoilingPt = 
+| Solubility = 
+  }}
+| Section3 = {{Chembox Hazards
+| MainHazards =
+| FlashPt =
+| AutoignitionPt =
+  }}
+}}
+
+'''Nitrophenyl pentadienal''', '''nitrophenylpentadienal''', '''NPPD''', or '''METKA''' (Russian for "mark") colloquially known as "spy dust",<ref>{{Cite journal | journal =  Toxicology and Applied Pharmacology| date = 1987 | volume = 87 | issue = 1 | pages = 121–126 | title = Absorption and metabolism of 5-(4-nitrophenyl)-2,4-pentadienal (Spydust) |vauthors=Burka LT, Sanders JM, Kool CP, Kim YC, Matthews HB | pmid= 3798448 | doi=10.1016/0041-008x(87)90090-1| bibcode = 1987ToxAP..87..121B }}</ref> is a chemical compound used as a [[Taggant|tagging agent]] by the [[KGB]] during the [[Cold War]] Soviet Era.   [[Soviet]] authorities in [[Moscow]] tracked Americans by applying an almost invisible powder to their clothing, cars, doorknobs and other objects. Some other variants of "spy dust" may have contained [[luminol]] and would glow under [[ultraviolet light]].<ref>[https://www.nytimes.com/1986/02/15/world/us-says-spy-dust-used-by-the-russians-is-no-health-hazard.html U.S. SAYS 'SPY DUST' USED BY THE RUSSIANS IS NO HEALTH HAZARD], ''[[New York Times]]''</ref><ref>[[Tony Mendez]], [[Bruce Henderson (author)|Bruce Henderson]], [https://books.google.com/books?id=NE1bJOQX_c0C&dq=spy%20kgb%20construction%20flat&pg=PA121  Spy Dust: Two Masters of Disguise Reveal the Tools and Operations], Page 121.</ref><ref name="dic">[https://books.google.com/books?id=J9RQCgAAQBAJ&dq=METKA%20KGB&pg=PA194 Historical Dictionary of Russian and Soviet Intelligence], Page 194.</ref>
+
+==History==
+Spy dust was first discovered in [[England]] in the 1930s.<ref>[[Steve Mirsky]], [http://www.scientificamerican.com/podcast/episode/a011738c-e7f2-99df-37f901710bcea388/ Radioactive Spy Dust and the Litvinenko Case; Ode To Grad Students], (December 20, 2006).</ref>
+ 
+It was first revealed to the [[Central Intelligence Agency]] in Moscow in 1963 by [[Alexander Chrepanov]], a KGB [[walk-in agent]].<ref name="dic"/>
+
+Spy dust was detected in the Soviet Union in 1970s in tiny quantities.
+
+In 1984, KGB officer [[Sergei Votontsov]] (Code name GT/COWL) provided a  sample of the substance.<ref name="dic"/>
+
+Soviet defector [[Vitaly Yurchenko]] confirmed the chemical.<ref name="dic"/><ref>[http://intelligenceref.blogspot.ru/2010/11/spy-dust.html Spy Dust]</ref>
+
+In the summer of 1985  the powder  began to appear in Moscow in much larger quantities.  Concerned about the health effects of the substance, the [[United States]] [[State Department]] publicly protested to the Soviets. It was later determined that the health threat was low.<ref>[https://www.latimes.com/archives/la-xpm-1985-08-21-mn-1011-story.html KGB Tracking Diplomats With 'Spy Dust,' U.S. Says : Step-up in Agents's Use Protested], ''[[Los Angeles Times]]'', August 21, 1985.</ref><ref>{{cite journal | pmid = 3525138 | volume=8 | issue=4 | title=NPPD (spy dust) is predicted to be a mutagen | journal=  Environmental Mutagenesis| pages=627–30 | vauthors=Klopman G, Kalos A, Frierson M, Rosenkranz HS | doi=10.1002/em.2860080413| year=1986 }}</ref><ref>{{cite journal | doi = 10.1126/science.229.4717.952 | pmid=17782513 | volume=229 | issue=4717 | title="Spy Dust" Irritates Diplomats | journal=Science | pages=952| year=1985 | last1=Marshall | first1=E. | bibcode=1985Sci...229..952M }}</ref>
+
+Beginning about 2005-2015, a chemical tracking kit for law enforcement agencies was developed using NPPD.<ref>[http://www.fsijournal.org/article/S0379-0738%2813%2900129-1/fulltext Development of a field kit for use by non-scientists for chemical tracking using 5-(4-nitrophenyl)-2,4-pentadien-1-al]</ref> To detect NPPD a 0.1% [[methanol]] solution of [[naphthoresorcinol]] is added to a swab of the item in question and then concentrated hydrochloric acid is added. The observation of a red color indicates a positive test.<ref>{{cite journal | doi = 10.1016/j.forsciint.2005.02.026 | pmid=15939173 | volume=152 | issue=1 | title=5-(4-Nitrophenyl)-2,4-pentadien-1-al (NPPD) used as a tracer by nonscientists at a simulated crime scene | journal=Forensic Science International | pages=29–34| year=2005 | last1=Suzuki | first1=Shinichi | last2=Ohta | first2=Hikoto | last3=Suzuki | first3=Yasuhiro | last4=Sugita | first4=Ritsuko | last5=Kasamatsu | first5=Masaaki | last6=Mori | first6=Masahito | last7=Nakajima | first7=Hidemitsu }}</ref> Naphthoresorcinol was frequently used in early organic chemistry investigations to determine the presence of [[aldehyde]] groups in solution; a red [[adduct]] is formed in acidic solution.<ref>[http://scienceblogs.com/moleculeoftheday/2009/04/08/naphthoresorcinol-old-timey-te/ Naphthoresorcinol (Old-timey tests) Posted by Molecule of the Day on April 8, 2009]</ref>
+
+==Notes==
+<references/>
+
+{{Soviet Union–United States relations|state=collapsed}}
+
+[[Category:Soviet Union–United States relations]]
+[[Category:KGB]]
+[[Category:Cold War espionage]]
+[[Category:Foreign relations of the Soviet Union]]
+[[Category:4-Nitrophenyl compounds]]
+[[Category:Aldehydes]]

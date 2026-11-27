@@ -1,0 +1,52 @@
+{{Short description|French photographer and inventor}}
+{{Use dmy dates|date=February 2021}}
+{{Use British English|date=April 2025}}
+[[File:René-Dagron.jpg|thumb|150px|René Dagron]]
+'''René Prudent Patrice Dagron'''  (17 March 1817 – 13 June 1900) was a French [[photographer]] and [[inventor]]. He was born in [[Aillières-Beauvoir]], [[Sarthe]], [[France]].<ref name="UCLA chrono">[https://www.srlf.ucla.edu/exhibit/text/Chronology.htm CHRONOLOGY OF MICROFILM DEVELOPMENTS 1800 &ndash; 1900] from UCLA</ref>
+On 21 June 1859, Dagron was granted the first [[microfilm]] [[patent]] in history.<ref name="Illinois State Archives">[http://www.cyberdriveillinois.com/publications/pdf_publications/fortherecordwinter07.pdf Newsletter of the Illinois State Archives & The Illinois State Historical Records Advory Board] {{webarchive|url=https://web.archive.org/web/20080516063209/http://cyberdriveillinois.com/publications/pdf_publications/fortherecordwinter07.pdf |date=16 May 2008 }} Jesse White Secretary of State & State Archivist Volume 2 Number 1 Quote: "Despite Dancer’s early work, in 1859, Ree Dagron, a French optician, received the first patent for microfilm. Using Dancer’s techniques, Dagron manufactured and sold microphotograph trinkets. In 1870&ndash;71, during the Franco-Prussian War, Dagron demonstrated a practical use for microforms. During the siege of Paris, the French used carrier pigeons to transparrt microfilmed messages across German dices."</ref><ref name="UCLA">[https://www.srlf.ucla.edu/exhibit/text/hist_page3.htm RENE DAGRON] from UCLA Quote: "On June 21, 1859, Dagron received the first microfilm patent ever granted"</ref> Dagron is also considered the inventor of the miniature photographic jewels ({{langx|fr|Bijoux photographiques microscopiques}}) known as [[Stanhope (optical bijou)|Stanhopes]] because a modified [[Stanhope lens]] is used to view the microscopic picture attached to the lens.<ref name="bijoux photographique">[https://books.google.com/books?id=aycBAAAAQAAJ&pg=RA1-PA99 Section française, catalogue officiel: catalogue officiel] p. 99 By International exhibition, 1812 Published by Impr. impriale, 1812 Original from Oxford University Digitized 8 June 2006 882 pages</ref> He is buried at [[Ivry Cemetery]], [[Ivry-sur-Seine]].
+
+== Early life ==
+
+He grew up in rural France but he left for [[Paris]] at an early age. In Paris he distinguished himself in the study of [[Physics]] and [[Chemistry]]. As a chemistry student Dagron became interested in [[Daguerrotype]]s when the process of producing them was announced on 19 August 1839.<ref name="UCLA"/> After graduation, Dagron established a photographic portrait studio in Paris.<ref name="UCLA"/> While in Paris Dagron became familiar with the [[collodion]] wet plate and collodio-albumen [[dry plate]] processes which he would later adapt to his microfilm techniques.<ref name="UCLA"/>
+
+== Stanhope Viewers ==
+
+In 1857 [[John Benjamin Dancer]]'s microfilms were exhibited in Paris for the first time and Dagron immediately saw their potential. He used the concept of microphotography to produce simple microfilm viewers which he would later manufacture and incorporate into novelties and souvenir products as well as other applications. Soon after that, Dagron encountered problems with imitators and people infringing on his patents.
+
+On 21 June 1859, Dagron was granted the first microfilm patent in history and in the same year he introduced his photographic miniature Stanhope toys and jewels during the [[International Exhibition]] in Paris.<ref name="Illinois State Archives"/><ref name="UCLA"/><ref name="Focal Encyclopedia of Photography">[https://books.google.com/books?id=VYyldcYfq3MC&dq=microscopic+jewels+stanhope&pg=RA1-PA94 The Focal Encyclopedia of Photography: Digital Imaging, Theory and Applications, History, and Science] p. 94 By Michael R. Peres Contributor Michael R. Peres Published by Focal Press, 2007 {{ISBN|978-0-240-80740-9}}</ref>
+
+In 1862, Dagron exhibited his miniature Stanhope viewers during the [[1862 International Exhibition]] in London.<ref name="UCLA chrono"/><ref name="bijoux photographique"/> In the London Fair he received an honourable mention and presented a set of microfilms to [[Queen Victoria]].<ref name="UCLA chrono"/> The same year Dagron published his book: "''Cylindres photo-microscopiques montes et non-montes sur bijoux, brevetes en France et a l'etranger''".<ref name="UCLA chrono"/> (Translated as: "Photomicroscopic cylinders mounted and non-mounted on jewels: Patents in France and abroad").
+
+In 1864 Dagron published the 36-page booklet ''Traite de Photographie Microscopique'' in which he described in great detail the process he invented in producing microfilm positives from normal size negatives. The microfilm industry is considered to have been created by him, starting in 1859 when he obtained his patent.<ref name="UCLA"/>
+
+== Franco-Prussian War ==
+
+During the [[Siege of Paris (1870–1871)|Siege of Paris]] (1870–1871) by the [[Prussian Army]], Dagron proposed to the authorities to use his microfilming process to carry the messages by [[carrier pigeons]] across German lines.<ref name="Illinois State Archives"/><ref name="J.D. Hayhurst">[http://www.cix.co.uk/~mhayhurst/jdhayhurst/pigeon/pigeon.html The Pigeon Post into Paris 1870&ndash;1871 by J.D. Hayhurst O.B.E. Prepared in digital format by Mark HayhurstmCopyright ©1970 John Hayhurst ] {{Webarchive|url=https://web.archive.org/web/20160608220722/http://www.cix.co.uk/~mhayhurst/jdhayhurst/pigeon/pigeon.html |date=8 June 2016 }} Quote: "He now proposed to Rampont that his process should be applied to pigeon messages and a contract was concluded on 11th November. "</ref>
+
+Rampont, the man in charge of the carrier pigeon program, agreed and a contract was signed on 11 November. According to the contract Dagron was to be paid 15 [[French franc|francs]] per 1000 characters photographed.<ref name="J.D. Hayhurst"/> A clause in the contract, signed by an official named Picard, gave Dagron the title of "chief of the photomicroscopic correspondence postal service" mentioning in [[French language|French]]: "''M. Dagron a le titre de chef de service des correspondences postales photomicroscopiques. Il relève directement du Directeur Général des Postes'',"<ref name="J.D. Hayhurst"/> ( which translates as "Mr. Dagron has the title of the chief of the photomicroscopic correspondence postal service. He reports directly to the Director General of the Post Office").
+
+After a period of difficulties and through hardships brought on by the war and the lack of equipment, Dagron finally achieved a photographic reduction of more than 40 diameters.<ref name="J.D. Hayhurst"/> The microfilms so produced weighed approximately 0.05 [[gram]]s each and a pigeon was able to carry up to 20 at a time.<ref name="J.D. Hayhurst"/> Up to that point a page of a message could be copied in a microfilm approximately measuring 37&nbsp;mm by 23&nbsp;mm but Dagron was able to reduce this to a size of approximately 11&nbsp;mm by 6&nbsp;mm which was a significant reduction in the area of the microphotograph.<ref name="J.D. Hayhurst"/>
+
+Dagron photographed pages of newspapers in their entirety which he then converted into miniature photographs. He subsequently removed the collodion film from the glass base and rolled it tightly into a cylindrical shape which he then inserted into miniature tubes that were transported fastened to the tail feathers of the pigeons. Upon receipt the microphotograph was reattached to a glass frame and was then projected by [[magic lantern]] on the wall. The message contained in the microfilm could then be transcribed or copied.<ref name="Focal Encyclopedia of Photography"/>
+
+By 28 January 1871, when Paris and the [[Government of National Defense]] surrendered, Dagron had delivered 115,000 messages to Paris by carrier pigeon.<ref name="UCLA chrono"/>
+
+== References ==
+{{Reflist|30em}}
+
+==External links==
+* {{Gutenberg author | id=8766}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Dagron, Rene}}
+[[Category:1817 births]]
+[[Category:1900 deaths]]
+[[Category:19th-century French inventors]]
+[[Category:19th-century French chemists]]
+[[Category:19th-century French photographers]]
+[[Category:Pioneers of photography]]
+[[Category:People from Sarthe]]
+[[Category:Burials at Ivry Cemetery]]
+[[Category:Magic lanterns]]
+[[Category:19th-century French male photographers]]

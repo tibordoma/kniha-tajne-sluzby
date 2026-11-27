@@ -1,0 +1,48 @@
+{{short description|Soviet actress}}
+{{family name hatnote|Ivanovna|Kronberg|lang=Eastern Slavic}}
+{{Infobox person
+| name        = Larisa Kronberg
+| birth_name  = Larisa Ivanovna Kronberg
+| birth_date  = {{birth date|1929|5|23|df=y}}
+| birth_place = [[Penza]], [[Russian SFSR]], [[Soviet Union]]
+| death_date  = {{Death date and age|2017|4|23|1929|5|23|df=y}}
+| death_place = [[Moscow]], [[Russia]]
+| other_names = Larisa Kronberg-Sobolevskaya, Larisa Sobolevskaya
+| occupation  = Actress
+| education   = [[Gerasimov Institute of Cinematography|All-Union State Institute of Cinematography]]
+}}
+'''Larisa Ivanovna Kronberg''' (also known as '''Larisa Kronberg-Sobolevskaya''' and '''Larisa Sobolevskaya''', {{langx|ru|Лариса Ивановна Кронберг}}; 23 May 1929 – 23 April 2017) was a Soviet [[Russia]]n actress and a [[KGB]] agent.
+
+==Biography==
+Kronberg was born in [[Penza]], [[Soviet Union]], the daughter of an army officer. She first lived with her father in [[Ufa]] and later moved to [[Podolsk]], where she graduated. After graduation, she enrolled for the [[Gerasimov Institute of Cinematography|All-Union State Institute of Cinematography]] in 1948. She interrupted her education when she married a man from [[Georgia (country)|Georgia]] and gave birth to her son. However, she divorced before turning 30 and her son died early from drug abuse. In 1954, she got her acting degree and worked for [[Mosfilm]] until 1983.<ref name="eg.ru">[https://www.eg.ru/culture/66167/ Как советская актриса и бывший уголовник вербовали французского посла]. ''[[Express Gazeta]]'' (in Russian). May 2, 2017. Retrieved January 18, 2019.</ref><ref>[https://soviet-art.ru/soviet-actress-larisa-kronberg/ "Soviet actress Larisa Kronberg"]. ''Soviet Art, USSR culture''. Retrieved January 18, 2019.</ref><ref>[http://ufa.bezformata.com/listnews/agent-kgb-larisa-kronberg/56953322/ Красавица-актриса, агент КГБ, Лариса Кронберг умерла в одиночестве и забвении]. ''ufa.bezformata.com'' (in Russian). April 29, 2017. Retrieved January 18, 2019.</ref>
+
+She was named Best Actress at the [[1955 Cannes Film Festival]] for her performance in ''[[A Big Family]]'', directed by [[Iosif Kheifits]].<ref>[https://capelino.com/gone-from-the-life-of-larisa-kronberg/ "Gone from the life of Larisa Kronberg"]. ''capelino.com''. Retrieved January 18, 2019.</ref>
+
+In 1958, she was involved in the [[Sexpionage#Ambassador Dejean Affair – Soviet Union|Ambassador Dejean Affair]]: Kronberg lured Dejean in a [[Honey trapping|honey trap]].<ref>{{cite book |last=Fédorovski |first=Vladimir |title=Au cœur du Kremlin |language=French |isbn=2234084792}}</ref>
+
+She was in a long-time relationship with World Chess Champion [[Mikhail Tal]] since about 1960, they parted in the late 1960s. In her last years, she lived alone in a flat in Moscow, where she died on 23 April 2017 after a long illness.<ref name="eg.ru" />
+
+==Selected filmography==
+* ''[[A Big Family]]'' (1954)
+* ''[[A Girl with a Guitar]]'' (1958)
+* ''[[Russian Souvenir]]'' (1960)
+* ''[[Incognito from St. Petersburg]]'' (1977)
+* ''[[The Luncheon on the Grass (film)|The Luncheon on the Grass]]'' (1979)
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{IMDb name|nm0472115}}
+
+{{Prix d'interprétation féminine}}
+{{Authority control}}
+
+{{DEFAULTSORT:Kronberg, Larisa}}
+[[Category:1929 births]]
+[[Category:2017 deaths]]
+[[Category:People from Penza]]
+[[Category:Russian film actresses]]
+[[Category:Soviet film actresses]]
+[[Category:People of the KGB]]
+[[Category:Cannes Film Festival Award for Best Actress winners]]

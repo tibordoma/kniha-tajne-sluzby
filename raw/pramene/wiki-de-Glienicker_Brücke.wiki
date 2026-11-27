@@ -1,0 +1,208 @@
+{{Infobox Brücke
+|BEZEICHNUNG= {{RSIGN|DE|B|1}} Glienicker Brücke
+|BILD=Glienicker Brücke.JPG
+|BILDTEXT=Blick vom [[Park Babelsberg]] im Süden auf die Brücke<br /> – unterschiedliche Grüntöne im Farbanstrich lassen die Grenze zwischen Potsdam und Berlin in der Brückenmitte erkennen –
+|OFFIZIELLERNAME=
+|NUTZUNG= [[Straßenverkehr]]
+|ÜBERFÜHRT= [[Bundesstraße 1|B&nbsp;1]]
+|QUERUNG= [[Havel]]
+|UNTERFÜHRT= 
+|ORT=
+|UNTERHALT=
+|ID=
+|KONSTRUKTION=dreifeldrige Eisen[[fachwerkbrücke]] ''(fachwerkversteifte [[Zügelgurtbrücke]])''
+|LÄNGE= 128 m
+|BREITE= 22 m
+|SPANNE= 74 m
+|KONSTRUKTIONSHÖHE=
+|HÖHE=
+|TRAGFÄHIG=
+|DURCHFAHRT= 5,46 m – 5,68 m
+|LICHTEHÖHE=
+|VERKEHR=
+|BAUKOSTEN=
+|BAUBEGINN=1906
+|FERTIGSTELLUNG=
+|ERÖFFNUNG= 16. November 1907
+|PLANER=
+|SCHLIESSUNG=
+|MAUT=
+|EXTRA=
+|POSKARTE= 
+ |BREITENGRAD=52/24/48/N
+ |LÄNGENGRAD=13/05/25/E
+|REGION-ISO=DE-BE/DE-BB
+|MEERESHÖHE=
+|MEERESHÖHE-BEZUG=
+|BILD-KARTE=
+|BILD-KARTE-TITEL=
+|BILD-KARTE-BREITE=
+|BILD-KARTE-BESCHREIBUNG=
+}}
+
+Die '''Glienicker Brücke''' über die [[Havel]] zwischen [[Berlin]] und [[Potsdam]] verbindet im Verlauf der [[Bundesstraße&nbsp;1]] die [[Königstraße (Berlin-Wannsee)|Königstraße]] ([[Berlin-Wannsee]]) mit der Berliner Straße in der [[Berliner Vorstadt]] von Potsdam. Ihren Namen verdankt die [[Straßenbrücke]] dem in der Nähe gelegenen ehemaligen Gut [[Park Klein-Glienicke|Klein Glienicke]], an dessen Stelle heute das [[Schloss Glienicke]] liegt. Die [[Fachwerkbrücke]] wurde Ende 1907 als viertes Bauwerk an dieser Stelle unter dem Namen ''Kaiser-Wilhelm-Brücke'' eröffnet, der sich jedoch nicht durchsetzte.
+
+Quer über die Brückenmitte verläuft die Landesgrenze zwischen [[Brandenburg]] und [[Land Berlin|Berlin]] bzw. die Stadtgrenze zu Potsdam. Während der Zeit der [[Deutsche Teilung|Deutschen Teilung]] erlangte die Glienicker Brücke weltweite Bekanntheit durch den am 11.&nbsp;Februar 1986 spektakulär inszenierten dritten und letzten [[#Agentenaustausch 1986|Agentenaustausch]].
+
+== Lage ==
+Nördlich der Brücke befindet sich der [[Jungfernsee]] und südlich davon die [[Glienicker Lake]] mit dem Beginn des [[Teltowkanal]]s. Der Frachtverkehr über die [[Binnenwasserstraße]] Havel kürzt den [[Potsdamer Havel]]bogen durch den [[Sacrow-Paretzer Kanal]] ab und fährt daher nicht unter der Brücke durch. Auch der [[Abfluss|Durchfluss]] des Wassers nimmt überwiegend den kürzeren Weg. Dem Schloss Glienicke liegt das [[Jagdschloss Glienicke]] gegenüber, das heute als Sozialpädagogische Fortbildungsstätte Berlin-Brandenburg (SFBB) bekannt ist.
+
+Die [[Längsachse]] der Brücke befindet sich exakt in Ost-West-Richtung und zeigt somit auf die Sonnenaufgangs- beziehungsweise -untergangspunkte der [[Äquinoktium|Tag-und-Nacht-Gleichen]].
+
+== Geschichte ==
+
+=== Hölzerne Brücken 1660 und 1777 ===
+Ende des 17.&nbsp;Jahrhunderts wurde eine erste schmale Holzbrücke an dieser Stelle gebaut, die dem [[Adel]] als Verbindung zwischen den Potsdamer Schlössern und den Jagdgründen auf der anderen [[Havel]]seite vorbehalten war. 1754, knapp 100&nbsp;Jahre später, wurde eine ständige Postverbindung zwischen Berlin und Potsdam über die Brücke eingerichtet, die nun auch für den allgemeinen Kutschverkehr geöffnet wurde. Wegen der schnellen Zunahme des Verkehrs musste das alte Bauwerk 1777 durch eine neue hölzerne [[Zugbrücke]] mit Geländer und beidseitigen Wachhäuschen ersetzt werden. Da es bei der Kontrolle häufig Probleme gab –&nbsp;manche Kutscher fuhren einfach unkontrolliert durch&nbsp;–, wurde erstmals ein Schlagbaum auf dieser Brücke errichtet.
+
+Die [[Berlin-Potsdamer Chaussee]] wurde 1792–1795 als [[Königreich Preußen|preußische]] Muster- und Vorzeigechaussee ausgebaut, zur Finanzierung der Bauarbeiten war von den Benutzern ein Chausseegeld zu zahlen. An der Glienicker Brücke wurde dafür ein [[Chausseehaus |Chausseegeld-Einnehmerhäuschen]] errichtet. Hier kassierten Beamte Brückengebühren, allerdings nicht von Adligen. Ende des 18.&nbsp;Jahrhunderts erhielt die Brücke somit ihren ersten festen Kontrollpunkt.
+
+=== Dritte Havelbrücke nach Schinkel 1831 ===
+[[Datei:Potsdam - Glienicker Brücke - around 1900.jpg|mini|Glienicker Brücke nach [[Karl Friedrich Schinkel|Schinkel]], um 1900]]
+
+Neben der Holzbrücke wurde 1831 mit dem Bau einer Steinbrücke begonnen, die auf Entwürfe des preußischen Hofarchitekten [[Karl Friedrich Schinkel]] basierte. Für die Bauausführung bestimmte der preußische Staat:
+{{Zitat
+ |Text=[…] hat elf Durchflussöffnungen, von welchen zehn Öffnungen, jede {{Bruch|31|1|2}}&nbsp;Fuß weit und überwölbt, und eine Öffnung zur Durchfahrt der Schiffsgefäße, die 30&nbsp;Fuß im Lichten weit und mit zwei gegeneinanderschlagenden Zugklappen überdeckt ist. Die ganze Länge der Brücke zwischen den Stirnwänden beträgt 565&nbsp;Fuß. Die Fahrbahn ist 20&nbsp;Fuß und jeder Fußweg daneben vier Fuß breit.<sup>[Anm.&nbsp;1]</sup> Erstere ist mit behauenen Granitsteinen gepflastert, die Fußwege sind aus scharf gebrannten Steinen gemauert&nbsp;[…]
+ |ref=<ref>[http://www.glienicker-bruecke.de/3.html Geschichte der Glienicker Brücke.] glienicker-bruecke.de; abgerufen am 9. Oktober 2009.</ref>}}
+________________________
+<sup>[Anm.&nbsp;1]</sup> <small>1&nbsp;[[Fuß (Einheit)|Fuß]] in [[Königreich Preußen|Preußen]] = 31,385&nbsp;cm. Die Brücke war somit 177,33&nbsp;m lang, 8,79&nbsp;m breit und hatte eine Fahrbahnbreite von nur 6,45&nbsp;m. Die Öffnungen für den Schiffsverkehr waren 9,88 und 9,42&nbsp;m breit.</small>
+
+Die Prinzessin [[Charlotte von Preußen (1798–1860)|Charlotte]], „erhabene Tochter [… des …] allgeliebten Königs, Ihre Majestät die Kaiserin von Russland […] Allerhöchstdieselben und Ihre Kaiserliche Hoheit die Großfürstin Maria“ weihte die neue Brücke am 30.&nbsp;September 1834 ein. Der damalige Potsdamer Bischof formulierte bei der Eröffnung:<ref>{{Internetquelle |titel=Köstlich und wohlgeraten: Schinkels Glienicker Brücke |url=http://www.glienicker-bruecke.de/1831-1907/1831-1907.html |abruf=2013-03-08 |archiv-url=https://web.archive.org/web/20090615204418/http://www.glienicker-bruecke.de/1831-1907/1831-1907.html |archiv-datum=2009-06-15}}</ref><ref name="BerlinBrücken">Eckhard Thiemann, Dieter Deszyk, Horstpeter Metzing: ''Berlin und seine Brücken.'' Jaron Verlag, Berlin 2003, ISBN 3-89773-073-1, S.&nbsp;131/132.</ref>
+
+{{Zitat|&nbsp;[…] Sie ist ebenso köstlich wie wohlgeraten. Sie gehört mit zu den vorzüglichsten Bauwerken unter seiner Majestät Regierung, und man betrachtet sie und die schöne Gegend, die sich vor ihr ausdehnt, mit Wohlgefallen.}}
+
+Das Brückenzollhäuschen wurde im folgenden Jahr entfernt und verkauft. Im gleichen Jahr passierte exotische Fracht unter der Brücke hindurch: Das [[Dampfschiff]] ''Henriette'' brachte für den königlichen Tiergarten auf der [[Pfaueninsel]] einen Löwen, zwei Ameisenbären und zwei Affen aus dem [[Hamburger Hafen]]. Begleitet wurde die Fracht von den Prinzen [[Carl von Preußen|Carl]] und [[Wilhelm I. (Deutsches Reich)|Wilhelm]].
+
+[[Adolf Slaby]], Professor für Elektrotechnik richtete am 7.&nbsp;Oktober 1897 eine Telegrafie-[[Funkstrecke]] nach dem ''System [[Guglielmo Marconi|Marconi]]'' als Versuchsverbindung ein. Die längste Teilstrecke von der [[Matrosenstation Kongsnæs]] nordwestlich der Glienicker Brücke bis zur [[Heilandskirche am Port von Sacrow]] hatte eine Länge von 1,4&nbsp;km.
+
+=== Vierte, heutige Glienicker Brücke 1907 ===
+[[Datei:Glienicke Bridge (2018).jpg|mini|links|Blick von der Potsdamer Seite]]
+[[Datei:Stephan Walter2.jpg|mini|Einer der Kentauren an den Träger-Enden, 1908 von Stephan Walter]]
+[[Datei:Glienicker-Bruecke-msu-2023-0I9A-4355-.jpg|mini|Die stadtbildprägenden Kolonnaden am Potsdamer Brückenkopf (Berliner Straße)]]
+
+Mit dem Bau des am 2.&nbsp;Juni 1906 eröffneten [[Teltowkanal]]s und dem Anwachsen des motorisierten Verkehrs wurde es dringend nötig, die Zugbrücke durch eine höhere und feste Brücke zu ersetzen, denn der Kanal, der aus der [[Glienicker Lake]] kommt, endete an der Schinkel’schen Brücke. Für die Jahre von 1902 bis 1904 wurde ein durchschnittliches monatliches Verkehrsaufkommen von 11.400 [[Fuhrwerk]]en und [[Kraftfahrzeug]]en angegeben.<ref>{{Internetquelle |url=http://www.glienicker-bruecke.de/4.html |titel=Neubau 1907 |werk=Glienicker Brücke |sprache=de |abruf=2025-06-11}}</ref> Trotz Protesten von [[Denkmalschutz|Denkmalschützern]] wurde nun die alte Brücke abgerissen und 1906 mit dem Neubau begonnen. Es handelt sich um eine [[Fachwerkbrücke]] mit einem aufgelösten [[Tragwerk (Bauwesen)|Tragwerk]] aus Stahl, das von der ''AG für Eisen-Industrie und Brückenbau vorm. [[Johann Caspar Harkort VI.|Johann Caspar Harkort]]'' in [[Duisburg]] ausgeführt wurde. An den Enden der beiden Fachwerkträger stehen auf hohen Postamenten vier steinerne [[Kentaur]]en des Bildhauers [[Stephan Walter]]. Am Potsdamer Brückenkopf wurden außerdem beiderseits der Straße [[Kolonnade]]n nach Entwurf des Architekten [[Eduard Fürstenau]] errichtet. Am 16.&nbsp;November 1907 wurde das Bauwerk dem Verkehr übergeben und erhielt den offiziellen Namen ''Kaiser-Wilhelm-Brücke'', der sich jedoch im Alltag nicht durchsetzte. Architekturkritiker äußerten sich über das Erscheinungsbild der Brücke eher abfällig, sie sei „eine plumpe Eisenkonstruktion“.<ref name="BerlinBrücken" />
+
+Auf der neuen Brücke waren beim Bau beidseitig in Fahrbahnrandlage bereits Schienen und Oberleitungen für eine Verlängerung der [[Straßenbahn Potsdam|Potsdamer Straßenbahn]] nach [[Klein Glienicke]] und zum [[Bahnhof Berlin-Wannsee|Bahnhof Wannsee]] errichtet worden. Die Pläne wurden bis zum Ende des [[Erster Weltkrieg|Ersten Weltkriegs]] verfolgt, dann aber aufgegeben; die Schienen wurden bei einer Fahrbahnsanierung 1934 entfernt.<ref>{{Literatur |Autor=Michael Günther |Titel=Mit der Straßenbahn über die Glienicker Brücke? Über einige nicht verwirklichte Pläne der Potsdamer Straßenbahn |Sammelwerk=[[Verkehrsgeschichtliche Blätter]] |Nummer=2+3 |Datum=2014 |Seiten=29–37, S. 67–71}}</ref>
+
+Die 1927 mit einer Streckenlänge von 12,5&nbsp;km in Betrieb genommene Omnibuslinie ''P'' ([[Bahnhof Berlin-Zehlendorf|Bahnhof Zehlendorf-Mitte]]&nbsp;– Potsdam, Glienicker Brücke) der ''[[Allgemeine Berliner Omnibus AG|Allgemeinen Berliner Omnibus-AG (ABOAG)]]'' trug wesentlich dazu bei, dass sich die neue Brücke zu einem Ausflugsziel entwickelte. An der Brücke lagen die Anlegestellen der Dampfschifffahrtsgesellschaften, deren Rundfahrten sich großer Beliebtheit erfreuten. Die bei der Fertigstellung der Brücke auf den [[Pylon (Brückenbau)|Pylonen]] vorhandenen Ziertürmchen wurden 1931 wegen zu hohen Erhaltungsaufwands entfernt.
+
+Ab 1937 ließ die Reichsverwaltung die damalige [[Reichsstraße&nbsp;1]] (heute: [[Bundesstraße&nbsp;1]]) vierstreifig ausbauen. Dabei wurde die östliche Zufahrt angehoben und die direkt an der Brücke stehende ''Große Neugierde'' im [[Park Klein-Glienicke]] um 4,50&nbsp;m nach Norden verschoben. Die Brücke zählte bald zu den meistbefahrenen Straßenbrücken Deutschlands.
+
+Die Busverbindung wurde in den Jahren des [[Zweiter Weltkrieg|Zweiten Weltkriegs]] immer weniger genutzt, bis sie 1945 eingestellt wurde. In den letzten Apriltagen 1945 kam es während der Kämpfe zwischen der [[Wehrmacht]] und der [[Rote Armee|Roten Armee]] im Bereich der Berliner Vorstadt Potsdams zur teilweisen Zerstörung der Glienicker Brücke. Entgegen anders lautenden Veröffentlichungen wurde sie weder durch die Wehrmacht noch durch die Rote Armee vorsätzlich gesprengt, obwohl an allen Pfeilern [[Sprengladung]]en angebracht worden waren. Der zur Sprengung vorgesehene [[Pionier (Militär)|Pionier]] hatte seinen Standort in einem der letzten Häuser der Potsdamer Seite. Eine beabsichtigte Sprengung hätte die Brücke völlig zerstört. Ein Angriff der Roten Armee von der Berliner Seite aus wurde erwartet. Inzwischen näherten sich jedoch Truppenteile der Roten Armee aus der Potsdamer Innenstadt, dem [[Neuer Garten Potsdam|Neuen Garten]] und dem [[Park Babelsberg]] der Brücke. Die sowjetischen Panzer schossen auf die Brücke und trafen zwei Sprengladungen, die einen Teil der Brücke zerstörten, alle anderen [[Sprengkapsel]]n blieben unversehrt.
+
+=== Vom Kriegsende bis 1989 ===
+[[Datei:Borderline Potsdam-Babelsberg West-Berlin 1986 de.png|mini|links|Die Glienicker Brücke lag während der [[Deutsche Teilung|deutschen Teilung]] auf der Grenze zwischen [[West-Berlin]] und der [[Deutsche Demokratische Republik|DDR]]. Zur Verhinderung von [[Flucht aus der Sowjetischen Besatzungszone und der DDR|Fluchtaktionen]] aus [[Potsdam]] nach West-Berlin wurde sie zu einem zentralen Kontrollpunkt umgestaltet, der nur noch mit Sondergenehmigung betreten werden durfte.]]
+[[Datei:Historische Information .jpg|mini|hochkant|''Die Brücke der Einheit'' als Symbol der deutsch-deutschen Teilung]]
+
+<span style="white-space:nowrap">Nach dem Ende des [[Zweiter Weltkrieg|Zweiten Weltkriegs]] entstand</span><!-- Mindestbreite der Textspalte wegen dreispaltigem Layout --> neben der unpassierbaren Brücke eine provisorische Holzkonstruktion. Das erste nach Kriegsende wieder betriebene Personenschiff, der Dampfer ''Potsdam'', fuhr vom 20.&nbsp;Juni 1945 an vom [[Stößensee]] in [[Berlin-Spandau]] bis zur Glienicker Brücke. Er ersetzte die zerstörte [[S-Bahn Berlin|S-Bahn]]-Verbindung zwischen Berlin und Potsdam. Die ''Berliner Konferenz'', später unter dem Namen ''[[Potsdamer Konferenz]]'' bekannt, begann im [[Schloss Cecilienhof]] mit ersten Beratungen. Für die teilweise über Berlin kommenden alliierten Konferenzteilnehmer installierten sowjetische Pioniere anstelle der zerstörten Glienicker Brücke eine Pontonbrücke über die Havel.
+
+Am 3. November 1947 begann der Wiederaufbau der Brücke. Der Bauleiter Hans Dehnert ließ die eingestürzte Stahlkonstruktion heben und diese in die erhaltenen Brückenteile in der ursprünglichen Form wieder einfügen. Die Ausbesserung der Tragwerkskonstruktion verringerte jedoch die Belastungsmöglichkeiten der Brücke. Deshalb wurden die vorher auskragenden Fußwegkonsolen nach innen verlegt, was zu einer Reduzierung der Fahrbahnbreite von 13 auf 11&nbsp;m führte. Die Wiedereröffnung erfolgte am 19.&nbsp;Dezember 1949 unter Teilnahme hoher [[Deutsche Demokratische Republik|DDR]]-Funktionäre wie dem damaligen Verkehrsminister [[Hans Reingruber]]. Ein Kabinettsbeschluss der Landesregierung von Brandenburg bestimmte die Umbenennung des Bauwerks in ''Brücke der Einheit''. Genau in der Mitte der Brücke wurde ein weißer Grenzstrich gezogen, der die Grenze zwischen der DDR und [[West-Berlin]] markierte. Das hölzerne Provisorium verschwand 1950. Seit dieser Zeit besitzt die Brücke auch einen unterschiedlichen Farbanstrich. Der östliche (Berliner) Teil der Brücke ist etwas dunkler.
+
+Ab 1952 wurde die Brücke für den privaten Autoverkehr gesperrt. West-Berliner und Westdeutsche konnten nur mit einer Sondergenehmigung hinüber gelangen. DDR-Bürger konnten bis 1961 weiterhin hinüber, wurden aber kontrolliert. Sowjetische Militärkontrollposten wurden für die Angehörigen der [[Militärverbindungsmission]] eingerichtet. Diese hatten ihre Hauptsitze in West-Berlin und ihre offiziellen Standorte in unmittelbarer Nähe der Potsdamer Seestraße ([[Frankreich]] und [[Vereinigtes Königreich|Großbritannien]]) sowie in [[Neu Fahrland]] ([[Vereinigte Staaten|USA]]). Von dort aus konnten sie –&nbsp;gemäß dem [[Potsdamer Abkommen]]&nbsp;– Kontrollfahrten zu Militäranlagen in der DDR machen.
+
+Zwischen 1962 und 1986 wurden auf der Glienicker Brücke drei Mal hochrangige Agenten beider Militärlager gegeneinander ausgetauscht. Unter anderem wurden am 10.&nbsp;Februar 1962 die Spione [[Rudolf Iwanowitsch Abel]] und [[Francis Gary Powers]] ausgetauscht. Ab 1963 durften darüber hinaus Mitglieder der in West-Berlin residierenden Militärmissionen der [[Tschechoslowakei|ČSSR]], [[Polen]]s und [[Jugoslawien]]s (und teilweise deren Familienmitglieder) die Brücke mit entsprechenden Ausweispapieren passieren. 1973 wurde die Regelung auch auf Angestellte des seit Juni 1973 in West-Berlin ansässigen [[Generalkonsulat]]s der [[Sowjetunion|UdSSR]] erweitert.
+
+Eine in den 1970er Jahren erforderliche Reparatur der eisernen Brückenkonstruktion kam zunächst nicht zustande, weil es zwischen den Verhandlungspartnern der DDR und [[West-Berlin]]s keine Einigung über deren Finanzierung gab. So sperrten die Behörden der DDR die Brücke am 15.&nbsp;November 1984 aus Sicherheitsgründen. Diese Maßnahme führte zu neuen Gesprächen zwischen ''Besuchsbeauftragten'' des [[Senat von Berlin|Berliner Senats]] und der DDR-Regierung. In deren am 20.&nbsp;Dezember 1984 veröffentlichten Ergebnis erklärte der West-Berliner Senat die Übernahme der veranschlagten Reparaturkosten von zwei Millionen [[Deutsche Mark|Mark]]. Obwohl die Farben aus dem gleichen West-Berliner Werk stammten, wurden dabei verschiedene Farbtöne (DB&nbsp;601 und D&nbsp;603) verwendet, sodass die Zweifarbigkeit 1985 erhalten blieb.<ref name=zweifarb1985>Peter Könnicke: [https://www.pnn.de/potsdam/glienicker-bruecke-zwei-farben-gruen/21692760.html ''Zwei Farben Grün''.] In: ''[[Potsdamer Neueste Nachrichten]]'', 4. Juli 2013, abgerufen am 15. November 2026</ref>
+
+'''Grenzdurchbruch'''<br />
+Mit einem gestohlenen Standard-Lkw vom Typ [[IFA W50|W50]] durchbrachen am 10.&nbsp;März 1988 gegen 2&nbsp;Uhr nachts drei Flüchtlinge von Potsdam aus die Barrieren auf der Brücke nach West-Berlin.<ref>{{Internetquelle |url=https://www.chronik-der-mauer.de/fluchten/180936/gelungene-lkw-flucht-ueber-die-glienicker-bruecke-in-potsdam-10-maerz-1988 |titel=Gelungene LKW-Flucht über die Glienicker Brücke in Potsdam, 10. März 1988 |werk=Chronik-der-Mauer.de |abruf=2018-11-03}}</ref>
+
+'''Überführungen'''<br />
+Zwischen den Jahren 1978 und 1987 wurden drei Flugzeuge von West-Berlin über die Glienicker Brücke in die DDR zurückgeführt. Mit diesen waren Bürger der DDR nach West-Berlin geflüchtet und auf dem britischen [[Flugplatz Berlin-Gatow|Militärflugplatz Berlin-Gatow]] gelandet. Die britische Schutzmacht übergab die Flugzeuge über die Glienicker Brücke an die sowjetische Besatzungsmacht in der DDR. Am 12. April 1978 ein Motorflugzeug vom Typ [[Zlín Z-42]]M (DM-WNX), am 29. Juni 1979 ein Segelflugzeug vom Typ [[PZL Bielsko SZD-30|SZD-30 Pirat]] (DM-1801) und am 5. August 1987 ein Motorflugzeug vom Typ Zlín Z-42M (DDR-WOH).
+
+=== Seit 1989 ===
+[[Datei:Glienicke Bridge 1989.jpg|mini|links|Geöffnete Brücke im November 1989]]
+[[Datei:Glienicker-brücke-mitte-grenzverlauf-erinnerung-markierung.JPG|mini|Metallband in Brückenmitte zur Erinnerung an Grenzverlauf und Aufhebung der Teilung.]]
+[[Datei:View to Glienicke Bridge - DSC05401 (7122328669).jpg|mini|Braune Tafel auf Potsdamer Seite zur Erinnerung an Grenzverlauf und Aufhebung der Teilung]]
+<span style="white-space:nowrap">Einen Tag nach dem [[Mauerfall]], am 10.&nbsp;November 1989,</span><!-- Mindestbreite der Textspalte wegen dreispaltigem Layout --> wurde die Brücke wieder für jedermann geöffnet. Im [[Einigungsvertrag|deutschen Einigungsvertrag]] von 1990 wurde die Aufhebung aller Sperr- und Kontrollmaßnahmen offiziell vereinbart.
+
+Die Brücke steht dem allgemeinen öffentlichen Straßen- und Fußgängerverkehr zur Verfügung und ist Teil der [[Bundesstraße 1#Berlin|Bundesstraße&nbsp;1]].
+
+In der Mitte der Brücke erinnert seit 2012 ein Metallband auf dem linken und rechten Fußgängerweg an den alten Grenzverlauf und die Aufhebung der Teilung. Auf Potsdamer Seite erinnert eine braune Tafel mit Inschrift an die Wiedereröffnung. Auf Berliner Seite ist eine Erinnerungstafel zur Geschichte der Brücke angebracht.
+
+== „Agentenbrücke“ ==
+{{Anker|Agentenbrücke}}
+
+Als in beiden Militärlagern im Verlauf des [[Kalter Krieg|Kalten Krieges]] einige wichtige Personen des Gegners festgenommen worden waren, verhandelten Beauftragte über einen Personenaustausch. Als besonders geeignet erwies sich dabei die Glienicker Brücke. Sie war von den beteiligten Mächten [[Vereinigte Staaten|USA]] und [[Sowjetunion]] von Berlin aus gut erreichbar und das Umfeld konnte bestens gesichert werden. Die nahegelegene [[Villa Kampffmeyer]] diente dem [[KGB]] als Beobachtungsposten. Zwischen 1962 und 1986 wurden auf der Glienicker Brücke drei Austauschaktionen mit insgesamt 40 Personen durchgeführt. Später ging sie deshalb unter dem Namen ''Agentenbrücke'' durch die Medien. Der englische Spitzname der Brücke ist ''Bridge of Spies'' (‚Brücke der Spione‘). Eine maßgebliche Vermittlerrolle bei der Vorbereitung der Austausche 1985 und 1986 spielte der [[Ost-Berlin]]er Rechtsanwalt [[Wolfgang Vogel (Rechtsanwalt)|Wolfgang Vogel]].
+
+=== Agentenaustausch 1962 ===
+Am 10. Februar 1962 wurde Oberst [[Rudolf Iwanowitsch Abel]], Spitzenspion der [[Sowjetunion|Sowjets]] in den USA, gegen [[Francis Gary Powers]], einen amerikanischen Piloten, der bei einem Spionageflug mit der [[Lockheed U-2|U-2]] über der Sowjetunion abgeschossen worden war, ausgetauscht. Obwohl die Aktion größtmöglich geheim gehalten werden sollte, sorgte sie für Schlagzeilen in den Medien.<ref>{{Internetquelle |url=https://www.deutsches-spionagemuseum.de/2017/02/10/die-agentenbruecke |titel=Spionage-Jubiläum: Die Agentenbrücke |werk=Deutsches Spionagemuseum |datum=2017-02-10 |abruf=2020-07-13 |sprache=}}</ref>
+
+2015 erschien der Film ''[[Bridge of Spies – Der Unterhändler]]'', dessen Hauptaugenmerk trotz des Filmtitels zwar auf der Vorgeschichte liegt, in dem der Austausch aber dargestellt wird. Die entsprechenden Szenen waren Ende 2014 am Originalschauplatz gedreht worden.
+
+=== Agentenaustausch 1985 ===
+Nach über 20&nbsp;Jahren erfolgte wieder auf der Glienicker Brücke ein Austausch von Häftlingen beider Lager. Der DDR-Unterhändler [[Wolfgang Vogel (Rechtsanwalt)|Wolfgang Vogel]] hatte vereinbart, dass 25 in der DDR und Polen inhaftierte westliche Agenten (u.&nbsp;a. Eberhard Fätkenheuer und Werner Jonsek) gegen vier von der [[Central Intelligence Agency|CIA]] verhaftete Spione –&nbsp;u.&nbsp;a. [[Alfred Zehe]] und Alice Michelson<ref>[http://wiki.drafd.org/index.php?title=Alice_Michelson ''Alice Michelson''.] In: DRAFD-Wiki.</ref>&nbsp;– ausgewechselt werden. Am 11.&nbsp;Juni 1985 erfolgte der Austausch von nunmehr 23 Inhaftierten, darunter Monika und [[Bernd Athner]], gegen die vier Spione.<ref>{{Webarchiv | url=http://www.mdr.de/doku/1311318.html | wayback=20080219232012 | text=''Der 11. Juni 1985: Countdown des Agentenaustauschs''.}} Mitteldeutscher Rundfunk (MDR), 23. August 2004, Reportage.</ref>
+
+=== Agentenaustausch 1986 ===
+[[Datei:Gedenktafel Glienicker Bruecke (Wann) Glienicker Bruecke.jpg|mini|[[Berliner Gedenktafel]] zur Geschichte der Brücke auf der Berliner Seite]]
+
+Am 11. Februar 1986 wurden die vier im Osten inhaftierten Personen [[Natan Scharanski|Anatoli Schtscharanski]] (UdSSR, [[Dissident]], [[Regime]]kritiker, [[Opposition (Politik) |Oppositioneller]]), der DDR-Bürger [[Wolf-Georg Frohn]], der [[Tschechoslowakei |Tschechoslowake]] [[Jaroslav Javorský]] sowie der Westdeutsche [[Dietrich Nistroy]] gegen fünf Häftlinge aus dem Westen ausgetauscht: Es handelte sich um die KGB-Agenten [[Hana Koecher]] und [[Karel Koecher]] (beider Heimat: Tschechoslowakei), [[Jewgeni Semljakow]], Computerspezialist der UdSSR, [[Jerzy Kaczmarek (Geheimdienstagent)|Jerzy Kaczmarek]], Geheimdienstler der [[VR Polen|Polen]], und [[Detlef Scharfenorth]].
+
+Lange war gestritten worden, ob Schtscharanski als [[Freiheitskämpfer]] (Sicht der USA) oder als Agent, verurteilt wegen Verrats und antisowjetischer [[Agitation]], zu behandeln sei. Die Amerikaner setzten sich mit ihrer Auffassung durch, sodass dieser vor den drei anderen zur Grenzlinie an der Brücke gefahren wurde. Dort ließen ihn die Vertreter des KGB mit zu weiten Hosen und ohne Gürtel über die Brücke gehen, sodass er vor laufenden Kameras seine Hose festhalten musste. Während westliche Medien ausführlich vom Ort des Geschehens berichteten, druckte im Osten lediglich das [[Sozialistische Einheitspartei Deutschlands|SED]]-Parteiorgan ''[[Neues Deutschland]]'' einige Zeilen über den ''Austausch auf der Glienicker Brücke'':
+
+{{Zitat|Auf Grund von Vereinbarungen zwischen den USA und der BRD sowie der UdSSR, der ČSSR, der VRP und der DDR fand am Dienstag, den 11.2.1986 ein Austausch von Personen statt, die durch die jeweiligen Länder inhaftiert worden waren. Darunter befanden sich mehrere Kundschafter.}}
+
+== Die Glienicker Brücke in der Öffentlichkeit ==
+* Die englische Popband [[T’Pau]] veröffentlichte 1986 ein Album und im Jahr darauf eine Single, deren Titel ''Bridge of Spies'' –&nbsp;und eher beiläufig auch der Text&nbsp;– auf die Glienicker Brücke bezogen ist.
+* [[Datei:Panorama Glienicker Bruecke mit Villa Schoeningen.jpg|mini|Das Panorama mit der Glienicker Brücke und der restaurierten Villa Schöningen (Museum und Cafe) an der Schwanenallee in Potsdam im Jahr 2018.]] Am 21. August 1997 präsentierte der ''[[Der Spiegel|Spiegel]]''-Redakteur Norbert Pötzl sein Buch über den Agentenaustausch ''Basar der Spione'' direkt auf der Glienicker Brücke in Anwesenheit des einstigen DDR-Unterhändlers [[Wolfgang Vogel (Rechtsanwalt)|Wolfgang Vogel]].
+* Die [[Deutsche Post AG|Deutsche Post]] gab am 22. Januar 1998 eine Briefmarke mit dem Motiv der Brücke heraus.
+* An der Brücke wurde nach der [[Wende und friedliche Revolution in der DDR|politischen Wende]] eine Gedenktafel und am 10.&nbsp;November 1999 die Bronzeskulptur ''Nike 89'' des Bildhauers [[Wieland Förster]] feierlich enthüllt. Beides soll an den Fall der [[Berliner Mauer]] erinnern.
+* Das Landschaftsensemble um die Brücke ist Teil des [[UNESCO-Welterbe|Weltkulturerbe]]s ''[[Schlösser und Parks von Potsdam und Berlin]]''.
+* Die Brücke ist in zwei Grüntönen gestrichen, auf der Potsdamer Hälfte in einem helleren, auf der Berliner in einem dunkleren. Der Korrosionsschutz wird alle 40 Jahre erneuert, sodass eine Änderung frühestens 2025 ansteht.<ref name=zweifarb1985 />
+
+== Bauten in der Nähe der Glienicker Brücke ==
+* östlich der Brücke (Berliner Seite):
+** [[Schloss Glienicke]]
+** [[Jagdschloss Glienicke]]
+* westlich der Brücke (Potsdamer Seite):
+** [[Villa Kampffmeyer]]
+** [[Villa Schöningen]]
+
+== Siehe auch ==
+* [[Liste der Brücken über die Untere Havel-Wasserstraße]]
+
+== Literatur ==
+* Hans Dieter Behrendt: ''Im Schatten der Agentenbrücke''. GNN-Verlag, Schkeuditz 2003, ISBN 3-89819-140-0.
+* Thomas Blees: ''Glienicker Brücke. Schauplatz der Geschichte''. be.bra-Verlag, Berlin 2010, ISBN 978-3-8148-0173-5.
+* Hans Dehnert: ''Die Wiederherstellung der Glienicker Brücke bei Potsdam.'' In: ''Bauplanung und Bautechnik'', 1949, Jg.&nbsp;3, {{ISSN|0005-6758}}, S.&nbsp;375–384.
+* Heidi Diehl: ''Die ‚neue‘ Glienicker Brücke wird am Sonntag 50 Jahre alt.'' In: ''[[Neues Deutschland]]'', 18./19. Dezember 1999, S.&nbsp;12.
+* [[Werner Lorenz (Historiker)|Werner Lorenz]], Roland May, Hubert Staroste, unter Mitwirkung von Ines Prokop: ''Ingenieurbauführer Berlin.'' Michael Imhof Verlag, Petersberg 2020, ISBN 978-3-7319-1029-9, S.&nbsp;76–77.
+* [[Maria Milde]]: ''Berlin Glienicker Brücke. Babelsberger Notizen.'' Universitas-Verlag, Berlin 1978, ISBN 3-8004-0858-9.
+* Ilse Nicolas: ''Vom Potsdamer Platz zur Glienicker Brücke. Geschichte und Gegenwart eines großen Berliner Straßenzuges''. Haude und Spener, Berlin 1966, ISBN 3-7759-0206-6 (=&nbsp;''Berlinische Reminiszenzen'', Band&nbsp;13).
+* Gudrun Sachse: ''Ein kleiner Spion. Die Geschichte über Eberhard Fätkenheuer.'' In: ''[[NZZ Folio]]'', Nr.&nbsp;07/2006, {{ISSN|1420-5262}}.
+* Giles Whittell: ''Bridge of Spies – A True Story of the Cold War''. Simon and Schuster, London 2011, ISBN 978-1-84983-327-1 (englisch).
+
+== Filme und Videos ==
+* ''[[Unter den Brücken]].'' Spielfilm 1946, Regie: [[Helmut Käutner]], Produktion: [[UFA]]
+* ''Operationsgebiet DDR. Endstation Glienicker Brücke.'' Dokumentarfilm von Jürgen Ast und Martin Hübner, 45&nbsp;min, Produktion: [[Mitteldeutscher Rundfunk|MDR]], Erstausstrahlung: 23. November 2004, {{Webarchiv | url=http://www.mdr.de/doku/1311404-hintergrund-1311163.html | wayback=20050226003619 | text=''Endstation Glienicker Brücke''}} Inhaltsangabe des [[Mitteldeutscher Rundfunk|MDR]]
+* ''Die Glienicker Brücke''. Sendereihe ''Geheimnisvolle Orte''. Film von Daniel & Jürgen Ast, 45 min, im Auftrag des [[Rundfunk Berlin-Brandenburg|rbb]] 2006.
+* ''Vom Bürgerfest auf der Glienicker Brücke.'' Deutschland 2009, gezeigt am 10. November 2009 im [[Rundfunk Berlin-Brandenburg|rbb]], 45&nbsp;min (Vorläuferbau, Flucht über und unter der Brücke, Bewachung, Diplomatenverkehr, Fischer an der Brücke)
+* [http://www.berliner-kurier.de/archiv/der-basar-der-schlapphuete,8259702,7472268.html ''Der Basar der Schlapphüte''.] In: ''[[Berliner Kurier]]'', 15. August 1997.
+* [http://www.faz.net/aktuell/politik/gefangenenaustausch-erinnerungen-an-die-glienicker-bruecke-1148219.html ''Gefangenenaustausch. Erinnerungen an die Glienicker Brücke''.] In: ''[[Frankfurter Allgemeine Zeitung|FAZ]]'', 29. Januar 2004.
+* ''[[Bridge of Spies – Der Unterhändler]]'', Spielfilm 2015, US-deutsche Koproduktion, Regie: [[Steven Spielberg]], Hauptdarsteller: [[Tom Hanks]]
+
+In Filmen wird oft die [[Swinemünder Brücke]] als Ersatz-Kulisse für die Glienicker Brücke benutzt. Die Brücken unterscheiden sich in den Querverstrebungen über der Fahrbahn und der nur halben Höhe der Fachwerke an den Pfeilern bei der Swinemünder Brücke.
+
+== Weblinks ==
+{{Commonscat}}
+* [http://www.glienicker-bruecke.de/ glienicker-bruecke.de] – ausführliche, illustrierte Dokumentation über die Glienicker Brücke.
+* [http://www.pohl-projekt.de/G_M_G/g_m_g_hdb_austausch_glienicker_br%FCcke_01.htm ''Agententausch auf der Glienicker Brücke. Fotoreportage aus ostdeutscher Sicht''.] pohl-projekt.de
+* [http://www.denkmalschutz.de/denkmale/denkmal-karte.html?denkmal=10554 Förderprojekt.] Deutsche Stiftung Denkmalschutz.
+
+== Einzelnachweise ==
+<references />
+
+{{Navigationsleiste Berliner Havelbrücken}}
+
+{{Normdaten|TYP=g|GND=4413245-1|LCCN=sh97002364|VIAF=240071504}}
+
+{{SORTIERUNG:Glienicker Brucke}}
+[[Kategorie:Berlin-Wannsee]]
+[[Kategorie:Straßenbrücke in Berlin]]
+[[Kategorie:Brücke in Potsdam]]
+[[Kategorie:Havelbrücke]]
+[[Kategorie:Brücke in Europa]]
+[[Kategorie:Stahlbrücke]]
+[[Kategorie:Verkehr (Mark Brandenburg)]]
+[[Kategorie:Innerdeutsche Grenze]]
+[[Kategorie:Erbaut 1907]]
+[[Kategorie:Zerstört im Zweiten Weltkrieg]]

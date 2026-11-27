@@ -1,0 +1,151 @@
+{{Short description|Non-natural hill in Berlin, Germany}}
+{{About|the hill in Berlin}}
+{{Infobox mountain
+| name                   = Teufelsberg
+| image                  = Funkturm Berlin View 13.jpg
+| image_caption          = Former US listening station on the top of the hill
+| image_size             = 250
+| elevation_m            = 120.1
+| elevation_ref          = 
+| pushpin_map            = Germany Berlin
+| map_caption            = The location within Berlin
+| pushpin_label_position = right
+| translation            = Devil's Mountain
+| language               = German
+| location               = Berlin, Germany
+| coordinates            = {{coord|52|29|51|N|13|14|28|E|type:mountain_scale:100000|format=dms|display=inline,title}}
+}}
+
+'''Teufelsberg''' ({{IPA|de|ˈtɔʏfl̩sbɛʁk|lang|De-Teufelsberg.ogg}}; [[German language|German]] for ''Devil's Hill'') is a non-natural hill in [[Berlin]], [[Germany]], in the [[Grunewald (locality)|Grunewald]] locality of former [[West Berlin]]. It rises about {{convert|80|m|ft}} above the surrounding [[Teltow plateau]] and {{convert|120.1|m|ft}} above the sea level, in the north of Berlin's [[Grunewald (forest)|Grunewald Forest]]. It was named after the [[Teufelssee]] (Devil's Lake) in its southerly vicinity.  The hill is made of [[debris]] and [[rubble]], and covers an unfinished Nazi military-technical college (Wehrtechnische Fakultät).  During the Cold War, there was a U.S. and British [[listening station]] on the hill, Field Station Berlin. The site of the former field station is now fenced off and is currently being managed by an organisation which charges 12 euros for public access.
+
+==History==
+Teufelsberg is a non-natural hill, created in the 20 years following the [[Second World War]] by moving approximately {{convert|75|e6m3|e6cuyd|abbr=unit }} of debris from Berlin.
+
+After the [[Berlin Blockade#Attempted Communist putsch in the municipal government|Communist putsch in the city parliament of Greater Berlin (for all four sectors of Berlin)]] in September 1948, separate parliaments and magistrates ({{langx|de|link=no|Magistrat von Groß-Berlin}}; city government) were formed for East and West Berlin. This also ended much of the cooperation between West Berlin and the state of [[Brandenburg]], surrounding West Berlin in the North, West and South.<ref name="Keiderling Berlin 1999 42">{{cite web|first=Gerhard |last=Keiderling |archiveurl=https://archive.today/20130211090223/http://www.luise-berlin.de/bms/bmstxt99/9903prog.htm%23seite42 |title=Berlin ist endlich trümmerfrei |url=https://berlingeschichte.de/bms/bmstxt99/9903prog.htm#seite42 |work=Berlinische Monatsschrift |volume=3 |year=1999 |accessdate=17 March 2020 |archive-date=2013-02-11 |language=de }}</ref>
+
+While part of the rubble from destroyed quarters in East Berlin was deposited outside the city boundary, all the debris from West Berlin had to be dumped within the western boundary.<ref name="Keiderling Berlin 1999 42"/> Due to the shortage of fuel in West Berlin, the rubble transport stopped during the [[Berlin Blockade]].<ref name="Keiderling Trümmerfrauen 1999 38">{{cite journal |first=Gerhard |last=Keiderling |url=https://berlingeschichte.de/bms/bmstxt99/9902prog.htm#seite38 |title=Trümmerfrauen und Trümmerbahnen |journal=Berlinische Monatsschrift |accessdate=4 March 2012 |language=de |archive-date=17 May 2005 |archive-url=https://web.archive.org/web/20050517090607/http://www.berlingeschichte.de/bms/bmstxt99/9902prog.htm#seite38 |url-status=live }}</ref>
+
+Although there are many similar man-made rubble mounds in Germany (see ''[[Schuttberg]]'') and other war-torn cities of Europe, Teufelsberg is unique in that the never completed [[Nazism|Nazi]] military-technical college (Wehrtechnische Fakultät) designed by [[Albert Speer]] is buried beneath. The [[Allies of World War II|Allies]] tried using explosives to demolish the school, but it was so sturdy that covering it with debris turned out to be easier. In June 1950 the West Berlin Magistrate decided to open a new rubble disposal on that site.<ref name="Keiderling Berlin 1999 42"/> The disposal was planned for {{convert|12|e6m3|e6cuyd|abbr=unit}}.<ref name="Keiderling Berlin 1999 42"/>
+
+With the end of material shortages after the blockade, an average of 600 trucks deposited {{convert|6800|m3|cuyd|abbr=on}} of material daily.<ref name="Keiderling Berlin 1999 42"/> On 14 November 1957, the ten millionth cubic metre arrived.<ref name="Keiderling Berlin 1999 42"/> The site was closed to dumping in 1972, leaving approximately {{convert|26|e6m3|e6cuyd|abbr=off}} of debris, and to a lesser extent [[construction waste]]. The [[Senate of Berlin|Senate of (West) Berlin]]  opted to plant greenery on the hill as a beautification project.
+
+Teufelsberg was originally thought to be {{convert|115|m|ft}} high, which placed it at the same elevation as Großer Müggelberg (the summit of [[Müggelberge]]), and was the highest point in West Berlin.<ref>[[:de:Liste von Erhebungen in Berlin]]</ref> New measurements show that Teufelsberg is actually {{convert|120.1|m|ft}} high,<ref name="tagesspiegel.de">[http://www.tagesspiegel.de/berlin/abhoerstation-erforscht-das-buch-zum-berg/8354440.html "Abhörstation erforscht: Das Buch zum Berg"] {{Webarchive|url=https://web.archive.org/web/20130618041033/http://www.tagesspiegel.de/berlin/abhoerstation-erforscht-das-buch-zum-berg/8354440.html |date=2013-06-18 }} retrieved on 12 September 2013</ref><ref>[http://www.berlinsightout.de/messen.htm "Der Teufelsberg ist 120 Meter hoch!"] {{webarchive|url=https://web.archive.org/web/20130820194105/http://berlinsightout.de/messen.htm |date=2013-08-20 }} retrieved on 12 September 2013</ref> making it higher than Großer Müggelberg.
+
+In February 1955, a {{convert|24|m|ft|adj=mid|long|abbr=on}} ski jump opened on the hill, designed by the ski jumper and architect [[Heini Klopfer]].<ref name="Gurk Teufelsberg">Stefan Gurk, [http://www.skisprungschanzen.com/DE/Schanzen/GER-Deutschland/BE-Berlin/Berlin/0880-Teufelsberg/ "Teufelsberg"] {{Webarchive|url=https://web.archive.org/web/20121024091922/http://www.skisprungschanzen.com/DE/Schanzen/GER-Deutschland/BE-Berlin/Berlin/0880-Teufelsberg/ |date=2012-10-24 }}, on: [http://www.skisprungschanzen.com/EN/Startpage/ ''Skisprungschanzen''] {{Webarchive|url=https://web.archive.org/web/20120305172007/http://www.skisprungschanzen.com/EN/Startpage/ |date=2012-03-05 }}, retrieved on 4 March 2012.</ref> A larger ski jump opened March 4, 1962, offering space for 5,000 spectators.<ref name="Gurk Teufelsberg"/> Ski jumping ceased in 1969, allowing the ski jumps to fall into decay. The jumps were removed in 1999.<ref name="Gurk Teufelsberg"/>
+
+Teufelsberg has been a location for several recent movies and television programmes, such as ''[[The Gamblers (2007 film)|The Gamblers]]'', ''[[Berlin Station (TV series)|Berlin Station]]'', ''[[Covert Affairs]]'' (second-season episode titled "Uberlin") and ''[[We Are the Night (film)|We Are the Night]]'' in which the finale takes place on Teufelsberg.
+
+As in the whole of Grunewald Forest, [[wild boar]] frequently roam the hill.
+[[Image:PICT05618 AusschnittTeufelsberg P b k.JPG|thumb|The listening station radomes in 1974]]
+[[File:Former Teufelsberg Listening Station.jpg|alt=An empty building and geodesic dome at the listening station are covered with various murals and graffiti.|thumb|The abandoned buildings at Teufelsberg listening station have become a magnet for street artists.]]
+[[File:50th Anniversary of the First Permanent Building on Tberg.JPG|thumb|50th Anniversary of the First Permanent Building on Tberg 1963-2013]]
+
+==Listening station: Field Station Berlin==
+{{Cleanup section|reason=Original research, sentence fragments, style, etc., later in the section|date=July 2016}}
+[[File:Sargent Antonio Bennett 3rd - INSCOM Journal September 1991 Pg 11.png|thumb|left|1991 dinner honoring Field Station Berlin soldiers. ''Sgt. Antonio Bennett 3rd'']]
+The US [[National Security Agency]] (NSA) built one of its largest listening stations atop the hill in 1963, supposedly as part of the global [[ECHELON]] intelligence gathering network.<ref>{{Cite journal|last1=Smith|first1=Chris L.|last2=Shand|first2=Benjamin Jay|date=2 September 2016|title=Architectural Wounds: Teufelsberg|url=http://dx.doi.org/10.1080/20507828.2016.1189213|journal=Architecture and Culture|volume=4|issue=2|pages=185–192|doi=10.1080/20507828.2016.1189213|s2cid=157424357|url-access=subscription}}</ref><ref>{{Cite web|last=Schmid|first=Gerhard|date=11 July 2001|title=REPORT on the existence of a global system for the interception of private and commercial communications (ECHELON interception system) (2001/2098(INI))|url=https://www.statewatch.org/media/documents/news/2001/sep/echelon.pdf|website=European Parliament}}</ref> "The Hill", as it was known colloquially by the many American soldiers who worked there around the clock and who commuted there from their quarters in the American Sector, was located in the British Sector. In July 1961, mobile Allied listening units began operations on Teufelsberg,<ref name="tagesspiegel.de"/><ref name="voicesunderberlin.com">[http://voicesunderberlin.com/preFSB.html "pre-Field-Station ASA Units in Berlin"] retrieved on 12 September 2013</ref> having surveyed various other locales throughout West Berlin in a search for the best vantage point for listening to Soviet, East German, and other Warsaw Pact nations’ military traffic. They found that operations from atop Teufelsberg offered a marked improvement in listening ability.  This discovery eventually led to a large structure being built atop the hill, which would come to be run by the NSA (National Security Agency). Construction of a permanent facility was begun in October 1963.<ref name="voicesunderberlin.com"/> At the request of the US government, the ski lifts were removed because they allegedly disturbed the signals. The station continued to operate until the fall of [[East Germany]] and the [[Berlin Wall]], but after that the station was closed and the equipment removed.  The buildings and antenna radomes still remain in place.
+
+During the NSA operations some other curious things happened: It was noticed that during certain seasons the reception of radio signals was better than during the rest of the year. The culprit was found after a while: it was the [[Ferris wheel]] of the annual German-American ''Volksfest'' Festival on the ''Hüttenweg'' in [[Zehlendorf, Berlin|Zehlendorf]].<ref>[http://www.tagesspiegel.de/berlin/stadtgeschichte-kein-u-boot-becken-unter-dem-teufelsberg-/4323916.html "Stadtgeschichte: Kein U-Boot-Becken unter dem Teufelsberg"] {{Webarchive|url=https://web.archive.org/web/20131016051815/http://www.tagesspiegel.de/berlin/stadtgeschichte-kein-u-boot-becken-unter-dem-teufelsberg-/4323916.html |date=2013-10-16 }} posted on 25 June 2011, retrieved on 12 September 2013</ref> From then on, the Ferris wheel was left standing for some time after the festival was over.
+
+While there were rumors that the Americans had excavated a shaft down into the ruins beneath, that was never proven, and was likely based on reports that those who maintained equipment in one of the first enclosed antenna structures accessed the upper levels of the inflated dome via an airlock that led to a "tunnel" that was embedded in the structure's central column.  Speculation as to what might have existed within the highly restricted area frequently gave rise to rather elaborate but false rumors; one theory stated that "the tunnel" was an underground escape route, another that it housed a submarine base.
+[[File:Radome Teufelsberg Berlin.jpg|thumb|Decayed outer skins of two radomes, 2022]]
+In the 1990s, as Berlin experienced an economic boom after German reunification, a group of investors bought the former listening station area from the City of Berlin with the intention to build hotels and apartments. There was talk of preserving the listening station as a spy museum. Berlin's building boom produced a glut of buildings, however, and the Teufelsberg project became unprofitable. The construction project was then aborted.  As of the early 2000s, there has been talk of the city buying back the hill. However, this is unlikely, as the area is encumbered with a mortgage of nearly 50 million dollars. The site has been heavily covered in graffiti since the company abandoned the project. Since 1996, the site has been privately owned and is currently fenced off from the surrounding forest.<ref>{{Cite news|url=https://www.bz-berlin.de/berlin/charlottenburg-wilmersdorf/warum-kaempft-keiner-fuer-den-teufelsberg |title=Warum kämpft keiner für den Teufelsberg? |date=1 March 2017 |first=Oliver |last=Ohmann |access-date=2017-04-07}}</ref> In the summer of 2016, landlord Marvin Schutte opened the site to visitors who are able to climb the listening station towers and admire the ever-evolving "street art gallery" that fills the site's abandoned buildings.<ref>{{Cite web|url=https://www.morgenpost.de/berlin/article208080161/Neuer-Paechter-oeffnet-den-Teufelsberg-gegen-Eintritt.html|title=Neuer Pächter öffnet den Teufelsberg - gegen Eintritt|last=Schubert|first=Thomas|website=www.morgenpost.de|date=2016-08-18|language=de-DE|access-date=2017-04-07|archive-date=2017-04-08|archive-url=https://web.archive.org/web/20170408082116/http://www.morgenpost.de/berlin/article208080161/Neuer-Paechter-oeffnet-den-Teufelsberg-gegen-Eintritt.html|url-status=live}}</ref>  The site and buildings have uneven surfaces, broken glass, and building debris.  Accessing the main dome involves ascending a pitch dark stairwell in the centre of the building.  As of April 2017, entry to the site is €8 payable at the main entrance gate and a sign informs visitors that it is open from 10am to "one hour before sunset."
+
+Following the announcement of plans to raze the facility and reforest the hill,<ref>{{Cite web | url=http://www.lostplaces.de/cms/content/view/36/33/ | title=Werksflugplatz der Rheinmetall-Borsig AG Unterlüß}}</ref> talk of preserving the facility resurfaced in 2009, spearheaded by the Field Station Berlin Veterans Group, which hopes to have the memorial named in honor of Major [[Arthur D. Nicholson]], the last military Cold War casualty, a [[U.S. Military Liaison Mission]] tour officer who was shot and killed by a Russian sentry near Ludwigslust on March 24, 1985.<ref>{{Cite web | url=http://fsbvg.homestead.com/save_teufelsberg.html | title=Save Teufelsberg | access-date=2009-01-01 | archive-date=2011-07-12 | archive-url=https://web.archive.org/web/20110712214927/http://fsbvg.homestead.com/save_teufelsberg.html | url-status=live }}</ref> After no further construction was done after 2004, in 2006 the hilltop was categorised as forest in the land use plan of Berlin, thereby eliminating the possibility of building.<ref>{{Cite web |url=http://www.stadtentwicklung.berlin.de/planen/fnp/de/fnp/download/0604.pdf |title=Flächennutzungsplanung |language=de |website=www.berlin.de}}</ref>
+
+In September 2013, U.S. Army Teufelsberg veterans marked the fiftieth anniversary (1963–2013) of the construction of the permanent buildings for Field Station Berlin atop Teufelsberg with a special commemorative issue of [[Cinderella stamp]]s, and with the dedication of a commemorative plaque. The designer is [[T. H. E. Hill]], the award-winning author of two novels about Field Station Berlin.<ref>{{cite web |url=http://voicesunderberlin.com/Reunion2013/Reunion.html |title=Field Station Berlin Reunion 2013 |accessdate=30 September 2013 |archive-date=14 April 2017 |archive-url=https://web.archive.org/web/20170414202150/http://voicesunderberlin.com/Reunion2013/Reunion.html |url-status=live }}</ref>
+{{clear}}
+
+==Gallery==
+<gallery class="center" widths="225px" heights="250px" caption="Graffiti on the walls">
+Image:April 2019 Teufelsberg 04.jpg |
+Image: Anti-nuclear graffiti at Teufelsberg.jpg|
+Image: April 2019 Teufelsberg 03.jpg|
+Image: April 2019 Teufelsberg 08.jpg|
+Image: April 2019 Teufelsberg 10.jpg|
+Image: April 2019 Teufelsberg 15.jpg|
+Image: April 2019 Teufelsberg 16.jpg|
+Image: April 2019 Teufelsberg 19.jpg|
+</gallery>
+
+==In popular culture==
+
+'''Art'''
+* [[Hito Steyerl]]'s "Factory of the Sun" and "The Identity Factory" both feature the location as an integral part of the respective works.<ref>{{Cite web|title=Hito Steyerl: Factory of the Sun {{!}} Hito Steyerl|url=https://sjmusart.org/exhibition/hito-steyerl-factory-sun|access-date=2022-06-29|website=sjmusart.org|date=6 August 2021|archive-date=2022-07-10|archive-url=https://web.archive.org/web/20220710235603/https://sjmusart.org/exhibition/hito-steyerl-factory-sun|url-status=live}}</ref>
+
+'''Memoirs'''
+* ''C Trick: Sort of a Memoir'', a memoir by Don Cooper (2000). Republished and expanded in 2003 in soft-cover as ''Worth the Trip''. Re-republished as ''C Trick'' in 2010 with a prologue, new epilogue, and four new chapters. An [[United States Army Security Agency|ASA]] German linguist at Field Station Berlin in the mid-1960s.
+* ''From Pin Stripes to Army Stripes'' by Sergeant Michael Riles, a memoir of experiences in occupied Germany from 1977 to 1981.
+* ''The United States Garrison Berlin 1945-1994'' by William Durie, 2014. {{ISBN|978-1-63068-540-9}}.
+* ''Berlin Daze - Tales of The Cold War on the Island of Freedom'' by C. Eric Estberg, 2018. {{ISBN|978-1726471299}}.
+
+'''Novels'''
+::'''By insiders'''
+* ''Death On Devil's Mountain'' by David Von Norden (2009). [[United States Army Security Agency|ASA]] on Teufelsberg at Field Station Berlin in the late 1960s.
+* ''McCurry's War'' by Chuck Thompson (2012): Field Station Berlin atop Teufelsberg in the 1960s. A closer look at the escapades of the soldiers of Teufelsberg with a little bit of humor mixed in that only the Army could provide.
+* ''Voices Under Berlin: The Tale of a Monterey Mary'' by [[T.H.E. Hill]] (2008): An [[United States Army Security Agency|ASA]] Russian linguist in Berlin ostensibly in the mid-1950s, but closer in reality to the Field Station in the mid-1970s.
+* ''Reunification: A Monterey Mary Returns to Berlin'' by [[T.H.E. Hill]] (2013): A comparison of Berlin in the 1970s with Berlin in the 2010s, spiced up with the stories of escapades that only [[United States Army Security Agency|ASA]]-ers at the Field Station could have pulled off.
+
+::'''By outsiders'''
+* ''The Wall'' by John Marks (1999): an officer at the Field Station defects to the East just hours before the Wall falls; an outsider's view of Field Station Berlin.
+* ''The Predicament'' by William Boyd (2025): set in June 1963, the protagonist follows a suspected would be assassin to the Teufelsberg.
+
+'''Audio'''
+* [https://web.archive.org/web/20170410052628/http://viertausendhertz.de/watb07/ Devil's Mountain] by the Walrus & Bear podcast
+* [https://theworld.org/stories/2013/08/15/cold-war-linguists-nsas-spies-teufelsberg Cold War Linguists: The NSA's Spies of Teufelsberg] (interviews with former workers)
+
+'''Video'''
+* {{YouTube|id=8x_yL12dJjI|title=Inside Field Station Berlin Teufelsberg <nowiki>[31c3]</nowiki> by Bill Scannell}}
+
+'''Music videos'''
+* In 2010 Dutch band Ilanois recorded the music video for their single "Chase the Sundown with Me" at the roof of the station.<ref>{{YouTube|id=oWlB-DfqOPM|title=Chase the Sundown with Me}}</ref>
+* "Lost Faith" by [[Bob Mould]], a music video in which the listening station is featured as a backdrop.<ref>{{cite news |last=Boilen |first=Bob |author-link=Bob Boilen |date=January 31, 2019 |title=Have A Few Minutes Of Serious Fun With Bob Mould |url=https://www.npr.org/sections/allsongs/2019/01/31/688686336/have-a-few-minutes-of-serious-fun-with-bob-mould |work=NPR |series=[[All Songs Considered]] |access-date=February 1, 2019 |archive-date=January 31, 2019 |archive-url=https://web.archive.org/web/20190131222205/https://www.npr.org/sections/allsongs/2019/01/31/688686336/have-a-few-minutes-of-serious-fun-with-bob-mould |url-status=live }}</ref><ref>{{cite AV media |people=Virus, Philipp (Director) |date=February 1, 2019 |title=Bob Mould - Lost Faith (Official Music Video) |medium=Music Video |url=https://www.youtube.com/watch?v=k5F-aj171QM |archive-url=https://ghostarchive.org/varchive/youtube/20211222/k5F-aj171QM |archive-date=2021-12-22 |url-status=live|access-date=February 1, 2019 |publisher=Merge Records on YouTube}}{{cbignore}}</ref>
+* "A Million Stars" by the Australian band [[The Faim]] was recorded in the station in 2018.
+
+'''Television'''
+* ''[[The Same Sky (TV series)|The Same Sky]]'', a 2017 series set in 1974, where several characters work at the listening station
+* ''[[Berlin Station (TV series)|Berlin Station]]'', a 2016 series set in the modern-day CIA Berlin Station
+
+'''Film'''
+* ''[[Manifesto (2015 film)|Manifesto]]'', a 2015 multi-screen film installation by [[Julian Rosefeldt]], features a scene at the station, involving a homeless man reciting various [[Situationist International|Situationist]] manifestos.<ref>{{Cite web|title=Manifesto (2) {{!}} Julian Rosefeldt|url=https://www.julianrosefeldt.com/film-and-video-works/manifesto-_2014-2015/manifesto-situationism-/|access-date=2020-08-14|website=www.julianrosefeldt.com|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805163954/https://www.julianrosefeldt.com/film-and-video-works/manifesto-_2014-2015/manifesto-situationism-/|url-status=live}}</ref>
+
+'''Video Games'''
+* ''[[Call of Duty: Black Ops Cold War]]'', a 2020 first-person shooter video game, features Teufelsberg, and the listening station, as the multiplayer map Echelon.<ref>{{cite web|url=https://www.vgr.com/five-new-maps-coming-in-black-ops-cold-war-season-5/|title=Five New Maps Coming in Black Ops Cold War Season 5|first=Matt|last=Morgan|date=2021|access-date=2023-08-16|archive-date=2023-08-16|archive-url=https://web.archive.org/web/20230816121955/https://www.vgr.com/five-new-maps-coming-in-black-ops-cold-war-season-5/|url-status=live}}</ref>
+
+==See also==
+* [[Teuflesberg (horse)]], American [[thoroughbred]] racehorse named after the Berlin landmark<ref>{{cite web |url=http://tcm.bloodhorse.com/viewstory.asp?id=37754 |title=Kentucky Derby Trail: Derby Dominators on the Move &#124; bloodhorse.com |accessdate=2007-05-04 |url-status=dead |archiveurl=https://web.archive.org/web/20070525055258/http://tcm.bloodhorse.com/viewstory.asp?id=37754 |archivedate=2007-05-25 }}</ref>
+
+==References==
+'''Notes'''
+{{reflist}}
+
+'''Bibliography'''
+* Derksen, David; Harseke-Diesling, Robert; Leitner, Florian; and Beckmann, Katharina (2013) ''Field Station Berlin'' Berlin: Berliner Unterwelten {{ISBN|978-3943112177}}: in German
+* {{cite book |last1=Durie |first1=William |title=The British Garrison Berlin 1945 - 1994: nowhere to go ... a pictorial historiography of the British Military occupation / presence in Berlin |date=2012 |publisher=Vergangenheitsverlag ([[:de:Vergangenheitsverlag|de]]) |location=Berlin |isbn=978-3-86408-068-5 |language=English |oclc=978161722}}
+* Juttemann, Andreas and Nehling, Klaus (2011) ''Der Berliner Teufelsberg'' Berlin: Alles über Berlin GmbH {{ISBN|978-3863680237}}: in German
+* Wunsch, Chris (2016) ''Teufelsberg. A Berlin Ruinology'' Berlin: Vergangenheitsverlag {{ISBN|978-3-86408-207-8}}: in English
+
+==External links==
+{{commons}}
+* [https://web.archive.org/web/20141016005717/http://berliner-teufelsberg.com/web/en Official Teufelsberg website and guided tours] - Tours ceased on 01/09/15
+* [http://www.western-allies-berlin.com/installations/sigint/teufelsberg/teufelsberg Teufelsberg Field Station Berlin]
+* [https://web.archive.org/web/20040803144446/http://fiedel.dyndns.org/teufelsberg/ Panorama pictures of Teufelsberg]
+* [https://web.archive.org/web/20040803145538/http://fiedel.dyndns.org/teufelsberg/pix/ Pictures of Teufelsberg in April 2004]
+* [http://www.albert-videt.eu/photographie/site/allemagne/brandebourg/berlin/abhoerstation_station-radar_asa-nsa_teufelsberg_00.php Pictures of Teufelsberg in October 2008]
+* [https://web.archive.org/web/20100224072114/http://dasalte.ccc.de/teufelsberg/ NSA Field Station Teufelsberg – a late post mortem]
+* [http://fsbvg.homestead.com/save_teufelsberg.html Save Teufelsberg!]
+* [http://www.waib.de West Alliierte in Berlin e.V. / Save Teufelsberg!]
+* [http://360.to/panoramas/display/5/teufelsberg%20 Inside a radar dome at Listening Post Teufelsberg]
+* [http://www.sonicwonders.org/teufelsberg-germany/ The acoustics of the radar dome at Teufelsberg]
+* [http://fotokomorka.com/stacja-szpiegowska/ Gallery of Teufelsberg in March 2015]
+* [http://www.balancemastering.com/blog/free-teufelsberg-nsa-listening-tower-impulse-responses-ir-irs-convolution/ Audio Impulse Responses of 6 different locations inside Teufelsberg (Free)]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Teufelsberg}}
+[[Category:Hills of Berlin]]
+[[Category:Charlottenburg-Wilmersdorf]]
+[[Category:Artificial hills]]
+[[Category:Espionage]]
+[[Category:Public art in Germany]]
+[[Category:Mass surveillance]]

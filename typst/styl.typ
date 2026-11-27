@@ -68,14 +68,14 @@
       v(0.25em)
       // Mriežka: popis sa láme vo svojom stĺpci, číslo strany ostáva
       // vpravo na poslednom riadku a nikdy neodpadne na nový riadok.
-      link(ciel, grid(
+      block(breakable: false, link(ciel, grid(
         columns: (auto, 1fr, auto),
         column-gutter: 0.6em,
         align: (left + top, left + top, right + bottom),
         text(it.prefix(), fill: colors.primary),
         [#it.body() #box(width: 1fr, it.fill)],
         strana,
-      ))
+      )))
     }
   }
   body
@@ -217,7 +217,7 @@
 // Zaujímavosť, ktorá spestrí výklad
 #let vedeli-ste = ikonovy-box("Vedeli ste, že…?")
 
-// Kam sa dá ísť pozrieť -- múzeá špionáže, Bletchley Park, Glienickský
+// Kam sa dá ísť pozrieť -- múzeá špionáže, Bletchley Park, Glienický
 // most, budovy a miesta udalostí
 #let na-cestach = ikonovy-box("Na cestách", icon: "tip", color: rgb(0, 166, 81))
 
@@ -549,6 +549,8 @@
     "pozostatky": "po-zo-stat-ky", "pozostatkov": "po-zo-stat-kov",
     "neprezrádzali": "ne-pre-zrá-dza-li", "neprezrádza": "ne-pre-zrá-dza",
     // kontrola Časti II
+    "východonemecké": "vý-cho-do-ne-mec-ké", "východonemeckou": "vý-cho-do-ne-mec-kou", "východonemeckej": "vý-cho-do-ne-mec-kej", "východonemecký": "vý-cho-do-ne-mec-ký",
+    "newyorskom": "new-yor-skom", "newyorského": "new-yor-ské-ho", "newyorskej": "new-yor-skej",
     "Petrohrade": "Pe-tro-hra-de", "Petrohrad": "Pe-tro-hrad", "Petrohradu": "Pe-tro-hra-du",
     "najúčinnejším": "naj-účin-nej-ším", "najúčinnejší": "naj-účin-nej-ší",
     // kontrola Časti I
@@ -560,9 +562,9 @@
   )
   show regex("\\b(" + delenie.keys().join("|") + ")\\b"): it => text(hyphenate: false,
     delenie.at(it.text).replace("-", "\u{00AD}"))
-  show regex("\\b(Dahl|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs|Harriman|Averell|Weizmann|OpenStreetMap|Bezjian|Lipset|Termen|Theremin|Selectric|Pinkerton|Warne|Račkovsk|Malinovsk|Bernstorff|Thomson|Masaryk|Frederick|Philadelph|Montgomer|Schulmeister|Tallmadge|Woodhull|Townsend|Zimmermann|Ridley|Cholmondeley|Hocumi|Macintyre|Molièr|Cairncross|Burgess|Maclean|Golicyn|Modržinsk)\\w*"): it => text(hyphenate: false, it.text)
+  show regex("\\b(Dahl|Honolul|Mendez|Chambers|Sheardown|Mabhúh|Herrmann|Schatz|Anders|Anschlag|Poeteray|Jelínk|Haarlem|Dagron|Goldberg|Hernández|Rimington|Montesov|Stonehous|Krasnolužsk|Solženicyn|Ogorodnik|Tolkačov|Petersonov|Hathaway|Kudrinsk|Semionov|Jakeš|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs|Harriman|Averell|Weizmann|OpenStreetMap|Bezjian|Lipset|Termen|Theremin|Selectric|Pinkerton|Warne|Račkovsk|Malinovsk|Bernstorff|Thomson|Masaryk|Frederick|Philadelph|Montgomer|Schulmeister|Tallmadge|Woodhull|Townsend|Zimmermann|Ridley|Cholmondeley|Hocumi|Macintyre|Molièr|Kroger|Häyhän|Goldfus|Lonsdal|Molod|William|Abrahamovi|Ludwigsburg|Stasimuse|Bohumil|Margol|Koecherov|Associated|Washington|Vertefeuil|Cumberbatch|Gordijevsk|Penkovsk|Hanssen|Foxstone|Tolkačov|Jurčenk|Chisholm|Benedict|Eichmann|Wisliceny|Bouchikhi|Lillehammer|Hamšarí|Zuajtir|Salámeh|Garibaldi|Aharoni|Stangneth|Gladnikoff|Roschmann|Hausner|Mengele|Jeruzal|Bratislav|Mníchov|Guinness|Dulcev|Rosari|Semionov|Stierlitz|Andropov|Naddžár|Adván|Násir|Fradkov|Fleming|Homer|Blunt|Fisher|Thatcher|Mahmúd|Klement|Ashenden|Rockefeller|Forester|Cornwell|Clanmorris|Wormold|Oracabessa|Mackenzie|Stephenson|Wünsdorf|Checkpoint|Glienick|Koecher|Teufelsberg|Cairncross|Burgess|Maclean|Golicyn|Modržinsk)\\w*"): it => text(hyphenate: false, it.text)
   // Viacdielne miestne názvy so spojovníkom sa nedelia.
-  show regex("Pas-de-Calais|Redl-Zipfe"): it => box(it.text)
+  show regex("Pas-de-Calais|Redl-Zipfe|Curie-Skłodowsk\\w*"): it => box(it.text)
   // Sun-c' sa nesmie rozdeliť na spojovníku.
   show regex("Sun-c\\b"): it => box(it.text)
   body

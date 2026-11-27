@@ -1,0 +1,52 @@
+{{Infobox - osoba
+  }}
+'''Josef Frolík''' ([[22. září]] [[1928]] [[Libušín]] – květen [[1989]]{{Nejisté datum|úmrtí}}<ref>{{Citace elektronického periodika |titul=Josef Frolík na reflex.cz |url=http://www.reflex.cz/Clanek24763.html |datum přístupu=2008-02-05 |url archivu=https://web.archive.org/web/20080131135422/http://www.reflex.cz/Clanek24763.html |datum archivace=2008-01-31 }}</ref>) byl příslušník [[Státní bezpečnost]]i, který v roce 1969 emigroval do [[Spojené státy americké|Spojených států amerických]], kde pracoval jako špión ve službách [[Central Intelligence Agency|CIA]].
+
+== Dětství ==
+Josef, rozený Lukeš začal používat jméno Frolík v sedmi letech poté, co se jeho matka vdala za kladenského dělníka Josefa Frolíka. Přesto vyrůstal u prarodičů. Absolvoval měšťanskou školu a ke konci [[Druhá světová válka|druhé světové války]] byl [[Totální nasazení|totálně nasazen]]. Po válce vystudoval obchodní akademii ve [[Slaný|Slaném]] a působil v administrativě [[Rudé právo|Rudého práva]], přičemž studoval [[Vysoká škola ekonomická v Praze|Vysokou školu ekonomickou]].
+
+== Práce pro KSČ ==
+Roku 1947 vstoupil do [[Komunistická strana Československa|Komunistické strany Československa]]. Už v roce 1948 se rozhodl svědčit proti jednomu ze svých profesorů. Profesor Gargel byl nakonec označen za reakcionáře a odsouzen ke třem měsícům vězení. Roku 1955 přešel na IV. správu ministerstva vnitra (ekonomická rozvědka) a o pět let později dokonce na I. správu. Zde působil v letech 1964–1966 na rezidentuře v [[Londýn]]ě. V následujících letech se zaměřil na špionáže a zpravodajské hry, zaměřené proti [[Central Intelligence Agency|CIA]]. Po roce 1968 se však rozhodl nasbírat co nejvíce tajných informací a s pomocí CIA se mu v roce 1969 nakonec podařilo emigrovat. Balkánskou cestou dopravil do Spojených států amerických automobil, v jehož podvozku byly ukryty důležité dokumenty.
+
+== Emigrace ==
+Hned po [[Emigrace|emigraci]] byl hojně využíván střídavě CIA, [[MI5]] a [[Secret Intelligence Service|MI6]]. [[Senát Spojených států amerických]] ho označil za jednoho z nejvýznamnějších politických přeběhlíků po druhé světové válce, [[Spojené království]] mu dokonce nabízelo vysokou vojenskou hodnost. V [[Československá socialistická republika|Československu]] byl roku 1971 odsouzen k smrti. Roku 1975 však těžce onemocněl a od té doby se přestal kvůli zdravotním problémům výrazněji angažovat. V září roku 1987 mu byla zjištěna [[rakovina jater]], které zřejmě podlehl v květnu 1989. Existuje však i teorie, že nadále žije ve Spojených státech amerických pod tajnou identitou.<ref>{{Citace elektronického periodika |titul=Archivovaná kopie |url=http://www.ceskapolitika.cz/Knihy/Spion_vypovida.htm |datum přístupu=2008-02-05 |url archivu=https://web.archive.org/web/20060528045942/http://www.ceskapolitika.cz/Knihy/Spion_vypovida.htm |datum archivace=2006-05-28 }}</ref>
+
+V České republice vyšly dvě jeho pamětní knihy, ''Špion vypovídá'' a ''Špion vypovídá II'', dle kterých se česká veřejnost poprvé dozvěděla o špionážních praktikách československé rozvědky.
+
+== Reference ==
+<references />
+
+== Externí odkazy ==
+* {{NK ČR|jn19981001259}}
+* {{BDČZ|uuid=4cb21dd4-64e0-4863-99e5-2fe9fc849aaa}}
+* [http://www.reflex.cz/Clanek24763.html Josef Frolík] {{Wayback|url=http://www.reflex.cz/Clanek24763.html |date=20080131135422 }} – životopisný článek v časopise Reflex
+* {{Citace elektronické monografie
+ | příjmení = Tomek
+ | jméno = Prokop
+ | odkaz na autora = 
+ | titul = Josef Frolík – muž na nepravém místě, sborník Securitas Imperii č. 8
+ | url = https://www.policie.cz/soubor/securitas-imperii-8-pdf.aspx
+ | datum vydání = 
+ | datum aktualizace = 
+ | datum přístupu = 2008-03-19
+ | vydavatel = Úřad dokumentace a vyšetřování zločinů komunismu služby kriminální policie a vyšetřování
+ | místo = 
+ | jazyk = česky
+}}
+
+{{Autoritní data}}
+{{DEFAULTSORT:Frolík, Josef}}
+[[Kategorie:Představitelé Státní bezpečnosti]]
+[[Kategorie:Špióni studené války]]
+[[Kategorie:Osobnosti CIA]]
+[[Kategorie:Spolupracovníci Státní bezpečnosti]]
+[[Kategorie:Emigranti po srpnu 1968]]
+[[Kategorie:Přeběhlíci]]
+[[Kategorie:Češi odsouzení k trestu smrti]]
+[[Kategorie:Narození v roce 1928]]
+[[Kategorie:Narození 22. září]]
+[[Kategorie:Narození v Libušíně]]
+[[Kategorie:Úmrtí v roce 1989]]
+[[Kategorie:Zemřelí na karcinom jater]]
+[[Kategorie:Osoby s nejistým datem úmrtí]]
+[[Kategorie:Muži]]

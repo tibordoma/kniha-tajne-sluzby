@@ -1,0 +1,110 @@
+{{Short description|British intelligence agency}}
+{{EngvarB|date=April 2014}}
+{{Use dmy dates|date=April 2014}}
+
+{{Infobox government agency
+| name            = British Security Coordination
+| image           = 630 Fifth Avenue NYC 2007.jpg
+| image_caption   = BSC operated from the 35th and 36th floors of the International Building, Rockefeller Center, New York
+| formed          = May 1940
+| dissolved       = 1945
+| jurisdiction    = [[Western Hemisphere]]
+| headquarters    = [[Rockefeller Plaza]], [[New York City]]
+| minister1_name  = [[Winston Churchill]]
+| chief1_name     = [[William Stephenson]]
+| chief1_position = Chief
+| parent_agency   = [[Secret Intelligence Service]]
+}}
+
+'''British Security Co-ordination''' ('''BSC''') was a covert organisation set up in New York City by the British [[Secret Intelligence Service]] (MI6) in May 1940 upon the authorisation of the Prime Minister, [[Winston Churchill]].
+
+Its purpose was to investigate enemy activities, prevent sabotage against British interests in the Americas, and mobilise pro-British opinion in the Americas. As a 'huge secret agency of nationwide news manipulation and [[black propaganda]]', the BSC influenced news coverage in the ''[[International New York Times|Herald Tribune]]'', the ''[[New York Post]]'', ''[[The Baltimore Sun]]'', and [[WNYW (shortwave)|Radio New York Worldwide]].<ref name="guardian1" /> The stories disseminated from the organisation's offices at [[Rockefeller Center]] would then be legitimately picked up by other radio stations and newspapers, before being relayed to the American public.<ref name="guardian1">{{citation |last=William Boyd|title=The Secret Persuaders|url=https://www.theguardian.com/uk/2006/aug/19/military.secondworldwar|work=[[The Guardian]]|accessdate=30 November 2013|date=19 August 2006}}</ref> Through this, [[Anti-German sentiment|anti-German]] stories were placed in major American media outlets to help turn public opinion.<ref>{{cite web|last= Macintyre |first=Ben |title=The Spy Who Raised Me|url=https://www.nytimes.com/2006/10/08/books/review/Macintyre.t.html?gwh=EADBF56E5EF4FDFBC7CBA41DE5DD8810&_r=0|work=[[The New York Times]]|accessdate=30 November 2013|date=8 October 2006}}</ref>
+
+Its cover was the British Passport Control Office. BSC benefitted from support given by the chief of the US [[Office of Strategic Services]], [[William J. Donovan]] (whose organisation was modelled on British activities), and US President [[Franklin D. Roosevelt]].<ref>{{cite news|last=David Ignatius|author-link=David Ignatius|title='45 papers detail British spying in U.S.'|url=https://news.google.com/newspapers?id=W0dPAAAAIBAJ&sjid=HwMEAAAAIBAJ&pg=6984,6261619&dq=|accessdate=30 November 2013|newspaper=[[Toledo Blade]]|agency=[[The Washington Post]]|date=1 October 1989}}</ref>
+
+==Beginnings==
+[[File:Sir William Stephenson from 1942 passport.jpg|thumb|As head of the British Security Coordination, [[William Stephenson]] has been credited with changing American public opinion from an isolationist stance to a supportive tendency regarding America's entry into [[World War II]].<ref name="latimes1">{{cite web|first=Burt A. |last=Folkart|title=William Stephenson, 93; British Spymaster Dubbed 'Intrepid' Worked in U.S.|url=https://www.latimes.com/archives/la-xpm-1989-02-03-mn-1806-story.html|work=[[Los Angeles Times]]|access-date=30 November 2013|date=3 February 1989}}</ref> |left]]
+
+The [[United Kingdom declaration of war upon Germany (1939)#Outbreak of war|declaration of war upon Germany]] by the British in September 1939 forced a break in liaison between SIS (MI6) and the [[FBI]] because of the [[Neutrality Acts of 1930s]]. [[William Stephenson]] was sent to the US by the head of SIS to see if it could be rekindled to an extent that SIS could operate effectively in the US. While [[J. Edgar Hoover]] was sympathetic, he could not go against the State Department without the President's authorisation; he also believed that if it was authorised, it should be a personal liaison between Stephenson and himself without other departments being informed. However, Roosevelt endorsed co-operation.
+
+Stephenson's deputy at BSC was Australian-born British intelligence officer [[Dick Ellis]]. The pair had been introduced by [[Ralph Glyn, 1st Baron Glyn|Sir Ralph Glyn]].
+
+Ellis said Stephenson 'had been providing a great deal of information on German rearmament to Mr Churchill at that time he was not in office [prior to May 1940] but was playing quite an important role in providing background information to members of [the] House of Commons who were much more concerned with what was happening than the administration [of Prime Minister [[Neville Chamberlain]]] seemed to be at the time... I introduced him to my own channels, to heads of intelligence. And that led to his being asked if he was going to America... if he would do what he could to reestablish a link between security authorities here and the FBI.’<ref>{{cite book |last1=Fink |first1=Jesse |title=The Eagle in the Mirror |date=2023 |publisher=Black & White Publishing |location=Edinburgh |isbn=9781785305108 |pages=74–75}}</ref>
+
+The liaison was necessary because Britain's enemies were already present in the US and could expect sympathy and support from German and Italian immigrants, but the authorities there had no remit or interest in activities that were not directly against US security.<ref>''The Secret History of British Intelligence'' p.xxvi</ref>
+
+Stephenson's report on the American situation advocated a secret organisation acting beyond purely SIS activities and covering all covert operations that could be done to ensure aid to Britain and an eventual entry of the US into the war. Stephenson was given this remit and the traditional cover of appointment as a 'Passport Control Officer' which he took up in June 1940. Although the existing setup in New York was lacking, Stephenson could call upon his personal liaison with Hoover, the support of Canada, the British ambassador, and his acquaintances with US interventionists.
+
+==Operation==
+The office, which was established for [[intelligence (information gathering)|intelligence]] and propaganda services, was headed by Canadian industrialist [[William Stephenson]]. Its first tasks were to promote British interests in the United States, counter [[Nazi propaganda]], and protect the [[Arctic convoys of World War II|Atlantic convoys]] from enemy [[sabotage]].
+
+The BSC was registered by the State Department as a foreign entity. It operated out of Room 3603 at [[Rockefeller Center]] and was officially known as the British Passport Control Office from which it had expanded. BSC acted as administrative headquarters more than operational one for SIS and the [[Special Operations Executive]] (SOE) and was a channel for communications and liaison between US and British security and intelligence organisations.<ref>Davies |''MI6 and the Machinery of Spying'' |{{ISBN|0714683639}} |4 December 2004 |pp 128, 131</ref>
+
+BSC used a number of legitimate outlets for its work. In 1940, a German agent, [[Gerhard Alois Westrick]], who was cultivating support and possible sabotage among American oil companies, was effectively exposed through news articles placed in the ''[[New York Herald Tribune]]''. A wave of public outrage was followed by Weldrick's expulsion from the US and the forced resignation of the head of [[Texaco]] ([[Torkild Rieber]]). Through third parties, BSC developed the independent and non-profit [[WNYW (shortwave)|WRUL]] [[shortwave radio]] station foreign-language broadcast capability and then fed it stories it wanted disseminated worldwide. The station had a large number of listeners who corresponded with the station, which made it possible for reactions to the broadcasts to be directly monitored. For a period, the station was unwittingly the agent of BSC; after the US entered the war, the WRUL operation was turned over to US control.{{citation needed|date=June 2021}}
+
+Although the British and [[United States|Americans]] were co-operating at the [[Prime Minister of the United Kingdom|Prime Minister]]-[[President of the United States|President]] level at the time, the arrival of "British spies" in the United States infuriated [[J. Edgar Hoover]], the director of the [[Federal Bureau of Investigation]], and displeased the [[US Department of State]].{{citation needed|date=June 2021}}
+
+Stephenson and Hoover did not see eye to eye but had cooperated in a number of operations against espionage activities by [[Nazi Germany]] in the US. The British hired Americans despite promising otherwise. The Americans who were recruited in the BSC were given British identification numbers beginning with the digits 4 and 8, apparently representing the 48 states.{{citation needed|date=June 2021}}
+[[File:The Princess Hotel in Pembroke Bermuda on 17 July 2006.jpg|thumb|The Princess Hotel in Pembroke Bermuda]]
+In 1939, Stephenson arranged for the [[Hamilton Princess & Beach Club|Princess Hotel]] in the [[British colony]] of [[Bermuda]] to become a censorship centre (after initially operating at [[Prospect Camp, Bermuda|Prospect Camp]]. All mail, radio and telegraphic traffic bound for Europe, the U.S. and the Far East were intercepted and analyzed by 1,200 censors, of ''British Imperial Censorship'', part of [[British Security Coordination]] (BSC), before being routed to their destination.<ref>{{Cite news |first=Tim |last=Hodgson |url=https://www.royalgazette.com/other/news/article/20160425/celebrating-a-wartime-spy-chief |title=Celebrating a wartime spy chief |work=The Royal Gazette |location=City of Hamilton, Pembroke, Bermuda |access-date=2022-07-23}}</ref><ref>{{cite web |url=http://www.fairmont.com/hamilton-bermuda/hotel-history |title=Hotel History of the Fairmont Hamilton Princess |author=<!--Not stated--> |website=Fairmont Hamilton Princess Hotel (Princess Hotel) |publisher=Fairmont Hotels & Resorts |access-date=2022-07-23}}</ref> With BSC working closely with the FBI, the censors were responsible for the discovery and arrest of a number of Axis spies operating in the US, including the [[Kurt Frederick Ludwig#Setting up the ring|Joe K ring]].<ref>{{cite news |author=<!--not stated--> |date=2011-11-11 |title=Bermuda's WWII Espionage Role |url=http://bernews.com/2011/11/bermudas-second-world-war-espionage-role |work=BERNEWS |location=Bermuda |access-date=2022-07-23}}</ref>
+
+It was through the BSC that the British acquired the powerful [[Aspidistra (transmitter)|"Aspidistra" transmitter]] that was used for propaganda by the [[Political Warfare Executive]] (PWE), [[BBC]] overseas broadcasts and by the [[Royal Air Force]] (RAF) in the war against Germany. BSC also sourced a transmitter for it to communicate with the UK which was operated under the code name "[[Camp X#Hydra|Hydra]]" at [[Camp X]], BSC's Special Training School No. 103, a [[World War II|Second World War]] [[paramilitary]] installation in [[Whitby, Ontario]] for training covert agents in the methods of "secret warfare".<ref>{{cite web |url=http://ontariowarmemorials.blogspot.ca/2012/08/whitby-camp-x.html |title=Ontario War Memorials |author=<!--Not stated--> |date=14 August 2012 |website=Ontario War Memorials |access-date=23 March 2013}}</ref><ref>Davies, p137</ref> The Hydra station was established in May 1942 by engineer [[Benjamin deForest Bayly]]; he also invented a very fast coding/decoding machine for telegraph transmissions labelled the [[Rockex]].<ref>{{Cite web|url=http://alumni.engineering.utoronto.ca/alumni-bios/bayly-benjamin-de-forest-pat/|title = Bayly, Benjamin de Forest (Pat)}}</ref><ref name="Archived copy">{{cite web |url=http://www.pc.gc.ca/APPS/CP-NR/release_e.asp?bgid=1790&andor1=bg |title=Parks Canada - News Releases and Backgrounders |accessdate=2015-08-03 |url-status=dead |archiveurl=https://web.archive.org/web/20150924065713/http://www.pc.gc.ca/APPS/CP-NR/release_e.asp?bgid=1790&andor1=bg |archivedate=24 September 2015 |df=dmy-all }}</ref> Camp X had been established in December 1941 by Stephenson to train Allied agents in methods of clandestine operations; many graduates would be dropped behind enemy lines in Europe by SOE.<ref>{{Cite web|url=http://militarybruce.com/camp-x-canadas-secret-spy-school/|title = Camp X – Canada's secret spy school – Canadian Military History}}</ref><ref name="Archived copy"/>
+
+The British novelist [[William Boyd (writer)|William Boyd]], in a 2006 article for ''[[The Guardian]]'',<ref>Boyd, William, [https://www.theguardian.com/military/story/0,,1852221,00.html |William Boyd |"The Secret Persuaders"], 19 August 2006</ref> stated that although the total number of BSC agents operating in the US in the early 1940s is unknown, he estimated there were at least "many hundreds" and had seen "the figure of up to 3,000 mentioned".
+
+[[Noël Coward]] saw Stephenson, colloquially known as "Little Bill", at the end of July 1940 when on a world entertainment and propaganda tour. He wrote that the "suite in the Hampshire House with the outsize chintz flowers crawling over the walls became pleasantly familiar to me..." and that Stephenson "had a considerable influence on the next few years of my life". Stephenson offered him a job but was overruled by London.<ref>''Future Indefinite'' by Noel Coward, pages 159, 194. William Heinemann, London, 1954</ref>
+
+==Counter-smuggling and "shipping security"==
+[[South America]] was an important neutral source of trade for the Axis forces; its importance would increase after the US entry into the war in 1941. The Italian airline [[LATI (airline)|LATI]] operated a transatlantic service - between Rome and Rio de Janeiro - which was a conduit for high-value goods (platinum, [[mica]], diamonds, etc.), agents and [[diplomatic bag]]s. London instructed the BSC to do something about that.
+
+The airline had connections with the Brazilian government through the President's son-in-law, and it was supplied, despite the US State Department protests, by [[Standard Oil]] in the US, making official channels ineffective. To curtail LATI's activities, the BSC decided that the Brazilians themselves would have to take measures - sabotage would be only a temporary inconvenience. Accordingly, the BSC constructed a forged letter of such accuracy that its authenticity could not be questioned even under forensic examination. The letter purported to come from LATI's head office to an executive of the company stationed in Brazil. The contents included disparaging references to the Brazilian president and to the US, and implied connections with a fascist opposition party in Brazil, the [[Party of Popular Representation]] (founded in 1945). Following a "burglary" of the executive's house, a photostat of the letter was placed with an American [[Associated Press]] reporter, who immediately took it to the American Embassy, which then showed the letter to the President of Brazil, [[Getúlio Vargas]]. LATI's operations in Brazil were confiscated and its personnel interned - the airline ceased transatlantic flights in December 1941. Brazil broke off relations with the Axis and joined the Allies in 1942.<ref>BSC p288-290</ref>
+
+==Notable BSC employees==
+* [[Cedric Belfrage]]
+* [[Roald Dahl]] – after he was transferred to Washington, D.C. as Assistant Air Attaché<ref>{{cite book|last=Conant|first=Jennet|title=The Irregulars: Roald Dahl and the British Spy Ring in Wartime Washington|publisher=Simon & Schuster|location=New York City|year=2009}}
+Jennet Conan</ref>
+* [[William Deakin|F. William D. Deakin]] – later first Warden of St. Antony's College, Oxford University <ref>{{cite book|last=Hyde|first=Montgomery|title=The Quiet Canadian: The Secret Service Story of Sir William Stephenson|publisher=Hamish Hamilton|location=London|year=1962|page=182}}</ref>
+* [[Dick Ellis]] – deputy-head, post-war accused of being spy for the Germans and the Soviets
+* [[Ian Fleming]]
+* [[Alexander Halpern]] — Menshevik and ex-Freemason
+* [[Gilbert Highet]] – classicist, later Professor of Latin Language and Literature at Columbia University<ref>{{cite book|last=Hyde|first=Montgomery|title=The Quiet Canadian: The Secret Service Story of Sir William Stephenson|publisher=Hamish Hamilton|location=London|year=1962|page=182}}</ref>
+* [[A. J. Ayer]] – philosopher, later Wykeham Professor of Logic at Oxford University<ref>{{cite book|last=Hyde|first=Montgomery|title=The Quiet Canadian: The Secret Service Story of Sir William Stephenson|publisher=Hamish Hamilton|location=London|year=1962|page=182}}</ref>
+* [[H. Montgomery Hyde]] – counter-espionage Intelligence Corps officer
+* [[Dorothy Maclean]]
+* Kenneth J. Maidment – classicist, later founding Vice-Chancellor of the University of Auckland<ref>{{cite book|last=Hyde|first=Montgomery|title=The Quiet Canadian: The Secret Service Story of Sir William Stephenson|publisher=Hamish Hamilton|location=London|year=1962|page=182}}</ref>
+* [[Eric Maschwitz]] – screenwriter, lyricist and broadcaster, Intelligence Corps officer
+* [[David Ogilvy (businessman)|David Ogilvy]] – applied Gallup audience research techniques
+* John Arthur Reid Pepper
+* [[Ivan T. Sanderson]]
+* [[Herbert Sichel]]<ref>{{cite book|last=Dorril|first=Stephen|title=Mi6: Inside the Covert World of Her Majesty's Secret Intelligence Service|publisher=Simon & Schuster|location=New York City|year=2002|isbn=0-7432-0379-8|page=45|url=https://archive.org/details/mi6insidecovertw00dorr/page/44/mode/2up?q=%22Sichel%22}}</ref>
+* [[Amy Elizabeth Thorpe|Betty Thorpe]] – spy, codenamed "Cynthia"
+* [[Harold Phillips (British Army officer)|Harold Phillips]]
+
+== See also ==
+* [[Camp X]]
+* [[British Information Services]], the corresponding white propaganda operation
+
+==Notes==
+{{Reflist}}
+
+==References==
+* Boyd, William, [https://www.theguardian.com/uk/2006/aug/19/military.secondworldwar "The Secret Persuaders]", ''The Guardian'', 19 August 2006.
+* Conant, Jennet ''The Irregulars: Roald Dahl and the British Spy Ring in Wartime Washington'' (Simon and Schuster, 2008)
+* Fink, Jesse, ''The Eagle in the Mirror'' (Black & White Publishing, 2023) {{ISBN|978-1-785-30510-8 }}
+* Hodgson, Lynn Philip, (foreword by Secret Agent Andy Durovecz), ''Inside Camp X'' (2003) – {{ISBN|0-9687062-0-7}}
+* Macdonald, Bill, ''The True Intrepid: Sir William Stephenson and the Unknown Agents'', (Raincoast, 2001) – {{ISBN|1-55192-418-8}} This book contains interviews with several Canadian employees of BSC in New York.
+* Mahl, Thomas E.,  ''Desperate Deception: British Covert Operations in the United States, 1939–44'', (Brassey's Inc., 1999) {{ISBN|1-57488-223-6}}
+* Stephenson, William Samuel, Roald Dahl, Tom Hill and Gilbert Highet (introduced by [[Nigel West]]), ''British Security Coordination: The Secret History of British Intelligence in the Americas, 1940–1945'', Fromm International (June 1999) – {{ISBN|0-88064-236-X}} (first published in the UK in 1998) [https://web.archive.org/web/20070612151041/http://www.h-net.org/reviews/showrev.cgi?path=3330945077241 Reviewed by Charles C. Kolb (National Endowment for the Humanities)], December 1999.
+* Stevenson, William (no relation to Stephenson), ''A Man Called Intrepid, The Secret War'', (Harcourt Brace Javonovich, 1976) – {{ISBN|0-15-156795-6}}.
+
+[[Category:Military history of Canada during World War II]]
+[[Category:Covert organizations]]
+[[Category:Intelligence services of World War II]]
+[[Category:British propaganda during World War II]]
+[[Category:British propaganda organisations]]
+[[Category:Ministry of Economic Warfare]]
+[[Category:Special Operations Executive]]
+[[Category:British intelligence services of World War II]]
+[[Category:United Kingdom–United States relations]]
+[[Category:Anti-German sentiment]]
+[[Category:Anti-fascist organisations in the United Kingdom]]

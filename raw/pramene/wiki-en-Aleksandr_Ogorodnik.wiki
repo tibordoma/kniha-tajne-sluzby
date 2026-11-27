@@ -1,0 +1,56 @@
+{{Short description|Soviet diplomat and CIA spy}}
+{{family name hatnote|Dmitrievich|Ogorodnik|lang=Eastern Slavic}}
+{{more footnotes|date=April 2014}}
+{{Infobox person
+| name               = Aleksandr Ogorodnik
+| native_name        = Александр Дмитриевич Огородник
+| native_name_lang   = ru
+| other_names        = CKTRIGON
+| birth_name         = Aleksandr Dmitrievich Ogorodnik
+| image              = Aleksandr Ogorodnik.jpg
+| caption = Ogorodnik c. 1973
+| birth_date         = {{dob|1939|11|11}}
+| birth_place        = [[Sevastopol]], [[Soviet Union]]
+| death_date         = {{dda|1977|06|22|1939|11|11}}
+| death_place        = [[Moscow]], Soviet Union
+| death_cause        = Suicide by cyanide poisoning
+| burial_place       = Khovanskoye Cemetery
+| occupation         = Diplomat, spy, naval officer, [[Doctor of Philosophy|doctor]] in Economy
+| children           = Alejandra Suárez Barcala
+}}
+
+'''Aleksandr Dmitrievich Ogorodnik''' ({{langx|ru|Александр Дмитриевич Огородник}}; November 11, 1939 – June 22, 1977) was a [[Soviet Union|Soviet]] diplomat who, while stationed in [[Bogotá]], was contacted by the Colombian [[Administrative Department of Security]] and the U.S. [[Central Intelligence Agency]] to spy on the Soviet Union, operating under the [[cryptonym|code name]] TRIGON.{{sfn|Peterson|2012|p=117}}
+
+He initially showed little promise and claimed he knew only of Colombian political affairs. He was later transferred to the [[Ministry of Foreign Affairs (Soviet Union)|Soviet Foreign Ministry]] in [[Moscow]]. In this new position, he was able to photograph a great deal of secret [[diplomatic cable]]s, many of which were sent daily to the [[White House]].
+
+Ogorodnik eventually requested a [[suicide pill]] to be used in the event that he was caught. His chief [[CIA]] [[Agent handling|handler]] in Bogotá, [[KGB]] [[double agent]] [[Aldrich Ames]], was able to supply him with one. However, Ogorodnik threw away the first pen containing the L-pill (lethal pill) and asked for the CIA to provide him with another pen. After much discussion in the CIA headquarters regarding this request, it was eventually approved and his Moscow handler, [[Martha Peterson]], delivered the pen through a [[dead drop]].{{sfn|Peterson|2012|p=}}<ref name=":0">{{cite web |title=Former CIA Chief of Disguise Breaks Down Cold War Spy Gadgets |url=https://www.youtube.com/watch?v=DD841NmJbjM |publisher=WIRED Magazine |date=25 Nov 2020}}</ref>
+
+Ogorodnik's espionage activity was revealed to the KGB by [[Karl Koecher]],<ref>{{cite web|url=https://www.cia.gov/stories/story/trigon-spies-passing-in-the-night/ |title=TRIGON: Spies Passing in the Night |publisher=Central Intelligence Agency |access-date=2021-01-14}}</ref> a [[Czechoslovakia|Czechoslovak]] double-agent working as a translator for the CIA, and he was arrested in 1977. During his interrogation, Ogorodnik offered to write a full confession and asked for his pen. When the interrogator handed him the pen with the hidden cyanide pill in the cap, Ogorodnik bit on it and died soon after.<ref>{{Cite web | url = https://www.npr.org/2019/06/10/724099134/moscow-rules-how-the-cia-operated-under-the-watchful-eye-of-the-kgb | title = 'Moscow Rules': How The CIA Operated Under The Watchful Eye Of The KGB | last = Myre | first = Greg | date = June 10, 2019 | access-date = June 10, 2019 | work = [[NPR]]}}</ref> He was said to have died before he hit the floor.<ref name=":0" />
+
+He died without knowing the existence of his daughter, Alejandra Suárez Barcala,<ref>{{Cite web|last=Tenerife|first=Chema Hernández {{!}} S/ C. de|date=2019-05-06|title=Alejandra Suárez: "A los 14 años supe que mi padre era un agente de la CIA, y me cambió la vida"|url=https://www.eldia.es/cultura/2019/05/06/alejandra-suarez-14-anos-supe-22637641.html|access-date=2021-05-30|website=eldia.es|language=es}}</ref> who was born from his romance in Bogotá with a Spanish woman, Pilar Suárez Barcala, who helped the CIA in Ogorodnik's recruitment.
+
+== References ==
+{{reflist}}
+
+== Bibliography ==
+* {{cite book|last=Earley|first=P.|date=1998|title=Confessions of a Spy: The Real Story of Aldrich Ames|location=London|publisher=Penguin|isbn=9780425167120}}
+* {{cite book|last=Peterson|first=M.|date=2012|title=The Widow Spy|location=Wilmington|publisher=Red Canary Press|isbn=9780983878124}}
+* {{cite book |last1=Suarez Barcala |first1=Alejandra |title=Nombre en clave: Trigon. |publisher=Punto de Vista Editores |location=Madrid |language=ES |isbn=9788416876600}}
+* Hofmann, Domini (2016). ''Trigon: The KGB Chess Game.'' All3Media America. https://www.imdb.com/title/tt5748910/
+
+{{Authority control}}
+
+{{DEFAULTSORT:Ogorodnik, Aleksandr Dmitrievich}}
+[[Category:1939 births]]
+[[Category:1977 suicides]]
+[[Category:1977 deaths]]
+[[Category:American spies against the Soviet Union]]
+[[Category:Male suicides]]
+[[Category:Soviet diplomats]]
+[[Category:Spies who died in prison custody]]
+[[Category:Suicides by cyanide poisoning]]
+[[Category:Suicides in the Soviet Union]]
+
+
+{{USSR-bio-stub}}
+[[Category:Contractees of the Central Intelligence Agency]]

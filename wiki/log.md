@@ -200,3 +200,76 @@
 ## [2026-11-23] doplnok | Filmové rámčeky v kap. 10, 12, 15; AI 16-12 nová
 - Na pokyn autora doplnené filmy tam, kde sa hodia: kap. 10 Operácia Mincemeat (2021) + Muž, ktorý nikdy nežil (1956); kap. 12 Atentát (1964) pridaný do rámčeka Anthropoid; kap. 15 Cambridge Spies (2003) a A Spy Among Friends (2022). Kap. 1 a 4 bez filmu (nijaký vhodný). Kap. 16 dostane Most špiónov (2015).
 - AI 16-12 vymenená (opravené strany výmeny, Powers 32-ročný).
+
+## [2026-11-25] kapitola | Kap. 16 Berlín: tunel, Glienický most a múr napísaná
+- Autor poslal 3 AI ilustrácie (16-12 opravená). Rešerš: operácia Gold (en, de, článok CIA Engineering the Berlin Tunnel – PDF v raw/pramene/cia), Harvey, Blake, múr, Checkpoint Charlie, Teufelsberg, Spojenecké múzeum, Glienický most, Abel – Powers – Pryor – Donovan, Ščaranskij, Koecher, le Carré, Most špiónov. Nové stránky: pripady/operacia-gold, pripady/glienicky-most, osoby/blake, pramene/kap16-pramene.
+- typst/kapitoly/ch16.typ a ch16-schemy.typ, include v main.typ, mapa 16.1 z OSM (BBBike Berlin.osm.pbf, nastroje/osm_berlin.py, mapa_ch16_berlin.py), 5 fotografií, styl.typ (nedeliteľné mená). Kniha 315 strán, bez varovaní.
+
+## [2026-11-25] kapitola | Kap. 17 Ilegáli napísaná
+- Autor schválil plán (dutý nikel: príbeh tu, technika v kap. 24) a poslal 3 AI ilustrácie. Rešerš: Hollow Nickel, Häyhänen, Abel/Fisher, Molodyj, Portlandská sieť, Cohenovci, Wynne, Mŕtva sezóna, Illegals Program, Chapmanová, Skripaľ, Ankara 2024, Krasikov, Dulcevovci (výťah z vyhľadávania – raw/pramene/dulcevovci-2024.txt), The Americans, Guillaume. Stránky FBI nedostupné (403). Nové stránky: osoby/abel, pripady/portland-1961, pripady/ilegali-2010-2024, pramene/kap17-pramene.
+- typst/kapitoly/ch17.typ, include v main.typ, mapa 17.1, 4 fotografie, styl.typ (nedeliteľné mená). Kniha 327 strán, bez varovaní.
+
+## [2026-11-25] kapitola | Kap. 18 Za železnou oponou napísaná
+- Autor schválil plán, poslal 3 AI ilustrácie a rozhodol: Romeovia tu, Koecher tu, spolupracovníkov ŠtB nemenovať. Rešerš: Jandečková (Paměť a dějiny 2013/02, ÚSTR), Lukeš (Studies in Intelligence 2011, CIA), cs/sk/en Wikipédia (Kámen, Asanace, ŠtB, Köcher, Wolf, HVA, Zersetzung, Romeo spy, Gast, Stasi, BStU, Stasimuseum, Hohenschönhausen, Životy tých druhých), Deutsches Spionagemuseum, GHDI, Tagesspiegel 2007. Wikimedia obmedzovala sťahovanie (429). Nové stránky: pripady/akcia-kamen, pripady/asanacia, technika/pachove-konzervy, organizacie/stb, organizacie/stasi-hva, osoby/koecher, pramene/kap18-pramene.
+- typst/kapitoly/ch18.typ, include v main.typ, mapa 18.1 (nastroje/mapa_ch18_opona.py, raw/mapy/ndr-1949-1990.geojson), 3 fotografie, styl.typ (nedeliteľné mená). Kniha 341 strán, bez varovaní.
+- Doplnok: autor poslal fotku Koecherovcov a návrh ŠtB z 5. 12. 1951 (Mikuláš u Margoliusovcov) → 18-04, 18-05, licencie, odsek v podkapitole Štátna bezpečnosť. Gastová ostáva menovaná (rozhodnutie autora). Kniha 343 strán, bez varovaní.
+
+## [2026-11-26] kapitola | Kap. 19 Krtkovia napísaná
+- Autor schválil plán a tri rozhodnutia (Ogorodnik a Tolkačov → kap. 23, Penkovskij celý tu, Howard stručne → kap. 25) a poslal 3 AI ilustrácie. Rešerš: správa Senátu o Amesovi (1994), správa OIG ministerstva spravodlivosti o Hanssenovi (2003), recenzia Macintyra v Studies in Intelligence (2019), Telegraph 2024, en/ru Wikipédia. Nové stránky: osoby/penkovskij, gordijevskij, ames, hanssen, pramene/kap19-pramene.
+- typst/kapitoly/ch19.typ, include v main.typ, mapa 19.1 (nastroje/mapa_ch19_pimlico.py), 5 fotografií, styl.typ (nedeliteľné mená). Kniha 359 strán, bez varovaní.
+
+## [2026-11-26] kapitola | Kap. 20 Mossad napísaná
+- Autor schválil plán, poslal 3 AI ilustrácie a rozhodol: medzitým = Eichmann a deportácie zo Slovenska, koniec 1979, odsúdených agentov v Lillehammeri menovať. Kap. 19: nová AI 19-10 (zatvorený kufor), pôvodná ponechaná ako v1; chyba s čipsami v prompte (neoverený detail z pamäti) – prompty odteraz len z overených faktov.
+- Rešerš: Haaretz 2010 (cez HNN), Wisliceny UK-81, ÚPN (Holokaust na Slovensku), Calahan 1995, en Wikipédia. Nové stránky: pripady/eichmann-1960, eichmann-slovensko-1942, bozi-hnev-lillehammer, pramene/kap20-pramene.
+- typst/kapitoly/ch20.typ, include v main.typ, mapa 20.1 (nastroje/mapa_ch20_mossad.py), 4 fotografie, styl.typ. Kniha 373 strán, bez varovaní.
+
+## [2026-11-26] kapitola | Kap. 21 Špióni s perom napísaná – Časť IV hotová
+- Autor schválil plán a 3 AI ilustrácie (jemné duplicity s kap. 8, 10, 15, 16, 20 prípustné; bez medzitým, len zmienka Dominika Dána; scéna A – Forsyth v NDR).
+- Rešerš: AFP a NPR 2015 (Forsyth, The Outsider), en Wikipédia (Fleming, 30AU, Goldeneye, Bondove vzory, Dahl, BSC, Žiješ len dvakrát, Greene, Havana, Human Factor, le Carré, Mackenzie, Spycatcher, Snepp, OSA 1989), sk Wikipédia (Dán). Nové stránky osôb a pramene/kap21-pramene.
+- typst/kapitoly/ch21.typ, include v main.typ, mapa 21.1, 5 fotografií (Dahl sa napokon stiahol), styl.typ (nedeliteľné mená). Kniha 387 strán, bez varovaní.
+
+## [2026-11-26] obrázky | Doplnené chýbajúce fotografie z Commons
+- Autor poslal Welbike (kap. 11, 11-05, PD-USGov) a portrét Schulmeistera (kap. 5, 05-06, PD-Art). Licencie v raw/licencie/. Kniha 387 strán, bez varovaní.
+
+## [2026-11-26] kontrola | Časť IV (kap. 14 – 21): 7 nezávislých rolí, opravy A
+- Správy wiki/kontroly/cast-4-*.md, prehľad [[kontroly/cast-4-prehlad]]. Úloha Venona správna, nič pod 7 pt.
+- Opravy A v ch14 – ch21 (fakty, technika, objektivita, čitateľ, asi 190 jazykových), ch16-schemy.typ, mapy 14.1 – 21.1 pregenerované (Západný Berlín na 18.1, trasa 19.1, popisy 20.1, podklady), styl.typ (delenie mien, zoznamy), kredity fotografií, wiki (Minox, Glienický, Asanácia, kap-16). Stará AI 19-10 v1 → raw/obrazky-stare/. Kniha 387 strán, bez varovaní.
+- Body B (15 skupín) čakajú na autora.
+
+## [2026-11-26] úprava | Časť IV (kap. 14 – 21): body B podľa autora
+- B1 Ethel Rosenbergová (Lane, Hoover, imunita Ruth Greenglassovej, Vasiljev, Sobell); B2 gardisti a četníci, Pracovná skupina a úplatky; B3 akcia K, prešovský sobor, Gojdič, lustrácie na Slovensku; B4 súkromné osoby bez mien (Koecherova manželka, Hanssenova rodina, Schneider); B5 kap. 21 (scéna, Čo by ste usúdili, Hunt a Semionov, rekapitulácia ponechaná); B6 mosty a úvody bez šablóny; B7 – B13 podľa návrhov (presuny rámčekov, technika, sporné fakty, objektivita, čitateľ, mapy); B15 jazyk. Záhlavia bez zmeny.
+- mapy.py: svetlý lem popisov (HALO), podklad_dobovy; všetky mapy knihy pregenerované. styl.typ: delenie ďalších mien. Nové stránky [[pripady/akcia-k-1950]], doplnky [[pripady/rosenbergovci]], [[pripady/eichmann-slovensko-1942]], [[kapitoly/kap-21-spioni-s-perom]]. Pramene v raw/pramene (Gehlen, Gouzenko, Able Archer, Hunt, Semionov, Fleischmannová, Weissmandl, akcia K, lustračné zákony a ďalšie).
+- Nezmenené: O-31, Č-43, SM-6. Kniha 387 strán, bez varovaní.
+
+## [2026-11-27] kapitola | Kap. 22 Ako sa verbuje
+- Plán schválený (scéna Dejean, Medzitým Stonehouse, Montesová a Lonetree menovaní – rozhodnutia.md). AI 22-10 – 22-12 od autora.
+- Rešerš: [[pripady/dejean-1958]], [[pripady/walker-1967-1985]], [[pripady/vydieranie-kgb]], [[pripady/stonehouse]], [[osoby/montes]], [[pojmy/verbovanie]]; pramene raw/pramene (ru/fr/en wiki, Burkett CIA 2013 v cia-studies-57-1-2013, LRB 2022, denik.cz, echo24, NPR, Hansard 1974).
+- typst/kapitoly/ch22.typ, ch22-schemy.typ (cyklus verbovania), main.typ. Kniha 401 strán, bez varovaní. Fotky Vassalla a Montesovej sa nedali stiahnuť (Commons 429) – zakomentované, čakajú na autora.
+- 2026-11-27 doplnené fotky kap. 22 (Vassall, Montesová od autora, Stonehouse výrez z Commons); kniha 403 strán.
+
+## [2026-11-27] kapitola | Kap. 23 Moskovské pravidlá
+- Plán schválený (Petersonová menovaná, dôstojník CIA z 1985 bez mena – rozhodnutia.md). AI 23-10 – 23-12 od autora.
+- Rešerš: [[pripady/trigon-1977]], [[pripady/tolkacov-1977-1985]], [[pripady/sprava-sledovania-stb]], [[pojmy/sledovanie]]; pramene CIA (Royden 2003, TRIGON 2016, múzeum), Crypto Museum, ÚSTR, wiki.
+- ch23.typ, mapa 23.1 (nový OSM výrez moskva-zapad), styl.typ (delenie mien Krasnolužsk, Solženicyn, Stonehous…), main.typ. Kniha 413 strán, bez varovaní.
+- 2026-11-27 kap. 23: fotka Krasnolužského mosta 1908 od autora (obr. 23.5); kniha 415 strán.
+
+## [2026-11-27] kapitola | Kap. 24 Spojenie
+- Plán schválený (Anschlagovci a Poeteray menovaní, pri Jelínkovi len ukradnuté meno – rozhodnutia.md). AI 24-10 – 24-12 od autora.
+- Rešerš: [[pripady/anschlagovci-2011]], [[pripady/jelinek-van-haarlem]], [[pojmy/spojenie-agenta]]; pramene wiki (en/de), CIA múzeum (bodec), Royden (SRAC), RFE/RL 2012 (kameň), numbers-stations.com (OLX), ciphermachines (Jelínek, mydlo).
+- ch24.typ (6 podkapitol), ch24-schemy.typ, main.typ, styl.typ (delenie mien). Kniha 425 strán, bez varovaní.
+- 2026-11-27 kap. 24: fotky mikrobodiek v obálke (NSA) a bodca (CIA) od autora; kniha 425 strán.
+
+## [2026-11-27] kapitola | Kap. 25 Masky a pasy
+- Plán schválený (Medzitým variant A – Herrmann a operácia Pokrok namiesto nedoložených dokladov ŠtB; v Dubaji bez mien z pasov, obeť menovaná – rozhodnutia.md). AI 25-10 – 25-12 od autora (25-10 preklep „CONTROAL“, 25-12 chybný čas → požiadané o pregenerovanie).
+- Rešerš: [[pripady/argo-1980]], [[pojmy/krytie-a-doklady]]; Mendez (Studies 1999/2000), Robarge (2013), wiki en (Canadian Caper, Jonna Mendez, Howard, Day of the Jackal, al-Mabhouh), CSMonitor 1980, Seznam Zprávy 2025 (Walker).
+- ch25.typ (6 podkapitol), main.typ, styl.typ (delenie mien). Kniha 437 strán, bez varovaní.
+- 2026-11-27 kap. 25: nové AI 25-10 (opravený nápis) a 25-12 (čas 19. 1. 15.05) od autora; popisy upravené. Autor nechce deliť kap. 19 a 23.
+
+## [2026-11-27] kapitola | Kap. 27 Oči na oblohe
+- Plán schválený (scéna A – Powers; výnimočne dva rámčeky Medzitým u nás – rozhodnutia.md). AI 27-10 – 27-12 od autora (27-11: výhľad na Kapitol nepotvrdený, v popise nespomínaný).
+- Rešerš: wiki en (U-2, 1960 U-2 incident, Powers, Corona, Discoverer 14, Cuban Missile Crisis, Anadyr, Heyser, Anderson, NPIC, Brugioni, Lundahl, KH-11, Kampiles, NTM, Treaty on Open Skies, Thirteen Days); Polnar BJMH 2024 (Javor), RFE/RL 2018; CWIHP Bulletin 17/18 (pražské dokumenty: Pavlíček, hlásenia Novotnému, Chruščov – Novotný 30. 10. 1962).
+- ch27.typ (6 podkapitol), 2 mapy (nastroje/mapa_ch27_u2.py, mapa_ch27_kuba.py), main.typ, styl.typ (Honolul). Kniha 451 strán, bez varovaní. Čakajú fotky z Commons.
+- 2026-11-27 kap. 27: doplnených 5 fotografií z Commons od autora (U-2 NASA, Powers, C-119, Bajkonur 1965, San Cristóbal); kniha 455 strán, bez varovaní.
+- 2026-11-27 analýza: porovnanie štýlu hlavného textu (A kap. 1–4, B 7–9, C 19–21, D 24, 25, 27) – [[kontroly/styl-porovnanie-2026-11-27]]; bez rozhodnutí.
+- 2026-11-27 plán: [[kontroly/plan-redakcie-cast4-2026-11-27]] (pilot kap. 20).
+- 2026-11-27 kap. 20 pilot: posudky troch čitateľov (slovakistka, redaktor, čitateľ); verzia 2 zapracúva zhodné pripomienky (+2,5 % slov, priem. veta 17,1); metóda doplnená v pláne.

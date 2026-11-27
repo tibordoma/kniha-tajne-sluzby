@@ -1,0 +1,203 @@
+{{Short description|Serbian WWII double agent (1912–1981)}}
+{{Use British English|date=August 2014}}
+{{Use dmy dates|date=April 2026}}
+{{Tone|date=November 2026}}
+{{Infobox spy
+| name             = Duško Popov
+| honorific_suffix = [[Order of the British Empire|OBE]]
+| image            = Dusko-Popov-fp-large.jpg
+| caption          = Duško Popov, 1941
+| allegiance       = {{flagicon|Kingdom of Yugoslavia}} [[Kingdom of Yugoslavia|Yugoslavia]] <br />{{flagicon|United Kingdom}} [[United Kingdom]]
+| service_branch   = [[Vojnoobaveštajna agencija|VOA]], [[MI6]], [[Abwehr]]
+| service_years    = 1940–1945
+| operation        = [[World War II]]
+| awards           = [[Iron Cross]]<br /> [[Order of the British Empire]]
+| code_name1       = Duško
+| code_name2       = Ivan
+| code_name3       = Tricycle
+| code_name4       = Scoot
+| birth_name       = Dušan Popov
+| birth_date       = {{Birth date|df=yes|1912|7|10}}
+| birth_place      = [[Titel]], Austria-Hungary (present-day [[Serbia]])
+| death_date       = {{Death date and age|df=yes|1981|8|18|1912|7|10}}
+| death_place      = [[Opio, Alpes-Maritimes]], France
+| parents          = Milorad Popov, Zora Popov
+| spouse           = Janine Ducasse <small>(1946–1961; divorced)</small> <br /> Jill Jonsson <small>(1962–1981; his death)</small>
+| children         = 4
+| occupation       = Lawyer, businessman, [[intelligence officer]]
+| education        = [[University of Belgrade]]<br />[[University of Freiburg]]
+| signature        = 
+}}
+
+'''Dušan''' "'''Duško'''" '''Popov''' ({{lang-sr-Cyrl|Душко Попов}}; 10 July 1912&nbsp;– 10 August 1981) was a [[Serbia]]n intelligence agent, lawyer and businessman who served as a [[double agent]] for [[MI6]] during [[World War II]]. Feigning to be an asset of the German [[Abwehr]], he passed off [[disinformation]] to Germany as part of the British [[Double-Cross System]] while occasionally using cover as a diplomat for the [[Yugoslav government-in-exile]] in [[London]].
+
+Popov was born into a wealthy family and was practising law at the start of the war. He held a great aversion to [[Nazism]], and in 1940, infiltrated the Abwehr, Germany's [[military intelligence]] service, which considered him a valuable asset due to his business connections in France and the United Kingdom. Popov provided the Germans with misleading and inaccurate information for much of the war.
+
+Deceptions in which he participated included [[Operation Fortitude]], which sought to convince German military planners that the [[Allies of World War II|Allied]] invasion of Europe would take place in [[Calais]], not [[Normandy]], thereby diverting hundreds of thousands of German troops and increasing the likelihood that [[Operation Overlord]] would succeed.
+
+Popov was known for his lifestyle and courted women during his missions, including the French actress [[Simone Simon]]. Apart from MI6 and the Abwehr, he also reported to the Yugoslav intelligence service, which assigned him the codename '''Duško'''. His German handlers referred to him by the codename '''Ivan'''. He was codenamed '''Tricycle''' by the British MI5 because he was the head of a group of three double agents.<ref>{{Cite book|title=Operation Snow: How a Soviet Mole in FDR's White House Triggered Pearl Harbor|last=Koster|first=John|publisher=Regnery|year=2012|isbn=9781596983298}}</ref>
+
+In 1974, he published an autobiography titled ''Spy/Counterspy'', in which he recounted his wartime exploits. Popov is considered one of [[Ian Fleming]]'s primary inspirations for the character of [[James Bond (character)|James Bond]].<ref>{{Cite web|date=2020-03-22|title=From the archive: the real James Bond, 1973|url=http://www.theguardian.com/lifeandstyle/2020/mar/22/from-the-archive-the-real-james-bond-1973-dusko-popov-ian-fleming|access-date=2021-05-29|website=the Guardian|language=en}}</ref><ref>{{Cite web|last=Desowitz|first=Bill|title=The life of Serbian spy Dusko Popov, the real 007|url=https://www.usatoday.com/story/life/books/2016/06/25/into-the-lions-mouth-the-true-story-of-dusko-popov-world-war-ii-spy-patriot-and-the-real-life-inspiration-for-james-bond-book-review/86208618/|access-date=2021-05-29|website=USA TODAY|language=en-US}}</ref> He has been the subject of a number of non-fiction books and documentaries.
+
+==Early life==
+Dušan Popov was born to a [[Serbs|Serb]]{{sfn|Jorgensen|2004|p=77}} family in [[Titel]], Austria-Hungary on 10 July 1912.{{sfn|Miller|2004|p=2}}{{sfn|Loftis|2016|p=3}}{{efn|Titel lies in present-day [[Serbia]].}} His parents were Milorad and Zora Popov.{{sfn|Loftis|2016|p=90}} He had an older brother named [[Ivan Popov (spy)|Ivan ("Ivo")]] (who also became an agent, codenamed Dreadnought)<ref>[https://www.larryloftis.com/single-post/2018/04/29/Stealing-the-Enemy-Blind Stealing the Enemy Blind] {{Webarchive|url=https://web.archive.org/web/20211007081419/https://www.larryloftis.com/single-post/2018/04/29/Stealing-the-Enemy-Blind |date=7 October 2021 }} ''www.larryloftis.com'', accessed 7 October 2021</ref> and a younger brother named Vladan.{{sfn|Loftis|2016|pp=3–4}} The family was very wealthy and owed its fortune to Popov's paternal grandfather, Omer, a wealthy banker and industrialist.{{sfn|Loftis|2016|p=3}} They hailed from the village of Karlovo (now [[Novo Miloševo]]). Records from as early as 1773 describe them as the most affluent family there.<ref name=NovoMilosevo>{{cite journal|script-title=sr:Корени Џејмс Бонда у Карлову|trans-title=The roots of James Bond in Karlovo|journal=Прилози за монографију Новог Милошева (Contributions to the monograph of Novo Miloševo)|language=sr|volume=4|year=2007|location=Novo Miloševo|pages=98–101|url=https://novomilosevo.devbin.org/download/mononmcetiricitaj.pdf}}</ref> Popov's father expanded the family's business interests to include real estate dealings.{{sfn|Loftis|2016|p=3}} When Popov was an infant, the family left Titel and permanently relocated to their summer residence in [[Dubrovnik]], which was their home for much of the year.{{sfn|Miller|2004|p=14}} They also had a manor in [[Belgrade]], where they spent the winter months.{{sfn|Loftis|2016|p=3}}
+
+Popov's childhood coincided with a series of significant political changes in the [[Balkans]]. The young Popov, however, and his family enjoyed a luxurious lifestyle and were far removed from the political turmoil in the country. They boasted a sizeable collection of [[villa]]s and yachts, and were attended by servants, even on their travels.{{sfn|Miller|2004|p=13}} Duško and his brothers spent most of their formative years along the [[Adriatic]] coast and were avid athletes and outdoorsmen.{{sfn|Loftis|2016|p=3}}
+
+Popov's father indulged his sons, building a spacious villa by the sea for their exclusive use where they could entertain their friends and host expensive parties. He was also insistent that they receive a quality education. Apart from his native Serbian, Popov was fluent in Italian, German and French by his teenage years.{{sfn|Miller|2004|p=14}} Between the ages of 12 and 16, he attended a ''[[Secondary education in France#Lycée|lycée]]'' in [[Paris]].
+
+In 1929, Popov's father enrolled him into [[Ewell Castle School|Ewell Castle]], a prestigious [[Preparatory school (United Kingdom)|preparatory school]] in [[Surrey]]. Popov's stint at the school proved to be short lived. After only four months, he was expelled following an altercation with a teacher.{{sfn|Miller|2004|p=14}}{{sfn|Loftis|2016|p=4}} He had previously endured a [[caning]] at the teacher's hands after being caught smoking a cigarette. Another caning was adjudicated after Popov missed a [[school detention|detention]]; to evade further [[corporal punishment]], Popov grabbed the teacher's cane and snapped it in two before his classmates. Popov's father subsequently enrolled him at ''[[Lycée Hoche]]'', a secondary institution in [[Versailles, Yvelines|Versailles]], which he attended for the following two years.{{sfn|Miller|2004|p=14}}
+
+==Student activism==
+At the age of 18, Popov enrolled in the [[University of Belgrade]], seeking an [[undergraduate degree]] in law. Over the next four years, he became a familiar face in Belgrade's cafes and nightclubs and had the reputation of a womaniser or [[wikt:lady's man|ladies' man]].<ref>[https://www.bbc.co.uk/programmes/w3ct7456 'The playboy spy who inspired James Bond']. BBC, 20 February 2026. Retrieved 16 November 2026</ref>{{sfn|Miller|2004|p=15}} "Women&nbsp;... found him irresistible," ''[[The Times|Times]]'' columnist Ben Macintyre writes, "with his easy manner, loose, sensual mouth&nbsp;... and green&nbsp;... bedroom eyes."{{sfn|Macintyre|2012|p=7}} In 1934, Popov enrolled in the [[University of Freiburg]], intent on securing a doctorate in law. [[Nazi Germany|Germany]] had only recently come under the rule of [[Adolf Hitler]] and the [[Nazi Party]], but at the time, Popov paid little regard to politics. He had chosen Freiburg because it was relatively close to his native country and he was eager to improve his German-language skills. Germany was already the site of [[Nazi book burnings|mass book burnings]], the first [[Nazi concentration camps|concentration camps]] had been established and the systematic persecution of [[Jews]] had commenced.{{sfn|Miller|2004|p=15}}
+
+Popov began his studies at the University of Freiburg in the autumn of 1935, and in subsequent months, began showing greater interest in politics and voiced his political opinions more vigorously.{{sfn|Loftis|2016|p=9}} Around the same time, he befriended a fellow student, [[Johnny Jebsen]], the son of a German shipping magnate. The two grew close, largely due to their raucous lifestyle and a shared interest in sports vehicles.{{sfn|Macintyre|2012|p=7}} In 1936–37, Popov began participating in debates at the ''Ausländer Club'', which were held every other Friday evening. He was disappointed that many foreign students appeared to be swayed by the pro-Nazi arguments espoused there. Popov discovered that the German debaters were all hand-picked party members who chose the subject of each debate beforehand and vigorously rehearsed Nazi talking points. He persuaded Jebsen, then the president of the club, to inform him of the debate topics in advance and passed this information along to the British and American debaters. Popov himself delivered two speeches at the club, arguing in favour of democracy.{{sfn|Miller|2004|pp=16–17}} He also wrote several articles for the Belgrade [[daily newspaper|daily]] ''[[Politika]]'', ridiculing the Nazis. "Duško despised Nazism," biographer Larry Loftis writes, "and since he wasn't German, he believed he owed no allegiance to Hitler or the state."{{sfn|Loftis|2016|p=9}}
+
+In the summer of 1937, Popov completed his doctoral thesis, and decided to celebrate by embarking on a trip to Paris. Before he could leave, he was arrested by the [[Gestapo]], who accused him of being a [[communism|communist]]. His movements had been tracked by undercover agents beforehand and his acquaintances questioned. Popov was incarcerated at the Freiburg prison without formal proceedings.{{sfn|Loftis|2016|pp=9–12}} When Jebsen received news of his friend's arrest, he called Popov's father and informed him of what had occurred. Popov's father contacted Yugoslav [[Prime Minister of Yugoslavia|Prime Minister]] [[Milan Stojadinović]], who raised the issue with [[Hermann Göring]], and after eight days in captivity, Popov was released. He was ordered to leave Germany within 24 hours, and upon collecting his belongings, boarded a train for [[Switzerland]].{{sfn|Miller|2004|pp=17–18}} He soon arrived in [[Basel]] and found Jebsen waiting for him on the station platform. Jebsen informed Popov of the role he played in securing his release. Popov expressed gratitude and told Jebsen that if he was ever in need of any assistance he needed only ask.{{sfn|Miller|2004|p=19}}
+
+==World War II==
+===Initiation===
+[[File:Dusko Popov.jpg|thumb|Popov, 1940]]
+Upon his return to Dubrovnik in the fall of 1937, Popov began practising law.{{sfn|Loftis|2016|p=12}} In February 1940, he received a message from Jebsen, asking to meet him at the Hotel Serbian King in Belgrade. Popov was shocked to find Jebsen a nervous wreck, chain smoking and drinking heavily. He told Popov that he had joined his family's shipping business after graduating from Freiburg and explained that he needed a Yugoslav shipping licence to evade the [[Allies of World War II|Allied]] naval blockade at [[Trieste]]. Popov agreed to help Jebsen, and the latter travelled back to [[Berlin]] to collect the required documentation.{{sfn|Miller|2004|p=20}} Two weeks later, Jebsen returned to Belgrade and informed Popov that he had joined the ''[[Abwehr]]'', German's [[military intelligence]] service, as a ''Forscher'' (researcher).
+
+Jebsen's ability to travel across Europe on business trips would remain unimpeded so long as he submitted reports detailing the information he had received from his business contacts. He told Popov he joined the ''Abwehr'' to avoid being conscripted into the ''[[Wehrmacht]]''.{{sfn|Miller|2004|p=21}} Jebsen said military service was not an option because he suffered from [[varicose veins]].{{sfn|Macintyre|2012|p=10}} The news came as a surprise to Popov, as his friend had previously expressed anti-Nazi views.{{sfn|Miller|2004|p=21}}
+
+Popov informed Clement Hope, a [[passport control officer]] at the British legation in Yugoslavia. Hope enrolled Popov as a double agent with the codename Scoot (he was later known to his handler as Tricycle) and advised him to cooperate with Jebsen.<ref name="ODNBDP">[[Nigel West]], 'Popov, Dusan (1912–1981)', [[Oxford Dictionary of National Biography]], Oxford University Press, 2004; online edn, May 2008</ref> Once accepted as a double agent, Popov moved to [[London]]. His international business activities in an import-export business provided cover for visits to [[Neutrality (international relations)|neutral]] [[Portugal]]; its capital, [[Lisbon]], was linked to the UK by a weekly civilian air service for most of the war. Popov used his cover position to report periodically to his Abwehr handlers in Portugal. Popov fed enough [[MI6]]-approved information to the Germans to keep them happy and unaware of his actions,<ref name="MEH">{{cite book|author1=Michael Howard|author2=Michael Eliot Howard|title=Strategic Deception in the Second World War|url=https://books.google.com/books?id=0JD3vMrcPBcC&pg=PA16|year=1995|publisher=Norton|isbn=978-0-393-31293-5|pages=16–}}</ref> and was well paid for his services. The assignments given to him were of great value to the British in assessing enemy plans and thinking.<ref name="MEH"/>
+
+An important deception of his was convincing the Germans that the [[Operation Neptune|D-Day landings]] would be in [[Calais]], not [[Normandy]]. He was able to report back to MI6 that they had swallowed the bait.
+
+All the while Popov was famous for his playboy lifestyle, while carrying out perilous wartime missions for the British.<ref>{{cite book|author=Christopher Andrew|title=The Defence of the Realm: The Authorized History of MI5|url=https://books.google.com/books?id=njWH7cW3aLAC|year=2012|publisher=Penguin Books Limited|isbn=978-0-7181-9744-5}}</ref>
+
+===Allegations regarding Pearl Harbor===
+ {{See also|Operation Bolivar}}
+In 1941, Popov repeatedly travelled to Portugal during his missions. He stayed in [[Estoril]], at the Hotel Palácio, in January and March 1941, then again between 29 June and 10 August 1941.<ref name="Exiles Memorial Center">[[Exiles Memorial Center]].</ref> During his stay, he met [[Ian Fleming]], at the time working for the British Royal Navy. They shared a mission at [[Casino Estoril]], and it is believed that Popov [[Inspirations for James Bond|served as inspiration for]] the character of [[James Bond]] in Fleming’s novels.<ref>See "Dusko Popov Biography" held at [[Exiles Memorial Center]].</ref>
+
+After this last stay, he was dispatched to the United States by the Abwehr to establish a new German network.<ref>nationalarchives.gov.uk – [http://nationalarchives.gov.uk/catalogue/displaycataloguedetails.asp?CATID=8204882&CATLN=6&accessmethod=5 Dusko Popov – Record Summary]</ref> He was given ample funds and an intelligence questionnaire (a list of intelligence targets, later published as an appendix to [[John Cecil Masterman|J.C. Masterman]]'s book ''[[Double Cross System|The Double Cross System]]''). Of the three typewritten pages of the questionnaire, one was devoted to highly detailed questions about US defences at [[Pearl Harbor]] on the Hawaiian island of [[Oahu]]. He made contact with the [[FBI]] and explained what he had been asked to do.
+
+During a televised interview, Duško Popov related having informed the FBI on 12 August 1941 of the impending [[attack on Pearl Harbor]]. Either the FBI chief [[J. Edgar Hoover]] did not report this fact to his superiors<ref name="RJJ">Jeffreys-Jones, Rhodri (2007). [https://archive.org/details/fbihistory00jeff/page/110 <!-- quote="Dusan Popov" pearl harbor. --> ''FBI: A History''], p.110. Yale University Press. {{ISBN|0-300-11914-3}}.</ref> or they, for reasons of their own, took no action.{{Citation needed|date=February 2026}}
+
+Hoover distrusted Popov because he was a double agent, although MI6 had told the FBI in [[New York City]] that he would be arriving. Popov himself said Hoover was quite suspicious and distrustful of him. According to author William "Mole" Wood, when Hoover discovered Popov had brought a woman from [[New York State]] to Florida, he threatened to have him arrested under the [[Mann Act]] if he did not leave the US immediately.{{Citation needed|date=February 2026}}
+
+Popov borrowed £10,000 from his lover, the French film actress [[Simone Simon]], in late 1942 (equivalent to £600,000 in 2025) shortly before he left for Portugal. He did not repay her when they broke up in 1943.<ref>{{Cite web |date=2005-03-02 |title=Simone Simon |url=https://www.independent.co.uk/news/obituaries/simone-simon-526870.html |access-date=2025-10-05 |website=The Independent |language=en}}</ref>
+
+===Operation Fortitude===
+{{See also|Operation Fortitude}}
+In 1944, Popov became a key part of the deception operation codenamed Fortitude, an Allied effort to convince Germany that the invasion of Europe would target Calais rather than Normandy. At the time of the operation, he was staying in Portugal. He stayed in [[Estoril]] once again, at the Hotel Palácio, between 31 March and 12 April 1944.<ref name="Exiles Memorial Center"/> When Jebsen was arrested by the Gestapo in Lisbon, the British feared Popov had been compromised and ceased giving him critical information to pass along to the Germans. It was later discovered that the Abwehr still regarded Popov as an asset and he was brought back into use by the British. Jebsen's death at the hands of the Nazis had a profound emotional impact on Popov.{{cn|date=November 2026}}
+
+==Later life==
+In 1972, [[John Cecil Masterman]] published ''The Double Cross System in the War of 1939 to 1945'', an intimate account of wartime British military deception. Before its publication, Popov had no intention of revealing his wartime activities, believing that the MI6 would not allow it. Masterman's book convinced Popov that it was time to make his exploits public. In 1974, Popov published an autobiography titled ''Spy/Counterspy'', "a racy account of his adventures that read like a [[James Bond (franchise)|James Bond]] novel." [[Russell Miller|Russel Miller]] described it as "fundamentally accurate, if occasionally embellished". Several of the events described in the book were either entirely fictional, such as a fistfight Popov claimed to have had with a German agent, exaggerated for dramatic effect, or could not be substantiated through subsequently declassified intelligence records.{{sfn|Miller|2004|p=252}} Popov's wife and children were apparently unaware of his past until the book's publication.{{sfn|Levine|2011|p=252}}
+
+By the early 1980s, years of chain smoking and heavy drinking had taken a toll on Popov's health. He died in [[Opio, Alpes-Maritimes|Opio]] on 10 August 1981, aged 69.{{sfn|Miller|2004|p=255}} His family said his death came after a long illness.<ref>{{cite news|work=Chicago Tribune|title=World War II Spy Popov Dies; May Have Been Model for Bond|date=24 August 1981|url=http://archives.chicagotribune.com/1981/08/24/page/71/article/obituaries|access-date=27 December 2016|archive-date=27 December 2016|archive-url=https://web.archive.org/web/20161227200012/http://archives.chicagotribune.com/1981/08/24/page/71/article/obituaries/|url-status=dead}}</ref> He was predeceased by his brother Ivo, who died in 1980.{{sfn|Miller|2004|p=255}} Shortly after Popov's death, MI6 began declassifying documents that pertained to Allied intelligence-gathering and disinformation activities during the war, thereby verifying many of his claims.{{sfn|Levine|2011|p=252}}
+
+==Legacy==
+Duško Popov is considered one of the main inspirations for [[Ian Fleming]]'s James Bond novels. He was the subject of a one-hour television documentary produced by [[Starz Inc.]] and [[Cinenova]], titled ''True Bond'', which aired in June 2007. Two other documentaries recounting Popov's exploits, ''The Real Life James Bond: Dusko Popov'' and ''Double Agent Dusko Popov: Inspiration for James Bond'', have also been produced.{{sfn|Loftis|2016|pp=283–284}} Popov has also been the subject of several biographies, notably Miller's ''Codename Tricycle'' (2004) and Loftis' ''Into the Lion's Mouth'' (2016).{{sfn|Miller|2004|loc=Front cover}}{{sfn|Loftis|2016|loc=Front cover}}
+
+He is the subject of numerous podcasts, including [[Wondery]]'s ''[https://wondery.com/shows/the-spy-who/ The Spy Who]'' season one, ''[https://wondery.com/shows/the-spy-who/season/1/ The Spy Who Inspired 007]'' (2024), and BBC Sounds (2026)<ref>{{cite web |title=The playboy spy who inspired James Bond |url=https://www.bbc.co.uk/sounds/play/w3ct7456 |website=Witness History |publisher=BBC |access-date=16 November 2026}}</ref>.
+
+==See also==
+* [[Inspirations for James Bond]]
+* [[Pearl Harbor advance-knowledge debate]]
+
+==References==
+=== Explanatory notes ===
+{{notelist|40em}}
+
+=== Citations ===
+{{Reflist|colwidth=20em}}
+
+=== General bibliography ===
+{{refbegin|40em}}
+* {{cite book
+  | last = Jorgensen
+  | first = Christer
+  | year = 2004
+  | title = Hitler's Espionage Machine
+  | publisher = Globe Pequot
+  | location = Guilford, Connecticut
+  | isbn = 978-1-59228-326-2
+  }}
+* {{cite book
+  | last = Levine
+  | first = Joshua
+  | year = 2011
+  | title = Operation Fortitude
+  | publisher = Rowman & Littlefield
+  | location = Lanham, Maryland
+  | isbn = 978-0-7627-7735-8
+  | url = https://books.google.com/books?id=cQWiCwAAQBAJ
+  }} 
+* {{cite book
+  | last = Loftis
+  | first = Larry
+  | year = 2016
+  | title = Into the Lion's Mouth: The True Story of Duško Popov
+  | publisher = Penguin
+  | location = New York
+  | isbn = 978-0-425-28181-9
+  | url = https://books.google.com/books?id=M722CgAAQBAJ
+  }}
+* {{cite book
+  | last = Macintyre
+  | first = Ben
+  | author-link = Ben Macintyre
+  | year = 2012
+  | title = Double-Cross
+  | publisher = Broadway Books
+  | location = New York
+  | isbn = 978-0-307-88877-8
+  | url = https://books.google.com/books?id=GWr0zTURPXMC
+  }}
+* {{cite book
+  | last = Miller
+  | first = Russell
+  | author-link = Russell Miller
+  | year = 2004
+  | title = Codename Tricycle
+  | publisher = Random House
+  | location = London
+  | isbn = 978-1-84413-088-7
+  | url = https://books.google.com/books?id=s2wWwQWSSIEC
+  }}
+{{refend}}
+
+==Further reading==
+{{refbegin}}
+* {{cite book
+  | last = Popov
+  | first = Dusko
+  | year = 1974
+  | title = Spy/Counterspy
+  | publisher = Grosset & Dunlap
+  | location = New York
+  | isbn = 978-0-448-11606-8
+  | url = https://archive.org/details/spycounterspyaut00popo
+  }}
+* {{cite web |date=2010-05-13 |first=Andrej |last=Živanić |title=The Man with the Golden Gusle: Duško Popov, 00Srbin |url=https://www.britic.co.uk/2010/05/13/the-man-with-the-golden-gusle-dusko-popov-00srbin |website=Бritić: The British Serb Archive |archive-date=2023-10-12 |archive-url=https://web.archive.org/web/20231012072559/https://www.britic.co.uk/2010/05/13/the-man-with-the-golden-gusle-dusko-popov-00srbin}}
+{{refend}}
+
+==External links==
+* [https://web.archive.org/web/20230205234407/http://duskopopov.com/ Official website ] {{in lang|fr}}
+* [http://www.voa.mod.gov.rs/sr/istorijat/znacajne-licnosti-vos/popov-dusan-tricikl#.VTF9DPApoRM VOA Profile ] {{in lang|sr}}
+* [http://nationalarchives.gov.uk/catalogue/displaycataloguedetails.asp?CATID=8204882&CATLN=6&accessmethod=5 The National Archives] 
+* {{Internet Archive author |sname=Dusko Popov}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Popov, Dusan}}
+[[Category:1912 births]]
+[[Category:1981 deaths]]
+[[Category:20th-century British memoirists]]
+[[Category:Abwehr personnel of World War II]]
+[[Category:English people of Serbian descent]]
+[[Category:Serb people in Austria-Hungary]]
+[[Category:Double agents]]
+[[Category:Double-Cross System]]
+[[Category:People educated at Ewell Castle School]]
+[[Category:People from Titel]]
+[[Category:Serbian people of World War II]]
+[[Category:Serbian socialites]]
+[[Category:Serbian spies]]
+[[Category:University of Freiburg alumni]]
+[[Category:World War II espionage|Spies]]
+[[Category:World War II spies for Germany]]
+[[Category:World War II spies for the United Kingdom]]

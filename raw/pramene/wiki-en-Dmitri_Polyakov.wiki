@@ -1,0 +1,85 @@
+{{Short description|Soviet major general and spy (1921–1988)}}
+{{about|the Soviet general|the tennis player|Dimitri Poliakov}}
+{{Infobox spy
+| name           = Dmitri Polyakov<br/>{{Nobold|{{lang|ru|Дмитрий Поляков}}}}
+| image          =
+| caption        = 
+| allegiance     = {{flag|United States}}
+| service_branch = 
+| rank           = [[Major General]]
+| operation      = 
+| awards         = 
+| code_name1     = Bourbon, Roam, Tophat
+| birth_name     = 
+| birth_date     = {{birth date|1921|7|6|df=y}}
+| birth_place    = [[Ukrainian Soviet Socialist Republic|Ukrainian SSR]]
+| death_date     = {{death date and age|1988|3|15|1921|7|6|df=y}}
+| death_place    = [[Russian SFSR]], Soviet Union
+| death_cause    = [[Execution by shooting]]
+| burial_place   = 
+| height         = 
+| parents        = 
+| spouse         = 
+| children       = 3 (1 predeceased)
+| occupation     = 
+| signature      = 
+| agency         = [[Red Army]]<br>[[GRU (Soviet Union)|GRU]]
+| country        = {{flag|Soviet Union}}
+| active         = 1941–1946 (Red Army)<br>1951–1980 (GRU)
+| education      = [[Frunze Military Academy]]
+}}
+'''Dmitri Fyodorovich Polyakov''' ({{langx|ru|Дмитрий Фёдорович Поляков}}; 6 July 1921 – 15 March 1988)<ref>[https://id.oclc.org/worldcat/entity/E39PBJv4qxYfwh8XGMGbwWH6Kd Dmitri Polyakov]. ''WorldCat''. Retrieved 1 Nov 2024.</ref> was a [[Major General (Soviet)|major general]] in the [[Soviet Union|Soviet]] [[GRU (Soviet Union)|GRU]] during the [[Cold War]]. According to former high-level KGB officer [[Sergey Kondrashev]], Polyakov acted as a [[KGB]] disinformation agent at the FBI's New York City field office when he was posted at [[United Nations]] headquarters in 1962.{{sfn|Bagley|2013|pp=214–222|}} Kondrashev's post-Cold War friend and former high-level CIA counterintelligence officer [[Tennent H. Bagley]] says Polyakov "flipped" and started spying for the CIA when he was reposted to [[Rangoon]], [[Moscow]], and [[New Delhi]]. Polyakov was suddenly recalled to Moscow in 1980, arrested in 1986, tried, and finally executed in 1988.{{sfn|Bagley|2007|pp=170–174|}}<ref>{{Cite journal |last=Bagley |first=Tennent H. |date=2014 |title=Ghosts of the Spy Wars: A Personal Reminder to Interested Parties |url=https://www.tandfonline.com/doi/full/10.1080/08850607.2014.962362 |journal=International Journal of Intelligence and CounterIntelligence|volume=28 |pages=1–37 |doi=10.1080/08850607.2014.962362 |url-access=subscription }}</ref>
+
+In the CIA, Polyakov was known by [[code names]] "Bourbon" and "Roam", while the FBI referred to him as "Tophat".<ref>{{Cite web |title=Dmitri Polyakov (Soviet General and Cold War Spy) |url=https://www.onthisday.com/people/dmitri-polyakov |access-date=2024-08-14 |website=On This Day |language=en}}</ref>
+
+==Early life==
+Dmitri Polyakov was born in [[Ukrainian Soviet Socialist Republic|Soviet Ukraine]] in 1921, the son of a bookkeeper. He graduated from Sumy Artillery School in June 1941 and served as an artillery officer during the [[World War II|Second World War]], during which time he was decorated for bravery.
+
+After completing his studies at the [[M. V. Frunze Military Academy]] and GRU Training Courses, Polyakov joined the [[Soviet Union]]'s foreign military intelligence agency, the [[GRU (Soviet Union)|GRU]]. Polyakov's first mission was with the Soviet delegation to the [[Military Staff Committee|Military Staff Committee at the United Nations]] from 1951 to 1956, directing a ring of Soviet spies. His follow-up overseas assignments included [[Rangoon]] (1965–1969) and [[New Delhi]] (1973–1976 and 1979–1980), where he was posted as Soviet Military Attaché.
+
+==GRU officer and double agent==
+On his second assignment to New York in 1959–1961, Polyakov approached counterintelligence agents of the [[Federal Bureau of Investigation]] (FBI) to offer his services as an informant. Polyakov maintained that he was a Russian patriot, motivated to become a [[double agent]] because of his disgust with the corruption of the [[Communist Party of the Soviet Union|Communist Party]] elite. His [[Central Intelligence Agency|CIA]] contact from New Delhi believed that Polyakov's service in World War II was a factor in his decision to become a double agent, while another CIA agent who handled his case for fifteen years said: "He articulated a sense that he had to help us out or the Soviets were going to win the cold war, and he couldn't stand that. He felt we were very naive and we were going to fail."<ref name=TimeMag>{{cite magazine|magazine=Time|date=2001-06-24|url=http://content.time.com/time/magazine/article/0,9171,164863,00.html|title=Death of The Perfect Spy |author=Elaine Shannon|author-link=Elaine Shannon|access-date=2007-07-22}}</ref> [[Victor Cherkashin]] suggested that Polyakov was embittered because Soviet leadership denied him permission to take his seriously ill son, the eldest of three, to a hospital in New York where he could get adequate medical attention for [[polio]]. His son died as a result of the illness and, soon after, Polyakov approached the Americans.<ref>{{cite news|url=http://archive.boston.com/ae/books/articles/2005/03/06/spooks_shadows_codes_and_moles/|work=The Boston Globe|title=Spooks, shadows, codes, and moles&nbsp;— Spy wars, from inside the KGB|author=Ann Blackman|author-link=Ann Blackman|date=2005-03-06|access-date=2007-07-22}}</ref>
+
+Former CIA counterintelligence officer [[Tennent H. Bagley]] argues—in his 2007 book ''Spy Wars: Moles, Mysteries and Deadly Games'' and elsewhere—that Polyakov was a Kremlin-loyal triple agent when he contacted the FBI in late 1961. Bagley further argues that Polyakov and another Soviet intelligence officer, Major [[Fedora (KGB agent)|Aleksei Kulak]], who literally walked in to the Bureau's New York City field office a few weeks after Polyakov, provided U.S. intelligence agencies with KGB disinformation that sent the agencies on "wild goose chases" and deflected attention from KGB/GRU false-defectors and true "moles" in U.S. intelligence.{{sfn|Bagley|2007|pp=170–174}}
+
+About a year after his initial contact with the FBI, Polyakov was posted back to [[Moscow]] where he was able to access GRU documents to identify double agents, exposing [[Frank Bossard]], a guided-missile researcher in the British aviation ministry, and [[United States Army]] Sergeant [[Jack Dunlap]], a courier at the [[National Security Agency]]. In the late 1960s, while stationed in Rangoon, Polyakov gave the CIA all the intel the GRU had on both the [[People's Army of Vietnam|Vietnamese]] and [[People's Liberation Army|Chinese military]]. Around this time he also passed on information about the (alleged) growing [[Sino-Soviet split]], which would later be used by [[Henry Kissinger]] and [[Richard Nixon]] in their opening of relations with China in 1972.<ref name="TimeMag" />
+
+In his books ''Spy Wars''<ref>{{Cite book |last=Bagley |first=Tennent H. |title=Spy Wars: Moles, Mysteries and Deadly Games |publisher=Yale University Press |year=2007 |isbn=978-0-300-12198-8 |location=New Haven & London |pages=170–174 |language=English}}</ref>
+and ''Spymaster: Startling Cold War Revelations of a Soviet KGB Chief'',<ref>{{Cite book |last=Bagley |first=Tennent H. |title=Spymaster: Startling Cold War Revelations of a Soviet KGB Chief |publisher=Skyhorse Publishing |year=2013 |isbn=978-1-62636-065-5 |location=United States |pages=213–222 |language=English}}</ref> and his article "Ghosts of the Spy Wars",<ref>[https://www.tandfonline.com/doi/full/10.1080/08850607.2014.962362 Ghosts of the Spy Wars: A Personal Reminder to Interested Parties]</ref> Bagley says he was told by former high-level KGB officer Sergey A. Kondrashev that Polyakov was sent in early 1962 to the FBI's New York City field office to feed disinformation to it, and that he did so until he returned to Moscow in late 1962. Bagley says Polyakov was recruited by the CIA in 1966 after he was posted to [[Rangoon]], [[Burma]], and that he spied for the Agency from then until he was recalled from [[New Delhi]], [[India]], to Moscow in 1980, at which time he disappeared from the CIA's "radar." Bagley says Kondrashev told him that Polyakov was uncovered because he was telling the CIA more than he was supposed to, which led Bagley to wonder which of the few people who knew about the operation had betrayed Polyakov to the KGB.
+
+==Arrest and execution==
+Polyakov was arrested by the [[KGB]] in 1986, six years after his retirement from the GRU. His contacts at the CIA had no information about what had happened to him. Only later did it become clear that he may have been betrayed by two [[mole (espionage)|moles]] for the Soviets: [[Robert Hanssen]] in the FBI and [[Aldrich Ames]] in the CIA.{{sfn|Bagley|2013|p=221}} In 1988, Polyakov was sentenced to death for treason, and subsequently executed.
+
+==Legacy==
+According to the official story, Polyakov remained a CIA informant for twenty-five years as he rose through the ranks, eventually becoming a general. CIA officers speak in superlatives about the kind of information he provided. CIA officer [[Jeanne Vertefeuille]] said, "He didn't do this for money. He insisted on staying in place to help us. It was a bad day for us when we lost him."<ref name=TimeMag/> Polyakov insisted on being paid only $3,000 a year and accepted this payment mostly in the form of power tools along with fishing and hunting equipment.<ref name=":0">{{Cite web |last=Blakemore |first=Erin |title=The Spy Who Kept the Cold War From Boiling Over |url=https://www.history.com/news/cold-war-soviet-spy-dmitri-polyakov |access-date=2022-03-16 |website=HISTORY |date=15 July 2019 |language=en}}</ref> [[Sandra Grimes|Sandy Grimes]] said that Polyakov was "the best source at least to my knowledge that American intelligence has ever had and I would submit, although I certainly can't be certain, but the best source that any intelligence service has ever had."<ref>{{cite web |date=1998-01-30 |title=INTERVIEW WITH SANDY GRIMES |url=http://www.gwu.edu/~nsarchiv/coldwar/interviews/episode-21/grimes1.html |work=The National Security Archive |publisher=CNN}}</ref> She also noted, "This was a man of tremendous courage...In the end, we won. The Cold War is over and the Soviet Union was dissolved." Former CIA director [[R. James Woolsey Jr.|James Woolsey]] said, "Polyakov was the jewel in the crown" and in a 2001 interview he told a reporter, "What Gen. Polyakov did for the West didn't just help us win the Cold War...it kept the Cold War from becoming hot."
+
+Some CIA and FBI officials, including [[Deputy Director of the Federal Bureau of Investigation|Deputy Director]] [[William C. Sullivan|William Sullivan]], believed that, at some point, Polyakov was turned by the Soviets and made into a [[triple agent]] who deceived the West with [[disinformation]].<ref>{{cite news |last=Fenton |first=Ben |date=4 October 2001 |title=FBI agent betrayed top spy |newspaper=[[The Daily Telegraph]] |url=https://www.telegraph.co.uk/news/worldnews/northamerica/usa/1358475/FBI-agent-betrayed-top-spy.html}}</ref><ref>{{Cite book |last1=Rothstein |first1=Hy |title=The Art and Science of Military Deception |last2=Whaley |first2=Barton |publisher=Artech House |year=2013 |isbn=978-1608075515 |pages=541}}</ref><ref name=":0" /> Others, like former Soviet Russia Division Counterintelligence Chief [[Tennent H. Bagley]] (mentioned above) later came to believe that Polyakov had been a KGB agent in the U.S. in 1962, and that he later "flipped" and became a spy for the CIA when he was posted abroad.
+
+Among the important information Polyakov provided:
+* Evidence of the rift between the Soviet Union and China. This information played a crucial role in Richard Nixon's decision to open [[China–United States relations|diplomatic relations with China]] in 1972.
+* Technical data on Soviet-made [[Anti-tank guided missile|antitank missiles]]. While the US never fought the Soviet Union directly, knowledge of these weapons proved invaluable when [[Ba'athist Iraq|Iraq]] employed them in the [[Gulf War]].
+* Proof that [[British Intelligence]] official [[Frank Bossard]] was a mole for the USSR.
+
+==See also==
+* [[Maria Dobrova]] – Soviet military intelligence officer
+
+==References==
+{{Reflist}}
+
+{{Authority control}}
+{{Use dmy dates|date=June 2019}}
+
+{{DEFAULTSORT:Polyakov, Dmitri}}
+[[Category:1921 births]]
+[[Category:1988 deaths]]
+[[Category:CIA agents convicted of crimes]]
+[[Category:GRU officers]]
+[[Category:Russian nationalists]]
+[[Category:Soviet anti-communists]]
+[[Category:Major generals of the Soviet Union]]
+[[Category:Soviet military personnel of World War II]]
+[[Category:Soviet people executed for spying for the United States]]
+[[Category:People executed by the Soviet Union by firearm]]
+[[Category:Frunze Military Academy alumni]]
+[[Category:Executed Soviet people from Ukraine]]
+[[Category:Military attachés for the Soviet Union]]

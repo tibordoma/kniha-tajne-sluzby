@@ -41,18 +41,30 @@
 - [[kapitoly/kap-13-tichomorie]] – Tichomorie (Sorge, Purpur a Magic, Pearl Harbor, Midway a HYPO, navajskí radisti); napísaná, opravená po kontrole Časti III. Časť III hotová.
 - [[kapitoly/kap-14-atomovi-spioni]] – Atómoví špióni a Venona (Gouzenko, Fuchs, Gold, Hall, Koval, Venona, Rosenbergovci, RDS-1, Jáchymov); napísaná, čaká na posúdenie. Časť IV sa začala.
 - [[kapitoly/kap-15-cambridgeska-patka]] – Cambridgeská päťka (Deutsch, Philby, Maclean, Burgess, Blunt, Cairncross, Volkov, útek 1951, Bejrút 1963); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-16-berlin]] – Berlín: tunel (operácia Gold), Blake, múr, Checkpoint Charlie, Teufelsberg, Glienický most a výmeny; napísaná, čaká na posúdenie.
+- [[kapitoly/kap-17-ilegali]] – Ilegáli (dutý nikel, Abel/Fisher, Lonsdale a Krogerovci, Illegals Program 2010, Ankara 2024); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-18-stb-stasi]] – Za železnou oponou (akcia Kameň, ŠtB, Koecher, Asanácia, pachové konzervy, Zersetzung, Wolf a Romeovia, Gastová, spisy po 1989); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-19-krtkovia]] – Krtkovia (Penkovskij, Gordijevskij a Pimlico, Ames, Howard, Hanssen); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-20-mossad]] – Mossad (Eichmann, proces, Wisliceny na Slovensku, Mníchov, Boží hnev, Lillehammer); napísaná, skontrolovaná (Časť IV), čaká na posúdenie.
+- [[kapitoly/kap-21-spioni-s-perom]] – Špióni s perom (Mackenzie, Fleming, Dahl, Greene, le Carré, Forsyth; Dominik Dán); napísaná, čaká na posúdenie. Časť IV hotová.
+- [[kapitoly/kap-22-ako-sa-verbuje]] – Ako sa verbuje (Dejean, MICE, Walker, Montesová, Vassall, Lonetree, Stonehouse); napísaná, čaká na posúdenie. Časť V sa začala.
+- [[kapitoly/kap-23-moskovske-pravidla]] – Moskovské pravidlá (Petersonová, „Trigon“, Tolkačov, sledovanie, JIB, IV. správa SNB); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-24-spojenie]] – Spojenie (Anschlagovci, číselné stanice, mikrobodky, mŕtve schránky, Jelínek); napísaná, čaká na posúdenie.
+- [[kapitoly/kap-25-masky-a-pasy]] – Masky a pasy (Argo, Mendezovci, Howard, Deň šakala, Dubaj 2010, Herrmann); napísaná 2026-11-27, čaká na posúdenie.
+- [[kapitoly/kap-27-oci-na-oblohe]] – Oči na oblohe (U-2, Powers, Corona, kubánska kríza, Kampiles, Javor, ČSSR a Kuba); napísaná 2026-11-27, čaká na posúdenie.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
-- [[osoby/philby]] · [[osoby/sorge]] · [[osoby/moravec]] · [[osoby/thummel-a54]] · [[osoby/noor-inayat-khan]] · [[osoby/virginia-hall]] · [[osoby/rejewski-rozycki-zygalski]] · [[osoby/turing]] · [[osoby/redl]] · [[osoby/fouche-vidocq]] · [[osoby/pinkerton-warne]] · [[osoby/azef-malinovskij]] · [[osoby/schulmeister]] · [[osoby/nathan-hale]] · [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
+- [[osoby/montes]] · [[osoby/fleming]] · [[osoby/dahl]] · [[osoby/greene]] · [[osoby/le-carre]] · [[osoby/forsyth]] · [[osoby/mackenzie]] · [[osoby/penkovskij]] · [[osoby/gordijevskij]] · [[osoby/ames]] · [[osoby/hanssen]] · [[osoby/koecher]] · [[osoby/abel]] · [[osoby/blake]] · [[osoby/philby]] · [[osoby/sorge]] · [[osoby/moravec]] · [[osoby/thummel-a54]] · [[osoby/noor-inayat-khan]] · [[osoby/virginia-hall]] · [[osoby/rejewski-rozycki-zygalski]] · [[osoby/turing]] · [[osoby/redl]] · [[osoby/fouche-vidocq]] · [[osoby/pinkerton-warne]] · [[osoby/azef-malinovskij]] · [[osoby/schulmeister]] · [[osoby/nathan-hale]] · [[osoby/lev-termen]] · [[osoby/rossignol-bazeries]] · [[osoby/willes]] · [[osoby/walsingham]] · [[osoby/maria-stuartovna]] · [[osoby/phelippes-gifford]] · [[osoby/histiaios]] · [[osoby/al-kindi]] · [[osoby/ramesses-ii]] · [[osoby/sun-c]] · [[osoby/kautilja]] · [[osoby/rim-scipio-varus]] (Scipio, Laelius, Statorius, Varus, Arminius, Segestes, Hadrián)
 
 ## Prípady
-- [[pripady/volkov-1945]] · [[pripady/utek-1951]] · [[pripady/gouzenko-1945]] · [[pripady/atomova-spionaz]] · [[pripady/rosenbergovci]] · [[pripady/midway-1942]] · [[pripady/navajski-radisti]] · [[pripady/anthropoid-1942]] · [[pripady/englandspiel-1942]] · [[pripady/misia-dawes-1944]] · [[pripady/pyry-1939]] · [[pripady/saint-nicaise-1800]] · [[pripady/culperov-kruzok-1778]] · [[pripady/arnold-andre-1780]] · [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
+- [[pripady/eichmann-1960]] · [[pripady/eichmann-slovensko-1942]] · [[pripady/bozi-hnev-lillehammer]] · [[pripady/akcia-kamen]] · [[pripady/asanacia]] · [[pripady/akcia-k-1950]] · [[pripady/dejean-1958]] · [[pripady/walker-1967-1985]] · [[pripady/vydieranie-kgb]] · [[pripady/stonehouse]] · [[pripady/trigon-1977]] · [[pripady/tolkacov-1977-1985]] · [[pripady/sprava-sledovania-stb]] · [[pripady/anschlagovci-2011]] · [[pripady/jelinek-van-haarlem]] · [[pripady/argo-1980]] · [[pripady/u2-powers-1960]] · [[pripady/corona-1960]] · [[pripady/kubanska-kriza-1962]] · [[pripady/javor-1965-1990]] · [[pripady/cssr-kuba-1962]] · [[pripady/portland-1961]] · [[pripady/ilegali-2010-2024]] · [[pripady/operacia-gold]] · [[pripady/glienicky-most]] · [[pripady/volkov-1945]] · [[pripady/utek-1951]] · [[pripady/gouzenko-1945]] · [[pripady/atomova-spionaz]] · [[pripady/rosenbergovci]] · [[pripady/midway-1942]] · [[pripady/navajski-radisti]] · [[pripady/anthropoid-1942]] · [[pripady/englandspiel-1942]] · [[pripady/misia-dawes-1944]] · [[pripady/pyry-1939]] · [[pripady/saint-nicaise-1800]] · [[pripady/culperov-kruzok-1778]] · [[pripady/arnold-andre-1780]] · [[pripady/erb-spaso-1945]] · [[pripady/gunman-1984]] · [[pripady/watergate-1972]] · [[pripady/babington-1586]] · [[pripady/kades-1274]] · [[pripady/syfaxov-tabor-203]] · [[pripady/teutoburg-9]]
 
 ## Pojmy
-- [[pojmy/perlustracia]] · [[pojmy/cierna-komora]] · [[pojmy/mnohoabecedna-sifra]] · [[pojmy/nomenklator]] · [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
+- [[pojmy/krytie-a-doklady]] · [[pojmy/spojenie-agenta]] · [[pojmy/sledovanie]] · [[pojmy/verbovanie]] · [[pojmy/perlustracia]] · [[pojmy/cierna-komora]] · [[pojmy/mnohoabecedna-sifra]] · [[pojmy/nomenklator]] · [[pojmy/steganografia-kryptografia]] · [[pojmy/sifra-kod-kluc]] · [[pojmy/spravodajstvo]] · [[pojmy/dezinformacia]] · [[pojmy/dvojity-agent]] · [[pojmy/oddelenie-buniek]]
 
 ## Technika
+- [[technika/pachove-konzervy]] – pachové konzervy Stasi, stolička s handrou, G8 2007.
 - [[technika/odpocuvanie]] – princípy ploštíc, bočné kanály, obrana.
 - [[technika/enigma]] – ako funguje Enigma, slabiny, počet nastavení.
 - [[technika/dielne-soe-mi9]] – Station IX (Welrod, Welbike), výbušné potkany, Fraser-Smith, Hutton (MI9), Lovell (OSS).
@@ -61,10 +73,12 @@
 - [[technika/venona]] – Venona, jednorazová tabuľka, Grabeelová, Gardner, Weisband.
 
 ## Organizácie
+- [[organizacie/stb]] – Štátna bezpečnosť: počty, kategórie spolupracovníkov, zväzky, ÚPN.
+- [[organizacie/stasi-hva]] – Stasi, HVA, Wolf, Romeovia, Gastová, Zersetzung, spisy.
 - [[organizacie/cambridgeska-patka]] – Cambridgeská päťka, Deutsch, Modin, Moskva im neverila, le Carré.
 - [[organizacie/soe-oss]] – SOE, OSS, výcvik, Vera Atkinsová.
 - [[organizacie/traja-krali]] – Balabán, Mašín, Morávek, Sparta I a II.
 
 ## Pramene
-- [[pramene/kap15-pramene]] · [[pramene/kap14-pramene]] · [[pramene/kap13-pramene]] · [[pramene/kap12-pramene]] · [[pramene/kap11-pramene]] · [[pramene/kap10-pramene]] · [[pramene/kap09-pramene]] · [[pramene/kap08-pramene]] · [[pramene/kap07-pramene]] · [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
+- [[pramene/kap21-pramene]] · [[pramene/kap20-pramene]] · [[pramene/kap19-pramene]] · [[pramene/kap18-pramene]] · [[pramene/kap17-pramene]] · [[pramene/kap16-pramene]] · [[pramene/kap15-pramene]] · [[pramene/kap14-pramene]] · [[pramene/kap13-pramene]] · [[pramene/kap12-pramene]] · [[pramene/kap11-pramene]] · [[pramene/kap10-pramene]] · [[pramene/kap09-pramene]] · [[pramene/kap08-pramene]] · [[pramene/kap07-pramene]] · [[pramene/kap06-pramene]] · [[pramene/kap05-pramene]] · [[pramene/kap26-pramene]] · [[pramene/kap04-pramene]] · [[pramene/kap03-pramene]] · [[pramene/kap02-pramene]] · [[pramene/breasted1906]] · [[pramene/giles1910]] · [[pramene/shamasastry1915]] · [[pramene/rimske-pramene]] · [[pramene/biblia]] · Behre 1963 (Viedeň) v [[pramene/kap04-pramene]]
 - Texty v `raw/pramene/` (archive.org, LacusCurtius, Latin Library, Perseus). Nástroj `nastroje/wikimedia.py` – hľadanie a sťahovanie z Commons s licenciou do `raw/licencie/`.

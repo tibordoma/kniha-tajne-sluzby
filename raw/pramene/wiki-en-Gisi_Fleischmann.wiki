@@ -1,0 +1,73 @@
+{{Infobox person
+|name          = Gisi Fleischmann 
+|image         = Gisi Fleischmann.jpg 
+|caption       = 
+|birth_date    = {{birth date|1892|1|21|df=y}}
+|birth_name    = Gisela Fischer 
+|birth_place   = [[Bratislava|Pozsony]], Kingdom of Hungary, Austria-Hungary
+|death_date    = {{death date and age|1944|10|18|1892|1|21|df=y}}
+|death_place   = [[Auschwitz concentration camp|Auschwitz-Birkenau]], [[Nazi German]]
+|other_names   = 
+|known_for     = Attempting to save Slovak Jews as the leader of the [[Bratislava Working Group]] 
+|education     = 
+|occupation    = Zionist activist 
+|party         = 
+|spouse        = 
+|children      = Aliza and Yehudit Fleischmann 
+|parents       = 
+}}
+'''Gisi Fleischmann''' ({{langx|sk|Gizela Fleischmannová}}; 21 January 1892 – 18 October 1944) was a Zionist activist and the leader of the [[Bratislava Working Group]], one of the best known [[Jewish]] rescue groups during the Holocaust. Fleischmann was arrested on 15 October 1944 and was murdered in the [[Auschwitz concentration camp]] three days later.
+
+==Life==
+Fleischmann was born on 21 January 1892 in Pozsony, Kingdom of Hungary, Austria-Hungary (today [[Bratislava]], Slovakia). She worked for a number of Jewish organizations. She founded the Slovakia chapter of the [[Women's International Zionist Organization]] and served on the executive committee of [[Histadrut]] in Slovakia. She was also a representative of the [[Joint Distribution Committee]].<ref name="leaders" />
+
+On 4 September 1939, her brother, the lawyer Gustav Fischer, was beaten to death in Bratislava. His wife, Lili, committed suicide shortly thereafter.<ref>{{cite book | last1=Hutzelmann |first1=Barbara |editor1-last=Hutzelmann |editor1-first=Barbara|editor2-last=Hausleitner |editor2-first=Mariana |editor3-last=Hazan  |editor3-first=Souzana|title=Slowakei, Rumänien und Bulgarien|trans-title=Slovakia, Romania, and Bulgaria |date=2018 |publisher=[[Institut für Zeitgeschichte]] |location=Munich |isbn=978-3-11-036500-9 |pages=24–25|language=de| series=[[Die Verfolgung und Ermordung der europäischen Juden durch das nationalsozialistische Deutschland 1933-1945]] [The Persecution and Murder of European Jews by Nazi Germany 1933-1945]|volume=13 |chapter=Einführung: Slowakei |trans-chapter=Introduction: Slovakia}}</ref>
+
+== The Holocaust ==
+{{main|Bratislava Working Group}}
+At Rabbi Weissmandl's initiative, the Working Group was also responsible for the ambitious but ill-fated [[Europa Plan]] which would have seen large numbers of European Jews rescued from the Nazi and Fascist murderers. An agreement was negotiated with the Nazis in late 1942 and one to two million dollars ransom was required to stop most transports. The Germans asked for a 10% down payment.<ref name="bauer-js">Bauer, Yehuda (1996). ''Jews for Sale? Nazi-Jewish Negotiations, 1933-1945''. Yale University Press.</ref>  As part of Gisi Fleischmann's duties, she met several times in [[Kingdom of Hungary (1920–1946)|Hungary]] with Jewish leaders, and also attempted to enlist support from [[Saly Mayer]], the Swiss representative of the JOINT (Joint Distribution Committee), and Hechalutz representatives in order to raise money to pay the ransom.  Nothing came of it, reportedly because Sally Mayer was unwilling to provide the down-payment since currency transfer to Nazis was illegal. Another opinion is that Heinrich Himmler intervened in August 1943.<ref>Bauer 1994, pp. 79–90; for ''Grossplan'', p. 99; for Himmler, p. 100.</ref><ref>{{cite web | title=Prominent Members of the Working Group - The Working Group - Bratislava During the Holocaust - The Story of the Jewish Community in Bratislava | website=www.yadvashem.org | url=http://www.yadvashem.org/yv/en/exhibitions/communities/bratislava/working_group_activists.asp?WT.mc_id=wiki | access-date=2026-01-10}}</ref> Unfortunately, the down payment was never made.<ref>Kranzler, David ''Thy Brother's Blood'' and Fuchs, Abraham ''The Unheeded Cry''.</ref>
+
+The Working Group also played a central role in the distribution of the [[Auschwitz Protocols|Auschwitz Report]] in spring of 1944 written by [[History of the Jews in Slovakia|Slovak Jews]] [[Rudolf Vrba]] and [[Alfred Wetzler]].<ref>Rudolf Vrba Wikipedia</ref> Rabbi Weissmandl's version ultimately reached [[George Mantello]] in Switzerland via Budapest. He immediately published the report's summary. That triggered a major Swiss grass-roots protest in the Swiss press, churches and streets. It was a major factor leading to President Roosevelt, Winston Churchill and others threatening Hungary's regent Horthy with post-war retribution if he did not immediately stop the transports. This significantly influenced Horthy to stop the transports.<ref>Kranzler, David (2001). ''The Man Who Stopped the Trains to Auschwitz: George Mantello, El Salvador, and Switzerland's Finest Hour''. Syracuse University Press.</ref> At the time, about 12,000 Jews per day were transported from Hungary to Auschwitz.  Consequently, [[Raoul Wallenberg]] was able to go to Budapest, where he and diplomats like [[Carl Lutz]], [[Angelo Rotta]], and others rescued large numbers of Jews.
+
+== Death and legacy ==
+[[File:Stolperstein für Gizela Fleischmannova.JPG|thumb|[[Stolperstein]] for Fleischmann]] 
+Following the [[Slovak National Uprising]] of August - October 1944, the Germans invaded [[Slovak Republic (1939–1945)|Slovakia]] and deported the remaining Jews. The Working Group was unable to bribe or negotiate with the German military authorities, and a massive roundup on the night of 28 September caught 1,800 Jews in Bratislava, including most of the Working Group's leadership.<ref name="righteous">{{cite web |title=Slovak Righteous Among the Nations |url=https://www.yadvashem.org/righteous/resources/slovakia%E2%80%99s-righteous-among-the-nations.html |publisher=Yad Vashem |accessdate=18 July 2018}}</ref> Fleischmann was not arrested, and continued to help Jews until she was deported on the last transport to Auschwitz on 17 October. Designated "return unwanted," she was probably murdered upon arrival.<ref name="leaders">{{cite web |title=Prominent Members of the Working Group |url=http://www.yadvashem.org/yv/en/exhibitions/communities/bratislava/working_group_activists.asp |publisher=Yad Vashem |accessdate=17 July 2018}}</ref>
+
+[[Gideon Hausner]], prosecutor at the [[Eichmann trial]], said that "Fleischmann's name deserves to be immortalized in the annals of our people, and her memory should be bequeathed to further generations as a radiant example of heroism and of boundless devotion."<ref>{{cite web |last1=Wiesenthal |first1=Simon |title=Introduction |url=http://www.weissmandl.org/Book_Text/Joan_Campion/Wiesenthal_intro.htm |website=www.weissmandl.org |accessdate=18 July 2018}}</ref>
+
+==References==
+{{Reflist}}
+
+==Sources==
+* Fuchs, Dr. Abraham (1984). ''The Unheeded Cry'' (also in Hebrew as ''Karati V'ein Oneh''). Mesorah Publications.
+* Hecht, Ben. ''Perfidy'' (also in Hebrew as ''Kachas'')
+* Kranzler, Dr. David. ''Thy Brother's Blood''
+* Fatran, Gila. ''The "Working Group", [[Holocaust and Genocide Studies]]'', 8:2 (1994:Fall) 164–201; also see correspondence in issue 9:2 (1995:Fall) 269-276
+* VERAfilm (Prague), ''Among Blind Fools'' (documentary video) 
+* [https://web.archive.org/web/20110718084924/http://www.verafilm.cz/projects-fools-us.html VERAfilm - Projects]
+* Nešťáková, Denisa (2017). [https://www.academia.edu/35727155/Gisi_Fleischmann_przyw%C3%B3dczyni_%C5%BByd%C3%B3w_na_S%C5%82owacji_podczas_II_wojny_%C5%9Bwiatowej Gisi Fleischmann – przywódczyni Żydów na Słowacji podczas II wojnyświatowej]. In. Elity i przedstawiciele społeczności żydowskiej podczas II wojny światowej. Warszawa. pp.&nbsp;473–489.
+* ''The Rescuers'' by David Ben Reuven (song) [https://www.youtube.com/watch?v=kzAmAqJ9uVQ - YouTube]
+
+== External links ==
+* [http://www.yadvashem.org/yv/en/exhibitions/communities/bratislava/working_group_activists.asp?WT.mc_id=wiki Prominent Members of the Working Group], The Story of the Jewish Community in Bratislava, [[Yad Vashem]]. Retrieved 22 December 2013
+* [http://www.bookrags.com/biography/gisi-fleischmann/ Gisi Fleischmann Summary]
+* [http://www.go2films.com/Coming-Soon/Gisi Gisi] Documentary film about Gisi Fleischmann, 2014
+
+{{Authority control}}
+
+{{DEFAULTSORT:Fleischmann, Gisi}}
+[[Category:1892 births]]
+[[Category:1944 deaths]]
+[[Category:Slovak Jews]]
+[[Category:Bratislava Working Group members]]
+[[Category:Czech people who died in Auschwitz concentration camp]]
+[[Category:Czechoslovak civilians killed in World War II]]
+[[Category:People from Bratislava]]
+[[Category:Czechoslovak Jews who died in the Holocaust]]
+[[Category:Czechoslovak people who died in the Holocaust]]
+[[Category:Ústredňa Židov employees]]
+[[Category:Female resistance members of World War II]]
+[[Category:Czechoslovak women]]
+[[Category:Jewish women activists]]
+[[Category:Zionist activists]]
+[[Category:Slovak Zionists]]

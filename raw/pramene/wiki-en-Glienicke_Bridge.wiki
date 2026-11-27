@@ -1,0 +1,221 @@
+{{Short description|Bridge across the Havel River in Germany}}
+{{Infobox bridge
+| name                = Glienicke Bridge
+| native_name         = ''Glienicker Brücke''
+| native_name_lang    = de
+| image               = Glienicker Brücke.JPG
+| image_upright       =
+| alt                 =
+| caption             = Glienicke Bridge connecting [[Potsdam]] and [[Berlin]], seen from [[Babelsberg Park]]
+| coordinates         = {{Coord|52.413431|N|13.090114|E|region:DE_type:landmark|display=title, inline}}
+| mapframe-zoom       = 12
+| os_grid_reference   =
+| qid                 =
+| refs                =
+| carries             = Bundesstraße 1
+| crosses             = Havel River
+| locale              =
+| starts              = Wannsee
+| ends                = Potsdam
+| official_name       =
+| other_name          = Bridge of Spies
+| named_for           = Glienicke Palace
+| owner               =
+| maint               =
+| heritage            =
+| id                  =
+| id_type             =
+| website             =
+| preceded            =
+| followed            =
+| design              =
+| material            =
+| material1           =
+| material2           =
+| length              =
+| width               =
+| height              =
+| depth               =
+| traversable         =
+| towpath             =
+| mainspan            =
+| number_spans        =
+| piers_in_water      =
+| load                =
+| clearance_above     =
+| clearance_below     =
+| lanes               =
+| life                =
+| first_length        =
+| first_diameter      =
+| second_length       =
+| second_diameter     =
+| third_length        =
+| third_diameter      =
+| capacity            =
+| num_track           =
+| track_gauge         =
+| structure_gauge     =
+| electrification     =
+| architect           =
+| designer            =
+| contracted_designer =
+| winner              =
+| engineering         =
+| builder             =
+| fabricator          =
+| begin               =
+| complete            =
+| cost                =
+| open                = 1907
+| inaugurated         =
+| rebuilt             =
+| collapsed           =
+| closed              =
+| replaces            =
+| replaced_by         =
+| traffic             =
+| toll                =
+| mapframe            =
+| mapframe_zoom       =
+| mapframe_width      =
+| mapframe_height     =
+| mapframe_marker     =
+| mapframe_marker_color =
+| mapframe_lat        =
+| mapframe_long       =
+| extra               = <!-- extra = module = embed = -->
+}}
+
+The '''Glienicke Bridge''' ({{langx|de|Glienicker Brücke}}, {{audio|De-Glienicker Brücke.ogg|German pronunciation}}) is a [[bridge]] across the [[Havel|Havel River]] in [[Germany]], connecting the [[Wannsee]] district of [[Berlin]] with the [[Brandenburg]] capital, [[Potsdam]]. It is named after nearby [[Glienicke Palace]]. The current bridge, the fourth on the site, was completed in 1907, although major reconstruction was necessary after it was damaged during [[World War II]].<ref>{{Cite web|title=Glienicke Bridge (Potsdam/Berlin-Wannsee, 1907)|url=https://structurae.net/en/structures/glienicke-bridge|access-date=2021-08-11|website=Structurae|language=en|archive-date=2022-09-16|archive-url=https://web.archive.org/web/20220916023936/https://structurae.net/en/structures/glienicke-bridge|url-status=live}}</ref>
+
+During the [[Cold War]], this portion of the Havel River formed the border between [[West Berlin]] and [[East Germany]]. The bridge was thus a crossing of the [[inner German border]] and was therefore used several times for the exchange of captured spies, becoming known as the ''Bridge of Spies''.
+
+==Location==
+[[File:Glienicke Bridge (2018).jpg|thumb|Glienicke Bridge, looking east]]
+The bridge spans the [[Havel]] narrows between the [[Jungfernsee]] (lake) to the north and the Glienicker Lake to the south. It carries the [[Bundesstraße 1]] highway. The Glienicke Palace and [[Jagdschloss Glienicke]] are situated (across the highway from each other) near the east (Berlin) end of the bridge. [[Potsdam Tramway|Potsdam tram route]] 93 from [[Potsdam Hauptbahnhof|Potsdam main station]] and [[Bus transport in Berlin|Berlin bus route]] 316 from [[Berlin-Wannsee station|Wannsee station]] terminate and interconnect at a tram stop on the Potsdam end of the bridge. The respective Potsdam and Wannsee stations are served by the [[Berlin S-Bahn]] and by longer distance trains.<ref name=bvgmap>{{cite web | url = http://www.fahrinfo-berlin.de/Stadtplan/index | title = Stadtplan Berlin | publisher = Berlin Transport Authority (BVG) | access-date = 2011-05-10 | archive-url = https://web.archive.org/web/20100515104619/http://www.fahrinfo-berlin.de/Stadtplan/index | archive-date = 2010-05-15 | url-status = dead }}</ref>
+
+==History==
+[[File:Gemälde Sandmann.jpg|thumb|left|Glienicke Bridge, painting by Franz Xaver Sandmann, 1845]]
+A first wooden bridge across the Havel River at this location was built about 1660, in order to reach the hunting grounds around [[Stolpe (Berlin)|Stolpe]]. By the early 1800s, a new, non-wooden bridge was needed to accommodate the massive increase in traffic on the [[chaussee]] between the [[Kingdom of Prussia|Prussian]] capital Berlin and the [[House of Hohenzollern|Hohenzollern]] residence in Potsdam. The architect [[Karl Friedrich Schinkel]] designed a brick and wood [[bascule bridge]], which was finished in 1834. By the early 20th century, Schinkel's bridge was no longer able to handle the increased volume in traffic, and operating the moveable sections of the bridge caused delays in steamer traffic on the Havel River.
+
+In 1904, the Prussian government held a design competition to replace Schinkel's bridge with a modern, iron bridge. The Johann Caspar Harkort Company of Duisburg submitted the winning design, and the present-day bridge was inaugurated on 16 November 1907.
+
+The German film studio [[Universum Film AG|UFA]] shot the film ''Unter den Brücken'' ([[Under the Bridges]]) at the Glienicke Bridge in 1944 and 1945. At the end of April 1945, an unexploded shell severely damaged the bridge. The reconstruction of the steel bridge was not completed until 1949, after the establishment of [[West Germany]] and [[East Germany]]. The East German government named it the “Bridge of Unity" as the border between East Germany and Western Allied-occupied [[West Berlin]] ran across the middle of the bridge.
+
+===Cold War===
+[[File:Borderline Potsdam-Babelsberg West-Berlin 1986 de.png|thumb|Map of the region with borders marked. Glienicke Bridge at northwest.]]
+During the early years of the Cold War, the bridge was mainly used by the Allies as a link between their Berlin sections and the [[military liaison missions]] in Potsdam. German residents of the two cities more frequently used the [[S-Bahn]] suburban rail to travel between Berlin and Potsdam. On 27 May 1952, East German authorities closed the bridge to citizens of West Berlin and West Germany. The bridge was closed to East German citizens after the construction of the [[Berlin Wall]] in August 1961. Only Allied military personnel and foreign diplomats were allowed to access the bridge at any time.
+
+Of all the checkpoints between West Berlin and East Berlin, as well as those between West Berlin and East Germany, the Glienicke Bridge was unique in that it was the only one not only having a Soviet presence but also being under full Soviet control; all other checkpoints were under East German control with no Soviet presence.
+
+By the 1970s, the bridge had outlived its projected lifespan and needed significant repairs. The cost of these repairs became a focus of a dispute between the government of West Berlin and the government of East Germany. In 1980 the West Berlin government repaired its half of the bridge, and in 1985 the West Berlin government paid for repairs to the East German half of the bridge in exchange for formally renaming the bridge "Glienicke Bridge" from "Bridge of Unity."
+
+On the evening of 10 November 1989, one day after the opening of the Berlin Wall, the Glienicke Bridge was reopened for pedestrians. Border fortifications and barricades were dismantled as a part of German reunification in 1990.
+<gallery>
+File:Bundesarchiv Bild 175-Z02-00780, Glienicker Brücke, Ernst Lemmer, Rainer Barzel.jpg|Ministerial meeting on the West Berlin side in 1962
+File:Berliner Mauer 1987 00010023.jpg|East German border crossing, 1987
+File:Glienicke Bridge 1989.jpg|Lining up to cross the bridge after the [[Berlin Wall#Fall of the Berlin Wall|Fall]] of the [[Berlin Wall]] in November 1989
+File:GlienickerBruecke ty 20060908r0012648.jpg|Midpoint of the Glienicke Bridge; site of East/West prisoner exchanges
+File:Glienicke Bridge midpoint.JPG|Glienicke Bridge midpoint
+File:Glienicke Bridge Berlin in May 2011.jpg|Sign commemorating the bridge's position on the internal border
+</gallery>
+
+===Bridge of Spies===
+The Glienicke Bridge was a restricted border crossing between the [[Eastern Bloc]], via Potsdam in East Germany, and territory affiliated with the [[Western powers#Cold War context|Western powers]], the American sector of West Berlin.<ref name=":0" /> Because of this, Americans and Soviets used it for the exchange of captured [[espionage|spies]] during the [[Cold War]], with the bridge directly controlled, not by the [[GDR]], but by the Soviet Union.<ref name=":0" />
+
+Reporters began calling it the "Bridge of Spies."<ref>According to James M. Markham of ''The New York Times'', the bridge was one "East German Communists call 'the bridge of unity,' but which might better be called 'the bridge of spies.'" {{cite news |last=Markham |title=Shcharansky to Be Released In a Berlin Exchange Today |newspaper=The New York Times |date=11 February 1986 |url=https://www.nytimes.com/1986/02/11/world/shcharansky-to-be-released-in-a-berlin-exchange-today.html |access-date=8 February 2017 |archive-date=22 September 2022 |archive-url=https://web.archive.org/web/20220922033438/https://www.nytimes.com/1986/02/11/world/shcharansky-to-be-released-in-a-berlin-exchange-today.html |url-status=live }}</ref> When this name was later used as the title for various works, it was often taken to be a pun on "bridge of sighs" a name applied first to the [[Bridge of Sighs#Similar bridges|bridge in Venice]] and then to others.<ref>{{cite web
+|url=http://www.tv.com/shows/i-spy/bridge-of-spies-113548/
+|access-date=2016-02-03
+|title=I Spy: Bridge of Spies
+|archive-date=2016-03-07
+|archive-url=https://web.archive.org/web/20160307222724/http://www.tv.com/shows/i-spy/bridge-of-spies-113548/
+|url-status=dead
+}}</ref>
+<ref>{{cite web
+|url= http://wcbe.org/post/bridge-spies#stream/0
+|access-date= 2016-02-03
+|title= Bridge of Spies
+|date= 19 October 2015
+|archive-date= 2016-05-06
+|archive-url= https://web.archive.org/web/20160506133112/http://wcbe.org/post/bridge-spies#stream/0
+|url-status= live
+}}</ref>
+<ref>{{cite web
+|url= http://www.patheos.com/blogs/bibleandculture/2015/10/19/bridge-of-spiesbridge-of-sighs/
+|access-date= 2016-02-03
+|title= Bridge of Spies/Bridge of Sighs
+|date= 19 October 2015
+|archive-date= 2015-10-25
+|archive-url= https://web.archive.org/web/20151025022959/http://www.patheos.com/blogs/bibleandculture/2015/10/19/bridge-of-spiesbridge-of-sighs/
+|url-status= live
+}}</ref>
+
+The first [[prisoner exchange]] took place on 10 February 1962.<ref name=":0" /> The Americans released [[Vilyam Genrikhovich Fisher|Rudolf Abel]], convicted of spying for the Soviet Union in 1957, in exchange for [[Francis Gary Powers|Gary Powers]], the pilot of a [[U-2 Crisis of 1960|U-2 spy plane shot down in 1960]].<ref name=":0">{{Cite news |last=Troianovski |first=Anton |last2=Mazzetti |first2=Mark |date=2024-08-01 |title=Prisoners Are Back on U.S. Soil After Release by Russians |url=https://www.nytimes.com/live/2024/08/01/world/russia-prisoner-swap-us |access-date=2024-08-08 |work=The New York Times |language=en-US |issn=0362-4331}}</ref>
+
+When US military attache [[Arthur D. Nicholson]] was shot by a Soviet sentry in March 1985, his body was returned to the US Army at the Glienicke Bridge.
+
+On 12 June 1985, there was a swap of 23 American agents held in [[Eastern Europe]] for Polish agent [[Marian Zacharski]] and another three Soviet agents arrested in the West. The exchange was the result of three years of negotiation.<ref>{{cite news |url=https://www.chicagotribune.com/1985/06/12/us-swaps-4-spies-for-25-prisoners/ |first=George E. |last=Curry |title=U.s. Swaps 4 Spies For 25 Prisoners |newspaper=The Chicago Tribune |date=June 12, 1985 |access-date=2013-01-14 |archive-date=2014-07-14 |archive-url=https://web.archive.org/web/20140714114852/http://articles.chicagotribune.com/1985-06-12/news/8502070123_1_life-sentence-east-europeans-nuclear-weapons |url-status=live }}</ref>
+
+The final exchange was also the most public. On 11 February 1986 the [[human rights]] campaigner (''[[refusenik]]'') and political prisoner [[Natan Sharansky|Anatoly Shcharansky]] (now known as Natan Sharansky) and three Western agents were exchanged for [[Karl Koecher]] and four other Eastern agents.<ref name="chronex">{{cite news |url=http://www.chron.com/CDA/archives/archive.mpl/1986_218497/east-west-exchange-spies-shcharansky.html |title=East, West exchange spies, Shcharansky |work=[[Houston Chronicle]] |date=11 February 1986 |access-date=16 March 2020 |archive-date=21 October 2012  |archive-url=https://web.archive.org/web/20121021121954/http://www.chron.com/CDA/archives/archive.mpl/1986_218497/east-west-exchange-spies-shcharansky.html |url-status=dead}}</ref><ref name=Politico07102016>{{cite news |url=https://www.politico.com/story/2016/10/donald-trump-campaign-lobbyist-russian-pipeline-229264 |title=Lobbyist advised Trump campaign while promoting Russian pipeline |work=[[Politico]] |last1=Schreckinger |first1=Ben |last2=Ioffe |first2=Julia |date=7 October 2016 |access-date=16 March 2020 |archive-date=7 October 2016 |archive-url=https://web.archive.org/web/20161007112944/http://www.politico.com/story/2016/10/donald-trump-campaign-lobbyist-russian-pipeline-229264 |url-status=live }}</ref>
+
+==In popular culture==
+[[File:Glienicker Brücke Film (9).JPG|thumb|Glienicke Bridge during filming of ''[[Bridge of Spies (film)|Bridge of Spies]]'' (2015)]]
+The Glienicke Bridge as a venue for prisoner exchange has appeared frequently in fiction, for example in the 1966 [[Harry Palmer]] film, ''[[Funeral in Berlin (film)|Funeral in Berlin]]'', based on the novel of the same name by [[Len Deighton]].
+
+The popular nickname "Bridge of Spies" was used by the British band [[T'Pau (band)|T'Pau]] as the name of the title track on their first [[Bridge of Spies (album)|album]]. The usage is metaphorical, referring to a "walk to freedom" but in the context of a long-dreamt-of relationship.
+
+The bridge is referenced in the children's TV series ''[[Codename: Kids Next Door]]'', specifically when a bridge in a local mall is used to exchange a spy from the KND in return for a spy from the Teenagers, a parody of real-life prisoner exchanges.
+
+There is a brief reference to the bridge in the sixth episode of the first season of ''[[Archer (2009 TV series)|Archer]]'', when Mallory Archer and her long-time lover (and head of the KGB) Major Nikolai Jakov mention meeting there "one moonlit night" when they both worked on covert operations in Berlin, presumably during the Cold War.
+
+The 2015 film ''[[Bridge of Spies (film)|Bridge of Spies]]'', directed by [[Steven Spielberg]] and starring [[Tom Hanks]], features the Powers–Abel prisoner exchange on the bridge as a major plot element.
+
+Though the bridge is not named, it is spoofed in the 1971 film ''[[To Catch a Spy]]'' by replacing the bridge with a body of frozen water. Half way across, one of the persons being exchanged breaks through the ice and drowns.
+
+The bridge is also seen close to the end of the book [[The Voronov Plot|The Vornov Plot]] in which Colonel Olrik was swapped for Nastasia Wardynksa but Olrik escapes by jumping off the bridge while being shot at.
+
+==Gallery==
+<gallery>
+Image:Glienicker Brücke2.JPG|View from Potsdam
+Image:Glienicher bruecke.jpg|Another view to Potsdam
+Image:Glienicker Brücke1.JPG|View from Potsdam through Jungfernsee
+File:GlienickerBruecke ty 20060908r0012645.jpg|Arches
+File:Glienicker-Brücke.jpg|View of the bridge from a ship
+File:Stephan Walter2.jpg|Centaur sculpture by Stephan Walter (1908)
+File:Russisk grafitti.JPG|Russian graffiti of 1968
+File:Glienicker-brücke-mitte-grenzverlauf-erinnerung-markierung.JPG|Plaque to remember the division of Germany until 1989
+File:Glienicke Bridge GB23840.jpg|Car, torch, and candle lights on Glienicke Bridge, 13 August 2010
+Image:Plan Potsdam Ausschnitt Glienicke.jpg|Map of bridge, lakes, and Klein Glienicke (1921, Baedeker)
+</gallery>
+
+==See also==
+* [[Bridge of No Return]]
+* [[Hiền Lương Bridge]]
+* [[Lo Wu Bridge]]
+* [[Bridge of Sighs]]
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+{{Commons category|Glienicker Brücke}}
+* [https://web.archive.org/web/20070927010734/http://www.potsdam-tour.co.uk/?lc=6 Potsdam from Above - Glienicker Bruecke]
+* {{Structurae|id=20025657|title=Glienicke Bridge}}
+* [https://www.berlin1969.com/stories-geschichte/23rd-hour-23rd-psalm/ 23rd Hour, 23rd Psalm ] {{Webarchive|url=https://web.archive.org/web/20230615183627/https://www.berlin1969.com/stories-geschichte/23rd-hour-23rd-psalm/ |date=15 June 2023 }} describes Glienicke Bridge in 1969
+* [https://www.kirkusreviews.com/book-reviews/katie-hafner/the-house-at-the-bridge/ The House at the Bridge] {{Webarchive|url=https://web.archive.org/web/20210308160004/https://www.kirkusreviews.com/book-reviews/katie-hafner/the-house-at-the-bridge/ |date=8 March 2021 }} The history of the postwar kindergarten at the foot of the bridge
+
+{{Bridges of Berlin}}
+{{Berlin Wall}}
+{{Authority control}}
+{{Use dmy dates|date=August 2025}}
+
+[[Category:Bridges in Berlin]]
+[[Category:Bridges completed in 1907]]
+[[Category:Checkpoints]]
+[[Category:Berlin border crossings]]
+[[Category:Buildings and structures in Steglitz-Zehlendorf]]
+[[Category:Buildings and structures in Potsdam]]
+[[Category:Tourist attractions in Potsdam]]
+[[Category:Tourist attractions in Berlin]]
+[[Category:1907 establishments in Germany]]

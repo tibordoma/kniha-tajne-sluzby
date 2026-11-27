@@ -1,0 +1,83 @@
+[[Datei:Bundesarchiv Bild 183-37695-0003, Altglienicke, Sowjetischer Offizier in Spionagetunnel.jpg|mini|Sowjetischer Offizier im Spionagetunnel]]
+Die '''Operation Gold''' (bei den [[Vereinigtes Königreich|Briten]] auch als '''Operation Stopwatch''' bezeichnet) war eine gemeinsame Spionageaktion, die vom amerikanischen [[Central Intelligence Agency|CIA]] und dem britischen [[Secret Intelligence Service]] durchgeführt wurde, um ab 1955 in [[Berlin]] [[Telefon]]&shy;leitungen der [[Deutsche Post (DDR)|Deutschen Post der DDR]], über die das Hauptquartier der [[Sowjetarmee|Sowjetischen Armee]] Gespräche führte, mit Hilfe eines Tunnels anzuzapfen, der unter den [[Viersektorenstadt|sowjetisch besetzten Sektor]] der Stadt gegraben wurde.
+
+== Planung ==
+Aufbauend auf den bei der erfolgreichen Abhöraktion [[Operation Silver]] in Wien gesammelten Erfahrungen, drängte [[Allen Welsh Dulles|Allen Dulles]] (der damalige [[Director of Central Intelligence]]) darauf, die Aktion im geteilten Berlin zu wiederholen. Obwohl die Operation Gold gemeinsam von SIS und CIA geplant worden war, wurde sie anschließend von der CIA allein finanziert und mit Personal ausgestattet. Da viele Einzelheiten des Projekts nach wie vor der Geheimhaltung  unterliegen, ist die Menge der verlässlichen Informationen darüber begrenzt. Dies liegt unter anderem daran, dass Allen Dulles befohlen hatte, dass „so wenig wie möglich“ auf „schriftliche Form reduziert“ werden dürfe, als er das Projekt genehmigte.
+
+Einem Bericht zufolge hätte [[Reinhard Gehlen]], der spätere erste Präsident des [[Bundesnachrichtendienst]]es, als erster Dulles auf den Verlauf einer wichtigen Trasse mit Telekommunikationskabeln hingewiesen, die sich in weniger als zwei Metern Tiefe befand und in der drei Kabel in unmittelbarer Nähe des Amerikanischen Sektors von [[West-Berlin]] verliefen. Informationen über die genaue Lage der Kabel konnten durch einen Informanten im Ostberliner Fernmeldeamt beschafft werden.<ref name="CIA_Tunnel">{{Webarchiv|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/on-the-front-lines-of-the-cold-war-documents-on-the-intelligence-war-in-berlin-1946-to-1961/art-7.html |wayback=20201108085714 |text='' On the Front Lines of the Cold War: Documents on the Intelligence War in Berlin, 1946 to 1961 – V: The Berlin Tunnel'' }} – Dokumentation der Operation Gold mit Originaldokumenten des ''Center for the Study of Intelligence'' der CIA (englisch)</ref>
+
+Die CIA verfügte über als zuverlässig eingestufte Informationen, dass über diese Kabel telefonische und telegrafische Verbindungen des sowjetischen Militärs, der Sicherheitsdienste und von Diplomaten abgewickelt wurden.<ref name="CIA_5-1">{{Webarchiv|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/on-the-front-lines-of-the-cold-war-documents-on-the-intelligence-war-in-berlin-1946-to-1961/5-1.pdf |wayback=20201017135033 |text=''Field Project Outline, 16 September 1953'' }} – Projektbeschreibung, historisches Dokument der CIA (PDF, englisch; 508&nbsp;kB)</ref>
+
+Vertreter der britischen und der amerikanischen Geheimdienste trafen sich nach Bekanntwerden der Information in [[London]], um den Tunnel zu planen. Einer der Anwesenden bei diesem frühen Treffen war [[George Blake (Geheimagent)|George Blake]], der als [[Doppelagent]] innerhalb des britischen Geheimdienstes tätig war.<ref name="CIA_Tunnel" /> Blake hatte offenbar den [[KGB]] unverzüglich über die Pläne informiert, worauf möglicherweise auch die Festnahme von zwei von Gehlens Agenten bei dem Versuch, ein Abhörkabel über einen Kanal in Berlin zu transportieren, zurückzuführen ist. Der KGB beschloss jedoch, die Durchführung der Operation Gold nicht zu behindern, da man dort das Potential für die Verbreitung von [[Desinformation]] erkannte und Blake als Doppelagenten nicht gefährden wollte.
+
+== Verlauf der Operation ==
+Im Dezember 1953 wurde die Operation [[William King Harvey]] unterstellt, einem ehemaligen [[Federal Bureau of Investigation|FBI]]-Agenten, der zur CIA gewechselt war. Er nutzte die Baustelle einer Radaranlage und eines Depotgebäudes der [[United States Air Force|Air Force]] als Tarnung für den westlichen Endpunkt des Tunnels.<ref name="CIA_Tunnel" />
+
+Der geheime Bau eines 450 Meter langen Tunnels, der die streng bewachte Grenze in einer Tiefe von rund sechs Meter unterquerte, um ein Kabel anzuzapfen, das nur 47&nbsp;cm unter einer stark befahrenen Straße ([[Liste der Straßen und Plätze in Berlin-Altglienicke#Schönefelder Chaussee*|Schönefelder Chaussee]]) verlief, stellte eine hohe ingenieurtechnische Herausforderung dar. Zusätzlich erschwert wurde der Bau des Tunnels durch das unerwartete Eindringen von [[Grundwasser]] und die Entdeckung einer [[Lehmlinse]] im Verlauf des geplanten Tunnels. Die Arbeiten begannen im August 1954 und wurden am 25. Februar 1955 abgeschlossen.<ref name="CIA_Engineering">{{Webarchiv|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol-52-no-1/turning-a-cold-war-scheme-into-reality.html |wayback=20201226214013 |text=''Turning a Cold War Scheme into Reality – Engineering the Berlin Tunnel''.}} – Bericht des ''Center for the Study of Intelligence'' der CIA über die ingenieurtechnische Seite des Tunnelbaus (englisch)</ref><ref name="CIA_5-1" /><ref name="CIA_5-2">{{Webarchiv|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/on-the-front-lines-of-the-cold-war-documents-on-the-intelligence-war-in-berlin-1946-to-1961/5-2.pdf |wayback=20201018004802 |text=''Progress Report–28 August through 17 October 1954, 18 October 1954''}} – Fortschrittsbericht über die Bauarbeiten vom 18. Oktober 1954, historisches Dokument der CIA (PDF, englisch; 933&nbsp;kB)</ref>
+
+Der Tunnel verlief zwischen dem Ortsteil [[Berlin-Altglienicke|Altglienicke]] in [[Bezirk Treptow|Treptow]] auf der Ost-Berliner Seite und dem [[Bezirk Neukölln|Neuköllner]] Ortsteil [[Berlin-Rudow|Rudow]] im Amerikanischen Sektor. Von dort aus wurden die Telefonverbindungen durch Briten und Amerikaner sowohl abgehört als auch aufgezeichnet, die vom Hauptquartier der [[Gruppe der Sowjetischen Streitkräfte in Deutschland]] in [[Wünsdorf]] aus unter anderem mit [[Moskau]], der sowjetischen Botschaft in [[Ost-Berlin]] und den ostdeutschen Behörden geführt wurden.
+
+Offenbar waren die westlichen Geheimdienste zu dieser Zeit nicht in der Lage, die Verschlüsselung der Sowjetunion zu brechen. Stattdessen nutzten sie ein schwaches elektronisches Echo, welches die sowjetischen Verschlüsselungsgeräte erzeugten, um die Nachrichten im Klartext zu lesen.
+
+In [[Washington, D.C.|Washington]] arbeitete ein Team von Übersetzern und Analysten ununterbrochen daran, die überwältigende Menge der so abgefangenen Informationen auszuwerten, die von den Gesprächen hochrangiger Offiziere bis zur Plauderei zwischen einfachen Soldaten alles umfasste. Mit der Auswertung der Telefongespräche waren zeitweise bis zu 317 Mitarbeiter beschäftigt, mit dem Fernschreiberverkehr bis zu 350. Während der kurzen Nutzungsdauer des Tunnels wurde rund eine halbe Million Gespräche auf 50.000 Bändern festgehalten. Insgesamt umfassen die Aufnahmen 40.000 Stunden Telefongespräche und sechs Millionen Stunden Fernschreiberverkehr. Die Auswertung der durch die Operation Gold gewonnenen Informationen dauerte bis zum September 1958 an. Dabei wurden 1750 Berichte und 90.000 Übersetzungen erstellt.<ref name="CIA_Tunnel" /><ref name="CIA_5-7">{{Webarchiv|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/on-the-front-lines-of-the-cold-war-documents-on-the-intelligence-war-in-berlin-1946-to-1961/5-7.pdf |wayback=20201017175232 |text=''CSHP History of the Berlin Tunnel, V. Production'' }} – Statistische Angaben zur Operation Gold, historisches Dokument der CIA (PDF, englisch; 134&nbsp;kB)</ref>
+
+== Aufdeckung ==
+[[Datei:Bundesarchiv Bild 183-37695-0020, Altglienicke, USA-Spionagetunnel unter DDR-Gebiet.jpg|mini|Die freigelegte Anzapfstelle wird der Presse präsentiert.]]
+In der Nacht vom 21. auf den 22. April 1956, elf Monate nach Inbetriebnahme des Tunnels, wurde das Ostende des Tunnels von sowjetischen und ostdeutschen Soldaten freigelegt, nachdem es in den Tagen zuvor durch starke Regenfälle zu Störungen an verschiedenen Telefonleitungen gekommen war. Dieser Zeitpunkt wurde von der sowjetischen Seite bewusst gewählt, um ihren Agenten Blake nicht zu gefährden.<ref name="CIA_5-4">{{Webarchiv|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/on-the-front-lines-of-the-cold-war-documents-on-the-intelligence-war-in-berlin-1946-to-1961/5-4.pdf |wayback=20201017184310 |text=''Soviet Discovery of the Berlin Tunnel'' }} – Analyse der Tunnelentdeckung vom 15. August 1956, historisches Dokument der CIA (PDF, englisch; 823&nbsp;kB)</ref><ref Name="WDR2012" />
+
+Der Spionagetunnel wurde unmittelbar nach seiner Entdeckung als „Bruch der Normen internationalen Rechts“ und „verbrecherischer Akt“ der Presse präsentiert. Die Fotos aus dem Tunnel unter der innerdeutschen Grenze gingen anschließend durch die Weltpresse. Obwohl der Tunnelabschnitt direkt unterhalb der Grenze von den Amerikanern bereits beim Bau für eine eventuelle Sprengung vermint worden war, wurde entgegen der ursprünglich vorgesehenen Vorgehensweise im Falle einer Entdeckung des Tunnels von dieser Möglichkeit bei der tatsächlichen Entdeckung des Tunnels kein Gebrauch gemacht.<ref name="CIA_5-3">{{Webarchiv|url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/on-the-front-lines-of-the-cold-war-documents-on-the-intelligence-war-in-berlin-1946-to-1961/5-3.pdf |wayback=20090506121811 |text=''Memorandum on Security Measures''  }} – Memorandum über Sicherheitsmaßnahmen vom 29. November 1954, historisches Dokument der CIA (PDF, englisch; 548&nbsp;kB)</ref>
+
+Dabei war nicht nur Allen Dulles durch die Entdeckung des Tunnels betroffen, sondern auch sein Bruder [[John Foster Dulles]] (zu diesem Zeitpunkt [[Außenminister der Vereinigten Staaten|US-Außenminister]]) und seine Schwester [[Eleanor Lansing Dulles]], die zu der Zeit als Leiterin das Berlin-Ressorts im damaligen ''Bureau of German Affairs'' des [[Außenministerium der Vereinigten Staaten|State Department]] betreute.
+
+Erst 1961, nachdem Blake als [[Agent (Nachrichtendienst)|Agent]] verhaftet und verurteilt worden war, wurde den westlichen Nachrichtendiensten bewusst, dass die Geheimhaltung des Tunnels schon lange vor seinem Bau nicht mehr gegeben war. Obwohl Dulles den Erfolg der Operation Gold öffentlich betont hat, sind die Analysten der CIA geteilter Meinung über den Wert der dabei gesammelten Informationen. Eine der Bewertungen kommt zu dem Schluss, dass die Sowjetunion nur die belanglose Kommunikation über die angezapften Kabel laufen ließ, um die Illusion aufrechtzuerhalten, dass sie keine aggressiven Absichten gegen West-Berlin hegte. Die Kosten der ''Operation Gold'' werden mit 6,7&nbsp;Mio. [[US-Dollar]] angegeben.<ref name="CIA_5-7" /><ref name="Vorlage-Inflation">Entspricht heute ca. {{Inflation|US|6700000|1959|r=-5}}&nbsp;US-Dollar. ''Diese Zahl wurde mit der [[Vorlage:Inflation]] ermittelt und gilt bezogen auf Januar 1959.''</ref>
+
+Die Anlage wurde 1971 geschlossen und inzwischen stehen auf dem Gelände Einfamilienhäuser.<ref>[https://www.geschichtsspuren.de/artikel/36-fernmeldetruppe-eloka-sigint/36-geheimdienst-horchposten-in-berlin.html ''Geheimdienst-Horchposten in Berlin''] auf geschichtsspuren.de</ref>
+
+=== Operation Gold: Der Spionagetunnel in Berlin ===
+[[File:Helmut Müller-Enbergs und Dietmar Arnold.jpg|thumb|Die Autoren Helmut Müller-Enbergs und Dietmar Arnold bei der Vorstellung des Buchs "Operation Gold"]]
+''Operation Gold'' ist eine Publikation von [[Dietmar Arnold]] und [[Helmut Müller-Enbergs]]. Gegenstand des Buches ist der 1955 errichtete Abhörtunnel westlicher Nachrichtendienste von West-Berlin in die DDR, der bis zu seiner Entdeckung 1956 der Überwachung sowjetischer Militärkommunikation diente.
+
+Zentral ist die erstmalige Auswertung einer bislang als verschollen geltenden internen Dokumentation für den DDR-Innenminister Karl Maron. Die Quelle ermöglicht eine Rekonstruktion von Auffindung, der technischen Struktur und der Bewertung des Tunnels aus Sicht der DDR-Behörden und erweitert damit die bislang überwiegend westlich geprägte Überlieferung zur Operation.<ref>{{Literatur |Autor=Dietmar Arnold, Helmut Müller-Enbergs |Titel=Operation Gold: der Spionagetunnel in Berlin = The Berlin spy tunnel |Verlag=Edition Berliner Unterwelten |Ort=Berlin |Datum=2026 |ISBN=978-3-8148-0348-7 |Abruf=2026-04-26}}</ref>
+
+== Quellen ==
+* {{Literatur
+|Autor=David Stafford
+|Titel=Spies Beneath Berlin - the Extraordinary Story of Operation Stopwatch/Gold, the CIA's Spy Tunnel Under the Russian Sector of Cold War Berlin
+|Verlag=Overlook Press
+|Ort=
+|Jahr=2002
+|ISBN=1-58567-361-7
+}}
+* William Durie: ''British Garrison Berlin 1945–1994: No where to go''. Vergangenheitsverlag, Berlin 2012, ISBN 978-3-86408-068-5.
+* Steve Vogel: ''Betrayal in Berlin: The True Story of the Cold War's Most Audacious Espionage Operation.'' Custom House, New York 2019, ISBN 978-0-06-244962-7.
+*{{Literatur |Autor=Dietmar Arnold, Helmut Müller-Enbergs |Titel=Operation Gold: der Spionagetunnel in Berlin = The Berlin spy tunnel |Verlag=Edition Berliner Unterwelten |Ort=Berlin |Datum=2026 |ISBN=978-3-8148-0348-7 |Abruf=2026-04-26}}
+
+== Filme ==
+* ''Operation Gold – Der Spionagetunnel von Berlin'', Film von Jonathan Hacker und Sam Benstead<ref Name="WDR2012">WDR: {{Webarchiv | url=http://www.daserste.de/information/reportage-dokumentation/dokus/sendung/wdr/2012/operation-gold-100.html | wayback=20120823212602 | text=''Operation Gold - Der Spionagetunnel von Berlin''}} – Fernsehdokumentation, Erstausstrahlung September 2012</ref>
+* ''Operation Gold – Kampf der Geheimdienste in Berlin'', Film von Stephan Guntli und Sibylle Gerhards, Feature, WDR/ORB/ARTE, 1994, 60 min
+* ''[[… und der Himmel steht still]]'', Deutschland/Vereinigtes Königreich, 1993: Spielfilm, in dem ein fiktiver britischer Nachrichtentechniker an der Operation mitarbeitet und die damaligen Verhältnisse in Berlin miterlebt.
+
+== Weblinks ==
+{{commons|Operation Gold}}
+* [https://www.spiegel.de/geschichte/spionage-im-kalten-krieg-a-948471.html ''Spionage im Kalten Krieg: Als die CIA ihren Tunnel-Coup verpatzte''] auf Spiegel Online.
+* [https://www.cia.gov/resources/csi/studies-in-intelligence/volume-52-no-1/engineering-the-berlin-tunnel/ CIA-Karte mit Lage des Tunnels]
+* [https://www.altglienicke24.de/alles-%C3%BCber-altglienicke/geschichte-des-spionagetunnel/ ''Geschichte des Spionagetunnel''] auf altglienicke24.de
+
+== Einzelnachweise ==
+<references />
+
+{{Coordinate |NS=52/24/44/N |EW=13/31/42/E |type=landmark |region=DE-BE}}
+
+[[Kategorie:Vereinigtes Königreich im Kalten Krieg]]
+[[Kategorie:Nachrichtendienstliche Operationen|Gold]]
+[[Kategorie:CIA-Operationen|Gold]]
+[[Kategorie:Nachrichtendienst (Vereinigtes Königreich)]]
+[[Kategorie:Ost-Berlin]]
+[[Kategorie:Berlin-Rudow]]
+[[Kategorie:Berlin-Altglienicke]]
+[[Kategorie:Deutsche Teilung]]
+[[Kategorie:Politik (DDR)]]
+[[Kategorie:1950er]]
+[[Kategorie:Deckname|Gold]]
+[[Kategorie:Beziehungen zwischen der Sowjetunion und den Vereinigten Staaten]]
+[[Kategorie:Britisch-sowjetische Beziehungen]]

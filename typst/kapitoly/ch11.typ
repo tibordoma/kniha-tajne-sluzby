@@ -70,7 +70,13 @@ Najznámejším výrobkom Stanice IX je Welrod, pištoľ, ktorá vôbec nevyzera
   odhalenie: [bez značiek výrobcu; nález neprezradil, kto zbraň vyrobil],
 )
 
-Z tej istej dielne pochádzal aj skladací motocykel Welbike, ktorý sa zmestil do kontajnera zhadzovaného na padáku, no jazdili na ňom skôr britskí výsadkári ako agenti SOE.
+Z tej istej dielne pochádzal aj skladací motocykel Welbike, ktorý sa zmestil do kontajnera zhadzovaného na padáku, no jazdili na ňom skôr britskí výsadkári ako agenti SOE (obrázok~@fig:welbike).
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch11/11-05-welbike.jpg", width: 70%),
+  caption: [Skladací motocykel Welbike zo zbierky H. Keitha Meltona. Fotografia CIA, voľné dielo],
+) <fig:welbike>
 
 Niektoré nápady SOE znejú, akoby ich vymyslel autor detektívok s čiernym humorom. V roku 1941 si organizácia zaobstarala asi sto potkanov, vraj na lekárske pokusy. Mŕtve potkany naplnili plastickou trhavinou a zašili. Mali sa ocitnúť v kotolniach tovární, elektrární a lokomotív, kde ich kurič s odporom hodí lopatou do ohňa, a výbuch mal poškodiť kotol pod tlakom. Prvú zásielku však zachytili Nemci. Potkany potom vystavovali vo vojenských školách a dlho pátrali po ďalších. SOE to napokon vyhodnotila ako úspech: problémy, ktoré to Nemcom spôsobilo, boli vraj väčšie, než keby potkany naozaj vybuchli.
 

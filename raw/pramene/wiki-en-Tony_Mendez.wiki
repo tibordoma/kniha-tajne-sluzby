@@ -1,0 +1,109 @@
+{{short description|American CIA technical operations officer and writer}}
+{{other uses|Antonio Mendez (disambiguation)|Tony Mendes}}
+{{Use American English|date=March 2026}}
+{{Use mdy dates|date=June 2019}}
+{{Infobox spy
+|birth_name          = Antonio Joseph Mendez
+|birth_date          = {{birth date|1940|11|15}}
+|birth_place         = [[Eureka, Nevada]], U.S.
+|death_date          = {{death date and age|2019|1|19|1940|11|15}}
+|death_place         = [[Frederick, Maryland]], U.S.
+|religion            = 
+|death               = 
+|image               = Antonio_Joseph_Mendez_and_Jimmy_Carter_(cropped).gif
+|caption             = Mendez meeting with [[Jimmy Carter]] after the [[Canadian Caper]] (1980)
+|placeofburial       = 
+|placeofburial_label = 
+|education           = [[University of Colorado]]
+|allegiance          = United States
+|service_branch      = 
+|service_years       = 1963–1990
+|rank                = Technical Operations Officer, SIS-2
+|battles             = 
+|awards              = {{ubl|[[Intelligence Star]] (1980)|CIA Trailblazer Award (1997)|Order of the Sphinx (2000)|Honorary Doctorate (2016) University of Colorado, Boulder}}
+|spouse              = {{ubl|Karen Mendez (died 1986)|{{marriage|[[Jonna Mendez]]|1991}}}}
+|children            = 4, including [[Antonio Tobias Mendez|Antonio Tobias]]
+|relations           = 
+|operation           = [[Canadian Caper]]
+|agency              = [[Central Intelligence Agency|CIA]]
+}}
+
+'''Antonio Joseph Mendez''' (November 15, 1940 – January 19, 2019) was an American technical operations officer for the [[Central Intelligence Agency]] (CIA), who specialized in support of clandestine and covert CIA operations. He wrote four memoirs about his CIA experiences.
+
+Mendez was decorated, and is now widely known, for his on-the-scene management of the "[[Canadian Caper]]" during the [[Iran hostage crisis]]. He exfiltrated six American diplomats from [[Iran]] in January 1980 by arranging to have them pose as a Canadian film crew. As part of their cover, the diplomats carried passports issued by the [[Canadian government]] to document them as Canadian citizens.
+
+After declassification of records, the full details of the operation were reported in a 2007 article by [[Joshuah Bearman]] in ''[[Wired (magazine)|Wired]]'' magazine.<ref name="Bearman">{{cite magazine|last=Bearman|first=Joshuah|title=How the CIA Used a Fake Sci-Fi Flick to Rescue Americans From Tehran|magazine=Wired |url=https://www.wired.com/2007/04/cia-rescue-americans-from-tehran/|access-date=February 26, 2013|date=April 24, 2007|archive-url=https://web.archive.org/web/20130225103054/http://www.wired.com/magazine/2007/04/feat_cia/|archive-date=February 25, 2013|url-status=live}}</ref> This was loosely adapted for the screenplay and development of the 2012 [[Academy Award]]-winning film ''[[Argo (2012 film)|Argo]]'', directed by [[Ben Affleck]], who also starred as Mendez. Mendez attended the [[70th Golden Globe Awards]] to give a speech about the film, where it was nominated for (and later won) [[Golden Globe Award for Best Motion Picture – Drama|Best Motion Picture – Drama]].<ref>{{cite news | url=https://www.washingtonpost.com/blogs/rosenwald-md/post/golden-globes-a-big-night-for-the-real-tony-mendez/2013/01/14/16579a70-5e63-11e2-90a0-73c8343c6d61_blog.html | newspaper=[[The Washington Post]] | date=January 14, 2013 | title=Golden Globes: A big night for the real Tony Mendez | first=Michael S. | last=Rosenwald | access-date=February 25, 2013 | archive-url=https://web.archive.org/web/20130121081154/http://www.washingtonpost.com/blogs/rosenwald-md/post/golden-globes-a-big-night-for-the-real-tony-mendez/2013/01/14/16579a70-5e63-11e2-90a0-73c8343c6d61_blog.html | archive-date=January 21, 2013 | url-status=live }}</ref>
+
+==Early life and education==
+Mendez was born in [[Eureka, Nevada]], in 1940 to John George Mendez and Neva June Tognoni.<ref name="birth">[https://familysearch.org/pal:/MM9.3.1/TH-1951-25462-20579-86?cc=2053817&wc=M6PJ-KM9:351141001,351148601 Tony Mendez's Birth Certificate]</ref><ref>{{cite web|url=http://thebestreviews.com/author2207 |title=Antonio J. Mendez |publisher=The Best Reviews |date=September 17, 2002 |accessdate=October 6, 2012}}</ref><ref>[https://familysearch.org/pal:/MM9.3.1/TH-1951-25464-626-94?cc=2053817&wc=M6PJ-K29:351141301,351154601 Neva June Tognoni's Birth Certificate]</ref> He attended local [[State school|public schools]]. His father was of Mexican descent, and his mother had Italian and French ancestry.<ref name="SBC">{{cite web|last=Rico|first=Jack|title=Exclusive! Argo's real Tony Mendez: "I'm not Hispanic"|url=http://showbizcafe.com/en/interviews/exclusive-argos-real-tony-mendez-im-not-hispanic/2992|publisher=[[ShowBizCafe.com]]|access-date=March 15, 2013|archive-url=https://web.archive.org/web/20130406233958/http://showbizcafe.com/en/interviews/exclusive-argos-real-tony-mendez-im-not-hispanic/2992|archive-date=April 6, 2013|url-status=dead}}</ref><ref name="NBC">{{cite web|last=Rico|first=Jack|title=Argo's real Tony Mendez: "I'm not Hispanic"|url=http://nbclatino.com/2013/01/10/argos-real-tony-mendez-im-not-hispanic/|work=ShowBizCafe.com|publisher=NBC Latino|access-date=March 15, 2013|archive-date=November 19, 2015|archive-url=https://web.archive.org/web/20151119183547/http://nbclatino.com/2013/01/10/argos-real-tony-mendez-im-not-hispanic/|url-status=dead}}</ref><ref>{{cite web|last=Esparza|first=Moctesuma|title=Ben Affleck's Argo and the whitewashing of the Mexican-American|url=http://www.pontealdia.com/primer-plano/ben-affleck-s-argo-and-the-whitewashing-of-the-mexican-american.html|publisher=Al Día (Philadelphia)|access-date=March 15, 2013|archive-url=https://web.archive.org/web/20130130073237/http://www.pontealdia.com/primer-plano/ben-affleck-s-argo-and-the-whitewashing-of-the-mexican-american.html|archive-date=January 30, 2013|url-status=live}}</ref><ref>{{cite web|last=Esparza|first=Moctezuma|title=Ben Affleck's Argo and Whitewashing Mexican-Americans|url=http://www.newstaco.com/2012/12/07/ben-afflecks-argo-and-whitewashing-mexican-americans/|work=Al Día (Philadelphia)|date=December 7, 2012 |publisher=News Taco|access-date=February 26, 2013|archive-url=https://web.archive.org/web/20130124020458/http://www.newstaco.com/2012/12/07/ben-afflecks-argo-and-whitewashing-mexican-americans/|archive-date=January 24, 2013|url-status=live}}</ref><ref name="TIT">{{cite news|last=Carswell|first=Simon|title=The agent behind the 'Argo' mask|url=http://www.irishtimes.com/news/the-agent-behind-the-argo-mask-1.1314275|newspaper=[[The Irish Times]]|access-date=March 15, 2013|archive-url=https://web.archive.org/web/20160304035518/http://www.irishtimes.com/news/the-agent-behind-the-argo-mask-1.1314275|archive-date=March 4, 2016|url-status=live}}</ref> In an interview by ''[[Open Your Eyes (magazine)|Open Your Eyes]]'' magazine, Mendez said that his father died when he was quite young. As he never really learned to speak Spanish and was cut off from his father's [[Mexican-American]] culture, he did not identify as Hispanic.<ref>{{cite web|last=Melendez|first=Victor|title=Tony Mendez: The Real Life James Bond|url=http://www.oyemag.com/index.php/tony-mendez-cia/|work=[[Open Your Eyes (magazine)|Open Your Eyes]]|access-date=March 15, 2013|url-status=dead|archive-url=https://web.archive.org/web/20130210101020/http://www.oyemag.com/index.php/tony-mendez-cia/|archive-date=February 10, 2013}}</ref>
+
+When Mendez was a teen, his family moved to [[Colorado]]. After graduating from Englewood high school, he studied art at the [[University of Colorado]].<ref name="TMOD">{{cite web |url=http://www.themasterofdisguise.com/bio_Antonio.html |title=Antonio Mendez: Author of the Master of Disguise and Spy Dust |publisher=Themasterofdisguise.com |access-date=October 6, 2012 |url-status=dead |archive-url=https://web.archive.org/web/20120925071510/http://www.themasterofdisguise.com/bio_Antonio.html |archive-date=September 25, 2012 }}</ref>
+
+==Career==
+Mendez continued to work as an artist after college. He first worked as an illustrator and tool designer for [[Martin Marietta]], a large aerospace firm.<ref name="TMOD"/> In 1965, Mendez answered a blind advertisement for a graphic artist. He was hired by the [[Central Intelligence Agency|CIA]] and became an espionage artist for the [[Technical Services Staff|Technical Services Division]],<ref name="TIT"/> where he specialized in [[identity document forgery]] and creating disguises.<ref name="TMOD"/> He worked as an officer in South Asia, Southeast Asia, and the Middle East, and served in the CIA for 25&nbsp;years.<ref name="TIT"/><ref name="TMOD"/>
+
+In 1980, in what became known as the Canadian Caper, Mendez travelled to [[Iran]] to rescue six American diplomats who had taken refuge at the Canadian embassy, after the United States embassy was overrun in the disruption related to the overthrow of the government.<ref name="TIT"/> Mendez was part of a strategy to exfiltrate the diplomats by passing them off as a Canadian film crew, having received passports and supporting documents from the Canadian Government to identify them as such.<ref name="TIT"/> He was awarded the [[Intelligence Star]] on March 12, 1980, for his efforts in leading the rescue mission.<ref name="TIT"/>
+
+==Marriage and family==
+Mendez and his first wife, Karen, had three children together. Karen Mendez died of cancer in 1986.<ref name=fnp2>{{cite news|last=Gardner|first=Karen|title=Undercover no more|url=http://www.fredericknewspost.com/archive/article_d8437357-9bd5-5e3b-bdb6-d7fdc9542998.html|access-date=December 5, 2012|newspaper=Frederick News-Post|date=December 11, 2011}}</ref> One son, Ian, died in 2010. Another son, [[Antonio Tobias Mendez]], became a sculptor.<ref name="Annmarie Garden">{{cite web
+ |url=http://www.annmariegarden.org/ArtAndNature/Collection/Permanent/index.htm
+ |title=A Tribute to the Oyster Tonger, A Chesapeake Waterman
+ |publisher=Annmarie Garden
+ |year=1994
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20100827010933/http://www.annmariegarden.org/ArtAndNature/Collection/Permanent/index.htm
+ |archive-date=August 27, 2010
+}}</ref>
+
+In the mid-1980s, Mendez worked with [[Jonna Mendez|Jonna Hiestand Goeser]], also a CIA officer, on rebuilding the U.S. security organization in the [[Soviet Union]] and later [[Russian Federation|Russia]]. Following Mendez's retirement in 1990, they married in 1991. They had a son together.<ref name=fnp2/>
+
+==Later years and death==
+After retiring from the CIA in 1990, Mendez and his wife Jonna, herself a 27-year veteran of the CIA,<ref name="TMOD"/> served on the board of directors of the [[International Spy Museum]] in Washington, D.C. He also worked as an artist.<ref name="TMOD"/>
+
+Mendez wrote four non-fiction memoirs, two with his wife including: 
+*''Master of Disguise: My Secret Life in the CIA'' (1999), with Malcolm McConnell, a memoir of his CIA experiences<ref name="Memoirs"/>
+*''Spy Dust: Two Masters of Disguise Reveal the Tools and Operations that Helped Win the Cold War'' (2003), with Jonna Mendez and [[Bruce Henderson (author)|Bruce Henderson]].<ref>{{Cite web|url=https://www.publishersweekly.com/978-0-7434-2852-1|title=Nonfiction Book Review: SPY DUST: Two Masters of Disguise Reveal the Tools and Operations That Helped Win the Cold War, as Authorized by the CIA by Antonio J. Mendez, Author, Antonio, Author, Jonna Mendez, Joint Author, with Bruce Henderson. Atria $26 (320p) ISBN 978-0-7434-2852-1|website=Publishers Weekly|access-date=21 January 2019}}</ref>
+*''Argo: How the CIA and Hollywood Pulled Off the Most Audacious Rescue in History'' (2012), with Matt Baglio, a more lengthy account of the Canadian Caper.<ref>{{Cite web|url=https://www.bostonglobe.com/arts/2012/09/20/book-review-argo-how-cia-and-hollywood-pulled-off-most-audacious-rescue-history-antonio-mendex-and-matt-baglio/vKdZOeTRi0KtZ9zPhpszQI/story.html|title=Book review:'Argo:How the CIA and Hollywood Pulled Off the Most Audacious Rescue in History' by Antonio Mendex and Matt Baglio – The Boston Globe|last=Reporter|first=Jenifer B. McKim-|website=Boston Globe|access-date=21 January 2019}}</ref>
+*''The Moscow Rules: The Secret CIA Tactics That Helped America Win the Cold War'' (2019), with Jonna Mendez.<ref>{{Cite book|url=https://books.google.com/books?id=paVKDwAAQBAJ|title=The Moscow Rules: The Secret CIA Tactics That Helped America Win the Cold War|last1=Mendez|first1=Antonio J.|last2=Mendez|first2=Jonna|date=May 21, 2019|publisher=PublicAffairs|isbn=9781541762176|language=en}}</ref>
+
+His first book was lauded in 2002 by John Hollister Hedley, former Chairman of the CIA's Publications Review Board, as one of three "landmark memoirs" by former CIA officers.<ref name="Memoirs">{{cite web |url=https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol49no3/html_files/Three_Memoirs_10.htm |title=Three Memoirs from Former CIA Officers |publisher=CIA |access-date=October 6, 2012 |archive-url=https://web.archive.org/web/20120927154905/https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol49no3/html_files/Three_Memoirs_10.htm |archive-date=September 27, 2012 |url-status=dead }}</ref><ref>{{cite web |url=http://www2.mssu.edu/international/america/hedley.htm |title=John Hollister Hedley |publisher=Missouri Southern State University |access-date=October 6, 2012 |url-status=dead |archive-url=https://web.archive.org/web/20121031021156/http://www2.mssu.edu/international/america/hedley.htm |archive-date=October 31, 2012 }}</ref>
+
+Mendez was interviewed by film director [[Errol Morris]] for the ''[[First Person (2000 TV series)|First Person]]'' TV series. He appeared in the season one episode 11, "The Little Gray Man."
+<ref>{{Cite web|url=https://www.dvdtalk.com/reviews/17112/errol-morris-first-person-the-complete-series/|title=Errol Morris' First Person: The Complete Series|website=DVD Talk|access-date=20 January 2019}}</ref><ref>{{Citation|title=The Little Grey Man|url=https://www.imdb.com/title/tt1129560/|access-date=20 January 2019}}</ref>
+
+In 2009, Mendez was diagnosed with [[Parkinson's disease]].<ref>{{Cite news|url=https://www.baltimoresun.com/2015/05/20/argo-subject-now-battling-parkinsons/|title="Argo" subject now battling Parkinson's|last=Owens|first=Donna M.|work=The Baltimore Sun|access-date=October 25, 2018|archive-url=https://web.archive.org/web/20181026025113/http://www.baltimoresun.com/bs-hs-tony-mendez-parkinsons-20150520-story.html|archive-date=October 26, 2018|url-access=subscription|url-status=live}}</ref> He died on January 19, 2019, from complications of Parkinson's disease. He was 78.<ref>{{Cite web|url=https://www.hollywoodreporter.com/news/tony-mendez-dies-cia-officer-portrayed-argo-was-78-1177552|title=Tony Mendez, Former CIA Officer Portrayed in 'Argo,' Dies at 78|last=Kilkenny|first=Kate|date=January 19, 2019|website=[[The Hollywood Reporter]]|access-date=January 19, 2019}}</ref>
+
+==Representation in other media==
+In the first decade of the 21st century, records related to the Canadian Caper were declassified. Journalist [[Joshuah Bearman]] wrote a full article about this in the April 2007 issue of ''[[Wired (magazine)|Wired]]'' magazine.<ref name="Bearman"/>
+
+Bearman's account was loosely adapted for the screenplay and development of the feature film ''[[Argo (2012 film)|Argo]]'' (2012). It was directed by [[Ben Affleck]], who also starred as Mendez. The film won the [[Academy Award for Best Picture]]. When interviewed in 2013 by ''[[ShowBizCafe.com]]'', Mendez was asked how he felt about being portrayed by Ben Affleck, who is non-Hispanic. Mendez noted that losing his father when he was young meant he did not learn Spanish nor much of his father's culture. He said, "I don't think of myself as a Hispanic. I think of myself as a person who grew up in the desert."<ref name="SBC"/><ref name="NBC"/>
+
+== References ==
+{{reflist}}
+
+==External links==
+{{wikisource|works=or}}
+* [https://web.archive.org/web/20070613110507/https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol46no1/article09.html "Review of ''Master of Disguise''"], ''[[Studies in Intelligence]]'' v. 46 No. 1 (2002)
+* [https://web.archive.org/web/20070613112038/https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/winter99-00/art1.html A Classic Case of Deception] Mendez on the background of the [[Canadian Caper]], ''[[Studies in Intelligence]]'', Winter 1999–2000
+* {{cite news |title=Tony Mendez, clandestine CIA hero of Ben Affleck's 'Argo,' reveals the real story behind film smash|url=http://www.washingtontimes.com/news/2012/oct/10/hollywood-cant-make-this-up-argo-recounts-the-cia-/?page=all |work=The Washington Times|date=October 10, 2012}}
+
+{{USC Scripter Awards — Film}}
+{{Authority control}}
+
+{{DEFAULTSORT:Mendez, Tony}}
+[[Category:1940 births]]
+[[Category:2019 deaths]]
+[[Category:American people of Irish descent]]
+[[Category:American people of Italian descent]]
+[[Category:American people of Mexican descent]]
+[[Category:American people of French descent]]
+[[Category:Deaths from Parkinson's disease in Maryland]]
+[[Category:Iran hostage crisis]]
+[[Category:Martin Marietta people]]
+[[Category:People of the Central Intelligence Agency]]
+[[Category:People from Eureka, Nevada]]
+[[Category:Recipients of the Intelligence Medal of Merit]]
+[[Category:Recipients of the Intelligence Star]]
+[[Category:American special effects people]]
+[[Category:University of Colorado Denver alumni]]
+[[Category:Writers from Nevada]]

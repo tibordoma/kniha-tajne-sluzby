@@ -28,20 +28,20 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 ## Časť IV – Studená vojna: ľudia a služby
 14. Atómoví špióni a Venona ✔ napísaná
 15. Cambridgeská päťka (📖 le Carré: Jeden musí z kola von) ✔ napísaná
-16. Berlín – tunel, Glienickský most a múr (📖 le Carré: Ten, kto prišiel z chladu)
-17. ★ Ilegáli – špióni s cudzím životom: Abel, Lonsdale, Anna Chapmanová, výmeny 2010 a 2024
-18. Za železnou oponou – ŠtB a Stasi: Akcia Kameň, Asanácia, pachové konzervy, Romeovia Markusa Wolfa ★
-19. Krtkovia – Penkovskij, Gordijevskij a útek Pimlico, Ames, Hanssen (📖 Clancy: Kardinál z Kremľa)
-20. ★ Mossad – Eichmann, Boží hnev, Lillehammer (📖 Forsyth: Spis Odessa)
-21. ★ Špióni s perom – Maugham, Fleming, Greene, le Carré, Dahl, Forsyth: spisovatelia, ktorí slúžili
+16. Berlín – tunel, Glienický most a múr (📖 le Carré: Ten, kto prišiel z chladu) ✔ napísaná
+17. ★ Ilegáli – špióni s cudzím životom: Abel, Lonsdale, Anna Chapmanová, výmeny 2010 a 2024 ✔ napísaná
+18. Za železnou oponou – ŠtB a Stasi: Akcia Kameň, Asanácia, pachové konzervy, Romeovia Markusa Wolfa ★ ✔ napísaná
+19. Krtkovia – Penkovskij, Gordijevskij a útek Pimlico, Ames, Hanssen (📖 Clancy: Kardinál z Kremľa) ✔ napísaná
+20. ★ Mossad – Eichmann, Boží hnev, Lillehammer (📖 Forsyth: Spis Odessa) ✔ napísaná
+21. ★ Špióni s perom – Maugham, Fleming, Greene, le Carré, Dahl, Forsyth: spisovatelia, ktorí slúžili ✔ napísaná
 
 ## Časť V – Remeslo a technika
-22. ★ Ako sa verbuje – peniaze, ideológia, vydieranie, ego; „lastovičky“ a Romeo agenti
-23. ★ Moskovské pravidlá – sledovanie a ako sa mu vyhnúť
-24. Spojenie – mŕtve schránky, mikrobodky, dutá minca, číselné stanice ★, jednorazové heslá
-25. ★ Masky a pasy – Tony Mendez, prestrojenie, Argo, falošné doklady (📖 Forsyth: Deň Šakala)
+22. ★ Ako sa verbuje – peniaze, ideológia, vydieranie, ego; „lastovičky“ a Romeo agenti ✔ napísaná
+23. ★ Moskovské pravidlá – sledovanie a ako sa mu vyhnúť ✔ napísaná
+24. Spojenie – mŕtve schránky, mikrobodky, dutá minca, číselné stanice ★, jednorazové heslá ✔ napísaná
+25. ★ Masky a pasy – Tony Mendez, prestrojenie, Argo, falošné doklady (📖 Forsyth: Deň Šakala) ✔ napísaná
 26. Ucho v stene – erb s plošticou, prešpikovaná budova veľvyslanectva, Watergate ★, laser na okne a žiarovka ✔ napísaná mimo poradia (technický etalón po kontrole)
-27. Oči na oblohe – U-2, Corona, Kubánska kríza
+27. Oči na oblohe – U-2, Corona, Kubánska kríza ✔ napísaná
 28. Pod hladinou – SOSUS ★, Ivy Bells, projekt Azorian (📖 Clancy: Hon na Červený október)
 29. Čudné projekty – MKUltra, Stargate, detektor lži ★, zvieratá v službách: holuby, delfíny, mačka, beluga Hvaldimir ★ (📖 Ludlum: Bourne)
 30. Dáždnik, polónium, novičok – Markov, Litvinenko, Skripaľ, Kim Čong-nam

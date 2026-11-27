@@ -1,0 +1,88 @@
+{{short description|American reconnaissance satellite}}
+{{Infobox spaceflight
+| name                  = Discoverer 14
+| image                 = KH-1_CORONA.jpg
+| image_caption         =
+
+| mission_type          = Optical reconnaissance
+| operator              = [[United States Air Force|US Air Force]] / [[National Reconnaissance Office|NRO]]
+| Harvard_designation   = 1960 KAP
+| SATCAT                = S00054
+| mission_duration      = 1 day
+
+| spacecraft            = 
+| spacecraft_type       = [[Corona (satellite)|CORONA KH-1]]
+| spacecraft_bus        = [[RM-81 Agena|Agena-A]]
+| manufacturer          = [[Lockheed Corporation|Lockheed]]
+| launch_mass           = {{convert|810|kg}} after orbit insertion<ref name=eyea>{{cite book|last1=Day|first1=Dwayne A.|last2=Logsdon|first2=John M.|last3=Latell|first3=Brian|title=Eye in the Sky: The Story of the Corona Spy Satellites|publisher=Smithsonian Institution Press|location=Washington and London|date=1998|isbn=1-56098-830-4|oclc=36783934}}</ref>{{rp|236}}
+| launch_date           = {{start date text|18 August 1960 19:57:08|timezone=yes}}&nbsp;GMT
+| launch_rocket         = [[Thor-Agena|Thor DM-21 Agena-A]]<br/>(Thor 237)
+| launch_site           = [[Vandenberg Space Launch Complex 1|Vandenberg LC 75-3-4]]
+
+| last_contact          =  
+| decay_date            = {{end date text|16 September 1960}}<ref name=cat>{{Cite web |url=https://www.planet4589.org/space/log/satcat.txt |title=Satellite Catalog |last=McDowell |first=Jonathan |publisher=Jonathon's Space Report |access-date=9 April 2020}}</ref>
+| landing_date          = 19 August 1960
+| landing_site          = Pacific Ocean (SRV)
+
+| orbit_epoch           = 18 August 1960 19:55:00
+| orbit_reference       = [[Geocentric orbit|Geocentric]]
+| orbit_regime          = [[Low Earth orbit|Low Earth]]
+| orbit_periapsis       = {{convert|186|km|mi|sp=us}}
+| orbit_apoapsis        = {{convert|805|km|mi|sp=us}}
+| orbit_inclination     = 79.650°
+| orbit_period          = 94.55 minutes
+| orbit_eccentricity    = 0.04499<ref name = NSSDC14>{{cite web|url=https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1960-010A|title=Discoverer 14|publisher=NASA Space Science Data Coordinated Archive|access-date=14 December 2020}}</ref>
+| apsis                 = gee
+| programme             = [[Corona (satellite)|Discoverer]]
+| previous_mission      = [[Discoverer 13]]
+| next_mission          = [[Discoverer 15]]
+| programme2          = [[Corona (satellite)#KH-1|KH-1 Series]]
+| previous_mission2   = [[Discoverer 11]] (KH-1 8)
+| next_mission2       = [[Discoverer 15]] (KH-1 10)
+}}
+
+'''Discoverer 14''', also known as '''Corona 9009''',<ref name="eyea">{{cite book|last1=Day|first1=Dwayne A.|last2=Logsdon|first2=John M.|last3=Latell|first3=Brian|title=Eye in the Sky: The Story of the Corona Spy Satellites|publisher=Smithsonian Institution Press|location=Washington and London|date=1998|isbn=1-56098-830-4|oclc=36783934}}</ref>{{rp|236}} was a [[spy satellite]] used in the [[Corona (satellite)|Corona]] program managed by [[DARPA|Advanced Research Projects Agency]] (ARPA) of the Department of Defense and the [[United States Air Force]]. On 19 August 1960, usable photographic film images of the Soviet Union taken by the satellite were recovered by a [[C-119 Flying Boxcar|C-119]] recovery aircraft. This was the first successful recovery of film from an orbiting satellite and the first [[Mid-air retrieval|mid-air recovery]] of an object returning from Earth orbit.
+
+==Background==
+
+[[File:Thor Agena A with Discoverer 14.jpg|thumb|Thor Agena A with Discoverer 14|left|95px]]
+
+"Discoverer" was the civilian designation and cover for the [[Corona (satellite)|Corona]] satellite photo-reconnaissance series of satellites managed by the [[Advanced Research Projects Agency]] of the [[United States Department of Defense|Department of Defense]] and the [[U.S. Air Force]]. The primary goal of the satellites was to replace the [[Lockheed U-2|U-2 spyplane]] in surveilling the Sino-Soviet Bloc, determining the disposition and speed of production of Soviet missiles and long-range bombers assets. The Corona program was also used to produce maps and charts for the Department of Defense and other US government mapping programs.<ref name = NSSDC>{{cite web|url=https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1959-002A|title=Discoverer 1|publisher=NASA Space Science Data Coordinated Archive|access-date=24 October 2020}}</ref>
+
+The first series of Corona satellites were the Keyhole 1 (KH-1) satellites based on the [[RM-81 Agena|Agena-A]] upper stage, which not only offered housing but whose engine provided attitude control in orbit. The KH-1 payload included the C (for Corona) single, vertical-looking, panoramic camera that scanned back and forth, exposing its film at a right angle to the line of flight.<ref name=corona>{{cite web |title=Corona: America's First Satellite Program |url=https://www.cia.gov/resources/csi/static/3d24f7019bf7e718fd1d2a5c57e6a646/corona.pdf |publisher=Central Intelligence Agency |access-date=12 October 2025|date=1995}}</ref>{{rp|26}} The camera, built by [[Fairchild Camera and Instrument]] with a f/5.0 aperture and {{convert|61|cm}} focal length, had a ground resolution of {{convert|12.9|m}}. Film was returned from orbit by a single General Electric Satellite Return Vehicle (SRV) constructed by [[General Electric]]. The SRV was equipped with an onboard small solid-fuel retro motor to deorbit at the end of the mission. Recovery of the capsule was done in mid-air by a specially equipped aircraft.<ref name="gunterkh1">{{cite web|url=https://space.skyrocket.de/doc_sdat/kh-1.htm|title=KH-1 Corona|first=Gunter|last=Krebs|publisher=Gunter's Space Page|access-date=7 November 2020}}</ref>
+
+The Discoverer program began with a series of three test flights whose satellites carried no cameras, all launched in the first half of 1959. There followed eight operational Discoverer satellites, all of them partial or complete failures,<ref name="eyea"/>{{rp|236}} though Discoverer 11, launched 15 April 1960, carried a new vacuum-resistant film and was the first mission on which the onboard camera worked properly. Discoverer 11 failed on reentry, caused by the explosion of its spin motor. Though [[Discoverer 12]], a diagnostic flight to determine the causes of the various issues plaguing the program, was  lost shortly after launch on 29 June 1960, the identical [[Discoverer 13]] functioned perfectly during its 10–11 August mission. With Discoverer 14, operational missions would resume.<ref name="eyea"/>{{rp|59}}
+
+==Spacecraft==
+
+The battery-powered<ref name="gunterkh1"/> satellite was of similar configuration to prior Discoverers, being housed in an Agena-A stage and composed of a [[satellite bus]] and SRV equipped with the C camera. It massed {{convert|810|kg}}<ref name="eyea"/>{{rp|236}} Discoverer 14 carried {{convert|9.1|kg}} of film, half the full carrying capacity, but more than the {{convert|7.3|kg}} carried by Discoverer 11.<ref name="eyea"/>{{rp|59}} The satellite also carried a Transit on Discoverer (TOD) payload<ref name=log>{{Cite web|url=http://planet4589.org/space/log/launchlog.txt|title=Launch Log|last=McDowell|first=Jonathan|publisher=Jonathon's Space Report|access-date=7 November 2020}}</ref> designed to test orbital tracking techniques for the [[Transit (satellite)|Transit navigational satellite]] program.<ref name=gavaghan>{{cite book|title=Something New Under the Sun Satellites and the Beginning of the Space Age|author = Helen Gavaghan|publisher = Springer|location=New York|ISBN=978-1-4612-7218-2|date=1998|page=98|oclc=1159214844}}</ref>
+
+==Mission==
+
+Launched into a polar orbit<ref name = NSSDC14/> by a Thor-Agena A booster on 18 August 1960 at 19:55:00 GMT from [[Vandenberg Space Launch Complex 1|Vandenberg LC 75-3-4]] by a [[Thor-Agena|Thor DM-21 Agena-A]] rocket,<ref name=log/> Discoverer 14 was incorrectly positioned at first and on the verge of tumbling during its first few orbits. Halfway through the scheduled flight period, the satellite stabilized, allowing normal operations. On 19 August 1960, over Alaska on the 17th pass around the Earth, Discoverer 14 ejected the SRV with its film roll fully used.<ref name=corona/>{{rp|22–23}} Retrorockets attached to the SRV fired to slow it for the return from orbit. Its parachute was sighted {{convert|360|mi}} southwest of [[Honolulu]]<ref name = NSSDC14/> by the crew of a US Air Force C-119 recovery aircraft ("Pelican 9"), piloted by Captain Harold E. Mitchell, from the 6593rd Test Squadron based at [[Hickam Air Force Base]], Hawaii. The SRV was recovered in midair by the aircraft on its third pass, the first successful recovery of film from an orbiting satellite and the first aerial recovery of an object returning from Earth orbit. For this feat, Captain Mitchell was awarded the Distinguished Flying Cross<ref>{{cite web|title=Corona - Star Catchers|url=https://www.nro.gov/Portals/65/documents/history/csnr/corona/StarCatchersWeb.pdf |date=June 2012|website=nro.gov|access-date=October 12, 2025}}</ref> and his crew all received [[Air Medals]].<ref name=corona/>{{rp|24}}
+
+[[File:Fairchild C-119J Flying Boxcar recovers CORONA Capsule 1960 USAF 040314-O-9999R-001.jpg|thumb|left|150px|Mid-air film recovery.]]
+
+Discoverer 14 disintegrated on reentry, 16 September 1960.<ref name=cat/>
+
+==Results and legacy==
+
+[[File:CORONA first image.jpg|thumb|left|The first reconnaissance picture made by a specialized satellite, depicting [[Mys Shmidta Airport|Mys Shmidta airfield]], in Russia, on 18 August 1960.]]
+
+With a single orbital mission, the Corona program was proven a conclusive success. The United States recovered broader photographic coverage of the Soviet Union from Discoverer 14 than had been achieved in all of the prior U-2 missions to date.<ref name=corona/> The Corona program went on to comprise 145 flights in eight satellite series, the last mission launching on 25 May 1972.<ref name="eyea"/>{{rp|245}} CORONA was declassified in 1995,<ref name="eyea"/>{{rp|14}} and a formal acknowledgement of the existence of US reconnaissance programs, past and present, was issued in September 1996.<ref name="eyea"/>{{rp|4}}
+
+==See also==
+{{Portal|Spaceflight}}
+
+*[[First images of Earth from space]]
+
+== References ==
+{{reflist}}
+
+{{Discoverer}}
+{{Orbital launches in 1960}}
+
+[[Category:Reconnaissance satellites of the United States]]
+[[Category:Spacecraft launched in 1960]]
+[[Category:Spacecraft which reentered in 1960]]
+[[Category:Imaging reconnaissance satellites]]

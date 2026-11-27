@@ -99,13 +99,24 @@
 #part[Studená vojna: ľudia a služby]
 #include "kapitoly/ch14.typ"      // Atómoví špióni a Venona: Gouzenko, Fuchs, Gold, Hall, Rosenbergovci
 #include "kapitoly/ch15.typ"      // Cambridgeská päťka: Philby, Maclean, Burgess, Blunt, Cairncross
+#include "kapitoly/ch16.typ"      // Berlín: tunel (operácia Gold), Blake, múr, Glienický most
+#include "kapitoly/ch17.typ"      // Ilegáli: Abel, Lonsdale a Krogerovci, Illegals Program 2010, Ankara 2024
+#include "kapitoly/ch18.typ"      // Za železnou oponou: akcia Kameň, ŠtB, Koecher, Asanácia, Stasi, Wolf a Romeovia
+#include "kapitoly/ch19.typ"      // Krtkovia: Penkovskij, Gordijevskij a Pimlico, Ames, Howard, Hanssen
+#include "kapitoly/ch20.typ"      // Mossad: Eichmann, proces, Wisliceny na Slovensku, Mníchov, Boží hnev, Lillehammer
+#include "kapitoly/ch21.typ"      // Špióni s perom: Mackenzie, Fleming, Dahl, Greene, le Carré, Forsyth
 
-// Časť IV sa píše (Časti I -- III sú hotové). Kapitola 26 (technický etalón) vznikla mimo
+// Časti I -- IV sú hotové. Kapitola 26 (technický etalón) vznikla mimo
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
 #counter("part").update(4)
 #part[Remeslo a technika]
+#include "kapitoly/ch22.typ"      // Ako sa verbuje: Dejean, MICE, Walker, Montesová, Vassall, lastovičky, Stonehouse
+#include "kapitoly/ch23.typ"      // Moskovské pravidlá: Petersonová, Trigon, Tolkačov, sledovanie, JIB, IV. správa SNB
+#include "kapitoly/ch24.typ"      // Spojenie: Anschlagovci, číselné stanice, mikrobodky, mŕtve schránky, Jelínek
+#include "kapitoly/ch25.typ"      // Masky a pasy: Argo, Mendezovci, Howard, Deň šakala, Dubaj 2010
 #counter(heading).update(25)
 #include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
+#include "kapitoly/ch27.typ"      // Oči na oblohe: U-2, Powers, Corona, kubánska kríza, Javor
 
 #show: appendix
 

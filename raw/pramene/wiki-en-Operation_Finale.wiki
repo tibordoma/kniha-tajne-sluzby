@@ -1,0 +1,152 @@
+{{About|the 2018 historical drama|the Israeli operation it was based on, codenamed "Operation Finale"|Adolf Eichmann's capture}}
+{{short description|2018 film directed by Chris Weitz}}
+{{Use mdy dates|date=December 2019}}
+{{Infobox film
+| name           = Operation Finale
+| image          = OperationFinale.jpg
+| alt            = 
+| caption        = Theatrical release poster
+| director       = [[Chris Weitz]]
+| producer       = {{Plainlist|
+* [[Fred Berger (producer)|Fred Berger]]
+* [[Oscar Isaac]]
+* Brian Kavanaugh-Jones
+* Jason Spire
+}}
+| writer         = Matthew Orton
+| based_on       = 
+| starring       = {{Plainlist|
+* [[Oscar Isaac]]
+* [[Ben Kingsley]]
+* [[Mélanie Laurent]]
+* [[Lior Raz]]
+* [[Nick Kroll]]
+* [[Haley Lu Richardson]]
+}}
+| music          = [[Alexandre Desplat]]
+| cinematography = [[Javier Aguirresarobe]]
+| editing        = [[Pamela Martin (film editor)|Pamela Martin]]
+| studio         = [[Metro-Goldwyn-Mayer Pictures]]<br>Automatik Entertainment
+| distributor    = {{Plainlist|
+* Metro-Goldwyn-Mayer Pictures<br>(United States)
+* [[Netflix]]<br />(International)
+}}
+| released       = {{Film date|2018|8|29|United States}}
+| country        = United States
+| language       = English
+| runtime        = 123 minutes
+| budget         = $22 million<ref name=preview/><ref name="BOM"/>
+| gross          = $18 million<ref name="BOM">{{cite web |title=Operation Finale (2018)|url=https://www.boxofficemojo.com/movies/?id=operationfinale.htm |website=[[Box Office Mojo]] |access-date=November 30, 2018}}</ref>
+}}
+'''''Operation Finale''''' is a 2018 American [[historical drama|historical]] [[drama film|drama]] [[thriller film|thriller]] film directed by [[Chris Weitz]] from a screenplay by Matthew Orton about a 1960 [[Adolf Eichmann's capture|clandestine operation]] by Israeli commandos to capture former [[Schutzstaffel|SS officer]] [[Adolf Eichmann]], and transport him to Jerusalem [[Eichmann trial|for trial]] on charges of crimes against humanity. The film stars [[Oscar Isaac]] (who also produced) as the [[Mossad]] officer [[Peter Malkin]], and [[Ben Kingsley]] as Eichmann, with [[Lior Raz]], [[Mélanie Laurent]], [[Nick Kroll]], and [[Haley Lu Richardson]].  Several source materials, including ''Eichmann in My Hands'', by Peter Malkin and Harry Stein, provided the basis for the story.<ref>{{Cite news|url=https://www.metro.us/entertainment/movies/how-true-is-operation-finale|title=How true is 'Operation Finale'? Director Chris Weitz talks us through the required changes|date=August 30, 2018|work=Metro US|access-date=August 31, 2018|language=en|archive-date=November 16, 2019|archive-url=https://web.archive.org/web/20191116191633/https://www.metro.us/entertainment/movies/how-true-is-operation-finale|url-status=dead}}</ref>
+
+The film was theatrically released in the United States on August 29, 2018, by [[Metro-Goldwyn-Mayer]] through their joint venture with [[Annapurna Pictures]] (now called [[United Artists|United Artists Releasing]]) and received mixed reviews from critics.
+
+==Plot==
+After [[World War II]] ends, [[Holocaust]] perpetrator [[Adolf Eichmann]] disappears; other leaders of [[Nazi Germany]] take their own lives to avoid facing trials for [[German war crimes|war crimes]]. In 1954, [[Mossad]] agent [[Peter Malkin]] mistakenly kills the wrong person while hunting a Nazi war criminal in [[Austria]], damaging his reputation.
+
+In [[Buenos Aires]], [[Argentina]], in 1960, Sylvia Hermann begins courting the son of Adolf Eichmann, Klaus. At dinner with her [[German-Jewish]] father, [[Lothar Hermann|Lothar]], Klaus openly speaks negatively about Jews and claims his father died in the war. Lothar grows suspicious and passes his name along to Mossad in [[Tel Aviv]], [[Israel]]. Field agent [[Zvi Aharoni]] is dispatched in Buenos Aires to gather intelligence. Klaus takes Sylvia to a meeting, which turns out to be a [[Neo-Nazism|Nazi revival]] led by [[Carlos Fuldner]], which Eichmann also attends. Sylvia abruptly leaves after the guests erupt in a ''[[Sieg Heil]]'' chant.
+
+Now working in coordination with Mossad, Sylvia meets the Eichmann family at their home under the guise of reconciling with Klaus. An argument between her and Klaus causes Eichmann (living under the name Ricardo Klement and claiming to be Klaus's uncle) to intervene; Klaus accidentally refers to him as his father and Eichmann is subsequently photographed by a Mossad agent. Eichmann notices the operative taking his photo and sketches him.
+
+The Mossad team uses the evidence from the meeting to confirm Eichmann's identity and plan his capture – they intend to disguise themselves as an [[El Al]] air crew and fly him out while he is sedated. Peter and his ex-girlfriend Hanna, a doctor, are brought on to the team with her role to keep Eichmann sedated during their travels. The team coordinates and captures Eichmann outside of his home. While his family and friends try to discern if his disappearance is due to someone discovering his true identity, Eichmann admits his identity to his captors. Meanwhile, the agents learn their return flight has been delayed by ten days. Furthermore, they are informed the airline will not agree to transport Eichmann unless he signs an [[affidavit]] stating he will willingly go to [[Israel]]; he refuses to sign because he does not believe he will get a fair trial. The team's interrogator is not able to get through to Eichmann and tensions rise among the team; some wish to outright kill Eichmann. Peter eventually obtains the signature after sharing his personal story of the loss of his sister Fruma and her three young children to the Holocaust and listening to Eichmann's story about being ignorant of the actual killing of the Jews, claiming his job was focused exclusively on logistics and he was just "following orders".
+
+During the plane's delay and while they await Eichmann's capitulation, Klaus and the Argentine police increasingly investigate Eichmann's disappearance, distributing the sketch of the operative to the public. After using [[US dollars]] instead of [[Argentine peso]]s, one of Mossad's local contacts is captured and tortured until she reveals the location of the safehouse. As the Mossad team prepare to leave, Eichmann drops his polite façade and tells Peter a horrific story of watching 5,000 Jews murdered in a pit by the ''[[Einsatzgruppen]]'', cruelly wondering aloud if one of them (a woman who had begged Eichmann to save her infant) was Peter's sister.
+
+With the Nazis and police bearing down on them, the rest of the team is forced to drastically alter their escape plan, resulting in two operatives having to be left behind. The police also confiscate the plane's landing permits, grounding it. Peter hand-delivers a copy of the permit to air traffic control and, seeing the police closing in, orders the plane to take off without him.
+
+In Israel, all the operatives reunite at [[Eichmann trial|Eichmann's trial]] which was televised globally. In the epilogue, it is revealed that Eichmann is found guilty and hanged in 1962. Testimony in the trial from survivors of the Nazi death machine was the first time the world heard directly from them. Peter has a successful career and long life, dying in 2005.
+
+==Cast==
+<!--- [[WP:NOTDATABASE]] – cast and order per opening tombstone stand-alone credits, roles per closing credits scroll --->
+{{Cast listing|
+* [[Oscar Isaac]] as [[Peter Malkin]]
+* [[Ben Kingsley]] as [[Adolf Eichmann]]
+* [[Mélanie Laurent]] as Hanna Elian (based on [[Yonah Elian]])
+* [[Lior Raz]] as [[Isser Harel]]
+* [[Nick Kroll]] as [[Rafi Eitan]]
+* [[Michael Aronov]] as [[Zvi Aharoni]]
+* [[Haley Lu Richardson]] as Sylvia Hermann
+* [[Joe Alwyn]] as Klaus Eichmann
+* Michael Benjamin Hernandez as Dani Shalom
+* Greg Hill as Moshe Tabor
+* [[Ohad Knoller]] as Ephraim Ilani
+* [[Torben Liebrecht]] as Yaakov Gat
+* [[Simon Russell Beale]] as [[David Ben-Gurion]]
+* [[Pepê Rapazote]] as [[Carlos Fuldner]]
+* [[Greta Scacchi]] as Vera Eichmann
+* [[Peter Strauss]] as [[Lothar Hermann]]
+}}
+
+==Production==
+On November 16, 2015, it was announced that [[Metro-Goldwyn-Mayer]] had bought an untitled script from Matthew Orton, about the team who found and captured [[Adolf Eichmann]]. Brian Kavanaugh-Jones co-produced the film through his production company Automatik.<ref>{{cite news|last1=Fleming|first1=Mike Jr.|title=MGM Acquires Thriller Spec Script On The Hunt And Capture Of Holocaust Architect Adolf Eichmann|url=https://deadline.com/2015/11/adolph-eichmann-hunt-thriller-mgm-matthew-orton-1201626001/|access-date=February 24, 2016|work=[[Deadline Hollywood]]|publisher=[[Penske Business Media]]|date=November 16, 2015}}</ref> On February 24, 2016, [[Chris Weitz]] was reported as being in talks to direct the film.<ref>{{cite news|last1=Fleming|first1=Mike Jr.|title=Chris Weitz In Talks To Helm MGM Film On The Hunt For Nazi War Criminal Adolph Eichmann|url=https://deadline.com/2016/02/chris-weitz-direct-movie-hunt-for-nazi-war-criminal-adolph-eichmann-1201708469/|access-date=February 24, 2016|work=[[Deadline Hollywood]]|publisher=[[Penske Business Media]]|date=February 24, 2016}}</ref>
+
+A deal was struck in March 2017 that saw [[Oscar Isaac]] co-produce and star in the film, taking on the role of [[Peter Malkin]]. [[Chris Weitz]] was set as director.<ref>{{cite web|url=https://deadline.com/2017/03/oscar-isaac-mgm-operation-finale-director-chris-weitz-1202051280/|title=Oscar Isaac In Final Negotiations To Star And Produce MGM's 'Operation Finale' For Director Chris Weitz|first=Anita|last=Busch|date=March 29, 2017|work=[[Deadline Hollywood]]|publisher=[[Penske Business Media]]|access-date=August 24, 2018}}</ref> In June, [[Ben Kingsley]] was cast as [[Adolf Eichmann]].<ref>{{cite web|url=https://deadline.com/2017/06/ben-kingsley-adolf-eichmann-operation-finale-nazi-war-criminal-oscar-isaac-mgm-1202114998/|title=Ben Kingsley To Play Adolf Eichmann In 'Operation Finale'; Oscar Isaac Is Mossad Op Who Catches Notorious Nazi|first=Mike Jr.|last=Fleming|date=June 16, 2017|work=[[Deadline Hollywood]]|publisher=[[Penske Business Media]]|access-date=August 24, 2018}}</ref> In August, [[Lior Raz]] joined the production,<ref>{{cite news|url=https://www.hollywoodreporter.com/news/fauda-star-lior-raz-joins-oscar-isaac-nazi-thriller-operation-finale-1033998|title='Fauda' Star Lior Raz Joins Oscar Isaac in Nazi Thriller 'Operation Finale' (Exclusive)|work=[[The Hollywood Reporter]]|publisher=[[Prometheus Global Media]]|access-date=August 24, 2018|date=August 30, 2017|first=Borys|last=Kit}}</ref> and in September, [[Mélanie Laurent]], [[Nick Kroll]], [[Joe Alwyn]], [[Michael Aronov]], and [[Haley Lu Richardson]] were cast, with filming to begin in [[Argentina]] on October 1.<ref>{{cite web|url=https://deadline.com/2017/09/melanie-laurent-nick-kroll-hunt-eichmann-in-mgms-operation-finale-1202162833/|title=Melanie Laurent & Nick Kroll Hunt Eichmann In MGM's 'Operation Finale'|first=Mike Jr.|last=Fleming|date=September 6, 2017|work=[[Deadline Hollywood]]|publisher=[[Penske Business Media]]|access-date=August 24, 2018}}</ref><ref>{{cite web|url=https://variety.com/2017/film/news/joe-alwyn-boy-erased-operation-finale-1202551922/|title='Billy Lynn' Star Joe Alwyn Joins Russell Crowe in 'Boy Erased,' Oscar Isaac in 'Operation Finale' (EXCLUSIVE)|first=Justin|last=Kroll|date=September 8, 2017|work=[[Variety (magazine)|Variety]]|publisher=[[Penske Business Media]]|access-date=August 24, 2018}}</ref><ref>{{cite web|url=https://deadline.com/2017/09/michael-aronov-joins-cast-of-eichmann-film-operation-finale-1202169675/|title='Oslo' Tony Winner Michael Aronov Joins Cast Of Eichmann Film 'Operation Finale'|first=Jeremy|last=Gerard|date=September 14, 2017|work=[[Deadline Hollywood]]|publisher=[[Penske Business Media]]|access-date=August 24, 2018}}</ref><ref>{{cite web|url=https://www.hollywoodreporter.com/news/split-actress-haley-lu-richardson-joins-oscar-isaac-nazi-thriller-operation-finale-1039235|title='Split' Actress Haley Lu Richardson Joins Oscar Isaac in Nazi Thriller 'Operation Finale' (Exclusive)|publisher=[[Prometheus Global Media]]|work=[[The Hollywood Reporter]]|date=September 14, 2017|first=Borys|last=Kit}}</ref> The cast was rounded out on October 12, and filming was underway in [[Argentina]].<ref>{{cite web|url=https://deadline.com/2017/10/mgm-oscar-isaac-operation-finale-thriller-cast-1202187339/|title=MGM Rounds Out Cast Of Oscar Isaac-Starring Thriller 'Operation Finale'|first=Amanda|last=N'Duka|date=October 12, 2017|work=[[Deadline Hollywood]]|publisher=[[Penske Business Media]]|access-date=August 24, 2018}}</ref> [[Peter Strauss]] also joined the cast, on November 30.<ref>{{cite web|url=https://deadline.com/2017/11/iqbal-theba-green-book-michael-beach-foster-boy-peter-strauss-operation-finale-1202217458/|title=Iqbal Theba Joins 'Green Book'; Michael Beach Cast In 'Foster Boy'; Peter Strauss Boards 'Operation Finale'|first=Amanda|last=N'Duka|date=November 30, 2017|work=[[Deadline Hollywood]]|publisher=[[Penske Business Media]]|access-date=August 24, 2018}}</ref><ref name=Scott/>
+
+A clip from the 1959 [[Douglas Sirk]] film ''[[Imitation of Life (1959 film)|Imitation of Life]]'' featuring actress [[Susan Kohner]] is featured near the beginning of this film. Kohner is the mother of this film's director Chris Weitz.<ref>{{cite news |url=https://www.smithsonianmag.com/history/true-story-operation-finale-180970153/ |title=The True Story of "Operation Finale" |date=August 28, 2018 |first=Patrick |last=Sauer |website=[[Smithsonian Magazine]] |access-date=2020-04-10}}</ref>
+
+==Release==
+''Operation Finale'' was originally scheduled to be released on September 14, 2018. However, in July 2018, the film was moved up to August 29, 2018, in the U.S., due to high test screening scores, and to avoid the crowded September field.<ref>{{cite web|url=https://deadline.com/2018/07/oscar-isaac-operation-finale-opening-labor-day-weekend-1202426991/|title=Mossad Spy Thriller 'Operation Finale' Moves Up To Labor Day Weekend|website=[[Deadline Hollywood]] |publisher=[[Penske Business Media]] |date=July 16, 2018 |first=Anthony |last= D'Alessandro |access-date=July 16, 2018}}</ref> The film was released outside of the United States on October 3, 2018, by [[Netflix]] and later added to Netflix US in February 2021.<ref>{{cite web|url=https://www.whats-on-netflix.com/news/operation-finale-coming-to-netflix-us-in-february-2021/|title='Operation Finale' Coming to Netflix US in February 2021|website=What's on Netflix|date=January 24, 2021|access-date=January 24, 2021}}</ref>
+
+The film was released on [[Blu-ray]] and Digital HD on December 4, 2018 by [[Universal Pictures Home Entertainment]].<ref>{{cite web|url=https://www.blu-ray.com/news/?id=24062|title=Operation Finale Blu-ray|via=www.blu-ray.com}}</ref>
+
+==Reception==
+===Box office===
+In the United States, ''Operation Finale'' was projected to gross $8–10 million from 1,810 theaters during its four-day Labor Day opening weekend.<ref name=preview>{{cite web|url=https://variety.com/2018/film/box-office/labor-day-weekend-box-office-crazy-rich-asians-1202918172/|title=Box Office: 'Crazy Rich Asians' Looks to Lead Slow Labor Day Weekend|work=[[Variety (magazine)|Variety]]|first=Rebecca |last=Rubin|date=August 28, 2018|access-date=August 28, 2018}}</ref> The film made $1 million on its first day and $725,891 on its second. It went on to gross $6 million over Friday to Sunday, for a four-day weekend total of $7.8 million, and a six-day total of $9.5 million, finishing fifth at the box office.<ref name=opening>{{cite web|url=https://deadline.com/2018/09/crazy-rich-asians-operation-finale-the-meg-labor-day-weekend-box-office-1202454590/|title='Crazy Rich Asians' Raises Box Office Bank Account To $117M – Labor Day Weekend Recap|website=[[Deadline Hollywood]] |publisher=[[Penske Business Media]] |date=September 2, 2018 |first=Anthony |last= D'Alessandro |access-date=September 2, 2018}}</ref> In its second weekend, the film dropped 50% to $3 million, finishing eighth.<ref>{{cite web |url=https://deadline.com/2018/09/the-nun-weekend-box-office-conjuring-records-peppermint-jennifer-garner-1202459068/|title='The Nun' Hits The Hallelujah With $54M Opening, Best Ever In 'Conjuring' Universe – Sunday AM Update|website=[[Deadline Hollywood]] |publisher=[[Penske Business Media]] |date=September 9, 2018 |first=Anthony |last=D'Alessandro |access-date=September 9, 2018}}</ref>
+
+===Critical response===
+On [[review aggregator]] [[Rotten Tomatoes]], the film holds an approval rating of {{RT data|score}} based on {{RT data|count}} reviews, with an average rating of {{RT data|average}}. The website's critical consensus reads, "''Operation Finale'' is well-intentioned, well-acted, and overall entertaining, even if the depth and complexity of the real-life events depicted can get a little lost in their dramatization."<ref>{{Cite web |title=Operation Finale (2018) |url=https://www.rottentomatoes.com/m/operation_finale |access-date={{RT data|access date}} |website=[[Rotten Tomatoes]] |publisher=[[Fandango Media|Fandango]]}}</ref> On [[Metacritic]], the film has a weighted average score of 58 out of 100, based on 33 critics, indicating "mixed or average reviews".<ref>{{Cite web |title=Operation Finale Reviews |url=https://www.metacritic.com/movie/operation-finale |access-date=September 3, 2018 |work=[[Metacritic]] |publisher=[[CBS Interactive]]}}</ref> Audiences polled by [[CinemaScore]] gave the film an average grade of "A−" on an A+ to F scale, while [[PostTrak]] reported filmgoers gave it an 86% positive score and a 65% "definite recommend".<ref name="opening" />
+
+''[[The New York Times]]''{{'}} [[A. O. Scott]] gave the film a positive review, "It's a story very worth telling, told pretty well, with self-evident virtues and obvious limitations. Viewers who see it out of a sense of duty will find some pleasure in the bargain. Call it the banality of good."<ref name="Scott">{{cite web| last1=Scott |first1=A.O. |author-link=A. O. Scott | title= 'Review: In 'Operation Finale,' the Agonizing Hunt for a Nazi'|url=https://www.nytimes.com/2018/08/28/movies/operation-finale-review-oscar-isaac-ben-kingsley.html/| work= [[The New York Times]]| date=August 28, 2018 |access-date=May 25, 2019}}</ref>
+
+[[CNN]]'s [[Thane Rosenbaum]] calls it "finely directed" and "no ordinary spy thriller", noting that the Israeli operation surely influenced espionage films during the cold war, and considers it surprising that it has received such "scant cinematic attention .. until now".  Rosenbaum notes that by giving a humanized rather than a monstrous portrayal of Eichmann, the film adopts Hannah Arendt's premise of the [[Eichmann in Jerusalem: A Report on the Banality of Evil|banality of evil]].<ref>{{Cite web |last=Rosenbaum |first=Thane |date=2018-08-29 |title='Operation Finale' and Israel's improbable transformation |url=https://www.cnn.com/2018/08/29/opinions/operation-finale-ben-kingsley-adolph-eichmann-on-screen-thane-rosenbaum/index.html |access-date=2022-09-16 |website=CNN |language=en}}</ref>
+
+In his review for ''[[The Hollywood Reporter]]'', John DeFore called the film "a lively historical thriller" and wrote, "Though not likely to enter the pantheon as either a true-life caper (''[[Argo (2012 film)|Argo]]''{{'}}s people-smuggling was more exciting; ''[[Munich (2005 film)|Munich]]''{{'}}s tale of vengeance more affecting) or as a showcase for face-the-past mind games, the drama benefits from a strong cast and can easily replace 1996's ''[[The Man Who Captured Eichmann]]'' as the go-to dramatization of this episode."<ref>{{cite web |last=DeFore |first=John |date=August 22, 2018 |title='Operation Finale': Film Review |url=https://www.hollywoodreporter.com/review/operation-finale-review-1135988 |access-date=August 22, 2018 |website=[[The Hollywood Reporter]]}}</ref>
+
+==See also==
+{{Portal|Argentina|Film|United States}}
+*[[List of American films of 2018]]
+*[[List of Holocaust films]]
+*''[[Eichmann Before Jerusalem]]'', about his life in Argentina
+*''[[Eichmann in Jerusalem]]'', [[Hannah Arendt]]'s account of Eichmann's trial
+*''[[The House on Garibaldi Street]]'', 1979 US made-for-TV film based on Harel's memoir of the operation.
+*''[[The Man Who Captured Eichmann]]'', 1996 US TV movie
+*''[[The Eichmann Show]]'', 2015 BBC TV film on the broadcasting of the Eichmann trial
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Wikiquote}}
+*[https://operationfinalefilm.com/ Official website]
+*{{IMDb title|5208252}}
+*[https://explorethearchive.com/adolf-eichmann-in-my-hands Excerpt from ''Eichmann in My Hands'' by Peter Malkin at The Archive]
+
+{{Chris Weitz}}
+
+[[Category:2018 films]]
+[[Category:2018 historical drama films]]
+[[Category:American courtroom films]]
+[[Category:2010s courtroom films]]
+[[Category:American historical drama films]]
+[[Category:Cultural depictions of Adolf Eichmann]]
+[[Category:Cultural depictions of David Ben-Gurion]]
+[[Category:Drama films based on actual events]]
+[[Category:Films about the capture of Adolf Eichmann]]
+[[Category:Films about Nazi hunters]]
+[[Category:Films directed by Chris Weitz]]
+[[Category:Films scored by Alexandre Desplat]]
+[[Category:Films set in 1944]]
+[[Category:Films set in 1954]]
+[[Category:Films set in 1960]]
+[[Category:Films set in 1962]]
+[[Category:Films set in Buenos Aires]]
+[[Category:Films set in Israel]]
+[[Category:Films shot in Argentina]]
+[[Category:Films shot in Buenos Aires]]
+[[Category:Metro-Goldwyn-Mayer films]]
+[[Category:World War II films based on actual events]]
+[[Category:2018 English-language films]]
+[[Category:2018 American films]]
+[[Category:English-language historical drama films]]
+[[Category:Works by Matthew Orton]]

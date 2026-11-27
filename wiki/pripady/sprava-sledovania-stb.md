@@ -1,0 +1,12 @@
+# Správa sledovania ŠtB (IV. správa SNB)
+
+Medzitým u nás v kap. 23.
+
+- Sledovanie patrilo k najdôležitejším metódam ŠtB; sledovacie útvary k najpočetnejším, v úplnom utajení aj pred ostatnými zložkami. 1964 IV. správa MV, 1969 IV. správa SNB, koniec začiatkom 1990. Úlohou: sledovanie občanov podozrivých z „nepriateľského pomeru“ alebo s kontaktmi na západné veľvyslanectvá a kontrola cudzincov; v polovici 50. rokov časť správy na sledovanie zastupiteľstiev kapitalistických štátov. Príslušníci sami maskovali a upravovali vozidlá (vysielačky). (Bárta, Paměť a dějiny 2/2022 – raw/pramene/clanky/ustr-pd-2-22-s67.txt)
+- Organizácia 1989 (rozkaz náčelníka č. 8 z 20. 1. 1989): 1. odbor – sledovanie vonkajšieho protivníka (najmä „kádroví rozviedčici“ pod diplomatickým krytím, návštevníci veľvyslanectiev, aj praktická príprava príslušníkov rozviedky a kontrarozviedky v obrane proti sledovaniu); 2. odbor – sledovanie zastupiteľských úradov; 3. odbor – vnútorný protivník; 4. odbor – hotely a reštaurácie, vnútorné sledovanie; 5. odbor – technické zabezpečenie. (policie-4-sprava-1988-1990.txt, ustr-pamet-0801-116.txt)
+- 1989 a január 1990: IV. správa sledovala 523 osôb, z toho na objednávku kontrarozviedky (II. správa) 356; najsledovanejší Havel, Uhl, R. Zeman, Šiklová, M. Hájek, J. Hájek, Benda; Dubček (akcia „Eser“) – naposledy 24. 11. 1989 pri prejave na Václavskom námestí. Len proti pracovníkom veľvyslanectva USA v decembri 1989 – 85 sledovacích akcií. (Blažek – Bosák, Paměť a dějiny 1/2008)
+- **Akcia „Alfa 1“:** 27. 12. 1989 objednal zástupca náčelníka II. správy sledovanie bývalého generálneho tajomníka KSČ **Miloša Jakeša** (dôvod: „marenie vyšetrovania“ – dokumentovať styky, adresy a zabrániť odchodu z republiky; vyšetrovanie zásahu na Národnej triede). Sledoval ho 1. odbor, ktorý dovtedy sledoval západných spravodajcov; 27. – 28. 12. nepretržite, 33 príslušníkov, 20 áut, 22 fotografií, 1 videozáznam; „mobilný oporný bod“ – Škoda 1203 priamo v Kozlovskej ulici; technika: 8× FAUN, 7× skrytý fotoaparát. Posledné dva riadky protokolu príkazov „po línii vnútorného protivníka“ – Jakeš a Štěpán. (Blažek – Bosák)
+- Slovensko: v roku 1964 nasadila bratislavská Správa ŠtB dlhodobý odposluch telefónu v byte Gustáva Husáka (podľa správy z 1968). (Blažek – Bosák, pozn. 3)
+- Bez mien radových príslušníkov a spolupracovníkov (rozhodnutie 2026-11-25); Jakeš (zomrel 2020), Husák, Dubček, disidenti – verejné osoby.
+
+Kapitola: [[kapitoly/kap-23-moskovske-pravidla]]

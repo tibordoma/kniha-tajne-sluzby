@@ -1,0 +1,125 @@
+{{Short description|British military intelligence unit of WW2}}
+{{For|the current unit raised in 2010|30 Commando Information Exploitation Group}}
+{{Use dmy dates|date=August 2019}}
+{{Infobox military unit
+|unit_name=30 (Commando) Assault Unit
+|image=
+|image_size=
+|caption=
+|dates=1942–1946
+|country= [[United Kingdom]]
+|branch=Royal Marines, Royal Navy, British Army, RAF,<ref name="nutting"/> and attached civilian specialists.<ref name=kingscollege/>
+|type=[[Commando]]
+|role= Raiding to gather intelligence
+|size=120 all ranks<ref>Ladd, p. 353</ref>
+|command_structure=[[Combined Operations Headquarters|Combined Operations]]
+|garrison=
+|garrison_label=
+|nickname="Red Indians"
+|motto= "Attain by Surprise"
+|colors=
+|colors_label=
+|march=
+|mascot=
+|equipment=
+|equipment_label=
+|battles=[[Second World War]]
+|anniversaries=
+|decorations=
+|battle_honours=
+|disbanded=
+<!-- Commanders -->
+|commander1=
+|commander1_label=
+|commander2=
+|commander2_label=
+|commander3=
+|commander3_label=
+|notable_commanders= [[Lieutenant Commander]] [[Quintin Riley|Quintin Theodore Petroe Molesworth Riley]]<ref name=kingscollege/>
+<!-- Insignia -->
+|identification_symbol=[[File:30 Assault Unit.jpg|150px]]
+|identification_symbol_label=30 Assault Unit Shoulder Insignia
+}}
+
+'''No. 30 Commando''', from 1943 to 1946 known as '''30 Assault Unit''' ("30AU"), was a [[British Commando]] unit during the [[Second World War]], originally formed to gather intelligence.
+
+==History==
+===Formation===
+In March 1942, [[Ian Fleming]] of the [[Naval Intelligence Division (United Kingdom)|Naval Intelligence Division]] proposed the creation of a commando unit to Admiral [[John Henry Godfrey|John Godfrey]], the Director of Naval Intelligence.<ref>{{Cite news |date=March 5, 2013 |title=Ian Fleming's secret memo |work=BBC Magazine |url=https://www.bbc.com/news/magazine-21655967 |access-date=September 9, 2022}}</ref> Fleming noted the objective of the unit would be, "to accompany forward troops when a port or naval installation is being attacked and, if the attack is successful, their duty is to capture documents, cyphers". The concept was based on a similar [[Abwehr]] unit named ''Marine-Einsatz-Kommando Schwarzes Meer'' that had been in existence since 1941.<ref>{{cite book |last1=Kobelt |first1=Hartwig |title=Marine-Einsatz-Kommandos |date=June 2012 |publisher=Helios Verlagsge |location=Germany |isbn=9783869330754 |edition=2012}}</ref>
+
+According to some accounts, the unit was deployed for the first time during the [[Dieppe Raid]] in August 1942, in an unsuccessful attempt to capture an [[Enigma machine]] and related material.<ref>Ogrodnik, Irene. [http://www.globalnews.ca/feature/6442694158/story.html "Breaking German codes real reason for 1942 Dieppe raid: historian."] {{webarchive |url=https://web.archive.org/web/20121024084451/http://www.globalnews.ca/feature/6442694158/story.html |date=24 October 2012 }} ''Global News,'' 9 August 2012. Retrieved: 13 August 2012.</ref> However, the unit's formation was officially authorised in September 1942 and initially named the Special Intelligence Unit. It comprised 33 ([[Royal Marines]]) Troop, 34 ([[British Army|Army]]) Troop, 35 ([[Royal Air Force]]) Troop and 36 ([[Royal Navy]]) Troop, and was tasked to move ahead of advancing Allied forces, to capture enemy codes, documents, equipment and key personnel.<ref name=kingscollege/> 
+
+The unit worked closely with the [[Intelligence Corps (United Kingdom)|Intelligence Corps]]' Field Security sections. Individual troops were present in all operational theatres and usually operated independently, gathering information from captured facilities.<ref name=kingscollege/>
+
+===North Africa and Mediterranean===
+The unit took part in the [[Operation Torch]] landings (November 1942), landing to the west of [[Algiers]] at [[Sidi Ferruch]] on 8 November.<ref name=hain33>Haining, p.33</ref> They had been provided with detailed maps and photographs of the area, and on the outskirts of the city located the Italian naval headquarters. By the following day all the battle orders for the German and Italian fleets, current code books and other documents had been sent back to London.<ref name=hain33/>
+
+Renamed 30 Commando and also known as the Special Engineering Unit,<ref name=kingscollege>{{Cite web|access-date=2 June 2010|publisher=Liddell Hart Centre for Military Archives, [[King's College London]]|title=History of 30 Assault Unit 1942–1946|url=http://www.kcl.ac.uk/lhcma/summary/xh40-001.shtml}}</ref> for most of 1943, the unit, or parts of it, operated in the [[Greek Islands]], [[Norway]], [[Sicily]] ([[Operation Corkscrew|Pantelleria]]) and [[Corsica]].<ref name=kingscollege/> 34 Troop operated mainly in the Italian and Balkan campaigns. They captured the islands of [[Capri]] and [[Ischia]], which was under the sole control of 30 Commando. They then seized the torpedo works at [[Baiae]] and the testing range on the nearby small island of San Martino. Its missions have reportedly remained subject to official secrecy regulations. 
+
+Perhaps the best-known member was [[Johnny Ramensky]], a Lithuanian-Scottish [[safe-cracker]].<ref name="NAS">{{cite web|title=Feature: Gentle Johnny|url=http://www.nas.gov.uk/about/061123.asp|publisher=The National Archives of Scotland|access-date=15 September 2016}}</ref>  These units were normally inserted by parachute behind enemy lines.
+
+===North West Europe===
+In November 1943, the unit returned to Britain to prepare for the Allied invasion of France. It was re-designated 30 Assault Unit (30AU) in December,<ref name=kingscollege/> and re-organised into HQ Troop; A, B and X Troops; a mobile RN signals unit and a RN medical unit (apparently along ''de facto'' [[combined operations]]/joint service lines).
+
+30AU took part in [[D-Day]] and the subsequent [[Normandy Campaign]]. One detachment, code-named ''Pikeforce'', landed on [[Juno Beach]]. Its major task on D-Day was the [[Battle of Douvres Radar Station|capture of a radar station at Douvres-la-Delivrande]], north of Caen (although the defending Germans held out until 17 June).<ref name=kingscollege/> Led by [[Squadron Leader]] David Nutting, a detachment code-named ''Woolforce'' (commanded by Colonel A. R. Wooley), landed at [[Utah Beach]] on D-Day plus 4, tasked with examining suspected German [[V-1 flying bomb|V-1]] missile sites.<ref name="nutting">David C. Nutting (ed.), 2003, ''Attain by Surprise: Capturing Top Secret Intelligence in WW II'' (rev. ed.), David Colver.</ref> 30AU also took part in the [[Battle of Cherbourg|capture of Cherbourg]]. They launched an assault on Octeville – a suburb to the south west of port. This was the location of the Kriegsmarine naval intelligence HQ known as Villa Maurice which the Commandos captured along with 20 officers and 500 men.<ref name=kingscollege/>
+
+During July 30AU made their headquarters at [[Barneville-Carteret|Carteret]] where captured material was studied and the force increased in men and vehicles. In August it advanced with the [[US 3rd Army]] in the [[Operation Cobra|breakout of Normandy]]. 30AU took part in the capture of [[Rennes]], [[Brest, France|Brest]] and [[Nantes]] however captured documents were not of great value there. Their biggest operation however was in the [[Liberation of Paris]] – codenamed ''Woolforce II''.<ref name=kingscollege/> Moving with speed in various scout and armoured cars and having avoided road blocks or major resistance ''Woolforce II'' entered via the [[Porte d'Orléans]] having followed the [[2nd Armored Division (France)|2nd Free French armoured division]]. Avoiding joyous crowds 30AU crossed [[Pont Mirabeau]] and quickly cleared intelligence targets and blew open every safe box they could find. After a brief gunfight, they captured the former headquarters of Admiral [[Karl Dönitz]], the [[Château de la Muette]] 'liberating' 30 tonnes of documents.<ref>{{cite news |last1=Ash |first1=John Garton |title=Bill Day |url=https://www.telegraph.co.uk/news/obituaries/military-obituaries/naval-obituaries/9733321/Bill-Day.html |access-date=20 May 2019 |work=The Daily Telegraph |date=9 December 2012}}</ref> In addition they seized the factory and underground torpedo warehouses at [[Houilles]] and [[Saint-Cloud]]. They managed to secure the acoustic torpedoes – the [[G7es torpedo|T5]] and the experimental T10 as well as extensive technical documentation. When the Germans under [[Dietrich von Choltitz]] announced the capitulation nearly 700 Germans surrendered to 30AU.<ref name="Rankin266">Rankin p 266</ref>
+
+Meanwhile 30AU (sections A and B) also conducted lesser operations in cooperation with French intelligence officers in the [[Toulon]] and [[Strasbourg]] area after they had been liberated. In September 1944, 30AU took part in the capture of Channel coast ports, often using armed [[Willys MB|jeeps]]. The operations carried out by 30AU in the liberation of France and Belgium provided a wealth of intelligence particularly in communications within the German military and within the German Navy. For example, how RAF [[Coastal Command]] could best deal with U-Boats in attacks via the air.<ref name=kingscollege/>
+
+Some 30AU missions in Germany during early 1945 reportedly remain subject to official secrecy.{{citation needed|date=February 2018}} The unit is known to have targeted military scientists,<ref name="Nutting">{{Cite book|last=Nutting|first=David|title=Attain by Surprise|year=2003|publisher=Colver|isbn=0-9526257-2-5}}</ref><ref name="National Archives">{{Cite web |title=Appendix 1 (Part 5): History of 30 Commando (later called 30 Assault Unit and 30 Advanced Unit also known as Special Engineering Unit)|year=1997 |orig-year=1946 (released 1997) |publisher=Admiralty SW|id=ADM&nbsp;223/214|url=http://discovery.nationalarchives.gov.uk/details/r/C4123104}}</ref> sometimes far behind enemy lines. But this is described in detail in Nicholas Rankin's book "Ian Fleming's Commandos", published 2011 (See Further reading below).
+
+According to some sources, the secrecy surrounding 30AU was such that significant German figures, captured behind the lines by field teams from 30AU, were officially reported to have "surrendered" to Allied infantry.<ref name="The Paperclip Conspiracy">{{Cite book|last=Bower|first=Tom|title=The Paperclip Conspiracy|year=1997|publisher=Paladin|isbn=0-586-08686-2}}</ref>{{Page needed|date=September 2010}}
+
+===Pacific===
+A 30AU detachment was sent to the [[Pacific War|Pacific theatre]] in mid-1945, although the [[VJ Day|Japanese surrender]] precluded actual operations. Immediately after the war, however, 30AU was reportedly active in [[Singapore]], [[Indochina]] and [[Hong Kong]].
+
+===Post war===
+30 Assault Unit was officially disbanded in 1946,<ref name=kingscollege/> however in 2010 the Royal Marines formed [[30 Commando Information Exploitation Group]] (30 Cdo IXG RM) which carries on the history of 30 Assault Unit.<ref>{{Cite magazine |title=UK Royal Marines Rename Information Unit |magazine=International Defence Review |publisher=Jane's |location=London |date=June 2010 |page=8 |quote=We are immensely proud to be able to carry on the history of 30 Commando}}</ref>
+
+==In fiction==
+* 30 Assault Unit's commander Ian Fleming based his fictional secret agent character [[James Bond]] on the commando types and their wartime achievements. See also [[Inspirations for James Bond]].
+* The film ''[[Age of Heroes (film)|Age of Heroes]]'' is very loosely based on the real 30 Assault Unit.
+
+==Notable members==
+* [[Patrick Dalzel-Job]], [[British people|British]] Naval Intelligence Officer and [[British Commandos|Commando]]
+* [[Johnny Ramensky]], career criminal and noted safe blower
+* [[Charles Wheeler (journalist)|Sir Charles Wheeler]], broadcaster and journalist
+* [[Ralph Izzard]] OBE, explorer, Naval Intelligence Officer, author
+
+== References ==
+=== Citations ===
+{{Reflist|2}}
+
+=== General and cited references ===
+{{Refbegin}}
+* {{Cite book |last=Chappell |first=Mike |year=1996 |title=Army Commandos 1940–45 |publisher=Osprey Publishing |location=London |isbn=1-85532-579-9}}
+* {{Cite book |last=Haining |first=Peter |year=2007 |title=The Mystery of Rommel's Gold: The Search for the Legendary Nazi Treasure |location=London |publisher=Conway |isbn=978-1-84486-053-1 |oclc=317259576}}
+* {{Cite book |last=Ladd |first=James |year=1980 |title=The Royal Marines 1919–1980 |publisher=Jane's |location=London |isbn=978-0-7106-0011-0}}
+* {{Cite book |last=Moreman |first=Timothy |year=2006 |title=British Commandos 1940–46 |publisher=Osprey Publishing |isbn=1-84176-986-X}}
+* {{Cite book |last=Rankin |first=Nicholas  |year=2011 |title=Ian Fleming's Commandos: The Story of the Legendary 30 Assault Unit |place=London |publisher=Oxford University Press |isbn=978-0-19-978282-6}}
+{{Refend}}
+
+== Further reading ==
+{{Refbegin}}
+* {{Cite book |last=Dalzel-Job |first=Patrick |year=1991 |title=Arctic Snow to Dust of Normandy: The Extraordinary Wartime Exploits of a Naval Special Agent |place=Barnsley, UK |publisher=Pen and Sword Military Books |isbn=1-84415-238-3}}
+* {{Cite book |last=Hampshire |first=A. Cecil |year=1978 |title=The Secret Navies |location=London |publisher=W. Kimber |isbn=0-71830-195-1}}
+* {{Cite book |last=Hugill |first=J. A. C. |year=1946 |title=The Hazard Mesh|url=https://archive.org/details/in.ernet.dli.2015.209759 |location=London |publisher=Hurst & Blackett |oclc=14636090}}
+* {{Cite book |last=Riley |first=J. P. |year=1989 |title=From Pole to Pole |url=https://archive.org/details/frompoletopoleli0000rile |location=Bluntisham, UK |publisher=Bluntisham Books for J. P. Riley |isbn=1-871999-02-2}}
+{{Refend}}
+
+== External links ==
+* [http://30AU.co.uk 30 Commando Assault Unit - Ian Fleming's 'Red Indians' - Literary James Bond's Wartime Unit]
+* [https://globalnews.ca/news/9591437/the-last-commando-turns-100/ Last 30 AU Veteran turns 100]
+
+{{British Commando units of the Second World War|state=collapsed}}
+{{Ian Fleming}}
+
+
+[[Category:Royal Marine formations and units|30]]
+[[Category:Commando units and formations of the United Kingdom|30]]
+[[Category:Ian Fleming]]
+[[Category:Military units and formations established in 1941]]
+[[Category:British organisations established in 1941]]
+[[Category:Military units and formations disestablished in 1946]]
+[[Category:1946 disestablishments in the United Kingdom]]

@@ -1,0 +1,38 @@
+{{Short description|Czechoslovak spy and defector (1928–1989)}}
+'''Josef Frolík''' (September 22, 1928 – May 1989) was a [[Czechoslovakia|Czechoslovak]] [[Espionage|spy]] who, in 1969, defected to the [[United States]] and joined the [[CIA]].
+
+==Childhood==
+Josef Frolík was born in [[Libušín]], Czechoslovakia. He graduated from secondary school at the end of [[World War II]]. After the war he studied at the business academy in [[Slaný]] and worked as an accountant for the state-owned communist newspaper ''[[Rudé právo]]''.<ref>{{cite book|editor1=Richard C. S. Trahair|editor2=Robert L. Miller|title=Encyclopedia of Cold War Espionage, Spies, and Secret Operations|date=2012|publisher=Enigma Books|location=New York|isbn=978-1-929631-75-9|page=104 |url=https://books.google.com/books?id=VNSMrps8mpcC}}</ref>
+
+==Secret Service==
+Whilst serving his mandatory two years service in the [[ČSLA|Czechoslovak People's Army]] Frolík discovered that some officers of the 2nd Infantry Regiment had stolen a small fortune in jewels and paintings. He reported this to the Third Directorate of Counter Intelligence in Prague and was then recruited into the [[StB|State Security]] as a 1st Sergeant in the Finance Directorate. He moved on to counter intelligence and from 1964 to 1966 worked as a spy in London under the guise of a [[diplomat]] in the Czechoslovak [[embassy]]. He was recalled to Czechoslovakia and in 1969 he managed to gather as many state secrets as he could and escaped to the west, defecting to the CIA.
+
+==Emigration==
+After defecting to the West, he wrote a book in which he recalled his life and work for the StB and detailed his defection. The Czechoslovak government sentenced him to death in absentia. In 1987, he was diagnosed with [[cancer]] and died in May 1989.
+
+==References==
+{{Reflist}}
+
+==Sources==
+*{{cite book
+  | last = Frolik
+  | first = Joseph
+  | title = The Frolik Defection - The Memoirs of an Intelligence Agent
+  | publisher = Corgi Books
+  | year = 1975| isbn=0-552-10056-0 }}
+
+==External links==
+* [http://www.cs-magazin.com/2004-07/view.php?article=articles/cs040798.htm Joseph Frolik - Man in the Wrong Place (Czech)]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Frolik, Josef}}
+[[Category:1928 births]]
+[[Category:1989 deaths]]
+[[Category:People from Libušín]]
+[[Category:People of the StB]]
+[[Category:Cold War spies]]
+[[Category:Czechoslovak spies]]
+[[Category:Czechoslovak defectors to the United States]]
+[[Category:Czechoslovak emigrants to the United States]]
+[[Category:People sentenced to death in absentia]]

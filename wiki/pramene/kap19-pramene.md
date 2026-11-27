@@ -1,0 +1,9 @@
+# Pramene ku kap. 19 (Krtkovia)
+
+- **Ames:** Senate Select Committee on Intelligence, _An Assessment of the Aldrich H. Ames Espionage Case and Its Implications for U.S. Intelligence_ (1994) → raw/pramene/usa/ssci-ames-1994.pdf/.txt; wiki-en-Aldrich_Ames (o. i. smrť 5. 1. 2026, 4,6 mil. $, Worthenová a záclony).
+- **Hanssen:** U.S. Department of Justice, Office of the Inspector General, _A Review of the FBI's Performance in Deterring, Detecting, and Investigating the Espionage Activities of Robert Philip Hanssen_ (2003, unclassified executive summary) → raw/pramene/usa/doj-oig-hanssen-2003.*; wiki-en-Robert_Hanssen (Ščerbakov, Patton, odtlačky, Foxstone, „What took you so long?“).
+- **Gordijevskij:** wiki-en-Oleg_Gordievsky; Foy, D. A.: recenzia Macintyre _The Spy and the Traitor_, Studies in Intelligence 63/1 (2019) → raw/pramene/cia/review-spy-and-traitor.*; Guy Kelly, Telegraph 5. 5. 2024 (cez Yahoo) → raw/pramene/clanky/yahoo-telegraph-gordievsky-escape.txt (prebaľovanie nad kufrom, dva vlčiaky); wiki-en-Able_Archer_83.
+- **Penkovskij:** wiki-en-Oleg_Penkovsky, wiki-ru-Пеньковский,_Олег_Владимирович (111 filmov, 5 500 dokumentov, Cvetnoj bulvár, 22 mikrofilmov v bonboniére), wiki-en-Janet_Chisholm (pozor: „odhalil ich Blake“ – chronologicky nesedí, nepoužiť), wiki-en-Greville_Wynne.
+- **Ďalší:** wiki-en-Edward_Lee_Howard, -Dmitri_Polyakov, -Adolf_Tolkachev, -Vitaly_Yurchenko, -The_Cardinal_of_the_Kremlin, -Breach_(2007_film), -The_Courier_(2020_film).
+- **Nepotvrdené (nepoužiť):** čipsy pre psov (len pamäť z Macintyra), presný deň prechodu hranice (CIA recenzia: nedeľa 21. 7. ráno – nesedí s inými prameňmi), Chadwick's.
+- **Obrázky:** 19-01 Penkovskij na súde 1963 (AP, PD-US-no notice), 19-02 Minox (CIA), 19-03 Reagan a Gordijevskij 1987 (PD-USGov), 19-04 tím CIA (PD-USGov), 19-05 Foxstone Park (FBI), 19-09 mapa (nastroje/mapa_ch19_pimlico.py), 19-10/11/12 AI.
