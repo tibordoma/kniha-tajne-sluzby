@@ -52,6 +52,7 @@
 - [[kapitoly/kap-24-spojenie]] – Spojenie (Anschlagovci, číselné stanice, mikrobodky, mŕtve schránky, Jelínek); napísaná, čaká na posúdenie.
 - [[kapitoly/kap-25-masky-a-pasy]] – Masky a pasy (Argo, Mendezovci, Howard, Deň šakala, Dubaj 2010, Herrmann); napísaná 2026-11-27, čaká na posúdenie.
 - [[kapitoly/kap-27-oci-na-oblohe]] – Oči na oblohe (U-2, Powers, Corona, kubánska kríza, Kampiles, Javor, ČSSR a Kuba); napísaná 2026-11-27, čaká na posúdenie.
+- [[kapitoly/kap-28-pod-hladinou]] – Pod hladinou (SOSUS, K-129 a Azorian, Ivy Bells, podmorské káble); plán schválený, rešerš.
 - [[kapitoly/kap-26-ucho-v-stene]] – Ucho v stene (erb s plošticou, Termen, Gunman, Watergate, laser a Lamphone); napísaná mimo poradia, **technický etalón**.
 
 ## Osoby
