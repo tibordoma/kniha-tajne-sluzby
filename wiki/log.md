@@ -270,3 +270,4 @@
 - Rešerš: wiki en (U-2, 1960 U-2 incident, Powers, Corona, Discoverer 14, Cuban Missile Crisis, Anadyr, Heyser, Anderson, NPIC, Brugioni, Lundahl, KH-11, Kampiles, NTM, Treaty on Open Skies, Thirteen Days); Polnar BJMH 2024 (Javor), RFE/RL 2018; CWIHP Bulletin 17/18 (pražské dokumenty: Pavlíček, hlásenia Novotnému, Chruščov – Novotný 30. 10. 1962).
 - ch27.typ (6 podkapitol), 2 mapy (nastroje/mapa_ch27_u2.py, mapa_ch27_kuba.py), main.typ, styl.typ (Honolul). Kniha 451 strán, bez varovaní. Čakajú fotky z Commons.
 - 2026-11-27 kap. 27: doplnených 5 fotografií z Commons od autora (U-2 NASA, Powers, C-119, Bajkonur 1965, San Cristóbal); kniha 455 strán, bez varovaní.
+- 2026-11-27 analýza: porovnanie štýlu hlavného textu (A kap. 1–4, B 7–9, C 19–21, D 24, 25, 27) – [[kontroly/styl-porovnanie-2026-11-27]]; bez rozhodnutí.
