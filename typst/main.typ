@@ -112,6 +112,7 @@
 #part[Remeslo a technika]
 #include "kapitoly/ch22.typ"      // Ako sa verbuje: Dejean, MICE, Walker, Montesová, Vassall, lastovičky, Stonehouse
 #include "kapitoly/ch23.typ"      // Moskovské pravidlá: Petersonová, Trigon, Tolkačov, sledovanie, JIB, IV. správa SNB
+#include "kapitoly/ch24.typ"      // Spojenie: Anschlagovci, číselné stanice, mikrobodky, mŕtve schránky, Jelínek
 #counter(heading).update(25)
 #include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
 

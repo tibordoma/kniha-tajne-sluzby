@@ -252,3 +252,8 @@
 - Rešerš: [[pripady/trigon-1977]], [[pripady/tolkacov-1977-1985]], [[pripady/sprava-sledovania-stb]], [[pojmy/sledovanie]]; pramene CIA (Royden 2003, TRIGON 2016, múzeum), Crypto Museum, ÚSTR, wiki.
 - ch23.typ, mapa 23.1 (nový OSM výrez moskva-zapad), styl.typ (delenie mien Krasnolužsk, Solženicyn, Stonehous…), main.typ. Kniha 413 strán, bez varovaní.
 - 2026-11-27 kap. 23: fotka Krasnolužského mosta 1908 od autora (obr. 23.5); kniha 415 strán.
+
+## [2026-11-27] kapitola | Kap. 24 Spojenie
+- Plán schválený (Anschlagovci a Poeteray menovaní, pri Jelínkovi len ukradnuté meno – rozhodnutia.md). AI 24-10 – 24-12 od autora.
+- Rešerš: [[pripady/anschlagovci-2011]], [[pripady/jelinek-van-haarlem]], [[pojmy/spojenie-agenta]]; pramene wiki (en/de), CIA múzeum (bodec), Royden (SRAC), RFE/RL 2012 (kameň), numbers-stations.com (OLX), ciphermachines (Jelínek, mydlo).
+- ch24.typ (6 podkapitol), ch24-schemy.typ, main.typ, styl.typ (delenie mien). Kniha 425 strán, bez varovaní.
