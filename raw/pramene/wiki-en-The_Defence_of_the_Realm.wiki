@@ -1,0 +1,59 @@
+{{other uses|Defence of the Realm (disambiguation)}}
+{{Use dmy dates|date=April 2024}}
+{{short description|2009 nonfiction book by Christopher Andrew}}
+{{Infobox book
+| name          = The Defence of the Realm
+| original_title =
+| translator    =
+| image         = The Defence of the Realm.jpg
+| image_size    = 150px
+| caption       =
+| author        = [[Christopher Andrew (historian)|Christopher Andrew]]
+| illustrator   =
+| cover_artist  =
+| publication_place = United Kingdom
+| language      = English
+| series        =
+| genre         = [[Non-fiction]]
+| publisher     = [[Allen Lane]]
+| publication_date = 5 October 2009
+| media_type    = Print (hardback)
+| pages         = 1032 pp
+| isbn          = 0-7139-9885-7
+| dewey         =
+| congress      =
+| oclc          =
+| preceded_by   =
+| followed_by   =
+}}
+'''''The Defence of the Realm: The Authorized History of MI5''''', published in the United States as '''''Defend the Realm''''', is an authorised history of the British [[MI5|Security Service]] (MI5), written by historian [[Christopher Andrew (historian)|Christopher Andrew]].  Andrew was commissioned in December 2002 to write the history for MI5's 100th anniversary in 2009. He was given "virtually unrestricted access" to much of MI5's files, and "no restriction" on whatever conclusions he decided to draw from them.<ref>{{Cite web|title=MI5 - The Authorised Centenary History |url=http://www.mi5.gov.uk/output/mi5-the-authorised-centenary-history.html |date=5 October 2009 |accessdate=2010-01-26}}</ref> The book reported, amongst other things, that MI5 kept a file (under a pseudonym) on Prime Minister [[Harold Wilson]] (as revealed by [[Peter Wright (MI5 officer)|Peter Wright]] decades before in ''[[Spycatcher]]''), as well as noting how many of Wilson's MP's were spying for the Soviet bloc.<ref name=BBC>{{Cite news|first=Gordon |last=Corera |title=Book tells of MI5's secret past |url=https://news.bbc.co.uk/2/hi/uk_news/8289897.stm |publisher=[[BBC News]] |date=5 October 2009 |access-date=2010-01-25}}</ref> The book's title was derived from MI5's [[Latin language|Latin]] motto, ''Regnum Defende''.<ref name=BBC/> Historian [[Keith Jeffery (historian)|Keith Jeffery]] was commissioned to write a similar authorised history of the [[Secret Intelligence Service]] (MI6) for release in 2010.<ref>{{Cite news|title=Book to detail top secrets of MI6 |url=https://news.bbc.co.uk/1/hi/northern_ireland/4506052.stm |publisher=[[BBC News]] |date=7 December 2005 |access-date=2010-01-25}}</ref>
+
+==Reception==
+The book received generally positive reviews from major newspapers. ''[[The Daily Telegraph]]'' called it "magisterial, authoritative, balanced, readable ... full of wry humour and with an eye for the absurd",<ref>{{cite web|first=Andrew |last=Lownie |title=The Defence of the Realm: The Authorized History of MI5 by Christopher Andrew: review |url=https://www.telegraph.co.uk/culture/books/6325345/The-Defence-of-the-Realm-The-Authorized-History-of-MI5-by-Christopher-Andrew-review.html |work=[[The Daily Telegraph]] |date=18 October 2009 |accessdate=2010-01-26}}</ref> declaring that "MI5 could not have wanted a better historian than him. This book is unlikely to be surpassed for another 100 years".<ref>{{cite web|first=Simon |last=Heffer |title=The Defence of the Realm: the Authorised History of MI5 by Christopher Andrew |url=https://www.telegraph.co.uk/culture/books/bookreviews/6349017/The-Defence-of-the-Realm-the-Authorised-History-of-MI5-by-Christopher-Andrew.html |work=The Daily Telegraph |date=16 October 2009 |accessdate=2010-01-26}}</ref> More tempered praise came from ''[[The Sunday Times]]'', where [[Max Hastings]] found the account "weighty, measured and compelling", regretting only a bit of occasional overenthusiasm on the part of the author and a lack of reflection on "the relationship between the service, ministers and the public".<ref>{{cite web|first=Max |last=Hastings |title=The Defence of the Realm: The Authorised History of MI5 by Christopher Andrew |url=http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/books/book_reviews/article6866457.ece |work=[[The Sunday Times]] |date=11 October 2009 |accessdate=2010-01-26}}{{dead link|date=September 2024|bot=medic}}{{cbignore|bot=medic}}</ref>
+
+[[Ben Macintyre]] reviewed ''Defend the Realm'' for ''[[The New York Times Book Review]]'', calling it "not only a work of meticulous scholarship but also a series of riveting and true spy stories", though recognising that such an account on a secretive organisation will necessarily be incomplete in certain areas.<ref>{{cite web|first=Ben |last=Macintyre |title=Smiley's People |url=https://www.nytimes.com/2010/01/31/books/review/MacIntyre-t.html |work=[[The New York Times]] |date=29 January 2010 |accessdate=2010-01-29}}</ref> The ''[[Los Angeles Times]]'' found it "as complete and thorough as such a history may be and as engrossing as any spy novel".<ref>{{cite web|first=Tim |last=Rutten |title='Defend the Realm: The Authorized History of MI5' by Christopher Andrew |url=https://www.latimes.com/archives/la-xpm-2009-dec-30-la-et-book30-2009dec30-story.html |work=[[Los Angeles Times]] |date=30 December 2009 |access-date=2010-01-29}}</ref>
+
+The book was criticised in [[Quadrant (magazine)|''Quadrant'' magazine]] in an article by Paul Monk for almost non-existent use of meaningful citation, bias in favour of MI5's "official" line, and for glossing over the issue of whether [[Roger Hollis]] was a Soviet agent.<ref>{{Cite web|url=https://quadrant.org.au/magazine/2010/4/christopher-andrew-and-the-strange-case-of-roger-hollis/|title=Christopher Andrew and the Strange Case of Roger Hollis – Quadrant Online|website=quadrant.org.au}}</ref>
+
+==Editions==
+===United Kingdom===
+* {{cite book |title=The Defence of the Realm: The Authorized History of MI5 |publisher=Allen Lane |year=2009 |isbn=978-0-7139-9885-6 |url-access=registration |url=https://archive.org/details/defenceofrealmau0000andr }} (hardcover)
+* {{cite book|title=The Defence of the Realm: The Authorized History of MI5 |publisher=Penguin |year=2010 |isbn=978-0-14-102330-4}} (paperback)
+
+===United States===
+* {{cite book |title=Defend the Realm: The Authorized History of MI5 |publisher=Knopf |year=2009 |isbn=978-0-307-26363-6 |url-access=registration |url=https://archive.org/details/defendrealmautho00andr }} (hardcover)
+* {{cite book|title=Defend the Realm: The Authorized History of MI5 |publisher=Vintage |year=2010 |isbn=978-0-307-27581-3}} (paperback)
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.theguardian.com/books/audio/2009/oct/22/digested-read-defence-realm Audio summary] by [[John Crace (writer)|John Crace]]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Defence of the Realm, The}}
+[[Category:2009 non-fiction books]]
+[[Category:MI5]]
+[[Category:Books about intelligence agencies]]
+[[Category:History books about the United Kingdom]]

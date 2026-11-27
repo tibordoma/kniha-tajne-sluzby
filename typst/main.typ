@@ -110,6 +110,7 @@
 // poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
 #counter("part").update(4)
 #part[Remeslo a technika]
+#include "kapitoly/ch22.typ"      // Ako sa verbuje: Dejean, MICE, Walker, Montesová, Vassall, lastovičky, Stonehouse
 #counter(heading).update(25)
 #include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
 

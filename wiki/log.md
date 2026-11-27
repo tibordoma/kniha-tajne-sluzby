@@ -240,3 +240,8 @@
 - B1 Ethel Rosenbergová (Lane, Hoover, imunita Ruth Greenglassovej, Vasiljev, Sobell); B2 gardisti a četníci, Pracovná skupina a úplatky; B3 akcia K, prešovský sobor, Gojdič, lustrácie na Slovensku; B4 súkromné osoby bez mien (Koecherova manželka, Hanssenova rodina, Schneider); B5 kap. 21 (scéna, Čo by ste usúdili, Hunt a Semionov, rekapitulácia ponechaná); B6 mosty a úvody bez šablóny; B7 – B13 podľa návrhov (presuny rámčekov, technika, sporné fakty, objektivita, čitateľ, mapy); B15 jazyk. Záhlavia bez zmeny.
 - mapy.py: svetlý lem popisov (HALO), podklad_dobovy; všetky mapy knihy pregenerované. styl.typ: delenie ďalších mien. Nové stránky [[pripady/akcia-k-1950]], doplnky [[pripady/rosenbergovci]], [[pripady/eichmann-slovensko-1942]], [[kapitoly/kap-21-spioni-s-perom]]. Pramene v raw/pramene (Gehlen, Gouzenko, Able Archer, Hunt, Semionov, Fleischmannová, Weissmandl, akcia K, lustračné zákony a ďalšie).
 - Nezmenené: O-31, Č-43, SM-6. Kniha 387 strán, bez varovaní.
+
+## [2026-11-27] kapitola | Kap. 22 Ako sa verbuje
+- Plán schválený (scéna Dejean, Medzitým Stonehouse, Montesová a Lonetree menovaní – rozhodnutia.md). AI 22-10 – 22-12 od autora.
+- Rešerš: [[pripady/dejean-1958]], [[pripady/walker-1967-1985]], [[pripady/vydieranie-kgb]], [[pripady/stonehouse]], [[osoby/montes]], [[pojmy/verbovanie]]; pramene raw/pramene (ru/fr/en wiki, Burkett CIA 2013 v cia-studies-57-1-2013, LRB 2022, denik.cz, echo24, NPR, Hansard 1974).
+- typst/kapitoly/ch22.typ, ch22-schemy.typ (cyklus verbovania), main.typ. Kniha 401 strán, bez varovaní. Fotky Vassalla a Montesovej sa nedali stiahnuť (Commons 429) – zakomentované, čakajú na autora.

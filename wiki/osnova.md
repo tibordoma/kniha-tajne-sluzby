@@ -36,7 +36,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 21. ★ Špióni s perom – Maugham, Fleming, Greene, le Carré, Dahl, Forsyth: spisovatelia, ktorí slúžili ✔ napísaná
 
 ## Časť V – Remeslo a technika
-22. ★ Ako sa verbuje – peniaze, ideológia, vydieranie, ego; „lastovičky“ a Romeo agenti
+22. ★ Ako sa verbuje – peniaze, ideológia, vydieranie, ego; „lastovičky“ a Romeo agenti ✔ napísaná
 23. ★ Moskovské pravidlá – sledovanie a ako sa mu vyhnúť
 24. Spojenie – mŕtve schránky, mikrobodky, dutá minca, číselné stanice ★, jednorazové heslá
 25. ★ Masky a pasy – Tony Mendez, prestrojenie, Argo, falošné doklady (📖 Forsyth: Deň Šakala)

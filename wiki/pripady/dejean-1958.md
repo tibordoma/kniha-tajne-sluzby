@@ -1,0 +1,16 @@
+# Operácia proti veľvyslancovi Dejeanovi (Moskva, 1956 – 1963)
+
+Najznámejšia „lastovičia“ pasca KGB; scéna kap. 22.
+
+- **Maurice Dejean** (1899 – 1982), francúzsky veľvyslanec v Moskve od decembra 1955 do 1964 (8 rokov), predtým v Tokiu (1950 – 1953); de Gaullov druh z vojny; zástanca francúzsko-sovietskeho priateľstva („línia Dejean“). Manželka Marie-Claire (rod. Giry, sobáš 1953). (wiki-fr-Maurice_Dejean)
+- Plán zostavil šéf 2. hlavnej správy KGB (kontrarozviedka) **Oleg Gribanov**; operácia „Galant“ (podľa iných údajov „Maurice“). Podľa Washington Post (1987) asi 200 zúčastnených, z toho okolo 100 dôstojníkov a technikov a desiatky ľudí z kultúry. (wiki-ru-Грибанов)
+- Gribanov hral úradníka Rady ministrov **„Gorbunova“**, jeho „manželku“ majorka KGB Vera Andrejevová; Dejeana s ním zoznámil spisovateľ **Sergej Michalkov** (autor textu sovietskej hymny), stretnutia aj na Michalkovovej chate v Nikolinej Gore a na „chate Gorbunovcov“ (požičaná chata predsedu KGB Serova). (wiki-ru-Грибанов, wiki-ru-Кронберг)
+- Najprv Lidija Chovanská (rozvedená, hovorila po francúzsky), potom herečka **Larisa Kronbergová (Sobolevská)** (1929 – 2017), absolventka VGIK, Mosfilm, cena za najlepší ženský herecký výkon v Cannes 1955 (Veľká rodina). Legenda: manžel geológ je väčšinu roka na výpravách. (wiki-en-Sexpionage, wiki-en-Larisa_Kronberg, wiki-ru-Кронберг)
+- **Leto 1958:** počas schôdzky vtrhli do bytu dvaja agenti KGB oblečení ako geológovia (topánky, ruksaky): „Miša“ ako manžel a plukovník KGB Kunavin ako jeho „priateľ“; Dejeana zbili, Kronbergová dostala facky a kričala „Prestaňte! Zabijete ho! Je to francúzsky veľvyslanec.“ Dejean sa obrátil o pomoc na „Gorbunova“, ten škandál „utíšil“. KGB nič hneď nežiadala, chcela mať páku a vplyv. Pokusy zviesť Marie-Claire neuspeli. (wiki-ru-Кронберг, wiki-ru-Грибанов, wiki-en-Sexpionage)
+- Kronbergová dostala zlaté švajčiarske hodinky s diamantmi, moskovskú „propisku“ a izbu. Neskôr dlhý vzťah so šachistom Michailom Talom. (wiki-ru-Кронберг)
+- **Jurij Krotkov** (1917 – 1981), scenárista a agent KGB, vyhľadával pre operáciu herečky (sľuboval role, peniaze, šaty); mal zviesť Dejeanovu manželku. Prebehol v Londýne v septembri 1963 (fr wiki 2. 9., en wiki 13. 9. – dátum neuvádzať presne), pocit viny za samovraždu francúzskeho leteckého atašé plk. **Louisa Guibauda** (zastrelil sa, keď mu KGB ukázala fotografie z pomeru s Ruskou a dala na výber: škandál, alebo spolupráca). (wiki-en-Yuri_Krotkov, wiki-en-Sexpionage, wiki-fr-Maurice_Dejean)
+- Krotkov pred americkým Kongresom: Dejean bol v pasci, ale **nebol spolupracovníkom KGB**. Opačná téza (T. Wolton) je veľmi sporná. (wiki-fr-Maurice_Dejean)
+- De Gaulle ho odvolal; podľa pobočníka (Peyrefitte, C'était de Gaulle) ho prijal na pár sekúnd: „Alors, Dejean, on aime les femmes?“ (A tak, Dejean, máme radi ženy?) a nepodal mu ruku; inde citované „Alors, Dejean, on couche?“. 14. 1. 1964 de Gaulle Peyrefittovi: „Ešte trochu a zbierky našich telegramov by šli do Kremľa.“ Priateľstvo však neprerušil. (wiki-fr-Maurice_Dejean)
+- Dejean po odchode do penzie dál obhajoval priateľstvo s ZSSR, v predsedníctve Association France-URSS 1973 až do smrti.
+
+Kapitola: [[kapitoly/kap-22-ako-sa-verbuje]]
