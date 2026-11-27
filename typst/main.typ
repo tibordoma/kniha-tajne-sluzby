@@ -113,6 +113,7 @@
 #include "kapitoly/ch22.typ"      // Ako sa verbuje: Dejean, MICE, Walker, Montesová, Vassall, lastovičky, Stonehouse
 #include "kapitoly/ch23.typ"      // Moskovské pravidlá: Petersonová, Trigon, Tolkačov, sledovanie, JIB, IV. správa SNB
 #include "kapitoly/ch24.typ"      // Spojenie: Anschlagovci, číselné stanice, mikrobodky, mŕtve schránky, Jelínek
+#include "kapitoly/ch25.typ"      // Masky a pasy: Argo, Mendezovci, Howard, Deň šakala, Dubaj 2010
 #counter(heading).update(25)
 #include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
 

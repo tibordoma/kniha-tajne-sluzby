@@ -258,3 +258,8 @@
 - Rešerš: [[pripady/anschlagovci-2011]], [[pripady/jelinek-van-haarlem]], [[pojmy/spojenie-agenta]]; pramene wiki (en/de), CIA múzeum (bodec), Royden (SRAC), RFE/RL 2012 (kameň), numbers-stations.com (OLX), ciphermachines (Jelínek, mydlo).
 - ch24.typ (6 podkapitol), ch24-schemy.typ, main.typ, styl.typ (delenie mien). Kniha 425 strán, bez varovaní.
 - 2026-11-27 kap. 24: fotky mikrobodiek v obálke (NSA) a bodca (CIA) od autora; kniha 425 strán.
+
+## [2026-11-27] kapitola | Kap. 25 Masky a pasy
+- Plán schválený (Medzitým variant A – Herrmann a operácia Pokrok namiesto nedoložených dokladov ŠtB; v Dubaji bez mien z pasov, obeť menovaná – rozhodnutia.md). AI 25-10 – 25-12 od autora (25-10 preklep „CONTROAL“, 25-12 chybný čas → požiadané o pregenerovanie).
+- Rešerš: [[pripady/argo-1980]], [[pojmy/krytie-a-doklady]]; Mendez (Studies 1999/2000), Robarge (2013), wiki en (Canadian Caper, Jonna Mendez, Howard, Day of the Jackal, al-Mabhouh), CSMonitor 1980, Seznam Zprávy 2025 (Walker).
+- ch25.typ (6 podkapitol), main.typ, styl.typ (delenie mien). Kniha 437 strán, bez varovaní.

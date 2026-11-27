@@ -39,7 +39,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 22. ★ Ako sa verbuje – peniaze, ideológia, vydieranie, ego; „lastovičky“ a Romeo agenti ✔ napísaná
 23. ★ Moskovské pravidlá – sledovanie a ako sa mu vyhnúť ✔ napísaná
 24. Spojenie – mŕtve schránky, mikrobodky, dutá minca, číselné stanice ★, jednorazové heslá ✔ napísaná
-25. ★ Masky a pasy – Tony Mendez, prestrojenie, Argo, falošné doklady (📖 Forsyth: Deň Šakala)
+25. ★ Masky a pasy – Tony Mendez, prestrojenie, Argo, falošné doklady (📖 Forsyth: Deň Šakala) ✔ napísaná
 26. Ucho v stene – erb s plošticou, prešpikovaná budova veľvyslanectva, Watergate ★, laser na okne a žiarovka ✔ napísaná mimo poradia (technický etalón po kontrole)
 27. Oči na oblohe – U-2, Corona, Kubánska kríza
 28. Pod hladinou – SOSUS ★, Ivy Bells, projekt Azorian (📖 Clancy: Hon na Červený október)

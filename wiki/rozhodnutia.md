@@ -73,3 +73,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-27 – Kap. 22: scéna Dejean (Moskva 1958); Medzitým u nás = John Stonehouse a československá rozviedka (oficiálne dejiny MI5, nesúdený); Anu Montesovú a Claytona Lonetreeho menovať (žijúci, súdne odsúdení). – Autor rozhodol.
 - 2026-11-27 – Kap. 23: Marthu Petersonovú (žijúca, nesúdená, príbeh sama zverejnila) menovať; dôstojníka CIA zatknutého v Moskve v roku 1985 pri Tolkačovovi nemenovať. – Autor rozhodol.
 - 2026-11-27 – Kap. 24: Andreasa a Heidrun Anschlagovcov a Raymonda Poeteraya menovať (žijúci, súdne odsúdení), ich dcéru nie; pri Václavovi Jelínkovi uviesť len ukradnuté meno Erwin van Haarlem, matku skutočného Erwina nemenovať. – Autor rozhodol.
+- 2026-11-27 – Kap. 25: Medzitým u nás o ilegáloch s cudzou identitou (variant A); v Dubaji neuvádzať mená z pasov podozrivých (patria nevinným ľuďom), obeť al-Mabhúha menovať. – Autor rozhodol.
