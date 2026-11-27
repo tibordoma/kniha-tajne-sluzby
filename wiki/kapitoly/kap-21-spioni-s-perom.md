@@ -32,3 +32,4 @@ AI (3): 21-10 hranica NDR (scéna, Forsyth), 21-11 Greene u Philbyho v Moskve, 2
 - Scéna sa končí odovzdaním balíčka na toaletách Albertina; popis k nej priznáva, že návrat z Drážďan nepoznáme. Rámček Čo by ste usúdili sa pýta, čo smie bývalý dôstojník použiť zo svojej práce.
 - Nový odsek o E. Howardovi Huntovi (CIA 1949 – 1970, Guatemala 1954, vyše 70 kníh, Watergate) a Julianovi Semionovovi (Andropov koncom 60. rokov, rozhovor 1968, archívy KGB, _Sedemnásť zastavení jari_ za necelé dva týždne). Pramene: wiki-en-E._Howard_Hunt, wiki-en-Julian_Semyonov, wiki-en-Seventeen_Moments_of_Spring.
 - Most končí vymenovaním motívov („peniazmi, presvedčením, strachom alebo lichôtkou“); rekapitulácia ponechaná podľa autora. Obr. 21.5 (Greene u Philbyho) presunutý pred rámček Náš človek v Havane, aby nezaplával do podkapitoly o le Carrém.
+- 2026-11-27: ľahká štylistická redakcia podľa [[kontroly/plan-redakcie-cast4-2026-11-27]] (posudky troch čitateľov).

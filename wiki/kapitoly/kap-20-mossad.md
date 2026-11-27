@@ -27,3 +27,4 @@ Prvky: mapa 20.1, 3 AI, 4 fotky (preukaz Klementa z Mercedes-Benz, Malkinove ruk
 Odsúdení v Lillehammeri menovaní (rozhodnutie autora): Rafaelová, Gehmer, Ært, Gladnikoffová, Steinberg.
 Overené a opravené: kvety k výročiu svadby vypustené (len „oslava“); „Rozhodnutie padlo“ → identifikácia; tím prevažne Šin Bet len pri chytaní; Globkeho komentár k rasovým zákonom vypustený; „náhoda“ s oslavami → načasovanie; rezolúcia BR OSN podľa zdroja; Stangnethová namiesto citátu zo Sassenových nahrávok; počet požadovaných väzňov (stovky); Zuajtir bez „dvoch mužov v chodbe“; Lillehammer bez majstrovstiev a olympiády; pamätník v olympijskom parku vypustený; Eichmann v Bratislave 1942 vypustený (len vo vyhľadávaní); typ lietadla a Dakar vypustené.
 Most von → kap. 21: autori, ktorí slúžili v tajných službách (Forsyth, Spielberg ako odrazový mostík).
+- 2026-11-27: ľahká štylistická redakcia podľa [[kontroly/plan-redakcie-cast4-2026-11-27]] (posudky troch čitateľov).

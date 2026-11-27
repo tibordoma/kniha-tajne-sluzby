@@ -275,3 +275,4 @@
 - 2026-11-27 kap. 20 pilot: posudky troch čitateľov (slovakistka, redaktor, čitateľ); verzia 2 zapracúva zhodné pripomienky (+2,5 % slov, priem. veta 17,1); metóda doplnená v pláne.
 - 2026-11-27 redakcia kap. 17 a 21: posudky troch čitateľov, verzia 2 (otázka v kap. 21 zrušená, vrátené „z New Yorku“ a „vraj“, vypustené štyri opakované morálky) – [[kontroly/redakcia-ch17-ch21-pred-po]].
 - 2026-11-27 redakcia kap. 18 a 14: posudky troch čitateľov, verzia 2 – [[kontroly/redakcia-ch18-ch14-pred-po]].
+- 2026-11-27 redakcia kap. 16 a 19: posudky troch čitateľov, verzia 2 – [[kontroly/redakcia-ch16-ch19-pred-po]]. Štylistická redakcia Časti IV (kap. 14, 16 – 21) ukončená, súhrn v pláne.
