@@ -264,3 +264,8 @@
 - Rešerš: [[pripady/argo-1980]], [[pojmy/krytie-a-doklady]]; Mendez (Studies 1999/2000), Robarge (2013), wiki en (Canadian Caper, Jonna Mendez, Howard, Day of the Jackal, al-Mabhouh), CSMonitor 1980, Seznam Zprávy 2025 (Walker).
 - ch25.typ (6 podkapitol), main.typ, styl.typ (delenie mien). Kniha 437 strán, bez varovaní.
 - 2026-11-27 kap. 25: nové AI 25-10 (opravený nápis) a 25-12 (čas 19. 1. 15.05) od autora; popisy upravené. Autor nechce deliť kap. 19 a 23.
+
+## [2026-11-27] kapitola | Kap. 27 Oči na oblohe
+- Plán schválený (scéna A – Powers; výnimočne dva rámčeky Medzitým u nás – rozhodnutia.md). AI 27-10 – 27-12 od autora (27-11: výhľad na Kapitol nepotvrdený, v popise nespomínaný).
+- Rešerš: wiki en (U-2, 1960 U-2 incident, Powers, Corona, Discoverer 14, Cuban Missile Crisis, Anadyr, Heyser, Anderson, NPIC, Brugioni, Lundahl, KH-11, Kampiles, NTM, Treaty on Open Skies, Thirteen Days); Polnar BJMH 2024 (Javor), RFE/RL 2018; CWIHP Bulletin 17/18 (pražské dokumenty: Pavlíček, hlásenia Novotnému, Chruščov – Novotný 30. 10. 1962).
+- ch27.typ (6 podkapitol), 2 mapy (nastroje/mapa_ch27_u2.py, mapa_ch27_kuba.py), main.typ, styl.typ (Honolul). Kniha 451 strán, bez varovaní. Čakajú fotky z Commons.

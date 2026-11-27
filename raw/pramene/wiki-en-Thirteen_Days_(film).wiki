@@ -1,0 +1,183 @@
+{{Short description|2000 US film directed by Roger Donaldson}}
+{{Use American English|date=January 2025}}
+{{Use mdy dates|date=October 2016}}
+{{Infobox film
+| name           = Thirteen Days
+| image          = Thirteen days poster.jpg
+| caption        = Theatrical release poster
+| director       = [[Roger Donaldson]]
+| producer       = {{Plainlist|
+* [[Armyan Bernstein]]
+* [[Peter Almond]]
+* [[Kevin Costner]]
+}}
+| writer         = [[David Self]]
+| based_on       = {{based on|''The Kennedy Tapes: Inside the White House During the Cuban Missile Crisis''|[[Ernest R. May]]<br />and [[Philip D. Zelikow]]}}
+| starring       = {{Plainlist|
+* Kevin Costner
+* [[Bruce Greenwood]]
+* [[Steven Culp]]
+* [[Dylan Baker]]
+}}
+| music          = [[Trevor Jones (composer)|Trevor Jones]]
+| cinematography = [[Andrzej Bartkowiak]]
+| editing        = [[Conrad Buff IV|Conrad Buff]]
+| studio         = [[Beacon Pictures]]
+| distributor    = [[New Line Cinema]] (United States and Canada)<br>[[Buena Vista International|Buena Vista Film Sales]] (International)<ref name="Groves">{{cite web|title=BVI axing film sales division|website=[[Variety (magazine)|Variety]]|first=Don|last=Groves|date=19 September 2000|access-date=4 October 2021|url=https://variety.com/2000/biz/news/bvi-axing-film-sales-division-1117786576/}}</ref>
+| released       = {{Film date|2000|12|19|premiere|2001|01|12|United States}}
+| runtime        = 145 minutes<!--Theatrical runtime: 145:19--><ref>{{cite web | url=http://www.bbfc.co.uk/releases/thirteen-days-2001-2 | archive-url=https://web.archive.org/web/20161012224606/http://www.bbfc.co.uk/releases/thirteen-days-2001-2 | url-status=dead | archive-date=October 12, 2016 | title=''Thirteen Days'' (12) | work=[[British Board of Film Classification]] | date=December 13, 2001 | access-date=October 12, 2016}}</ref>
+| country        = United States
+| language       = English<br>Russian<br>Spanish<br>Romanian
+| budget         = $80 million<ref name="mojo" />
+| gross          = $66.6 million<ref name="mojo" />
+}}
+
+'''''Thirteen Days''''' is a 2000 American [[Historical drama|historical]] [[political film|political]] [[thriller film]] directed by [[Roger Donaldson]]. It dramatizes the [[Cuban Missile Crisis]] of 1962, seen from the perspective of the [[United States|American]] political leadership. [[Kevin Costner]] stars as top [[White House]] assistant [[Kenneth O'Donnell|Kenneth P. O'Donnell]], with [[Bruce Greenwood]] featured as President [[John F. Kennedy]], [[Steven Culp]] as [[Attorney General of the United States|Attorney General]] [[Robert F. Kennedy]] and [[Dylan Baker]] as [[United States Secretary of Defense|Secretary of Defense]] [[Robert McNamara]].
+
+While the film carries the same title as the 1969 book ''[[Thirteen Days (book)|Thirteen Days]]'' by former attorney general [[Robert F. Kennedy]], it is in fact based on the 1997 book ''The Kennedy Tapes: Inside the White House During the Cuban Missile Crisis'' by [[Ernest R. May]] and [[Philip D. Zelikow]]. It is the second docudrama made about the crisis, the first being 1974's ''[[The Missiles of October]]'', which was based on Kennedy's book. The 2000 film contains some newly declassified information not available to the earlier production, but takes greater dramatic license, particularly in its choice of O'Donnell as protagonist. ''Thirteen Days'' premiered on December 19, 2000, before being released by [[New Line Cinema]] in the United States on January 12, 2001, with [[Buena Vista International|Buena Vista Film Sales]] releasing in other territories. The film received generally positive reviews from critics who praised the screenplay and performances of the cast but was a [[box-office bomb]], grossing $66.6 million against its $80 million budget.
+
+==Plot==
+In October 1962, [[Lockheed U-2|U-2]] aerial surveillance photos reveal that the [[Soviet Union]] is placing [[intermediate-range ballistic missile]]s carrying [[nuclear weapon]]s in Cuba. [[President of the United States|U.S. president]] [[John F. Kennedy]] and his advisers must come up with a plan to prevent their activation. Kennedy wants to show that the United States will not allow a missile threat. The [[Joint Chiefs of Staff]] advise military strikes against the missile sites followed by an invasion of Cuba. Kennedy is reluctant to this because it would likely cause the Soviets to invade [[West Berlin]], which could lead to an all-out war. Kennedy sees an analogy to the events that started [[World War I]], where the tactics of both sides' commanders had not evolved since the previous war and were obsolete, only this time nuclear weapons are involved. War appears to be almost inevitable.
+
+The [[Presidency of John F. Kennedy|Kennedy administration]] tries to find a solution that will remove the missiles but avoid an act of war. They reject a blockade, as this is formally regarded as an act of war, and settle on what they publicly describe as a [[blockade|quarantine]]. They announce that the U.S. naval forces will stop all ships entering Cuban waters and inspect them to verify they are not carrying weapons. The Soviet Union sends mixed messages in response. Off the shores of Cuba, the Soviet ships turn back from the quarantine lines. Spy plane pictures continue to be ordered, but one of Kennedy's top advisers, [[Kenneth O'Donnell]], calls the pilots to ensure they do not report that they were shot at or fired upon, because if they were, the country would be forced to retaliate under the [[rules of engagement]].
+
+[[John A. Scali]], a reporter with [[ABC News (United States)|ABC News]], is contacted by Soviet "emissary" [[Alexander Feklisov|Aleksandr Fomin]], and through this back-channel communication method the Soviets offer to remove the missiles in exchange for public assurances that the U.S. will never invade Cuba. A long message in the same tone as the informal communication from Fomin, apparently written personally by Soviet [[Premier of the Soviet Union|Premier]] [[Nikita Khrushchev]], is received. This is followed by a second, more hard line cable in which the Soviets offer a deal involving U.S. removal of its [[PGM-19 Jupiter|Jupiter]] missiles from Turkey. The Kennedy administration interprets the second as a response from the Soviet [[Politburo of the Communist Party of the Soviet Union|Politburo]], and decides to ignore it and respond to the message assumed to be from Khrushchev. There are several mis-steps during the crisis: the defense readiness level of [[Strategic Air Command]] (SAC) is raised to [[DEFCON|DEFCON 2]] (one step shy of maximum readiness for imminent war), without informing Kennedy; a U.S. nuclear weapon test proceeds ([[Operation Fishbowl#Bluegill Triple Prime|Bluegill Triple Prime]]) and a routine test launch of a U.S. offensive missile is also carried out without the President's knowledge.
+
+In a bid for time while under pressure from the military for an immediate strike, President Kennedy authorizes attacks on the missile sites and an invasion of Cuba, to commence the following Monday. An Air Force U-2 reconnaissance plane is sent over Cuba to gather intelligence for the attack, but is shot down, killing the pilot [[Rudolf Anderson]]. After much deliberation with the [[EXCOMM|Executive Committee of the National Security Council]], Kennedy makes a final attempt to avoid a war by sending his brother [[Robert F. Kennedy|Robert]] to meet with Soviet ambassador [[Anatoly Dobrynin]] on Friday night. Bobby reiterates the demand that the Soviets remove their missiles from Cuba, and in return promises not to invade or assist in the invasion of Cuba. Dobrynin insists that the U.S. must also remove all Jupiter missiles from Turkey, on the border of the Soviet Union. Bobby says that a ''[[quid pro quo]]'' is not possible, but in exchange for Khrushchev removing the missiles from Cuba, there will be a secret understanding that the U.S. will remove all of its "obsolete" missiles from Turkey within six months as part of a pre-scheduled plan. The Soviets announce on Sunday that they will remove their missiles from Cuba, averting a war that could have escalated to the use of nuclear weapons. President Kennedy later dictates a letter of condolence to the family of the reconnaissance pilot Anderson.
+
+==Cast==
+{{div col}}
+* [[Kevin Costner]] as Special Assistant to the President [[Kenneth O'Donnell]]
+* [[Bruce Greenwood]] as President [[John F. Kennedy]]
+* [[Steven Culp]] as Attorney General [[Robert F. Kennedy]]
+* [[Dylan Baker]] as Secretary of Defense [[Robert McNamara]]
+* [[Michael Fairman]] as United States Ambassador to the United Nations [[Adlai Stevenson II]]
+* Henry Strozier as Secretary of State [[Dean Rusk]]
+* [[Frank Wood (actor)|Frank Wood]] as National Security Advisor [[McGeorge Bundy]]
+* [[Kevin Conway (actor)|Kevin Conway]] as Chief of Staff of the USAF, General [[Curtis LeMay]]
+* [[Tim Kelleher (actor)|Tim Kelleher]] as White House Counsel [[Ted Sorensen]]
+* [[Len Cariou]] as Former Secretary of State [[Dean Acheson]]
+* [[Bill Smitrovich]] as Chairman of the Joint Chiefs of Staff General [[Maxwell Taylor]]
+* [[Dakin Matthews]] as [[Arthur C. Lundahl]]
+* Madison Mason as Chief of Naval Operations Admiral [[George Whelan Anderson Jr.]]
+* [[Christopher Lawford]] as RF-8 Crusader pilot, Commander [[William Ecker]]
+** Lawford, son of [[Peter Lawford]] and [[Patricia Kennedy Lawford]], was a nephew to President Kennedy and Robert Kennedy
+* [[Ed Lauter]] as deputy director of the CIA Lieutenant General [[Marshall Carter]]
+* [[Elya Baskin]] as [[Anatoly Dobrynin]], Ambassador of the Soviet Union to the United States
+* Boris Krutonog as [[Alexander Feklisov]] (a.k.a. Alexander Fomin), [[KGB]] spy
+* [[Peter White (actor)|Peter White]] as Director of the Central Intelligence Agency [[John McCone]]
+* [[James Karen]] as [[George Ball (diplomat)|George Ball]]
+* [[Tim Jerome]] as Journalist
+* [[Olek Krupa]] as Soviet Foreign Minister [[Andrei Gromyko]]
+* [[Lucinda Jenney]] as Helen O'Donnell, wife to [[Kenneth O'Donnell]]
+* [[Oleg Vidov]] as [[Valerian Zorin]], Soviet Ambassador to the United Nations
+* Daniel Vergara as Secretary General of the Organization of American States [[José Antonio Mora]]
+* [[Jack Blessing]] as [[ABC News (United States)|ABC News]] correspondent [[John A. Scali]]
+* [[Pramod Kumar]] as United Nations Secretary General [[U Thant]]
+* [[Charles Esten]] as [[Lockheed U-2|U-2]] pilot Major [[Rudolf Anderson]]
+* [[Stephanie Romanov]] as First Lady [[Jacqueline Kennedy Onassis|Jacqueline Kennedy]]
+* [[Jack McGee (actor)|Jack McGee]] as [[Richard J. Daley]], Mayor of Chicago
+* Janet Coleman as [[Evelyn Lincoln]], President Kennedy's Secretary
+* [[Tom Everett]] as [[Walter Sheridan]], Special assistant to President Kennedy
+* [[John Aylward]] as [[Orvil Dryfoos]], publisher of ''[[The New York Times]]''
+* Larry Strauss as Treasury Secretary [[C. Douglas Dillon]]
+* [[Alex Veadov]] as Radio Room Operator #3
+* Walter Adrian as Vice President [[Lyndon B. Johnson]]
+* [[Kelly Connell]] as Press Secretary [[Pierre Salinger]]
+* [[Dan Ziskie]] as General Commander of the Tactical Air Command [[Walter C. Sweeney Jr.|Walter 'Cam' Sweeney]]
+* [[Caitlin Wachs]] as Kathy O'Donnell
+* [[Jon Foster]] as Kenny O'Donnell Jr.
+* Marya Kazakova as Soviet Woman
+{{div col end}}
+
+==Production==
+The film was co-produced by several studios, including [[New Line Cinema]], [[Kevin Costner]]'s Tig Productions and [[Armyan Bernstein]]'s [[Beacon Pictures]]. Several directors had been involved at various points. [[Steven Spielberg]] and [[Lawrence Kasdan]] expressed interest, while [[Francis Ford Coppola]] and [[Martin Campbell]] had been in discussions to direct. Coppola later passed to peruse ''[[Megalopolis (film)|Megalopolis]]'' instead after seeing an early screening of ''[[Star Wars: Episode I - The Phantom Menace]]''. [[Phil Alden Robinson]] had been attached, but left due to creative differences. [[Roger Donaldson]] officially signed on in May 1999. Production began on September 20, 1999.<ref>{{cite web |url= https://variety.com/1998/film/news/robinson-may-take-13-reins-1117481497/|title= Robinson may take '13' reins|date= October 16, 1998|access-date= June 6, 2025|first= Chris|last= Petrikin|work= Variety}}</ref><ref>{{cite web |url= https://variety.com/1999/film/news/beacon-costner-eye-coppola-for-days-1117491540/|title= Beacon, Costner eye Coppola for 'Days'|date= February 22, 1999|access-date= June 6, 2025|first= Michael|last= Fleming|work= Variety}}</ref><ref>{{cite web |url= https://variety.com/1999/voices/columns/ryan-s-hope-prod-n-reins-script-self-service-1117492782/|title= Ryan's hope: prod'n reins; script Self service|date= March 29, 1999|access-date= June 6, 2025|work= Variety}}</ref><ref>{{cite web |url= https://variety.com/1999/film/news/donaldson-nears-beacon-s-13-1117502384/|title= Donaldson nears Beacon's '13'|date= May 24, 1999|access-date= June 6, 2025|first= Michael|last= Fleming|work= Variety}}</ref><ref>{{cite web | title=Francis Ford Coppola (13 DAYS and MEGALOPOLIS) News! | url=http://www.aintitcool.com/node/3361 }}</ref>
+
+The [[United States Department of Defense|Department of Defense]] co-operated to some extent by allowing the producers to film on several bases. To keep the film "in period," filming took place on ships from the time of the crisis that still existed in the active fleet ({{Ship|USS|Enterprise|CVN-65|6}}) and ships that are preserved as museums ({{USS|Joseph P. Kennedy, Jr.}}). Aircraft (both a preserved [[Vought F-8 Crusader|F-8 Crusader]] and [[Lockheed U-2]] spyplane were featured) that still exist from the period were refurbished to appear operational as well. The RF-8 Crusader (and an F-5) and the scenes of Cuba were shot in the Philippines. The air base scene was taken at [[Clark Air Base]], Philippines, a former American facility, which substituted for [[Naval Air Station Key West|NAS Key West]], Florida, where the actual RF-8As of Light Photographic Squadron SIX TWO ([[VFP-62]]) launched from on their Cuban overflight missions. At the time of the shooting, the F-8 was still in the inventory of the [[Philippine Air Force]] but was no longer operational. The F-5 was retired in 2005.{{Citation needed|date=August 2024}}
+
+The Department of Defense attempted to get the film to change its portrayal of the US military, which they believed portrayed it in a negative light. When the producers refused, military assistance was denied to the production.<ref>{{cite book |title=A Companion to the War Film |date=2016 |publisher=Wiley |page=256}}</ref> As a result, the studio was forced to utilize broken-down aircraft from the Philippines which dated to the relevant historical era. The aircraft were painted and attached to trucks which pulled them along in order to make it look like they still functioned.<ref>{{cite book |last1=Robb |first1=David L. |title=Operation Hollywood : how the Pentagon shapes and censors the movies |date=2004 |publisher=Prometheus Books |page=55}}</ref>
+
+==Distribution==
+[[Universal Pictures]] had been the initial domestic distributor, as they had a first-look deal with Beacon, but they dropped the film due to budgetary concerns. Several other studios offered to pick up the film, with [[Sony Pictures]] winning out due to the positive relationship the producers had working on ''[[Air Force One (film)|Air Force One]]''. However, Sony bailed out when there was no director set. Universal had a chance to buy the film back but chose not to. [[New Line Cinema]] officially picked up domestic distribution rights in March 1999.<ref>{{cite web |url= https://variety.com/1998/voices/columns/clooney-exits-early-u-turns-out-13-days-1117489516/|title= Clooney exits early; U turns out '13 Days'|date= December 16, 1998|access-date= June 6, 2025|first= Michael|last= Fleming|work= Variety}}</ref><ref>{{cite web |url= https://variety.com/1999/film/news/sony-solves-crisis-for-13-days-1117489930/|title= Sony solves crisis for '13 Days'|date= January 5, 1999|access-date= June 6, 2025|first= Michael|last= Fleming|work= Variety}}</ref><ref>{{cite web |url= https://variety.com/1999/voices/columns/nl-eyes-13-days-rodman-has-doctors-appt-1117492576/|title= NL eyes '13 Days'; Rodman has 'Doctors' appt.|date= March 22, 1999|access-date= June 6, 2025|work= Variety}}</ref> Canadian distribution was handled by [[Alliance Atlantis]], while [[Walt Disney Studios Motion Pictures|Buena Vista International]]'s Buena Vista Film Sales handled the international sales of the film, with BVI self-distributing in the United Kingdom.<ref name="Groves"/>
+
+The film was screened for then President [[George W. Bush]] in the White House. Bush invited Senator [[Ted Kennedy]], brother of [[John F. Kennedy|John]] and [[Robert F. Kennedy]], to the showing.<ref>{{cite book |last1=Mann |first1=James |title=George W. Bush |date=2015 |publisher=Henry Holt and Company |page=51}}</ref> Costner offered to screen the film for U.S. soldiers stationed at [[Ramstein Air Base]] in Germany, but this offer was rejected as the military was unhappy with its portrayal in the film.<ref>{{cite book |last1=Robb |first1=David L. |title=Operation Hollywood : how the Pentagon shapes and censors the movies |date=2004 |publisher=Prometheus Books |page=56}}</ref>
+
+==Reception==
+===Box office===
+The film was given a limited theatrical release on Christmas Day 2000, and a wide release on January 12, 2001, with a staggered release to various countries throughout most of the year. The film grossed $66,579,890 worldwide against a production budget of $80 million.<ref name="mojo">{{cite web|title=Thirteen Days|url=http://www.boxofficemojo.com/movies/?id=thirteendays.htm|publisher=Box Office Mojo|access-date=5 December 2011}}</ref>
+
+===Critical response===
+[[Rotten Tomatoes]] reports that 83% of 124 critics have given the film positive reviews, with an average rating of 7.2/10. The website's consensus states: "''Thirteen Days'' offers a compelling look at the [[Cuban Missile Crisis]], and its talented cast deftly portrays the real-life people who were involved."<ref>{{cite web|title=Thirteen Days|url=http://www.rottentomatoes.com/m/thirteen_days/|access-date=February 8, 2022|publisher=[[Rotten Tomatoes]]}}</ref> [[Metacritic]], which assigns a rating out of 100 to reviews from mainstream film critics, gives ''Thirteen Days'' a score of 67, based on 31 reviews, indicating "generally favorable reviews".<ref>{{cite web|url=https://www.metacritic.com/movie/thirteen-days|title=Thirteen Days Review|publisher=Metacritic|access-date=July 12, 2020}}</ref> Audiences surveyed by [[CinemaScore]] gave the film an average grade of "A−" on an A+ to F scale.<ref>{{cite web|url=https://www.cinemascore.com|title=CinemaScore|access-date=12 July 2020}}</ref>
+
+[[Roger Ebert]] of the ''[[Chicago Sun-Times]]'' gave ''Thirteen Days'' a rating of 3 stars out of 4, and said "The movie's taut, flat style is appropriate for a story that is more about facts and speculation than about action. Kennedy and his advisers study high-altitude photos and intelligence reports, and wonder if [[Nikita Khrushchev|Khrushchev]]'s word can be trusted. Everything depends on what they decide. The movie shows men in unknotted ties and shirt-sleeves, grasping coffee cups or whiskey glasses and trying to sound rational while they are at some level terrified...[T]hings might not have happened exactly like this, but it sure did feel like they did."<ref>{{cite web | date = January 12, 2001 | author = Roger Ebert | author-link = Roger Ebert | url = http://www.rogerebert.com/reviews/thirteen-days-2001 | title = Thirteen Days Movie Review & Film Summary }}</ref>
+
+===Political response===
+Some former [[Presidency of John F. Kennedy|Kennedy administration]] officials and contemporary historians, including [[Arthur Schlesinger Jr.]], Special Counsel [[Ted Sorensen]] and Secretary of Defense [[Robert McNamara]], criticized the film for the depiction of Special Assistant [[Kenneth O'Donnell]] (Costner) as chief motivator of Kennedy ([[Bruce Greenwood]]) and others during the crisis.<ref name=ChronicleReview>{{cite news|last = Nelson| first = Michael| title = 'Thirteen Days' Doesn't Add Up| volume =[[The Chronicle Review]]| pages = B15  | newspaper =Chronicle of Higher Education| date = February 2, 2001| url =http://historymatters.gmu.edu/d/5428|access-date=December 1, 2013}}</ref> Prior to seeing the movie, McNamara reacted to the premise in a ''[[PBS NewsHour]]'' interview: "For God's sakes, Kenny O'Donnell didn't have any role whatsoever in the missile crisis; he was a political appointment secretary to the President; that's absurd".<ref name=PBSNewsHour>[[McNamara, Robert]] (March 2001). https://web.archive.org/web/20010905114944/http://www.pbs.org/newshour/forum/february01/thirteendays3.html "Online NewsHour Forum: Thirteen Days". ''[[PBS NewsHour]]''. [[PBS]]. Retrieved December 1, 2013.</ref>
+
+According to McNamara, the duties performed by O'Donnell in the film were closer to the role Sorensen played during the actual crisis: "It was not Kenny O'Donnell who pulled us all together—it was Ted Sorensen." After seeing the movie, McNamara remarked that while he still thought the filmmakers took some creative liberties with certain characters, he ultimately thought that it was a reasonable historical portrayal of the crisis: "I think it's an absolutely fascinating portrayal and a very constructive and responsible portrayal of a very, very serious crisis not only in the history of this nation but in the history of the world".<ref name="PBSNewsHour"/>
+
+Kenny O'Donnell's son, the venture capitalist Kevin O'Donnell, bought back controlling interest in the production company Beacon Pictures in 1999 alongside earlier founder Armyan Bernstein. Kevin O'Donnell and Beacon Pictures have denied any undue influence on the screenplay portrayals of the released ''Thirteen Days'' the next year.<ref>{{cite web | url=https://www.rogerebert.com/reviews/thirteen-days-2001 | title=Thirteen Days movie review & film summary (2001) &#124; Roger Ebert }}</ref><ref>{{cite web | url=https://archive.seattletimes.com/archive/?date=20010204&slug=odonnell | title='Thirteen Days' embellishes crisis roles &#124; the Seattle Times }}</ref>
+
+Costner traveled to Cuba in 2001 to screen the film for [[Fidel Castro]], saying at a press conference, "It was an experience of a lifetime to sit only a few feet away from him and watch him relive an experience he lived as a very young man."<ref name="Waxman 2016">{{cite web | last=Waxman | first=Sharon | title=Fidel Castro Death: 9 Hollywood Stars Seduced by Cuban Leader | website=TheWrap | date=2016-11-26 | url=https://www.thewrap.com/fidel-castro-death-9-hollywood-stars-seduced/ | access-date=2018-06-12}}</ref>
+
+==Home media==
+The [[DVD]] and [[VHS]] was released on July 10, 2001. The DVD release marked the debut for [[New Line Home Entertainment]]'s [[Infinifilm]] label.<ref>{{cite magazine |last1=Fitzpatrick |first1=Eileen |title=New Line Adds Historical Perspective to Infinifilm Edition of 'Thirteen Days' DVD |magazine=Billboard |date=26 May 2001 |page=57 |url=https://books.google.com/books?id=jhMEAAAAMBAJ&q=new+line+infinifilm&pg=PA57 |publisher=Nielsen Business Media, Inc. |language=en}}</ref>
+
+==See also==
+* [[Cultural depictions of John F. Kennedy]]
+* [[Robert F. Kennedy in media]]
+* [[Vought F-8 Crusader]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Wikiquote}}
+* {{IMDb title|0146309}}
+* [https://prospect.org/features/thirteen-days-145-minutes/ ''Thirteen Days in 145 minutes''] &ndash; commentary by Ernest R. May, Harvard professor who wrote the book on which it was based, on the accuracy of the movie
+* [http://www.tysto.com/special/movies.htm#thirteendays ''White House Museum''] - How accurate was the movie recreation of the architecture and floor plan of the actual White House (review)
+*  [https://www.washingtonpost.com/arts-entertainment/2020/01/23/34-best-political-movies-ever-made/ "The 34 best political movies ever made"], [[Ann Hornaday]], ''The Washington Post'' Jan. 23, 2020), ranked #18
+
+{{Roger Donaldson}}
+{{Kevin Costner}}
+{{Cold War}}
+{{John F. Kennedy}}
+{{Robert F. Kennedy}}
+
+[[Category:2000 drama films]]
+[[Category:2000 American films]]
+[[Category:2000 English-language films]]
+[[Category:2000s Romanian-language films]]
+[[Category:2000 Russian-language films]]
+[[Category:American docudrama films]]
+[[Category:2000s docudrama films]]
+[[Category:American political thriller films]]
+[[Category:Beacon Pictures films]]
+[[Category:Cold War films]]
+[[Category:Cultural depictions of Jacqueline Kennedy Onassis]]
+[[Category:Cultural depictions of John F. Kennedy]]
+[[Category:Cultural depictions of Lyndon B. Johnson]]
+[[Category:Cultural depictions of Robert F. Kennedy]]
+[[Category:Drama films based on actual events]]
+[[Category:Films about John F. Kennedy]]
+[[Category:Films about nuclear war and weapons]]
+[[Category:Films about presidents of the United States]]
+[[Category:Films about Robert F. Kennedy]]
+[[Category:Films about the Cuban Missile Crisis]]
+[[Category:Films based on non-fiction books]]
+[[Category:Films directed by Roger Donaldson]]
+[[Category:Films distributed by Disney]]
+[[Category:Films produced by Armyan Bernstein]]
+[[Category:Films scored by Trevor Jones]]
+[[Category:Films set in 1962]]
+[[Category:Films set in the 1960s]]
+[[Category:Films set in Connecticut]]
+[[Category:Films set in Cuba]]
+[[Category:Films set in Florida]]
+[[Category:Films set in the White House]]
+[[Category:Films set in Washington, D.C.]]
+[[Category:Films shot in the Philippines]]
+[[Category:Films shot in Washington, D.C.]]
+[[Category:New Line Cinema films]]
+[[Category:Buena Vista International films]]
+[[Category:Cultural depictions of Robert McNamara]]

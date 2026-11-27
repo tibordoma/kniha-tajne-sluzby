@@ -1,0 +1,65 @@
+{{Infobox military person
+| honorific_prefix   =
+| name               = Richard S. Heyser
+| honorific_suffix   = 
+| native_name        = 
+| native_name_lang   = 
+| image              = LeMay Cuban Missile Crisis.jpg
+| image_size         = 
+| alt                = 
+| caption            = Heyser (3rd from left) with General [[Curtis E. LeMay]] and President [[John F. Kennedy]].
+| birth_date         = {{Birth date|1927|04|03}}
+| death_date         = {{Death date and age|2008|10|06|1927|04|03}}
+| birth_place        = [[Apalachicola, Florida]], U.S.
+| death_place        = [[Port St. Joe, Florida]], U.S.
+| burial_place       = 
+| burial_coordinates = <!-- {{Coord|LAT|LONG|display=inline,title}} -->
+| nickname           = 
+| birth_name         = 
+| allegiance         = {{flagu|United States}}
+| branch             = [[United States Air Force]]
+| service_years      = 1944–1974
+| rank               = Lieutenant colonel
+| service_number     = 
+| units              = 
+| commands           = 
+| battles            = 
+| battles_label      = 
+| awards             = <!-- {{plainlist |}} -->
+| relatives          = 
+| other_work         = 
+| signature          = 
+| website            = <!-- {{URL|example.com}} --> 
+}}
+
+'''Richard S. Heyser''' (3 April 1927 – 6 October 2008), [[Lieutenant colonel (United States)|Lieutenant Colonel]], [[USAF]] (Retired), was a pilot in the [[United States Air Force]] whose photographs while flying the [[Lockheed U-2]] revealed [[Soviet Union|Soviet]] [[medium-range ballistic missile]]s in [[Cuba]], precipitating the [[Cuban Missile Crisis]] in October 1962. He joined the [[United States Army Air Forces]] in 1944 and flew combat missions in both the [[Korean War]] and the [[Vietnam War]].
+
+== Early life and career ==
+Heyser, a native of [[Apalachicola, Florida]], joined the [[United States Army Air Forces]] in 1944, at the age of 17, after watching World War II pilots training at nearby [[Tyndall Field]]. His father was a [[United States Coast Guard Auxiliary]] aviator. Following the war, Heyser graduated from what would become [[Florida State University]].<ref name="Washington Post Obituary">Obituary, {{cite news|url=https://www.washingtonpost.com/wp-dyn/content/article/2008/10/12/AR2008101202008.html|date=13 October 2008|title=Pilot Richard S. Heyser, 81; Took Missile Crisis Photos|newspaper=Washington Post|location=Washington, D.C.}}</ref>
+
+He began USAF pilot training in 1952, flying combat missions during both the [[Korean War]] and two combat deployments during the [[Vietnam War]]. In the late 1950s into the 1960s, he flew [[Lockheed U-2]]s with the [[4080th Strategic Reconnaissance Wing]], first qualifying on the U-2 on 19 February 1957, the 50th pilot to check out on the spy plane.<ref>{{cite web|url=http://www.u2sr71patches.co.uk/flightnamesu2.htm|archive-url=https://web.archive.org/web/20130812165100/http://u2sr71patches.co.uk/flightnamesu2.htm|archive-date=12 August 2013|title=U-2 DRAGON LADY pilots|author=Buddy L. Brown|website=u2sr71patches.co.uk}}</ref>
+
+==Cuban Missile Crisis==
+Early Sunday morning, 14 October 1962, then-Major Heyser climbed into [[CIA]] U-2F, Article 342, (the second [[Lockheed U-2|U-2]], modified for in-flight refueling), hastily repainted as 'USAF 66675', at [[Edwards Air Force Base]], California, where he had just undergone qualification on the type, and departed on a Cuban overflight, Mission 3101, dubbed Brass Knob.<ref>Pocock, Chris, "50 Years of the U-2: The Complete Illustrated History of the 'Dragon Lady' ", Schiffer Publishing, Ltd., Atglen, Pennsylvania, Library of Congress card number 2005927577, {{ISBN|0-7643-2346-6}}, pages 166-167, 406.</ref>
+
+"He met the sun over the [[Gulf of Mexico]], and flew over the [[Yucatán Channel]] before turning north to penetrate denied territory. The weather was roughly as forecast: 25% cloud cover. He was flying the maximum altitude profile, and by this time the U-2F had reached 72,500 feet. There was no contrail. Heyser switched on the camera and did his stuff. He was over the island for less than seven minutes, but his potential exposure to the two [[Surface-to-air missile]] sites was over 12 minutes. Heyser had been briefed to scan the driftsight for Cuban fighters or, worse still, an [[SA-2]] heading his way. If so, he was briefed to turn sharply towards it, and then away from it, in an S-pattern that would hopefully break the missile radar's lock. But there was no opposition from Cuba's air defenses. Heyser coasted-out and headed for [[McCoy Air Force Base]], Florida. He landed there at 0920 EST after exactly seven hours in the air."<ref>Pocock, Chris, "50 Years of the U-2: The Complete Illustrated History of the 'Dragon Lady' ", Schiffer Publishing, Ltd., Atglen, Pennsylvania, Library of Congress card number 2005927577, {{ISBN|0-7643-2346-6}}, page 167.</ref>
+
+The film was immediately flown to Washington, D.C. to the [[National Geospatial-Intelligence Agency|National Photographic Intelligence Center]] for processing, with the first images trucked under armed guard where analysts at NPIC identified [[R-12 Dvina|SS-4]] missile transporters by noon. This, and other evidence on the films, set in motion the [[Cuban Missile Crisis]].<ref>Pocock, Chris, "50 Years of the U-2: The Complete Illustrated History of the 'Dragon Lady' ", Schiffer Publishing, Ltd., Atglen, Pennsylvania, Library of Congress card number 2005927577, {{ISBN|0-7643-2346-6}}, pages 167-168.</ref> On 22 October, President [[John F. Kennedy]] announced that Colonel Heyser's photographs proved the Soviet Union was building secret sites for nuclear missiles only 90 miles from [[Key West]]. The crisis ended after [[Soviet Premier]] [[Nikita Khrushchev]] ordered the missiles withdrawn from Cuba.<ref name="General Aviation News"/>
+
+Lieutenant Colonel Heyser said, in a 2005 interview with the [[Associated Press]], that nobody was more relieved than he that the crisis ended peacefully, and that he had no desire to go down in history as the man who started World War III.<ref name="General Aviation News"/> "I kind of felt like I was going to be looked at as the one who started the whole thing", Heyser said. "I wasn't anxious to have that reputation."<ref name="Washington Post Obituary"/>
+
+== Later life ==
+Heyser retired from the Air Force in 1974 after 30 years of service and returned to Apalachicola. He died at a nursing home in [[Port St. Joe, Florida]],<ref name="Washington Post Obituary"/> near his home in Apalachicola, on 6 October 2008 at age 81.<ref name="General Aviation News">{{cite news|url=http://www.generalaviationnews.com/2008/10/16/richard-s-heyser-dies/|title=Richard S. Heyser dies|first=Janice|last=Wood|date=16 October 2008|work=General Aviation News}}</ref> He had suffered a series of strokes in the years before his death.<ref name="Washington Post Obituary"/>
+
+==References==
+{{reflist}}
+
+{{DEFAULTSORT:Heyser, Richard S.}}
+[[Category:1927 births]]
+[[Category:2008 deaths]]
+[[Category:American aviators]]
+[[Category:United States Air Force officers]]
+[[Category:Cuban Missile Crisis]]
+[[Category:People from Apalachicola, Florida]]
+[[Category:Florida State University alumni]]
+[[Category:Western spies against the Eastern Bloc]]

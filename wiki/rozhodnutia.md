@@ -75,3 +75,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-27 – Kap. 24: Andreasa a Heidrun Anschlagovcov a Raymonda Poeteraya menovať (žijúci, súdne odsúdení), ich dcéru nie; pri Václavovi Jelínkovi uviesť len ukradnuté meno Erwin van Haarlem, matku skutočného Erwina nemenovať. – Autor rozhodol.
 - 2026-11-27 – Kap. 25: Medzitým u nás o ilegáloch s cudzou identitou (variant A); v Dubaji neuvádzať mená z pasov podozrivých (patria nevinným ľuďom), obeť al-Mabhúha menovať. – Autor rozhodol.
 - 2026-11-27 – Kapitoly s 4 podkapitolami (kap. 19, 23) nedeliť ďalej; počet podkapitol sa riadi látkou. – Autor rozhodol.
+- 2026-11-27 – Kap. 27: úvodná scéna Powers 1. 5. 1960; výnimočne dva rámčeky Medzitým u nás (objekty Javor; ČSSR a Kuba 1962). – Autor rozhodol.

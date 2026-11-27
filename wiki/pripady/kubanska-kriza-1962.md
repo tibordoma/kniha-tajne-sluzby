@@ -1,0 +1,14 @@
+# Kubánska kríza 1962 – fotoprieskum
+
+Pramene: wiki-en-Cuban_Missile_Crisis, wiki-en-Operation_Anadyr, wiki-en-Richard_S._Heyser, wiki-en-Rudolf_Anderson, wiki-en-National_Photographic_Interpretation_Center, wiki-en-Dino_Brugioni, wiki-en-Arthur_C._Lundahl, wiki-en-National_technical_means_of_verification.
+- Operácia Anadyr (plán schválený 4. a 7. 7. 1962), maskirovka: plány písané rukou; vojaci dostali lyžiarske topánky a kožuchy, aby si mysleli, že idú na sever; raketoví špecialisti ako „operátori strojov a poľnohospodári“; Birjuzov Chruščovovi: rakety ukryjú palmy. 43 000 vojakov. Prvé R-12 v noci 8. 9.
+- Rakety: R-12/SS-4 ~2 000 km, R-14/SS-5 ~4 500 km; 9 stanovíšť (6 + 3); plán 40 odpaľovacích zariadení.
+- Hlásenia z ostrova: stovky do Miami, väčšinou nepoužiteľné; päť opisovalo dlhé zakryté valce na nákladiakoch, ktoré v mestách nevedeli zabočiť bez cúvania.
+- August: U-2 našli rampy SA-2 na 8 miestach; McCone (10. 8.): protilietadlové rakety majú zmysel len na ochranu balistických. 30. 8. U-2 omylom nad Sachalinom, 9. 9. stratený taiwanský U-2 nad Čínou → 10. 9. obmedzenie letov → „Photo Gap“ (5 týždňov). Corona 1. 10. – oblačnosť.
+- Sept.: analytici DIA si všimli, že rampy SAM na Kube sú rozmiestnené ako v ZSSR okolo základní ICBM → lety obnovené, prevzalo letectvo (lietadlá CIA prefarbené).
+- **14. 10. 1962** (nedeľa): mjr. Richard Heyser, U-2F (Article 342 ako „USAF 66675“), misia 3101, z Edwards cez Yucatánsky prieliv; 72 500 stôp, nad ostrovom menej ako 7 minút; 928 snímok; pristál o 9.20 na McCoy (Orlando) po 7 hodinách. Heyser 2005: nechcel byť ten, kto začal 3. svetovú vojnu.
+- **15. 10.** NPIC (riaditeľ Arthur Lundahl; Dino Brugioni; od 1956 v opustenom autosalóne vo Washingtone) identifikoval SS-4 – aj vďaka Penkovského technickým údajom (kap. 19). Bundy čakal do rána; **16. 10.** ráno Kennedymu; Lundahl: „Som si tým taký istý, pán prezident, ako si môžeme byť istí čímkoľvek vo fotointerpretácii.“ Kennedy: „Dobre.“ Fotky analyzovali nepretržite, aj nízke snímky námorníctva (RF-8A Crusader, VFP-62 z Key West). „Kratológia“ – rozpoznávanie zbraní podľa debien.
+- 22. 10. Kennedyho prejav; 25. 10. Stevenson ukázal snímky v Bezpečnostnej rade (Le Monde najprv pochyboval o pravosti, po návšteve dôstojníka CIA uznal).
+- **27. 10.** mjr. Rudolf Anderson, U-2F 56-6676, zostrelený nad Banes (S-75, na rozkaz dvoch sovietskych generálov bez Plijeva); jediná bojová obeť; posmrtne prvý Air Force Cross. Nízke prelety Crusaderov ostreľované. 28. 10. Chruščov ustúpil.
+- Film Trinásť dní (2000, Roger Donaldson; Costner ako Kenneth O'Donnell): podľa The Kennedy Tapes; McNamara a Sorensen: O'Donnellova úloha zveličená (v skutočnosti Sorensen); McNamara inak „zodpovedné“ zobrazenie; vo filme O'Donnell nahovára pilotov, aby nehlásili paľbu.
+Kapitola: [[kapitoly/kap-27-oci-na-oblohe]]

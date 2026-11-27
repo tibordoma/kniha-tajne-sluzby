@@ -116,6 +116,7 @@
 #include "kapitoly/ch25.typ"      // Masky a pasy: Argo, Mendezovci, Howard, Deň šakala, Dubaj 2010
 #counter(heading).update(25)
 #include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
+#include "kapitoly/ch27.typ"      // Oči na oblohe: U-2, Powers, Corona, kubánska kríza, Javor
 
 #show: appendix
 

@@ -1,0 +1,51 @@
+{{Short description|CIA Agent (born 1954)}}
+{{Use American English|date=October 2026}}
+{{Use mdy dates|date=October 2026}}
+{{Infobox person
+| name        = William Kampiles
+| birth_date  = {{Birth date and age|1954|12|21}} 
+| birth_place = 
+| death_date  = 
+| death_place = 
+| other_names = Vasili, Billy
+| known_for   = Cold War - Stole a top-secret American [[KH-11]] spy satellite manual and sold it to the Soviets.
+| occupation  = [[Central Intelligence Agency|CIA]] Clerk
+}}
+
+'''William Peter Kampiles'''  (born December 21, 1954) is a former United States [[Central Intelligence Agency]] (CIA) employee during the [[Cold War]] known for selling a top secret [[KH-11 Kennen|KH-11 spy satellite]] manual in 1977.
+
+== Early life ==
+Born to Greek parents, Kampiles grew up in Hegewisch, on the far south side of Chicago.<ref name=":1">{{Cite book |url=https://books.google.com/books?id=TIe7CQAAQBAJ&q=greek+parents&pg=PA54 |title=Inside the FBI |last=Tully |first=Andrew |date=May 29, 2015 |publisher=eNet Press |isbn=9781618867292 |page=54}}</ref> Kampiles' family was poor and lived in a small rental apartment. His father died in 1964, when Kampiles was nine.<ref name=":1" /> He attended college with a state grant from his father's social security benefit, by working at the college cafeteria, and his mother's salary from working at the south side Ford factory in the cafeteria.<ref name=":1" />
+
+== Career ==
+While attending [[Indiana University]], he was recruited by the CIA in 1977.<ref name="WP">{{cite news |url=https://www.washingtonpost.com/archive/politics/1985/07/21/william-kampiles/4cf16676-e49d-4582-9590-cc4d1f20c3c5/ |title=William Kampiles |date=July 21, 1985 |access-date=May 14, 2021 |newspaper=[[The Washington Post]] |issn=0190-8286}}</ref> He found his job, routing message traffic, to be boring, and quit after a year when a transfer failed. His friend [[George Joannides]] later testified that Kampiles had wanted to work in the covert section of the CIA, but would need to undertake the necessary training.<ref name="NYT">{{cite web |url=https://www.nytimes.com/1978/11/09/archives/alleged-espionage-by-exus-agent-cited-at-trial-six-counts-of.html |title=Alleged Espionage by Ex‐U.S. Agent Cited at Trial |date=November 9, 1978 |access-date=May 14, 2021 |work=[[The New York Times]] |issn=0362-4331}}</ref> Upon quitting, he stole a top-secret [[KH-11]] [[spy satellite]] manual from CIA headquarters in 1977 for monetary gain,<ref name="WP"/> with the intention of becoming a [[double agent]].<ref name="Trib">{{cite web |last=O'Brien |first=John |url=https://www.chicagotribune.com/news/ct-xpm-1995-12-31-9512310159-story.html |title=A stint in spying, years in prison |date=December 31, 1995 |access-date=May 14, 2021 |work=[[Chicago Tribune]] |issn=1085-6706}}</ref>
+
+=== Espionage and prison ===
+In January 1978, Kampiles surprised his friends by flying unexpectedly to [[Athens]], Greece,<ref name="Trib"/> in the middle of winter which was highly uncommon, instead of summer as most Greek-Americans did. He walked into the Soviet Embassy there, asking to speak to an agent to sell the top secret KH-11 manual. He was given $3,000 by a Soviet KGB agent named Michael,<ref name="WP"/> given a camera, and instructions to gather and bring back more secrets.<ref name="NYT"/> Afterwards, Kampiles contacted a Greek-American CIA agent about his contact with a Soviet agent and told him what he had done, in the hope of being rewarded with a position as a CIA spy.<ref name="Trib"/> The case was passed off to another Greek-American, experienced senior research analyst Vivian Psachos, who realized the story Kampiles gave was not true.<ref>{{cite web |last=O'Sullivan |first=Patricia |url=https://archive.boston.com/news/globe/obituaries/articles/2005/09/05/vivian_psachos_73_analyst_for_cia_helped_catch_a_spy/ |title=Vivian Psachos, 73; analyst for CIA helped catch a spy |date=September 5, 2005 |access-date=May 14, 2021 |work=[[Boston.com]] |publisher=[[The Boston Globe]] |issn=0743-1791}}</ref> FBI agents arrested Kampiles at home in [[Munster, Indiana]] on August 18.<ref name="NYT"/><ref name="Trib"/>
+
+On November 17, 1978, a jury found Kampiles guilty of six counts of espionage, 40 years each, totalling 240 years. On December 22, one day after his 24th birthday, Kampiles was sentenced to a total of 40 years imprisonment, and later sent to a federal prison in Wisconsin. It was there that he met Jimmy Baker who was serving his federal sentence, and another inmate, a judge from New York who befriended him and referred his case to a Loyola University Law professor who helped reduce his prison sentence to 18 years. Kampiles was released on December 16, 1996, after serving 18 years.<ref>{{cite web |last=O'Brien |first=John |url=https://www.chicagotribune.com/news/ct-xpm-1996-04-08-9604080177-story.html |title=Spy sees cell door opening |date=April 8, 1996 |access-date=May 14, 2021 |work=[[Chicago Tribune]] |issn=1085-6706}}</ref>
+
+==See also==
+*[[Samuel Loring Morison]] - An intelligence analyst who provided KH-11 photographs to the ''[[Jane's Fighting Ships]]'' publication and was convicted of espionage.
+*[[James Hall III]] – An Army [[warrant officer]] and intelligence analyst in Germany who sold eavesdropping and code secrets to East Germany and the Soviet Union from 1983 to 1988.
+*[[George Trofimoff]] – a then retired Army Reserve colonel, who was charged in June 2000 with spying for the [[KGB]] and the [[Foreign Intelligence Service (Russia)|Russian Foreign Intelligence Service]] (or [[Foreign Intelligence Service (Russia)|SVR]]) for over 25 years.
+*[[John Anthony Walker]] – An American communications specialist who was convicted of spying
+*[[Aldrich Ames]] - an ex-CIA agent convicted of spying for Russia
+*[[Noshir Gowadia]] - an ex-employee of Northrop who sold classified [[B-2 Spirit|B-2 stealth technology]] to China
+*[[List of American spies]]
+
+==References==
+{{Reflist|2}}
+
+== External links ==
+* [https://www.bop.gov/inmateloc/ Federal Bureau of Prison Inmate Locator]
+
+{{National Reconnaissance Office}}
+
+{{DEFAULTSORT:Kampiles, William}}
+[[Category:Living people]]
+[[Category:1955 births]]
+[[Category:American people convicted of spying for the Soviet Union]]
+[[Category:CIA agents convicted of crimes]]
+[[Category:1978 in politics]]
+[[Category:People convicted under the Espionage Act of 1917]]
