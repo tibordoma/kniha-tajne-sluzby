@@ -279,3 +279,4 @@
 - 2026-11-27 rozhodnutia.md: zrušený zápis o nemenení začiatkov viet pri redakcii (autor: ako trvalé pravidlo by mohol neskôr škodiť).
 - 2026-11-27 kap. 28: plán schválený (scéna A, bez Medzitým, konkrétne prípady káblov); AI 28-10 – 28-12 od autora.
 - 2026-11-27 osnova: nová kap. 38 Ukrajina (Pavučina ako ústredný príbeh), Čo príde → kap. 39; AI 28-10 Glomar prijatá.
+- 2026-11-27 kap. 28 napísaná: rešerš (Azorian, SOSUS, Ivy Bells, Pelton, Toshiba, Nord Stream k 27. 11. 2026, Balticconnector, Yi Peng 3, Eagle S), stránky [[technika/sosus]], [[pripady/k-129-azorian]], [[pripady/ivy-bells]], [[pripady/nord-stream-2022]], [[pripady/baltske-kable]], tri mapy; kontrola drift a opakovaní; kniha 471 strán bez varovaní.

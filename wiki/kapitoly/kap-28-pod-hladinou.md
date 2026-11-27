@@ -1,6 +1,6 @@
 # Kapitola 28 – Pod hladinou: SOSUS, Ivy Bells a projekt Azorian
 
-**Stav:** plán schválený 2026-11-27, rešerš.
+**Stav:** napísaná 2026-11-27, čaká na posúdenie autora.
 **Súbor:** typst/kapitoly/ch28.typ
 **Časť:** V – Remeslo a technika.
 **Typ / etalón:** zmiešaný → kap. 26 (technika) a kap. 7 (príbeh).
@@ -17,3 +17,12 @@ Rozhodnutia autora: scéna A; bez rámčeka Medzitým u nás; v 6. podkapitole k
 Otvorené: Nord Stream (2022) – autor sa pýta, či je v knihe; v osnove nie je. Stav 2026-11: proces v Hamburgu od 14. 10. 2026 (jeden obžalovaný, nie odsúdený), Poľsko odmietlo vydať druhého podozrivého (10/2025), Chorvátsko schválilo vydanie (9/2026, odvolanie). Mená nepoužívať (žijúci, neodsúdení).
 
 Rozhodnutie autora 2026-11-27: Nord Stream ide do kap. 28 ako dlhšia samostatná podkapitola (vyšetrovania, proces v Hamburgu, Poľsko a Chorvátsko; mená podozrivých nie; stav k dátumu uzávierky). AI 28-10 pregenerovaná 2026-11-27 (dve dokovacie nohy, otvorený dok v strede, heliport na korme) – prijatá.
+
+## Napísaná 2026-11-27
+Podkapitoly (7): Hlasy oceánu · Tichšia ponorka · Ponorka, ktorá zmizla · Najdrahšia krádež · Kábel na dne · Plynovod pri Bornholme (Nord Stream) · Dno, na ktorom sa bojuje.
+Prvky: scéna A (Glomar, august 1974, končí zlomením pazúrov); Ako to funguje (zvukový kanál); film Hon na Červený október; Čo by ste usúdili (ako v záznamoch nájsť K-129 – odpoveď: hľadať udalosť, implóziu 8. 3. 1968, Point Sur); mýtus (Sewell: vyzdvihli celú ponorku); z prameňa (odpoveď CIA Phillippiovej 21. 5. 1975); pojem glomarovská odpoveď; karta prístroja Ivy Bells; karta agenta Pelton; Na cestách; Na zamyslenie (glomarovská odpoveď – poctivosť vs. pohodlie); zhrnutie. Slovník: hydrofón, krycia firma, výhradná ekonomická zóna, tieňová flotila.
+Mapy: 28-07 Atlantik/GIUK, 28-08 Pacifik (K-129, Glomar, Ivy Bells), 28-09 Balt (Nord Stream, Andromeda, káble) – skripty nastroje/mapa_ch28_*.py. AI: 28-10, 28-11, 28-12 (popisky uvádzajú nezhody: heliport s debnami, potápači so zmesou plynov).
+Nord Stream: bez mien podozrivých a obžalovaného, sudkyne ani ukrajinských politikov; stav k 27. 11. 2026 (proces v Hamburgu prebieha, Chorvátsko 11/2026 zrušilo povolenie vydania, Poľsko 10/2025 odmietlo, High Court 7/2026 – vojnová výluka, páchateľa nerozhodol). Hersh spomenutý ako autor nepodloženej verzie (jediný anonymný zdroj) – most k Azorianu.
+Most dnu: Chruščov – ponorky treba počúvať (kap. 27). Most von: delfíny a beluga z Petrohradu (2019) → kap. 29 Čudné projekty, bez formulky „bude nasledujúca kapitola“.
+Neoverené/vynechané: kavitácia a technické dôvody hluku, tabule pri kábli, presný dátum Peltonovho zatknutia, výsledok dovolania Eagle S na Najvyšší súd (lehota 26. 10. 2026).
+Fotky z Commons (navrhnuté autorovi): USNS Glomar Explorer (T-AG-193).jpg, USS Halibut with diver lockout.jpg, Lofargram.gif, Watch floor.gif, Soviet ballistic missile submarine K-129.jpg, Glomar Manganese Nodule Encased in Lucite.jpg.

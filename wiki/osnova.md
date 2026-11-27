@@ -42,7 +42,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 25. ★ Masky a pasy – Tony Mendez, prestrojenie, Argo, falošné doklady (📖 Forsyth: Deň Šakala) ✔ napísaná
 26. Ucho v stene – erb s plošticou, prešpikovaná budova veľvyslanectva, Watergate ★, laser na okne a žiarovka ✔ napísaná mimo poradia (technický etalón po kontrole)
 27. Oči na oblohe – U-2, Corona, Kubánska kríza ✔ napísaná
-28. Pod hladinou – SOSUS ★, Ivy Bells, projekt Azorian (📖 Clancy: Hon na Červený október)
+28. Pod hladinou – SOSUS ★, Ivy Bells, projekt Azorian, Nord Stream, baltské káble (📖 Clancy: Hon na Červený október) ✔ napísaná
 29. Čudné projekty – MKUltra, Stargate, detektor lži ★, zvieratá v službách: holuby, delfíny, mačka, beluga Hvaldimir ★ (📖 Ludlum: Bourne)
 30. Dáždnik, polónium, novičok – Markov, Litvinenko, Skripaľ, Kim Čong-nam
 
