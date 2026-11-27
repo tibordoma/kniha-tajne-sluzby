@@ -26,3 +26,10 @@ Nord Stream: bez mien podozrivých a obžalovaného, sudkyne ani ukrajinských p
 Most dnu: Chruščov – ponorky treba počúvať (kap. 27). Most von: delfíny a beluga z Petrohradu (2019) → kap. 29 Čudné projekty, bez formulky „bude nasledujúca kapitola“.
 Neoverené/vynechané: kavitácia a technické dôvody hluku, tabule pri kábli, presný dátum Peltonovho zatknutia, výsledok dovolania Eagle S na Najvyšší súd (lehota 26. 10. 2026).
 Fotky z Commons (navrhnuté autorovi): USNS Glomar Explorer (T-AG-193).jpg, USS Halibut with diver lockout.jpg, Lofargram.gif, Watch floor.gif, Soviet ballistic missile submarine K-129.jpg, Glomar Manganese Nodule Encased in Lucite.jpg.
+
+## Fotky od autora (2026-11-27)
+- 28-01-glomar.jpg – Commons „USNS Glomar Explorer (T-AG-193).jpg“, U.S. Government, voľné dielo. Nahradila AI 28-10 (súbor ostáva v obrazky/ch28, v kapitole sa nepoužíva – autor: pri skutočnej fotke AI netreba).
+- 28-02-halibut.jpg – Commons „USS Halibut with diver lockout.jpg“, U.S. Navy, voľné dielo.
+- 28-03-lofargram.png – Commons „Lofargram.gif“, CC0 (len 300 px, sadzba na 55 %).
+- 28-04-hruda.jpg – Commons „Glomar Manganese Nodule Encased in Lucite.jpg“, CIA, voľné dielo.
+- Nedodané: „Watch floor.gif“ (licencia CC0 uvedená, súbor neprišiel), „Soviet ballistic missile submarine K-129.jpg“ (CIA, voľné dielo – súbor neprišiel).

@@ -11,9 +11,9 @@
 
 #figure(
   placement: auto,
-  image("../obrazky/ch28/28-10-glomar-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: Hughes Glomar Explorer nad miestom, kde ležala sovietska ponorka K-129. Uprostred lode je vrtná veža a pod ňou otvorený dok, pred ňou a za ňou dve dokovacie nohy. Od polovice júla 1974 mala loď heliport zatarasený debnami. Ilustrácia vytvorená umelou inteligenciou],
-) <fig:glomar-ai>
+  image("../obrazky/ch28/28-01-glomar.jpg", width: 100%),
+  caption: [Hughes Glomar Explorer. Uprostred lode je vrtná veža, pod ktorou bol dok na vtiahnutie ponorky, pred ňou a za ňou dve dokovacie nohy. Fotografia americkej vlády, voľné dielo],
+) <fig:glomar>
 
 Väčšia časť ponorky sa vyšmykla a padala späť do tmy, z ktorej ju práve vytiahli. Na palubu sa dostala len jej predná časť. Loď pritom Hughesovi nepatrila a mangán ju nezaujímal. Postavila ju americká CIA za stovky miliónov dolárov s jediným cieľom: potajomky ukradnúť zo dna oceánu sovietsku ponorku aj s raketami a šiframi.
 
@@ -55,7 +55,13 @@ Utajený bol celý systém vrátane mena a stavba sa robila pod krycím názvom 
   caption: [Ako to mohlo vyzerať: analytici na stanici SOSUS čítajú lofargram, pás papiera, na ktorý prístroje zapisovali tóny zachytené hydrofónmi. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:sosus-ai>
 
-Na staniciach sa more ani tak nepočúvalo, ako skôr čítalo. Hydrofóny posielali zvuk do prístrojov, ktoré ho rozložili na jednotlivé tóny a zapisovali na pás elektrostatického papiera, podobného tomu, na ktorý kreslia hĺbku dna lodné echoloty. Výsledku sa hovorilo lofargram. Hluk oceánu na ňom vytvoril sivé pozadie a stroje ponorky, ktoré sa točia stále rovnako rýchlo, čiary s presnými frekvenciami. Každý typ ponorky mal vlastný vzor, akoby podpis, a operátori sa ho učili rozpoznávať ako ornitológ hlasy vtákov. Problém bol, že na začiatku nemali s čím porovnávať. Prvé stanice začali pracovať skôr, než niekto vedel, ako znie sovietska ponorka pod vodou.
+Na staniciach sa more ani tak nepočúvalo, ako skôr čítalo. Hydrofóny posielali zvuk do prístrojov, ktoré ho rozložili na jednotlivé tóny a zapisovali na pás elektrostatického papiera, podobného tomu, na ktorý kreslia hĺbku dna lodné echoloty. Výsledku sa hovorilo lofargram (obrázok~@fig:lofargram). Hluk oceánu na ňom vytvoril sivé pozadie a stroje ponorky, ktoré sa točia stále rovnako rýchlo, čiary s presnými frekvenciami. Každý typ ponorky mal vlastný vzor, akoby podpis, a operátori sa ho učili rozpoznávať ako ornitológ hlasy vtákov. Problém bol, že na začiatku nemali s čím porovnávať. Prvé stanice začali pracovať skôr, než niekto vedel, ako znie sovietska ponorka pod vodou.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch28/28-03-lofargram.png", width: 55%),
+  caption: [Výrez z lofargramu. Hluk oceánu tvorí sivé pozadie, zvislé čiary sú tóny strojov, ktoré sa točia stále rovnako rýchlo. Zdroj: Wikimedia Commons, CC0],
+) <fig:lofargram>
 
 Pomohla až kubánska kríza, keď v októbri 1962 vyhlásili Američania okolo Kuby námornú blokádu a lodná doprava v okolitých vodách na čas takmer utíchla. Operátori SOSUS si na lofargramoch všimli nezvyčajné záznamy a lietadlá, ktoré vyslali na miesto, našli sovietske ponorky, ktoré sa pri hladine dobíjali s vysunutou dýchacou trubicou. Odvtedy vedeli, ako takáto ponorka znie, hoci niektorí odborníci pochybovali ešte rok či dva. SOSUS si potom zostavil knižnicu podpisov, z ktorej čerpalo celé americké námorníctvo. Už predtým, 6.~júla 1962, zaznamenala stanica na Barbadose, na druhom konci oceánu, prvú sovietsku jadrovú ponorku, ktorá sa západne od Nórska predierala do Atlantiku. Sovietske Severné loďstvo malo základne pri Murmansku a do Atlantiku sa jeho ponorky dostávali cez priechod medzi Grónskom, Islandom a Britániou, ktorému sa podľa začiatočných písmen v angličtine hovorí GIUK. V roku 1966 pribudla stanica na Islande a priechod GIUK mali Američania odvtedy pod dohľadom zblízka.
 
@@ -89,7 +95,13 @@ Na pátranie sa pozerali aj Američania. Námorná rozviedka si všimla, že sa 
 
 Analytici sa nepozerali na podpis ponorky, ale na udalosť. Ponorka, ktorá klesne pod najväčšiu hĺbku, akú vydrží jej trup, sa zrúti dovnútra a vydá krátky, mohutný zvuk, ktorý zvukový kanál donesie ďaleko. Stanica Point Sur na kalifornskom pobreží, južne od Monterey, takýto zvuk našla v záznamoch z 8.~marca 1968. Keď poznali presný čas, našli ho aj stanica Adak na Aleutách a ďalšie stanice SOSUS, a tiež štyri stanice letectva, ktoré odhaľovali skúšky jadrových zbraní. Podľa smerov, z ktorých zvuk prišiel na päť z nich, určila námorná rozviedka miesto s presnosťou asi na desať kilometrov. Bolo to neďaleko dátumovej hranice, približne na 40.~rovnobežke, stovky kilometrov od miesta, kde hľadali Sovieti. Oceán je tam hlboký vyše päť kilometrov.
 
-Zvuk však neprezradí, v akom stave vrak je, a na to, aby ho Američania uvideli, malo námorníctvo jedinú vhodnú loď, jadrovú ponorku Halibut, ktorú prestavalo na hľadanie predmetov na dne. Za ňou sa na kábli dlhom niekoľko kilometrov vliekla „ryba“, takmer štvormetrový nosič kamier, svetiel a sonaru, ktorý vydržal tlak vo veľkých hĺbkach. V lete 1968 vyplávala Halibut z Pearl Harbor a po troch týždňoch hľadania vrak našla. Ďalšie týždne ho fotografovala zo všetkých strán a vraj urobila vyše dvadsaťtisíc záberov. Pre porovnanie: americkú jadrovú ponorku Scorpion, ktorá sa v tom istom roku stratila v Atlantiku, hľadalo námorníctvo takmer päť mesiacov.
+Zvuk však neprezradí, v akom stave vrak je, a na to, aby ho Američania uvideli, malo námorníctvo jedinú vhodnú loď, jadrovú ponorku Halibut, ktorú prestavalo na hľadanie predmetov na dne. Za ňou sa na kábli dlhom niekoľko kilometrov vliekla „ryba“, takmer štvormetrový nosič kamier, svetiel a sonaru, ktorý vydržal tlak vo veľkých hĺbkach. V lete 1968 vyplávala Halibut (obrázok~@fig:halibut) z Pearl Harbor a po troch týždňoch hľadania vrak našla. Ďalšie týždne ho fotografovala zo všetkých strán a vraj urobila vyše dvadsaťtisíc záberov. Pre porovnanie: americkú jadrovú ponorku Scorpion, ktorá sa v tom istom roku stratila v Atlantiku, hľadalo námorníctvo takmer päť mesiacov.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch28/28-02-halibut.jpg", width: 90%),
+  caption: [Jadrová ponorka Halibut pri moste Golden Gate v San Franciscu, už po prestavbe na špeciálne úlohy. Americké námorníctvo, voľné dielo],
+) <fig:halibut>
 
 Fotografie putovali k analytikom CIA, ktorí sa učili čítať snímky z lietadiel U-2. Ponorka ležala na dne rozbitá, no podľa nich bola dobrá šanca, že jedna z troch rakiet ostala vo svojej šachte celá. Na dne teda ležala sovietska balistická raketa s jadrovou hlavicou, možno aj šifrovacie stroje a kódy, a Sovieti nevedeli kde.
 
@@ -125,7 +137,13 @@ Phillippiová sa súdila, no súdy dali agentúre napokon za pravdu. Odpovedi �
   Úrad, ktorý dostane žiadosť o dokumenty, zvyčajne musí povedať, či ich má, aj keď ich obsah nesmie vydať. Glomarovská odpoveď ide o krok ďalej: úrad ani nepotvrdí, ani nepoprie, že také dokumenty existujú. Používa sa vtedy, keď by už samotné „áno“ alebo „nie“ niečo prezradilo, napríklad že sa niekto vyšetruje alebo že nejaká operácia prebehla. Súdy ju v Spojených štátoch uznávajú, ak úrad dokáže vysvetliť, prečo je potrebná. Keď CIA v roku 2014 založila konto na sieti Twitter, jej prvý príspevok znel: „Nemôžeme potvrdiť ani poprieť, že je to náš prvý tweet.“
 ]
 
-Projekt Azorian stál podľa rôznych odhadov päťsto až osemsto miliónov vtedajších dolárov a čo presne priniesol, CIA nezverejnila. Loď, ktorú si naň postavila, bola po prezradení na nič. Štátna správa ju v roku 1976 ponúkla na prenájom a z ponúk, ktoré prišli, bola jedna od vysokoškolského študenta z Nebrasky na dva doláre. Od roku 1977 stála v rezervnej flotile v Kalifornii, no už v roku 1978 si ju prenajalo konzorcium, v ktorom boli aj ropné firmy Standard Oil a Shell, a skúšalo s ňou v Tichom oceáne prototyp zariadenia na ťažbu mangánových hrúd. Krytie, ktoré si CIA vymyslela, sa tak na chvíľu stalo skutočnosťou. Neskôr loď prestavali na vrtnú loď a osemnásť rokov vŕtala ropné vrty od Mexického zálivu po Indiu. V roku 2015 ju rozobrali na šrotovisku v Číne.
+Projekt Azorian stál podľa rôznych odhadov päťsto až osemsto miliónov vtedajších dolárov a čo presne priniesol, CIA nezverejnila. Loď, ktorú si naň postavila, bola po prezradení na nič. Štátna správa ju v roku 1976 ponúkla na prenájom a z ponúk, ktoré prišli, bola jedna od vysokoškolského študenta z Nebrasky na dva doláre. Od roku 1977 stála v rezervnej flotile v Kalifornii, no už v roku 1978 si ju prenajalo konzorcium, v ktorom boli aj ropné firmy Standard Oil a Shell, a skúšalo s ňou v Tichom oceáne prototyp zariadenia na ťažbu mangánových hrúd. Krytie, ktoré si CIA vymyslela, sa tak na chvíľu stalo skutočnosťou, a jednu skutočnú hrudu z oceánskeho dna má dnes CIA vo svojom múzeu (obrázok~@fig:hruda). Neskôr loď prestavali na vrtnú loď a osemnásť rokov vŕtala ropné vrty od Mexického zálivu po Indiu. V roku 2015 ju rozobrali na šrotovisku v Číne.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch28/28-04-hruda.jpg", width: 55%),
+  caption: [Mangánová hruda, ktorú loď Glomar Explorer vyzdvihla z morského dna, zaliata do priehľadného plastu. Múzeum CIA, voľné dielo],
+) <fig:hruda>
 
 == Kábel na dne
 
@@ -218,7 +236,7 @@ Pod hladinou sa tak za sedemdesiat rokov vystriedali počúvanie, krádež, zrad
 More však tajné služby nepočúvali len hydrofónmi. Americké aj sovietske námorníctvo cvičili delfíny, a keď v apríli 2019 pripláva k nórskym rybárom krotká beluga s postrojom na kameru, stál na ňom nápis, že výstroj pochádza z Petrohradu. Tajné služby, ktoré sa naučili počúvať celý oceán, skúšali aj postupy, nad ktorými by inžinieri z Bellových laboratórií len krútili hlavou.
 
 #na-cestach[
-  Predmety z projektu Azorian vrátane mangánovej hrudy, ktorú Glomar Explorer naozaj vylovil, vystavuje múzeum CIA v centrále agentúry v Langley. Do múzea sa bežný návštevník nedostane, no CIA časť zbierky ukazuje na svojom webe. Odpočúvacie zariadenie z Ochotského mora vystavovalo koncom 90. rokov Múzeum Veľkej vlasteneckej vojny v Moskve. Na dánsky ostrovček Christiansø, kde podľa správ zastavila jachta Andromeda, premáva loď z Bornholmu. Glomar Explorer už nenavštívite, rozobrali ju v roku 2015.
+  Predmety z projektu Azorian vystavuje múzeum CIA v centrále agentúry v Langley. Do múzea sa bežný návštevník nedostane, no CIA časť zbierky ukazuje na svojom webe. Odpočúvacie zariadenie z Ochotského mora vystavovalo koncom 90. rokov Múzeum Veľkej vlasteneckej vojny v Moskve. Na dánsky ostrovček Christiansø, kde podľa správ zastavila jachta Andromeda, premáva loď z Bornholmu. Glomar Explorer už nenavštívite, rozobrali ju v roku 2015.
 ]
 
 #na-zamyslenie[
