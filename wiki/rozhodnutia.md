@@ -77,3 +77,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-27 – Kapitoly s 4 podkapitolami (kap. 19, 23) nedeliť ďalej; počet podkapitol sa riadi látkou. – Autor rozhodol.
 - 2026-11-27 – Kap. 27: úvodná scéna Powers 1. 5. 1960; výnimočne dva rámčeky Medzitým u nás (objekty Javor; ČSSR a Kuba 1962). – Autor rozhodol.
 - 2026-11-27 – Ľahká štylistická redakcia Časti IV (kap. 14, 16 – 21) podľa analýzy štýlu: začiatky viet, dlhé súvetia, úvahové kĺby, konce podkapitol; fakty a rámčeky sa nemenia; kap. 1 – 13 a 15 bez zásahu; kap. 22 – 27 s kontrolou Časti V. – Autor súhlasil.
+- 2026-11-27 – Pri štylistickej redakcii sa nemení poradie slov len preto, aby veta nezačínala predložkou či dátumom; ukazovateľ začiatkov viet sa pri redakcii nepoužíva. – Autor rozhodol.
