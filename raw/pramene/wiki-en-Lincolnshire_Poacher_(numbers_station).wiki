@@ -1,0 +1,73 @@
+{{short description|Shortwave radio station}}
+{{Use British English|date=September 2026}}
+{{Use dmy dates|date=September 2026}}
+{{Infobox radio station
+| name = "Lincolnshire Poacher"
+| logo = {{Listen
+ |filename     = Poacher.ogg
+ |title        = Lincolnshire Poacher
+ |description  = Interval signal and number sequence, 2007
+}}
+| country = Cyprus
+| area = [[RAF Akrotiri]], [[Cyprus]]
+| frequency = Several shortwave frequencies between 5.422 and 16.084 [[MHz]]
+| airdate = 
+| format = [[Numbers station]]
+| language = [[English language|English]]
+| affiliations = [[Royal Air Force]] (speculated)
+| owner = [[MI6]] (speculated)
+| sister_stations = [[Cherry Ripe (numbers station)|Cherry Ripe]] (speculated)
+}}
+The '''Lincolnshire Poacher''' was a powerful British [[Shortwave radio|shortwave]] [[numbers station]] that transmitted from [[HM Government Communications Centre]] near [[Gawcott]] in [[Buckinghamshire]], [[England]],<ref>{{Cite magazine |magazine=E.N.I.G.M.A. Newsletter |date=January 1998 |issue=14 |title=E3 - Lincolnshire Poacher - Part Two |pages=34–37 |url=https://archive.org/details/enigma_newsletters/newsletter-14/page/n33/}}</ref> and later from [[Cyprus]], from at least the mid-1970s to July 2008. The station gained its commonly known name as it uses [[Bar (music)|bars]] from the English folk song "[[The Lincolnshire Poacher]]" as an [[interval signal]]. The [[radio station]] was believed to be operated by the [[United Kingdom|British]] [[Secret Intelligence Service]].<ref name="E03 The LincolnShire Poacher">{{cite web |url=https://www.numbers-stations.com/english/e03-the-lincolnshire-poacher/|title=E03 The Lincolnshire Poacher |date=27 January 2018 |accessdate=13 August 2024}}</ref> Amateur [[Radio Direction Finding|direction finding]] linked it with the [[Royal Air Force]] base at [[RAF Akrotiri|Akrotiri]], [[Cyprus]], where several [[HRS antenna|curtain antennas]] were identified as being its transmitter.<ref name="Numbers">{{cite web | title = Lincolnshire Poacher | publisher = Numbers and Oddities | url = http://www.numbersoddities.nl | accessdate = 25 May 2008 }}</ref> It consisted of a pre-recorded English-accented female voice reading groups of five numbers: e.g., '0-2-5-8-8'. The final number in each group was spoken at a higher pitch. It is likely that the station was used to communicate to undercover agents operating in other countries, to be decoded using a [[one-time pad]].<ref name="simonmason">{{cite web | title = The Lincolnshire Poacher | author = Simon Mason | url = http://www.simonmason.karoo.net/page14.html | accessdate = 25 May 2008 | archive-url = https://web.archive.org/web/20190202060629/http://www.simonmason.karoo.net/page14.html | archive-date = 2 February 2019 | url-status = dead }}</ref>
+
+[[Cherry Ripe (numbers station)|Cherry Ripe]], a numbers station of identical format, is believed to have been broadcast from [[Guam]], and later [[Australia]], for agents working in Asia. Like the Lincolnshire Poacher, it used several bars from its [[Cherry Ripe (song)|namesake folk song]] as its interval signal.<ref name="simonmason" /><ref name="spynumberscr">{{cite web | title = Profile of Cherry Ripe | publisher = Spynumbers | url = http://www.spynumbers.com/profiles/index.html?ENIGMA=E4 | accessdate = 25 May 2008 }}</ref> Cherry Ripe ceased broadcasting in December 2009.<ref>{{Cite web |url=http://www.cvni.net/radio/nsnl/nsnl147/nsnl147vs.html |title=Hundred forty-seventh edition of the N&O column / Spooks newsletter |access-date=1 October 2011 |archive-date=10 March 2014 |archive-url=https://web.archive.org/web/20140310074904/http://www.cvni.net/radio/nsnl/nsnl147/nsnl147vs.html |url-status=dead }}</ref>
+
+==History==
+The precise date that the Lincolnshire Poacher began broadcasting is not known for certain; however, it is believed that the broadcasts started around the early to mid 1970s.<ref name="mason">{{cite web|url=http://www.simonmason.karoo.net/page14.html|title=E3 Lincolnshire Poacher|last=Mason|first=Simon|date=30 October 2009|accessdate=2 May 2010|archive-url=https://web.archive.org/web/20190202060629/http://www.simonmason.karoo.net/page14.html|archive-date=2 February 2019|url-status=dead}}</ref> While numbers stations have existed since [[World War I]], numbers stations such as Lincolnshire Poacher began appearing during the [[Cold War]] era, when nations such as the [[Soviet Union]] and the [[United Kingdom]] needed to send messages discreetly to their operatives in other countries.<ref name="esq">{{cite web|url=http://www.esquire.com/the-side/feature/numbers-station-07-31-08|title=Secrets in the Static|last=Pepitone|first=Juilanne|date=31 July 2008|publisher=[[Esquire Magazine]]|access-date=2 May 2010|archive-date=10 May 2012|archive-url=https://web.archive.org/web/20120510005009/http://www.esquire.com/the-side/feature/numbers-station-07-31-08|url-status=dead}}</ref> However, after the Cold War, the number of numbers stations greatly decreased.<ref name="esq"/> The Lincolnshire Poacher remained operating after the end of the Cold War, and continued to be broadcast into the next two decades.<ref name="simonmason"/>
+[[File:Map of Akrotiri-en.svg|thumb|left|220px|Akrotiri, Cyprus, the believed location of the Lincolnshire Poacher's broadcasts and radio antennas]]
+
+The Lincolnshire Poacher ceased broadcasting in July 2008; the final station transmission to be recorded occurred on 2 July 2008.<ref name="E03 The LincolnShire Poacher"/> It is believed that the station's sister station, [[Cherry Ripe (numbers station)|Cherry Ripe]], began to send broadcasts that used to be intended to be sent over the Lincolnshire Poacher station.<ref name="mason"/> This is believed to be true because the "Cherry Ripe" station used a very similar call signal, and broadcast its messages in 200 sets of five-number IDs.<ref name="mason"/>
+
+===Location===
+Although the usage of numbers stations has not been confirmed by any world government, amateur enthusiasts have traced the location of the Lincolnshire Poacher's signal transmission to [[RAF Akrotiri]], a [[Royal Air Force]] base located on the [[Mediterranean]] island of [[Cyprus]].<ref name="E03 The LincolnShire Poacher"/> The station is believed to have been operated by the [[United Kingdom|British]] [[Secret Intelligence Service]] ([[MI6]]) and maintained by the Royal Air Force members that occupy the base in Cyprus.<ref name="mason"/>
+
+==Broadcast schedule==
+The Lincolnshire Poacher was broadcast several times throughout the day, and was transmitted seven days a week, at various times and on various shortwave frequencies. This schedule was accurate as of January 2006, which is the most recent update to the broadcast schedule. All times are [[Coordinated Universal Time]] (UTC), and all radio frequencies in [[megahertz]] (MHz).<ref name="simonmason" />
+{| style="text-align: center;" class="wikitable"
+|-
+!  !! Monday !! Tuesday !! Wednesday !! Thursday !! Friday !! Saturday !! Sunday
+|- style="vertical-align: top;"
+| '''12:00''' ||14.487<br />15.682<br />16.084 ||14.487<br />15.682<br />16.084 ||14.487<br />15.682<br />16.084|| 14.487<br />15.682<br />16.084||14.487<br />15.682<br />16.084||14.487<br />15.682<br />16.084||14.487<br />15.682<br />16.084
+|- style="vertical-align: top;"
+| '''13:00''' ||14.487<br />15.682<br />16.084||14.487<br />15.682<br />16.084 || 14.487<br />15.682<br />16.084 || 14.487<br />15.682<br />16.084 || 14.487<br />15.682<br />16.084 || 14.487<br />15.682<br />16.084 || 14.487<br />15.682<br />16.084
+|- style="vertical-align: top;"
+| '''14:00''' || 10.426<br />12.603<br />14.487 || 12.603<br />14.487<br/ >16.314 || 14.487<br />15.682<br />16.084 || 14.487<br />15.682<br />16.084 || 14.487<br />15.682<br />16.084 || 10.426<br />11.545<br />14.487 || 11.545<br />14.487<br />15.682
+|- style="vertical-align: top;"
+| '''15:00''' || 11.545<br />13.375<br />15.682 ||7.755<br />8.464<br />10.426 || 11.545<br />14.487<br />16.084 || 11.545<br />12.603<br />13.375|| 11.545<br />12.603<br />13.375 || 11.545<br />12.603<br />13.375 || 11.545<br />12.603<br />13.375
+|- style="vertical-align: top;"
+| '''16:00''' ||11.545<br />12.603<br />13.375|| 11.545<br />13.375<br />15.682||6.485<br />7.755<br />10.425 || 8.464<br />12.603<br />14.487 || 11.545<br />12.603<br />13.375 || 11.545<br />12.603<br />13.375 || 8.464<br />10.426<br />11.545
+|- style="vertical-align: top;"
+| '''20:00''' || 11.545<br />&nbsp;<br />&nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp; || &nbsp;
+|}
+
+==Cultural impact==
+The station features prominently in ''The Whisperer in Darkness'', the second season of the [[BBC Radio|BBC]] podcast ''[[The Lovecraft Investigations]]'',<ref>{{Cite web |url=https://www.bbc.co.uk/programmes/p06spb8w/episodes/player?page=3 |access-date=12 July 2023 |title=The Lovecraft Investigations |publisher=[[BBC Radio 4]]}}</ref> and in the [[Prime Video]] series ''[[Truth Seekers]]''.<ref>{{Cite web |title=Yes, Truth Seekers' Lincolnshire Poacher Was Real |url=https://www.cbr.com/truth-seekers-lincolnshire-poacher-real/ |first=Shawn S. |last=Lealos |website=[[Comic Book Resources|CBR]] |date=19 November 2020 |access-date=12 July 2023}}</ref> It is also the basis for the ''[[Torchwood]]'' audio drama "The Lincolnshire Poacher", which supposes it is run by a literal hunter from [[Lincolnshire]].<ref>{{Cite AV media |title=Torchwood: The Lincolnshire Poacher |publisher=[[Big Finish Productions]] |id=BFPTWCD67 |first1=Lauren |last1=Mooney |first2=Stewart |last2=Pringle |url=https://www.bigfinish.com/releases/v/torchwood-the-lincolnshire-poacher-2561}}</ref>
+
+==References==
+*{{cite web|url=http://speechificationaudio.s3.amazonaws.com/BBC_R4_Tracking_the_Lincolnshire_Poacher_24112006.mp3|title=Tracking the Lincolnshire Poacher|date=23 April 2005|publisher=[[BBC Radio 4]]|accessdate=2 May 2010}}
+*[https://lincolnshirepoacher.pages.dev/ E03 Lincolnshire Poacher Online Emulator]
+
+==Footnotes==
+{{Reflist}}
+
+{{Auth}}
+{{UBE|date=August 2024}}
+{{coord|34|37|05|N|32|56|33|E|region:CY_type:landmark_source:kolossus-dewiki|display=title}}
+
+[[Category:Secret broadcasting]]
+[[Category:Radio in Cyprus]]
+[[Category:1960s establishments in Cyprus]]
+[[Category:2008 disestablishments in Cyprus]]
+[[Category:MI6]]
+[[Category:Radio stations disestablished in 2008]]
+[[Category:Numbers stations]]
