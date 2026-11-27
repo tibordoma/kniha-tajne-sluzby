@@ -41,7 +41,7 @@ Porovnanie (kap. 1–4 / etalón kap. 7): priemerná veta 16,5 / 16,8, predložk
 
 ## Úprava metódy po pilote (kap. 20, posudky troch čitateľov)
 - Metriky nie sú kvóty. Otázka čitateľa len tam, kde ju naozaj má, a po udalosti; najviac jedna na podkapitolu; otvára odsek.
-- Začiatky viet sa pri redakcii vôbec nemenia (autor 2026-11-27: poradie sa nemá prehadzovať len pre to, aby veta nezačínala „V…“). Platí len drift 10 pri písaní nových textov.
+- Pri tejto redakcii sa začiatky viet neprehadzovali len preto, aby veta nezačínala „V…“ (dohoda platila len pre túto redakciu, autor ju 2026-11-27 zrušil ako trvalé pravidlo).
 - Súvetie deliť len pri dvoch súperiacich témach, inak prestavať.
 - Konce podkapitol: konkrétny fakt s iróniou ako v kap. 7, nie morálka; overiť, či myšlienku nenesie záverečný odsek, Na zamyslenie či zhrnutie.
 - Názory historikov stavať vedľa seba bez verdiktu. Po presunoch kontrolovať zámená, podmety a opakovania.
