@@ -1,0 +1,69 @@
+{{Short description|1989 spy novel by John le Carré}}
+{{Use British English|date=March 2026}}
+{{Use dmy dates|date=September 2017}}
+{{Infobox book | <!-- See Wikipedia:WikiProject_Novels or Wikipedia:WikiProject_Books -->
+| name         = The Russia House
+| original_title = 
+| translator   = 
+| image        = Image:JohnLeCarre TheRussiaHouse.jpg
+| caption      = First edition
+| author       = [[John le Carré]] 
+| cover_artist = 
+| publication_place = United Kingdom
+| language     = English
+| genre        = [[Spy fiction]]
+| publisher    = [[Hodder & Stoughton]]
+| publication_date = 1 June 1989
+| media_type   = Print (hardback and paperback)
+| pages        = 384 (hardback edition)
+| isbn = 0-340-50573-7
+| isbn_note = (hardback edition)
+| congress     = PR6062.E33 L43 1989
+| oclc         = 19271245
+| preceded_by  = 
+| followed_by  = 
+}}
+
+'''''The Russia House''''' is a [[spy novel]] by British writer [[John le Carré]] published in 1989.  The title refers to the nickname given to the portion of the British [[Secret Intelligence Service]] that was devoted to spying on the [[Soviet Union]]. [[The Russia House (film)|A film based on the novel]] was released in 1990 starring [[Sean Connery]] and [[Michelle Pfeiffer]], adapted for the screen by [[Tom Stoppard]], and directed by [[Fred Schepisi]]. The [[BBC]] produced a radio play starring [[Tom Baker]].
+
+==Plot summary==
+In 1987, Bartholomew "Barley" Scott Blair, a British [[Publishing|publisher]], is at a book fair in [[Moscow]]. With business friends he goes on a drunken retreat to a secluded [[dacha]] in the forest near [[Peredelkino]]. When their talk turns to politics, Barley finds himself talking boldly of patriotism and courage, of a new world order, and an end to [[Cold War]] tensions. One attentive listener, "Goethe", asks him privately whether he truly believes in the possibility of such a world. Barley convincingly says that he does.
+
+Several months later in Moscow, a woman named Katya seeks Barley out at an audio fair, hoping to convince him to publish a manuscript for her friend Yakov which details [[Soviet]] nuclear capabilities and atomic secrets. The manuscript has a cover letter to Barley, saying that Yakov is trying to serve his country by hastening the day when democracy will come to the [[Soviet Union]]. However, Barley is in [[Lisbon]] so Katya gives the package to Niki Landau to forward it to Barley. When Landau is unable to locate Barley, the manuscript is sent to the [[Secret Intelligence Service]] (MI6). Their ''Russia House'' is more than interested in it and ask Barley to contact Yakov with a list of verifying questions to determine the document's authenticity. Barley is content to stay out of the matter, but he is manipulated into undertaking the mission. He grows fond of Katya and begins thinking of a way to get her out of the Soviet Union.
+
+Over the course of several meetings with Katya and Yakov, Barley realises his nervous informant is very likely under [[KGB]] scrutiny. The [[Central Intelligence Agency|CIA]] and MI6 decide one final meeting is needed to verify the authenticity of the data, but Yakov is suddenly "hospitalized" due to purported exhaustion. In a secure phone call, Yakov tells Katya through [[code]] that he has been taken and that she is in danger. Barley and Katya realise that any further meeting is merely a [[KGB]] scheme to draw them out into the open.
+
+Barley receives a message that he must bring "a final and exhaustive" list of questions on Soviet research. He makes contact with one of his Soviet publishing associates who uses his connections in the KGB to arrange a meeting with Yakov's handlers. Although the CIA and MI6 set up a major surveillance operation at the meeting site, Barley goes missing along with the last set of questions, presumably arrested.
+
+More than a year later, after several unconfirmed sightings in Moscow, Barley shows up in Portugal, offering no explanation for his absence. Neither the CIA nor MI6 are inclined to interrogate him, reasoning that the KGB has already worn him down to get the information they needed.  The truth, however, is that Barley traded the questions for the freedom of Katya and her family. The philosophical Barley reasons that governments are not the only ones who can manipulate and betray, and some things are more important than the games that spies play with others' lives.
+
+==Critical reception==
+A contemporary review for ''[[Publishers Weekly]]'' said, "Le Carré's Russia is funny and touching by turns but always convincing, and the love affair between Barley and Katya, subtly understated, is by far the warmest the author has created. "<ref>{{cite journal|title=''The Russia House'' |journal=Publishers Weekly|url=https://www.publishersweekly.com/978-0-394-57789-0 |accessdate=February 26, 2021}}</ref> In a review by ''[[Kirkus Reviews]]'' the anonymous reviewer called the book le Carré's "drollest work thus far, his simplest plot by a long shot, and sturdy entertainment throughout—even if not in the same league with the Karla trilogy and other le Carré classics" and summarized; "Barley is a grand, Dickensian creation, the ugly Americans are a richly diverting crew, and this is witty, shapely tale-spinning from a modern master."<ref>{{cite journal|title=''The Russia House'' |newspaper=Kirkus Reviews|date=June 9, 1989|url=https://www.kirkusreviews.com/book-reviews/john-le-carre/the-russia-house/|accessdate=February 26, 2021}}</ref> In a review for ''[[The New York Times]]'', [[Christopher Lehmann-Haupt]] wrote: "there remains a murky complexity to Mr. le Carré's prose that isn't justified by the somewhat simplistic inevitability of his plot. The love affair that ends up undermining Barley's patriotism seems forced in its detail and leaves a void of credibility at the heart of the story."<ref>{{cite news |title=Books of The Times; Le Carre Takes Espionage Into the Age of Perestroika |newspaper=New York Times|date= May 18, 1989 |author=Lehmann-Haupt, Christopher |url=https://www.nytimes.com/1989/05/18/books/books-of-the-times-le-carre-takes-espionage-into-the-age-of-perestroika.html |accessdate=February 26, 2021}}</ref>
+
+==Film and audio adaptations==
+[[The Russia House (film)|A film based on the novel]] was released in 1990, starring [[Sean Connery]] and [[Michelle Pfeiffer]], directed by [[Fred Schepisi]]. It was one of the first western films to be shot on location in the Soviet Union. Principal photography included scenes in and around Moscow and [[Leningrad]] (now St Petersburg).
+
+The [[BBC]] produced a [[Radio drama|radio play]] of the novel adapted by René Basilico in seven episodes. It was broadcast in 1994 and starred [[Tom Baker]] as Barley Blair.<ref>{{cite web | title=The Russia House | website=Penguin Books UK | date=July 1, 2011 | url=https://www.penguin.co.uk/books/425799/the-russia-house-by-john-le-carre/9781408481363 | access-date=July 15, 2026}}</ref>
+
+==References==
+{{Reflist}}
+
+== External links ==
+* {{IMDb title|qid=Q586154|id=tt0100530|title=The Russia House}}
+
+{{John le Carré}}
+{{Authority control}}
+{{DEFAULTSORT:Russia House, The}}
+[[Category:1989 British novels]]
+[[Category:1989 English-language novels]]
+[[Category:British spy novels]]
+[[Category:Cold War spy novels]]
+[[Category:Novels set in the Soviet Union]]
+[[Category:Novels set in Moscow]]
+[[Category:Novels set in Lisbon]]
+[[Category:Fiction about MI6]]
+[[Category:British novels adapted into films]]
+[[Category:Spy novels adapted into films]]
+[[Category:British novels adapted for radio]]
+[[Category:Novels by John le Carré]]
+[[Category:Hodder & Stoughton books]]

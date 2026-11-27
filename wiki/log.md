@@ -246,3 +246,8 @@
 - Rešerš: [[pripady/dejean-1958]], [[pripady/walker-1967-1985]], [[pripady/vydieranie-kgb]], [[pripady/stonehouse]], [[osoby/montes]], [[pojmy/verbovanie]]; pramene raw/pramene (ru/fr/en wiki, Burkett CIA 2013 v cia-studies-57-1-2013, LRB 2022, denik.cz, echo24, NPR, Hansard 1974).
 - typst/kapitoly/ch22.typ, ch22-schemy.typ (cyklus verbovania), main.typ. Kniha 401 strán, bez varovaní. Fotky Vassalla a Montesovej sa nedali stiahnuť (Commons 429) – zakomentované, čakajú na autora.
 - 2026-11-27 doplnené fotky kap. 22 (Vassall, Montesová od autora, Stonehouse výrez z Commons); kniha 403 strán.
+
+## [2026-11-27] kapitola | Kap. 23 Moskovské pravidlá
+- Plán schválený (Petersonová menovaná, dôstojník CIA z 1985 bez mena – rozhodnutia.md). AI 23-10 – 23-12 od autora.
+- Rešerš: [[pripady/trigon-1977]], [[pripady/tolkacov-1977-1985]], [[pripady/sprava-sledovania-stb]], [[pojmy/sledovanie]]; pramene CIA (Royden 2003, TRIGON 2016, múzeum), Crypto Museum, ÚSTR, wiki.
+- ch23.typ, mapa 23.1 (nový OSM výrez moskva-zapad), styl.typ (delenie mien Krasnolužsk, Solženicyn, Stonehous…), main.typ. Kniha 413 strán, bez varovaní.

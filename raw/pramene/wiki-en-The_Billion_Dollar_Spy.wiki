@@ -1,0 +1,47 @@
+{{Short description|2015 book by David E. Hoffman}}
+{{Infobox book | <!-- See Wikipedia:WikiProject_Novels or Wikipedia:WikiProject_Books -->
+| name          = The Billion Dollar Spy: A True Story of Cold War Espionage and Betrayal
+| image         = The Billion Dollar Spy (book).jpg
+|caption        = 
+| author        = [[David E. Hoffman]]
+| publication_place = United States
+| language      = English
+| genre         = [[History]], [[espionage]]
+| publisher     = [[Doubleday (publisher)|Doubleday]]
+| publication_date = July 7, 2015
+| media_type    = Print ([[hardcover]] and [[paperback]])
+| pages         = 312
+| isbn          = 978-0-385-53760-5
+| dewey         =
+| congress      = 
+| oclc          = 
+}}
+'''''The Billion Dollar Spy: A True Story of Cold War Espionage and Betrayal''''' is a [[non-fiction]] history book by [[David E. Hoffman]].
+
+==Synopsis==
+The book covers the life of Russian engineer [[Adolf Tolkachev]], nicknamed the "Billion Dollar Spy", who was executed by the [[Soviet Union]] after being caught passing information on classified [[radar]] technology to [[CIA]] agents.
+
+==Reviews==
+The book received mostly positive reviews.<ref>{{cite news|title=Review: In 'The Billion Dollar Spy,' David E. Hoffman Recalls a Cold War Spy|url=https://www.nytimes.com/2015/07/06/books/review-in-the-billion-dollar-spy-david-e-hoffman-recalls-a-cold-war-spy.html|work=New York Times}}</ref><ref>{{cite news|title=Nonfiction review:Review: The Billion Dollar Spy: A True Story of Cold War Espionage and Betrayal by David E Hoffman
+|url=https://www.thetimes.com/uk/history/article/review-the-billion-dollar-spy-a-true-story-of-cold-war-espionage-and-betrayal-by-david-e-hoffman-qjcmkc0m8|work=[[The Times]]}}</ref> [[Lawrence D. Freedman]], writing for ''[[Foreign Affairs]]'', described it as a "must-read" and praised it for "[describing] in such detail what it meant to run American agents in [[Cold War]]–era Moscow".<ref>{{cite magazine|url=https://www.foreignaffairs.com/reviews/capsule-review/2015-10-19/billion-dollar-spy-true-story-cold-war-espionage-and-betrayal|title=The Billion Dollar Spy: A True Story of Cold War Espionage and Betrayal|work=Foreign Affairs|date=14 December 2015 }}</ref> [[Bob Drogin|Bob Drogan]] of the ''[[LA Times]]'' said that "To his credit, Hoffman describes the drab reality of most espionage work: long waits, endless paperwork, bumbling bureaucracy and often shoddy equipment."<ref>{{cite news|title=Real-life 'Billion Dollar Spy' reads like a Cold War fiction thriller|url=https://www.latimes.com/books/jacketcopy/la-ca-jc-david-hoffman-20150705-story.html|newspaper=LA Times}}</ref> ''[[Kirkus Reviews]]'' described it as "an intricate, mesmerizing portrayal of the [[KGB]]-CIA spy culture".<ref>{{cite web|url=https://www.kirkusreviews.com/book-reviews/david-e-hoffman/the-billion-dollar-spy/|title=THE BILLION DOLLAR SPY:A TRUE STORY OF COLD WAR ESPIONAGE AND BETRAYAL|website=Kirkus Reviews}}</ref>
+
+== Adaptation==
+{{Main|Billion Dollar Spy (film)}}
+A [[Thriller film|thriller]] movie based on the book was announced in 2021 starring [[Mads Mikkelsen]] and [[Armie Hammer]].<ref>{{cite web | url=https://www.thewrap.com/mads-mikkelsen-and-armie-hammer-to-star-in-cold-war-thriller-the-billion-dollar-spy/ | title=Mads Mikkelsen and Armie Hammer to Star in Cold War Thriller 'The Billion Dollar Spy' | date=29 October 2020 }}</ref><!-- This was the original announcement. I know the project is delayed and that Hammer has since been dropped - all of that can be covered once there is an article on the movie -->
+
+In March 2025, it was announced that the film had restarted production, with [[Russell Crowe]], [[Harry Lawtey]], and [[Willa Fitzgerald]] joining the cast, the former starring as the titular spy. [[Amma Asante]] signed on as director, with a script being done by Ben August and [[Stephen Gaghan]].<ref>{{cite web|url=https://deadline.com/2025/03/russell-crowe-harry-lawtey-billion-dollar-spy-1236324506/|title= Russell Crowe & Harry Lawtey Set For Walden Media & Weed Road's Cold War Thriller 'Billion Dollar Spy'|last=D'Alessandro|first=Anthony|website=[[Deadline Hollywood]]|date=March 12, 2025|access-date=April 30, 2025}}</ref><ref>{{cite web|url=https://deadline.com/2025/03/willa-fitzgerald-billion-dollar-spy-1236352553/|title=Willa Fitzgerald Sets Walden Media's Cold War Thriller 'Billion Dollar Spy' Opposite Russell Crowe & Harry Lawtey|last=D'Alessandro|first=Anthony|date=March 27, 2025|access-date=April 30, 2025}}</ref> In April 2025, the rest of the cast was announced, along with the fact that [[principal photography]] began in [[Budapest]].<ref>{{cite web|url=https://deadline.com/2025/04/vera-farmiga-billion-dollar-spy-russell-crowe-1236368309/|title=Vera Farmiga Joins Walden Media's 'Billion Dollar Spy' Opposite Russell Crowe & Harry Lawtey|website=[[Deadline Hollywood]]|last=D'Alessandro|first=Anthony|date=April 14, 2025|access-date=April 30, 2025}}</ref><ref>{{cite web|url=https://deadline.com/2025/04/billion-dollary-spy-tony-goldwyn-rufus-sewell-justin-theroux-cast-1236381101/|title='Billion Dollar Spy' Recruits Tony Goldwyn, Rufus Sewell & Justin Theroux As Cameras Roll|last=D'Alessandro|first=Anthony|website=[[Deadline Hollywood]]|date=April 30, 2025|access-date=April 30, 2025}}</ref>
+
+==References==
+{{reflist}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Billion Dollar Spy, The}}
+[[Category:2015 non-fiction books]]
+[[Category:2015 English-language non-fiction books]]
+[[Category:American non-fiction books]]
+
+[[Category:Non-fiction books about the Central Intelligence Agency]]
+[[Category:Doubleday (publisher) books]]
+
+{{ColdWar-book-stub}}

@@ -1,0 +1,185 @@
+{{Short description|1990 American film by Fred Schepisi}}
+{{Use mdy dates|date=February 2026}}
+{{Infobox film
+| name           = The Russia House
+| image          = Russia house poster.jpg
+| caption        = Theatrical release poster
+| director       = [[Fred Schepisi]]
+| producer       = [[Paul Maslansky]]<br />Fred Schepisi
+| based_on       = {{Based on|''[[The Russia House]]''<br />1989 novel|[[John le Carré]]}}
+| screenplay     = [[Tom Stoppard]]
+| starring       = {{plainlist|
+* [[Sean Connery]]
+* [[Michelle Pfeiffer]]
+* [[Roy Scheider]]
+* [[James Fox]]
+* [[John Mahoney]]
+* [[Klaus Maria Brandauer]]}}
+| music          = [[Jerry Goldsmith]]
+| cinematography = [[Ian Baker (cinematographer)|Ian Baker]]
+| editing        = Beth Jochem Besterveld<br />[[Peter Honess]]
+| studio         = [[Metro-Goldwyn-Mayer]]<br>[[MGM-Pathé Communications|Pathé Entertainment]]
+| distributor    = [[MGM-Pathé Communications]]
+| released       = {{Film date|1990|12|21}}
+| runtime        = 122 minutes
+| country        = United States
+| language       = English<br>Russian
+| budget         = $21.8 million<ref>{{cite web|url=https://catalog.afi.com/Catalog/MovieDetails/58685|title = AFI&#124;Catalog}}</ref>
+| gross          = $23 million
+}}
+
+'''''The Russia House''''' is a 1990 American [[spy film]] directed by [[Fred Schepisi]] and starring [[Sean Connery]], [[Michelle Pfeiffer]], [[Roy Scheider]], [[James Fox]], [[John Mahoney]] and [[Klaus Maria Brandauer]]. [[Tom Stoppard]] wrote the screenplay based on [[John le Carré]]'s 1989 [[The Russia House|novel of the same name]]. It was the first US motion picture to be shot substantially on location in the [[Soviet Union]].<ref name="variety" />
+
+==Plot==
+Bartholomew "Barley" Scott-Blair, head of a British publishing firm, arrives in [[Moscow]] on business in autumn 1987, at the height of [[perestroika]]. At a writers' retreat near [[Peredelkino]], he speaks of an end to tensions with the West, heard by the mysterious Dante, who demands that Barley promise to do the right thing if the opportunity arises.
+
+A few months later, unable to locate Barley at a trade show, a young Soviet named Katya Orlova asks publisher Nicky Landau to give Barley a manuscript. Landau sneaks a look and delivers it to British government authorities. The manuscript is a document detailing the [[Soviet Union]]'s capability for waging nuclear war. An investigation reveals that Dante is renowned Soviet physicist Yakov Efraimovich Saveleyev, author of the manuscript.
+
+British intelligence officers track Barley to his holiday flat in [[Lisbon]] and interrogate him about his ties to Katya, but realize he knows as little as they do. [[MI6]] knows that the manuscript is also of vital importance to the [[CIA]], with both agencies seeking Barley to work on their behalf. British agent Ned gives Barley some basic training as a spy.
+
+Barley returns to the Soviet Union to seek out Dante and confirm he is a genuine informant. He meets with Katya and is instantly smitten. Through her, he confirms that Dante is indeed Saveleyev, and denies to Katya that he is a spy.
+
+The British run the operation through its first phase while apprising the CIA of its results. The CIA team, headed by Russell, is concerned at the manuscript's description of the Soviet nuclear missile programme as being in complete disarray and Saveleyev’s assertion that the United States is engaged in a pointless arms race.
+
+Katya sets up a meeting with Saveleyev, who is going to great lengths to avoid being followed. Barley explains that the manuscript is in the hands of British and American intelligence. Saveleyev, who is deeply skeptical of the authorities on both sides of the Cold War, feels betrayed. Barley, however, convinces him that the manuscript can still be published and that he is sympathetic to the physicist's cause. Persuaded, Saveleyev discreetly provides Barley with another volume of the manuscript.
+
+Impressed by the additional volume, Russell's boss Brady and military intelligence officer Quinn interrogate Barley to be certain of his loyalties. Russell states he would help the British operation out of a true ideological belief in {{lang|ru|glasnost}}, although this would not be good news to his "customers" in the military industrial complex, who need an arms race for continued prosperity.
+
+Convinced the manuscripts are genuine, the CIA and MI6 create a "shopping list" of questions to extract as much strategic warfare information as Dante can provide.
+
+"The Russia House" handler Ned senses something is amiss with Barley, but the British-American team continues its plans.
+
+Barley returns to the Soviet Union and declares his love to Katya, secretly admitting to her that he is a British operative. Katya confesses that Yakov is not acting like himself and fears he may be under [[KGB]] observation or control. She gives Barley Yakov's address in Moscow.
+
+Under full British-American surveillance, Barley takes the shopping list to Yakov's apartment. Ned suddenly concludes that the Soviets know all about the operation and will steal the list to learn what the British and Americans really know, and is convinced that Barley has made a deal to turn over the questions to the KGB in exchange for [[travel visas]] for Katya and her family. Russell disagrees, and instructs the mission to proceed as planned. The meeting with Yakov is expected to be brief, but after seven hours, Russell admits he was wrong. The team must now pretend the questions were deliberately false.
+
+Barley sends a note to Ned explaining that during a pre-arranged phone call to Katya, Saveleyev used a code word to let her know that he had been compromised by the KGB and that her life was in danger. Barley admits he traded the shopping list to the Soviets, in exchange for the release of Katya and her family to the West. He admits his actions might be unfair, but tells Ned, "You shouldn't open other people's letters."
+
+Ned visits Barley, who has returned to his flat in [[Lisbon]], to wait for Katya. When her ship arrives, Barley greets Katya and her family at the docks, ready to begin a new life with them.
+
+==Cast==
+{{castlist|
+* [[Sean Connery]] as Bartholomew "Barley" Scott Blair
+* [[Michelle Pfeiffer]] as Katya Orlova
+* [[Roy Scheider]] as Russell
+* [[James Fox]] as Ned
+* [[John Mahoney]] as Brady
+* [[Michael Kitchen]] as Clive
+* [[J. T. Walsh]] as Colonel Jackson Quinn
+* [[Ken Russell]] as Walter
+* [[David Threlfall]] as Wicklow
+* [[Klaus Maria Brandauer]] as Dante / Yakov Saveleyev
+* [[Mac McDonald]] as Bob
+* [[Nicholas Woodeson]] as Niki Landau
+* [[Martin Clunes]] as Brock
+* [[Ian McNeice]] as Merrydew, Embassy Representative 
+* [[Colin Stinton]] as Henziger
+}}
+
+==Production==
+''The Russia House'' was filmed from October to December 1989,<ref>{{cite news |url=https://www.washingtonpost.com/archive/lifestyle/1989/10/14/russias-cold-cast/ffc5217d-5e40-4262-9827-c22ca02bd983/ |title='RUSSIA'S' COLD CAST |date=1989-10-14 |author1=David Remnick |newspaper=[[The Washington Post]] |place=Washington, D.C. |issn=0190-8286 |oclc=1330888409}}</ref> mostly on location in [[Moscow]] and [[St. Petersburg|Leningrad]].<ref>{{cite web|url=https://www.imdb.com/title/tt0100530/locations |title=The Russia House (1990) - Filming locations |website=IMDB |access-date=2009-11-16}}</ref> It was the first major American production to be filmed substantially in the [[Soviet Union]].<ref name="variety"/>{{efn|The 1988 [[Arnold Schwarzenegger]] film ''[[Red Heat (1988 film)|Red Heat]]'' had shot for four days in Moscow, primarily at [[Red Square]], but the rest of its Moscow sequences were filmed in Budapest.<ref>{{cite news|title= Glasnost Pumped Iron Into 'Red Heat' Role For Schwarzenegger Very Different Stars In Films With Vast Cultural Differences|publisher= Morning Call|date= |url= https://www.mcall.com/1988/06/17/glasnost-pumped-iron-into-red-heat-role-for-schwarzenegger-very-different-stars-in-films-with-vast-cultural-differences/|access-date= 2010-12-01|archive-date= 2012-04-04|archive-url= https://web.archive.org/web/20120404112910/http://articles.mcall.com/1988-06-17/entertainment/2625520_1_red-heat-moscow-s-red-square-soviet-union|url-status= live}}</ref>}} The film's opening and closing sequences were filmed on location in [[Lisbon]], Portugal. The sequence at the safe house was shot on [[Bowen Island]], near [[Vancouver]], [[British Columbia]]. The remainder of the film was shot in [[London]].<ref>{{cite web | title=AFI{{!}}Catalog - The Russia House | website=American Film Institute | date=1990-12-04 | url=https://catalog.afi.com/Catalog/moviedetails/58685 | access-date=2026-05-13}}</ref> The film was shot using an anamorphic process called Technovision.{{Citation needed|date=May 2026}}
+
+==Soundtrack==
+{{Infobox album
+| name       = The Russia House
+| type       = [[Film score]]
+| artist     = [[Jerry Goldsmith]]
+| cover      =
+| alt        =
+| released   = 11 December 1990
+| recorded   = 1990
+| venue      =
+| studio     =
+| genre      = [[Soundtrack]]
+| length     = 61:34
+| label      =
+| producer   =
+| prev_title =
+| prev_year  =
+| next_title =
+| next_year  =
+}}
+{{Music ratings
+| rev1 = [[Filmtracks.com|Filmtracks]]
+| rev1Score = {{Rating|5|5}} [https://www.filmtracks.com/titles/russia_house.html link]
+| noprose = yes
+}}
+The critically acclaimed music to ''The Russia House'' was composed and conducted by veteran composer [[Jerry Goldsmith]].  The score featured a mixture of [[Music of Russia|Russian music]] and [[jazz]] to complement the nationalities and characteristics of the two main characters.  There were four main featured soloists, with only one receiving a card on the opening titles - [[Branford Marsalis]] on soprano [[saxophone]]. Other soloists include a [[duduk]] player (an Armenian double reed instrument), pianist [[Michael Lang (musician)|Mike Lang]] and double bassist [[John Patitucci]].
+
+A soundtrack album has been released twice. The first edition was released as a film tie in on 11 December 1990 through [[MCA Records]] and features 17 tracks of score (including one piece of [[diegetic]] (source) music at a running time just over 61 minutes. An expanded CD album of just under 76 minutes was released in December 2017 by Quartet Records,<ref>[https://www.filmtracks.com/titles/russia_house.html ''The Russia House''] soundtrack review at [[Filmtracks.com]]. Retrieved 2011-03-18.</ref> which was remastered by Mike Matessino featuring a number of cues not on the original MCA album, one track of three unused cues and an alternate.  The booklet incorporated new comments from [[Michael Lang (musician)|Mike Lang]].  The limited edition CD sold out within hours of release but a non-limited CD edition was issued again by Quartet Records, in August 2021.<ref>{{cite web |url=http://www.quartetrecords.com/the-russia-house.html |title=The Russia House (Expanded) |website=www.quartetrecords.com |url-status=dead |archive-url=https://web.archive.org/web/20171212135410/http://www.quartetrecords.com/the-russia-house.html |archive-date=2017-12-12}}</ref>
+
+==Reception==
+''The Russia House'' received a score of 70% on [[Rotten Tomatoes]] based on 20 reviews.<ref>{{cite web|url=https://www.rottentomatoes.com/m/russia_house/ |title=The Russia House Movie Reviews, Pictures - Rotten Tomatoes |website=Rotten Tomatoes |access-date=2023-02-09}}</ref>
+
+Hal Hinson in ''[[The Washington Post]]'' wrote: "Making a picture about the political situation in a country as much in flux as the [[Soviet Union]] can be disastrous, but the post-[[glasnost]] realities here seem plausible and up to the minute. ''The Russia House'' doesn't sweep you off your feet; it works more insidiously than that, flying in under your radar. If it is like any of its characters, it's like Katya. It's reserved, careful to declare itself but full of potent surprises. It's one of the year's best films."<ref name="hinson">{{cite news|url=https://www.washingtonpost.com/wp-srv/style/longterm/movies/videos/therussiahouserhinson_a0a9c2.htm |first=Hal |last=Hinson |title='The Russia House' (R) |website=washingtonpost.com |date=December 21, 1990}}</ref> [[Peter Travers]] in ''[[Rolling Stone]]'' wrote: "At its best, ''The Russia House'' offers a rare and enthralling spectacle: the resurrection of buried hopes."<ref name="travers">{{cite magazine|url=https://www.rollingstone.com/reviews/movie/5948933/review/5948934/the_russia_house |archive-url=https://web.archive.org/web/20071204032527/http://www.rollingstone.com/reviews/movie/5948933/review/5948934/the_russia_house |url-status=dead |archive-date=December 4, 2007 |first=Peter |last=Travers |title=The Russia House : Review : Rolling Stone |magazine=Rolling Stone |date=January 10, 1991}}</ref> ''[[Time Out (company)|Time Out]]'' less enthusiastically wrote: "Overtaken by East-West events, and with an over-optimistic ending which sets personal against political loyalty, it's still highly enjoyable, wittily written, and beautiful to behold in places, at others somehow too glossy for its own good."<ref name="time out">{{cite web|url=https://www.timeout.com/film/reviews/77045/the_russia_house.html |title=The Russia House Review - Film - Time Out London |work=Timeout.com |access-date=2009-11-17}}</ref>
+
+[[Tom Stoppard]]'s adapted screenplay was criticised by [[Vincent Canby]] in ''[[The New York Times]]'': "There is evidence of Mr. Stoppard's wit in the dialogue, but the lines are not easily spoken, which is not to say that they are unspeakable. They are clumsy."<ref name="canby">{{cite news|url=https://www.nytimes.com/1990/12/19/movies/review-film-sean-connery-in-the-russia-house.html |first=Vincent |last=Canby |title=Movie Review - The Russia House |website=movies.nytimes.com |archive-date=2009-08-10 |archive-url=https://web.archive.org/web/20090810200757/https://www.nytimes.com/1990/12/19/movies/review-film-sean-connery-in-the-russia-house.html |url-access=subscription |url-status=live |date=December 19, 1990}}</ref> [[Roger Ebert]] held a similar view in the ''[[Chicago Sun-Times]]'': "What's good are the few emotional moments that break out of the weary spy formula: Connery declaring his love for Pfeiffer, or the British and Americans getting on each other's nerves. But these flashes of energy are isolated inside a screenplay that is static and boring, that drones on lifelessly through the le Carré universe, like some kind of space probe that continues to send back random information long after its mission has been accomplished."<ref>{{cite news|url=https://www.rogerebert.com/reviews/the-russia-house-1990 |first=Roger |last=Ebert |title=The Russia House :: rogerebert.com |website=rogerebert.com |date=December 21, 1990}}</ref>
+
+[[Sean Connery]] was praised for his portrayal of Barley, "bluff, incorrigible, jazz-loving... his finest performance in ages."<ref name="time out"/> ''[[Variety (magazine)|Variety]]'' wrote: "As the flawed, unreliable publisher, Connery is in top form."<ref name="variety">{{cite news|url=https://variety.com/1989/film/reviews/the-russia-house-1200428182/ |title=The Russia House Review |work=Variety.com |access-date=2009-11-17 | date=January 1, 1990}}</ref> Peter Travers in ''[[Rolling Stone]]'' thought he captured "the 'splendid quiet' that le Carré found in Blair."<ref name="travers"/> Hal Hinson in ''The Washington Post'' wrote: "This may be the most complex character Connery has ever played, and without question it's one of his richest performances. Connery shows the melancholy behind Barley's pickled charm, all the wasted years and unkept promises."<ref name="hinson"/> Desson Howe, also in ''The Washington Post'', wrote: "Sean Connery, like [[Anthony Quinn]], takes a role like a vitamin pill, downs it, then goes about his bighearted business of making the part his idiosyncratic own."<ref name="howe">{{cite news|url=https://www.washingtonpost.com/wp-srv/style/longterm/movies/videos/therussiahouserhowe_a0b2c7.htm |first=Desson |last=Howe |title='The Russia House' (R) |website=washingtonpost.com |date=December 21, 1990}}</ref> However, he received criticism from the ''[[New York Times]]'', who thought that the "usually magnetic Mr. Connery... is at odds with Barley, a glib, lazy sort of man who discovers himself during this adventure. Mr. Connery goes through the movie as if driving in second gear."<ref name="canby"/>
+
+[[Michelle Pfeiffer]] also garnered critical plaudits for delivering "the film's most persuasive performance... Miss Pfeiffer, sporting a credible Russian accent, brings to it a no-nonsense urgency that is missing from the rest of the movie,"<ref name="canby"/> according to ''The New York Times''. Desson Howe in ''The Washington Post'' wrote: "As Katya, a mother who risks her love to smuggle a document and falls for a Westerner in the process, her gestures are entirely believable, her accent (at least to one set of Western ears) is quietly perfect."<ref name="howe"/> Peter Travers in ''[[Rolling Stone]]'' wrote that "Pfeiffer, who gets more subtle and incisive with each film, is incandescent as Katya."<ref name="travers"/> Hal Hinson in ''The Washington Post'' congratulated her for portraying a rounded character: "Her triumph goes beyond her facility with the Russian accent; other actresses could have done that. She's great at playing contradictions, at being tough yet yielding, cloaked yet open, direct yet oblique. What's she's playing, we suspect, is the great Russian game of hide-and-seek. But Pfeiffer gives it a personal dimension. Katya holds herself in check, but her wariness, one senses, is as much personal as it is cultural -- the result, perhaps, of her own secret wounds. It's one of the year's most full-blooded performances."<ref name="hinson"/> However, Pfeiffer also had her detractors. ''[[Variety (magazine)|Variety]]'' thought that her "Russian accent proves very believable but she has limited notes to play."<ref name="variety"/> ''[[Time Out (company)|Time Out]]'' wrote that "Pfeiffer can act, but her assumption of a role for which her pouty glamour is inappropriate – a Russian office-worker seen rubbing shoulders in the bus queues – is a jarring note."<ref name="time out"/>
+
+==Awards and nominations==
+[[Fred Schepisi]] was nominated for the [[Golden Bear]] at the [[41st Berlin International Film Festival]].<ref name="Berlinale">{{cite web |url=http://www.berlinale.de/en/archiv/jahresarchive/1991/02_programm_1991/02_Programm_1991.html |title=Berlinale: 1991 Programme |access-date=2011-03-26 |work=berlinale.de}}</ref><ref name="awards">{{cite web|url=https://www.imdb.com/title/tt0100530/awards |title=The Russia House (1990) - Awards |website=IMDB |access-date=2009-11-16}}</ref>
+
+[[Michelle Pfeiffer]] was nominated for the [[Golden Globe Award for Best Actress - Motion Picture Drama]], but lost to [[Kathy Bates]] in ''[[Misery (film)|Misery]]'' (1990).<ref name="awards"/>
+
+==Home video release==
+MGM released ''The Russia House'' on DVD on December 26, 2001.<ref>{{cite web|author=Paul Chambers|url=https://www.cnn.com/2001/SHOWBIZ/Movies/12/26/dvd.reviews/index.html |title=DVD reviews: 'Evolution,' 'The Russia House' - December 26, 2001 |publisher=CNN.com |date= |accessdate=2022-09-07}}</ref>
+
+Twilight Time released a limited-edition version of the film on Blu-ray on July 12, 2016.<ref>{{cite web|url=http://www.twilighttimemovies.com/russia-house-the-blu-ray/|title=Russia House, The (Blu-ray)|website=Twilight Time Movies}}</ref>  The release included booklet notes by Julie Kirgo, a vintage promotional documentary about the making of the film, a trailer and an isolated score ([[Diegetic music|non diegetic]]) and source ([[Diegetic music|diegetic]]) music track.
+
+The film was re-released on Blu-ray by Sandpiper Pictures on June 14, 2022.<ref>{{cite web | url=https://www.blu-ray.com/news/?id=30565 | title=Sandpiper Pictures: The Russia House and Richard III Prepped for Blu-ray }}</ref> Their release included the trailer. It was also a single-layer Blu-ray, whereas the previous release had contained a larger file size, on a dual-layer Blu-ray.
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Portal|Film}}
+* {{IMDb title|0100530}}
+* {{TCMDb title|88799}}
+* {{AFI film|58685}}
+* {{Mojo title|russiahouse}}
+* {{Rotten Tomatoes|russia_house}}
+
+{{Fred Schepisi}}
+{{Tom Stoppard}}
+{{John le Carré}}
+
+{{DEFAULTSORT:Russia House (film), The}}
+[[Category:1990 films]]
+[[Category:1990s spy films]]
+[[Category:1990 thriller films]]
+[[Category:American political drama films]]
+[[Category:American political thriller films]]
+[[Category:American romantic drama films]]
+[[Category:American spy films]]
+[[Category:Cold War spy films]]
+[[Category:Films about MI6]]
+[[Category:1990 Russian-language films]]
+[[Category:Films based on works by John le Carré]]
+[[Category:Films directed by Fred Schepisi]]
+[[Category:Films set in Lisbon]]
+[[Category:Films set in Moscow]]
+[[Category:Films set in the Soviet Union]]
+[[Category:Films shot in British Columbia]]
+[[Category:Films shot in Lisbon]]
+[[Category:Films shot in London]]
+[[Category:Films shot in Moscow]]
+[[Category:Films shot in Saint Petersburg]]
+[[Category:Metro-Goldwyn-Mayer films]]
+[[Category:Films shot at Pinewood Studios]]
+[[Category:Films with screenplays by Tom Stoppard]]
+[[Category:Films scored by Jerry Goldsmith]]
+[[Category:1990 drama films]]
+[[Category:Films produced by Paul Maslansky]]
+[[Category:Films about the KGB]]
+[[Category:Films about the Central Intelligence Agency]]
+[[Category:1990 English-language films]]
+[[Category:1990 American films]]
+[[Category:English-language thriller films]]
+[[Category:Russian-language thriller films]]
+[[Category:English-language romantic drama films]]

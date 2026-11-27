@@ -1,0 +1,58 @@
+{{Значения|Слежка (значения)}}
+'''Скры́тое наблюде́ние''' ('''нару́жное наблюде́ние''', сленг. — '''сле́жка''', '''нару́жка''', '''хвост''') — комплекс мероприятий, которые проводят оперативные службы в рамках [[Оперативно-разыскная деятельность|оперативно-разыскной деятельности]] по скрытому, негласному, либо зашифрованному визуальному наблюдению за лицом, представляющим оперативный интерес, с целью получения о нём и его образе жизни максимально полной информации.
+
+== Формы скрытого наблюдения ==
+[[Файл:Surveillance video cameras, Gdynia.jpeg|right|thumbnail|250px|«Гнездо» с [[Видеонаблюдение|камерами наружного наблюдения]]]]
+В зависимости от условий, в которых проводятся мероприятия, скрытое наблюдение может проводиться в следующих формах:
+* скрытое негласное наблюдение — условия, в которых [[оперативный сотрудник]] скрывает своё присутствие от объекта наблюдения.
+* зашифрованное негласное наблюдение — условия, в которых оперативный сотрудник находится в непосредственной близости от объекта, не скрывает своего присутствия, но тщательно маскирует свои действия под благовидным, не вызывающим у объекта внимания предлогом.
+
+По техническому оснащению, негласное наблюдение может проводиться:
+* с использованием технических средств наблюдения, видео- и звукозаписи;
+* без использования технических средств.
+
+По форме организации наружное наблюдение подразделяется на: стационарное, подвижное и зональное (поэтапно-территориальное). Существует два способа наружного наблюдения: сопровождающее, при котором контроль за поведением объекта ведется с позиций, находящихся позади него (как при пешем передвижении объекта, так и при его поездках на автотранспорте) и встречное, при котором оно ведется с позиций, находящихся впереди объекта (как по маршруту следования объекта, так и в местах его вероятного появления) и несколько приемов: «цепочка» (сотрудники следуют за объектом один за другим, соблюдая определённую дистанцию, и периодически меняются местами, чтобы избежать выявления), «вилка» (наблюдение за объектом осуществляется одновременно с нескольких сторон), «лидирование» (наблюдение за объектом ведется из оперативной автомашины, идущей на определённом расстоянии впереди автомашины объекта), наблюдение по параллельным улицам, опережение и др.<ref>[http://enc-dic.com/kontr/Nabljudenie-vstrechnoe-433.html Наблюдение встречное] {{Wayback|url=http://enc-dic.com/kontr/Nabljudenie-vstrechnoe-433.html |date=20170216132613 }} // Контрразведывательный словарь / Высшая школа КГБ имени Ф. Э. Дзержинского. М.: [[Высшая школа КГБ имени Ф. Э. Дзержинского|Научно-издательский отдел ВШКГБ им. Ф. Э. Дзержинского]], 1972. — С. 158</ref>
+
+== История ==
+Негласное наблюдение как метод получения информации существует с древности.
+
+В [[Российская империя|России]] негласное наблюдение было официально закреплено [[Нормативный правовой акт|нормативно-правовыми актами]] во второй половине [[XIX век]]а. Ранее эта функция была возложена в целом на [[департамент полиции|полицию]]. С созданием [[Уголовный розыск|уголовно-сыскных]] и [[Охранное отделение|охранных отделений]] полиции возникла необходимость выделения определённых лиц для этих целей, так как штатных агентов любой бродяга знал в лицо. Так возник институт [[филёр]]ов.
+
+В [[Союз Советских Социалистических Республик|СССР]] служба наружного наблюдения имелась у [[История советских органов госбезопасности|органов государственной безопасности]] с самого начала их основания. С 1954 года служба наружного наблюдения входила в состав {{s|7-го Управления}} [[Комитет государственной безопасности СССР|КГБ СССР]]). В 1938 году своя служба наружного наблюдения появилась и у [[уголовный розыск|уголовного розыска]]. В [[Министерство внутренних дел СССР|МВД СССР]] службу наружного наблюдения курировало {{s|7-е управление}} МВД СССР. В 1991 году в России было создано [[Оперативно-поисковое управление МВД России|Оперативно-поисковое управление (ОПУ) МВД РФ]], курирующее подразделения наружного наблюдения региональных органов внутренних дел<ref>Стерледев К.[http://www.pravda.ru/sport/cupper/01-10-2003/38694-special-0/  Бойцы невидимого фронта] {{Wayback|url=http://www.pravda.ru/sport/cupper/01-10-2003/38694-special-0/ |date=20170216143319 }} // [[Правда.ру]], 01.10.2003</ref>.
+
+== Примечания ==
+{{примечания}}
+
+== Литература ==
+* Allmer, Thomas (2012). «Towards a Critical Theory of Surveillance in Informational Capitalism». Frankfurt am Main: Peter Lang. ISBN 978-3-631-63220-8
+* Feldman, Jay. (2011). ''Manufacturing Hysteria: A History of Scapegoating, Surveillance, and Secrecy in Modern America''. New York, NY: Pantheon Books. ISBN 0-375-42534-9
+* Fuchs, Christian, Kees Boersma, Anders Albrechtslund, and Marisol Sandoval, eds. (2012). «Internet and Surveillance: The Challenges of Web 2.0 and Social Media». New York: Routledge. ISBN 978-0-415-89160-8
+* {{нп3|Гарфинкель, Симпсон|Garfinkel, Simson||Simson Garfinkel}}, ''Database Nation; The Death of Privacy in the 21st Century''. O’Reilly & Associates, Inc. ISBN 0-596-00105-3
+* Gilliom, John ''Overseers of the Poor: Surveillance, Resistance, and the Limits of Privacy'', [[University Of Chicago Press]], ISBN 978-0-226-29361-5
+* Haque, Akhlaque. (2015). Surveillance, Transparency and Democracy: Public Administration in the Information Age. [[University of Alabama Press]], Tuscaloosa, AL. ISBN 978-0-8173-1877-2
+* Harris, Shane. (2011). ''The Watchers: The Rise of America’s Surveillance State''. London, UK: [[Penguin Books]] Ltd. ISBN 0-14-311890-0
+* Hier, Sean P., & Greenberg, Joshua (Eds.). (2009). ''Surveillance: Power, Problems, and Politics''. Vancouver, CA: UBC Press. ISBN 0-7748-1611-2
+* Jenkins, Peter ''Advanced Surveillance Training Manual'', Intel Publishing, UK ISBN 0-9535378-1-1
+* Jenkins, Peter ''Surveillance Tradecraft'', Intel Publishing, UK ISBN 978-0-9535378-2-2
+* [[Дженсен, Деррик|Jensen, Derrick]] and Draffan, George (2004) ''Welcome to the Machine: Science, Surveillance, and the Culture of Control'' [[Chelsea Green Publishing Company]]. ISBN 978-1-931498-52-4
+* Laidler, Keith. (2008). ''Surveillance Unlimited: How We’ve Become the Most Watched People on Earth''. Cambridge, AU: Icon Books Ltd. ISBN 978-1-84046-877-9
+* Lyon, David (2001). ''Surveillance Society: Monitoring in Everyday Life''. Philadelphia: [[Open University Press]]. ISBN 978-0-335-20546-2
+* Lyon, David (Ed.). (2006). ''Theorizing Surveillance: The Panopticon and Beyond''. Cullompton, UK: [[Willan Publishing]]. ISBN 978-1-84392-191-2
+* Lyon, David (2007) ''Surveillance Studies: An Overview''. Cambridge: Polity Press. ISBN 978-0-7456-3591-0
+* Matteralt, Armand. (2010). ''The Globalization of Surveillance''. Cambridge, UK: [[Polity Press]]. ISBN 0-7456-4511-9
+* Parenti, Christian ''The Soft Cage: Surveillance in America From Slavery to the War on Terror'', [[Basic Books]], ISBN 978-0-465-05485-5
+* Petersen, J.K. (2012) ''Handbook of Surveillance Technologies, Third Edition'', [[Taylor & Francis]]: [[CRC Press]], 1020 pp., ISBN 978-1-439873-15-1
+* Petersen, J.K. (2012) ''Introduction to Surveillance Studies'', Taylor & Francis: CRC Press, 416 pp., ISBN 978-1-466555-09-9
+* Staples, William G. (2000). ''Everyday Surveillance: Vigilance and Visibility in Post-Modern Life''. Lanham, MD: [[Rowman & Littlefield]] Publishers. ISBN 0-7425-0077-2
+
+== Ссылки ==
+* [http://chekist.ru/article/723 Федеральный закон «Об оперативно-розыскной деятельности»]
+* [http://www.pravoved.in.ua/section-law/129-zuoord.html Закон Украины «Об оперативно-розыскной деятельности»]
+* [http://www.agentura.ru/text/biblio/orz.txt Оперативно-розыскное законодательство и специальные технические средства]
+* [http://www.crime-research.ru/library/orz_ord.htm Специальные технические средства негласного получения информации]
+* [https://web.archive.org/web/20090608130239/http://www.agentura.ru/library/narugka/ Инструкция начальникам охранных отделений по организации наружных наблюдений]
+{{Внешние ссылки}}
+{{Разведывательная  деятельность}}
+{{Перевести|en|Surveillance}}
+
+[[Категория:Оперативно-разыскная деятельность]]
