@@ -272,3 +272,4 @@
 - 2026-11-27 kap. 27: doplnených 5 fotografií z Commons od autora (U-2 NASA, Powers, C-119, Bajkonur 1965, San Cristóbal); kniha 455 strán, bez varovaní.
 - 2026-11-27 analýza: porovnanie štýlu hlavného textu (A kap. 1–4, B 7–9, C 19–21, D 24, 25, 27) – [[kontroly/styl-porovnanie-2026-11-27]]; bez rozhodnutí.
 - 2026-11-27 plán: [[kontroly/plan-redakcie-cast4-2026-11-27]] (pilot kap. 20).
+- 2026-11-27 kap. 20 pilot: posudky troch čitateľov (slovakistka, redaktor, čitateľ); verzia 2 zapracúva zhodné pripomienky (+2,5 % slov, priem. veta 17,1); metóda doplnená v pláne.

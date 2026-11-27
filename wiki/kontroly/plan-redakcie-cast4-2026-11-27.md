@@ -39,6 +39,14 @@ Porovnanie (kap. 1–4 / etalón kap. 7): priemerná veta 16,5 / 16,8, predložk
 2. Po schválení pilota ostatné kapitoly v poradí 17, 21, 18, 14, 16, 19, po dvoch. Pri každej dávke metriky, ukážky a kontrola sadzby (preklad, delenie mien).
 3. Na konci stránky kapitol (riadok o redakcii), log.md, súhrnná tabuľka pred a po.
 
+## Úprava metódy po pilote (kap. 20, posudky troch čitateľov)
+- Metriky nie sú kvóty. Otázka čitateľa len tam, kde ju naozaj má, a po udalosti; najviac jedna na podkapitolu; otvára odsek.
+- Za problém sa pokladá len dátum na začiatku vety. Začiatok situáciou alebo miestom sa nemení.
+- Súvetie deliť len pri dvoch súperiacich témach, inak prestavať.
+- Konce podkapitol: konkrétny fakt s iróniou ako v kap. 7, nie morálka; overiť, či myšlienku nenesie záverečný odsek, Na zamyslenie či zhrnutie.
+- Názory historikov stavať vedľa seba bez verdiktu. Po presunoch kontrolovať zámená, podmety a opakovania.
+- Delta funkčných slov nie je cieľ.
+
 ## Príloha: kandidátne miesta (strojový výber, nie verdikt)
     
     ######## kap. 14: viet 176, priemer 17.3, predl. začiatky 24 %, z toho dátumové 10
