@@ -126,8 +126,14 @@ Figurína fungovala, no dala sa použiť len zriedka. Auto totiž napokon prišl
 
 Tolkačov odmietal schránky, pretože aj schránka vyžaduje dôstojníka bez sledovania. Väčšina agentov za železnou oponou však takú možnosť nemala. V Moskve Ogorodnik svojho dôstojníka nikdy nevidel a celé roky žil len zo signálov, rádiových správ a kameňov, tehál či potkanov, ktoré niekto položil na smluvené miesto. Spojenie, ktoré nepotrebuje stretnutie, je druhou polovicou moskovských pravidiel. Kto ho dokonale zvládne, nemusí sa sledovateľov zbavovať, pretože im nikdy neukáže, s kým je spojený. Schránky, mikrobodky, číselné stanice a jednorazové tabuľky, ktorými sa tajné správy prenášali bez toho, aby sa odosielateľ a príjemca stretli, majú vlastné dejiny a vlastné vynálezy.
 
+#figure(
+  placement: auto,
+  image("../obrazky/ch23/23-04-most-1908.jpg", width: 100%),
+  caption: [Krasnolužský most, vtedy most cisára Mikuláša II., krátko po dokončení v rokoch 1908 – 1909. V okienku jednej z jeho kamenných veží nechávala CIA v roku 1977 zásielky pre agenta „Trigona“. Foto: album Moskovskej okružnej železnice, voľné dielo],
+) <fig:most-1908>
+
 #na-cestach[
-  Krasnolužský železničný most cez rieku Moskva pri štadióne Lužniki slúži dodnes Malému okruhu moskovskej železnice. Pôvodný oceľový oblúk z roku 1907 nahradili v roku 2001 novým, no ten stojí na starých pilieroch a most z neďalekého nábrežia pripomína ten, na ktorom KGB zadržala Marthu Petersonovú. Výšková budova na Kudrinskom námestí, v ktorej býval Adolf Tolkačov, stojí neďaleko amerického veľvyslanectva na Novinskom bulvári (mapa~@map:moskva23).
+  Krasnolužský železničný most (obrázok~@fig:most-1908) cez rieku Moskva pri štadióne Lužniki slúži dodnes Malému okruhu moskovskej železnice. Pôvodný oceľový oblúk z roku 1907 nahradili v roku 2001 novým, no ten stojí na starých pilieroch a most z neďalekého nábrežia pripomína ten, na ktorom KGB zadržala Marthu Petersonovú. Výšková budova na Kudrinskom námestí, v ktorej býval Adolf Tolkačov, stojí neďaleko amerického veľvyslanectva na Novinskom bulvári (mapa~@map:moskva23).
 ]
 
 #na-zamyslenie[

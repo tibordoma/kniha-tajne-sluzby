@@ -27,4 +27,4 @@ Pramene: CIA Royden 2003 (Tolkačov), CIA príbeh TRIGON 2016, CIA múzeum (pero
 Overené a opravené: prvý pokus Tolkačova – nemenovaný šéf stanice (nie Hathaway, ako en wiki); Ogorodnik zatknutý 21. 6. večer, CIA uvádza smrť 22. 6.; dve verzie naverbovania (CIA vs. KGB); vypustené vymyslené detaily scény (ticho v slúchadle, „otočila sa na odchod“), „tisíce sledovateľov“, motív Petersonovej pre Moskvu, dôvod prepustenia dôstojníka 1985; Fischerove pochybnosti s protiargumentom (politbyro).
 Drift: odseky začínajúce dátumom slovom prepísané (5 miest), úderné začiatky („Tri týždne potom…“, „Tentoraz to bol falošný poplach.“), pravidlo „nestrias sledovanie nápadne“ len raz (text), nie v rámčeku; neistota pri Ogorodnikovi bez formulky.
 Most von → kap. 24: spojenie bez stretnutia (schránky, mikrobodky, číselné stanice, jednorazové tabuľky).
-Fotka mosta: Commons File:Nicholas_II_railway_bridge_(1908).jpg (PD, 1516 × 730) – Commons vracal 429, nestiahnuté; voliteľné.
+Fotka mosta 23-04-most-1908.jpg (Commons File:Nicholas_II_railway_bridge_(1908).jpg, PD, album Moskovskej okružnej železnice) – dodal autor, obr. 23.5 pri Na cestách.

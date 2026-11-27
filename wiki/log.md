@@ -251,3 +251,4 @@
 - Plán schválený (Petersonová menovaná, dôstojník CIA z 1985 bez mena – rozhodnutia.md). AI 23-10 – 23-12 od autora.
 - Rešerš: [[pripady/trigon-1977]], [[pripady/tolkacov-1977-1985]], [[pripady/sprava-sledovania-stb]], [[pojmy/sledovanie]]; pramene CIA (Royden 2003, TRIGON 2016, múzeum), Crypto Museum, ÚSTR, wiki.
 - ch23.typ, mapa 23.1 (nový OSM výrez moskva-zapad), styl.typ (delenie mien Krasnolužsk, Solženicyn, Stonehous…), main.typ. Kniha 413 strán, bez varovaní.
+- 2026-11-27 kap. 23: fotka Krasnolužského mosta 1908 od autora (obr. 23.5); kniha 415 strán.
