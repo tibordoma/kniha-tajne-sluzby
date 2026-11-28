@@ -1,0 +1,87 @@
+{{Infobox Organizácia
+| ŠtýlTela              =
+| Názov                 = Slovenská informačná služba
+| ŠtýlNázvu             =
+| Obrázok               = Official Seal SIS.png|náhľad
+| ŠírkaObrázku          =
+| AltTextObrázku        = 
+| KomentárObrázku       = 
+| Motto                 = 
+| Nasledovník           =
+| Vznik                 = [[1993]], [[Bratislava]]
+| Zánik                 = 
+| Typ                   = [[štátny orgán]]
+| Zameranie             = spravodajská ochrana Slovenskej republiky a jej záujmov
+| Ústredie              = 
+| Miesto                = [[Bratislava]]
+| Súradnice             = {{Súradnice|48.164835|17.134026}}
+| MenoLídra             = 
+| Webstránka            = {{url|https://www.sis.gov.sk}}
+| PredchádzajúciNázov   =
+| Poznámka              =
+| Portál                = 
+}}
+
+'''Slovenská informačná služba''', skrátene '''SIS''', je slovenská [[spravodajská služba]] so sídlom v [[Bratislava|Bratislave]].
+
+== Činnosť ==
+SIS pracuje na základe tzv. integrovaného modelu spravodajskej služby, plní úlohy v oblasti vnútorného (domáceho) i vonkajšieho (zahraničného) spravodajstva. 
+
+SIS v rozsahu svojej pôsobnosti a svojich oprávnení získava a zákonom ustanoveným príjemcom poskytuje informácie o možných ohrozeniach ústavného zriadenia bezodkladne a systematicky. Vnútorný poriadok a bezpečnostné informácie zamerané na ochranu zahraničnopolitických a hospodárskych záujmov štátu. SIS sa v súčinnosti podieľa na odhaľovaní procesných štruktúr ohrozenia a snaží sa anulovať bezpečnostné hrozby proti [[Slovensko|Slovenskej republike]], členským štátom [[Európska únia|EÚ]] a [[Organizácia Severoatlantickej zmluvy|NATO]], ako aj na ochrane bezpečnosti medzinárodného spoločenstva. SIS aktívne spolupracuje s partnerskými spravodajskými službami a Ministerstvom obrany SR a taktiež globálne  komunikuje s medzinárodnými organizáciami.
+
+== Úlohy SIS ==
+* Ochrana Slovenskej republiky pred cudzími výzvednými službami a špiónmi.
+* Ochrana Slovenskej republiky pred počítačovými zločinmi a zločinmi používajúce high-tech technológie.
+* Ochrana občianskych práv.
+* Ochrana utajovaných skutočností.
+* Ochrana záujmov Slovenskej republiky.
+* Boj proti zločinným organizáciám a spoločnostiam.
+* Zabezpečiť bezpečnosť občanov Slovenskej republiky.
+
+== História ==
+=== Vznik ===
+SIS vznikla zriadením na základe zákona [[Národná rada Slovenskej republiky|Národnej rady Slovenskej republiky]] číslo 46/1993 Zbierky zákonov z [[21. január]]a [[1993]] o Slovenskej informačnej službe po vzniku samostatnej [[Slovensko|Slovenskej republiky]]. Vznikla ako reakcia na potrebu vytvoriť vlastnú [[Spravodajská služba|spravodajskú službu]] vznikajúceho štátu. Nadväzuje na činnosť Federálnej bezpečnostnej informačnej služby (FBIS) bývalej [[Česká a Slovenská Federatívna Republika|Českej a Slovenskej Federatívnej Republiky]]. FBIS zanikla zákonom číslo 543/1992 [[Federálne zhromaždenie (Česko-Slovensko)|Federálneho zhromaždenia]] o zrušení FBIS.
+
+== Organizačná štruktúra ==
+[[Súbor:Struktura SIS.png|thumb|Organizačná štruktúra Slovenskej informačnej služby]]
+Činnosť SIS vychádza z integrovaného modelu spravodajskej služby, teda plní úlohy na úseku domáceho a zahraničného spravodajstva. SIS riadi a na verejnosti zastupuje riaditeľ, ktorého na základe návrhu [[Vláda Slovenskej republiky|vlády SR]] vymenúva [[Prezident Slovenskej republiky|prezident SR]]. Riaditeľ SIS predkladá najmenej raz ročne [[Národná rada Slovenskej republiky|Národnej rade SR]] správu o plnení úloh SIS. 
+
+Podľa zákona o SIS je príslušník Slovenskej informačnej služby povinný pri plnení úloh dbať na česť, vážnosť a dôstojnosť osôb, aj na svoju vlastnú, ako aj na to, aby osobám v súvislosti s jeho činnosťou nevznikla škoda alebo iná ujma. 
+
+Podľa údajov z oficiálnej webovej stránky tvoria personálne zloženie SIS 60% muži a 40% ženy. Z toho tvoria 11% ľudia do 30 rokov, 47% 31 až 40 roční, 30% 41 až 50 roční a 12% ľudia nad 50 rokov. Podiel príslušníkov SIS s vysokoškolským vzdelaním tvorí 68%.<ref>{{Citácia elektronického dokumentu|priezvisko=|meno=|titul=Organizačná štruktúra SIS|url=https://www.sis.gov.sk/o-nas/organizacna-struktura.html|dátum vydania=06.11.2019|dátum prístupu=06.11.2019|vydavateľ=}}</ref>
+=== Riaditelia SIS ===
+# JUDr. [[Vladimír Mitro]] ([[21. január]] [[1993]]{{--}}[[23. február]] [[1995]])
+# Ing. [[Ivan Lexa]] ([[18. apríl]] [[1995]]{{--}}[[27. október]] [[1998]])
+# Mgr. [[Rudolf Žiak]] ([[27. október]] [[1998]]{{--}}[[3. november]] [[1998]])
+# JUDr. [[Vladimír Mitro]] ([[3. november]] [[1998]]{{--}}[[31. marec]] [[2003]])
+# Gen. Ing. [[Ladislav Pittner]], CSc. ([[4. apríl]] [[2003]]{{--}}[[26. júl]] [[2006]])
+# Ing. [[Jozef Magala]] ([[27. júl]] [[2006]]{{--}}[[25. august]] [[2010]])
+# Ing. [[Karol Mitrík]] ([[25. august]] [[2010]]{{--}}[[3. máj]] [[2012]])
+# Ing. [[Ján Valko]] ([[3. máj]] [[2012]]{{--}}[[6. júl]] [[2016]])
+# Ing. [[Anton Šafárik]] ([[30. jún]] [[2016]]{{--}}[[6. apríl]] [[2020]])
+# Ing. Vladimír Pčolinský, PhD. ([[6. apríl]] [[2020]]{{--}}[[14. marec]] [[2021]])
+# JUDr. [[Michal Aláč]], PhD. ([[6. máj]] [[2021]]{{--}}23. august 2023)
+# Tomáš Rulíšek (poverený riadením od [[23. august]] [[2023]]{{--}}26. august 2024)
+# [[Pavol Gašpar]] ([[26. august]] [[2024]]{{--}}súčasnosť)
+
+Dňa 30. júna 2016 sa stal riaditeľom [[Anton Šafárik]].<ref name=sefsis16/> Jeho vymenovanie bolo považované za kontroverzné, dosiaľ neboli známe žiadne jeho aktivity v oblasti bezpečnostných zložiek. Bol považovaný za nábožného človeka, pred menovaním posobil ako prezident Zboru dobrovoľníkov Maltézskeho rádu na Slovensku, podieľal sa aj na návšteva [[Pápež|Pápeža]] [[Ján Pavol II.|Jána Pavla II.]] na Slovensku v roku 2003. Neoficiálne bol nominantom [[Slovenská národná strana (1990)|SNS]], prvýkrát tak nebol post obsadený premiérovi blízkym človekom.<ref name=sefsis16/>
+
+6. apríla 2020 bol za riaditeľa SIS vládou vymenovaný Vladimír Pčolinský.<ref name="hnonline-vlada-vymenila-sefa-sis-tajnych-bude">{{Citácia periodika | priezvisko = | meno = | autor = kl | odkaz na autora = | titul = Vláda vymenila šéfa SIS. Tajných bude riadiť brat poslanca Sme rodina | periodikum = Hospodárske noviny | odkaz na periodikum = Hospodárske noviny | url = https://slovensko.hnonline.sk/2126732-vlada-vymenila-sefa-sis-tajnych-bude-riadit-brat-poslanca-sme-rodina | issn = 1336-1996 | vydavateľ = MAFRA Slovakia | miesto = Bratislava | dátum = 2020-04-06 | dátum prístupu = 2020-04-06 }}</ref> Dňa 15. apríla 2020 Vladimíra Pčolinského za riaditeľa vymenovala prezidentka Zuzana Čaputová.<ref>{{Citácia periodika | priezvisko = | meno = | autor = TASR | odkaz na autora = | titul = Prezidentka vymenovala Vladimíra Pčolinského za šéfa SIS | periodikum = Pravda | odkaz na periodikum = Pravda (slovenský denník) | url = https://spravy.pravda.sk/domace/clanok/548670-prezidentka-vymenovala-vladimira-pcolinskeho-za-sefa-sis/ | issn = 1336-197X | vydavateľ = Perex | miesto = Bratislava | dátum = 2020-04-15 | dátum prístupu = 2020-08-29}}</ref> Formálne to bola nominácia premiéra, ale neoficiálne bol nominantom strany [[SME RODINA]].<ref>{{Citácia periodika | priezvisko = Mikušovič | meno = Dušan | autor = | odkaz na autora = | titul = Dankov šéf SIS končí, nahradí ho človek, ktorý odfotografoval Kočnera s Tománkovou | periodikum = Denník N | odkaz na periodikum = Denník N | url = https://dennikn.sk/1842421/dankov-sef-sis-konci-nahradi-ho-clovek-ktory-odfotografoval-kocnera-s-tomankovou/ | issn = 1339-844X | vydavateľ = N Press | miesto = Bratislava | dátum = 2020-04-06 | dátum prístupu = 2020-08-29}}</ref>
+
+11. marca 2021 bol Pčolinský zadržaný [[Národná kriminálna agentúra Prezídia Policajného zboru|Národnou kriminálnou agentúrou]] kvôli podozreniu z korupcie.<ref name="teraz-naka-zadrzala-sefa-sis">{{Citácia periodika | priezvisko = | meno = | autor = TASR | odkaz na autora = | titul = NAKA zadržala šéfa SIS Vladimíra Pčolinského | periodikum = teraz.sk | odkaz na periodikum = | url = https://www.teraz.sk/slovensko/naka-zadrzala-sefa-sis-vladimira-pc/534008-clanok.html | issn = | vydavateľ = TASR | miesto = Bratislava | dátum = 2021-03-11 | dátum prístupu = 2021-03-12 }}</ref> 14. marca sa vzdal svojej funkcie riaditeľa SIS.<ref>{{Citácia elektronického dokumentu|titul=https://spravy.pravda.sk/domace/clanok/581130-sef-sis-pcolinsky-je-na-sude-rozhoduje-o-jeho-vazbe/|url=Vladimír Pčolinský sa vzdal funkcie riaditeľa SIS|dátum prístupu=2021-03-14|dátum vydania=2021-03-14|vydavateľ=Pravda|jazyk=sk}}</ref> Jeho predchodcom bol od 30. júna 2016 [[Anton Šafárik]].<ref name=sefsis16>{{Citácia elektronického dokumentu | priezvisko = Mikušovič | meno = Dušan | odkaz na autora = | titul = Nový šéf SIS: O jeho viere vieme viac ako o názoroch na bezpečnosť | url = https://dennikn.sk/501679/novy-sef-sis-viere-vieme-nazoroch-bezpecnost/ | dátum vydania = 2016-06-30 | dátum aktualizácie = | dátum prístupu = 2016-06-30 | vydavateľ = [[N Press]] | miesto = |jazyk = }}</ref> 20. apríla 2021 Boris Kollár za riaditeľa navrhol [[Michal Aláč|Michala Aláča]], dovtedajšieho námestníka.<ref name="dennikn-boris-kollar-navrhol-za-riaditela-sis">{{Citácia periodika | priezvisko = Tódová | meno = Monika | autor = | odkaz na autora = | titul = Boris Kollár navrhol za riaditeľa SIS doterajšieho námestníka služby Michala Aláča | periodikum = Denník N | odkaz na periodikum = Denník N | url = https://dennikn.sk/2358257/boris-kollar-navrhol-za-riaditela-sis-doterajsieho-namestnika-sluzby-michala-alaca/ | issn = 1339-844X | vydavateľ = N Press | miesto = Bratislava | dátum = 2021-04-20 | dátum prístupu = 2021-05-02 }}</ref> Aláča 28. apríla 2021 schválila vláda.<ref name="dennikn-vlada-schvalila-michala-alaca-za-noveho">{{Citácia periodika | priezvisko = | meno = | autor = | odkaz na autora = | titul = Vláda schválila Michala Aláča za nového | periodikum = Denník N | odkaz na periodikum = Denník N | url = https://dennikn.sk/minuta/2369035/ | issn = 1339-844X | vydavateľ = N Press | miesto = Bratislava | dátum = 2021-04-28 | dátum prístupu = 2021-05-02 }}</ref>
+
+17. augusta 2023 v rámci akcie NAKA s názvom Rozuzlenie bol medzi inými obvinený bývalý riaditeľ SIS Vladimír Pčolinský a vtedajší riaditeľ SIS [[Michal Aláč]]. Boli obvinení zo zločinu založenia, zosnovania a podporovania zločineckej skupiny (pričom hlavou skupiny mal byť spoluobvinený Peter Košč, v tom čase na úteku v zahraničí a zároveň toho času obžalovaný v korupčnej kauze súvisiacej s bývalým [[Úrad špeciálnej prokuratúry|špeciálnym prokurátorom]] [[Dušan Kováčik|Dušanom Kováčikom]]), zo zločinu zneužívania právomoci verejného činiteľa v úmysle zakryť alebo uľahčiť iný trestný čin a zo zločinu marenia spravodlivosti. V kauze Rozuzlenie bol zároveň obvinený riaditeľ Národného bezpečnostného úradu (NBÚ) Roman Konečný. Po jeho zadržaní a vykonaní procesných úkonov konštatoval službukonajúci prokurátor [[Úrad špeciálnej prokuratúry|Úradu špeciálnej prokuratúry]] (ÚŠP) dôvodnosť trestného stíhania vedenému voči Michalovi Aláčovi, pričom tento bude stíhaný na slobode. Prezidentka [[Zuzana Čaputová]] na návrh vlády [[Ľudovít Ódor|Ľudovíta Ódora]] 23. augusta odvolala Aláča z funkcie riaditeľa SIS a následne ho zbavila mlčanlivosti pre účely trestného konania. Vykonávaním funkcie bol poverený námestník riaditeľa SIS Tomáš Rulíšek.<ref>{{Citácia elektronického dokumentu|priezvisko=Dömeová|meno=Annamária|titul=Akcia Rozuzlenie: NAKA obvinila bývalého aj súčasného šéfa SIS aj podnikateľa Petra Košča|url=https://www.aktuality.sk/clanok/Dqs7eVR/akcia-rozuzlenie-naka-obvinila-byvaleho-aj-sucasneho-sefa-sis-aj-podnikatela-petra-kosca/|dátum vydania=17. august 2023|dátum prístupu=28. august 2023|vydavateľ=Aktuality.sk}}</ref><ref>{{Citácia elektronického dokumentu|priezvisko=Debnár|meno=Ján|titul=Prezidentka Zuzana Čaputová odvolala riaditeľa SIS Michala Aláča|url=https://www.aktuality.sk/clanok/h9N0yqj/prezidentka-zuzana-caputova-odvolala-riaditela-sis-michala-alaca/|dátum vydania=23. augusta 2023|dátum prístupu=28. augusta 2023|vydavateľ=Aktuality.sk}}</ref>
+
+Prezident [[Peter Pellegrini]] 70 dní po svojej inaugurácii za riaditeľa SIS vymenoval [[Pavol Gašpar|Pavla Gašpara]].<ref name="aktuality-pavol-gaspar-ofiko">{{Citácia periodika | priezvisko = | meno = | autor = | odkaz na autora = | titul = Pavol Gašpar je už oficiálne hlavou SIS, prezident s jeho vymenovaním čakal viac ako 70 dní | periodikum = Aktuality.sk | odkaz na periodikum = | url = https://www.aktuality.sk/clanok/oMwqnK6/pavol-gaspar-je-uz-oficialne-hlavou-sis-prezident-s-jeho-vymenovanim-cakal-viac-ako-70-dni/ | issn = | vydavateľ = Ringier Axel Springer Slovakia | miesto = Bratislava | dátum = 2024-08-26 | dátum prístupu = 2024-08-27 }}</ref><ref name="trend-prezident-vymenoval-gaspara">{{Citácia periodika | priezvisko = | meno = | autor = | odkaz na autora = | titul = Prezident vymenoval Pavla Gašpara za riaditeľa SIS | periodikum = Trend | odkaz na periodikum = Trend (slovenské periodikum) | url = https://www.trend.sk/spravy/prezident-vymenoval-pavla-gaspara-riaditela-sis | issn = 1336-2674 | vydavateľ = News and Media Holding | miesto = Bratislava | dátum = 2024-08-26 | dátum prístupu = 2024-08-27 }}</ref> Dovtedy bol Gašpar námestníkom riaditeľa s právomocami riaditeľa.<ref name="trend-prezident-vymenoval-gaspara"/>
+
+== Referencie ==
+{{referencie}}
+
+== Iné projekty ==
+{{projekt}}
+
+== Externé odkazy ==
+* [http://www.sis.gov.sk Slovenská informačná služba] – oficiálne stránky
+
+[[Kategória:Slovenská informačná služba| ]]
+[[Kategória:Slovenské spravodajské služby]]

@@ -1,0 +1,99 @@
+{{short description|Slovak governmental intelligence agency}}
+{{more citations needed|date=January 2013}}
+{{Infobox government agency
+| name            = Slovak Information Service
+| native_name     = Slovenská informačná služba
+| native_name_a   = (SIS)
+| native_name_r   = 
+| logo            = [[File:Official Seal SIS.png|150px]]
+| logo_size       = 
+| logo_caption    = Seal of the Slovak Information Service
+| seal            = 
+| seal_size       = 
+| seal_caption    = 
+| formed          = 15 February 1993
+| preceding1      = (Czechoslovak) Federal Security Information Service
+| preceding2      = 
+| dissolved       = 
+| superseding     = 
+| jurisdiction    = [[Government of Slovakia]]
+| headquarters    = Vajnorská Street 39, [[Bratislava]]
+| motto           = Caret periculo, qui etiam cum est tutus cavet
+| employees       = 
+| budget          = €94 747 839  (2025)<ref>{{Citation |last=Gašpar |first=Pavol |title=Návrh záverečného účtu za rok 2025 |date=April 2026 |trans-title=Draft Final Account for the Year 2025 |url=https://mmqx.sis.gov.sk/storage/files/zaverecny_ucet/2025/ZU_2025.pdf |publisher=Slovenská informačná služba |language=sk}}</ref>
+| minister1_name  = 
+| minister1_pfo   = 
+| minister2_name  = 
+| minister2_pfo   = 
+| chief1_name     = [[Pavol Gašpar]]
+| chief1_position = 
+| chief2_name     = 
+| chief2_position = 
+| parent_agency   = Security Council of the Slovak Republic
+| child1_agency   = 
+| child2_agency   = 
+| website         = [http://www.sis.gov.sk/ SIS website]
+| footnotes       = 
+}}
+
+'''Slovak Information Service''' ({{langx|sk|Slovenská informačná služba}}, '''SIS''') is an [[intelligence agency]] of the government of [[Slovakia]]. It was established on February 15, 1993, as a descendant of the ''Federálna bezpečnostná informačná služba'' (the domestic intelligence agency of [[Czechoslovakia]]).
+
+Slovenská informačná služba uses integrated intelligence model, which means it covers both domestic and foreign intelligence. Only military intelligence is covered by separate intelligence agency [[Vojenské spravodajstvo]].
+
+== History ==
+Independent Slovak Republic was formed on January 1, 1993, after Czechoslovakia existence ended on 31 December 1992 and with it its domestic intelligence agency Federal Security Information Service (''Federálna bezpečnostná informačná služba'' (FBIS)). On legal ground Slovakia was without intelligence service in the first days of its existence. On January 21, 1993, Slovak parliament passed Act No. 46/1993 Coll., on Slovak information service, which became effective on February 15, 1993.
+
+Slovak information service was established on February 15, 1993, as a descendant of the ''Federálna bezpečnostná informačná služba'' FBIS (the domestic intelligence agency of [[Czechoslovakia]]), but unlike its predecessor it is also charged with foreign intelligence. Separate foreign intelligence agency as a descendant to Czechoslovak ''Office for Foreign Relations and Information of the Federal Ministry of the Interior'' was not created in Slovakia. Its first director was Vladimír Mitro, who two years later asked the President of Slovakia to accept his resignation. Mitro later claimed that the reason for this was huge political pressure on him, especially the command to establish surveillance of certain journalists.
+
+The government of [[Vladimír Mečiar]] then changed the law to give the permission to name the SIS director to itself, rather than the President of Slovakia.<ref>{{Cite web | title=Tajomstvá tajných služieb – SIS | url=http://magazin.atlas.sk/spektrum/tajomstva-tajnych-sluzieb-sis/679593.html | archive-url=https://web.archive.org/web/20110820112315/http://magazin.atlas.sk/spektrum/tajomstva-tajnych-sluzieb-sis/679593.html | access-date=2024-12-26 | archive-date=2011-08-20}}</ref> Mečiar then named [[Ivan Lexa]] the director of SIS. Under Lexa, SIS became internationally known for numerous controversies including the kidnapping of President's son to [[Austria]] and his light torture in 1995, the [[Assassination of Róbert Remiáš]] in 1996 and many more.
+
+On 3 May 2012 President [[Ivan Gašparovič]] appointed Ján Valko to the post of Slovak Intelligence Service director, after Valko was nominated by Prime Minister [[Robert Fico]] and his candidacy was approved by the Slovak Government on 27 April 2012.<ref>{{cite news|title=Jan Valko Becomes New Head of SIS|url=http://195.46.72.16/free/jsp/search/view/ViewerPure_en.jsp?Document=..%2F..%2FInput_text%2Fonline%2F12%2F05%2Ftbaw53f313424.dat.1%40Fondy&QueryText=|archive-url=https://archive.today/20120707172402/http://195.46.72.16/free/jsp/search/view/ViewerPure_en.jsp?Document=../../Input_text/online/12/05/tbaw53f313424.dat.1@Fondy&QueryText=|url-status=dead|archive-date=July 7, 2012|access-date=20 May 2012|newspaper=TASR|date=3 May 2012}}</ref>
+
+On 6 July 2016, President [[Andrej Kiska]] appointed Ing. Anton Šafárik to the director post.<ref>{{cite web |url=http://www.sis.gov.sk/o-nas/riaditel.html |title=Slovenská informačná služba - O nás (About us) |author=<!--Not stated--> |access-date=2017-05-13}}</ref>
+
+On 15 April 2020, President [[Zuzana Čaputová]] appointed Vladimír Pčolinský to the director post.<ref>{{Cite web|url=https://spravy.pravda.sk/domace/clanok/548670-prezidentka-vymenovala-vladimira-pcolinskeho-za-sefa-sis/|title=Prezidentka vymenovala Vladimíra Pčolinského za šéfa SIS|date=April 15, 2020|website=Pravda.sk}}</ref> On 11 March 2021, National Crime Agency of Police force arrested director Pčolinský on charges of corruption. 3 days later Pčolinský resigned from his post as director and was removed from position, and employment of agency, by President Čaputová on 18 March 2021.<ref>{{Cite web|url=https://www.aktuality.sk/clanok/873434/vladimir-pcolinsky-rezignoval-na-post-sefa-sis-sud-ho-poslal-do-vazby/|title=Vladimír Pčolinský rezignoval na post šéfa SIS, súd ho poslal do väzby|date=March 14, 2021|website=Aktuality.sk}}</ref><ref>{{Cite web|url=https://spravy.rtvs.sk/2021/03/vladimir-pcolinsky-uz-nie-je-sefom-sis-caputova-ho-odvolala/|title=Vladimír Pčolinský už nie je šéfom SIS. Čaputová ho odvolala|first=Viktor|last=Háber|date=March 18, 2021|website=Správy RTVS}}</ref>
+
+== Tasks of SIS ==
+The Slovak Information Service, as with similar agencies in other countries, serves the following purposes:
+* Protection of the Slovak Republic from foreign spies and reconnaissance services.
+* Protection of confidential documents.
+* Protecting the interests of the Slovak Republic.
+SIS also handles tasks usually reserved for the police force:
+* Protection of the Slovak Republic from computer crimes and crimes using high-tech technology.
+* Fight against criminal organizations and companies.
+* Ensure the safety of the citizens of the Slovak Republic.
+Finally, SIS is also charged with protecting the civil rights of Slovak citizens.
+
+== Directors of SIS ==
+* [[Vladimír Mitro]], JUDr. – 21 January 1993 – 23 February 1995
+* [[Ivan Lexa]], Ing. – 18 April 1995 – 27 October 1998
+* [[Rudolf Žiak]] – 27 October – 3 November 1998
+* [[Vladimír Mitro]], JUDr. – 3 November 1998 – 31 March 2003
+* [[Ladislav Pittner]] – 4 April 2003 – 26 July 2006
+* [[Jozef Magala]] – 27 July 2006 – 25 August 2010
+* [[Karol Mitrík]] – 25 August 2010 – 3 May 2012
+* [[Ján Valko]] – 3 May 2012 – 6 July 2016
+* [[Anton Šafárik]] – 6 July 2017 – 6 April 2020
+* [[Vladimír Pčolinský]] – 6 April 2020 – 18 March 2021
+* [[JUDr. Michal Aláč]], PhD. – 6 May 2021 – 23 August 2023
+* Tomáš Rulíšek – in charge of management, 23 August 2023 – 26 August 2024
+* [[Pavol Gašpar]] – 26. August 2024 – now
+
+== See also ==
+* [[Vladimír Mečiar]]
+* [[Jaroslav Svěchota]]
+* [[Crime in Slovakia]]
+* [[Vojenské spravodajstvo]] - military intelligence agency in Slovakia
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [http://www.sis.gov.sk/ Oficial SIS website] '''(Slovak/ English)'''
+
+{{Domestic national intelligence agencies}}
+{{National intelligence agencies in Europe}}
+{{Authority control}}
+
+{{DEFAULTSORT:Slovenska informacna sluzba}}
+[[Category:Slovak intelligence agencies]]
