@@ -1,6 +1,6 @@
 # Kapitola 30 – Dáždnik, polónium, novičok
 
-**Stav:** plán schválený 2026-11-28, rešerš.
+**Stav:** napísaná 2026-11-28, čaká na posúdenie autora.
 **Súbor:** typst/kapitoly/ch30.typ
 **Časť:** V – Remeslo a technika (posledná kapitola časti).
 **Typ / etalón:** dokumentárny príbeh → kap. 7 (+ kap. 26 pri technike jedov).
@@ -19,3 +19,10 @@ AI (dodané 2026-11-28): 30-10 Markov na Waterloo Bridge, 30-11 lekári pri Litv
 - Vrbětice ako Medzitým u nás v kap. 30 (nie v kap. 38).
 - Navaľnyj áno, aj viac prípadov, ak treba.
 - Dva filmové rámčeky (Litvinenko, The Salisbury Poisonings).
+
+## Napísaná 2026-11-28
+Podkapitoly (6): Štipnutie na moste · Jedy z laboratória · Čaj v hoteli Millennium · Kľučka v Salisbury · Letisko v Kuala Lumpur · Prečo jed?
+Prvky: scéna A (končí „Ospravedlnil sa.“); karta prístroja guľôčka s ricínom; mýtus (dáždnik); pojem-box mokré veci (Trockij); karta agenta Stašinskij; Čo by ste usúdili (Geigerove počítače nič nenamerajú – alfa žiarenie); film-box Litvinenko (2022) a The Salisbury Poisonings (2020); Medzitým u nás Vrbětice; Na cestách; Na zamyslenie (zmysel vyšetrovania, keď páchateľa nevydajú); zhrnutie. Mapa 30-01 Londýn (OSM BBBike, nastroje/mapa_ch30_londyn.py); Salisbury bez mapy (Geofabrik a Overpass blokované; nastroje/osm_overpass.py pripravený na neskôr).
+Mená: neodsúdení podozriví nemenovaní (Litvinenko – „dvaja muži“, jeden je dnes poslancom Dumy; Salisbury – „dvaja muži“; Kuala Lumpur – „dve ženy“); Stašinskij menovaný.
+Most von: únos syna prezidenta 1995 → kap. 31.
+Fotky z Commons navrhnuté autorovi: Ricin bullet size.png; Forensic tent at The Maltings, Salisbury (cropped).jpg; Police in Salisbury after poisonings.jpg; LitvinenkoGrave.JPG; KLIA2 international departure hall 2016 September 1.jpg; Bohdan Stashynsky.jpg (licencia?).

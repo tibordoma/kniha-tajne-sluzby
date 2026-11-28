@@ -287,3 +287,4 @@
 - 2026-11-28 kap. 29: päť fotiek od autora zaradených; Pavlita menovaný (rozhodnutie autora).
 - 2026-11-28 kap. 29: fotky delfína (Irak 2003) a Hvaldimira zaradené; kapitola uzavretá, čaká na posúdenie.
 - 2026-11-28 kap. 30: plán schválený (scéna Markov, mená, Vrbětice, Navaľnyj, dva filmy); AI 30-10, 30-11 od autora.
+- 2026-11-28 kap. 30 napísaná: rešerš (Markov – premlčanie 2013, Stašinskij, laboratórium, Litvinenko – Owen 2016 a ESĽP 2021, Skripaľ a správa o Sturgessovej 12/2025, Kim Čong-nam, Navaľnyj – epibatidín 2/2026, Vrbětice – NCOZ 4/2024), stránky [[pripady/jedy-sluzieb]], [[pripady/vrbetice-2014]], mapa Londýna; delenie Berezovsk-; kniha 499 strán bez varovaní. Časť V hotová.

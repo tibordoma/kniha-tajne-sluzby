@@ -44,7 +44,7 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 27. Oči na oblohe – U-2, Corona, Kubánska kríza ✔ napísaná
 28. Pod hladinou – SOSUS ★, Ivy Bells, projekt Azorian, Nord Stream, baltské káble (📖 Clancy: Hon na Červený október) ✔ napísaná
 29. Čudné projekty – MKUltra, Stargate, detektor lži ★, zvieratá v službách: holuby, delfíny, mačka, beluga Hvaldimir ★ (📖 Ludlum: Bourne) ✔ napísaná
-30. Dáždnik, polónium, novičok – Markov, Litvinenko, Skripaľ, Kim Čong-nam
+30. Dáždnik, polónium, novičok – Markov, Litvinenko, Skripaľ, Kim Čong-nam (+ Stašinskij, Navaľnyj, Vrbětice) ✔ napísaná
 
 ## Časť VI – Súčasnosť
 31. ★ Slovensko po roku 1989 – od federálnej služby k SIS: únos prezidentovho syna (1995), Gorila, únos z Berlína (2017), ruskí špióni a Bohuš Garbár (2022) – len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami

@@ -119,6 +119,7 @@
 #include "kapitoly/ch27.typ"      // Oči na oblohe: U-2, Powers, Corona, kubánska kríza, Javor
 #include "kapitoly/ch28.typ"      // Pod hladinou: SOSUS, K-129 a Azorian, Ivy Bells, Nord Stream, baltské káble
 #include "kapitoly/ch29.typ"      // Čudné projekty: MKUltra a Olson, Stargate, detektor lži, zvieratá, Hvaldimir, psychotronika
+#include "kapitoly/ch30.typ"      // Jedy: Markov, Stašinskij, Litvinenko, Skripaľ a Sturgessová, Kim Čong-nam, Navaľnyj, Vrbětice
 
 #show: appendix
 
