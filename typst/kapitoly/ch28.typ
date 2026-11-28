@@ -29,7 +29,7 @@ Táto kapitola je o vojne, ktorú nikto nevidel, pretože sa viedla pod hladinou
 
 == Hlasy oceánu
 
-Svetlo sa vo vode stráca po niekoľkých desiatkach metrov, rádiové vlny ešte skôr. Zvuk však voda vedie lepšie ako vzduch a v oceáne je navyše vrstva, v ktorej sa šíri neuveriteľne ďaleko. Počas druhej svetovej vojny ju objavili americkí geofyzici Maurice Ewing a J.~Lamar Worzel z Kolumbijskej univerzity a nezávisle od nich sovietsky fyzik Leonid Brechovskich. Ewing a Worzel v roku 1944 spustili do mora hydrofón, podvodný mikrofón, z výskumnej plachetnice a druhá loď odpaľovala nálože čoraz ďalej. Výbuchy počuli až zo vzdialenosti asi tisícšesťsto kilometrov. Vrstve sa začalo hovoriť zvukový kanál, v angličtine SOFAR.
+Svetlo sa vo vode stráca po niekoľkých desiatkach metrov, bežné rádiové vlny ešte skôr. Zvuk však voda vedie lepšie ako vzduch a v oceáne je navyše vrstva, v ktorej sa šíri neuveriteľne ďaleko. Počas druhej svetovej vojny ju objavili americkí geofyzici Maurice Ewing a J.~Lamar Worzel z Kolumbijskej univerzity a nezávisle od nich sovietsky fyzik Leonid Brechovskich. Ewing a Worzel v roku 1944 spustili do mora hydrofón, podvodný mikrofón, z výskumnej plachetnice a druhá loď odpaľovala nálože čoraz ďalej. Výbuchy počuli až zo vzdialenosti asi tisícšesťsto kilometrov. Vrstve sa začalo hovoriť zvukový kanál, v angličtine SOFAR.
 
 #do-slovnika("hydrofón")[podvodný mikrofón; zachytáva zvuky v mori, napríklad hluk lodných skrutiek a strojov ponoriek.]
 
@@ -165,7 +165,7 @@ Na palube mala komoru pre potápačov, ktorí pracovali takzvaným saturačným 
 
 Väčšina posádky nesmela vedieť, prečo plávajú do Ochotského mora. Dostala vysvetlenie, že majú zo dna vyzbierať trosky novej sovietskej protilodnej rakety, ktorú Sovieti skúšali na strelnici v tejto oblasti. Krytie malo jednu zvláštnosť: bolo pravdivé. Potápači naozaj vyzbierali vyše dvoch miliónov úlomkov, z ktorých najväčší nemal ani pätnásť centimetrov, a v Námornom výskumnom laboratóriu raketu poskladali. Zistili, že ju navádza len radar, a nie infračervené čidlo, ako sa obávali.
 
-Raz za mesiac sa potápači ku káblu vracali, vyberali nahrávky a vkladali nové pásky. Nahrávky putovali do NSA a prvé z nich priniesli prekvapenie. Sovieti boli o bezpečnosti kábla takí presvedčení, že sa v ňom väčšinou hovorilo bez šifrovania o ponorkách, ktoré nosili jadrové rakety. Neskôr sa podobné zariadenia, ktoré už navrhli Bellove laboratóriá, objavili aj na iných sovietskych kábloch. Napájal ich malý rádioizotopový generátor, aký sa používa vo vesmírnych sondách, a záznam vydržal rok.
+Ponorky sa ku káblu vracali raz za čas, potápači vyberali nahrávky a vkladali nové pásky. Nahrávky putovali do NSA a prvé z nich priniesli prekvapenie. Sovieti boli o bezpečnosti kábla takí presvedčení, že sa v ňom väčšinou hovorilo bez šifrovania o ponorkách, ktoré nosili jadrové rakety. Neskôr sa podobné zariadenia, ktoré už navrhli Bellove laboratóriá, objavili aj na iných sovietskych kábloch. Napájal ich malý rádioizotopový generátor, aký sa používa vo vesmírnych sondách, a záznam vydržal rok.
 
 Ivy Bells napokon neprezradili sovietske hydrofóny, ale človek z vlastných radov. Ronald Pelton bol analytik NSA, ktorý sa v letectve naučil po rusky a v agentúre roky pracoval na sovietskych správach. Mal dlhy, v roku 1979 vyhlásil osobný bankrot a z NSA odišiel. V januári 1980 zatelefonoval na sovietske veľvyslanectvo vo Washingtone a dohodol si stretnutie. FBI telefón veľvyslanectva odpočúvala a vedela, že niekto príde, no nestihla ho pri vstupe identifikovať. Pelton nepriniesol ani jediný dokument, mal však výbornú pamäť.
 
@@ -182,7 +182,7 @@ Ivy Bells napokon neprezradili sovietske hydrofóny, ale človek z vlastných ra
 
 Na veľvyslanectve sa s ním rozprával dôstojník KGB Vitalij Jurčenko. Neskôr sa Pelton dvakrát stretol s ľuďmi z KGB vo Viedni, v rezidencii sovietskeho veľvyslanca, a v rozhovoroch, ktoré niekedy trvali osem hodín denne, odpovedal na ich otázky. Za všetko dostal asi tridsaťpäťtisíc dolárov. V roku 1981 ukázali americké satelity nad miestom odpočúvania sovietske lode vrátane záchrannej. Ponorka Parche, ktorá tam potom zamierila, zariadenie nenašla. Sovieti ho vyzdvihli a ešte koncom 90. rokov ho vystavovali v moskovskom Múzeu Veľkej vlasteneckej vojny.
 
-Kto Američanov zradil, sa zistilo až v roku 1985, keď Jurčenko utiekol na Západ. Spomenul si, že v roku 1980 hovoril s ryšavým bývalým analytikom NSA. FBI prezrela osobné spisy agentúry, vybrala ryšavých analytikov a porovnávala ich hlasy s nahrávkou telefonátu z januára 1980. Peltonov hlas sa s ňou zhodoval. Agenti ho potom niekoľko týždňov sledovali a odpočúvali mu auto aj dom, no nenašli nič. Rozhodli sa preto, že ho pozvú na rozhovor a pustia mu nahrávku. Pelton napokon priznal, že Rusom odpovedal na otázky za peniaze. V roku 1986 ho súd odsúdil na tri doživotia, ktoré si odpykával súčasne, a na pokutu sto dolárov. Keďže ho súdili podľa starších pravidiel, ktoré ešte dovoľovali podmienečné prepustenie, vyšiel z väzenia v novembri 2015. Operáciu, do ktorej námorníctvo vložilo ponorky, potápačov a roky práce, predal Pelton vraj za päťtisíc dolárov, a prezradil ho telefonát, ktorý si FBI nahrala skôr, ako vôbec vošiel na veľvyslanectvo.
+Kto Američanov zradil, sa zistilo až v roku 1985, keď Jurčenko utiekol na Západ. Spomenul si, že v roku 1980 hovoril s ryšavým bývalým analytikom NSA. FBI prezrela osobné spisy agentúry, vybrala ryšavých analytikov a porovnávala ich hlasy s nahrávkou telefonátu z januára 1980. Peltonov hlas sa s ňou zhodoval. Agenti ho potom niekoľko týždňov sledovali a odpočúvali mu auto aj dom, no nenašli nič. Rozhodli sa preto, že ho pozvú na rozhovor a pustia mu nahrávku. Pelton napokon priznal, že Rusom odpovedal na otázky za peniaze. V roku 1986 ho súd odsúdil na tri doživotia, ktoré si odpykával súčasne, a na pokutu sto dolárov. Keďže ho súdili podľa starších pravidiel, ktoré ešte dovoľovali podmienečné prepustenie, vyšiel z väzenia v novembri 2015. Operáciu, do ktorej námorníctvo vložilo ponorky, potápačov a roky práce, predal Pelton za zlomok tejto sumy, podľa niektorých správ za prvých päťtisíc dolárov, a prezradil ho telefonát, ktorý si FBI nahrala skôr, ako vôbec vošiel na veľvyslanectvo.
 
 #karta-agenta(
   [Ronald Pelton],
@@ -201,7 +201,7 @@ Studená vojna sa skončila a ponorky prestali byť najväčšou starosťou týc
 
 #mapa(
   image("../obrazky/ch28/28-09-mapa-balt.svg", width: 100%),
-  [Baltské more: plynovody Nord Stream (trasa len schematicky) a miesta výbuchov 26.~septembra 2022 pri Bornholme s časom prvých otrasov, cesta jachty Andromeda podľa správ médií o nemeckom vyšetrovaní a poškodené káble a plynovod z rokov 2023 a 2024. Podklad: Natural Earth, voľné dielo],
+  [Baltské more: plynovody Nord Stream (trasa len schematicky) a miesta výbuchov 26.~septembra 2022 pri Bornholme s časom prvých otrasov (letný stredoeurópsky čas; obe vetvy zjednodušene jednou čiarou), cesta jachty Andromeda podľa správ médií o nemeckom vyšetrovaní a vybrané poškodené káble a plynovod z rokov 2023 a 2024. Podklad: Natural Earth, voľné dielo],
   placement: auto,
 ) <map:balt>
 
@@ -246,7 +246,7 @@ Tajné služby však more nepočúvali len hydrofónmi. Americké aj sovietske n
 ]
 
 #na-zamyslenie[
-  Glomarovská odpoveď „nemôžeme potvrdiť ani poprieť“ vznikla, aby Sovieti nezistili, čo Američania o ich ponorke vedia. Odvtedy ju úrady používajú aj pri žiadostiach občanov a novinárov, ktorí chcú vedieť, či ich štát sledoval. Je poctivejšia ako lož, alebo len pohodlnejšia? A kto by mal rozhodovať o tom, kedy úrad smie odmietnuť povedať aj to, či nejaký dokument vôbec existuje?
+  Káble a plynovody na dne Baltu vedú aj medzinárodnými vodami, kde ich nestráži nijaký štát a kde loď môže „náhodou“ ťahať kotvu desiatky kilometrov. Kto by ich mal chrániť a čo smie urobiť, keď je nákladná loď pod cudzou vlajkou? A smie vláda pomenovať vinníka skôr, ako o ňom rozhodne súd?
 ]
 
 #zhrnutie[

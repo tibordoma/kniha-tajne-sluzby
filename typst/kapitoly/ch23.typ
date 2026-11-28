@@ -21,7 +21,7 @@ Moskva patrila pre západné tajné služby k najťažším miestam na svete. So
 
 #mapa(
   image("../obrazky/ch23/23-01-mapa-moskva.svg", width: 100%),
-  [Moskva studenej vojny: Krasnolužský most, kde KGB 15. júla 1977 zadržala Marthu Petersonovú, veľvyslanectvo USA, výšková budova na Kudrinskom námestí, Veľké divadlo a Lubianka. Podklad: © prispievatelia OpenStreetMap (ODbL)],
+  [Moskva studenej vojny: Krasnolužský most, kde KGB 15. júla 1977 zadržala Marthu Petersonovú, veľvyslanectvo USA, výšková budova na Kudrinskom námestí, Veľké divadlo a Lubianka. Ulice podľa dnešného stavu. Podklad: © prispievatelia OpenStreetMap (ODbL)],
   placement: auto,
 ) <map:moskva23>
 

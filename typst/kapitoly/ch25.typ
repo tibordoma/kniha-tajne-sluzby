@@ -65,9 +65,9 @@ Prestrojenie sa však nepoužívalo na to, aby niekto vyzeral ako konkrétny in�
 
 == Muž, ktorý vyskočil z auta
 
-Edward Lee Howard sa s výbavou CIA naučil pracovať, keď sa v roku 1983 pripravoval na prácu v Moskve. Agentúra ho tesne pred odchodom vyhodila, Howard sa jej podľa FBI a CIA pomstil tým, že sa ponúkol KGB, a o tom, koho zničil, bola reč v kapitolách o krtkoch a o Moskve. V lete 1985 ho prezradil prebehlík z KGB Vitalij Jurčenko a FBI začala Howarda a jeho manželku Mary sledovať v Santa Fe v Novom Mexiku a odpočúvať ich telefón. Howard sa 20. septembra 1985 k jednému zo sledovateľov sám prihovoril a povedal mu, že je ochotný rokovať, keď si zoženie právnika. Dohodli sa na stretnutí o týždeň.
+Edward Lee Howard sa s výbavou CIA naučil pracovať, keď sa v roku 1983 pripravoval na prácu v Moskve. Agentúra ho tesne pred odchodom vyhodila, Howard sa jej podľa FBI a CIA pomstil tým, že sa ponúkol KGB, a o tom, koho zničil, bola reč v kapitolách o krtkoch a o Moskve. V lete 1985 ho prezradil prebehlík z KGB Vitalij Jurčenko a FBI začala Howarda a jeho manželku sledovať v Santa Fe v Novom Mexiku a odpočúvať ich telefón. Howard sa 20. septembra 1985 k jednému zo sledovateľov sám prihovoril a povedal mu, že je ochotný rokovať, keď si zoženie právnika. Dohodli sa na stretnutí o týždeň.
 
-Na druhý deň večer sa Howardovci vracali autom z večere a Mary šoférovala. V jednej zákrute spomalila, Howard otvoril dvere a vyskočil. Na jeho sedadle sa namiesto neho vztýčila figurína, ktorú si pripravil z vypchatého oblečenia a starého stojana na parochňu, a sledovatelia za autom videli v aute dvoch ľudí ako predtým. Keď Mary prišla domov, zavolala na číslo so záznamníkom a do telefónu prehrala nahraný Howardov hlas, aby tí, ktorí odpočúvali, mysleli, že je doma. Howard medzitým odcestoval do Albuquerque, odtiaľ odletel do New Yorku a ďalej do Helsínk, kde požiadal o azyl na sovietskom veľvyslanectve. Do smrti tvrdil, že je nevinný a že ušiel len preto, že ho CIA chcela urobiť obetným baránkom.
+Na druhý deň večer sa Howardovci vracali autom z večere a manželka šoférovala. V jednej zákrute spomalila, Howard otvoril dvere a vyskočil. Na jeho sedadle sa namiesto neho vztýčila figurína, ktorú si pripravil z vypchatého oblečenia a starého stojana na parochňu, a sledovatelia za autom videli v aute dvoch ľudí ako predtým. Keď prišla domov, zavolala na číslo so záznamníkom a do telefónu prehrala nahraný Howardov hlas, aby tí, ktorí odpočúvali, mysleli, že je doma. Howard medzitým odcestoval do Albuquerque, odtiaľ odletel do New Yorku a ďalej do Helsínk, kde požiadal o azyl na sovietskom veľvyslanectve. Do smrti tvrdil, že je nevinný a že ušiel len preto, že ho CIA chcela urobiť obetným baránkom. Howard použil proti FBI presne to, čo CIA vymyslela proti KGB, figurínu na sedadle a nahraný hlas pre tých, ktorí odpočúvajú.
 
 #karta-agenta(
   [Edward Lee Howard],
@@ -79,8 +79,6 @@ Na druhý deň večer sa Howardovci vracali autom z večere a Mary šoférovala.
   koniec: [v septembri 1985 ušiel FBI, cez Helsinki do Moskvy, kde dostal azyl; zomrel v roku 2002 pri páde vo svojej chate pri Moskve],
 )
 
-Howard použil proti FBI presne to, čo CIA vymyslela proti KGB, figurínu na sedadle a nahraný hlas pre tých, ktorí odpočúvajú.
-
 == Pas pre mŕtveho
 
 Ešte presvedčivejšie ako parochňa je pravý pas. Frederick Forsyth v románe _Deň šakala_ z roku 1971 opísal, ako ho získať: nájsť na cintoríne hrob dieťaťa, ktoré by malo dnes podobný vek ako vy, vyžiadať si jeho rodný list a na jeho meno potom požiadať o pas. Úrady neporovnávali matriky narodení a úmrtí a nikto si nevšimol, že človek, ktorý žiada o prvý pas v živote, zomrel ako dieťa. Postup dostal meno podľa románu a v Británii fungoval až do roku 2007.
@@ -89,7 +87,7 @@ Ešte presvedčivejšie ako parochňa je pravý pas. Frederick Forsyth v románe
   V roku 1963 si francúzski extrémisti z teroristickej organizácie OAS, ktorí nedokážu odpustiť prezidentovi de Gaullovi odchod Francúzska z Alžírska, najmú anglického profesionálneho vraha. Nikto nepozná jeho meno, má len krycie meno „Šakal“. Kým francúzska polícia s inšpektorom Lebelom prehľadáva Európu, „Šakal“ si v Londýne vybaví pravý britský pas na meno mŕtveho chlapca a ďalšie dva pasy ukradne turistom, ktorí sa naňho podobajú. Román je pozoruhodný presnosťou, s akou opisuje doklady, zbrane a policajnú rutinu, a mnohé z toho, čo Forsyth opísal, fungovalo aj v skutočnosti. Najviac ho to mohlo prekvapiť pri vlastnej polícii: londýnska Metropolitná polícia vyrábala od 60. do 90. rokov tým istým postupom totožnosti pre svojich tajných policajtov, ktorí sa vydávali za aktivistov, a keď to po roku 2010 vyšlo najavo, pozostalí sa dozvedeli, že ich mŕtve deti roky „žili“ v policajných spisoch. Podľa románu natočil Fred Zinnemann v roku 1973 rovnomenný film.
 ]
 
-O tri roky neskôr Forsythov postup čiastočne použil britský poslanec John Stonehouse, o ktorom bola reč v kapitole o verbovaní, keď si zaobstaral pasy na mená mŕtvych voličov a zinscenoval vlastnú smrť. Pravý pas na cudzie meno je pre tajnú službu ideálny, pretože ho nijaká kontrola neodhalí ako falzifikát. Má však aj nevýhodu: patrí niekomu, kto existoval alebo existuje, a niekto môže začať pátrať.
+O tri roky neskôr Forsythov postup čiastočne použil britský poslanec John Stonehouse, o ktorom bola reč v kapitole o verbovaní, keď si zaobstaral pas na meno mŕtveho voliča a zinscenoval vlastnú smrť. Pravý pas na cudzie meno je pre tajnú službu ideálny, pretože ho nijaká kontrola neodhalí ako falzifikát. Má však aj nevýhodu: patrí niekomu, kto existoval alebo existuje, a niekto môže začať pátrať.
 
 == Dubaj, január 2010
 

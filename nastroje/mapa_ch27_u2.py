@@ -1,5 +1,5 @@
 """Kap. 27: let U-2 Francisa Garyho Powersa 1. mája 1960 (misia Grand Slam).
-Trasa zjednodušene: Péšávar – Ťuratam (Bajkonur) – Čeľabinsk-65 – Sverdlovsk (zostrelenie)
+Trasa zjednodušene: Péšávar – Ťuratam (Bajkonur) – Čeľabinsk-40 (neskôr -65, dnes Ozjorsk) – Sverdlovsk (zostrelenie)
 – Pleseck – Bodø. Ciele podľa wiki-en-1960_U-2_incident (Bajkonur, Pleseck, Čeľabinsk-65)."""
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
@@ -23,7 +23,7 @@ m.trasa(plan[:4], farba=CERVENA, sirka=2.0, sipka=False)
 
 m.bod(71.58, 34.01, "Péšávar (štart)", tucne=True, velky=True)
 m.bod(63.31, 45.62, "Ťuratam (Bajkonur)")
-m.bod(60.80, 55.70, "Čeľabinsk-65", dx=-7, ha="right")
+m.bod(60.80, 55.70, "Čeľabinsk-40", dx=-7, ha="right")
 m.krizik(60.85, 56.80, "zostrelený pri Sverdlovsku")
 m.bod(40.60, 62.90, "Pleseck")
 m.bod(14.40, 67.28, "Bodø (cieľ)", tucne=True, velky=True, dx=-8, dy=0, ha="right")
