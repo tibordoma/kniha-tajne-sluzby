@@ -1,0 +1,204 @@
+{{Short description|Royal Air Force base in Yorkshire, England}}
+{{Use dmy dates|date=March 2016}}
+{{Infobox military installation
+| name                   = RAF Menwith Hill
+| ensign                 = Ensign of the Royal Air Force.svg
+| ensign_size            = 90px
+| native_name            =
+| part_of                = <!-- for elements within a larger site -->
+| location               = 
+| nearest_town           = [[Harrogate]], North Yorkshire
+| country                = [[England]]
+| image                  = Menwith Hill radomes x 26.jpg
+| image_alt              = Radomes at RAF Menwith Hill
+| caption                = [[Radome]]s at RAF Menwith Hill
+| image2                 = [[File:United States Air Forces in Europe.svg|75px]] [[File:National Security Agency.svg|75px]]
+| image2_alt             = 
+| caption2               = 
+| type                   = [[Royal Air Force]] [[List of Royal Air Force stations|station]] ([[United States Air Force in the United Kingdom|US Visiting Forces]])
+| coordinates            = {{Coord|54|00|29|N|001|41|24|W|region:GB_type:landmark|display=inline,title}}
+| gridref                = 
+| image_map              = 
+| map_size               = 
+| map_alt                = 
+| map_caption            = 
+| pushpin_map            = North Yorkshire
+| pushpin_map_size       = 
+| pushpin_alt            = 
+| pushpin_caption        = Location in North Yorkshire
+| pushpin_relief         = 
+| pushpin_image          = 
+| pushpin_label          = RAF Menwith Hill
+| pushpin_label_position = top
+| pushpin_mark           = 
+| pushpin_mark_size      = 
+| owner                  = [[Ministry of Defence (United Kingdom)|Ministry of Defence]]
+| operator               = *[[Royal Air Force]]
+* [[United States Air Force]]
+* [[GCHQ|Government Communications Headquarters]]
+* [[National Security Agency]]
+| controlled_by          = <!-- such as RAF Bomber Command or the Eighth Air Force -->
+| open_to_public         = <!-- for out of use sites/sites with museums etc. -->
+| site_other_label       = <!-- for renaming "Other facilities" in infobox -->
+| site_other             = <!-- for other sorts of facilities – radar types etc. -->
+| site_area              = {{convert|605|acre}}
+| code                   = <!--facility/installation code, applies to US -->
+| built                  = {{Start date|1956}} – 1959
+| in_use                 = 1959–present <!--{{End date|1946}} -->
+| builder                = 
+| materials              = 
+| height                 = <!-- height of tallest part, not above sea level -->
+| length                 = <!-- for border fences or other DMZs -->
+| fate                   = <!--changed from demolished parameter-->
+| condition              = Operational
+| battles                = 
+| events                 = 
+| current_commander      = <!-- current commander -->
+| past_commanders        = <!-- past notable commander(s) -->
+| garrison               = 421st Air Base Squadron
+| occupants              = <!-- squadrons only -->
+| designations           = 
+| website                = 
+| footnotes              = <!-- catchall in case it's needed to preserve something in infobox that doesn't work in new code --> 
+}}
+
+'''Royal Air Force Menwith Hill''' ('''RAF Menwith Hill''') is a [[Royal Air Force]] [[List of Royal Air Force stations|station]] near [[Harrogate]], North Yorkshire, England, which provides communications and intelligence support services to the United Kingdom and the [[United States]]. The site contains an extensive satellite [[ground station]] and is a [[Signals Intelligence|communications intercept]] and missile warning site.<ref name="raf">{{cite web
+  |url=https://www.raf.mod.uk/organisation/rafmenwithhill.cfm|title=RAF Menwith Hill|publisher=Royal Air Force|archive-url=https://web.archive.org/web/20080911094734/https://www.raf.mod.uk/organisation/rafmenwithhill.cfm
+  |archive-date=2008-09-11
+  |url-status=dead
+}}</ref> It has been described as the largest electronic monitoring station in the world.<ref>{{cite news|url=http://news.bbc.co.uk/1/hi/uk_politics/6916262.stm |work=BBC News |title=UK agrees missile defence request |date=25 July 2007 |access-date=22 May 2010}}</ref>
+
+RAF Menwith Hill is owned by the [[Ministry of Defence (United Kingdom)|Ministry of Defence]] (MoD), but made available to the US [[United States Department of Defense|Department of Defense]] (DoD) under the NATO [[Status of Forces Agreement]] 1951 and other, undisclosed agreements between the US and British governments. His Majesty's Government (HMG) is entitled to possession of the site and retains control over its use and its facilities, though the administration of the base is the responsibility of the US authorities,<ref name="raf"/> with support provided by around 400 staff from [[Government Communications Headquarters]] (GCHQ), in addition to [[United States Air Force]] (USAF) and US [[National Security Agency]] (NSA) personnel.<ref>{{cite news|url=https://www.independent.co.uk/news/uk/home-news/unknown-territory-america-s-secret-archipelago-of-uk-bases-9084129.html|title=Unknown territory: America's secret archipelago of UK bases|access-date=13 November 2017|date=24 January 2014|first=Cahal |last=Milmo|website=Independent}}</ref> In 2014, the number of American personnel was reduced as part of a streamlining of operations due to improvements in technology.<ref>[http://www.stripes.com/technology-led-to-decision-to-cut-menwith-hill-personnel-1.270251 "Technology led to decision to cut Menwith Hill personnel"]</ref>
+
+The site acts as a ground station for a number of [[satellite]]s operated by the US [[National Reconnaissance Office]],<ref>[http://upload.wikimedia.org/wikipedia/commons/7/72/NRO_FOIA_request.pdf NRO-FOIA request]</ref> on behalf of the NSA, with antennas contained in numerous distinctive white [[radome]]s, locally referred to as "the golf balls", and is alleged to be an element of the [[ECHELON]] system.<ref name=Bamford>Bamford, James. ''Body of Secrets'', Anchor, {{ISBN|0-385-49908-6}}; 2002</ref>
+
+The site is one of three main sites operated by the United States across the globe as a major satellite monitoring station and intelligence gathering location. The other two sites are located in America and Australia, having similar roles and working together with RAF Menwith Hill to develop knowledge around American, British and Australian interests. The Australian site is known as the Joint Defence Facility [[Pine Gap]].
+
+==History==
+
+=== Establishment of station (1954–1959) ===
+In 1954, the British [[War Office]] purchased {{convert|246|acre|hectare|abbr=}} of land at Nessfield Farm, located approximately {{Convert|7|km|mi|abbr=}} west of [[Harrogate]], North Yorkshire. The area purchased soon increased to {{convert|562|acre|hectare|abbr=}} and were made available by the British Government to the [[United States Department of Defense]].{{Sfn|Bird|1997|p=17}} The site was considered by the US as suitable for gathering [[signals intelligence]] from the northern parts of [[Western Europe]] and [[Eastern Europe]], specifically the [[Soviet Union]] and its associated [[Warsaw Pact]] countries. The [[Yorkshire Dales|Yorkshire Dales']] low level of background [[radio noise]] made it an especially good location for the task.{{Sfn|Bird|1997|p=18}} The UK provided assurances to the US that the site would be available to them for at least 21 years.<ref name=":2">{{Cite web|url=https://hansard.parliament.uk/Commons/1997-07-14/debates/a225b2bb-a803-4906-8695-7641929faa39/InterceptionOfCommunications?highlight=menwith#contribution-3ce893b8-8d79-496c-8eb2-d0f166b6cab7|title=Interception Of Communications - Hansard|date=14 July 1997|website=UK Parliament|access-date=18 April 2020}}</ref>
+
+Construction of the station on behalf of the [[United States Army Security Agency]] (USASA) began in April 1956. Building costs at the time were $6.8&nbsp;million as well as a further $1.2&nbsp;million for personnel housing. Initially named '''Field Station 8613''', the site was renamed '''13th USASA Field Station''' on 1 January 1957 and again renamed on 1 January 1959, as '''Menwith Hill Station'''. Due to adverse ground conditions and weather, there were delays to the construction programme, with the station finally becoming operational during June 1959.{{Sfn|Bird|1997|p=17}}
+
+=== Early years (1960–1966) ===
+Operationally, Menwith Hill was assigned to the USASA Headquarters in [[Frankfurt]], [[West Germany]], whereas for logistical support it was attached to the US Air Force's [[Third Air Force]], which at the time had its headquarters in the UK.{{Sfn|Bird|1997|p=17}} Security at the station was provided by a US Army [[military police]] detachment and the British [[Air Force Department Constabulary|Air Ministry Constabulary]]. However, if the site was compromised during an invasion, three earth-covered bunkers contained [[ammunition]] and [[thermite]] charges which could be used to destroy classified equipment and material.{{Sfn|Bird|1997|p=18}}
+
+The station initially comprised a headquarters building, barracks, dependent housing and support facilities such as a [[Movie theater|cinema]] and social clubs.{{Sfn|Bird|1997|pp=18–19|p=}} The operations building was located inside a secure compound, within a large antenna field, approximately {{convert|1.6|km|mi|abbr=}} from the main site. It was equipped with large [[high frequency]] (HF) [[Rhombic antenna|directional rhombic antennas]] that could detect signals from around the globe.{{Sfn|Bird|1997|p=18}} Over two-hundred [[R-390A|Collins R-390A]] HF communications receivers were used to collect a vast range of signal in the HF band, including [[carrier wave]]s, voice signals, and [[burst transmission]]s. Within the operations centre was the communications centre which was staffed by [[Cryptography|cryptographers]] using [[Decipherment|deciphering]] equipment, however a large amount of the signals collected were [[Encryption|encrypted]] before being forwarded for processing to the US [[National Security Agency]]'s [[Fort George G. Meade|Fort Meade]] facility in [[Maryland]].{{Sfn|Bird|1997|pp=18–19|p=}}
+
+=== Transfer to the National Security Agency (1966–1996) ===
+[[File:Menwith-hill-radome.jpg|left|thumb|A Menwith Hill [[radome]]]]In the 1960s, as a result of developments in digital technology and the increased use of [[Reconnaissance satellite|satellites]] for signals intelligence, the specialist skills of engineers and technicians within the [[National Security Agency]] (NSA) and their contractors became increasingly important. Therefore, on 1 August 1966, with the agreement of the British Government, control of Menwith Hill Station was handed from the US Army to the NSA when it became a field element of the agency.{{Sfn|Bird|1997|p=19}}<ref>{{Cite web|url=https://api.parliament.uk/historic-hansard/written-answers/1995/jul/12/menwith-hill-station|title=Menwith Hill Station (Hansard, 12 July 1995)|date=12 July 1995|website=UK Parliament|access-date=29 February 2020}}</ref> The NSA expanded the station during the 1970s and 1980s, with the operations centre extended and new buildings erected.{{Sfn|Bird|1997|p=19}} The first two [[radome]]s, designed to protect satellite receiver and transmission dishes (colloquially known as '[[golf ball]]s' and now synonymous with the station) were installed in 1974, at which point around 800 personnel were believed to work there.{{Sfn|Campbell|Melvern|1980|pp=11–12}}
+
+In 1976, 21 years after the initial tenure arrangements were agreed with the US, the British Government renewed assurances that the site would continue to be available for a further 21 years.<ref name=":2" />
+
+Menwith Hill came to public attention in 1980 when British magazine the ''[[New Statesman]]'' published an article which suggested that the station was the world's largest [[Telephone tapping|phone tapping]] facility and highlighted the secrecy afforded to it by the British and US governments. Investigations found that during the early 1960s, Menwith Hill was integrated into the [[General Post Office]]'s microwave relay network known as '[[British Telecom microwave network|Backbone]]', via a high-capacity underground cable link to the Hunters Stones communications tower, located approximately {{Convert|3|miles|km|abbr=}} to the south of the station. It was alleged the link allowed [[Mass surveillance|mass interception]] of civilian [[telephone]] and [[telex]] communications between the United States, UK and Europe.{{Sfn|Campbell|Melvern|1980|pp=10–11}} 
+
+At the time, eight radomes were now present at Menwith Hill, connecting it with other sites in the NSA's satellite communications network and alleged to allow the surveillance of communications in foreign countries.{{Sfn|Campbell|Melvern|1980|p=12}} In response to the article the NSA said "We do radio relays - material comes in from a variety of places and is rerouted. It is a switching operation. We route it sometimes to the UK and sometimes to the US". The suggestion that national and international communications were monitored was denied.{{Sfn|Campbell|Melvern|1980|p=14}}
+
+A detachment of the US Army [[704th Military Intelligence Brigade|704th Military Intelligence (MI) Brigade]] was established at Menwith Hill in 1985. In 1992, the detachment became A Company of the 743rd Military Intelligence Battalion, 704th MI Brigade.<ref name=":1" />
+
+The US Air Force's 6951st Electronic Security Squadron was formed at Menwith Hill on 1 May 1991. It was later re-designated as the 451st Intelligence Squadron on 1 October 1993.<ref name=":3">{{Cite web|url=https://www.dafhistory.af.mil/About-Us/Fact-Sheets/Display/Article/862269/451-intelligence-squadron-acc/|title=451 Intelligence Squadron (ACC)|date=26 January 2015|website=Air Force Historical Research Agency|publisher=US Air Force|language=en-US|access-date=19 April 2020}}</ref>
+
+In 1995, the [[United States Army Intelligence and Security Command|US Army Intelligence and Security Command]] (INSCOM) became the executive agent for Menwith Hill on behalf of the National Security Agency. INSCOM transformed A Company, 743rd Military Intelligence Battalion into the 713th Military Intelligence Group. In 2000, the group added a second company and was re-designated as the 109th Military Intelligence Group.<ref name=":1">{{Cite web|url=https://www.inscom.army.mil/MSC/66MIB/709thMI.html|archive-url=https://archive.today/20130727121555/http://www.inscom.army.mil/MSC/66MIB/709thMI.html|url-status=dead|archive-date=27 July 2013|title=709th MI Battalion|website=United States Army Intelligence and Security Command|publisher=US Army|access-date=18 April 2020}}</ref>
+
+=== RAF Menwith Hill (1996 to present) ===
+On 19 February 1996, the station was renamed RAF Menwith Hill, an administrative change to align the base with other sites made available to the United States by the United Kingdom.<ref>{{Cite web|url=https://api.parliament.uk/historic-hansard/written-answers/1996/may/13/raf-menwith-hill|title=RAF Menwith Hill (Hansard, 13 May 1996)|last=Soames|first=Nicholas|date=13 May 1996|website=UK Parliament|access-date=27 February 2020}}</ref>
+
+During a 1997 court case, [[British Telecom]] revealed that in 1975, its predecessor, the Post Office, installed two cables between Menwith Hill and a coaxial cable that connected to the microwave radio station at [[British Telecom microwave network#Backbone|Hunters Stones]], which was part of the long-distance telephone network. This connection was replaced in 1992 by a new high capacity fibre-optic cable. Later, two additional cables were added over which telephone and other communications could go to and from the base. These cables were capable of transmitting over 100,000 phone calls simultaneously.<ref>{{cite web|url=http://www.euronet.nl/~rembert/echelon/menwith.htm |title=BT condemned for listing cables to US sigint station |date= 4 September 1997|accessdate=3 September 2015|archiveurl=https://web.archive.org/web/20011111041923/http://www.euronet.nl/~rembert/echelon/menwith.htm|archivedate=11 November 2001|url-status=dead}}</ref>
+
+On 1 October 2000, the 451st Intelligence Squadron was re-designated as the 451st Information Operations Squadron, before reverting to the 451st Intelligence Squadron on 1{{nbsp}}April 2007.<ref name=":3" />
+
+On 19{{nbsp}}July 2002, US Army INSCOM transferred responsibility for administrative and logistical support for Menwith Hill to the [[United States Air Force|US Air Force]], to bring the site in-line with other facilities in the UK made available to the US.<ref>{{cite web|url=http://www.raf.mod.uk/organisation/rafmenwithhillhistory.cfm|title=The History of RAF Menwith Hill|website=Royal Air Force|url-status=live|archive-url=https://web.archive.org/web/20170303002126/http://www.raf.mod.uk/organisation/rafmenwithhillhistory.cfm|archive-date=3 March 2017|access-date=19 April 2020}}</ref> Notwithstanding, the US Army retained a presence and in place of the 109th Military Intelligence Group, INSCOM formed a provisional battalion designated as the Menwith Hill Battalion (Provisional).  On 18 October 2008 the unit, under the command of a [[Lieutenant colonel (United States)|lieutenant colonel]], was re-designated as the 307th Military Intelligence Battalion, subordinate to the [[66th Military Intelligence Brigade]] headquartered at [[Wiesbaden]], Germany. On 16 October 2009, the battalion was re-designated as the 709th Military Intelligence Battalion.<ref name=":1" />
+
+According to an article in a 2003 issue of an internal NSA newsletter, "Menwith is a large site (several hundred NSA civilians)".<ref>{{cite web|url=https://theintercept.com/snowden-sidtoday/2830115-spanning-the-globe-misawa-to-menwith-hill-part-1|title=Spanning the Globe...Misawa to Menwith Hill: Part 1|date=22 October 2003}}</ref> In March 2012 researcher Steve Schofield of [[British American Security Information Council|BASIC]] produced a 65-page report called "Lifting the Lid on Menwith Hill",<ref>{{cite news|url=http://www.natowatch.org/sites/default/files/liftingthelid.pdf|title=Lifting the Lid on Menwith Hill: The Strategic Roles & Economic Impact of the US Spy Base in Yorkshire|publisher=natowatch.org|first=Steve |last=Schofield|date=March 2012}}</ref> funded by the [[Joseph Rowntree Charitable Trust]] and commissioned and published by the Yorkshire Campaign for Nuclear Disarmament (CND). Menwith Hill's primary mission is to provide "intelligence support for UK, US and allied interests". The base's multimillion-pound expansion, Project Phoenix, is "one of the largest and most sophisticated high technology programs carried out anywhere in the UK over the last 10 years". Of the 1,800 employees in 2012, 400 were British and 1,200 were American employees of the NSA.<ref>{{cite journal|url=https://www.theguardian.com/world/2012/mar/01/menwith-hill-eavesdropping-base-expansion|title=Menwith Hill eavesdropping base undergoes massive expansion|journal=The Guardian |first=Richard |last=Norton-Taylor|date=1 March 2012 |location=London}}</ref>
+
+During the [[2009 G-20 London Summit]] NSA intercept specialists based at Menwith Hill attempted to target and decode the encrypted telephone calls of the Russian president [[Dmitry Medvedev]].<ref name="GuardJun13">{{cite news|title=GCHQ intercepted foreign politicians' communications at G20 summit|work=The Guardian |url=https://www.theguardian.com/uk/2013/jun/16/gchq-intercepted-communications-g20-summits |location=London|first1=Ewen|last1=MacAskill|first2=Nick|last2=Davies |date=16 June 2013}}</ref>
+
+The 451st Intelligence Squadron, was inactivated on 24 June 2015.<ref name=":3" />
+
+In November 2017, the site had 627 US staff and 578 UK staff.<ref name=hoc-20171113>{{cite web |url=https://questions-statements.parliament.uk/written-questions/detail/2017-11-07/112002 |title=RAF Menwith Hill |last=Lancaster |first=Mark |publisher=UK Parliament |work=House of Commons |id=UIN 112002 |date=13 November 2017 |access-date=11 December 2023}}</ref>
+
+== Facilities ==
+Planning permission was granted in August 2019 for the construction of three new [[radome]]s at the site, bringing the total number to thirty-seven. The three new radomes would be {{convert|21|m}} in diameter and located in the southern part of the site.<ref>{{cite news|url=https://www.bbc.com/news/uk-england-york-north-yorkshire-49348848|title=Spy base 'golf ball' radar shelters approved|date=2019-08-14|work=BBC News|access-date=2020-02-26|language=en-GB}}</ref><ref>{{cite web|url=https://docs.harrogate.gov.uk/NorthgatePublicDocs/09578150.pdf|title=Report on Planning Application 19/02389/FUL|date=13 August 2019|website=Harrogate Borough Council|access-date=26 February 2020|archive-date=26 February 2020|archive-url=https://web.archive.org/web/20200226231309/https://docs.harrogate.gov.uk/NorthgatePublicDocs/09578150.pdf|url-status=dead}}</ref>
+
+Extension of the site means that it now covers {{convert|605|acre|ha}}.<ref>{{cite news|url=https://www.bbc.co.uk/news/uk-england-york-north-yorkshire-48920515|title=Spy base plans for extra radar antenna shelters|date=9 July 2019|work=BBC News|access-date=9 July 2019}}</ref>
+
+== Role and operations ==
+
+=== Ownership and administration ===
+RAF Menwith Hill is owned by the British [[Ministry of Defence (United Kingdom)|Ministry of Defence]] (MOD). Although designated as an RAF station, it is made available to the [[United States Department of Defense]] (DOD) under the 1951 NATO [[Status of forces agreement|Status of Forces Agreement]] and other classified arrangements. The MOD retains control over the site's use and facilities, however the administration of the site is the responsibility of the US authorities.<ref>{{Cite web|url=https://www.raf.mod.uk/organisation/rafmenwithhill.cfm|title=RAF Menwith Hill – Introduction|website=Royal Air Force|url-status=live|archive-url=https://web.archive.org/web/20171114040607/https://www.raf.mod.uk/organisation/rafmenwithhill.cfm|archive-date=14 November 2017|access-date=19 April 2020}}</ref>
+
+The [[United States Air Force|US Air Force's]] 421st Air Base Squadron provides Menwith Hill with base and mission support services. The squadron is part of the [[423d Air Base Group|423rd Air Base Group]] which in turn is part of the [[501st Combat Support Wing]], both of which have their headquarters at [[RAF Alconbury]] in [[Cambridgeshire]].<ref>{{Cite web|url=https://www.501csw.usafe.af.mil/Units/423rd-ABG/421st-ABS/|title=421st Air Base Squadron|website=501st Combat Support Wing|publisher=US Air Force|access-date=29 February 2020}}</ref>
+
+=== Mission ===
+According to the Royal Air Force "RAF Menwith Hill is an integral part of the US DOD world-wide defence communications network. Its primary mission is to provide intelligence support for UK, US and allied interests." The site is a field station of the US National Security Agency (NSA), with personnel from other parts of the DOD also present. UK personnel from the MOD and [[GCHQ|Government Communications Headquarters]] (GCHQ) are integrated into both the operational and administrative elements of the site.<ref>{{Cite web|url=http://www.raf.mod.uk/organisation/rafmenwithhillmission.cfm|title=RAF Menwith Hill – Primary Mission|website=Royal Air Force|url-status=live|archive-url=https://web.archive.org/web/20170405195405/http://www.raf.mod.uk/organisation/rafmenwithhillmission.cfm|archive-date=5 April 2017|access-date=19 April 2020}}</ref>
+
+In November 2017, the British Government advised that 1,205 personnel worked at the station, comprising 33 staff from the [[United States Armed Forces|US military]], 344 US contractors, 250 US civilians, 7 UK military (5 [[Royal Navy]] and 2 RAF), 85 UK contractors and 486 UK civilians (including those employed by GCHQ).<ref>{{Cite web|url=http://www.parliament.uk/business/publications/written-questions-answers-statements/written-question/Commons/2017-11-07/112002/|title=RAF Menwith Hill:Written question - 112002|date=13 November 2017|website=UK Parliament|language=en|access-date=13 November 2017}}</ref>
+
+== Security ==
+Site security is provided by the [[Ministry of Defence Police]] (MDP).<ref>{{Cite web|url=http://www.mod.police.uk/assets/MDP%20Station%20Locations.pdf|title=MDP Station Locations|date=August 2019|website=Ministry of Defence Police|access-date=26 February 2020|archive-date=27 June 2020|archive-url=https://web.archive.org/web/20200627050241/http://www.mod.police.uk/assets/MDP%20Station%20Locations.pdf|url-status=dead}}</ref> One of three MDP [[Ministry of Defence Police#Central Support Groups|Central Support Group]] units is based at Menwith Hill, providing armed officers who can be deployed regionally at short notice, to support wider MDP operations.<ref>{{Cite web|url=http://www.mod.police.uk/specialist/central-support.html|title=Central Support Group (CSG)|website=Ministry of Defence Police|access-date=26 February 2020}}</ref>
+
+On 1 April 2006, RAF Menwith Hill was designated as a protected site for the purposes of Section 128 of the [[Serious Organised Crime and Police Act 2005]]. The effect of the act was to make it a specific criminal offence for a person to [[Trespass in English law|trespass]] into the station.<ref>{{Cite web|url=http://www.legislation.gov.uk/uksi/2005/3447/contents/made/data.htm|title=The Serious Organised Crime and Police Act 2005 (Designated Sites) Order 2005|date=14 December 2005|website=www.legislation.gov.uk|publisher=The National Archives|language=en|access-date=26 February 2020}}</ref>
+
+==ECHELON Interception System==
+{{further|ECHELON}}
+[[File:Menwith-Hill.jpg|alt=Aerial view of RAF Menwith Hill|thumb|Aerial view of RAF Menwith Hill]]In 1988, investigative journalist [[Duncan Campbell (journalist, born 1952)|Duncan Campbell]] revealed, in an article entitled "Somebody's listening" and published in ''[[New Statesman]]'', the existence of the [[ECHELON]] surveillance program, an extension of the [[UKUSA Agreement]] on global signals intelligence [[Sigint]]. He also detailed how the eavesdropping operations worked.<ref name=CampbellListening1988>{{cite web|last=Campbell|first=Duncan|author-link=Duncan Campbell (journalist, born 1952)|title=Somebody's Listening|newspaper=[[New Statesman]]
+|date=12 August 1988|url=http://www.duncancampbell.org/menu/journalism/newstatesman/newstatesman-1988/They%27ve%20got%20it%20taped.pdf|access-date=19 June 2007}}</ref> Duncan Campbell presented a report commissioned by STOA concerning the ECHELON system, at a "hearing of the Committee on Citizens Freedoms and Rights, Justice and Home Affairs on the subject the European Union and data protection" which prompted the European Union to set up the [[Temporary Committee on the ECHELON Interception System]].<ref name=EU_echelon5july2000>{{cite web|url=http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//NONSGML+REPORT+A5-2001-0264+0+DOC+PDF+V0//EN&language=EN|title=Report on the existence of a global system for the interception of private and commercial communications (ECHELON interception system)|date=11 July 2001|publisher=European Parliament|first=Rapporteur Gerhard |last=Schmid}}</ref>
+
+On 5 July 2000, the European Union set up the [[European Parliament]]'s Temporary Committee on the ECHELON Interception System stated that the global system for the interception of private and commercial communications was operating by means of "cooperation proportionate to their capabilities" among the US, the UK, Canada, Australia and New Zealand under the UKUSA. ... It seems likely ... that its name is in fact ECHELON." The Committee raised concerns about the incompatibility of the interception of private and commercial communications with the fundamental right to respect for private life (Article 8 of the ECHR). They were also concerned that interception of commercial communications could be used for "competitive intelligence-gathering rather than combating corruption."<ref name="EU_echelon5july2000"/> During the early 1970s, the first of what became more than eight large satellite communications dishes were installed at Menwith Hill.<ref>{{cite web|url=https://irp.fas.org/nsa/oldind.html|title=National Security Agency|publisher=Federation of American Scientists|access-date=9 January 2022}}</ref>
+
+In 1999 Campbell wrote a report on [[COMINT]] entitled ''Interception Capabilities 2000'' for the European Parliament.<ref>{{cite web|last=Campbell|first=Duncan |author-link=Duncan Campbell (journalist, born 1952)|title=Interception Capabilities 2000|publisher=European Parliament, Directorate General for Research, Directorate A, The STOA Programme|date=April 1999|url=http://www.cyber-rights.org/interception/stoa/interception_capabilities_2000.htm|access-date=19 June 2007}}</ref>
+
+In 1996 author and investigative journalist, Nicky Hager in his book entitled ''Secret Power: New Zealand's Role in the International Spy Network'', provided a detailed account of ECHELON, the worldwide electronic surveillance system used by an intelligence alliance of the United States, the United Kingdom, Canada, Australia and New Zealand.<ref name=Hager1996>{{cite book|title=Secret Power: New Zealand's Role in the International Spy Network|date=1 August 1996|first=Nicky |last=Hager |url=http://www.nickyhager.info/secret-power-new-zealands-role-in-the-international-spy-network/}}</ref>
+
+On 3 November 1999, the BBC reported that they had confirmation from the Australian Government of the existence of a powerful "global spying network" codenamed Echelon, that can eavesdrop on every single phone call, fax or e-mail, anywhere on the planet" with Britain and the United States as the chief protagonists. They confirmed that Menwith Hill was "linked directly to the headquarters of the US National Security Agency (NSA) at [[Fort Meade]] in Maryland."<ref name=BBC3nov1999>{{cite news|first=Andrew|last=Bomford|date=3 November 1999|title=Echelon spy network revealed|publisher=BBC|url=http://news.bbc.co.uk/2/hi/503224.stm|access-date=7 June 2013}}</ref>
+
+==Demonstrations==
+Between 1984 and 1995 a number of peace camps were established in close proximity to the station. A number of other individual protests have also taken place, predominantly related to nuclear proliferation and strategic missile defense.<ref>{{cite web|url=http://cndyorks.gn.apc.org/mhs/index.htm|title=Menwith Hill - The Campaign of Opposition|access-date=14 January 2009|archive-date=17 December 2008|archive-url=https://web.archive.org/web/20081217020002/http://cndyorks.gn.apc.org/mhs/index.htm|url-status=dead}}</ref> Protests also occurred at other US military locations in the UK such as [[Greenham Common]].<ref>{{cite news|url=http://www.thefword.org.uk/features/2003/09/from_greenham_to_menwith_the_womens_peace_campaign_at_menwith_hill|title=From Greenham to Menwith: The women's peace campaign at Menwith Hill|access-date=14 January 2009|work=The f Word Contemporary UK Feminism|date=19 September 2003 |last1=MacKay |first1=Finn }}</ref>
+
+Objections to the [[Strategic Defense Initiative]] have led to demonstrators storming the perimeter fence,<ref>{{cite news|url=http://news.bbc.co.uk/2/hi/uk_news/1422426.stm|title=The Battle of Menwith|work=BBC News|date=4 July 2001|access-date=14 February 2009}}</ref><ref>{{cite news|url=https://www.theguardian.com/uk/2001/jul/04/3|title=Menwith Hill protests continue for second day|work=The Guardian |date=4 July 2001 |location=London |access-date=22 May 2010}}</ref> and to demands in 2007 from [[Labour Party (UK)|Labour]] [[Member of Parliament|MPs]] for a full debate about missile defence and Menwith Hill.<ref>{{cite news |url=http://www.belfasttelegraph.co.uk/lifestyle/why-has-the-us-base-at-menwith-hill-created-such-a-political-storm-13464383.html|title=Why has the US base at Menwith Hill created such a political storm? |work=Belfast Telegraph|date=3 August 2007|access-date=14 February 2009}}</ref> Actions continue into 2006.<ref>{{cite news|url=http://www.daelnet.co.uk/countrynews/country_news_06042006_5.cfm|title=Keighley grandmothers arrested over spy base protest|work=Yorkshire Dales Country News|date=6 April 2006|access-date=14 February 2009|archive-date=26 April 2009|archive-url=https://web.archive.org/web/20090426124506/http://www.daelnet.co.uk/countrynews/country_news_06042006_5.cfm|url-status=dead}}</ref>
+
+One particular local activist, [[Lindis Percy]], was prosecuted, over a protracted period, under a number of different laws.<ref>{{cite news |url=https://www.independent.co.uk/news/uk/crime/who-are-you-calling-antisocial-491039.html|archive-url=https://web.archive.org/web/20090427010339/http://www.independent.co.uk/news/uk/crime/who-are-you-calling-antisocial-491039.html|url-status=dead|archive-date=27 April 2009|title=Who are you calling anti-social?|work=The Independent|date=17 May 2005 |location=London |access-date=22 May 2010}}</ref><ref>{{cite news|url=http://news.bbc.co.uk/2/hi/uk_news/4552441.stm|title=Can Asbos curb the right to protest? |work=BBC News|date=17 May 2005|first= Laura |last=Smith-Spark |access-date=14 February 2009}}</ref><ref>{{cite web|url=http://cndyorks.gn.apc.org/caab/spress/courtnews.htm|title=Courtnews|publisher=cndyorks|access-date=24 February 2009|archive-date=15 April 2002|archive-url=https://web.archive.org/web/20020415005821/http://cndyorks.gn.apc.org/caab/spress/courtnews.htm|url-status=dead}}</ref><ref>{{cite news|url=http://www.harrogateadvertiser.net/harrogatenews/Peace-protest-at-Menwith-Hill.4894981.jp|title=Peace protest at Menwith Hill|work=Harrogate Advertiser|date=20 January 2009|access-date=14 February 2009|archive-date=8 May 2009|archive-url=https://web.archive.org/web/20090508041753/http://www.harrogateadvertiser.net/harrogatenews/Peace-protest-at-Menwith-Hill.4894981.jp|url-status=dead}}</ref><ref>{{cite news|url=https://www.independent.co.uk/news/uk/crime/veteran-peace-protester-sent-to-jail-despite-prisons-crisis-434106.html|title=Veteran peace protester sent to jail despite prisons crisis|work=The Independent|first=Ian |last=Herbert|date=29 January 2007 |location=London|access-date=24 February 2009}}</ref>
+
+In April 2012 activists affiliated with the global [[Occupy Movement]] held a four-day campsite at Menwith Hill.<ref>{{cite news|url=http://www.harrogate-news.co.uk/2012/04/18/protest-camp-looks-to-raise-awarenss-of-menwith-hill/|title=Protest camp looks to raise awareness of Menwith Hill|work=Harrogate News|first=Tim |last=Cook|date=18 April 2012 |location=Harrogate|access-date=19 April 2012}}</ref> Protesters said they hoped the camp would "reignite the debate locally, nationally and globally about whether the subversive and undemocratic nature of activities at the base are acceptable, or indeed accountable, to the British public". This debate however, never happened outside of the fringe elements of society.<ref>{{cite web|url=http://www.occupymenwith.org.uk/index.php/why/|title=Why?|publisher=Occupy Menwith Hill|date=19 April 2012|access-date=19 April 2012|archive-date=4 April 2012|archive-url=https://web.archive.org/web/20120404201535/http://www.occupymenwith.org.uk/index.php/why/|url-status=dead}}</ref>
+
+==See also==
+{{Commons category|RAF Menwith Hill}}
+* [[List of Royal Air Force stations]]
+* [[Listening station]]
+* [[Menwith Hill Elementary/High School]]
+* [[RAF Croughton]], another large US military communications and intelligence site
+* [[United States Air Forces in Europe]]
+* [[United States Air Force in the United Kingdom]]
+
+==Notes==
+{{reflist|2}}
+
+==References==
+{{US Army|url=https://www.inscom.army.mil/MSC/66MIB/709thMI.html|access-date=18 April 2020}}
+
+* {{Cite magazine|last=Bird|first=Kenneth L.|date=February 1997|title=Menwith Hill Station: A Case Study in Signal Intelligence Gathering During the Cold War|url=https://thearmysecurityagency.com/uploads/3/4/8/0/34809791/menwith_hill_article_1997_monitoring_times.pdf|magazine=Monitoring Times|pages=16–19|access-date=30 April 2009|archive-date=14 July 2019|archive-url=https://web.archive.org/web/20190714035652/http://thearmysecurityagency.com/uploads/3/4/8/0/34809791/menwith_hill_article_1997_monitoring_times.pdf|url-status=dead}}
+* {{Cite magazine|last1=Campbell|first1=Duncan|last2=Melvern|first2=Linda|date=18 July 1980|title=The Billion Dollar Phone Tap – America's Big Ear in the Heart of Yorkshire|url=https://www.duncancampbell.org/PDF/America's%20Big%20Ear%20on%20Europe%2018%20July%201980.pdf|magazine=New Statesman|pages=10–14}}
+
+==External links==
+* [https://www.caab.org.uk/ Menwith Hill Accountability Campaign] {{Webarchive|url=https://web.archive.org/web/20201028204944/https://www.caab.org.uk/ |date=28 October 2020 }}
+*[https://yorkshirecnd.org.uk/category/menwith-hill/ Yorkshire CND – Menwith Hill]
+
+{{USAF Air Forces in Europe}}
+{{USAF Bases in the UK}}
+{{National Security Agency}}
+{{National Reconnaissance Office}}
+{{DEFAULTSORT:Menwith Hill, RAF}}
+[[Category:Royal Air Force stations in Yorkshire|Menwith Hill]]
+[[Category:Military installations of the United States in the United Kingdom]]
+[[Category:Telecommunications in the United Kingdom]]
+[[Category:National Security Agency facilities]]
+[[Category:Earth stations in England]]
+[[Category:UKUSA listening stations]]
+[[Category:Military domes|Menwith Hill, RAF]]
+[[Category:Organisations based in North Yorkshire]]
+[[Category:Nidderdale]]
+[[Category:Buildings and structures in North Yorkshire]]
+[[Category:1959 establishments in England]]
+[[Category:Military installations established in 1959]]
+[[Category:Domes in the United Kingdom]]

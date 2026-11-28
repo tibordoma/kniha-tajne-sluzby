@@ -120,6 +120,7 @@
 #part[Súčasnosť]
 #include "kapitoly/ch31.typ"      // Únos do Hainburgu: ŠtB → SIS, Lexa, Kováč ml., Fegyveres, Remiáš, amnestie a ich zrušenie
 #include "kapitoly/ch32.typ"      // Gorila, únos Trinh Xuan Thanha cez Bratislavu, Krasikov a vízum, Garbár, SIS 2016 – 2026
+#include "kapitoly/ch33.typ"      // Veľké uši: Klein a miestnosť 641A, UKUSA a Päť očí, Echelon, Snowden, metadáta
 
 #show: appendix
 

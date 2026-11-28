@@ -1,0 +1,82 @@
+{{short description|GCHQ-operated Internet and telephone surveillance system}}
+{{for|the Latin expression|O tempora, o mores!}}{{distinguish|tempera|tempura}}
+{{EngvarB|date=August 2013}}
+{{Use dmy dates|date=May 2024}}
+[[File:GCHQ-aerial.jpg|right|thumb|The [[GCHQ|Government Communications Headquarters]] (GCHQ) operates "Tempora"<ref name=bump/>]]
+{{Snowden disclosures}}
+'''Tempora''' is the codeword for a formerly-secret computer system that is used by the British [[Government Communications Headquarters]] (GCHQ). This system is used to buffer most [[Internet]] communications that are extracted from [[fibre-optic cable]]s, so these can be processed and searched at a later time.<ref name="spiegeljune14">{{cite news |title=GCHQ report on the technical abilities of the powerful spying program TEMPORA, which allows for a "full take" |date=18 June 2014 |work=Der Spiegel |url=http://www.spiegel.de/media/media-34103.pdf|archive-url=https://web.archive.org/web/20140619123821/http://www.spiegel.de/media/media-34103.pdf|url-status=dead|archive-date=19 June 2014}}</ref> It was tested from 2008 and became operational in late 2011.<ref>{{cite magazine | url=https://www.wired.co.uk/news/archive/2013-06/24/gchq-tempora-101 | title=A simple guide to GCHQ's internet surveillance program Tempora | magazine=[[Wired (magazine)|Wired]] | access-date=25 June 2013 | author=Shubber, Kadhim}}</ref>
+
+Tempora uses intercepts on the fibre-optic cables that serve as the [[Internet backbone|backbone of the Internet]] to gain access to large amounts of Internet users' personal data, without any individual suspicion or [[targeted surveillance|targeting]]. The intercepts are placed in the United Kingdom and on the UK military base at Ayios Nikolaos in the [[British Overseas Territory]] of [[Akrotiri and Dhekelia]]. The intercepts are placed with the knowledge of companies owning either the cables or landing stations.<ref name="sueddeutsche">{{cite web |last1=Obermaier |first1=Frederik |title=NSA und GCHQ auf Zypern - Insel der Spione |url=https://www.sueddeutsche.de/politik/geheimdienstbasis-zypern-insel-der-spione-1.1810573 |website=Süddeutsche.de |access-date=25 September 2024 |language=de |date=5 November 2013}}</ref><ref name="Tempora20131025">{{cite news|last=Ball|first=James|title=Leaked memos reveal GCHQ efforts to keep mass surveillance secret|url=https://www.theguardian.com/uk-news/2013/oct/25/leaked-memos-gchq-mass-surveillance-secret-snowden|access-date=25 October 2013|newspaper=The Guardian|location=London|date=25 October 2013}}</ref>
+
+The existence of Tempora was revealed in the [[Snowden disclosures]]. Documents Snowden acquired showed that data collected by the Tempora programme is shared with the [[National Security Agency]] of the United States.<ref name="Guardian">{{cite news|author1=Ewen MacAskill |author2=Julian Borger |author3=Nick Hopkins |author4=Nick Davies |author5-link=James Ball (journalist) |author5=James Ball | url = https://www.theguardian.com/uk/2013/jun/21/gchq-cables-secret-world-communications-nsa  | title = GCHQ taps fibre-optic cables for secret access to world's communications | work = [[The Guardian]]| date = 21 June 2013 | access-date = 21 June 2013 | location=London}}</ref>
+
+==Operation==
+According to [[Edward Snowden]], Tempora has two principal components called "[[Mastering the Internet]]" (MTI) and "[[Global Telecoms Exploitation]]" (GTE). He claimed that each is intended to collate online and telephone traffic.<ref name="Guardian"/> This contradicts two original documents, which say that Tempora is only for Internet traffic, just like the [[XKeyscore]] system of the NSA, components of which are incorporated in Tempora.<ref name="spiegeljune14" /><ref>{{cite magazine |title=Report on the NSA’s access to TEMPORA |date=18 June 2014 |magazine=Der Spiegel |url=http://www.spiegel.de/media/media-34090.pdf|archive-url=https://web.archive.org/web/20140619124324/http://www.spiegel.de/media/media-34090.pdf|url-status=dead|archive-date=19 June 2014}}</ref>
+
+It is alleged that GCHQ produces larger amounts of [[metadata]] than NSA. By May 2012, 300 GCHQ analysts and 250 NSA analysts had been assigned to sort data.<ref name="Guardian"/>
+
+''The Guardian'' claims that no distinction is made in the gathering of data between public citizens and targeted suspects.<ref name="Guardian"/> Tempora is said to include recordings of telephone calls, the content of email messages, Facebook entries and the personal Internet history of users. Snowden said of Tempora that "It's not just a U.S. problem. The U.K. has a huge dog in this fight...They [GCHQ] are worse than the U.S."<ref name="Guardian"/>
+
+Claims exist that Tempora was possible only by way of secret agreements with commercial companies, described in Snowden's leaked documents as "intercept partners". Some companies are alleged to have been paid for their co-operation. Snowden also alleged that GCHQ staff were urged to disguise the origin of material in their reports for fear that the role of the companies as intercept partners would cause "high-level political fallout".<ref name="Guardian"/> The companies are forbidden to reveal the existence of warrants compelling them to allow GCHQ access to the cables. If the companies fail to comply they can be compelled to do so.<ref name="Guardian"/>
+
+Lawyers for GCHQ said it would be impossible to list the total number of people targeted by Tempora because "this would be an infinite list which we couldn't manage".<ref name="Guardian"/>
+
+GCHQ set up a three-year trial at [[GCHQ Bude]] in Cornwall. GCHQ had probes attached to more than 201 Internet links by mid-2011; each probe carried 10 [[gigabit]]s of data a second.<ref name="Guardian"/> NSA analysts were brought into the trials, and Tempora was launched in 2011, with data shared with the NSA. Ongoing technical work is expanding GCHQ's capacity to collect data from new super cables that carry data at 100 gigabits a second.<ref name="Guardian"/> The data is preserved for three days while [[metadata]] is kept for thirty days.<ref name=bump>{{cite web | url=http://www.theatlanticwire.com/national/2013/06/uk-tempora-program/66490/  |author=Philip Bump  |title=The UK Tempora Program Captures Vast Amounts of Data – and Shares with NSA |publisher=The Atlantic Wire |date=21 June 2013 |access-date=23 June 2013}}</ref>
+
+Tempora comprises different components, like the actual access points to fibre-optic cables, a sanitisation programme codenamed POKERFACE, the [[XKEYSCORE]] system developed by NSA, and a Massive Volume Reduction (MVR) capability.<ref name="spiegeljune14" />
+
+In May 2012, GCHQ had Tempora systems installed at the following locations:<ref name="spiegeljune14" />
+* 16 for 10 gigabit/second cables at the CPC processing centre
+* 7 for 10 gigabit/second cables at the OPC processing centre
+* 23 for 10 gigabit/second cables at the RPC1 processing centre
+
+==Reactions==
+
+UK defence officials issued a confidential [[DA-Notice]] to the [[BBC]] and other media asking the media to refrain from running further stories related to surveillance leaks including US [[PRISM (surveillance program)|PRISM]] programme and the British involvement therein.<ref name=danotice2>{{cite news|last=Halliday|first=Josh|title=MoD serves news outlets with D notice over surveillance leaks|url=https://www.theguardian.com/world/2013/jun/17/defence-d-bbc-media-censor-surveillance-security|work = [[The Guardian]]|access-date=27 June 2013|location=London|date=17 June 2013}}</ref>
+
+The US Army has restricted its employees' access to the ''Guardian'' website since the beginning of the NSA leaks of PRISM and Tempora "in order to prevent an unauthorised disclosure of classified information."<ref>{{cite web | url=http://www.montereyherald.com/news/ci_23554739/restricted-web-access-guardian-is-army-wide-officials | title=Restricted web access to The Guardian is Armywide, officials say | work=Monterey Herald | access-date=28 June 2013 | author=Phillip Molnar | date=28 June 2013 | archive-url=https://web.archive.org/web/20130701014047/http://www.montereyherald.com/news/ci_23554739/restricted-web-access-guardian-is-army-wide-officials | archive-date=1 July 2013 | url-status=dead }}</ref>
+
+German Federal Minister of Justice [[Sabine Leutheusser-Schnarrenberger]] tweeted that she considered the programme an ''"Alptraum"'' ("nightmare") and demanded that [[European Union]] institutions investigate the matter.<ref>{{cite web|author=Politik |url=https://www.spiegel.de/politik/deutschland/leutheusser-schnarrenberger-entsetzt-ueber-tempora-a-907314.html |title=''Leutheusser-Schnarrenberger: Justizministerin entsetzt über britisches Abhörprogramm'' |language=de |work=[[Der Spiegel]] |date=22 June 2013 |access-date=3 July 2013}}</ref><ref>{{cite web|url=https://twitter.com/sls_bmj/status/348344595190521856 |title=Twitter / sls_bmj: #sls "#Tempora Alptraum a la |publisher=Twitter |access-date=3 July 2013}}</ref>
+
+[[Jan Philipp Albrecht]], German [[Member of the European Parliament]] and spokesperson for Justice and Home Affairs of the [[The Greens–European Free Alliance|Greens/EFA]] parliamentary group, called for an infringement procedure against the United Kingdom for having violated its obligations relating to the protection of individuals with regard to the processing of personal data under Article 16 of the [[Treaties of the European Union]].<ref>{{cite news |url=http://jetzt.sueddeutsche.de/texte/anzeigen/573472/Amerikanischer-als-die-Amerikaner |work=jetzt.de (Süddeutsche) |title=Amerikanischer als die Amerikaner |date=23 June 2013}}</ref>
+
+In September 2018, the [[European Court of Human Rights]] ruled that the UK's mass data interception and retention programmes, including Tempora, "was unlawful and incompatible with the conditions necessary for a democratic society".<ref>{{Cite web|date=2020-10-19|title=Data protection, data flows, and Brexit|url=https://afterbrexit.tech/data-protection/|access-date=2021-02-14|website=After Brexit}}</ref><ref>{{Cite magazine|last=Leprince-Ringuet|first=Daphne|date=2018-09-13|title=The UK's mass surveillance regime has broken the law (again)|magazine=Wired UK|url=https://www.wired.co.uk/article/uk-mass-surveillance-echr-ruling|access-date=2021-02-14|issn=1357-0978}}</ref>
+
+==See also==
+{{Portal|United Kingdom}}
+* [[INDECT]] – European Union project
+* [[Karma Police (surveillance program)]]
+* [[List of government surveillance projects]]
+* [[Mass surveillance in the United Kingdom]]
+* [[MUSCULAR]]
+* [[Signals intelligence]]
+* ''[[Tempora mutantur]]'' – Latin adage
+* [[UKUSA Agreement|UKUSA SIGINT Agreement]]
+* [[NSA ANT catalog]]
+* [[Communications Assistance for Law Enforcement Act]] (CALEA)
+* [[Global surveillance disclosures (2013–present)]]
+* [[Website visitor tracking]]
+* [[Browsing history]]
+* [[Web analytics]]
+* [[Web mining]]
+* [[Surveillance]]
+* [[Internet privacy]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://web.archive.org/web/20140619124324/http://www.spiegel.de/media/media-34090.pdf TEMPORA – "The World's Largest XKEYSCORE" – Is Now Available to Qualified NSA Users], released by Der Spiegel on 18 June 2014
+* {{cite news|url=https://www.theguardian.com/uk/2013/jun/21/how-does-gchq-internet-surveillance-work|title=How does GCHQ's internet surveillance work?|work=The Guardian|date=21 June 2013|first1=Ewen|last1=MacAskill|first2=Julian|last2=Borger|first3=Nick|last3=Hopkins|first4=Nick|last4=Davies|first5=James|last5=Ball|location=London}}
+* {{cite news|url=https://www.theguardian.com/business/2013/aug/02/telecoms-bt-vodafone-cables-gchq|title=BT and Vodafone among telecoms companies passing details to GCHQ|work=The Guardian|location=London|first1=James|last1=Ball|first2=Luke|last2=Harding|first3=Juliette|last3=Garside|date=2 August 2013|access-date=2 November 2013}}
+* {{cite web |first=Bruce |last=Schneier | title=GCHQ Intercept Sites in Oman |work=Schneier on Security |url=https://www.schneier.com/blog/archives/2014/06/gchq_intercept_.html |date=5 June 2014 |access-date=11 June 2014}}
+
+[[Category:Privacy of telecommunications]]
+[[Category:Secret government programs]]
+[[Category:Mass surveillance]]
+[[Category:Surveillance]]
+[[Category:Surveillance scandals]]
+[[Category:War on terror]]
+[[Category:GCHQ operations]]
+[[Category:Internet in the United Kingdom]]
+[[Category:Intelligence agency programmes revealed by Edward Snowden]]
