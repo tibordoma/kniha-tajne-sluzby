@@ -286,3 +286,4 @@
 - 2026-11-28 kap. 29 napísaná: rešerš (MKUltra, Olson, Stargate a analýza CIA URDF-3, polygraf, Neubronner, Tacana, akustická mačka, NMMP, Hvaldimir, psychotronika a ŠtB – Rozhlas, Listy), stránky [[pripady/mkultra-olson]], [[pripady/stargate]], [[technika/polygraf]], [[pripady/zvierata-v-sluzbach]], [[pripady/psychotronika-cssr]], schéma detektora lži; drift a opakovania; kniha 485 strán bez varovaní.
 - 2026-11-28 kap. 29: päť fotiek od autora zaradených; Pavlita menovaný (rozhodnutie autora).
 - 2026-11-28 kap. 29: fotky delfína (Irak 2003) a Hvaldimira zaradené; kapitola uzavretá, čaká na posúdenie.
+- 2026-11-28 kap. 30: plán schválený (scéna Markov, mená, Vrbětice, Navaľnyj, dva filmy); AI 30-10, 30-11 od autora.

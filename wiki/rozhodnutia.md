@@ -82,3 +82,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-27 – Nová kap. 38 Ukrajina: vojna rozviedok (Časť VI); Čo príde sa posúva na kap. 39. Operácia Pavučina nie ako samostatná kapitola, ale ako ústredný príbeh kap. 38. – Autor súhlasil (Pavučina: „nasilu netreba“).
 - 2026-11-28 – Kap. 29: scéna Frank Olson (Deep Creek, 1953); kniha Ludlum – Bourne; rámček Medzitým u nás o československej psychotronike; šesť podkapitol vrátane záverečnej. – Autor rozhodol.
 - 2026-11-28 – Kap. 29: Roberta Pavlitu (vynálezca, ministerstvo vnútra ho viedlo pod krycím menom „Mefisto“) menovať. – Autor rozhodol.
+- 2026-11-28 – Kap. 30: scéna Markov (Waterloo Bridge 1978); nemenovať neodsúdených podozrivých (Litvinenko, Skripaľ, Markov) ani ženy z Kuala Lumpur, Stašinského menovať; Vrbětice ako Medzitým u nás v kap. 30; Navaľnyj a ďalšie prípady áno; dva filmové rámčeky (Litvinenko, The Salisbury Poisonings); AI bez Salisbury. – Autor rozhodol.
