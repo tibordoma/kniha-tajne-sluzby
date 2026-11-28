@@ -40,7 +40,8 @@ Pretože Markov hovoril o otrave, nariadila polícia dôkladnú pitvu. Patológ 
   napajanie: [nijaké; jed sa uvoľnil, keď sa v tele roztopil povlak na otvoroch],
   dosah: [vstrelená alebo vpichnutá do tela zblízka, napríklad cez oblečenie do stehna],
   odhalenie: [pri pitve Georgiho Markova v laboratóriu v Porton Down, september 1978],
-)
+  obrazok: image("../obrazky/ch30/30-07-gulocka.png"),
+)[Guľôčka v skutočnej veľkosti by bola menšia ako bodka na konci tejto vety. Nákres: RicHard-59, CC~BY-SA~4.0.]
 
 Markov nebol jediný. O desať dní skôr pocítil podobné štípnutie v parížskom metre iný bulharský emigrant, Vladimir Kostov. Prežil, a keď sa dozvedel o Markovovi, dal sa vyšetriť. Lekári mu v chrbte našli rovnakú guľôčku. Francúzske vyšetrovanie neskôr usúdilo, že v nej nemohlo byť dosť jedu na zabitie človeka. V Londýne sa vtedy hovorilo o Bulharsku, no dôkazy chýbali, a až po páde komunizmu priznal bývalý generál KGB Oleg Kalugin, že bulharská tajná služba Markova zabila s pomocou KGB, ktorá jej podľa neho dodala jed aj zbraň. Bulharské vyšetrovanie sa ťahalo desaťročia, mnohé spisy medzitým zmizli a v septembri 2013, presne tridsaťpäť rokov po Markovovej smrti, sa prípad v Bulharsku premlčal. Britská polícia ho má otvorený dodnes, pretože vražda sa v Británii nepremlčuje.
 

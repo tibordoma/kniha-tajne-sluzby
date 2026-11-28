@@ -47,15 +47,16 @@ Princíp: prvá polovica ide chronologicky ako príbeh (do roku 1945), druhá po
 30. Dáždnik, polónium, novičok – Markov, Litvinenko, Skripaľ, Kim Čong-nam (+ Stašinskij, Navaľnyj, Vrbětice) ✔ napísaná
 
 ## Časť VI – Súčasnosť
-31. ★ Slovensko po roku 1989 – od federálnej služby k SIS: únos prezidentovho syna (1995), Gorila, únos z Berlína (2017), ruskí špióni a Bohuš Garbár (2022) – len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami
-32. Veľké uši – od Echelonu po Snowdena
-33. ★ Hon na bin Ládina – od 11. septembra po Abbottábád
-34. ★ Čína – nový protivník: priemyselná špionáž, hackeri a balón nad Amerikou
-35. Špión vo vrecku – telefón, metadáta a Pegasus
-36. Kybernetické zbrane – Stuxnet a vojna v sieti
-37. Tajomstvá na očiach – OSINT a Bellingcat (MH17, Skripaľ, Navaľnyj)
-38. ★ Ukrajina: vojna rozviedok – varovanie pred inváziou, omyly FSB, telefóny vojakov, operácia Pavučina (2025) ako ústredný príbeh, ruská sabotáž v Európe (len doložené: vlády, súdy, nezávislé vyšetrovania; stav k uzávierke)
-39. Čo príde – umelá inteligencia, deepfake, kvantové počítače, koniec utajenia?
+31. ★ Slovensko po roku 1989 (I) – od zrušenia ŠtB k SIS, únos prezidentovho syna (1995), Remiáš, amnestie a ich zrušenie (2017) – len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami
+32. ★ Slovensko po roku 1989 (II) – Gorila, únos z Berlína (2017), ruskí špióni a Bohuš Garbár (2022), SIS k uzávierke – len fakty potvrdené súdmi a oficiálnymi vyšetrovaniami
+33. Veľké uši – od Echelonu po Snowdena
+34. ★ Hon na bin Ládina – od 11. septembra po Abbottábád
+35. ★ Čína – nový protivník: priemyselná špionáž, hackeri a balón nad Amerikou
+36. Špión vo vrecku – telefón, metadáta a Pegasus
+37. Kybernetické zbrane – Stuxnet a vojna v sieti
+38. Tajomstvá na očiach – OSINT a Bellingcat (MH17, Skripaľ, Navaľnyj)
+39. ★ Ukrajina: vojna rozviedok – varovanie pred inváziou, omyly FSB, telefóny vojakov, operácia Pavučina (2025) ako ústredný príbeh, ruská sabotáž v Európe (len doložené: vlády, súdy, nezávislé vyšetrovania; stav k uzávierke)
+40. Čo príde – umelá inteligencia, deepfake, kvantové počítače, koniec utajenia?
 
 Príloha: časová os, slovník špiónskeho žargónu, riešenia šifier („Vyskúšajte si“).
 
