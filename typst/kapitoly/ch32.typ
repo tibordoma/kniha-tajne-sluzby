@@ -35,7 +35,13 @@ Vo februári 2006 poslala SIS premiérovi Mikulášovi Dzurindovi správu o podo
 
 == Spis na internete
 
-Dňa 21.~decembra 2011 sa na internete objavil anonymne zverejnený text, ktorý vyzeral ako analytický spis SIS z rokov 2005 a 2006. Obsahoval prepisy údajných rozhovorov šéfa Penty Jaroslava Haščáka s politikmi, úradníkmi a podnikateľmi o províziách pri privatizácii a o tom, ktorým stranám pôjdu peniaze. Novinár Tom Nicholson, ktorý mal spis už predtým od bývalého analytika SIS, ho 2.~januára 2012 označil za pravý. Minister vnútra Daniel Lipšic 19.~januára potvrdil, že akciu Gorila naozaj robila SIS, a na vyšetrovanie zriadil osobitný tím. Vláda odvolala predsedníčku Fondu národného majetku, ktorú spis spomínal, a z funkcií odstúpilo niekoľko úradníkov. V piatok 27.~januára vyšli v Bratislave do ulíc tisíce ľudí a protesty Gorila sa potom niekoľko týždňov opakovali v ďalších mestách.
+Dňa 21.~decembra 2011 sa na internete objavil anonymne zverejnený text, ktorý vyzeral ako analytický spis SIS z rokov 2005 a 2006. Obsahoval prepisy údajných rozhovorov šéfa Penty Jaroslava Haščáka s politikmi, úradníkmi a podnikateľmi o províziách pri privatizácii a o tom, ktorým stranám pôjdu peniaze. Novinár Tom Nicholson, ktorý mal spis už predtým od bývalého analytika SIS, ho 2.~januára 2012 označil za pravý. Minister vnútra Daniel Lipšic 19.~januára potvrdil, že akciu Gorila naozaj robila SIS, a na vyšetrovanie zriadil osobitný tím. Vláda odvolala predsedníčku Fondu národného majetku, ktorú spis spomínal, a z funkcií odstúpilo niekoľko úradníkov. V piatok 27.~januára vyšli v Bratislave do ulíc tisíce ľudí a protesty Gorila sa potom niekoľko týždňov opakovali v ďalších mestách (obrázok~@fig:gorila-pozvanka).
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch32/32-01-gorila-pozvanka.jpg", width: 70%),
+  caption: [Pozvánka na celoslovenské protestné zhromaždenie Gorila 2.~marca 2012. Foto: Iswikinumber2, CC~BY~3.0],
+) <fig:gorila-pozvanka>
 
 Haščák na otázku, či je Gorila pravdivá, odpovedal: „Sú pravdivé osoby, sú pravdivé transakcie, sú pravdivé niektoré súvislosti. Kontext je nepravdivý.“ Penta od začiatku tvrdí, že spis je nezákonný a nepoužiteľný ako dôkaz. Súd na začiatku februára 2012 predbežným opatrením zakázal vydať Nicholsonovu knihu o Gorile, no kniha napokon vyšla v lete 2012.
 
@@ -47,7 +53,7 @@ Jediný súd, ktorý v prípade Gorila niekomu dal za pravdu, rozhodol o samotno
 
 Trinh Xuan Thanh sa po únose v Tiergartene na dlho stratil. Dňa 2.~augusta 2017 nemecké ministerstvo zahraničných vecí oznámilo, že ho uniesla vietnamská tajná služba s pomocou vietnamského veľvyslanectva, nazvalo to bezprecedentným porušením nemeckého a medzinárodného práva a vyhostilo z Berlína vietnamského spravodajského dôstojníka. Na druhý deň sa Thanh objavil vo vietnamskej televízii a povedal, že sa vrátil dobrovoľne. Jeho nemecký právnik namietal, že hovoril pod nátlakom. V januári 2018 ho súd v Hanoji odsúdil na doživotie za sprenevery.
 
-Ako sa dostal do Vietnamu, vyšlo najavo až na súde v Berlíne. Na lavici obžalovaných sedel Vietnamec žijúci v Prahe, ktorý pre únoscov zaobstaral autá. V júli 2018 ho Vrchný krajinský súd v Berlíne (Kammergericht) odsúdil na tri roky a desať mesiacov za spravodajskú činnosť a pomoc pri obmedzovaní osobnej slobody a Spolkový súdny dvor rozsudok v roku 2019 potvrdil. Podľa sudkyne bol únos naplánovaný na ministerskej úrovni vo Vietname. Thanha podľa súdu a nemeckých novín odviezli na vietnamské veľvyslanectvo, potom autom do Bratislavy a odtiaľ ho 26.~júla 2017 dopravili slovenským vládnym lietadlom, ktoré slovenská vláda poskytla vietnamskej delegácii, do Moskvy. Delegáciu viedol vietnamský minister verejnej bezpečnosti To Lam, ktorý sa v Bratislave stretol so slovenským ministrom vnútra. Že by slovenskí úradníci o únose vedeli, súd nekonštatoval.
+Ako sa dostal do Vietnamu, vyšlo najavo až na súde v Berlíne. Na lavici obžalovaných sedel Vietnamec žijúci v Prahe, ktorý pre únoscov zaobstaral autá. V júli 2018 ho Vrchný krajinský súd v Berlíne (Kammergericht) odsúdil na tri roky a desať mesiacov za spravodajskú činnosť a pomoc pri obmedzovaní osobnej slobody a Spolkový súdny dvor rozsudok v roku 2019 potvrdil. Podľa sudkyne bol únos naplánovaný na ministerskej úrovni vo Vietname. Thanha podľa súdu a nemeckých novín odviezli na vietnamské veľvyslanectvo, potom autom do Bratislavy a odtiaľ ho 26.~júla 2017 dopravili slovenským vládnym lietadlom (obrázok~@fig:vladne-lietadlo), ktoré slovenská vláda poskytla vietnamskej delegácii, do Moskvy. Delegáciu viedol vietnamský minister verejnej bezpečnosti To Lam, ktorý sa v Bratislave stretol so slovenským ministrom vnútra. Že by slovenskí úradníci o únose vedeli, súd nekonštatoval.
 
 #figure(
   placement: auto,
@@ -55,11 +61,23 @@ Ako sa dostal do Vietnamu, vyšlo najavo až na súde v Berlíne. Na lavici obž
   caption: [Ako to mohlo vyzerať: muži v civile vedú uneseného na palubu vládneho lietadla. Podľa nemeckých novín lietadlo odletelo z Bratislavy popoludní, nie v noci, a Thanh bol na palube pod cudzím menom medzi dvanástimi vietnamskými cestujúcimi. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:lietadlo-ai>
 
+#figure(
+  placement: auto,
+  image("../obrazky/ch32/32-02-vladne-lietadlo.jpg", width: 90%),
+  caption: [Airbus A319 slovenskej vládnej letky s imatrikuláciou OM-BYA. Ktoré z vládnych lietadiel letelo 26.~júla 2017 do Moskvy, pramene neuvádzajú. Foto: Anna Zvereva, CC~BY-SA~2.0],
+) <fig:vladne-lietadlo>
+
 Slovenský premiér dlho tvrdil, že Thanh na Slovensku nikdy nebol, a odvolával sa na uistenie vietnamského veľvyslanca. Vyšetrovanie na Slovensku sa odvtedy niekoľkokrát začalo a zastavilo. Inšpekcia ministerstva vnútra trestné oznámenie odmietla, prokuratúra nariadila stíhanie, keď dvaja policajti vypovedali, že videli, ako muža vedú na palubu lietadla, a v marci 2024 polícia obvinila osem ľudí. O mesiac neskôr dozorujúci prokurátor obvinenie zrušil ako nezákonné a vec vrátil inšpekcii. K uzávierke tejto knihy nikoho na Slovensku za účasť na únose neodsúdili. Vietnamský minister, ktorý v Bratislave nastúpil do lietadla, sa medzitým stal najmocnejším mužom Vietnamu, generálnym tajomníkom komunistickej strany.
 
 == Vízum z Petrohradu
 
-Tiergarten sa do slovenských dejín tajných služieb zapísal ešte raz. V auguste 2019 zastrelil muž na bicykli v berlínskom parku Kleiner Tiergarten Gruzínca Zelimchana Changošviliho, ktorý kedysi bojoval proti Rusom v Čečensku. Nemecká polícia vraha zadržala krátko po čine. Mal ruský pas na meno Vadim Sokolov, no vyšetrovatelia zistili, že sa volá Vadim Krasikov, a podľa novinárov bol dôstojníkom ruskej Federálnej služby bezpečnosti. Súd v Berlíne ho v decembri 2021 odsúdil na doživotie a skonštatoval, že vraždu nariadili ruské štátne orgány. V auguste 2024 ho Nemecko vydalo Rusku pri veľkej výmene väzňov.
+Tiergarten sa do slovenských dejín tajných služieb zapísal ešte raz. V auguste 2019 zastrelil muž na bicykli v berlínskom parku Kleiner Tiergarten (obrázok~@fig:kleiner-tiergarten) Gruzínca Zelimchana Changošviliho, ktorý kedysi bojoval proti Rusom v Čečensku. Nemecká polícia vraha zadržala krátko po čine. Mal ruský pas na meno Vadim Sokolov, no vyšetrovatelia zistili, že sa volá Vadim Krasikov, a podľa novinárov bol dôstojníkom ruskej Federálnej služby bezpečnosti. Súd v Berlíne ho v decembri 2021 odsúdil na doživotie a skonštatoval, že vraždu nariadili ruské štátne orgány. V auguste 2024 ho Nemecko vydalo Rusku pri veľkej výmene väzňov.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch32/32-03-kleiner-tiergarten.jpg", width: 90%),
+  caption: [Park Kleiner Tiergarten v berlínskej štvrti Moabit, kde v auguste 2019 zastrelili Zelimchana Changošviliho. Foto: Dguendel, CC~BY~4.0],
+) <fig:kleiner-tiergarten>
 
 Do schengenského priestoru sa Krasikov podľa médií dostal na vízum, ktoré mu vydal slovenský generálny konzulát v Petrohrade. Slovensko v auguste 2020 vyhostilo troch zamestnancov ruského veľvyslanectva v Bratislave a ministerstvo zahraničných vecí oznámilo, že vízum zo slovenského konzulátu bolo zneužité na závažný trestný čin v inom štáte Európskej únie a NATO. Rusko o tri týždne neskôr vyhostilo troch slovenských diplomatov. V apríli 2021 poslalo Slovensko domov ďalších troch ruských diplomatov, tentoraz zo solidarity s Českom po zistení, kto vyhodil do vzduchu sklady munície vo Vrběticiach (kapitola~30).
 
@@ -81,7 +99,13 @@ V marci 2022, niekoľko týždňov po začiatku ruskej invázie na Ukrajinu, zad
 
 == Služba, ktorá patrí štátu
 
-Slovenská informačná služba sa po roku 1998 vrátila k nenápadnej práci, no pokojná nebola nikdy dlho. Od roku 2016 sa v jej čele vystriedalo päť ľudí a viaceré výmeny sprevádzali politické spory. Riaditeľa Vladimíra Pčolinského, ktorého vymenovali v apríli 2020, zadržala o necelý rok neskôr Národná kriminálna agentúra pre podozrenie z korupcie a on sa funkcie vzdal. Špecializovaný trestný súd ho v júni 2025 oslobodil, rozsudok však nie je právoplatný, pretože prokurátor sa odvolal. Jeho nástupca Michal Aláč viedol službu do augusta 2023. Nového riaditeľa Pavla Gašpara, syna bývalého policajného prezidenta, navrhla vláda vo februári 2024, no prezidentka Zuzana Čaputová ho odmietla vymenovať. Do funkcie ho vymenoval až jej nástupca Peter Pellegrini v auguste 2024.
+Slovenská informačná služba (obrázok~@fig:sis) sa po roku 1998 vrátila k nenápadnej práci, no pokojná nebola nikdy dlho. Od roku 2016 sa v jej čele vystriedalo päť ľudí a viaceré výmeny sprevádzali politické spory. Riaditeľa Vladimíra Pčolinského, ktorého vymenovali v apríli 2020, zadržala o necelý rok neskôr Národná kriminálna agentúra pre podozrenie z korupcie a on sa funkcie vzdal. Špecializovaný trestný súd ho v júni 2025 oslobodil, rozsudok však nie je právoplatný, pretože prokurátor sa odvolal. Jeho nástupca Michal Aláč viedol službu do augusta 2023. Nového riaditeľa Pavla Gašpara, syna bývalého policajného prezidenta, navrhla vláda vo februári 2024, no prezidentka Zuzana Čaputová ho odmietla vymenovať. Do funkcie ho vymenoval až jej nástupca Peter Pellegrini v auguste 2024.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch32/32-04-sis-vajnorska.jpg", width: 70%),
+  caption: [Sídlo Slovenskej informačnej služby na Vajnorskej ulici v Bratislave. Foto: Wizzard, CC~BY-SA~4.0],
+) <fig:sis>
 
 Riaditeľa tajnej služby navrhuje vláda, a tak je služba vždy blízko politike. Nemusí robiť nič zlé, no je v pokušení, ktorému Lexova SIS v 90. rokoch neodolala: pomáhať tým, ktorí sú pri moci, a tým, ktorí sú v opozícii, škodiť. Proti tomu stoja kontrola parlamentu, súdy, ktoré povoľujú odpočúvanie, a novinári. Gorila aj Vietnamec ukázali, že všetky tri poistky fungujú len vtedy, keď ich niekto naozaj použije.
 

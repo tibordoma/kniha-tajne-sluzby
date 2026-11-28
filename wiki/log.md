@@ -300,3 +300,4 @@
 - Body B (B1 – B11) čakajú na autora.
 - 2026-11-28 Časť V – body B podľa autora (B1 – B11, B4 a B7 s úpravou, T-7 výhrada): Kuba a Jupitery, Osa, Mossad, mená, etalón 26, štylistická redakcia kap. 22 – 30 s tabuľkami v kap. 28, fakty, mapy, licencie. Kniha 519 strán, bez varovaní.
 - 2026-11-28 kap. 32 napísaná (Gorila, únos Trinh Xuan Thanha cez Bratislavu, vízum pre Krasikova, Garbár, SIS 2016 – 2026); stránky [[pripady/gorila]], [[pripady/unos-thanh-2017]], [[pripady/rusi-sk-2020-2022]]. Kniha 527 strán, bez varovaní.
+- 2026-11-28 kap. 32: štyri fotky od autora zaradené (Gorila, vládne lietadlo, Kleiner Tiergarten, SIS); hotel Pestana nepoužitý. Autor: v ďalších kapitolách sťahovať obrázky sám, autorovi posielať len to, čo sa nedá stiahnuť (nie ako pravidlo).
