@@ -80,4 +80,4 @@ Jedno rozhodnutie = jeden riadok: dátum – rozhodnutie – dôvod. Model ich n
 - 2026-11-27 – Kap. 28: scéna Glomar Explorer (1974); bez rámčeka Medzitým u nás; v podkapitole o podmorských kábloch konkrétne prípady len so zisteniami vyšetrovaní a súdov. – Autor rozhodol.
 - 2026-11-27 – Kap. 28: Nord Stream ako dlhšia podkapitola (len zistenia vyšetrovaní a súdov, bez mien neodsúdených). – Autor rozhodol.
 - 2026-11-27 – Nová kap. 38 Ukrajina: vojna rozviedok (Časť VI); Čo príde sa posúva na kap. 39. Operácia Pavučina nie ako samostatná kapitola, ale ako ústredný príbeh kap. 38. – Autor súhlasil (Pavučina: „nasilu netreba“).
-- 2026-11-28 – Kap. 29: scéna Frank Olson (Deep Creek, 1953); kniha Ludlum – Bourne; rámček Medzitým u nás o československej psychotronike; šesť podkapitol vrátane záverečnej. AI fotky nahrádzať skutočnými, keď existujú (kap. 28: Glomar, pracovisko SOSUS). – Autor rozhodol.
+- 2026-11-28 – Kap. 29: scéna Frank Olson (Deep Creek, 1953); kniha Ludlum – Bourne; rámček Medzitým u nás o československej psychotronike; šesť podkapitol vrátane záverečnej. – Autor rozhodol.
