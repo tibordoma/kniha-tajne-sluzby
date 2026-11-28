@@ -87,7 +87,7 @@ Zariadenie v erbe zostrojil muž, ktorého meno pozná každý milovník elektro
 #figure(
   placement: auto,
   image("../obrazky/ch26/26-03-termen-1928.jpg", width: 72%),
-  caption: [Lev Termen ukazuje vnútro svojho nástroja, na ktorý sa hrá „zo vzduchu“. Fotografia z novín _The New York Times_ z 29. januára 1928, voľné dielo],
+  caption: [Lev Termen ukazuje vnútro svojho nástroja, na ktorý sa hrá „zo vzduchu“. Foto: _The New York Times_, 29.~januára 1928, voľné dielo],
 ) <fig:termen-1928>
 
 #osobnost("Lev Termen (1896 – 1993)")[
@@ -108,10 +108,10 @@ Erb a theremin majú viac spoločného, než by sa zdalo. V oboch prípadoch Ter
 
 Erb je výnimočný tým, ako obišiel podmienky, ktoré musí splniť každá iná ploštica. Ak ich poznáme, rozumieme takmer celým dejinám odpočúvania, od tajomníka s uchom pri dverách po program v mobilnom telefóne. Sú tri. Najprv treba zvuk zachytiť. Potom treba mať energiu, z ktorej zariadenie žije. A napokon treba zachytený zvuk dostať von, k niekomu, kto ho bude počúvať.
 
+#do-slovnika("odpočúvanie linky")[odpočúvanie telefónu napojením na vedenie alebo ústredňu; do miestnosti sa pritom nič nevkladá.]
 #pojem-box("ploštica", slovnik: [skryté odpočúvacie zariadenie: mikrofón so zdrojom energie a cestou, ktorou sa zvuk dostane k počúvajúcemu (drôt, rádio, záznam).])[
   Skryté zariadenie, ktoré zachytáva zvuk v miestnosti a prenáša ho k tomu, kto počúva. V angličtine sa mu hovorí _bug_, chrobák. Od ploštice treba odlíšiť odpočúvanie linky, pri ktorom sa do miestnosti nič nevkladá a stačí sa napojiť na telefónne vedenie.
 ]
-#do-slovnika("odpočúvanie linky")[odpočúvanie telefónu napojením na vedenie alebo ústredňu; do miestnosti sa pritom nič nevkladá.]
 
 Mikrofón je najmenší problém. Malý mikrofón sa dal postaviť už v 40. rokoch a dnes majú mikrofóny v telefónoch rozmery niekoľkých milimetrov. Ťažšia je energia. Batéria sa vybije, a kto ju chce vymeniť, musí sa do miestnosti vrátiť, čím riskuje, že ho chytia. Preto si ploštice odjakživa kradnú energiu, kde sa dá: z elektrickej siete, z telefónneho vedenia, zo zariadenia, v ktorom sú ukryté. Termenov erb nekradol nič, energiu dostával zvonka spolu s lúčom. Lúče na americké veľvyslanectvo mierili Sovieti aj neskôr. Od roku 1953 do roku 1976 ožarovali budovu na Novinskom bulvári mikrovlnami z obytného domu cez ulicu. Na čo presne, sa nikdy oficiálne nevysvetlilo, a epizóda vošla do dejín pod názvom moskovský signál.
 
@@ -155,7 +155,7 @@ Na jar 1972 sa americký prezident Richard Nixon uchádzal o druhé funkčné ob
 #figure(
   placement: auto,
   image("../obrazky/ch26/26-04-watergate.jpg", width: 85%),
-  caption: [Komplex Watergate vo Washingtone na fotografii, ktorá slúžila ako vládny dôkaz č. 1 na súde s vlamačmi. Národný archív USA, voľné dielo],
+  caption: [Komplex Watergate vo Washingtone na fotografii, ktorá slúžila ako vládny dôkaz č.~1 na súde s vlamačmi. Foto: Národný archív USA, voľné dielo],
 ) <fig:watergate>
 
 Muži sa preto rozhodli vrátiť a chybnú plošticu vymeniť. V noci zo 16. na 17. júna 1972 prelepil McCord jazýčky zámkov na niekoľkých dverách z garáže do schodiska lepiacou páskou, aby sa za nimi dvere nezamkli. Prelepil ich však vodorovne, takže páska vytŕčala z hrany dverí a bolo ju vidieť. Krátko po polnoci nastúpil na nočnú zmenu dvadsaťštyriročný strážnik súkromnej bezpečnostnej agentúry Frank Wills, ktorý zarábal osemdesiat dolárov týždenne. Asi o jednej v noci si pásku všimol, pomyslel si, že ju tam nechal niekto z údržby, odlepil ju a pokračoval v obchôdzke. Keď sa okolo tých istých dverí vracal asi o trištvrte na dve, páska tam bola znova (obrázok~@fig:watergate-ai).

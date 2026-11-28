@@ -104,8 +104,7 @@ Za studenej vojny sa schránky stali malým priemyslom. CIA používala dutý bo
   rozmery: [dutý kovový valec dlhý 20,6~cm s priemerom 3,7~cm, zakončený hrotom],
   napajanie: [nijaké],
   dosah: [nijaký, zásielku treba preniesť a vyzdvihnúť],
-  odhalenie: [nevzbudzoval pozornosť, pretože vyzeral ako kolík z cintorína; jeden kus vystavuje múzeum CIA],
-)[Na fotografii je bodec so skrutkovacím viečkom a kazetou filmu, ktorá sa doň zmestí. Foto: CIA, voľné dielo.]
+)[Bodec nevzbudzoval pozornosť, pretože vyzeral ako kolík z cintorína; jeden kus vystavuje múzeum CIA. Na fotografii je bodec so skrutkovacím viečkom a kazetou filmu, ktorá sa doň zmestí. Foto: CIA, voľné dielo.]
 
 Schránka má slabinu, s ktorou si nijaká technika neporadí. Niekto ju musí naplniť a niekto vybrať, a obaja musia prísť na to isté miesto. Kto sleduje schránku, ktorú objavil, môže čakať, kým si po ňu niekto príde, tak ako KGB v roku 1977 pri Krasnolužskom moste čakala na Marthu Petersonovú. CIA dala Tolkačovovi v roku 1981 ako záložné spojenie zariadenie, ktoré slabinu aspoň zmenšovalo. Malý vysielač s krátkym dosahom posielal správu prijímaču dôstojníka CIA, ktorý stál na inom mieste, dosť blízko na spojenie, no dosť ďaleko na to, aby ich nikto nemohol vidieť spolu. Agent dal najprv znamenie, a či správu prijal, potvrdil tak, ako bolo v Moskve zvykom, inak zaparkovaným autom. Prvé zariadenie nefungovalo, výmena sa podarila až v marci 1982.
 

@@ -47,7 +47,7 @@ MKUltra mal vyše stopäťdesiat podprojektov a pracoval s viac ako osemdesiatim
 #figure(
   placement: auto,
   image("../obrazky/ch29/29-01-mkultra-dokument.jpg", width: 58%),
-  caption: [Memorandum z 9. júna 1953, ktorým Gottlieb schválil podprojekt 8 programu MKUltra, výskum LSD v jednej bostonskej nemocnici. Rozpočet 39~500 dolárov mala nemocnici poslať nadácia ako dar na lekársky výskum a o skutočnom účele vedel len jej riaditeľ. Mená CIA pred zverejnením začiernila. Voľné dielo],
+  caption: [Memorandum z 9. júna 1953, ktorým Gottlieb schválil podprojekt 8 programu MKUltra, výskum LSD v jednej bostonskej nemocnici. Rozpočet 39~500 dolárov mala nemocnici poslať nadácia ako dar na lekársky výskum a o skutočnom účele vedel len jej riaditeľ. Mená CIA pred zverejnením začiernila. Dokument: CIA, voľné dielo],
 ) <fig:mkultra-dokument>
 
 Gottlieb program ukončil v roku 1972 a o rok neskôr, keď sa už vo Washingtone vyšetrovala aféra Watergate, dal riaditeľ CIA Richard Helms zničiť jeho spisy. Senátny výbor pod vedením Franka Churcha preto v roku 1975 skladal obraz zo svedectiev a z niekoľkých zachovaných papierov. V roku 1977 však na žiadosť podľa zákona o slobodnom prístupe k informáciám sa našlo asi dvadsaťtisíc strán, ktoré skartácii unikli. Ležali v budove s finančnými záznamami, kam ich niekto omylom založil. Program, ktorý mal objaviť tajomstvá ľudskej mysle, prezradili jeho účtovné doklady.
@@ -193,7 +193,7 @@ Gottliebovo laboratórium však nevyrábalo len drogy, ktoré mali rozviazať ja
 
 #zhrnutie[
   - V programe *MKUltra* (1953 – 1972) skúšala CIA na ľuďoch drogy, hypnózu a elektrošoky, často bez ich vedomia. Bakteriológ *Frank Olson* dostal LSD 19. novembra 1953 a o deväť dní neskôr vypadol z okna hotela v New Yorku. Rodina sa pravdu dozvedela až v roku 1975.
-  - Program viedol chemik *Sidney Gottlieb*. Spisy dal riaditeľ Helms v roku 1973 zničiť, no v roku 1977 sa našlo asi 20 000 strán vo finančných záznamoch.
+  - Program viedol chemik *Sidney Gottlieb*. Spisy dal riaditeľ Helms v roku 1973 zničiť, no v roku 1977 sa našlo asi 20~000 strán vo finančných záznamoch.
   - V projektoch *videnia na diaľku* (1972 – 1995, naposledy *Stargate*) mali ľudia mysľou opisovať vzdialené ciele. Nezávislý posudok v roku 1995 nenašiel nijakú použiteľnú informáciu a CIA program zrušila.
   - *Detektor lži* (Larson 1921, Keeler 1939) meria dych, pulz, krvný tlak a potenie, nie klamstvo. Národná akadémia vied ho v roku 2003 označila za nespoľahlivý pre previerky. Aldrich Ames ním prešiel dvakrát.
   - Na špionáž sa cvičili *holuby s fotoaparátmi* (Neubronner, patent 1908, CIA v 70. rokoch), *akustická mačka* (60. roky) a *delfíny a lachtany*, ktoré dodnes hľadajú míny.

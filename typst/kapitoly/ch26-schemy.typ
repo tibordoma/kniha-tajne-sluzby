@@ -79,7 +79,7 @@
     // popisy
     _na(5.7, 0.0, _popis([dutina: medená, zvnútra postriebrená]))
     _na(3.2, 0.95, _popis([kolík spojený \ so zadnou stenou]))
-    place(line(start: (4.9cm, 1.4cm), end: (6.2cm, 1.62cm), stroke: 0.4pt + siva))
+    place(line(start: (5.3cm, 1.45cm), end: (6.2cm, 1.62cm), stroke: 0.4pt + siva))
     _na(8.95, 2.75, _popis([membrána \ tenká ako vlas], farba: p))
     place(line(start: (9.0cm, 2.8cm), end: (8.75cm, 2.4cm), stroke: 0.4pt + p))
     // zvuk prichádza sprava
@@ -114,7 +114,7 @@
     _sipka(2.45, 0.95, 7.55, 1.85, cervena, hrubka: 1pt)
     _sipka(7.55, 1.95, 2.45, 2.85, cervena, hrubka: 1pt, prerusovana: true)
     _na(3.3, 0.55, _popis([lúč na okno], farba: cervena))
-    _na(3.3, 2.85, _popis([odrazený lúč nesie reč], farba: cervena))
+    _na(2.6, 2.95, _popis([odrazený lúč nesie reč], farba: cervena))
     // ďalekohľad na žiarovku
     _ram(0, 4.3, 2.9, 0.9, [ďalekohľad + snímač], p, plny: false)
     place(line(start: (2.95cm, 4.75cm), end: (9.15cm, 0.95cm), stroke: (paint: rgb("#C9A227"), thickness: 0.8pt, dash: "dotted")))

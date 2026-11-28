@@ -9,10 +9,18 @@ from shapely.affinity import translate
 
 m = Mapa("+proj=lcc +lat_1=30 +lat_2=55 +lat_0=40 +lon_0=-175 +datum=WGS84",
          (128, 14, 243, 63), velkost=(16, 11))
+from shapely.geometry import box
+from shapely.ops import unary_union
 povodny = m._polygon
+# [SM] časti so zápornou dĺžkou sa posunú o 360° a zlúčia so zvyškom: zmizne šev na 180. poludníku
+# (Čukotka) a širší orez nekreslí falošnú hranicu ZSSR na 98° v. d.
+m.orez = box(40, 0, 300, 89)
 def cez_poludnik(geom, **kw):
-    povodny(geom, **kw)
-    povodny(translate(geom, xoff=360), **kw)
+    if not geom.is_valid:
+        geom = geom.buffer(0)
+    zap = geom.intersection(box(-180, -90, 0, 90))
+    vych = geom.intersection(box(0, -90, 180, 90))
+    povodny(unary_union([vych, translate(zap, xoff=360)]).buffer(0), **kw)
 m._polygon = cez_poludnik
 m.podklad(zvyraznit=["RUS"])
 
@@ -27,20 +35,20 @@ m.bod(L(158.6), 52.9, "Petropavlovsk-Kamčatskij", dx=7, dy=3)
 m.bod(L(131.9), 43.1, "Vladivostok", dx=6, dy=-4)
 m.bod(L(-176.6), 51.9, "Adak", dx=5, dy=-7)
 m.bod(L(-121.9), 36.3, "Point Sur", dx=-6, dy=8, ha="right")
-m.bod(L(-118.2), 33.75, "Long Beach", dx=-6, dy=-8, ha="right")
+m.bod(L(-118.2), 33.75, "Long Beach", dx=5, dy=-8)
 m.bod(L(-157.95), 21.35, "Pearl Harbor", dx=6, dy=-5)
 m.bod(L(-177.37), 28.2, "Midway", dx=6, dy=-4)
 
-m.nazov(L(148.6), 56.3, "Ochotské more", velkost=5.5, voda=True)
+m.nazov(L(150.2), 56.4, "Ochotské\nmore", velkost=7, voda=True)
 m.ax.annotate("Ivy Bells (1971 – 1981)", m.p(L(152.5), 52.0), xytext=m.p(L(-168), 60.5), fontsize=7,
               color=CERVENA, fontweight="bold", ha="center", zorder=9,
               arrowprops=dict(arrowstyle="->", color=CERVENA, linewidth=0.9))
-m.nazov(L(105), 60, "ZSSR", velkost=10)
+m.nazov(L(105), 60, "ZSSR", velkost=10, farba=TMAVA)
 m.nazov(L(-150), 62.5, "Aljaška", velkost=7.5)
 m.nazov(L(-112), 50, "Kanada", velkost=8)
 m.nazov(L(-112), 40, "USA", velkost=8)
 m.nazov(L(138), 37.5, "Japonsko", velkost=7)
-m.nazov(L(-152), 24.5, "Havajské ostrovy", velkost=6.5)
+m.nazov(L(-152), 24.5, "Havajské ostrovy", velkost=7)
 m.nazov(L(-150), 45, "Tichý oceán", velkost=9, voda=True)
 m.legenda([("Glomar Explorer, jún – júl 1974", CERVENA, "-"), ("K-129, február – marec 1968 (schematicky)", TMAVA, (0, (3, 2)))], poloha="lower left")
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch28", "28-08-mapa-pacifik.svg"))

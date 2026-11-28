@@ -93,7 +93,7 @@ Nad Tichým oceánom sa 19. augusta 1960 takmer šesťsto kilometrov juhozápadn
 #figure(
   placement: auto,
   image("../obrazky/ch27/27-03-c119.jpg", width: 70%),
-  caption: [Transportné lietadlo Fairchild C-119 Flying Boxcar. Lietadlá tohto typu so zvláštnym zariadením na chytanie padákov lovili vo vzduchu kapsuly satelitov Corona. Foto: voľné dielo (CC0)],
+  caption: [Transportné lietadlo Fairchild C-119 Flying Boxcar. Lietadlá tohto typu so zvláštnym zariadením na chytanie padákov lovili vo vzduchu kapsuly satelitov Corona. Foto: neznámy autor, voľné dielo (CC0)],
 ) <fig:c119>
 
 #ako-to-fungovalo[

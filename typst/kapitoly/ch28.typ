@@ -12,7 +12,7 @@
 #figure(
   placement: auto,
   image("../obrazky/ch28/28-01-glomar.jpg", width: 100%),
-  caption: [Hughes Glomar Explorer. Uprostred lode je vrtná veža, pod ktorou bol dok na vtiahnutie ponorky, pred ňou a za ňou dve dokovacie nohy. Fotografia americkej vlády, voľné dielo],
+  caption: [Hughes Glomar Explorer. Uprostred lode je vrtná veža, pod ktorou bol dok na vtiahnutie ponorky, pred ňou a za ňou dve dokovacie nohy. Foto: vláda USA, voľné dielo],
 ) <fig:glomar>
 
 Väčšia časť ponorky sa vyšmykla a padala späť do tmy, z ktorej ju práve vytiahli. Na palubu sa dostala len jej predná časť. Loď pritom Hughesovi nepatrila a o mangán nikomu na palube nešlo. Postavila ju americká CIA za stovky miliónov dolárov s jediným cieľom: potajomky ukradnúť zo dna oceánu sovietsku ponorku aj s raketami a šiframi.
@@ -52,7 +52,7 @@ Utajený bol celý systém vrátane mena a stavba sa robila pod krycím názvom 
 #figure(
   placement: auto,
   image("../obrazky/ch28/28-06-pracovisko.png", width: 80%),
-  caption: [Pracovisko pobrežnej stanice SOSUS: rady prístrojov, ktoré zapisovali lofargramy. Americké námorníctvo, CC0],
+  caption: [Pracovisko pobrežnej stanice SOSUS: rady prístrojov, ktoré zapisovali lofargramy. Foto: americké námorníctvo, CC0],
 ) <fig:pracovisko>
 
 Na staniciach sa more ani tak nepočúvalo, ako skôr čítalo (obrázok~@fig:pracovisko). Hydrofóny posielali zvuk do prístrojov, ktoré ho rozkladali na jednotlivé tóny a zapisovali na pás elektrostatického papiera, podobného tomu, na ktorý kreslia hĺbku dna lodné echoloty. Výsledku sa hovorilo lofargram (obrázok~@fig:lofargram). Hluk oceánu na ňom vytváral sivé pozadie a stroje ponorky, ktoré sa točia stále rovnako rýchlo, čiary s presnými frekvenciami. Každý typ ponorky mal vlastný vzor, akoby podpis, a operátori sa ho učili rozpoznávať ako ornitológ hlasy vtákov. Problém bol, že na začiatku nemali s čím porovnávať. Prvé stanice začali pracovať skôr, než niekto vedel, ako znie sovietska ponorka pod vodou.
@@ -60,7 +60,7 @@ Na staniciach sa more ani tak nepočúvalo, ako skôr čítalo (obrázok~@fig:pr
 #figure(
   placement: auto,
   image("../obrazky/ch28/28-03-lofargram.png", width: 55%),
-  caption: [Výrez z lofargramu. Hluk oceánu tvorí sivé pozadie, zvislé čiary sú tóny strojov, ktoré sa točia stále rovnako rýchlo. Zdroj: Wikimedia Commons, CC0],
+  caption: [Výrez z lofargramu. Hluk oceánu tvorí sivé pozadie, zvislé čiary sú tóny strojov, ktoré sa točia stále rovnako rýchlo. Foto: neznámy autor, CC0],
 ) <fig:lofargram>
 
 Pomohla až kubánska kríza, keď v októbri 1962 vyhlásili Američania okolo Kuby námornú blokádu a lodná doprava v okolitých vodách na čas takmer utíchla. Operátori SOSUS si na lofargramoch všimli nezvyčajné záznamy a lietadlá, ktoré vyslali na miesto, našli sovietske ponorky, ktoré sa pri hladine dobíjali s vysunutou dýchacou trubicou. Odvtedy vedeli, ako takáto ponorka znie, hoci niektorí odborníci pochybovali ešte rok či dva. SOSUS si potom zostavil knižnicu podpisov, z ktorej čerpalo celé americké námorníctvo. Už predtým, 6.~júla 1962, zaznamenala stanica na Barbadose, na druhom konci oceánu, prvú sovietsku jadrovú ponorku, ktorá sa západne od Nórska predierala do Atlantiku. Sovietske Severné loďstvo malo základne pri Murmansku a do Atlantiku sa jeho ponorky dostávali cez priechod medzi Grónskom, Islandom a Britániou, ktorému sa podľa začiatočných písmen v angličtine hovorí GIUK. V roku 1966 pribudla stanica na Islande a priechod GIUK mali Američania odvtedy pod dohľadom zblízka.
@@ -90,7 +90,7 @@ Zo základne Rybačij pri Petropavlovsku na Kamčatke vyplávala 24.~februára 1
 #figure(
   placement: auto,
   image("../obrazky/ch28/28-05-k129.jpg", width: 75%),
-  caption: [Ponorka K-129 s číslom 722 na veži, ktoré niesla aj na poslednej plavbe. Vo vysokej veži boli šachty na tri rakety. Fotografia CIA, voľné dielo],
+  caption: [Ponorka K-129 s číslom 722 na veži, ktoré niesla aj na poslednej plavbe. Vo vysokej veži boli šachty na tri rakety. Foto: CIA, voľné dielo],
 ) <fig:k129>
 
 Na pátranie sa pozerali aj Američania. Námorná rozviedka si všimla, že sa sovietske lode v severnom Pacifiku správajú nezvyčajne, a usúdila, že Sovieti stratili ponorku. Sovieti nemali nič podobné ako SOSUS a nevedeli, kde hľadať. Američania mali záznamy hydrofónov z celého oceánu.
@@ -106,7 +106,7 @@ Zvuk však neprezradí, v akom stave vrak je, a na to, aby ho Američania uvidel
 #figure(
   placement: auto,
   image("../obrazky/ch28/28-02-halibut.jpg", width: 90%),
-  caption: [Jadrová ponorka Halibut pri moste Golden Gate v San Franciscu, už po prestavbe na špeciálne úlohy. Americké námorníctvo, voľné dielo],
+  caption: [Jadrová ponorka Halibut pri moste Golden Gate v San Franciscu, už po prestavbe na špeciálne úlohy. Foto: americké námorníctvo, voľné dielo],
 ) <fig:halibut>
 
 Fotografie putovali k analytikom CIA, ktorí sa naučili čítať snímky z lietadiel U-2. Ponorka ležala na dne rozbitá, no podľa nich bola dobrá šanca, že jedna z troch rakiet ostala vo svojej šachte celá. Na dne teda ležala sovietska balistická raketa s jadrovou hlavicou, možno aj šifrovacie stroje a kódy, a Sovieti nevedeli kde.
@@ -148,7 +148,7 @@ Projekt Azorian stál podľa rôznych odhadov päťsto až osemsto miliónov vte
 #figure(
   placement: auto,
   image("../obrazky/ch28/28-04-hruda.jpg", width: 55%),
-  caption: [Mangánová hruda, ktorú loď Glomar Explorer vyzdvihla z morského dna, zaliata do priehľadného plastu. Múzeum CIA, voľné dielo],
+  caption: [Mangánová hruda, ktorú loď Glomar Explorer vyzdvihla z morského dna, zaliata do priehľadného plastu. Foto: CIA, voľné dielo],
 ) <fig:hruda>
 
 == Kábel na dne

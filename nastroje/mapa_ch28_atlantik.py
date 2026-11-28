@@ -14,20 +14,21 @@ m.podklad_dobovy(zvyraznit=["ZSSR"])
 # priechod GIUK
 m.trasa([(-40.0, 65.4), (-22.5, 66.2), (-13.5, 64.9), (-7.0, 62.1), (-3.5, 58.6)], farba=TMAVA, sirka=1.2, styl=(0, (4, 2.5)), sipka=False)
 # sovietske ponorky zo Severného loďstva (schematicky)
-m.trasa([(33.4, 69.1), (20, 72.3), (2, 69.0), (-9.5, 63.6), (-22, 55), (-38, 45)], farba=CERVENA, sirka=1.4, sipka=True)
+# [SM] trasa posunutá od pobrežia Nórska, aby neprečiarkla „Nórske more“ (je len schematická)
+m.trasa([(33.4, 69.1), (20, 72.3), (-1, 70.3), (-10.5, 64.0), (-22, 55), (-38, 45)], farba=CERVENA, sirka=1.4, sipka=True)
 
 for lon, lat, meno, dx, dy, ha in ((-76.2, 25.2, "Eleuthera", 6, -6, "left"), (-59.6, 13.3, "Barbados", 6, 0, "left"),
-                                   (-54.0, 47.3, "Argentia", -6, -6, "right"), (-22.6, 64.0, "Keflavík", 6, -8, "left"),
+                                   (-54.0, 47.3, "Argentia", -6, -6, "right"), (-22.6, 64.0, "Keflavík", -6, -9, "right"),
                                    (-5.1, 51.9, "Brawdy", -6, -7, "right"), (-64.8, 32.3, "Bermudy", 6, 0, "left")):  # stanice SOSUS (výber)
     m.bod(lon, lat, meno, dx=dx, dy=dy, ha=ha)
-m.bod(33.4, 69.1, "Severomorsk", dx=-6, dy=-8, ha="right", farba=TMAVA)
-m.nazov(-31, 63.0, "GIUK", velkost=7.5, farba=TMAVA)
+m.bod(33.4, 69.1, "Severomorsk", dx=5, dy=8, farba=TMAVA)
+m.nazov(-30, 58.5, "GIUK", velkost=7.5, farba=TMAVA)
 m.nazov(-41, 72.5, "Grónsko", velkost=8)
 m.nazov(-100, 40, "USA", velkost=9)
 m.nazov(-62, 56, "Kanada", velkost=8)
-m.nazov(40, 62, "ZSSR", velkost=9)
+m.nazov(42, 61, "ZSSR", velkost=9, farba=TMAVA)
 m.nazov(-45, 35, "Atlantický oceán", velkost=9, voda=True)
-m.nazov(9, 66.3, "Nórske more", velkost=6.5, voda=True)
+m.nazov(4.5, 66.4, "Nórske\nmore", velkost=7, voda=True)
 m.legenda([("cesta sovietskych ponoriek (schematicky)", CERVENA, "-"),
            ("priechod GIUK", TMAVA, (0, (4, 2.5)))], poloha="lower right")
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch28", "28-07-mapa-atlantik.svg"))

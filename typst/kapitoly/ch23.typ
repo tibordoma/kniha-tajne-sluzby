@@ -12,7 +12,7 @@
 #figure(
   placement: auto,
   image("../obrazky/ch23/23-10-most-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: muži KGB zadržiavajú 15. júla 1977 Marthu Petersonovú pri Krasnolužskom moste. Kremeľ, ktorý je na ilustrácii v pozadí, od mosta v skutočnosti vidieť nie je. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to mohlo vyzerať: muži KGB zadržiavajú 15. júla 1977 Marthu Petersonovú pri Krasnolužskom moste (obrázok~@fig:most-1908). Kremeľ, ktorý je na ilustrácii v pozadí, od mosta v skutočnosti vidieť nie je. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:krasnoluzsky-ai>
 
 Prijímač, ktorý ju mal varovať pred sledovaním, jej nepomohol, pretože tím KGB na ňu pri moste čakal. Agent „Trigon“ bol už vyše troch týždňov mŕtvy. CIA sa o tom nedozvedela, a tak KGB mohla pri schránke počkať, kto k nej príde. Petersonovú odviezli na Lubianku, vypočúvali ju celé hodiny a fotografovali ju s výbavou, ktorú pri nej našli. Mala diplomatický pas, a tak ju na druhý deň vyhostili ako nežiaducu osobu.
@@ -36,6 +36,12 @@ Kto za studenej vojny pracoval na americkom veľvyslanectve v Moskve, rátal s t
 Sledovanie však má hranice, ktoré nevyrieši ani najväčšia služba. KGB mala na sledovanie veľké množstvo ľudí, no nemohla mať všetkých cudzincov na očiach stále a musela sa rozhodovať, na koho sa zameria dnes. Práve na to stavala CIA. A mala ešte jednu výhodu, ktorú jej dal sám protivník. KGB nepredpokladala, že by ženy mohli viesť spravodajské operácie, a tak si Marthu Petersonovú podľa CIA takmer osemnásť mesiacov vôbec nevšímala. Jej kabelka, v ktorej nosila výbavu pre agenta, nevzbudzovala podozrenie, rovnako ako ona sama. Na každú výpravu sa napriek tomu pripravovala tak, akoby ju sledovali. Kým v slúchadle prijímača bolo ticho, mohla dúfať, že je „čistá“, ako sa v CIA hovorí dôstojníkovi, za ktorým nikto nejde.
 
 Petersonová svojho agenta nikdy nestretla. Celé spojenie bežalo cez schránky, Celé spojenie bežalo cez schránky, signálne miesta a rádio. Dôstojníčka a agent sa tak, ako to neskôr nazvala CIA, len míňali v noci., ako to neskôr nazvala CIA, len míňali v noci.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch23/23-04-most-1908.jpg", width: 100%),
+  caption: [Krasnolužský most, vtedy most cisára Mikuláša II., krátko po dokončení v rokoch 1908 – 1909. V okienku jednej z jeho kamenných veží nechávala CIA v roku 1977 zásielky pre agenta „Trigona“. Foto: album Moskovskej okružnej železnice, voľné dielo],
+) <fig:most-1908>
 
 == „Trigon“
 
@@ -125,12 +131,6 @@ Figurína fungovala, no dala sa použiť len zriedka. Auto totiž napokon prišl
 ]
 
 Tolkačov odmietal schránky, pretože aj schránka vyžaduje dôstojníka bez sledovania. Väčšina agentov za železnou oponou však takú možnosť nemala. V Moskve Ogorodnik svojho dôstojníka nikdy nevidel a celé roky žil len zo signálov, rádiových správ a kameňov, tehál či potkanov, ktoré niekto položil na dohodnuté miesto. Spojenie, ktoré nepotrebuje stretnutie, je druhou polovicou moskovských pravidiel. Kto ho dokonale zvládne, nemusí sa sledovateľov zbavovať, pretože im nikdy neukáže, s kým je spojený. Schránky, mikrobodky, číselné stanice a jednorazové tabuľky, ktorými sa tajné správy prenášali bez toho, aby sa odosielateľ a príjemca stretli, majú vlastné dejiny a vlastné vynálezy.
-
-#figure(
-  placement: auto,
-  image("../obrazky/ch23/23-04-most-1908.jpg", width: 100%),
-  caption: [Krasnolužský most, vtedy most cisára Mikuláša II., krátko po dokončení v rokoch 1908 – 1909. V okienku jednej z jeho kamenných veží nechávala CIA v roku 1977 zásielky pre agenta „Trigona“. Foto: album Moskovskej okružnej železnice, voľné dielo],
-) <fig:most-1908>
 
 #na-cestach[
   Krasnolužský železničný most (obrázok~@fig:most-1908) cez rieku Moskva pri štadióne Lužniki slúži dodnes Malému okruhu moskovskej železnice. Pôvodný oceľový oblúk z roku 1907 nahradili v roku 2001 novým, no ten stojí na starých pilieroch a most z neďalekého nábrežia pripomína ten, na ktorom KGB zadržala Marthu Petersonovú. Výšková budova na Kudrinskom námestí, v ktorej býval Adolf Tolkačov, stojí neďaleko amerického veľvyslanectva na Novinskom bulvári (mapa~@map:moskva23).
