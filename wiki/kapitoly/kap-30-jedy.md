@@ -26,3 +26,11 @@ Prvky: scéna A (končí „Ospravedlnil sa.“); karta prístroja guľôčka s 
 Mená: neodsúdení podozriví nemenovaní (Litvinenko – „dvaja muži“, jeden je dnes poslancom Dumy; Salisbury – „dvaja muži“; Kuala Lumpur – „dve ženy“); Stašinskij menovaný.
 Most von: únos syna prezidenta 1995 → kap. 31.
 Fotky z Commons navrhnuté autorovi: Ricin bullet size.png; Forensic tent at The Maltings, Salisbury (cropped).jpg; Police in Salisbury after poisonings.jpg; LitvinenkoGrave.JPG; KLIA2 international departure hall 2016 September 1.jpg; Bohdan Stashynsky.jpg (licencia?).
+
+## Fotky od autora (2026-11-28)
+- 30-02-stasinskij.jpg – „Bohdan Stashynsky.jpg“, voľné dielo (v karte agenta).
+- 30-03-salisbury-stan.jpg – „Forensic tent at The Maltings, Salisbury (cropped).jpg“, Peter Curbishley, CC BY 2.5.
+- 30-04-hrob-litvinenko.jpg – „LitvinenkoGrave.JPG“, JohnArmagh, voľné dielo.
+- 30-05-salisbury-zizzi.jpg – „Police in Salisbury after poisonings.jpg“, Menacinghat, CC BY-SA 4.0.
+- 30-06-klia2.jpg – „KLIA2 international departure hall 2016 September 1.jpg“, Morio, CC BY-SA 4.0.
+- Čaká: „Ricin bullet size.png“ (RicHard-59, CC BY-SA 4.0) – ku karte guľôčky s ricínom.

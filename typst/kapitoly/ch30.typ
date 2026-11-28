@@ -68,7 +68,8 @@ Ako to vyzeralo v praxi, ukázal v roku 1961 mladý Ukrajinec Bohdan Stašinskij
   motiv: [nátlak sovietskej tajnej služby, neskôr kariéra],
   ako-ho-odhalili: [sám sa priznal po úteku na Západ v auguste 1961],
   koniec: [v roku 1962 odsúdený v Karlsruhe na osem rokov, odsedel štyri a zmizol pod novou totožnosťou],
-)
+  obrazok: image("../obrazky/ch30/30-02-stasinskij.jpg"),
+)[Fotografia z dokladu z jeho mladosti je jedna z mála, ktoré sa po ňom zachovali. Po prepustení z väzenia vraj dostal novú totožnosť a podľa niektorých správ žil v Južnej Afrike. Foto: neznámy autor, voľné dielo.]
 
 Stašinského nezradila jeho služba, ale jeho manželka. Zamiloval sa do Nemky z východného Berlína, Inge Pohlovej, a KGB mu sobáš povolila, len keď sa stala sovietskou občiankou. V ich byte v Moskve potom odpočúvala, ako sa obaja vyjadrujú o sovietskom režime. Keď im v auguste 1961 zomrel štvormesačný syn, smel Stašinskij odcestovať na pohreb do NDR, a v dňoch, keď sa v Berlíne začal stavať múr, s manželkou ušiel taxíkom a vlakom do Západného Berlína. CIA mu najprv neverila, Rebetovu smrť pokladala za prirodzenú a príbeh o pištoli s jedom za vymyslený. Až keď Stašinskij nemeckým vyšetrovateľom oba činy na mieste predviedol, uverili mu. Súd v Karlsruhe ho v roku 1962 odsúdil na osem rokov väzenia, pretože usúdil, že skutočnými páchateľmi boli tí, ktorí mu vraždy prikázali, a on bol len ich nástrojom. Súd tak verejne pomenoval to, čo Moskva popierala: vraždy v cudzine nariaďuje štát.
 
@@ -94,17 +95,35 @@ Polónium vyrába len niekoľko jadrových reaktorov na svete a britskí vyšetr
 
 V roku 2016 uzavrelo prípad britské verejné vyšetrovanie pod vedením sudcu Roberta Owena. Dospelo k záveru, že Litvinenka zabili dvaja muži z hotela Millennium na príkaz FSB a že operáciu „pravdepodobne schválili“ riaditeľ FSB Nikolaj Patrušev a prezident Vladimir Putin. V roku 2021 rozhodol Európsky súd pre ľudské práva v Štrasburgu, že za vraždu zodpovedá Rusko, a prikázal mu zaplatiť vdove Marine Litvinenkovej stotisíc eur. Muž, ktorého britská prokuratúra obvinila, sa medzitým stal poslancom ruskej Štátnej dumy.
 
+#figure(
+  placement: auto,
+  image("../obrazky/ch30/30-04-hrob-litvinenko.jpg", width: 70%),
+  caption: [Litvinenkov hrob na cintoríne Highgate v severnom Londýne v prvých rokoch po pohrebe. Foto: JohnArmagh, voľné dielo],
+) <fig:hrob-litvinenko>
+
 #film-box("Litvinenko (2022)")[
   Štvordielny britský seriál, v ktorom Litvinenka hrá David Tennant, sa nezaoberá ani tak samotnou vraždou ako desiatimi rokmi po nej. Rozpráva o vdove Marine, ktorú hrá Margarita Levieva, a o londýnskych detektívoch, ktorí po kúskoch skladali dôkazy z miest, kde zostalo polónium, a desať rokov sa usilovali, aby mená vrahov zazneli verejne. Seriál sa drží skutočných udalostí. Najsilnejší je v tom, čo filmy o špiónoch zvyčajne vynechávajú: v nekonečnom a únavnom úsilí dokázať niečo, čo všetci tušia.
 ]
 
 == Kľučka v Salisbury
 
-Sergej Skripaľ bol plukovníkom ruskej vojenskej rozviedky GRU a v 90. rokoch začal pracovať pre britskú MI6. V roku 2004 ho zatkli a o dva roky neskôr odsúdili na trinásť rokov väzenia, no v roku 2010 ho Rusko vymenilo vo Viedni za svojich ilegálov a Skripaľ sa usadil v pokojnom katedrálnom meste Salisbury na juhu Anglicka. V nedeľu 4.~marca 2018 tam bol na obede s dcérou Juliou, ktorá ho prišla navštíviť z Moskvy. O štvrtej popoludní ich okoloidúca hlavná sestra britskej armády so svojou dcérou našla na lavičke pred obchodným centrom v bezvedomí. Julia mala na perách penu a oči dokorán.
+Sergej Skripaľ bol plukovníkom ruskej vojenskej rozviedky GRU a v 90. rokoch začal pracovať pre britskú MI6. V roku 2004 ho zatkli a o dva roky neskôr odsúdili na trinásť rokov väzenia, no v roku 2010 ho Rusko vymenilo vo Viedni za svojich ilegálov a Skripaľ sa usadil v pokojnom katedrálnom meste Salisbury na juhu Anglicka. V nedeľu 4.~marca 2018 tam bol na obede s dcérou Juliou, ktorá ho prišla navštíviť z Moskvy. O štvrtej popoludní ich okoloidúca hlavná sestra britskej armády so svojou dcérou našla na lavičke pred obchodným centrom v bezvedomí (obrázok~@fig:salisbury-stan). Julia mala na perách penu a oči dokorán.
 
-Testy v nemocnici ukázali nervovú látku zo skupiny, ktorej sa hovorí novičok. Vyvinuli ju v Sovietskom zväze a v Rusku v 70. až 90. rokoch v tajnom programe ako zbraň, ktorú nezachytia vtedajšie detektory a ktorá prekoná západné ochranné prostriedky, a jej tvorcovia ju pokladali za najjedovatejšiu, akú kedy vyrobili. Vyšetrovatelia zistili, že bola v tekutej podobe na kľučke vchodových dverí Skripaľovho domu. Vážne sa otrávil aj detektív seržant Nick Bailey, ktorý do domu prišiel, hoci mal ochranný oblek, a jeho rodina prišla o dom aj o všetky veci, pretože ich museli zničiť. Skripaľovci aj Bailey prežili. Podľa niektorých odborníkov im pomohlo aj to, že v ten deň bola hmla a vlhko, ktoré látke uberali na sile.
+#figure(
+  placement: auto,
+  image("../obrazky/ch30/30-03-salisbury-stan.jpg", width: 90%),
+  caption: [Stan forenzných technikov nad lavičkou pred obchodným centrom The Maltings v Salisbury v marci 2018. Foto: Peter Curbishley, CC~BY~2.5],
+) <fig:salisbury-stan>
+
+Testy v nemocnici ukázali nervovú látku zo skupiny, ktorej sa hovorí novičok. Vyvinuli ju v Sovietskom zväze a v Rusku v 70. až 90. rokoch v tajnom programe ako zbraň, ktorú nezachytia vtedajšie detektory a ktorá prekoná západné ochranné prostriedky, a jej tvorcovia ju pokladali za najjedovatejšiu, akú kedy vyrobili. Vyšetrovatelia zistili, že bola v tekutej podobe na kľučke vchodových dverí Skripaľovho domu. Polícia uzavrela aj pizzeriu Zizzi, kde Skripaľovci obedovali (obrázok~@fig:zizzi). Vážne sa otrávil aj detektív seržant Nick Bailey, ktorý do domu prišiel, hoci mal ochranný oblek, a jeho rodina prišla o dom aj o všetky veci, pretože ich museli zničiť. Skripaľovci aj Bailey prežili. Podľa niektorých odborníkov im pomohlo aj to, že v ten deň bola hmla a vlhko, ktoré látke uberali na sile.
 
 Británia vyhostila dvadsaťtri ruských diplomatov a k nej sa pridalo vyše dvadsať ďalších krajín. Do konca marca 2018 muselo odísť stopäťdesiattri ruských diplomatov, a podľa BBC to bolo najväčšie hromadné vyhostenie ruských spravodajcov v dejinách. Česko vyhostilo troch, Slovensko nikoho, len odvolalo veľvyslanca z Moskvy na konzultácie. V septembri 2018 britská polícia zverejnila fotografie dvoch mužov, ktorí podľa nej jed priniesli, a obvinila ich z pokusu o vraždu. Podľa britskej vlády boli dôstojníkmi GRU. O týždeň neskôr ich ruská televízia RT ukázala v rozhovore, v ktorom tvrdili, že sú obyčajní turisti a do Salisbury prišli pozrieť sa na slávnu katedrálu s vežou vysokou stodvadsaťtri metrov.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch30/30-05-salisbury-zizzi.jpg", width: 90%),
+  caption: [Polícia pred uzavretou pizzeriou Zizzi v Salisbury, kde Skripaľovci 4. marca 2018 obedovali. Foto: Menacinghat, CC~BY-SA~4.0],
+) <fig:zizzi>
 
 Jed si však našiel ďalšie obete. Koncom júna 2018 našiel Charlie Rowley z neďalekého Amesbury v smetnom koši v Salisbury flakón od parfumu a daroval ho svojej priateľke Dawn Sturgessovej. Nastriekala si ho na zápästie a o pätnásť minút jej bolo zle. Vo flakóne bol novičok, ktorý tam páchatelia zrejme zahodili po útoku, a podľa vyšetrovateľov ho bolo dosť na to, aby zabil tisíce ľudí. Rowley prežil, Dawn Sturgessová, štyridsaťštyriročná matka troch detí, zomrela 8.~júla 2018. Verejné vyšetrovanie jej smrti pod vedením lorda Hughesa uzavrelo v decembri 2025, že pokus o vraždu Skripaľa „musel byť schválený na najvyššej úrovni, prezidentom Putinom“, že konanie GRU bolo „neuveriteľne bezohľadné“ a že riziko pre nevinných ľudí bolo predvídateľné. Za Dawninu smrť podľa neho nesú morálnu zodpovednosť dôstojníci GRU, ich nadriadení a tí, ktorí akciu schválili.
 
@@ -118,7 +137,13 @@ Jed si však našiel ďalšie obete. Koncom júna 2018 našiel Charlie Rowley z 
 
 == Letisko v Kuala Lumpur
 
-V pondelok 13.~februára 2017 ráno stál na letisku v Kuala Lumpur pri automate na odbavenie zavalitý muž, ktorý cestoval s pasom na meno Kim Chol a chystal sa letieť do Macaa. Bol to Kim Čong-nam, nevlastný brat severokórejského vodcu Kim Čong-una. Dlhé roky ho pokladali za možného nástupcu otca Kim Čong-ila, no v roku 2001 ho zadržali v Japonsku s falošným pasom, keď chcel navštíviť Disneyland v Tokiu, a od roku 2003 žil v cudzine. Dve mladé ženy, ktoré k nemu zozadu pristúpili, mu rýchlo pretreli tvár rukami a odišli si umyť ruky na toaletu. Kim požiadal o pomoc personál letiska. O pätnásť až dvadsať minút neskôr zomrel v sanitke na ceste do nemocnice.
+V pondelok 13.~februára 2017 ráno stál na letisku v Kuala Lumpur pri automate na odbavenie (obrázok~@fig:klia2) zavalitý muž, ktorý cestoval s pasom na meno Kim Chol a chystal sa letieť do Macaa. Bol to Kim Čong-nam, nevlastný brat severokórejského vodcu Kim Čong-una. Dlhé roky ho pokladali za možného nástupcu otca Kim Čong-ila, no v roku 2001 ho zadržali v Japonsku s falošným pasom, keď chcel navštíviť Disneyland v Tokiu, a od roku 2003 žil v cudzine. Dve mladé ženy, ktoré k nemu zozadu pristúpili, mu rýchlo pretreli tvár rukami a odišli si umyť ruky na toaletu. Kim požiadal o pomoc personál letiska. O pätnásť až dvadsať minút neskôr zomrel v sanitke na ceste do nemocnice.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch30/30-06-klia2.jpg", width: 90%),
+  caption: [Odletová hala terminálu KLIA2 na letisku v Kuala Lumpur v roku 2016. O rok neskôr tu pri automatoch na odbavenie napadli Kim Čong-nama. Foto: Morio, CC~BY-SA~4.0],
+) <fig:klia2>
 
 Malajzijská polícia našla na jeho tvári nervovú látku VX, jednu z najjedovatejších, aké človek vyrobil. Obe ženy zatkla do troch dní. Tvrdili, že ich niekto najal do televíznej relácie so skrytou kamerou a že si mysleli, že ide o žartík. Štyria Severokórejci, ktorí ich podľa polície viedli, opustili Malajziu ešte v deň vraždy. Proces s ženami trval dva roky a skončil sa tým, že obžalobu z vraždy stiahli, pretože ich niekto zneužil, a jedna z nich sa priznala k menšiemu činu. Severná Kórea tvrdila, že jej občan zomrel na infarkt, a Malajzia s ňou prerušila diplomatické styky.
 
@@ -137,7 +162,7 @@ Od Markova po Navaľného sa zmenili jedy aj krajiny, no jedna vec zostala. Pri 
 Služby v tejto časti knihy pracovali väčšinou v cudzine a proti cudzincom. Na Slovensku sa po roku 1993 ukázalo, že tajná služba môže byť nebezpečná aj pre vlastných občanov, keď sa zamotá do politiky. V auguste 1995 niekto uniesol syna prezidenta republiky a nechal ho opitého v aute pred policajnou stanicou v Rakúsku.
 
 #na-cestach[
-  Hotel Millennium na Grosvenor Square v Londýne stojí dodnes. Litvinenko je pochovaný na cintoríne Highgate v severnom Londýne. Georgi Markov leží na malom cintoríne pri kostole v obci Whitchurch Canonicorum v grófstve Dorset. Repliku „bulharského dáždnika“ si možno pozrieť v Medzinárodnom múzeu špionáže vo Washingtone. Salisbury, kde našli Skripaľovcov na lavičke pred obchodným centrom The Maltings, je známe najmä katedrálou s najvyššou vežou v Anglicku, o ktorej hovorili aj dvaja „turisti“ v ruskej televízii.
+  Hotel Millennium na Grosvenor Square v Londýne stojí dodnes. Litvinenko je pochovaný na cintoríne Highgate v severnom Londýne (obrázok~@fig:hrob-litvinenko). Georgi Markov leží na malom cintoríne pri kostole v obci Whitchurch Canonicorum v grófstve Dorset. Repliku „bulharského dáždnika“ si možno pozrieť v Medzinárodnom múzeu špionáže vo Washingtone. Salisbury, kde našli Skripaľovcov na lavičke pred obchodným centrom The Maltings, je známe najmä katedrálou s najvyššou vežou v Anglicku, o ktorej hovorili aj dvaja „turisti“ v ruskej televízii.
 ]
 
 #na-zamyslenie[
