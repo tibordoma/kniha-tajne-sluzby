@@ -298,3 +298,4 @@
 - Kontrola sa spustila až po kap. 31 (vynechaná pripomienka; nové pravidlo v rozhodnutia.md). Limit API kontrolórov dvakrát prerušil, dobehli všetci. Správy wiki/kontroly/cast-5-*.md, prehľad [[kontroly/cast-5-prehlad]].
 - Opravy A v ch18, ch22 – ch30 (asi 300 jazykových, fakty T-1, T-2/F-17, F-8, F-16, T-8 a ďalšie, objektivita, karty za odhalením, mosty bez ozveny), mapy 23.1 – 30.1 pregenerované (písmo ≥ 7 pt, orez), styl.typ (Na zamyslenie nedeliteľné, slovník, delenie), kredity, main.typ bez počítadiel, wiki (polygraf, sosus, corona, stargate, ivy-bells, nord-stream). Kniha 517 strán, bez varovaní.
 - Body B (B1 – B11) čakajú na autora.
+- 2026-11-28 Časť V – body B podľa autora (B1 – B11, B4 a B7 s úpravou, T-7 výhrada): Kuba a Jupitery, Osa, Mossad, mená, etalón 26, štylistická redakcia kap. 22 – 30 s tabuľkami v kap. 28, fakty, mapy, licencie. Kniha 519 strán, bez varovaní.

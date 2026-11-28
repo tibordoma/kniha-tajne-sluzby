@@ -236,7 +236,7 @@ Podľa obžaloby tvorili skupinu kapitán, štyria potápači a odborník na vý
 Podmorské káble sa trhajú bežne. Ročne sa na svete poškodí asi dvesto z nich a takmer vždy za to môžu rybárske siete alebo kotvy, ktoré lode nechtiac vlečú po dne. V Baltskom mori sa však takéto nehody od roku 2023 začali množiť a štáty okolo neho ich vyšetrujú ako možné sabotáže (tabuľka~@tab:kable). Pri Nord Streame vybuchli nálože, tu ide o obyčajné kotvy, a pri kotve sa najťažšie dokazuje, že ju niekto spustil úmyselne.
 
 #figure(
-  tabulka((auto, 1fr, auto, 1fr),
+  tabulka((auto, 1fr, 0.75fr, 1.3fr),
     ([Kedy], [Čo sa poškodilo], [Loď], [Čo nasledovalo]),
     [október 2023], [plynovod Balticconnector a dátové káble medzi Fínskom a Estónskom], [Newnew Polar Bear (Hongkong)], [Fíni vytiahli z dna kotvu, jej farbu našli na potrubí; loď odplávala, Čína akúkoľvek úlohu odmietla],
     [november 2024], [dátové káble Litva – Gotland a Fínsko – Nemecko], [Yi Peng 3 (Čína)], [loď vypla vysielač polohy a mala poškodenú kotvu; prehliadku viedli čínski vyšetrovatelia, nikoho neobvinili],

@@ -62,3 +62,22 @@ Kniha 517 strán, bez varovaní.
 **B10 – Mapy.** SM-7 Čeľabinsk-40 (v roku 1960 sa tak volal; dnes Ozjorsk) – **návrh: opraviť**; SM-10 SS-5 sa na Kubu nedostali – doplniť do popisky; SM-14 Markovova zastávka na južnom konci Waterloo Bridge – overiť; SM-20 „Ulice podľa dnešného stavu“ do popisiek plánov; SM-21, SM-23 popiska Baltu; SM-27 „Fázy verbovania“; SM-29, SM-30.
 
 **B11 – Sadzba.** S-1 knižný rámček sa delí cez stranu v kap. 22 – nedeliteľný rámček spôsobuje, že sa kniha nezostaví stabilne, preto ho vyriešim skrátením Medzitým o Stonehousovi (B7); S-9 licencie kap. 22 – 30 do raw/licencie (doplním); S-10 nízke rozlíšenie ôsmich obrázkov; S-15 rámček Ludlum k MKUltra; S-22 AI ilustrácie bez odkazu v texte; S-24 jednovetý odsek o Howardovi; S-25 nepoužité súbory do raw/obrazky-stare.
+
+---
+
+## Rozhodnutia autora a vykonanie B (2026-11-28)
+
+Autor: všetko podľa návrhu, okrem B4 (menovať, ak nie sú opísaní negatívne, sú dobre zdokumentovaní a informácie sú bežne dostupné; nemenovať len sporné), B7 (áno, zhustené výpočty do tabuliek) a T-7 (doplniť výhradu).
+
+- **B1** Kuba: Jupitery v Taliansku a Turecku v úvode, verejný sľub nenapadnúť Kubu a tajný prísľub R. Kennedyho Dobryninovi na konci.
+- **B2** Osa: lety nad Kubou a letáky, zostrelenie nad medzinárodnými vodami, pracovná skupina OSN 2005.
+- **B3** Mossad: Mašal (Ammán 1997) v kap. 30, Vanunu (Rím 1986) v kap. 22.
+- **B4** Seinová a manželka Howarda bez mien (sporné – text im pripisuje čin), Inge Pohlová a ľudia z Arga menovaní, Geller „obyčajný trikár“.
+- **B5** kap. 26: úvod bez písacích strojov, U-2 len s odkazom na kap. 27, most bez formulky.
+- **B6/B7** úvody kap. 25 a 27 – 30 bez šablóny, Medzitým bez „Aj…“, obmenené spätné odkazy, kap. 22 (Burkett, Chovanská, Peyrefitte, Harrison, Lonetree v samostatnom odseku, scéna sa neopakuje, aforizmus vypustený, Medzitým o Stonehousovi skrátený), kap. 24 (Jelínek z rámčeka do textu, koniec časti o Ose bez odkazov), kap. 25 (Medzitým bez Prahy 1968, knižný rámček skrátený, Metropolitná polícia v texte, Stonehousova falošná smrť tu), kap. 28 (Nord Stream a káble zhustené do dvoch tabuliek), kap. 23 a 30 (filmové rámčeky).
+- **B8** kap. 22 – nová otázka o spojení s dobrovoľníkom; kap. 28 – Na zamyslenie o kábloch; kap. 30 – popis mapy a ilustrácie bez polónia.
+- **B9** Ames (Čerkašin; kap. 19 – list odovzdaný osobne), Krotkov, Kostov vypustený, Pelton – zlomok sumy, Pueblo a KW-7, RAFTER, Ivy Bells „raz za čas“, Javory s výhradou fyzika, VLF („bežné rádiové vlny“), Kórea – vykonštruované priznania, Vassall „roky“, Stonehouse jeden pas.
+- **B10** Čeľabinsk-40 (text, mapa, wiki), SS-5 v popiske, „Ulice podľa dnešného stavu“, popiska Baltu, „Fázy verbovania“.
+- **B11** licencie kap. 22 – 31 v raw/licencie, rámček Ludlum v 29.1, Howardov odsek pripojený, 26-02-erb-replika do raw/obrazky-stare. Knižný rámček v kap. 22 sa po skrátení Medzitým už nedelí nevhodne; nedeliteľný rámček spôsobuje nekonvergenciu sadzby, preto ostáva deliteľný.
+
+Nezmenené: O-20 (špiónsky prach), O-21 (Lonetree), O-27 (Newnew Polar Bear), JA-75 (most 1907), SM-14 (strana mosta), S-10 (rozlíšenie), S-22 (odkazy na AI ilustrácie) – bez overeného prameňa alebo bez potreby.
