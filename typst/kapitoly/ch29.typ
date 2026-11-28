@@ -18,7 +18,7 @@
 
 V likéri bolo LSD, látka, ktorej účinky objavil švajčiarsky chemik Albert Hofmann o desať rokov skôr a o ktorej sa vtedy vedelo len to, že aj nepatrné množstvo človeka na niekoľko hodín vytrhne z reality. Gottlieb v roku 1977 pred senátnym výborom vypovedal, že do fľaše dal „veľmi malú dávku“. Pokus mal ukázať, ako látka pôsobí na ľudí, ktorí o nej nevedia. Pre Franka Olsona to bol začiatok posledných deviatich dní života.
 
-Táto kapitola je o projektoch, pri ktorých sa dnes čitateľ skôr usmeje, než by sa zľakol, a pri niektorých je to naopak. Tajné služby v studenej vojne skúšali drogy, ktoré mali otvoriť ústa zajatcom, ľudí, ktorí mali mysľou vidieť do sovietskych základní, a prístroj, ktorý mal z tepu a potu čítať lož. Na špionáž cvičili holuby, mačky, havrany aj delfíny. Niektoré z týchto projektov stáli životy, iné len peniaze, a niektoré slúžia dodnes.
+Pri mnohých projektoch tajných služieb z čias studenej vojny sa dnes čitateľ skôr usmeje, než by sa zľakol, a pri niektorých je to naopak. Tajné služby v studenej vojne skúšali drogy, ktoré mali otvoriť ústa zajatcom, ľudí, ktorí mali mysľou vidieť do sovietskych základní, a prístroj, ktorý mal z tepu a potu čítať lož. Na špionáž cvičili holuby, mačky, havrany aj delfíny. Niektoré z týchto projektov stáli životy, iné len peniaze, a niektoré slúžia dodnes.
 
 #minitoc
 

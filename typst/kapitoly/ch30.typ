@@ -17,7 +17,7 @@
 
 V Bush House si Markov všimol na stehne malú červenú bodku a povedal o tom kolegovi. Večer dostal vysokú horúčku a odviezli ho do nemocnice. Lekári uvažovali o všeličom, aj o uhryznutí jedovatým hadom, a röntgen nohy neukázal nič. O štyri dni, 11.~septembra 1978, Markov zomrel. V nemocnici ešte stihol povedať, že ho niekto otrávil.
 
-Táto kapitola je o vraždách, pri ktorých tajné služby nepoužili pištoľ ani bombu, ale jed. Ten má pre vraha dve výhody: dá sa podať nenápadne a smrť môže vyzerať ako choroba. Uvidíme však, že jedy tajných služieb majú aj zvláštnu vlastnosť, s ktorou ich tvorcovia možno rátali od začiatku: prezrádzajú, kto ich vyrobil. Z Londýna z roku 1978 sa vrátime do sovietskeho laboratória jedov a do Mníchova 50. rokov, potom sa presunieme do hotela v Londýne, kde sa v roku 2006 pil čaj (mapa~@map:londyn), do anglického mestečka Salisbury, na letisko v Kuala Lumpur a do lietadla nad Sibírou. A zastavíme sa aj vo Vrběticiach na Zlínsku, kde podľa českej polície vyhodili do vzduchu sklad munície dôstojníci ruskej vojenskej rozviedky.
+Markov nebol prvý ani posledný, koho tajná služba zabila jedom, a nie pištoľou či bombou. Jed má pre vraha dve výhody: dá sa podať nenápadne a smrť môže vyzerať ako choroba. Uvidíme však, že jedy tajných služieb majú aj zvláštnu vlastnosť, s ktorou ich tvorcovia možno rátali od začiatku: prezrádzajú, kto ich vyrobil. Stopy vedú zo sovietskeho laboratória jedov do Mníchova 50. rokov, do londýnskeho hotela, kde sa v roku 2006 pil čaj (mapa~@map:londyn), do anglického mestečka Salisbury, na letisko v Kuala Lumpur, do lietadla nad Sibírou aj do Vrbětíc na Zlínsku, kde podľa českej polície vyhodili do vzduchu sklad munície dôstojníci ruskej vojenskej rozviedky.
 
 #mapa(
   image("../obrazky/ch30/30-01-mapa-londyn.svg", width: 100%),
@@ -103,7 +103,7 @@ V roku 2016 uzavrelo prípad britské verejné vyšetrovanie pod vedením sudcu 
 ) <fig:hrob-litvinenko>
 
 #film-box("Litvinenko (2022)")[
-  Štvordielny britský seriál, v ktorom Litvinenka hrá David Tennant, sa nezaoberá ani tak samotnou vraždou ako desiatimi rokmi po nej. Rozpráva o vdove Marine, ktorú hrá Margarita Levieva, a o londýnskych detektívoch, ktorí po kúskoch skladali dôkazy z miest, kde zostalo polónium, a desať rokov sa usilovali, aby mená vrahov zazneli verejne. Seriál sa drží skutočných udalostí. Najsilnejší je v tom, čo filmy o špiónoch zvyčajne vynechávajú: v nekonečnom a únavnom úsilí dokázať niečo, čo všetci tušia.
+  Štvordielny britský seriál, v ktorom Litvinenka hrá David Tennant, sa nezaoberá ani tak samotnou vraždou ako desiatimi rokmi po nej. Rozpráva o vdove Marine, ktorú hrá Margarita Levieva, a o londýnskych detektívoch, ktorí po kúskoch skladali dôkazy z miest, kde zostalo polónium, a desať rokov sa usilovali, aby mená vrahov zazneli verejne. Drží sa skutočných udalostí a najsilnejší je tam, kde sa filmy o špiónoch zvyčajne končia: v nekonečnom a únavnom úsilí dokázať niečo, čo všetci tušia.
 ]
 
 == Kľučka v Salisbury
@@ -129,7 +129,7 @@ Británia vyhostila dvadsaťtri ruských diplomatov a k nej sa pridalo vyše dva
 Jed si však našiel ďalšie obete. Koncom júna 2018 našiel Charlie Rowley z neďalekého Amesbury v smetnom koši v Salisbury flakón od parfumu a daroval ho svojej priateľke Dawn Sturgessovej. Nastriekala si ho na zápästie a o pätnásť minút jej bolo zle. Vo flakóne bol novičok; páchatelia ho po útoku zrejme zahodili do koša, a podľa vyšetrovateľov ho bolo dosť na to, aby zabil tisíce ľudí. Rowley prežil, Dawn Sturgessová, štyridsaťštyriročná matka troch detí, zomrela 8.~júla 2018. Verejné vyšetrovanie jej smrti pod vedením lorda Hughesa dospelo v decembri 2025 k záveru, že pokus o vraždu Skripaľa „musel byť schválený na najvyššej úrovni, prezidentom Putinom“, že konanie GRU bolo „neuveriteľne bezohľadné“ a že riziko pre nevinných ľudí bolo predvídateľné. Za Dawninu smrť podľa neho nesú morálnu zodpovednosť dôstojníci GRU, ich nadriadení a tí, ktorí akciu schválili.
 
 #film-box("The Salisbury Poisonings (2020)")[
-  Trojdielny seriál BBC nie je o špiónoch, ale o ľuďoch, ktorí museli upratať, čo po nich zostalo. Hlavnou postavou je riaditeľka verejného zdravotníctva grófstva Wiltshire Tracy Daszkiewiczová, ktorú hrá Anne-Marie Duff a ktorá musí rozhodnúť, čo všetko v pokojnom meste mohol jed zasiahnuť. Rafe Spall hrá detektíva Nicka Baileyho, ktorý prežil, no stratil dom. Seriál verne sleduje skutočné udalosti a nevyhýba sa ani smrti Dawn Sturgessovej, ktorú si väčšina správ o „útoku na špióna“ všimla len okrajovo. Najviac zarazí obyčajnosť miest, kde sa to všetko stalo: lavička, pizzeria, park a smetný kôš.
+  Trojdielny seriál BBC nie je o špiónoch, ale o ľuďoch, ktorí museli upratať, čo po nich zostalo. Hlavnou postavou je riaditeľka verejného zdravotníctva grófstva Wiltshire Tracy Daszkiewiczová, ktorú hrá Anne-Marie Duff a ktorá musí rozhodnúť, čo všetko v pokojnom meste mohol jed zasiahnuť. Rafe Spall hrá detektíva Nicka Baileyho, ktorý prežil, no stratil dom. Udalosti sa v ňom dajú overiť takmer deň po dni a seriál sa nevyhýba ani smrti Dawn Sturgessovej, ktorú si väčšina správ o „útoku na špióna“ všimla len okrajovo. Najviac zarazí obyčajnosť miest, kde sa to všetko stalo: lavička, pizzeria, park a smetný kôš.
 ]
 
 #medzitym[
