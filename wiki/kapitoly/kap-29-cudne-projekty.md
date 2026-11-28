@@ -29,4 +29,5 @@ Fotky z Commons navrhnuté autorovi: Julius Neubronner with pigeon and camera 19
 - 29-03-detektor.jpg – „Lie detector test.jpg“, Ed Westcott, voľné dielo.
 - 29-04-neubronner-snimky.jpg – „Pigeon photographers and aerial photographs.jpg“, Julius Neubronner, voľné dielo.
 - 29-05-holub-cia.jpg – „Pigeon Camera - Flickr - The Central Intelligence Agency.jpg“, CIA, voľné dielo.
-- Čakajú: „NMMP dolphin with locator.jpeg“ (U.S. Navy, Brien Aho, voľné dielo), „Hvaldimir 7209.jpg“ (Ein Dahmer, CC BY-SA 4.0).
+- 29-06-delfin.jpg – „NMMP dolphin with locator.jpeg“, U.S. Navy, Brien Aho, voľné dielo.
+- 29-07-hvaldimir.jpg – „Hvaldimir 7209.jpg“, Ein Dahmer, CC BY-SA 4.0 (prístav Hammerfest).
