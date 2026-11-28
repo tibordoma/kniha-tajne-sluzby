@@ -1,0 +1,117 @@
+{{Short description|American chemist and spymaster}}
+{{Use American English|date=March 2026}}
+{{Use mdy dates|date=August 2026}}
+{{Infobox officeholder
+| name               = Sidney Gottlieb
+| image              = Sidney Gottlieb photo.jpg
+| caption            = 
+| birth_date         = {{birth date|1918|08|03}}
+| birth_place        = [[New York City, New York]], U.S.
+| death_date         = {{death date and age|1999|03|07|1918|08|03}}
+| death_place        = [[Washington, Virginia]], U.S.
+| known_for          = [[Project MK-Ultra]]
+| spouse             = {{marriage|Margaret Moore|1942}}
+| children           = 4
+| office             = Director of the [[Technical Services Staff]]
+| term_start         = 1967
+| term_end           = 1972
+| predecessor        = [[Stanley Platt Lovell]]
+| office1            = Chief of the Chemical Division,<br/>[[Technical Services Staff]]
+| term_end1          = 1967
+| term_start1        = 1951
+| appointer1         = [[Ira Baldwin]]
+| education          = {{ubl
+|[[Arkansas Tech University]]
+|[[University of Wisconsin]]
+|{{nobr|[[California&thinsp;Institute&thinsp;of&thinsp;Technology]]}}
+|[[San Jose State University]]
+}}
+}}
+'''Sidney Gottlieb''' (August 3, 1918{{spaced ndash}}March 7, 1999) was an American [[chemist]] and [[spymaster]] who headed the [[Central Intelligence Agency]]'s 1950s and 1960s [[CIA transnational human rights actions#Assassination and targeted killing|assassination attempts]] and [[Brainwashing|mind-control]] program, known as [[Project MKUltra]].<ref>{{cite news |last1=Weinberger |first1=Sharon |title=When the C.I.A. Was Into Mind Control |url=https://www.nytimes.com/2019/09/10/books/review/poisoner-in-chief-stephen-kinzer.html |accessdate=December 15, 2019 |work=New York Times |date=September 10, 2019}}</ref>
+
+==Early years and education==
+Gottlieb was born to [[Hungarian Jewish]] immigrant parents Fanny and Louis Gottlieb in [[the Bronx]] on August 3, 1918. His older brother was plant biologist [[David Gottlieb (biologist)|David Gottlieb]]. A stutterer since childhood, he earned a master's degree in [[speech therapy]] from [[San Jose State University]] after retiring from the CIA. He was born with a [[club foot]], which got him rejected from military service in [[World War II]] but did not prevent his pursuit of [[folk dancing]], a lifelong passion.<ref name="Cornwell">{{cite web|first=Rupert|last=Cornwell|author-link=Rupert Cornwell|date=March 16, 1999|title=Obituary: Sidney Gottlieb|url=https://www.independent.co.uk/arts-entertainment/obituary-sidney-gottlieb-1080920.html|website=[[The Independent]]|archive-url=https://web.archive.org/web/20110513110851/https://www.independent.co.uk/arts-entertainment/obituary-sidney-gottlieb-1080920.html|archive-date=May 13, 2011|url-status=live}}</ref>
+
+Gottlieb graduated from [[James Monroe High School (New York City)|James Monroe High School]]{{Citation needed|date=February 2022}} in 1936, and enrolled in the free [[City College of New York|City College]] in NYC. He decided to transfer to a school that offered an agricultural biology course, and wished to attend the [[University of Wisconsin]]. In order to take the specialized courses he wished to have, he first attended [[Arkansas Tech University]], where he studied botany, organic chemistry, and principles of dairying. His success at ATU won him admission to the University of Wisconsin, where he was mentored by [[Ira Baldwin]], the assistant dean of the College of Agriculture. Gottlieb graduated ''[[magna cum laude]]'' in 1940. His accomplishments at the university, paired with a glowing recommendation from Baldwin, won him admission to the [[California Institute of Technology]], where he received his [[Doctorate]] in [[Biochemistry]] in June 1943, writing his thesis: ''Studies on a Growth Inhibitor in Guayule''. Gottlieb, Sidney (1943), Dissertation (Ph.D.), California Institute of Technology. doi:10.7907/TBXH-5W50.
+
+In his youth, Gottlieb was a socialist, having joined the [[Young People's Socialist League (1907)|Young People's Socialist League]] while attending the University of Wisconsin.<ref>{{cite book |last1=Kinzer |first1=Stephen |title=Poisoner in Chief: Sidney Gottlieb and the CIA Search for Mind Control |date=2019 |publisher=Henry Holt and Company}}</ref>
+
+Gottlieb met his wife, Margaret Moore, the daughter of a Presbyterian missionary,<ref>{{cite news |url=https://www.washingtonpost.com/archive/lifestyle/magazine/2001/12/16/the-coldest/83f56312-8cca-481f-af17-5d8eb0356612/ |title=The Coldest |date=December 16, 2001 |author1=Ted Gup |newspaper=[[The Washington Post]] |place=Washington, D.C. |issn=0190-8286 |oclc=1330888409}}</ref> while attending CIT. Denied the chance of military service, he sought out another way to serve, and began looking for government work in Washington. By 1948, his wife and two daughters were living in a cabin near [[Vienna, Virginia]], that had no electricity or running water. He was living there when he began working for the Central Intelligence Agency (CIA). His lifestyle was in contrast to that of the [[Ivy League]] men the CIA normally recruited.
+
+== Government career ==
+Gottlieb's first government position was at the [[United States Department of Agriculture]], where he researched the chemical structure of organic soils. He later transferred to the [[Food and Drug Administration]], where he developed tests to measure the presence of drugs in the human body. Gottlieb grew bored with this work and sought a more challenging position. In 1948, he found a job at the [[National Academies of Sciences, Engineering, and Medicine|National Research Council]], where he described being "exposed to some interesting work concerning [[Ergot|ergot alkaloids]] as [[Vasoconstriction|vasoconstrictors]] and [[hallucinogen]]s." He soon relocated to the University of Maryland as a research associate dedicated to studying [[metabolism]]s of [[fungi]].<ref>{{Cite book|last=Kinzer|first=Stephen|title=Poisoner in Chief: Sidney Gottlieb and the CIA Search for Mind Control|publisher=Henry Holt and Company|year=2019|location=USA|page=8}}</ref>
+
+On July 13, 1951, Gottlieb reported for his first day of work for the CIA. Then-[[Deputy Director of CIA for Operations|Deputy Director for Operations]] [[Allen Dulles]] hired him on [[Ira Baldwin]]'s recommendation. Baldwin had founded and run the [[Biological warfare|biowarfare]] program at [[Fort Detrick]] years earlier, and had kept Gottlieb in his orbit. Gottlieb had advanced knowledge about poisons. In the 1950s, [[Red Scare|Communist infiltration]] concerned many Americans. These [[Cold War]]-era fears also contributed to the CIA expanding its experimental methods over the next two decades, worrying that the [[Soviet Union|USSR]] and [[China|The People's Republic of China]] had already mastered [[brainwashing]] and were using it against their own citizens and prisoners.<ref>{{Cite book |last=Kinzer |first=Stephen |title=Poisoner in Chief |publisher=Henry Holt |year=2019 |pages=31, 53–54 |language=English}}</ref>
+
+[[Project BLUEBIRD]] was already underway when Gottlieb was brought on board; BLUEBIRD experimented with "Special Interrogation" techniques on captured prisoners at black sites like [[Camp King]] and Villa Schuster, using drugs to attempt to break ego control and elicit information. BLUEBIRD lacked scientific knowledge and discipline; Dulles wanted Gottlieb to get it back on course. After proceeding through training, he was named chief of the newly formed Chemical Division of the [[Technical Services Staff]] (TSS). On August 20, 1951, Dulles ordered BLUEBIRD expanded, centralized, and renamed; the newly renamed [[Project Artichoke]] became a power base for Gottlieb. Dulles was promoted to [[Deputy Director of the Central Intelligence Agency|Deputy Director of Central Intelligence]] shortly after expanding Artichoke's scale.
+
+Dulles and Gottlieb both believed there was a way to influence and control the human mind that could lead to global mastery. They also wanted a "[[truth serum]]", something that had been investigated during the days of the [[Office of Strategic Services|OSS]] but never fully realized. Gottlieb conducted experiments using [[Tetrahydrocannabinol|THC]], cocaine, heroin, and [[mescaline]] before realizing [[Lysergic acid diethylamide|LSD]] had not been properly tested or investigated by the agency. After trying LSD for the first time himself, Gottlieb accelerated LSD experiments at the agency, testing it on agents who agreed to be dosed under controlled environments and some who agreed to be dosed by surprise. LSD had been synthesized only 13 years earlier.<ref>{{Cite web |date=August 21, 2018 |title=LSD ‑ Meaning, Effects & Facts |url=https://www.history.com/topics/crime/history-of-lsd |access-date=November 27, 2024 |website=HISTORY |language=en}}</ref> After months of experimenting on agents, Gottlieb sought help from the Special Operations Division at Detrick.
+
+Gottlieb's first 18 months at the agency led to some frustrating discoveries. The drugs he was experimenting with were not the "truth serums" he had hoped, and often hindered interrogations rather than aiding them. He knew Dulles, now the Director of Central Intelligence under [[Dwight D. Eisenhower|President Eisenhower]], would approve his proposals. Gottlieb and [[Richard Helms]], then-Chief of Operations for Directorate of Plans, wrote a memorandum to send to Dulles.<ref>{{Cite book|last=Kinzer|first=Stephen|title=Poisoner in Chief: Sidney Gottlieb and the CIA Search for Mind Control|publisher=Henry Holt & Company|year=2019|location=New York|page=71}}</ref> Dulles formally approved [[Project MKUltra]] on April 13, 1953. His brother, [[John Foster Dulles]], was appointed [[United States Secretary of State|Secretary of State]], giving further diplomatic cover to the project. On April 10, Dulles described the program and others like it in a speech to alumni of Princeton University, referencing the new battlefield of "brain warfare" as the battle for controlling the human mind. He described the program as something the Soviet Union was doing rather than something the CIA was pioneering.
+
+Gottlieb selected multiple researchers, scientists, and ex-OSS members to work for him under MK-ULTRA "subprojects." Those contracted conducted experiments on Gottlieb's behalf and reported their findings to him. He sponsored physicians such as [[Donald Ewen Cameron]] and [[Harris Isbell]] in controversial psychiatric research, including [[Human rights violations by the CIA|non-consensual human experiments]].<ref>{{cite book |last=Weinstein |first=Harvey |title=Psychiatry and the CIA: Victims of Mind Control |date=October 1, 1990|publisher=Amer Psychiatric Pub Inc|isbn=978-0880483636|location=|page=|author-link=}}</ref>
+
+Gottlieb administered [[LSD]] and other [[Hallucinogen|hallucinogenic drugs]] to unwitting subjects and financed psychiatric research and development of "techniques that would crush the human psyche to the point that it would admit anything".{{citation needed|date=April 2014}} He was named as the person who gave Army bacteriologist [[Frank Olson]] LSD at an MK-ULTRA retreat, leading to Olson's mental spiral and death a week later.
+
+[[Image:Mkultra-lsd-doc.jpg|thumb|250px|Gottlieb approved Project MKULTRA's "Subproject 8" on LSD in this June 1953 memo. ([[Sanitization (classified information)|Redaction]]s obscure much of the context.)]]
+
+Gottlieb was the liaison to the military subcontractor [[Lockheed Corporation|Lockheed]], then working for the CIA on [[Project AQUATONE]], later known as the [[Lockheed U-2|U-2 spy plane]]. In 1953, he arranged a [[safe house]] for the Lockheed Aeronautics Services Division (LASD) with an easy and exclusive egress.{{citation needed|date=April 2014}}
+
+By 1955 Project MK-ULTRA had outgrown its government funding. At this point Subproject 27<ref>[https://archive.org/details/DOC_0000017423 Subproject 27] (archived url).</ref> (basic research of LSD) was a funding subproject that combined previous subprojects, including payment to [[Sandoz Pharmaceuticals]] for LSD, [[John Mulholland (magician)|John Mulholland]]'s ''The Official CIA Manual of Trickery and Deception'' (subproject 15 magic support, Mulholland Supplement), and further procurement of LSD (subproject 18), but it grew to almost 150 documented subprojects, including a microwave gun and the search for alternatives to LSD, which led to later programs like [[Project MKCHICKWIT]], most of which focused on South America.{{citation needed|date=April 2014}}
+
+In addition to working with subcontractors, the CIA worked with the [[DARPA|Advanced Research Projects Agency]] (ARPA) of the [[US Department of Defense|Department of Defense]] and the [[Office of Naval Intelligence]], though it is unclear what role Gottlieb played in these affairs other than authorization.{{citation needed|date=April 2014}}
+
+In March 1960, under [[The Cuban Project]], a CIA plan approved by [[Dwight D. Eisenhower|President Eisenhower]]—and under the direction of CIA Directorate for Plans [[Richard M. Bissell, Jr.|Richard M. Bissell]]—Gottlieb proposed spraying [[Fidel Castro]]'s television studio with [[LSD]] and saturating Castro's shoes with [[thallium]] to make his beard fall out. Gottlieb also hatched schemes to assassinate Castro, including the use of a poisoned cigar, a poisoned wetsuit, an exploding [[conch shell]], and a poisonous [[fountain pen]].<ref>{{cite book |last1=Hollington |first1=Kris |title=Wolves, Jackals, and Foxes: The Assassins Who Changed History|date=2013|publisher=[[St. Martin's Press]]|location=New York|isbn=978-1429986809|chapter-url=https://books.google.com/books?id=I8LHU4f_hkQC&pg=PA34|accessdate=July 28, 2016|chapter=Chapter Four: The Black Sorcerer}}</ref> Gottlieb also played a role in the CIA's attempt to assassinate Prime Minister [[Patrice Lumumba]] of the Congo. He took a vial of poison to the Congo with plans to place it on Lumumba's toothbrush in the summer of 1960.<ref>Coll, Steve. [http://www.newyorker.com/arts/critics/books/2013/05/06/130506crbo_books_coll "Remote Control: Our Drone Delusion"], ''[[The New Yorker]]'', May 6, 2013. Retrieved on May 6, 2013.</ref><ref>[[Tim Weiner|Weiner, Tim]] (2007), ''[[Legacy of Ashes: The History of the CIA]]'', [[Doubleday (publisher)|Doubleday]], pg 163.</ref> He provided these "toxic biological materials" to [[Larry Devlin]], the CIA station chief in the Congo, and although Devlin reportedly declined the assignment, a [[Patrice Lumumba#Mobutu's coup|military coup]] soon overthrew and killed Lumumba.<ref>History-Matters.com. [http://www.history-matters.com/archive/church/reports/ir/pdf/ChurchIR_3A_Congo.pdf Senate Church Committee on Lumumba] ([[PDF]])</ref>
+
+==Retirement and death==
+Gottlieb retired from the CIA in 1973, saying he did not believe his work had been effective. Visited in retirement by the son of his late colleague [[Frank Olson]], he was residing in [[Culpeper, Virginia]], where he raised goats, ate yogurt, and advocated for peace and [[environmentalism]].<ref name="NYTimesMag-2001-04-01">{{cite news|title=What did the C.I.A. do to Eric Olson's father?|date=April 1, 2001|author=Ignatieff, Michael|url=https://www.nytimes.com/2001/04/01/magazine/01OLSON.html?pagewanted=all|work=The New York Times Magazine|accessdate=January 17, 2013|author-link=Michael Ignatieff}}</ref> He and his wife, Margaret, spent two years traveling in Australia, Africa, and India before settling down for several months to run a leper hospital in [[India]]. He had two sons and two daughters.<ref name=Cornwell />
+
+Gottlieb and his wife moved back to [[Santa Cruz, California]], to be more involved in their young grandchildren's lives. While there, Gottlieb got a master's degree in speech pathology. After five years in California, the couple moved back to Virginia for their retirement years. Both volunteered, with Gottlieb using his new degree to help in middle schools, high schools, and occasionally hospice care facilities as a speech pathologist. The couple also enjoyed farming their own food in their free time.<ref>Moore, M. (2023). ''Margaret Moore Gottlieb auto-biographical essays.'' [https://digital.history.pcusa.org/islandora/object/islandora%3A287129?solr_nav%5Bid%5D=98a815ee66a7e4801535&solr_nav%5Bpage%5D=306&solr_nav%5Boffset%5D=13#page/1/mode/1up Pearl Digital Collections]</ref>
+
+On March 7, 1999, Gottlieb died at his home in [[Washington, Virginia]].<ref name="The Washington Post; March 11, 1999">{{cite news |last=Barnes |first=Bart |date=March 11, 1999 |title=CIA Official Sidney Gottlieb, 80, Dies |url=https://www.washingtonpost.com/archive/local/1999/03/11/cia-official-sidney-gottlieb-80-dies/4f667e7a-58cc-4abf-b1de-14db608dc850/ |newspaper=The Washington Post |access-date=August 15, 2015}}</ref> He was reported to have a history of heart problems,<ref name="The Washington Post; March 11, 1999"/> but his wife declined to give the cause of death.<ref name="The New York Times; March 10, 1999">{{cite news |last=Weiner |first=Tim |author-link=Tim Weiner |date=March 10, 1999 |title=Sidney Gottlieb, 80, Dies; Took LSD to C.I.A. |url=https://www.nytimes.com/1999/03/10/us/sidney-gottlieb-80-dies-took-lsd-to-cia.html |newspaper=The New York Times |accessdate=August 15, 2015}}</ref>
+
+== See also ==
+{{columns-list|colwidth=30em|
+* [[Church Committee]]
+* [[Grigory Mairanovsky]]
+* [[Human rights violations by the CIA]]
+* [[Enhanced interrogation techniques]] 
+* [[Unethical human experimentation]]
+* [[Unethical human experimentation in the United States]]
+}}
+
+==References==
+{{reflist}}
+
+===Further reading===
+{{external media| float = right| video1 = [https://www.c-span.org/video/?464648-1/poisoner-chief Presentation by Stephen Kinzer on ''Poisoner in Chief'', October 3, 2019], [[C-SPAN]]}} 
+*Jacobs, John (September 5, 1977). [https://web.archive.org/web/20020616113709/http://www.frankolsonproject.org/Articles/George-White.html "The Diaries Of a CIA Operative"]. ''Washington Post'', A1.
+*Marks, John (1991). ''The Search for the "Manchurian Candidate"''. W.W. Norton & Company, Inc.
+*Kettle, Martin (August 10, 2000). [https://www.theguardian.com/Archive/Article/0,4273,4049783,00.html "President 'ordered murder' of Congo leader"]. ''The Guardian''.
+*Holley, Joe (June 16, 2005). [https://www.washingtonpost.com/wp-dyn/content/article/2005/06/15/AR2005061502685.html "John K. Vance; Uncovered LSD Project at CIA"]. ''Washington Post'', p. B08.
+*[[Stephen Kinzer|Kinzer, Stephen]] (2019). [[Poisoner in Chief]]: Sidney Gottlieb and the CIA Search for Mind Control. Henry Holt and Company.
+*Lisle, John (2025). ''Project Mind Control: Sidney Gottlieb, the CIA and the tragedy of MKUltra.'' St. Martin's Press.
+
+{{authority control}}
+
+{{DEFAULTSORT:Gottlieb, Sidney}}
+[[Category:1918 births]]
+[[Category:1999 deaths]]
+[[Category:Human subject research in the United States]]
+[[Category:People of the Central Intelligence Agency]]
+[[Category:Mind control theorists]]
+[[Category:Psychedelic drug researchers]]
+[[Category:MKUltra]]
+[[Category:Jewish American scientists]]
+[[Category:Recipients of the Distinguished Intelligence Medal]]
+[[Category:People from Washington, Virginia]]
+[[Category:American people of Hungarian-Jewish descent]]
+[[Category:20th-century American chemists]]
+[[Category:Scientists from the Bronx]]
+[[Category:Chemists from Virginia]]
+[[Category:San Jose State University alumni]]
+[[Category:University of Wisconsin&ndash;Madison alumni]]
+[[Category:Arkansas Tech University alumni]]
+[[Category:California Institute of Technology alumni]]
+[[Category:City College of New York alumni]]
+[[Category:20th-century American Jews]]

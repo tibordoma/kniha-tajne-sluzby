@@ -1,0 +1,209 @@
+{{Short description|American psychologist and writer}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=July 2018}}
+{{Infobox person
+| name        = William Moulton Marston
+| image       = William Moulton Marston 1938.jpg
+| caption = William Moulton Marston in 1938
+| birth_date  = {{Birth date|1893|5|9}}
+| birth_place = [[Saugus, Massachusetts]], U.S.
+| death_date  = {{Death date and age|1947|5|2|1893|5|9}}
+| death_place = [[Rye, New York]], U.S.
+| other_names = Charles Moulton
+| education   = [[Harvard University]] ([[Bachelor of Arts|AB]], [[Bachelor of Laws|LLB]], [[Doctor of Philosophy|PhD]])
+| occupation  = Psychologist<br>Inventor<br>Writer<br>Author
+| employer    = [[American University]]<br>[[Tufts University]]
+| known_for   = Systolic blood-pressure test,<br>Self-help writer,<br>Advocate for women's potential,<br>Important contributor to [[DISC assessment|DISC]]
+| notable_works = ''[[Wonder Woman]]''<ref name="NYT-20141023">{{cite news|last=Garner|first=Dwight|title=Books – Her Past Unchained 'The Secret History of Wonder Woman' by Jill Lepore|url=https://www.nytimes.com/2014/10/24/books/the-secret-history-of-wonder-woman-by-jill-lepore.html|work=[[The New York Times]]|date=October 23, 2014 |access-date=October 24, 2014}}</ref>
+| spouse      = {{marriage|[[Elizabeth Holloway Marston|Elizabeth Holloway]]|1915}}
+| partner     = [[Olive Byrne]] (1925–1947)<br/>
+| children    = 4
+}}
+
+<!--WP:CREDENTIAL: Academic/professional titles (such as "Doctor" or "Professor") and postnominal degree abbreviations (such as "PhD") should not be used-->'''William Moulton Marston''' (May 9, 1893 – May 2, 1947), also known by the [[pen name]] '''Charles Moulton''' ({{IPAc-en|ˈ|m|oʊ|l|t|ən}}), was an American [[psychologist]] who, with his wife [[Elizabeth Holloway Marston|Elizabeth Holloway]], invented an early prototype of the [[polygraph]]. He was also known as a self-help author and [[American comic book|comic book]] writer who created the character [[Wonder Woman]].<ref name="NYT-20141023"/>
+
+Two women, his wife [[Elizabeth Holloway Marston]] and their [[Polyamory|polyamorous]] [[Significant other|partner]], [[Olive Byrne]], greatly influenced Wonder Woman's creation.<ref name="NYT-20141023"/><ref name="Who Was Wonder Woman">{{cite web|url=http://www.bu.edu/alumni/bostonia/2001/fall/wonderwoman/|archive-url=https://web.archive.org/web/20070104060542/http://www.bu.edu/alumni/bostonia/2001/fall/wonderwoman/|title=BU Alumni Web :: Bostonia :: Fall 2001|archive-date=January 4, 2007}}</ref><ref>{{cite news|url=https://www.nytimes.com/1992/02/18/nyregion/our-towns-she-s-behind-the-match-for-that-man-of-steel.html|title=OUR TOWNS; She's Behind the Match For That Man of Steel|date=February 18, 1992|newspaper=The New York Times|access-date=March 27, 2018}}</ref>
+
+He was inducted into the [[The Will Eisner Award Hall of Fame|Comic Book Hall of Fame]] in 2006.
+
+==Early life==
+Marston was born in the Cliftondale section of [[Saugus, Massachusetts]], the son of Annie Dalton (née Moulton) and Frederick William Marston.<ref>[http://www.flavinscorner.com/drww.htm Flavin, R. D. (n.d.) ''The Doctor and the Wonder Women: Love, Lies, and Revisionism''. Retrieved October 3, 2014.]</ref><ref>''Harvard Class of 1915 25th Anniversary Report'', pp. 480–482.</ref> Marston was educated at [[Harvard University]], graduating [[Phi Beta Kappa]] and receiving his B.A. in 1915, an LL.B. in 1918, and a PhD in psychology in 1921. 
+
+==Career==
+While a student at Harvard, Marston sold his first script, ''The Thief'', to filmmaker [[Alice Guy-Blaché]], who directed the film in 1913. After teaching at [[American University]] in [[Washington D.C.|Washington, D.C.]], and [[Tufts University]] in [[Medford MA|Medford]], Massachusetts, Marston traveled to [[Universal Pictures|Universal Studios]] in California in 1929, where he spent a year as Director of Public Services and taught at the [[University of Southern California]].{{sfn|Daniels|2000|pp=12, 17}}
+
+[[File:William Marston Aug 1922 newspaper photo.jpg|thumb|William Marston (right) in 1922, testing his lie detector invention]]
+
+===Polygraph===
+Marston was the creator of the [[Systole (medicine)|systolic]] [[blood pressure]] test, which became one component of the modern [[polygraph]] invented by [[John Augustus Larson]] in [[Berkeley, California]]. Marston's wife, [[Elizabeth Holloway Marston]], suggested a connection between emotion and blood pressure to William, observing that, "[w]hen she got mad or excited, her blood pressure seemed to climb".<ref>(Lamb, 2001)</ref>
+
+Although Elizabeth is not listed as Marston's collaborator in his early work, Lamb, Matte (1996), and others refer directly and indirectly to Elizabeth's own work on her husband's research. She also appears in a picture taken in his laboratory in the 1920s (reproduced by Marston, 1938).<ref>{{cite book|url=http://books.nap.edu/openbook.php?record_id=10420&page=292|title=The Polygraph and Lie Detection|year=2003|doi=10.17226/10420|isbn=978-0-309-26392-4}}</ref><ref>{{cite book|last=Moore|first=Mark H.|title=The Polygraph and Lie Detection|publisher=National Academies Press|year=2003|page=29|url=https://books.google.com/books?id=USg-j9esZagC&pg=PA29|isbn=0-309-08436-9}}</ref>
+
+Marston set out to commercialize Larson's invention of the polygraph, when he subsequently embarked on a career in entertainment and comic book writing and appearing as a salesman in ads for Gillette Razors, using a polygraph motif. From his psychological work, Marston became convinced that women were more honest than men in certain situations and could work faster and more accurately. During his lifetime, Marston championed what he saw as the latent abilities and causes of the women of his day.<ref>{{cite book |last=Hanley |first=Tim |date=2014 |title=Wonder Woman Unbound: The Curious History of the World's Most Famous Heroine |url=https://books.google.com/books?id=K90EAwAAQBAJ&pg=PA11 |location=Chicago, Illinois |publisher=[[Chicago Review Press]] |pages=11–12 |isbn=978-1-61374-909-8}}</ref>
+
+===Pseudoscientific psychology ===
+Marston was also a writer of essays in popular psychology. In 1928, he published a book entitled ''Emotions of Normal People,'' a defense of many sexual taboos, using much of Byrne's original research she had done for her doctorate. He dedicated the work to her, Holloway, his mother, his aunt, and Huntley. It received almost no attention from the rest of the academic community other than a review, written by Byrne herself, under her alternate name Olive Richard in ''[[The Journal of Abnormal and Social Psychology]]''.{{sfn|Lepore|2014|pp=126–127}}<ref>https://psycnet.apa.org/doiLanding?doi=10.1037%2Fh0065724 {{closed access}}</ref>
+
+''Emotions of Normal People'' also elaborated on the [[DISC assessment|DISC Theory]]. Marston viewed people behaving along two axes, with their attention being either passive or active, depending on the individual's perception of his or her environment as either favorable or antagonistic. By placing the axes at right angles, four quadrants form, with each describing a behavioral pattern:<ref>{{cite book |last=Bradberry |first=Travis |date=2007 |title=The Personality Code: Unlock the Secret to Understanding Your Boss, Your Colleagues, Your Friends...and Yourself! |url=https://books.google.com/books?id=KXrhlPWzdFAC&pg=PA149 |location=New York |publisher=[[G. P. Putnam's Sons]] |page=149 |isbn=978-0-399-15411-9}}</ref>
+* Dominance produces activity in an antagonistic environment
+* Inducement produces activity in a favorable environment
+* Submission produces passivity in a favorable environment
+* Compliance produces passivity in an antagonistic environment.
+
+Marston posited that there is a masculine notion of freedom that is inherently anarchic and violent and an opposing feminine notion based on "Love Allure" that leads to an ideal state of submission to loving authority.<ref>{{cite web |url=https://www.americamagazine.org/content/all-things/ironies-wonder-woman |title=The Ironies of Wonder Woman |last=Coleman |first=John A. |date=February 28, 2014 |website=[[America (magazine)|America]] |access-date=February 28, 2014}}</ref>
+
+==Wonder Woman==
+{{Main|Wonder Woman}}
+
+===Creation===
+On October 25, 1940, an interview conducted by his partner Olive Byrne (under the pseudonym "Olive Richard") was published in ''[[Family Circle|The Family Circle]]'' (titled "Don't Laugh at the Comics"), in which Marston said that he saw "great educational potential" in comic books. (A follow-up article was published two years later in 1942.<ref>Richard, Olive. ''[http://www.wonderwoman-online.com/articles/fc-marston.html Our Women Are Our Future] {{webarchive|url=https://web.archive.org/web/20060727002702/http://www.wonderwoman-online.com/articles/fc-marston.html|date=July 27, 2006}}''</ref>) The interview caught the attention of comics publisher [[Max Gaines]], who hired Marston as an educational consultant for [[National Periodical Publications]] and [[All-American Publications]], two of the companies that would later merge to form [[DC Comics]].<ref>{{cite web |url=https://comicsalliance.com/tribute-william-moulton-marston/ |title=Sex, Love, Bondage: The Singular Vision of William Moulton Marston |last=Cereno |first=Benito |date=May 9, 2016 |website=[[ComicsAlliance]] |access-date=May 9, 2016}}</ref>
+
+In the early 1940s, the DC Comics line was dominated by superpower-endowed male characters such as the [[Green Lantern]] and [[Superman]], as well as [[Batman]], with his high-tech gadgets. According to the Fall 2001 issue of the [[Boston University]] alumni magazine, it was the idea of Marston's wife, [[Elizabeth Holloway Marston]], to create a female superhero. Marston recommended an idea for a new kind of superhero, one who would conquer not with fists or firepower, but with love. "Fine," said Elizabeth, "but make her a woman."<ref name="bu">Lamb, Marguerite. "[https://web.archive.org/web/20070104060542/http://www.bu.edu/alumni/bostonia/2001/fall/wonderwoman/ Who Was Wonder Woman? Long-Ago LAW Alumna Elizabeth Marston Was the Muse Who Gave Us a Superheroine]", ''Boston University Alumni Magazine'', Fall 2001.</ref><ref name="outtowns">{{cite news |last=Malcolm |first=Andrew H. |title=She's Behind the Match For That Man of Steel |work=[[The New York Times]] |date=February 18, 1992 |url=https://www.nytimes.com/1992/02/18/nyregion/our-towns-she-s-behind-the-match-for-that-man-of-steel.html}}</ref>
+
+Marston introduced the idea to Max Gaines, co-founder with [[Jack Liebowitz]] of All-American Publications. Given the go-ahead, Marston developed Wonder Woman, basing her character on the unconventional, liberated, powerful modern women of his day.<ref name="NYT-20141023" />{{sfn|Daniels|2000|pp=28–30}} Marston's pseudonym, Charles Moulton, combined his own and Gaines's middle names.<ref>{{cite web |url=https://www.cbr.com/suffering-sappho-a-look-at-the-creator-creation-of-wonder-woman/ |title=Suffering Sappho! A Look At The Creator & Creation of Wonder Woman |last=Lyons |first=Charles |date=August 23, 2006 |website=[[Comic Book Resources]] |access-date=April 28, 2017}}</ref>
+
+In a 1943 issue of [[The American Scholar (magazine)|''The American Scholar'']], Marston wrote: "Not even girls want to be girls so long as our feminine archetype lacks force, strength, and power. Not wanting to be girls, they don't want to be tender, submissive, peace-loving as good women are. Women's strong qualities have become despised because of their weakness. The obvious remedy is to create a feminine character with all the strength of Superman plus all the allure of a good and beautiful woman."<ref>Marston, William Moulton. ''[https://theamericanscholar.org/wonder-woman/ Why 100,000,000 Americans Read Comics],'' The American Scholar Vol. 13, No. 1 (Winter 1943–44). pp. 35–44.</ref>
+
+In 2017, a majority of Marston's personal papers arrived at the [[Schlesinger Library]] at the [[Radcliffe Institute for Advanced Study at Harvard University]]; this collection helps to tell the backstory of "Wonder Woman", including his unorthodox personal life with two idealistic and strong women, Olive Byrne and Elizabeth Marston, with a connection to [[Margaret Sanger]], one of the most influential feminists of the twentieth century.<ref name="THG">{{cite web |url=https://news.harvard.edu/gazette/story/2017/09/harvard-receives-personal-papers-of-wonder-womans-complex-creator/ |title=The life behind Wonder Woman |last=Walsh |first=Colleen |date=September 7, 2017 |website=[[The Harvard Gazette]] |access-date=December 16, 2017}}</ref>
+
+===Development===
+Marston's character was a native of an all-female [[utopia]] of Amazons who became a crime-fighting U.S. government agent, using her superhuman strength and agility, and her ability to force villains to submit and tell the truth by binding them with her magic [[lasso]].{{sfn|Lepore|2014|pp=183–209}} Her appearance was believed by some to be based somewhat on [[Olive Byrne]], and her heavy bronze bracelets (which she used to deflect bullets) were inspired by bracelets worn by Byrne.<ref>[http://www.mediafire.com/file/0qcag8bb0x8cjgo/WhoIsWonderWoman+PDF--manuscript.pdf ''Jett, Brett. Who Is Wonder Woman?'']</ref>
+
+After her name "Suprema, the Wonder Woman" was replaced with simply "[[Wonder Woman]]", which was a popular term at the time that described women who were exceptionally gifted, the character made her debut in ''[[All Star Comics]]'' [[All Star Comics 8|#8]] in December 1941. Wonder Woman next appeared in ''[[Sensation Comics]]'' #1 (January 1942), and six months later, ''Wonder Woman'' #1 debuted.{{sfn|Lepore|2014|pp=183–209}} Except for four months in 1986, the series has been in print ever since. The stories were initially written by Marston and illustrated by newspaper artist [[H. G. Peter|Harry Peter]]. During his life Marston had written many articles and books on various psychological topics, but his last six years of writing were devoted to his comics creation.<ref>{{cite magazine |last=Joyce |first=Nick |date=December 2008 |title=Wonder Woman: A psychologist's creation | magazine=Monitor on Psychology |url=https://www.apa.org/monitor/2008/12/wonder-woman |publisher=[[American Psychological Association]] |volume=39 |issue=11 |page=20}}</ref>
+
+==Personal life==
+Marston had two children each with both his wife [[Elizabeth Holloway Marston]] and partner [[Olive Byrne]].<ref name=hrcm/> Elizabeth gave birth to a son, Pete, and a daughter, Olive Ann. Olive Byrne gave birth to two sons. Elizabeth supported the family financially while Olive Byrne stayed home to take care of all four children.<ref name=hrcm>{{cite web
+|url=https://www.hollywoodreporter.com/heat-vision/what-professor-marston-misses-wonder-womans-origins-guest-column-1049868|title=What 'Professor Marston' Misses About Wonder Woman's Origins (Guest Column)|access-date=October 21, 2017|last=Marston|first=Christie|date=October 20, 2017|work=[[The Hollywood Reporter]]}}</ref> [[Marjorie Wilkes Huntley]], who would go on to become an office executive under [[H. G. Peter]], occasionally lived with them.{{sfn|Lepore|2014|pp=126–127}}
+
+==Death==
+William Moulton Marston died of cancer on May 2, 1947, in [[Rye (city), New York|Rye]], seven days before his 54th birthday. After his death, Elizabeth and Olive continued to live together until Olive's death in 1990, aged 86;{{sfn|Lepore|2014|p=389}} Elizabeth died in 1993, aged 100.<ref name=Origin>{{cite magazine|url=http://www.smithsonianmag.com/arts-culture/origin-story-wonder-woman-180952710/?no-ist|title=The Surprising Origin Story of Wonder Woman|first=Jill|last=Lepore|date=October 2014|magazine=Smithsonian Magazine|access-date=October 16, 2017|ref=none}}</ref>
+
+==Legacy==
+In 1985, Marston was posthumously named as one of the honorees by DC Comics in the company's 50th anniversary publication ''[[Fifty Who Made DC Great]]''.<ref>{{Cite comic|writer=Marx, Barry|cowriters=[[Joey Cavalieri|Cavalieri, Joey]] and Hill, Thomas|artist=Petruccio, Steven|editor=Marx, Barry| story=William Moulton Marston Wonder Woman's Legend Born|title=Fifty Who Made DC Great|date=1985|publisher=DC Comics|page=17}}</ref> His contributions to the development of the polygraph are featured in the [[documentary film]] ''The Lie Detector'' which first aired on ''[[American Experience]]'' on January 3, 2023.<ref>[https://www.kpbs.org/news/2022/12/20/american-experience-the-lie-detector Robinson, Jennifer. "''American Experience'': ''The Lie Detector''," KPBS.org, Tuesday, December 20, 2022.] Retrieved January 3, 2023.</ref>
+
+===Themes===
+William Moulton Marston's philosophy of diametric opposites has bled into the design of his Wonder Woman mythology. This theme of diametrics took the form of his emphasis of particular masculine and feminine configurations as well as dominance and submission.<ref>{{cite journal|first=Geoffrey C.|last=Bunn|url=http://comicsstudies.pbworks.com/w/file/fetch/52420066/bunn.pdf|title=The lie detector, Wonder Woman and liberty: the life and work of William Moulton Marston|journal=[[History of the Human Sciences]]|publisher=[[SAGE Publications]]|location=Thousand Oaks, California|volume=10|issue=1|date=1997|page=93|doi=10.1177/095269519701000105|s2cid=143152325}}</ref>
+
+Marston's "Wonder Woman" is an early example of [[Bondage (BDSM)|bondage]] themes that were entering popular culture in the 1930s.<ref name="NYT-20141023" /> Physical and mental submission appears again and again throughout Marston's comics work, with Wonder Woman and her criminal opponents frequently being tied up (or otherwise restrained), and her [[Amazons|Amazonian]] sisters engaging in frequent wrestling and bondage play. These elements were softened by later writers of the series, who dropped such characters as the [[Nazi]]-like blonde female slaver [[Eviless]] completely, despite her having formed the original [[Villainy Inc.]] of Wonder Woman's enemies (in ''Wonder Woman'' #28, the last by Marston).{{sfn|Daniels|2000|p=75}}
+
+Though Marston had described female nature as being more capable of submission emotion, in his other writings and interviews,<ref name="THG" /> he referred to submission as a noble practice. He did not shy away from the sexual implications, saying:
+
+{{blockquote|The only hope for peace is to teach people who are full of pep and unbound force to enjoy being bound... Only when the control of self by others is more pleasant than the unbound assertion of self in human relationships can we hope for a stable, peaceful human society... Giving to others, being controlled by them, submitting to other people cannot possibly be enjoyable without a strong erotic element.<ref>{{cite book|first=Gerard|last=Jones|title=Men of Tomorrow: Geeks, Gangsters, and the Birth of the Comic Book|url=https://archive.org/details/menoftomorrowgee0000jone|url-access=registration|publisher=[[Basic Books]]|location=New York|date=2004|isbn=978-0465036578|page=[https://archive.org/details/menoftomorrowgee0000jone/page/210 210]}}</ref>}}
+
+One of the purposes of these bondage depictions was to induce eroticism in readers as a part of what he called "sex love training." Through his Wonder Woman comics, he aimed to condition readers to become more readily accepting of loving submission to loving authorities rather than being so assertive with their own destructive egos. About male readers, he later wrote: "Give them an alluring woman stronger than themselves to submit to, and they'll be proud to become her willing slaves!"<ref>{{cite journal|first=William Moulton|last=Marsters|url=https://theamericanscholar.org/wonder-woman/|title=Why 100,000,000 Americans Read Comics|journal=[[The American Scholar (magazine)|The American Scholar]]|publisher=[[Phi Beta Kappa Society]]|location=Washington DC|volume=13|issue=1|date=Winter 1943–44}}</ref>
+
+Marston combined these themes with others, including restorative and transformative justice, rehabilitation, regret, and their roles in civilization. These appeared often in his depiction of the near-ideal Amazon civilization of [[Themyscira (DC Comics)|Paradise Island]], and especially its "Reform Island" penal colony, which played a central role in many stories and was the "loving" alternative to [[retributive justice]] of the world run by men. These themes are particularly evident in his last story, in which prisoners freed by Eviless, who have responded to Amazonian rehabilitation and now have good dominance/submission, stop her and restore the Amazons to power.<ref>{{cite book |editor-last=Held |editor-first=Jacob M. |date=2017 |title=Wonder Woman and Philosophy: The Amazonian Mystique |url=https://books.google.com/books?id=we0mDgAAQBAJ&pg=PA191 |location=Hoboken, New Jersey |publisher=[[Wiley (publisher)|Wiley]] |page=191 |isbn=9781119280750}}</ref>
+
+Some of these themes continued on in [[Silver Age of Comic Books|Silver Age]] characters, who may have been influenced by Marston, notably [[Saturn Girl]] and [[Saturn Queen]], who (like Eviless and her female army) are also from Saturn, are also clad in tight, dark red bodysuits, are also blond or red-haired, and also have [[telepathic]] powers.<ref>{{cite web|url=http://www.writeups.org/fiche.php?id=4817|title=Eviless – Pre-Crisis DC Comics – Villainy Inc – Wonder Woman|work=Writeups.org|date=March 2015|access-date=March 27, 2018}}</ref>
+
+Wonder Woman's golden [[Lasso of Truth]] and in particular one of the Amazon queens' scions of the [[Girdle of Aphrodite]] or Venus which Marston first fictionally encountered as Wonder Woman's 'Magic Girdle of Aphrodite' then reaching back to its origin called her [[Golden Girdle of Gaea]], were the focus of many of the early stories and have the same capability to reform people for good in the short term that Transformation Island and prolonged wearing of Venus Girdles offered in the longer term. The Venus Girdle was an allegory for Marston's theory of "sex love" training, where people can be "trained" to embrace submission through eroticism.{{sfn|Daniels|2000|p=36}}
+
+==In film==
+Marston's life is depicted in ''[[Professor Marston and the Wonder Women]]'', a 2017 biographical drama also portraying [[Elizabeth Holloway Marston]], [[Olive Byrne]], and the creation of [[Wonder Woman]].<ref>[https://ew.com/movies/2017/06/05/wonder-woman-creator-biopic-teaser "Wonder Woman creator biopic gets mysterious first teaser"], ew.com; accessed March 27, 2018.</ref><ref>[http://www.businessinsider.com/wonder-woman-teaser-professor-m-2017-6 What that mysterious teaser before 'Wonder Woman' was about], businessinsider.com; accessed March 27, 2018.</ref> Marston is portrayed in the film by [[Wales|Welsh]] actor [[Luke Evans (actor)|Luke Evans]].<ref>{{cite web|url=https://deadline.com/2017/06/death-wish-professor-marston-the-wonder-women-trailer-annapurna-sets-fall-release-dates-1202109899/|title=Annapurna To Release MGM's 'Death Wish' Over Thanksgiving; Sets October Date For 'Professor Marston & The Wonder Women'|website=[[Deadline Hollywood]]|first=Anthony|last=D'Alessandro|date=September 15, 2017|access-date=March 27, 2018}}</ref>
+
+==Bibliography==
+* "Systolic blood pressure symptoms of deception and constituent mental states." ([[Harvard University]], 1921) ([[doctoral dissertation]])
+* (1999; originally published 1928) ''Emotions of Normal People''. Taylor & Francis Ltd. {{ISBN|0-415-21076-3}}
+* (1930) Walter B. Pitkin & William M. Marston, ''The Art of Sound Pictures''. New York: Appleton.
+* (1931) ''''Integrative Psychology: A Study of Unit Response'' (with C. Daly King, and [[Elizabeth Holloway Marston]]).
+* ({{Circa|1932}}) ''Venus with us; a tale of the Caesar''. New York: Sears.
+* (1936) ''You can be popular''. New York: Home Institute.
+* (1937) ''Try living''. New York: Crowell.
+* (1938) ''The lie detector test''. New York: Smith.
+* (1941) ''March on! Facing life with courage''. New York: Doubleday, Doran.
+* (1943) ''F.F. Proctor, vaudeville pioneer'' (with J.H. Feller). New York: Smith.
+
+;Journal articles
+* (1917) "Systolic blood pressure symptoms of deception." ''Journal of Experimental Psychology,'' Vol 2(2), 117–163.
+* (1920) "Reaction time symptoms of deception." ''Journal of Experimental Psychology,'' 3, 72–87.
+* (1921) "Psychological Possibilities in the Deception Tests." ''Journal of Criminal Law & Criminology,'' 11, 551–570.
+* (1923) "Sex Characteristics of Systolic Blood Pressure Behavior." ''Journal of Experimental Psychology,'' 6, 387–419.
+* (1924) "Studies in Testimony." ''Journal of Criminal Law & Criminology,'' 15, 5–31.
+* (1924) "A Theory of Emotions and Affection Based Upon Systolic Blood Pressure Studies." ''American Journal of Psychology,'' 35, 469–506.
+* (1925) "Negative type reaction-time symptoms of deception." ''Psychological Review,'' 32, 241–247.
+* (1926) "The psychonic theory of consciousness." ''Journal of Abnormal and Social Psychology,'' 21, 161–169.
+* (1927) "Primary emotions."'' Psychological Review,'' 34, 336–363.
+* (1927) "Consciousness, motation, and emotion." ''Psyche,'' 29, 40–52.
+* (1927) "Primary colors and primary emotions." ''Psyche,'' 30, 4–33.
+* (1927) "Motor consciousness as a basis for emotion." ''Journal of Abnormal and Social Psychology,'' 22, 140–150.
+* (1928) "Materialism, vitalism and psychology." ''Psyche,'' 8, 15–34.
+* (1929) "Bodily symptoms of elementary emotions." ''Psyche,'' 10, 70–86.
+* (1929) "The psychonic theory of consciousness—an experimental study," (with C.D. King). ''Psyche,'' 9, 39–5.
+* (1938) "'You might as well enjoy it.'" ''Rotarian,'' 53, No. 3, 22–25.
+* (1938) "What people are for." ''Rotarian,'' 53, No. 2, 8–10.
+* (1944) "Why 100,000,000 Americans read comics." ''The American Scholar,'' 13 (1), 35–44.
+* (1944) "Women can out-think men!" ''Ladies Home Journal,'' 61 (May), 4–5.
+* (1947) "Lie detection's bodily basis and test procedures," in: P.L. Harriman (Ed.), ''Encyclopedia of Psychology,'' New York, 354–363.
+* Entries on "Consciousness," "Defense mechanisms," and "Synapse" in the 1929 edition of the ''Encyclopædia Britannica.''
+==See also==
+* [[Hugo Münsterberg]], Marston's academic advisor
+
+==References==
+{{Reflist}}
+
+===Sources===
+* Biographical entry in Jaques Cattell, (ed.), ''American Men of Science: A Biographical Directory,'' Seventh Edition, (Lancaster, 1944), pp.&nbsp;1173–1174.
+* {{cite journal |last1=Brown |first1=Matthew J. |date=2016 |title= "Love Slaves and Wonder Women: Radical Feminism and Social Reform in the Psychology of William Moulton Marston" |url=https://ojs.lib.uwo.ca/index.php/fpq/article/view/3011 |journal=Feminist Philosophy Quarterly |volume=2 |issue=1 |doi=10.5206/fpq/2016.1.1 |doi-access=free}}
+* Bunn, Geoffrey C. [http://www.mediafire.com/download/7f58v3885qmt85k/LieDetectWWLib--Geoffrey_Bunn.pdf/ "The Lie Detector, ''Wonder Woman'' and Liberty:] [http://comicsstudies.pbworks.com/w/file/fetch/52420066/bunn.pdf/ The Life and Works of William Moulton Marston,"], ''History of the Human Sciences'', 10 (1997): pp.&nbsp;91–119.
+* {{cite book |last=Daniels |first=Les |author-link=Les Daniels |date=2000 |title=Wonder Woman: The Complete History |url=https://books.google.com/books?id=_NYbAQAAIAAJ |location=San Francisco, California |publisher=[[Chronicle Books]] |pages=1–96 |isbn=0-8118-3121-3}}
+* Gillespie, Nick. "William Marston's Secret Identity: The strange private life of Wonder Woman's creator." ''[[Reason (magazine)|Reason]]'', May 2001.
+* Glen, Joshua. "Wonder-working power." ''[[Boston Globe]]'', April 4, 2004.
+* Held, Jacob M. (ed.). Wonder Woman and Philosophy: The Amazonian Mystique. ''(Book)''; Wiley-Blackwell, 2017. {{ISBN|1119280753}}. pp.&nbsp;1–240.
+* [http://www.mediafire.com/file/p2guydaa0wal2n9/Marstonian+WW+PORTAL.pdf/ Jett, Brett]. [http://www.mediafire.com/download/0qcag8bb0x8cjgo/WhoIsWonderWoman+PDF--manuscript.pdf/ "Who Is Wonder Woman?"], " ''(Manuscript)'' (2009): 1–101.
+* Lamb, Marguerite. "Who Was Wonder Woman? Long-ago LAW alumna Elizabeth Marston was the muse who gave us a superheroine." [[Boston University]], Fall 2001.
+* {{cite book |last=Lepore |first=Jill |author-link=Jill Lepore |date=2014 |title=The Secret History of Wonder Woman |location=New York |publisher=Alfred A. Knopf |isbn=9780385354042}}
+* Malcolm, Andrew H."She's Behind the Match For That Man of Steel". ''[[New York Times]]''. February 18, 1992.
+* Moore, Mark Harrison. ''The Polygraph and Lie Detection.'' Committee to Review the Scientific Evidence on the Polygraph (National Research Council, U.S.), 2003.
+* Richard, Olive. "Our Women Are Our Future", ''(Article)'', ''[[Family Circle]]'', August 14, 1942.
+* Rosenberg, Robin S. [https://www.psychologytoday.com/blog/the-superheroes/201007/wonder-woman-migr/ "Wonder Woman As Émigré – Why would Wonder Woman leave her idyllic existence on Paradise Island?"], ''(Article)'' (2010): pp.&nbsp;1–35.
+* Rosenberg, Robin S. [https://books.google.com/books/about/Superhero_Origins.html?id=n0PulgEACAAJ&source=kp_book_description/ "Wonder Woman: Compassionate Warrior for Peace"], ''(Chapter of book)'' (2013): pp.&nbsp;1–35.
+* Valcour, Francinne. "Training "love leaders": William Moulton Marston, Wonder Woman and the "new woman" of the 1940s", ''(Dissertation)'' (1999): 1–150.
+* Valcour, Francinne. [http://www.worldcat.org/title/manipulating-the-messenger-wonder-woman-an-american-female-icon/oclc/229447837/editions?referer=di&editionsView=true/ "Manipulating The Messenger: Wonder Woman As An American Female Icon"], ''(Dissertation)'' (2006): 1–372.
+
+==External links==
+{{toomanylinks|date=May 2024}}
+{{Sisterlinks|d=yes|c=Category:William Moulton Marston|s=Author:William Moulton Marston|n=no|b=no|v=no|voy=no|wikt=no|species=no|m=no|mw=no|f=no}}
+<!-- Please DO NOT add commercial links here (or to the rest of the article). They will be removed at once. -->
+* {{Internet Archive author |search=creator:"Marston, William Moulton"}}
+* [https://web.archive.org/web/20260514042356/https://antipolygraph.org/forum/index.php?topic=3368.msg23428 FBI File of William Moulton Marston] [https://web.archive.org/web/20070621154436/http://www.antipolygraph.org/documents/marston-fbi-file.pdf PDF]
+* [https://web.archive.org/web/20080220080340/http://ahp.yorku.ca/?p=79<!-- https://web.archive.org/web/20230921220540/https://ahp.apps01.yorku.ca/2007/07/podcast-lie-detectors-and-mind-reading/ --> lie detector Bibliography], ''Advances in the History of Psychology'',  Jeremy Burman, [[York University]], advised by Christopher D. Green
+'''Papers'''
+* [https://id.lib.harvard.edu/ead/sch01612/catalog William Moulton Marston Papers, 1852–1975.] MC 948. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.
+* [https://id.lib.harvard.edu/ead/sch01611/catalog William Moulton Marston Papers, 1899–2002.] MC 920. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.
+'''Metadata'''
+* {{gcdb|type=writer|search=William+Moulton+Marston|title=William Moulton Marston}}
+* {{comicbookdb|type=creator|id=423|title=William Moulton Marston}}
+* {{comicbookdb|type=creator|id=8554|title="Charles Moulton"}}
+* {{IMDb name|0551377|William M. Marston}}
+* {{find a Grave}}
+
+{{s-start}}
+{{succession box | title=''[[Wonder Woman]]'' writer| before=None|
+after=[[Robert Kanigher]]| years=1941–1947}}
+{{s-end}}
+
+{{Wonder Woman}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Marston, William Moulton}}
+[[Category:1893 births]]
+[[Category:1947 deaths]]
+[[Category:American comics writers]]
+[[Category:American feminist writers]]
+[[Category:20th-century American psychologists]]
+[[Category:Comics scholars]]
+[[Category:DC Comics people]]
+[[Category:Deaths from skin cancer in New York (state)]]
+[[Category:Feminist psychologists]]
+[[Category:Golden Age comics creators]]
+[[Category:Harvard College alumni]]
+[[Category:Harvard Graduate School of Arts and Sciences alumni]]
+[[Category:Hugo Award–winning writers]]
+[[Category:American male feminists]]
+[[Category:People from Saugus, Massachusetts]]
+[[Category:Polyamorous people]]
+[[Category:Tufts University faculty]]
+[[Category:Will Eisner Award Hall of Fame inductees]]
+[[Category:Wonder Woman]]
+[[Category:Harvard Law School alumni]]
