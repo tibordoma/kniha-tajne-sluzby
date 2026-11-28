@@ -284,3 +284,4 @@
 - 2026-11-27 kap. 28: fotky K-129 a pracoviska SOSUS; AI 28-12 nahradená skutočnou fotkou.
 - 2026-11-28 kap. 29: plán schválený (scéna Olson, Bourne, psychotronika, 6 podkapitol); AI 29-10 – 29-12 od autora.
 - 2026-11-28 kap. 29 napísaná: rešerš (MKUltra, Olson, Stargate a analýza CIA URDF-3, polygraf, Neubronner, Tacana, akustická mačka, NMMP, Hvaldimir, psychotronika a ŠtB – Rozhlas, Listy), stránky [[pripady/mkultra-olson]], [[pripady/stargate]], [[technika/polygraf]], [[pripady/zvierata-v-sluzbach]], [[pripady/psychotronika-cssr]], schéma detektora lži; drift a opakovania; kniha 485 strán bez varovaní.
+- 2026-11-28 kap. 29: päť fotiek od autora zaradených; Pavlita menovaný (rozhodnutie autora).

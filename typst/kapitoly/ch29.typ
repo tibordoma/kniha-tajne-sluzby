@@ -42,7 +42,13 @@ Olsonov syn Eric sa však s vysvetlením nezmieril. V roku 1994 dal otcovo telo 
 
 Olsonova smrť nebola náhodným omylom jedného chemika. Pokus, pri ktorom dostal LSD, patril k programu s krycím názvom MKUltra, a jeho korene siahali do kórejskej vojny. Vo februári 1953 vysielalo čínske rádio priznania zajatých amerických pilotov, že ich krajina viedla v Kórei biologickú vojnu, a keď sa zajatci po prímerí vrátili, dvadsaťjeden z nich odmietlo ísť domov. Na Západe sa začalo hovoriť o „vymývaní mozgov“ a vo Washingtone sa obávali, že komunisti majú drogy či postupy, ktorými dokážu človeka prinútiť hovoriť alebo zmeniť jeho presvedčenie, a CIA ich chcela mať tiež. Už od roku 1951 skúšala v projekte Artichoke, či sa dá človek drogami a hypnózou prinútiť k činu proti vlastnej vôli, a 13.~apríla 1953 schválil riaditeľ Allen Dulles program, ktorý viedol Gottlieb.
 
-MKUltra mal vyše stopäťdesiat podprojektov a pracoval s viac ako osemdesiatimi univerzitami, nemocnicami, väznicami a farmaceutickými firmami. Peniaze často posielal cez krycie nadácie, takže mnohí vedci nevedeli, pre koho pracujú. V San Franciscu a v New Yorku platila CIA od polovice 50. rokov byty, do ktorých prostitútky lákali mužov. Tí dostali do nápoja LSD a agenti federálneho úradu pre narkotiká ich pozorovali cez sklo, ktoré bolo z druhej strany zrkadlom. Pokus mal krycí názov Midnight Climax a pokračoval do polovice 60. rokov. Najhoršie dopadli pacienti psychiatra Ewena Camerona v Montreale. Cameron, ktorý predsedal Svetovej psychiatrickej asociácii, chcel vymazať z mysle chorých staré spomienky a nahradiť ich novými. Ľudí, ktorí k nemu prišli s úzkosťou alebo s depresiou po pôrode, držal týždne v umelom spánku, dával im elektrošoky mnohonásobne silnejšie, ako bolo bežné, a púšťal im dookola nahrávky s tou istou vetou. CIA mu na to v rokoch 1957 až 1964 tajne prispievala a jeho bývalí pacienti sa s ňou súdili ešte v 80. rokoch.
+MKUltra mal vyše stopäťdesiat podprojektov a pracoval s viac ako osemdesiatimi univerzitami, nemocnicami, väznicami a farmaceutickými firmami. Peniaze často posielal cez krycie nadácie, takže mnohí vedci nevedeli, pre koho pracujú (obrázok~@fig:mkultra-dokument). V San Franciscu a v New Yorku platila CIA od polovice 50. rokov byty, do ktorých prostitútky lákali mužov. Tí dostali do nápoja LSD a agenti federálneho úradu pre narkotiká ich pozorovali cez sklo, ktoré bolo z druhej strany zrkadlom. Pokus mal krycí názov Midnight Climax a pokračoval do polovice 60. rokov. Najhoršie dopadli pacienti psychiatra Ewena Camerona v Montreale. Cameron, ktorý predsedal Svetovej psychiatrickej asociácii, chcel vymazať z mysle chorých staré spomienky a nahradiť ich novými. Ľudí, ktorí k nemu prišli s úzkosťou alebo s depresiou po pôrode, držal týždne v umelom spánku, dával im elektrošoky mnohonásobne silnejšie, ako bolo bežné, a púšťal im dookola nahrávky s tou istou vetou. CIA mu na to v rokoch 1957 až 1964 tajne prispievala a jeho bývalí pacienti sa s ňou súdili ešte v 80. rokoch.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch29/29-01-mkultra-dokument.jpg", width: 58%),
+  caption: [Memorandum z 9. júna 1953, ktorým Gottlieb schválil podprojekt 8 programu MKUltra, výskum LSD v jednej bostonskej nemocnici. Rozpočet 39~500 dolárov mala nemocnici poslať nadácia ako dar na lekársky výskum a o skutočnom účele vedel len jej riaditeľ. Mená CIA pred zverejnením začiernila. Voľné dielo],
+) <fig:mkultra-dokument>
 
 Gottlieb program ukončil v roku 1972 a o rok neskôr, keď sa už vo Washingtone vyšetrovala aféra Watergate, dal riaditeľ CIA Richard Helms zničiť jeho spisy. Senátny výbor pod vedením Franka Churcha preto v roku 1975 skladal obraz zo svedectiev a z niekoľkých zachovaných papierov. V roku 1977 však na žiadosť podľa zákona o slobodnom prístupe k informáciám vyšlo najavo asi dvadsaťtisíc strán, ktoré skartácii unikli. Ležali v budove s finančnými záznamami, kam ich niekto omylom založil. Program, ktorý mal objaviť tajomstvá ľudskej mysle, prezradili jeho účtovné doklady.
 
@@ -74,7 +80,13 @@ Výskum aj tak pokračoval. V roku 1978 zriadila armáda vo Fort Meade v Marylan
 
 Kto nevie čítať myšlienky, môže sa pokúsiť čítať telo, a ten nápad je starší ako moderné tajné služby. Taliansky lekár Cesare Lombroso meral krvný tlak vyšetrovaným už v roku 1895 a americký psychológ William Moulton Marston na Harvarde od polovice 10. rokov skúmal, či sa podľa krvného tlaku dá spoznať klamstvo. Na myšlienku ho podľa rodiny priviedla manželka Elizabeth, ktorá si všimla, že keď sa nahnevá alebo rozruší, tlak jej stúpa.
 
-Prístroj, ktorý svet pozná ako detektor lži, zostrojil v roku 1921 John Larson, policajt z kalifornského Berkeley, ktorý mal doktorát z fyziológie. Spojil v ňom Marstonovu myšlienku s nepretržitým záznamom pulzu a dychu a prvý raz ho vyskúšal 19.~apríla 1921, keď v dievčenskom internáte Kalifornskej univerzity niekto opakovane kradol. Vypočul všetkých deväťdesiat obyvateliek. Prvou z nich bola študentka Margaret Taylorová. Larson ju potom pozval na ďalšie meranie a spýtal sa jej, či ho miluje. O šestnásť mesiacov sa vzali a noviny o ich svadbe písali, že krídelká detektora lži sa pri tej otázke „rozochveli, zatrepotali a vyslali zúfalé SOS“. Novinári prístroju dali meno detektor lži, hoci sám Larson ho volal kardio-pneumo-psychogram. Jeho žiak Leonarde Keeler ho urobil prenosným a v roku 1939 doň pridal meranie vodivosti kože, ktorá sa mení, keď sa človek potí. Keelerov prístroj kúpila FBI a stal sa vzorom pre všetky ďalšie.
+Prístroj, ktorý svet pozná ako detektor lži, zostrojil v roku 1921 John Larson, policajt z kalifornského Berkeley, ktorý mal doktorát z fyziológie. Spojil v ňom Marstonovu myšlienku s nepretržitým záznamom pulzu a dychu a prvý raz ho vyskúšal 19.~apríla 1921, keď v dievčenskom internáte Kalifornskej univerzity niekto opakovane kradol. Vypočul všetkých deväťdesiat obyvateliek. Prvou z nich bola študentka Margaret Taylorová. Larson ju potom pozval na ďalšie meranie a spýtal sa jej, či ho miluje. O šestnásť mesiacov sa vzali a noviny o ich svadbe písali, že krídelká detektora lži sa pri tej otázke „rozochveli, zatrepotali a vyslali zúfalé SOS“. Novinári prístroju dali meno detektor lži, hoci sám Larson ho volal kardio-pneumo-psychogram. Jeho žiak Leonarde Keeler ho urobil prenosným a v roku 1939 doň pridal meranie vodivosti kože, ktorá sa mení, keď sa človek potí. Keelerov prístroj kúpila FBI a stal sa vzorom pre všetky ďalšie (obrázok~@fig:detektor).
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch29/29-03-detektor.jpg", width: 85%),
+  caption: [Test na detektore lži v 40. rokoch: manžeta na ramene meria tlak a pulz, hadica okolo hrudníka dych a elektródy na prstoch potenie. Foto: Ed Westcott, voľné dielo],
+) <fig:detektor>
 
 #karta-pristroja(
   [Detektor lži (polygraf)],
@@ -102,9 +114,27 @@ Marston sa medzitým preslávil inak: v roku 1941 vymyslel komiksovú hrdinku Wo
 
 == Holuby, mačky a delfíny
 
-Kým jedni hľadali pravdu v ľudskom tele, iní sa pozerali na zvieratá. Holuby nosili správy odpradávna, no na začiatku 20. storočia dostal nový nápad lekárnik Julius Neubronner z nemeckého Kronbergu pri Frankfurte. Holubmi si nechával nosiť recepty z blízkeho sanatória a posielal po nich lieky, a keď sa mu jeden holub v hmle stratil a vrátil sa o štyri týždne dobre vykŕmený, zaujímalo ho, kde bol. Zostrojil malý fotoaparát s časovačom, ktorý vážil niekoľko desiatok gramov a pripínal sa holubovi na hruď na hliníkovom pancieri. Holuba odviezol niekam do vzdialenosti až sto kilometrov, pustil ho, a kým letel domov, fotoaparát snímal krajinu pod ním. Patentový úrad jeho prihlášku najprv zamietol, pretože holub vraj taký náklad neunesie, a patent mu udelil až v decembri 1908, keď Neubronner predložil overené fotografie. Pruské ministerstvo vojny malo záujem a skúšku naplánovalo na manévre v auguste 1914, no vtedy sa začala skutočná vojna. Po nej ministerstvo Neubronnerovi oznámilo, že letecké snímkovanie holubmi nemá nijakú vojenskú hodnotu. Medzitým ho prekonali lietadlá.
+Kým jedni hľadali pravdu v ľudskom tele, iní sa pozerali na zvieratá. Holuby nosili správy odpradávna, no na začiatku 20. storočia dostal nový nápad lekárnik Julius Neubronner z nemeckého Kronbergu pri Frankfurte (obrázok~@fig:neubronner). Holubmi si nechával nosiť recepty z blízkeho sanatória a posielal po nich lieky, a keď sa mu jeden holub v hmle stratil a vrátil sa o štyri týždne dobre vykŕmený, zaujímalo ho, kde bol. Zostrojil malý fotoaparát s časovačom, ktorý vážil niekoľko desiatok gramov a pripínal sa holubovi na hruď na hliníkovom pancieri. Holuba odviezol niekam do vzdialenosti až sto kilometrov, pustil ho, a kým letel domov, fotoaparát snímal krajinu pod ním. Patentový úrad jeho prihlášku najprv zamietol, pretože holub vraj taký náklad neunesie, a patent mu udelil až v decembri 1908, keď Neubronner predložil overené fotografie. Pruské ministerstvo vojny malo záujem a skúšku naplánovalo na manévre v auguste 1914, no vtedy sa začala skutočná vojna. Po nej ministerstvo Neubronnerovi oznámilo, že letecké snímkovanie holubmi nemá nijakú vojenskú hodnotu. Medzitým ho prekonali lietadlá.
 
-CIA sa k myšlienke vrátila v 70. rokoch. V projekte s krycím názvom Tacana dala zostrojiť holubí fotoaparát na batériu a v polovici 70. rokov ho skúšala nad väznicou a nad námornými lodenicami vo Washingtone. Holuby mali fotografovať miesta v Sovietskom zväze, kam sa iné prostriedky nedostali. Dokumenty, ktoré CIA zverejnila v roku 2019, sa končia posúdením, či je to uskutočniteľné. Či holuby niekedy naozaj leteli nad Sovietskym zväzom, je stále tajné. Podľa tých istých dokumentov cvičila CIA aj havrana, ktorý vedel doniesť malý predmet na parapet okna budovy, kam sa človek nedostal, a vyzdvihnúť ho z neho.
+#figure(
+  placement: auto,
+  image("../obrazky/ch29/29-02-neubronner.jpg", width: 52%),
+  caption: [Julius Neubronner s holubom a jedným zo svojich fotoaparátov, 1914. Foto: Agence Rol, voľné dielo],
+) <fig:neubronner>
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch29/29-04-neubronner-snimky.jpg", width: 100%),
+  caption: [Snímky, ktoré nafotili Neubronnerove holuby (na okraji prvého záberu vidno konce krídel), a vpravo holuby s fotoaparátmi. Foto: Julius Neubronner, voľné dielo],
+) <fig:neubronner-snimky>
+
+CIA sa k myšlienke vrátila v 70. rokoch. V projekte s krycím názvom Tacana dala zostrojiť holubí fotoaparát na batériu (obrázok~@fig:holub-cia) a v polovici 70. rokov ho skúšala nad väznicou a nad námornými lodenicami vo Washingtone. Holuby mali fotografovať miesta v Sovietskom zväze, kam sa iné prostriedky nedostali. Dokumenty, ktoré CIA zverejnila v roku 2019, sa končia posúdením, či je to uskutočniteľné. Či holuby niekedy naozaj leteli nad Sovietskym zväzom, je stále tajné. Podľa tých istých dokumentov cvičila CIA aj havrana, ktorý vedel doniesť malý predmet na parapet okna budovy, kam sa človek nedostal, a vyzdvihnúť ho z neho.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch29/29-05-holub-cia.jpg", width: 45%),
+  caption: [Holubí fotoaparát CIA zo 70. rokov na vypchatom holubovi v múzeu CIA. Foto: CIA, voľné dielo],
+) <fig:holub-cia>
 
 #figure(
   placement: auto,

@@ -18,7 +18,15 @@ Rozhodnutia autora 2026-11-28: scéna A; Bourne; rámček o psychotronike; 6. po
 ## Napísaná 2026-11-28
 Podkapitoly (6): Deväť dní Franka Olsona · Špehovanie mysľou · Stroj na pravdu · Holuby, mačky a delfíny · Beluga z Petrohradu · Čo z toho zostalo.
 Prvky: scéna A (Deep Creek, končí Gottliebovým priznaním); karta osobnosti Gottlieb; Čo by ste usúdili (Price a žeriav pri Semipalatinsku 1974 – odpoveď: analytik CIA pokus vyhodnotil ako neúspešný); Medzitým u nás (psychotronika: konferencia 1973, Pavlita a „Mefisto“, jasnovidec „Marion“ a prípad Charlesa Jordana); karta prístroja detektor lži + schéma (ch29-schemy.typ); mýtus (mačku zrazil taxík); kniha Ludlum (The Bourne Identity); Na cestách; Na zamyslenie (pokusy bez vedomia); zhrnutie.
-Mená: Rejdák len ako organizátor konferencie (nie ako agent „Homér“ – spolupracovník ŠtB); jasnovidec len krycím menom „Marion“; Robert Pavlita menovaný (verejne známy vynálezca, o ktorom písala DIA; na ministerstve vnútra pod krycím menom „Mefisto“) – **na potvrdenie autorom**.
+Mená: Rejdák len ako organizátor konferencie (nie ako agent „Homér“ – spolupracovník ŠtB); jasnovidec len krycím menom „Marion“; Robert Pavlita menovaný – autor potvrdil 2026-11-28.
 Olsonova smrť: len úradné závery a pochybnosti (exhumácia 1994, prokuratúra 1996, rozsudok 2013); nerozhodovať.
 Most von: Gottliebov jed pre Lumumbu → dáždnik, čaj, kľučka (kap. 30).
 Fotky z Commons navrhnuté autorovi: Julius Neubronner with pigeon and camera 1914 cropped.jpg; Pigeon photographers and aerial photographs.jpg; Pigeon Camera - Flickr - The Central Intelligence Agency.jpg; John Larson in 1921.jpg alebo Lie detector test.jpg; Leonarde Keeler 1937.jpg; NMMP dolphin with locator.jpeg; Hvaldimir 7209.jpg (licenciu overiť); Mkultra-lsd-doc.jpg.
+
+## Fotky od autora (2026-11-28)
+- 29-01-mkultra-dokument.jpg – Commons „Mkultra-lsd-doc.jpg“ (memorandum 9. 6. 1953, podprojekt 8), voľné dielo.
+- 29-02-neubronner.jpg – „Julius Neubronner with pigeon and camera 1914 cropped.jpg“, Agence Rol, voľné dielo.
+- 29-03-detektor.jpg – „Lie detector test.jpg“, Ed Westcott, voľné dielo.
+- 29-04-neubronner-snimky.jpg – „Pigeon photographers and aerial photographs.jpg“, Julius Neubronner, voľné dielo.
+- 29-05-holub-cia.jpg – „Pigeon Camera - Flickr - The Central Intelligence Agency.jpg“, CIA, voľné dielo.
+- Čakajú: „NMMP dolphin with locator.jpeg“ (U.S. Navy, Brien Aho, voľné dielo), „Hvaldimir 7209.jpg“ (Ein Dahmer, CC BY-SA 4.0).
