@@ -12,7 +12,7 @@ Pramene: wiki-en-Nord_Stream_pipelines_sabotage (stiahnuté 2026-11-27); WebSear
 - Tlak v NS2 klesol zo 105 na 7 barov. Dánska stíhačka F-16 našla únik ~25 km JV od Dueodde (Bornholm). Štyri úniky (dva v dánskej, dva vo švédskej výhradnej ekonomickej zóne, mimo výsostných vôd), poškodené 3 zo 4 rúr (NS2 linka B celá).
 - Bublina na hladine do ~1 km v priemere. Dánsko a Švédsko OSN (30. 9.): najmenej dve detonácie, „niekoľko stoviek kíl“ výbušniny (odhad, neskôr sporný).
 - 18. 11. 2022 švédska bezpečnostná služba: stopy výbušnín, „hrubá sabotáž“. Švédsko: dva krátery 3 – 5 m hlboké, 248 m od seba; chýbalo ~50 m rúry (Expressen).
-- Metán: ~150 000 t – najväčší jednorazový únik metánu, aký bol zaznamenaný (takmer toľko, koľko za celý rok vypustia všetky ostatné zdroje metánu vo Švédsku – wiki). Ceny plynu v Európe 27. 9. +12 %.
+- Metán: prvé odhady ~150 000 t (75 – 230 kt); merania 2025 (Harris a kol., Nature; ESA, Univ. Leeds) 465 ± 20 kt – najväčší jednorazový únik metánu, aký bol zaznamenaný (takmer toľko, koľko za celý rok vypustia všetky ostatné zdroje metánu vo Švédsku – wiki). Ceny plynu v Európe 27. 9. +12 %.
 - Medzinárodné vyšetrovanie OSN (návrh Ruska) neprešlo: 3 hlasy za z 15 (27. 3. 2023: Rusko, Čína, Brazília; 12 sa zdržalo).
 
 ## Vyšetrovania

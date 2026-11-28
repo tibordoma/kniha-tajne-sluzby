@@ -29,7 +29,7 @@ Pramene: wiki-en-SOSUS, wiki-en-SOFAR_channel, wiki-en-Toshiba–Kongsberg_scand
 - 12/1982 – 1984 Toshiba Machine (cez Wako Trading, firma Itočú) dodala ZSSR 8 frézok s deväťosovým riadením (zakázané COCOM), s falošnou licenciou na „vertikálny sústruh“; nórsky Kongsberg dodal riadiace systémy.
 - Koniec 1986 udal informátor z Wako; Pentagón: frézky pomohli stíšiť skrutky sovietskych ponoriek. 30. 4. 1987 prehliadka, 27. 5. zatknutí dvaja manažéri; 22. 3. 1988 Tokio – pokuta 2 mil. jenov, podmienky 10 mesiacov a 1 rok. Odstúpili predseda a prezident Toshiby.
 - Kongresmani rozbíjali pred Kapitolom/Bielym domom kazetové prehrávače Toshiba kladivami. Kongresman Duncan Hunter: dosah detekcie klesol o 50 %, treba 30 mld. $ na 30 ponoriek (politické tvrdenie).
-- 6/1988 minister Tamura sa ospravedlnil Weinbergerovi.
+- Leto 1987 (stretnutie 15. 7. 1987, Reaganova knižnica) minister MITI Tamura sa ospravedlnil Weinbergerovi; „6/1988“ z wiki-en je anachronizmus (kontrola Časti V, F-16).
 
 ## Hon na Červený október
 - Tom Clancy, debut, 1. 10. 1984, Naval Institute Press; Reagan ho chválil. Ponorka triedy Tajfún s tichým „húsenicovým“ pohonom; sonarista na USS Dallas. Film 2. 3. 1990 (réžia John McTiernan; Sean Connery, Alec Baldwin); Oscar za strih zvuku (63. ročník), nominácie za zvuk a strih. Kniha opisuje aj kanál SOFAR.

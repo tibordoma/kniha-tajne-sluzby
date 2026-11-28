@@ -293,3 +293,8 @@
 - 2026-11-28 kap. 31 a 32: plány schválené, AI 31-10, 31-11, 32-10, 32-11 od autora; Gorila – pravidlá menovania.
 - 2026-11-28 kap. 31 napísaná (Únos do Hainburgu): rešerš ([[pripady/unos-kovac-1995]], [[pripady/remias-1996]], [[organizacie/sis]], [[pojmy/amnestia-abolicia]]), mapa okolia Bratislavy (nový nástroj osm_region.py, výrezy openstreetmap.fr), Časť VI v main.typ; stav súdu k 28. 11. 2026.
 - 2026-11-28 kap. 31: štyri fotky od autora zaradené (Kováč, Hainburg, Lesná 1998, kríž Remiáš); autor upozornil na vynechanú kontrolu Časti V – čaká na pokyn.
+
+## [2026-11-28] kontrola | Časť V (kap. 22 – 30): 7 rolí (8 kontrolórov), opravy A
+- Kontrola sa spustila až po kap. 31 (vynechaná pripomienka; nové pravidlo v rozhodnutia.md). Limit API kontrolórov dvakrát prerušil, dobehli všetci. Správy wiki/kontroly/cast-5-*.md, prehľad [[kontroly/cast-5-prehlad]].
+- Opravy A v ch18, ch22 – ch30 (asi 300 jazykových, fakty T-1, T-2/F-17, F-8, F-16, T-8 a ďalšie, objektivita, karty za odhalením, mosty bez ozveny), mapy 23.1 – 30.1 pregenerované (písmo ≥ 7 pt, orez), styl.typ (Na zamyslenie nedeliteľné, slovník, delenie), kredity, main.typ bez počítadiel, wiki (polygraf, sosus, corona, stargate, ivy-bells, nord-stream). Kniha 517 strán, bez varovaní.
+- Body B (B1 – B11) čakajú na autora.

@@ -17,6 +17,6 @@ Pramene: wiki-en-Operation_Ivy_Bells, wiki-en-Ronald_Pelton, wiki-en-USS_Halibut
 - 1980 a 1983 Viedeň, rezidencia sovietskeho veľvyslanca, výsluchy až 8 h denne (Anatolij Slavnov).
 - Odmena ~35 000 – 37 000 $; za Ivy Bells vraj 5 000 $.
 - 1981 satelity ukázali sovietske lode vrátane záchrannej nad miestom odpočúvadla; Parche ho nenašla – Sovieti ho vzali. Zariadenie bolo (stav 1999) vystavené v Múzeu Veľkej vlasteneckej vojny v Moskve (wiki Ivy Bells, ref. Campbell 1999).
-- Júl 1985 Jurčenko prebehol, spomenul ryšavého bývalého analytika NSA → FBI prešla spisy ryšavých analytikov, spoznala hlas z nahrávky. Sledovanie od októbra 1985 nič nenašlo → konfrontácia, prehrali mu nahrávku; priznal, že odpovedal na otázky za 35 000 $. Zatknutý koncom roka 1985 (presný dátum neoverený).
+- 1. 8. 1985 Jurčenko prebehol, spomenul ryšavého bývalého analytika NSA → FBI prešla spisy ryšavých analytikov, spoznala hlas z nahrávky. Sledovanie od októbra 1985 nič nenašlo → konfrontácia, prehrali mu nahrávku; priznal, že odpovedal na otázky za 35 000 $. Zatknutý koncom roka 1985 (presný dátum neoverený).
 - 1986 odsúdený za špionáž: tri doživotia súbežne + 10 rokov, pokuta 100 $. Prepustený 24. 11. 2015 (podmienečne; staré federálne pravidlá). Zomrel 2022 vo Frederick (Maryland).
 Kapitola: [[kapitoly/kap-28-pod-hladinou]]

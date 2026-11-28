@@ -8,6 +8,7 @@
 - [[osnova]] – štruktúra knihy (verzia 3, 38 kapitol, rozsah schválený).
 
 ## Kontroly
+- [[kontroly/cast-5-prehlad]] – zlúčený prehľad kontroly Časti V (kap. 22 – 30): opravy A urobené, body B1 – B11 čakajú; plné správy cast-5-fakty, -jazyk-a, -jazyk-b, -technika, -objektivita, -citatel, -struktura-sadzba, -schemy-mapy.
 - [[kontroly/cast-3-prehlad]] – zlúčený prehľad kontroly Časti III (kap. 9 – 13): opravy A aj B urobené; plné správy cast-3-fakty, -jazyk, -kryptologia, -objektivita, -citatel, -struktura-sadzba, -schemy-mapy.
 - [[kontroly/lint-2026-11-20]] – lint wiki Častí I – III pred kap. 14: opravené zastarané fakty a stavy, doplnené prepojenia.
 - [[kontroly/cast-2-prehlad]] – zlúčený prehľad kontroly Časti II a rozhodnutia autora.
