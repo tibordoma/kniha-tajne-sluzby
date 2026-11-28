@@ -290,3 +290,4 @@
 - 2026-11-28 kap. 30 napísaná: rešerš (Markov – premlčanie 2013, Stašinskij, laboratórium, Litvinenko – Owen 2016 a ESĽP 2021, Skripaľ a správa o Sturgessovej 12/2025, Kim Čong-nam, Navaľnyj – epibatidín 2/2026, Vrbětice – NCOZ 4/2024), stránky [[pripady/jedy-sluzieb]], [[pripady/vrbetice-2014]], mapa Londýna; delenie Berezovsk-; kniha 499 strán bez varovaní. Časť V hotová.
 - 2026-11-28 kap. 30: päť fotiek od autora zaradených (Stašinskij, Salisbury 2×, hrob Litvinenka, KLIA2); čaká nákres guľôčky.
 - 2026-11-28 osnova: Slovensko po roku 1989 rozdelené na kap. 31 a 32, ďalšie kapitoly posunuté (Čo príde = 40); kap. 30: nákres guľôčky.
+- 2026-11-28 kap. 31 a 32: plány schválené, AI 31-10, 31-11, 32-10, 32-11 od autora; Gorila – pravidlá menovania.
