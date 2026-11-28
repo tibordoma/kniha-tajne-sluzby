@@ -121,6 +121,9 @@
 #include "kapitoly/ch29.typ"      // Čudné projekty: MKUltra a Olson, Stargate, detektor lži, zvieratá, Hvaldimir, psychotronika
 #include "kapitoly/ch30.typ"      // Jedy: Markov, Stašinskij, Litvinenko, Skripaľ a Sturgessová, Kim Čong-nam, Navaľnyj, Vrbětice
 
+#part[Súčasnosť]
+#include "kapitoly/ch31.typ"      // Únos do Hainburgu: ŠtB → SIS, Lexa, Kováč ml., Fegyveres, Remiáš, amnestie a ich zrušenie
+
 #show: appendix
 
 = Slovník špióna
