@@ -1,0 +1,4 @@
+# Pramene ku kap. 34 (Hon na bin Ládina)
+- raw/pramene/wiki-en-*: Killing_of_Osama_bin_Laden, Abu_Ahmed_al-Kuwaiti, Osama_bin_Laden's_compound_in_Abbottabad, CIA_fake_vaccination_campaign_in_Pakistan, Abbottabad_Commission, Battle_of_Tora_Bora, Camp_Chapman_attack, Humam_Khalil_Abu-Mulal_al-Balawi, Alec_Station, Khalid_al-Mihdhar, Phoenix_Memo, Bin_Ladin_Determined_To_Strike_in_US, 9_11_Commission_Report, Senate_Intelligence_Committee_report_on_CIA_torture, Zero_Dark_Thirty, Mohamed_Atta's_alleged_Prague_connection.
+- WebSearch 2026-11-28: tweety Sohaiba Athara (NPR, NBC News, Maclean's, CBC, TechCrunch).
+- Obrázky: 34-02 PDB (PD, Biely dom), 34-03 Situation Room (Pete Souza, PD), 34-04 letecký záber CIA (PD), 34-05 dom 4. 5. 2011 (Sajjad Ali Qureshi, CC BY-SA 2.0); mapa nastroje/mapa_ch34_afpak.py.
