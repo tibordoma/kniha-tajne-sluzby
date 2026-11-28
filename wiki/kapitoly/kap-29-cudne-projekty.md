@@ -1,6 +1,6 @@
 # Kapitola 29 – Čudné projekty: MKUltra, Stargate, detektor lži a zvieratá v službách
 
-**Stav:** plán schválený 2026-11-28, rešerš.
+**Stav:** napísaná 2026-11-28, čaká na posúdenie autora.
 **Súbor:** typst/kapitoly/ch29.typ
 **Časť:** V – Remeslo a technika.
 **Typ / etalón:** zmiešaný → kap. 7 (dokumentárny príbeh) a kap. 26 (technika).
@@ -14,3 +14,11 @@ Podkapitoly (6): 1. Deväť dní Franka Olsona (MKUltra, Artichoke, Midnight Cli
 Prvky: karta osobnosti Gottlieb; karta prístroja detektor lži + vlastná schéma; Čo by ste usúdili (Price a žeriav – ako overiť videnie na diaľku); mýtus (mačku zrazil taxík); kniha-box Ludlum – Bourne; Medzitým u nás – československá psychotronika (Praha 1973, overiť ŠtB); Na cestách; Na zamyslenie (pokusy na nevedomých ľuďoch); zhrnutie.
 AI (dodané 2026-11-28): 29-10 Olson na chate (na obrázku 9 mužov – overiť počet), 29-11 videnie na diaľku (vojenská čiapka, kresba žeriavu), 29-12 akustická mačka (v pozadí Kapitol – v skutočnosti pri sovietskom objekte, uviesť v popiske).
 Rozhodnutia autora 2026-11-28: scéna A; Bourne; rámček o psychotronike; 6. podkapitola ostáva.
+
+## Napísaná 2026-11-28
+Podkapitoly (6): Deväť dní Franka Olsona · Špehovanie mysľou · Stroj na pravdu · Holuby, mačky a delfíny · Beluga z Petrohradu · Čo z toho zostalo.
+Prvky: scéna A (Deep Creek, končí Gottliebovým priznaním); karta osobnosti Gottlieb; Čo by ste usúdili (Price a žeriav pri Semipalatinsku 1974 – odpoveď: analytik CIA pokus vyhodnotil ako neúspešný); Medzitým u nás (psychotronika: konferencia 1973, Pavlita a „Mefisto“, jasnovidec „Marion“ a prípad Charlesa Jordana); karta prístroja detektor lži + schéma (ch29-schemy.typ); mýtus (mačku zrazil taxík); kniha Ludlum (The Bourne Identity); Na cestách; Na zamyslenie (pokusy bez vedomia); zhrnutie.
+Mená: Rejdák len ako organizátor konferencie (nie ako agent „Homér“ – spolupracovník ŠtB); jasnovidec len krycím menom „Marion“; Robert Pavlita menovaný (verejne známy vynálezca, o ktorom písala DIA; na ministerstve vnútra pod krycím menom „Mefisto“) – **na potvrdenie autorom**.
+Olsonova smrť: len úradné závery a pochybnosti (exhumácia 1994, prokuratúra 1996, rozsudok 2013); nerozhodovať.
+Most von: Gottliebov jed pre Lumumbu → dáždnik, čaj, kľučka (kap. 30).
+Fotky z Commons navrhnuté autorovi: Julius Neubronner with pigeon and camera 1914 cropped.jpg; Pigeon photographers and aerial photographs.jpg; Pigeon Camera - Flickr - The Central Intelligence Agency.jpg; John Larson in 1921.jpg alebo Lie detector test.jpg; Leonarde Keeler 1937.jpg; NMMP dolphin with locator.jpeg; Hvaldimir 7209.jpg (licenciu overiť); Mkultra-lsd-doc.jpg.

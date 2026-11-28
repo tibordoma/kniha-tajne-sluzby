@@ -118,6 +118,7 @@
 #include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
 #include "kapitoly/ch27.typ"      // Oči na oblohe: U-2, Powers, Corona, kubánska kríza, Javor
 #include "kapitoly/ch28.typ"      // Pod hladinou: SOSUS, K-129 a Azorian, Ivy Bells, Nord Stream, baltské káble
+#include "kapitoly/ch29.typ"      // Čudné projekty: MKUltra a Olson, Stargate, detektor lži, zvieratá, Hvaldimir, psychotronika
 
 #show: appendix
 
