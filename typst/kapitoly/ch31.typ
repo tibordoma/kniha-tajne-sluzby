@@ -45,7 +45,13 @@ Po rozdelení Československa zanikla aj federálna služba. Na Slovensku ju nah
 
 == Prezident proti premiérovi
 
-Michala Kováča zvolil parlament za prvého prezidenta samostatného Slovenska 15.~februára 1993. Navrhol ho predseda vlády Vladimír Mečiar a Kováč bol členom jeho Hnutia za demokratické Slovensko, no spojenectvo vydržalo krátko. Kováč odmietol vymenovať Mečiarovho blízkeho spolupracovníka Ivana Lexu za ministra privatizácie s tým, že nespĺňa predpoklady na túto funkciu a nemá jeho dôveru. V marci 1994 vystúpil v parlamente so správou o stave republiky a vyslovil v nej „vážne výhrady proti štýlu a etike politickej práce pána Mečiara“. O dva dni nato parlament Mečiarovi vyslovil nedôveru a jeho vláda padla. Na jeseň 1994 však Mečiarovo hnutie vyhralo predčasné voľby a Mečiar sa do čela vlády vrátil. Jeho ľudia potom prezidenta vyzvali, aby odstúpil, a Kováč odmietol.
+#figure(
+  placement: auto,
+  image("../obrazky/ch31/31-02-kovac.jpg", width: 38%),
+  caption: [Michal Kováč (1930 – 2016), prvý prezident Slovenskej republiky v rokoch 1993 – 1998, na podpísanej fotografii. Foto: Bodajozef, CC~BY-SA~3.0],
+) <fig:kovac>
+
+Michala Kováča (obrázok~@fig:kovac) zvolil parlament za prvého prezidenta samostatného Slovenska 15.~februára 1993. Navrhol ho predseda vlády Vladimír Mečiar a Kováč bol členom jeho Hnutia za demokratické Slovensko, no spojenectvo vydržalo krátko. Kováč odmietol vymenovať Mečiarovho blízkeho spolupracovníka Ivana Lexu za ministra privatizácie s tým, že nespĺňa predpoklady na túto funkciu a nemá jeho dôveru. V marci 1994 vystúpil v parlamente so správou o stave republiky a vyslovil v nej „vážne výhrady proti štýlu a etike politickej práce pána Mečiara“. O dva dni nato parlament Mečiarovi vyslovil nedôveru a jeho vláda padla. Na jeseň 1994 však Mečiarovo hnutie vyhralo predčasné voľby a Mečiar sa do čela vlády vrátil. Jeho ľudia potom prezidenta vyzvali, aby odstúpil, a Kováč odmietol.
 
 Ivan Lexa sa po voľbách stal predsedom parlamentného orgánu, ktorý mal kontrolovať činnosť SIS. Vo februári 1995 odišiel z funkcie riaditeľ Mitro a v marci vládna koalícia zmenila zákon tak, aby riaditeľa SIS vymenúvala vláda a prezident pri tom nemal čo povedať. Vláda potom 18.~apríla 1995 vymenovala za riaditeľa Lexu. Muž, ktorý mal tajnú službu v mene parlamentu kontrolovať, ju odteraz viedol. Riaditeľom kontrarozviedky a svojím námestníkom urobil Svěchotu.
 
@@ -67,7 +73,13 @@ Michal Kováč mladší podnikal a v novembri 1994 naňho vydala prokuratúra v 
 
 Ako sa únos odohral, opísalo policajné vyšetrovanie a obžaloba, ktorú prokurátor podal v novembri 2000. Súd ju dodnes neprejednal, a preto ide o zistenia vyšetrovateľov a tvrdenia obžaloby, nie o fakty potvrdené súdom. Pred domom Michala Kováča mladšieho vo Svätom Jure pri Bratislave podľa nej už niekoľko dní stála sledovacia dodávka SIS značky Mercedes a v okolí čakali v šiestich osobných autách ďalší sledovači. Akciu podľa obžaloby riadil Svěchota a jej priebeh kontroloval Lexa.
 
-Vo štvrtok 31.~augusta 1995 zablokovali Kováčovi mladšiemu cestu neďaleko Svätého Jura. Ôsmi muži ho vytiahli z auta, mierili naňho pištoľou, nasadili mu na hlavu vrece, dávali mu elektrické šoky a naliali doňho fľašu whisky. V bratislavskej Petržalke ho odovzdali druhej skupine a tá ho previezla do Rakúska. Nechali ho v jeho vlastnom mercedese pred policajnou stanicou v Hainburgu, podľa obžaloby v kufri, podľa policajného vyšetrovania na zadnom sedadle. Potom niekto zatelefonoval rakúskej polícii. Cieľom podľa vyšetrovania bolo zdiskreditovať prezidenta, ktorý bol v spore s premiérom: Rakúsko mohlo Kováča mladšieho vydať do Nemecka a prezident by sa stal otcom obžalovaného z podvodu.
+Vo štvrtok 31.~augusta 1995 zablokovali Kováčovi mladšiemu cestu neďaleko Svätého Jura. Ôsmi muži ho vytiahli z auta, mierili naňho pištoľou, nasadili mu na hlavu vrece, dávali mu elektrické šoky a naliali doňho fľašu whisky. V bratislavskej Petržalke ho odovzdali druhej skupine a tá ho previezla do Rakúska. Nechali ho v jeho vlastnom mercedese pred policajnou stanicou v Hainburgu (obrázok~@fig:hainburg), podľa obžaloby v kufri, podľa policajného vyšetrovania na zadnom sedadle. Potom niekto zatelefonoval rakúskej polícii. Cieľom podľa vyšetrovania bolo zdiskreditovať prezidenta, ktorý bol v spore s premiérom: Rakúsko mohlo Kováča mladšieho vydať do Nemecka a prezident by sa stal otcom obžalovaného z podvodu.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch31/31-03-hainburg.jpg", width: 100%),
+  caption: [Hlavné námestie v Hainburgu an der Donau, malom meste na Dunaji neďaleko slovenských hraníc. Foto: Karl Gruber, CC~BY-SA~4.0],
+) <fig:hainburg>
 
 Rakúske úrady vzali Kováča mladšieho 1.~septembra do väzby vo Viedni a začali konanie o jeho vydaní, no ďalej sa veci nevyvíjali tak, ako únoscovia čakali. Mečiarova vláda o jeho návrat do vlasti nežiadala. Premiér tvrdil, že na to Slovensko nemá právny dôvod, pretože vydanie možno žiadať len pri podozrivom z trestného činu, a Ústavný súd mu v tomto bode neskôr dal za pravdu. Začiatkom októbra prepustili Kováča mladšieho na kauciu jeden milión šilingov s podmienkou, že neopustí Rakúsko. Vo februári 1996 rozhodol Vrchný krajinský súd vo Viedni, že ho Nemecku nevydá, pretože sa do Rakúska nedostal dobrovoľne, ale trestným činom, a únos porušil Európsky dohovor o ľudských právach. Slovenské ministerstvo zahraničných vecí proti rozsudku podalo protestnú nótu. Kováč mladší sa vrátil domov po 176~dňoch.
 
@@ -97,7 +109,13 @@ Vyšetrovateľ v takej situácii vie, kde je pravda, a nemôže sa k nej dostať
 
 Fegyveres sa skrýval v cudzine a so Slovenskom ho spájal jeho priateľ Róbert Remiáš, dvadsaťpäťročný bývalý policajt. V marci 1996 sa Remiáš sťažoval vyšetrovateľovi, že ho sledujú, a nadiktoval mu typy a evidenčné čísla áut. Ukázalo sa, že patrili jednej z bratislavských zločineckých skupín.
 
-V pondelok 29.~apríla 1996 o 22.15~h vybuchlo Remiášovo BMW na križovatke Karloveskej a Botanickej ulice v Bratislave. Auto začalo horieť a Remiáš v plameňoch zomrel. Prvé policajné správy tvrdili, že príčinou bol plynový pohon, na ktorý bolo auto upravené. Až 5.~septembra 1996 oznámil vyšetrovateľ, že výbuch spôsobila nastražená nálož. Na mieste, kde Remiáš zomrel, stojí od roku 1996 šesťmetrový kríž.
+V pondelok 29.~apríla 1996 o 22.15~h vybuchlo Remiášovo BMW na križovatke Karloveskej a Botanickej ulice v Bratislave. Auto začalo horieť a Remiáš v plameňoch zomrel. Prvé policajné správy tvrdili, že príčinou bol plynový pohon, na ktorý bolo auto upravené. Až 5.~septembra 1996 oznámil vyšetrovateľ, že výbuch spôsobila nastražená nálož. Na mieste, kde Remiáš zomrel, stojí od roku 1996 šesťmetrový kríž (obrázok~@fig:kriz).
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch31/31-05-kriz-remias.jpg", width: 55%),
+  caption: [Kríž na Karloveskej ulici v Bratislave, kde 29.~apríla 1996 zahynul Róbert Remiáš. Foto: Bratislavcan85, CC~BY-SA~3.0],
+) <fig:kriz>
 
 V roku 1999 obvinila polícia dvoch údajných vykonávateľov a od decembra 2002 stíhala aj Lexu, ktorý si podľa obvinenia vraždu objednal u bossa bratislavského podsvetia Miroslava Sýkoru. Sýkoru zastrelili vo februári 1997 pred hotelom Holiday Inn v Bratislave. Kľúčový svedok z podsvetia výpoveď odvolal a jeden z obvinených bol, ako sa ukázalo pri pitve jeho tela, mŕtvy už od leta 1997. V septembri 2006 krajská prokuratúra stíhanie vykonávateľov aj Lexu zastavila. Mečiar vtedy v parlamente vyhlásil, že „skutok sa nestal“. V roku 2016 polícia v stíhaní znova pokračovala, no ani k 30.~výročiu Remiášovej smrti v apríli 2026 prípad objasnený nebol.
 
@@ -109,7 +127,13 @@ Prezidentovi Kováčovi sa skončilo funkčné obdobie 2.~marca 1998. Parlament 
   Amnestia je hromadné odpustenie trestu alebo zastavenie stíhania pre celú skupinu činov, ktoré vyhlasuje hlava štátu. Najčastejšie sa vyhlasuje pri významných výročiach a odpúšťa tresty za menšie činy. Mečiarove amnestie boli zvláštneho druhu. Neodpúšťali trest odsúdeným, ale prikazovali nevyšetrovať a nesúdiť, a právnici tomu hovoria abolícia. Páchateľ, na ktorého sa abolícia vzťahuje, nie je odsúdený ani oslobodený a jeho čin sa nikdy nedostane pred súd.
 ]
 
-Vo voľbách na jeseň 1998 Mečiarovo hnutie síce zvíťazilo, no vládu zostavila opozícia. Nový premiér Mikuláš Dzurinda, ktorý mal tiež časť prezidentských právomocí, sa v decembri 1998 pokúsil amnestie zrušiť, no Ústavný súd v júni 1999 rozhodol, že to nie je možné. Polícia napriek tomu vyšetrovala ďalej. Lexa po voľbách zasadol do parlamentu namiesto Mečiara, ktorý sa mandátu vzdal, a v apríli 1999 ho poslanci zbavili imunity. Svěchota bol vo väzbe od februára a 13.~apríla 1999 polícii priznal, že únos zorganizovala a spáchala SIS. V novembri 2000 podal prokurátor obžalobu na Lexu a ďalších dvanásť ľudí. Súdy však stíhanie pre amnestiu zastavili a v decembri 2002 to potvrdil aj Najvyšší súd. Svěchota zomrel v roku 2004.
+#figure(
+  placement: auto,
+  image("../obrazky/ch31/31-04-lesna-kniha.jpg", width: 80%),
+  caption: [Uvedenie knihy Ľuby Lesnej o únose v októbri 1998. Zľava bývalý prezident Michal Kováč, bývalý minister kultúry Ladislav Snopko, autorka Ľuba Lesná a Marián Balázs. Foto: Pavol Demeš, CC~BY-SA~3.0],
+) <fig:lesna>
+
+Vo voľbách na jeseň 1998 Mečiarovo hnutie síce zvíťazilo, no vládu zostavila opozícia. Mesiac po voľbách vydala novinárka Ľuba Lesná knihu _Únos prezidentovho syna alebo Krátke dejiny tajnej služby_ a na jej uvedení hovoril aj bývalý prezident Kováč (obrázok~@fig:lesna). Lesná za ňu v roku 1999 dostala Cenu Egona Erwina Kischa za literatúru faktu, pomenovanú po reportérovi, ktorý v roku 1913 vyniesol na svetlo Redlovu zradu (kapitola~7). Nový premiér Mikuláš Dzurinda, ktorý mal tiež časť prezidentských právomocí, sa v decembri 1998 pokúsil amnestie zrušiť, no Ústavný súd v júni 1999 rozhodol, že to nie je možné. Polícia napriek tomu vyšetrovala ďalej. Lexa po voľbách zasadol do parlamentu namiesto Mečiara, ktorý sa mandátu vzdal, a v apríli 1999 ho poslanci zbavili imunity. Svěchota bol vo väzbe od februára a 13.~apríla 1999 polícii priznal, že únos zorganizovala a spáchala SIS. V novembri 2000 podal prokurátor obžalobu na Lexu a ďalších dvanásť ľudí. Súdy však stíhanie pre amnestiu zastavili a v decembri 2002 to potvrdil aj Najvyšší súd. Svěchota zomrel v roku 2004.
 
 Pokusy o zrušenie amnestií sa v parlamente opakovali celé roky a sedem z nich neprešlo. Zmenu priniesol až rok 2017. V marci prišiel do kín film _Únos_ a o amnestiách sa znova hovorilo všade. Petíciu za ich zrušenie podpísalo vyše sedemdesiatšesťtisíc ľudí. Parlament 30.~marca 2017 zmenil ústavu tak, aby mohol amnestiu zrušiť, a 5.~apríla Mečiarove amnestie zrušil. Za zrušenie hlasovalo 129 zo 144 prítomných poslancov. Ústavný súd 31.~mája 2017 rozhodol, že parlament konal v súlade s ústavou. Podľa jeho nálezu sa Mečiar pri udelení amnestie neriadil požiadavkou zdržanlivosti, naopak, „je očividné, že ju zneužil“. Na protikorupčnom pochode o dva týždne neskôr niesli študenti heslo „Skutok sa stal“, ktorým odpovedali na Mečiarove slová z roku 2006. Polícia sa v lete 2017 zaoberala aj Mečiarom, no stíhanie za udelenie amnestií nezačala, pretože podľa nej bol čin premlčaný.
 

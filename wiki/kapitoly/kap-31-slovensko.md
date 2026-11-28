@@ -14,7 +14,7 @@ AI (2026-11-28): 31-10 Hainburg (Gendarmerie, auto, žandár s baterkou – over
 **Podkapitoly:** Zo Štátnej bezpečnosti do novej služby · Prezident proti premiérovi · Dodávka vo Svätom Jure · Traja vyšetrovatelia · Výbuch na Karloveskej · Amnestia · Kto stráži strážcov.
 **Rámčeky:** karta osobnosti Ivan Lexa; Čo by ste usúdili (vyšetrovateľ a mlčanlivosť); Z prameňa (Mitrova správa 12. 2. 1999); Mýtus „samoúnos“; pojem abolícia; film Únos (2017); Na cestách; Na zamyslenie; zhrnutie.
 **Obrázky:** mapa 31-01 (nastroje/mapa_ch31_unos.py, podklad raw/mapy/osm/bratislava-okolie z openstreetmap.fr – nastroje/osm_region.py); AI 31-10 (popis: v skutočnosti popoludní, Mercedes 190 D), AI 31-11.
-**Fotky navrhnuté autorovi:** Michal Kováč (Commons „Michal Kováč.jpg“), Hainburg (Hauptplatz), kríž na Karloveskej, Remiáš (en-wiki Robert_Remias.JPG – licencia?), uvedenie knihy Ľ. Lesnej (Commons).
+**Fotky (od autora 2026-11-28):** 31-02 Michal Kováč (Bodajozef, CC BY-SA 3.0), 31-03 Hainburg Hauptplatz (Karl Gruber, CC BY-SA 4.0), 31-04 uvedenie knihy Ľ. Lesnej 10/1998 – Kováč, Snopko, Lesná, Balázs (Pavol Demeš, CC BY-SA 3.0), 31-05 kríž na Karloveskej (Commons „Robert_Remias.JPG“, Bratislavcan85, CC BY-SA 3.0). Do textu pribudla kniha Lesnej a Kischova cena (odkaz na kap. 7).
 **Pramene:** [[pripady/unos-kovac-1995]], [[pripady/remias-1996]], [[organizacie/sis]], [[pojmy/amnestia-abolicia]].
 **Stav súdu k 28. 11. 2026:** senát Mestského súdu Bratislava I (október 2025), pojednávanie neurčené; SME 8/2026: Lexa pred súdom nestál. Pred vydaním overiť znova.
 **Most von:** Gorila (únik v decembri 2011, záznamy SIS 2005 – 2006) → kap. 32.

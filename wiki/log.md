@@ -292,3 +292,4 @@
 - 2026-11-28 osnova: Slovensko po roku 1989 rozdelené na kap. 31 a 32, ďalšie kapitoly posunuté (Čo príde = 40); kap. 30: nákres guľôčky.
 - 2026-11-28 kap. 31 a 32: plány schválené, AI 31-10, 31-11, 32-10, 32-11 od autora; Gorila – pravidlá menovania.
 - 2026-11-28 kap. 31 napísaná (Únos do Hainburgu): rešerš ([[pripady/unos-kovac-1995]], [[pripady/remias-1996]], [[organizacie/sis]], [[pojmy/amnestia-abolicia]]), mapa okolia Bratislavy (nový nástroj osm_region.py, výrezy openstreetmap.fr), Časť VI v main.typ; stav súdu k 28. 11. 2026.
+- 2026-11-28 kap. 31: štyri fotky od autora zaradené (Kováč, Hainburg, Lesná 1998, kríž Remiáš); autor upozornil na vynechanú kontrolu Časti V – čaká na pokyn.
