@@ -127,6 +127,8 @@
 #include "kapitoly/ch37.typ"      // Kybernetické zbrane: Stuxnet a S7, Shamoon, Shadow Brokers a WannaCry, Sandworm, NotPetya, Viasat, Colonial Pipeline, kataster
 #include "kapitoly/ch38.typ"      // Tajomstvá na očiach: Higgins a Bellingcat, FBIS, Buk a MH17, chronolokácia, Petrov a Boširov, sledovatelia Navaľného, Grozev
 #include "kapitoly/ch39.typ"      // Ukrajina: vojna rozviedok – Burns a zverejnené varovania, Hostomeľ a 5. oddelenie FSB, Makijivka, Pavučina, sabotáže v Európe, Voice of Europe
+#include "kapitoly/ch40.typ"      // Čo príde: deepfake (Arup, Zelenskyj, Rubio, KĽDR), Maven, LAMEHUG, GTG-1002, Big Sleep, Mission: Impossible, kvantový zlom, koniec legiend
+#include "kapitoly/epilog.typ"    // Epilóg: Dvaja beduíni (nečíslovaný)
 
 #show: appendix
 
