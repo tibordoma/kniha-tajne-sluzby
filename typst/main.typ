@@ -123,6 +123,7 @@
 #include "kapitoly/ch33.typ"      // Veľké uši: Klein a miestnosť 641A, UKUSA a Päť očí, Echelon, Snowden, metadáta
 #include "kapitoly/ch34.typ"      // Hon na bin Ládina: varovania pred 11. septembrom, Tora Bora, kuriér, Chóst, Abbottábád, Atta v Prahe
 #include "kapitoly/ch35.typ"      // Nový protivník: Sü a GE Aviation, Larry Chin, sieť CIA v Číne, Aurora, 61398, OPM, Equifax, balón, tajfúny
+#include "kapitoly/ch36.typ"      // Špión vo vrecku: Mansúr a Pegasus, zero-click, Projekt Pegasus, Maďarsko a Poľsko, poloha a Strava, EncroChat, Sky ECC, Anom
 
 #show: appendix
 
