@@ -26,7 +26,13 @@ V tejto kapitole sa pozrieme, čo všetko o nás prezrádza telefón, ktorý nos
 
 Firmu NSO Group založili v roku 2010 traja Izraelčania a prvú verziu Pegasu mala hotovú o rok neskôr. Takmer všetci jej výskumníci prišli z izraelskej vojenskej rozviedky. Program predáva len vládam a len so súhlasom izraelského ministerstva obrany, ktoré ho pokladá za vojenský vývozný tovar. Podľa firmy slúži na boj proti terorizmu a zločinu a jej zmluvy zakazujú použiť ho na čokoľvek iné. Mansúr nebol ani terorista, ani zločinec.
 
-Za to, že na odkaz neklikol, ho to nezachránilo. V marci 2017 ho emirátska polícia zatkla doma v Adžmáne a v máji 2018 ho súd v Abú Zabí odsúdil na desať rokov väzenia za to, čo písal na sociálnych sieťach. Najvyšší súd trest v decembri potvrdil. Jeho príbeh však zmenil, čo svet vie o odpočúvaní telefónov. Ukázal, že nie je nutné vkladať plošticu do steny ani napojiť sa na vedenie, ako sme to videli pri erbe v Spaso House a v budove AT&T. Stačí, aby človek, ktorého chcú sledovať, raz klikol.
+To, že na odkaz neklikol, ho nezachránilo. V marci 2017 ho emirátska polícia zatkla doma v Adžmáne a v máji 2018 ho súd v Abú Zabí odsúdil na desať rokov väzenia za to, čo písal na sociálnych sieťach. Najvyšší súd trest v decembri potvrdil. Jeho príbeh však zmenil, čo svet vie o odpočúvaní telefónov. Ukázal, že nie je nutné vkladať plošticu do steny ani napojiť sa na vedenie, ako sme to videli pri erbe v Spaso House a v budove AT&T. Stačí, aby človek, ktorého chcú sledovať, raz klikol (obrázok~@fig:mansur).
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch36/36-01-mansur.png", width: 45%),
+  caption: [Ahmed Mansúr na kresbe, ktorú zverejnila americká organizácia Electronic Frontier Foundation počas kampane za jeho prepustenie. Kresba: EFF, CC~BY~3.0],
+) <fig:mansur>
 
 #karta-pristroja(
   [Pegasus],
@@ -72,6 +78,12 @@ Telefón nemusí nikto napadnúť, aby prezradil, kde jeho majiteľ je. Robí to
 #ako-to-funguje[
   Telefón zisťuje polohu viacerými spôsobmi naraz (obrázok~@fig:poloha). Operátor vie, ku ktorému vysielaču sa telefón hlási a ako silno ho počuje, a z viacerých vysielačov dokáže polohu určiť v meste na stovky metrov, na vidieku na kilometre. Satelity GPS posielajú presný čas a telefón z rozdielov v čase príchodu signálov vypočíta vlastnú polohu na niekoľko metrov. Zapnutá Wi-Fi zachytáva názvy a adresy okolitých sietí, a keďže ich polohy majú firmy v databázach, telefón vie, kde je, aj v budove, kam satelity nevidia. Polícia a tajné služby majú navyše falošné vysielače, známe ako IMSI catcher alebo podľa jedného výrobku Stingray. Zariadenie v aute alebo v lietadle sa tvári ako vysielač operátora a vysiela silnejšie ako skutočný. Telefóny v okolí sa k nemu samy prihlásia a prezradia svoje identifikačné čísla, a niektoré zariadenia dokážu odpočúvať aj hovory.
 ]
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch36/36-02-stingray.png", width: 80%),
+  caption: [Falošný vysielač v aute: telefóny v okolí sa namiesto k skutočnému vysielaču operátora pripoja k nemu a ich spojenie ide cez zariadenie v aute. Kresba: EFF, CC~BY~3.0],
+) <fig:stingray>
 
 #figure(
   context scale(118%, reflow: true, schema-poloha(states.colors.get().primary)),

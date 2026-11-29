@@ -1,6 +1,6 @@
 # Kapitola 36 – Špión vo vrecku: telefón, poloha a Pegasus
 
-**Stav:** napísaná 2026-11-29; čakajú 2 fotky od autora (Commons blokuje), potom poslať.
+**Stav:** napísaná 2026-11-29, poslaná autorovi; čaká na verdikt.
 **Súbor:** typst/kapitoly/ch36.typ
 **Časť:** VI – Súčasnosť.
 **Typ / etalón:** dokumentárny príbeh → kap. 7, technické pasáže → kap. 26.
