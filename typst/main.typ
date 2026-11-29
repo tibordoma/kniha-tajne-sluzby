@@ -122,6 +122,7 @@
 #include "kapitoly/ch32.typ"      // Gorila, únos Trinh Xuan Thanha cez Bratislavu, Krasikov a vízum, Garbár, SIS 2016 – 2026
 #include "kapitoly/ch33.typ"      // Veľké uši: Klein a miestnosť 641A, UKUSA a Päť očí, Echelon, Snowden, metadáta
 #include "kapitoly/ch34.typ"      // Hon na bin Ládina: varovania pred 11. septembrom, Tora Bora, kuriér, Chóst, Abbottábád, Atta v Prahe
+#include "kapitoly/ch35.typ"      // Nový protivník: Sü a GE Aviation, Larry Chin, sieť CIA v Číne, Aurora, 61398, OPM, Equifax, balón, tajfúny
 
 #show: appendix
 

@@ -1,0 +1,4 @@
+# Pramene ku kap. 35 (Čína)
+- raw/pramene/wiki-en-*: 2023_Chinese_balloon_incident, Operation_Aurora, PLA_Unit_61398, Office_of_Personnel_Management_data_breach, Equifax_data_breach, Ministry_of_State_Security_(China), Larry_Wu-tai_Chin, 2010–2012_killing_of_CIA_sources_in_China, Volt_Typhoon, Salt_Typhoon, Chinese_police_overseas_service_stations, Chinese_espionage_in_the_United_States, List_of_Chinese_spy_cases_in_the_United_States, Katrina_Leung; wiki-cs-NÚKIB.
+- Súdne: USA v. Yanjun Xu, 6. obvod, 30. 8. 2024 (findlaw) – fakty o verbovaní a zatknutí.
+- WebSearch 2026-11-29: DOJ/CBS/NBC/ClearanceJobs (Sü); Mattis (Studies in Intelligence 2011, 2012; Axios); ČT24, Echo24 (NÚKIB 2018, Babiš); Euronews 8. 12. 2022 (Praha – stanice zatvorené); Startitup/Denník N (Bratislava); NÚKIB, The Record, Radio Prague (APT31, 28. 5. 2025); TASR 23. 1. 2026 (nepoužité).
