@@ -1,0 +1,127 @@
+{{short description|Modular computer virus}}
+{{for-multi|the apostle of Jesus|Shamoon al-Safa|the actor|Shamoon Abbasi}}
+'''Shamoon'''{{efn|"Shamoon" is part of a directory string found in the virus' Wiper component.}} ({{langx|fa|شمعون}}), also known as W32.DistTrack,<ref name="ICS-CERT2017" /> is a modular [[computer virus]] that was discovered in 2012, targeting then-recent 32-bit [[architecture of Windows NT|NT kernel]] versions of [[Microsoft Windows]]. The virus was notable due to the destructive nature of the attack and the cost of recovery. Shamoon can spread from an infected machine to [[computer data storage#Network connectivity|other computers on the network]]. Once a system is infected, the virus continues to compile a list of files from specific locations on the system, upload them to the attacker, and erase them. Finally the virus overwrites the [[master boot record]] of the infected computer, making it unusable.<ref name="SSRAug2012" /><ref name="Pagliery2015" />
+
+The virus was used for [[cyberwarfare]]<ref name="Thompson2012"/> against national oil companies including Saudi Arabia's [[Saudi Aramco]] and Qatar's [[RasGas]].<ref name="Sandle2012"/><ref name="SSRAug2012"/><ref name="BBCAug17"/> A group named "Cutting Sword of Justice" claimed responsibility for an attack on 30,000 Saudi Aramco workstations, causing the company to spend more than a week restoring their services.<ref name="PerlrothOct2012"/> The group later indicated that the Shamoon virus had been used in the attack.<ref name="Mills2012"/> Computer systems at RasGas were also knocked offline by an unidentified computer virus, with some security experts attributing the damage to Shamoon.<ref name="BBCAug31"/> It was later described as the "biggest hack in history".<ref name="Pagliery2015"/>
+
+[[NortonLifeLock|Symantec]], [[Kaspersky Lab]],<ref name="GReAT2012"/> and [[Seculert]] announced discovery of the malware on 16 August 2012.<ref name="SSRAug2012"/><ref name="Seculert2012"/> Kaspersky Lab and Seculert found similarities between Shamoon and the [[Flame (malware)|Flame]] malware.<ref name="GReAT2012"/><ref name="Seculert2012"/> Shamoon made a surprise comeback in November 2016,<ref name="SSRNov2016"/> January 2017,<ref name="Reuters2017"/> and December 2018.<ref name="Reuters2018"/>
+
+==Design==
+
+Shamoon was designed to erase and overwrite hard drive data with a corrupted image and report the addresses of infected computers back to the computer inside the company's network.<ref name="GReAT2012"/> The [[malware]] had a [[logic bomb]] which triggered the master boot record and data wiping [[payload (computing)|payload]] at 11:08{{nbsp}}am local time on Wednesday, August 15. The attack occurred during the month of [[Ramadan]] in 2012. It would appear that the attack was timed to occur after most staff had gone on holiday reducing the chance of discovery before maximum damage could be caused, hampering recovery.
+
+The virus consisted of three components, the Dropper, the Wiper and the Reporter. The Dropper, the source of the infection, creates a service with the name 'NtsSrv' that enables it to remain persistent on the infected computer. The Dropper was built in 32-bit and 64-bit versions. If the 32-bit dropper detects a 64-bit [[computer architecture|architecture]], it drops the 64-bit version. This component drops the Wiper and the Reporter onto the infected computer and executes itself. It spreads across a local network by copying itself to network shares and on to other computers.<ref>{{cite web|url=https://www.tofinosecurity.com/blog/shamoon-malware-and-scada-security-–-what-are-impacts|title=Shamoon Malware and SCADA Security – What are the Impacts?|last=Mackenzie|first=Heather|date=2012-10-25}}</ref>
+
+The [[Wiper (malware)|Wiper]] component utilizes an Eldos-produced driver known as RawDisk to achieve direct [[user-mode]] access to a hard drive without using [[Windows API]]s. It identifies the locations of all files on the infected computers and erases them. It sends information about the files destroyed to the attacker and then overwrites the erased files with corrupted data so they cannot be recovered. The component used portions of an image. In the 2012 attack it used an image of a burning U.S. flag; in the 2016 attack it used a photo of the body of [[Alan Kurdi]].<ref name="Gallagher2016"/><ref name="PerlrothAug2012"/><ref name="SSRNov2016"/>
+
+==Before the attack==
+
+The malware was unique, used to target the Saudi government by causing destruction to the state-owned national oil company Saudi Aramco. The attackers posted a [[pastebin|pastebin post]] on [[Pastebin.com]] hours prior to the wiper logic bomb occurring, citing "oppression" and the Saudi government as a reason behind the attack.<ref name="CSoJ2012"/> According to [[Chris Kubecka]], a security advisor to Saudi Aramco after the attack and group leader of security for Aramco Overseas, the attack was well-staged.<ref name="Pagliery2015"/> It was initiated by a phishing email attack that an unnamed Saudi Aramco Information Technology employee opened, giving the group entry into the company's network around mid-2012.<ref name="Kubecka2015"/>
+
+{{blockquote|We, behalf of an anti-oppression hacker group that have been fed up of crimes and atrocities taking place in various countries around the world, especially in the neighboring countries such as Syria, Bahrain, Yemen, Lebanon, Egypt and ..., and also of dual approach of the world community to these nations, want to hit the main supporters of these disasters by this action. One of the main supporters of this disasters [''sic''] is Al-Saud corrupt regime that sponsors such oppressive measures by using Muslims oil resources. Al-Saud is a partner in committing these crimes. {{as written|I|t's [''sic'']}} hands are infected with the blood of innocent children and people. In the first step, an action was performed against Aramco company, as the largest financial source for Al-Saud regime. In this step, we penetrated a system of Aramco company by using the hacked systems in several countries and then sent a malicious virus to destroy thirty thousand computers networked in this company. The destruction operations began on Wednesday, Aug 15, 2012 at 11:08 AM (Local time in Saudi Arabia) and will be completed within a few hours.<ref>{{cite book |last1=Rid |first1=Thomas |title=Cyber War Will Not Take Place |date=2013 |publisher=Oxford University Press |isbn=978-0-19-936546-3 |page=63 |url=https://books.google.com/books?id=foFpAgAAQBAJ&pg=PA63 |language=en}}</ref>}}
+
+Kubecka described in a Black Hat USA talk that Saudi Aramco placed the majority of their security budget on the [[industrial control system|ICS]] control network, leaving the business network at risk for a major incident.<ref name="Kubecka2015"/>
+
+==During the attack==
+
+On August 15, 2012 at 11:08 am local time, over 30,000 Windows based systems began to be overwritten. Symantec found some of the affected systems showed an image of an American flag while their data was being deleted and overwritten.<ref name="SSRAug2012"/> Saudi Aramco announced the attack on their Facebook page and went offline again until a company statement was issued on August 25, 2012. The statement falsely reported normal business was resumed on August 25, 2012. However a Middle Eastern journalist leaked photographs taken on September 01, 2012 showing kilometers of petrol trucks unable to be loaded due to hacked business systems still inoperable.
+
+"Saudi Aramco has restored all its main internal network services that were impacted on August 15, 2012, by a malicious virus that originated from external sources and affected about 30,000 workstations. The workstations have since been cleaned and restored to service. As a precaution, remote Internet access to online resources was restricted. Saudi Aramco employees returned to work August 25, 2012, following the [[Muslim holidays|Eid]] holidays, resuming normal business. The company confirmed that its primary enterprise systems of [[hydrocarbon exploration]] and production were unaffected as they operate on isolated network systems. Production plants were also fully operational as these control systems are also isolated."
+
+On August 29, 2012 the same attackers behind Shamoon posted another pastie on PasteBin.com, taunting Saudi Aramco with proof they still retained access to the company network. The post contained the username and password on security and network equipment and the new password for Aramco CEO Khalid Al-Falih.<ref name="HugAnotherOne"/> The attackers also referenced a portion of the Shamoon malware as further proof in the pastie:
+
+{{blockquote|"mon 29th aug, good day, SHN/AMOO/lib/pr/~/reversed
+
+We think it's funny and weird that there are no news coming out from Saudi Aramco regarding Saturday's night. well, we expect that but just to make it more clear and prove that we're done with we promised, just read the following facts -valuable ones- about the company's systems:
+
+- internet service routers are three and their info as follows:
+
+: Core router:   SA-AR-CO-1#  password (telnet): c1sc0p@ss-ar-cr-tl  / (enable): c1sc0p@ss-ar-cr-bl
+: Backup router: SA-AR-CO-3#  password (telnet): c1sc0p@ss-ar-bk-tl  / (enable): c1sc0p@ss-ar-bk-bl
+: Middle router: SA-AR-CO-2#  password (telnet): c1sc0p@ss-ar-st-tl  / (enable): c1sc0p@ss-ar-st-bl
+
+- Khalid A. Al-Falih, CEO, email info as follows:
+
+: Khalid.falih@aramco.com      password:kal@ram@sa1960
+
+- security appliances used:
+
+: Cisco ASA    #    McAfee #   FireEye :
+: default passwords for all!!!!!!!!!!
+
+We think and truly believe that our mission is done and we need no more time to waste. I guess it's time for SA to yell and release something to the public. however, silence is no solution.
+
+I hope you enjoyed that. and wait our final paste regarding SHN/AMOO/lib/pr/~
+
+angry internet lovers #SH"}}
+
+According to Kubecka, in order to restore operations, Saudi Aramco used its large private fleet of aircraft and available funds to purchase much of the world's hard drives, driving the price up. New hard drives were required as quickly as possible so oil prices were not affected by speculation. By September 1, 2012 gasoline resources were dwindling for the public of Saudi Arabia 17 days after the August 15th attack. [[RasGas]] was also affected by a different variant, crippling them in a similar manner.<ref name="Kubecka2015"/>
+
+It is unclear why the attacker may have an interest in actually destroying the infected PC. [[Kaspersky Lab]]s hinted that the 900 KB [[malware]] could be related to [[Wiper (malware)|Wiper]], that was used in a cyber attack on Iran in April. After a 2-day analysis, the company erroneously concluded that the malware is more likely to come from "[[script kiddie]]s" who were inspired by Wiper.<ref name="Gruener2012"/> Later, in a blog post, [[Eugene Kaspersky]] clarified the use of Shamoon categorizing as cyberwarfare.<ref name="Kaspersky2017"/>
+
+==See also==
+* [[Iran–Saudi Arabia relations]]
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist|2|refs=
+
+<ref name="ICS-CERT2017">{{cite web |url=https://ics-cert.us-cert.gov/jsar/JSAR-12-241-01B |title=Joint Security Awareness Report (JSAR-12-241-01B):'Shamoon/DistTrack' Malware (Update B) |date=2017-04-18 |agency=[[United States Department of Homeland Security]] [[ICS-CERT]] |access-date=2017-11-03}}</ref>
+
+<ref name="BBCAug17">{{cite news |url=https://www.bbc.co.uk/news/technology-19293797 |title=Shamoon virus targets energy sector infrastructure |work=BBC News |date=2012-08-17 |access-date=2012-08-19}}</ref>
+
+<ref name="Sandle2012">{{cite news |url=http://www.digitaljournal.com/article/331033 |title=Shamoon virus attacks Saudi oil company |author=Tim Sandle |publisher=Digital Journal |date=2012-08-18 |access-date=2012-08-19 |url-status=dead |archive-url=https://web.archive.org/web/20120821002549/http://www.digitaljournal.com/article/331033 |archive-date=2012-08-21}}</ref>
+
+<ref name="GReAT2012">{{cite web |url=https://securelist.com/shamoon-the-wiper-copycats-at-work/57854/ |title= Shamoon the Wiper&nbsp;— Copycats at Work |author=GReAT |date=2012-08-16 |access-date=2012-08-19 |url-status=live |archive-url=https://web.archive.org/web/20120820041239/http://www.securelist.com/en/blog/208193786/Shamoon_the_Wiper_Copycats_at_Work |archive-date=2012-08-20}}</ref>
+
+<ref name="Seculert2012">{{cite web |url=http://blog.seculert.com/2012/08/shamoon-two-stage-targeted-attack.html |title=Shamoon, a two-stage targeted attack |author=Seculert |publisher=[[Seculert]] |date=2012-08-16 |access-date=2012-08-19 |url-status=unfit |archive-url=https://web.archive.org/web/20120820024808/http://blog.seculert.com/2012/08/shamoon-two-stage-targeted-attack.html |archive-date=2012-08-20}}</ref>
+
+<ref name="Thompson2012">{{cite news |url=https://www.theregister.com/2012/08/17/shamoon_malware_energy/ |title=Exhibitionist Shamoon virus blows PCs' minds |author=Iain Thompson |work=[[The Register]] |date=2012-08-17 |access-date=2017-11-03}}</ref>
+
+<ref name="Pagliery2015">{{cite news |title= The inside story of the biggest hack in history |author=Jose Pagliery |url= https://money.cnn.com/2015/08/05/technology/aramco-hack/index.html |date=2015-08-05 |access-date=2012-08-19 |url-status=dead |archive-url=https://web.archive.org/web/20150808063210/http://money.cnn.com/2015/08/05/technology/aramco-hack/ |archive-date=2015-08-08}}</ref>
+
+<ref name="CSoJ2012">{{cite web |author=Cutting Sword of Justice |title=Pastie:'Untitled' |url=https://pastebin.com/HqAgaQRj |date=2012-08-15 |access-date=2017-11-03 |archive-date=2018-02-20 |archive-url=https://web.archive.org/web/20180220165426/https://pastebin.com/HqAgaQRj |url-status=dead }}</ref>
+
+<ref name="SSRAug2012">{{cite web |url=https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=281521ea-2d18-4bf9-9e88-8b1dc41cfdb6&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments |title=The Shamoon Attacks |author=Symantec Security Response |publisher=Symantec |date=2012-08-16 |access-date=2012-08-19}}</ref>
+
+<ref name="HugAnotherOne">{{cite web |url=https://pastebin.com/AtN7dLeW |title= Saudi Aramco hug, another one |date=2012-08-29 |access-date=2017-11-03}}</ref>
+
+<ref name="Kubecka2015">{{cite web |title= How to Implement IT Security after a Cyber Meltdown |author=Christina Kubecka |website=[[YouTube]] |url= https://www.youtube.com/watch?v=WyMobr_TDSI |date=2015-08-03 |access-date=2017-11-03}} ([https://www.blackhat.com/docs/us-15/materials/us-15-Kubecka-How-To-Implement-IT-Security-After-A-Cyber-Meltdown.pdf PDF slides], [https://www.youtube.com/watch?v=WyMobr_TDSI YouTube video])</ref>
+
+<ref name="Gruener2012">{{cite news |url=https://www.tomshardware.com/news/malware-shamoon-virus-security-disttrack,16988.html |title=Cyber Attack: Shamoon Malware Infects, Steals, Wipes MBR |author=Wolfgang Gruener |work=Tom's Hardware |date=2012-08-18 |access-date=2017-03-22}}</ref>
+
+<ref name="Kaspersky2017">{{cite web |url=https://eugene.kaspersky.com/2017/03/06/stonedrill-weve-found-new-powerful-shamoon-ish-wiper-malware-and-its-serious/ |title=StoneDrill: We've Found New Powerful "Shamoon-ish" Wiper Malware – and It's Serious |author=Eugene Kaspersky |date=2017-03-06 |access-date=2017-11-03|author-link=Eugene Kaspersky}}</ref>
+
+<ref name="PerlrothOct2012">{{cite news |title=Cyberattack On Saudi Firm Disquiets U.S. |date=2012-10-23 |newspaper=[[The New York Times]] |access-date=2012-10-24 |author=Nicole Perlroth |pages=A1 |url=https://www.nytimes.com/2012/10/24/business/global/cyberattack-on-saudi-oil-firm-disquiets-us.html}}</ref>
+
+<ref name="Mills2012">{{cite web |url=https://www.cnet.com/news/virus-knocks-out-computers-at-qatari-gas-firm-rasgas/ |title=Virus knocks out computers at Qatari gas firm RasGas |author=Elinor Mills |publisher=CNET |date=2012-08-30 |access-date=2012-09-01}}</ref>
+
+<ref name="BBCAug31">{{cite web |url=https://www.bbc.co.uk/news/technology-19434920 |title=Computer virus hits second energy firm |publisher=BBC News |date=2012-08-31 |access-date=2012-09-01}}</ref>
+
+<ref name="SSRNov2016">{{cite web |url=https://community.broadcom.com/symantecenterprise/communities/community-home/librarydocuments/viewdocument?DocumentKey=ad6f8259-2bb4-4f7f-b8e1-710b35a4cbed&CommunityKey=1ecf5f55-9545-44d6-b0f4-4e4a7f5f5e68&tab=librarydocuments |title=Shamoon: Back from the dead and destructive as ever |author=Symantec Security Response |publisher=[[NortonLifeLock|Symantec]] |date=2016-11-30 |access-date=2016-12-06}}</ref>
+
+<ref name="Reuters2017">{{cite web |url=https://www.reuters.com/article/us-saudi-cyber-idUSKBN1571ZR |title=Saudi Arabia warns on cyber defense as Shamoon resurfaces |publisher=[[Reuters]] |date=2017-01-23 |access-date=2017-01-26}}</ref>
+
+<ref name="Reuters2018">{{cite web |url=https://www.reuters.com/article/us-cyber-shamoon/saipem-says-shamoon-variant-crippled-hundreds-of-computers-idUSKBN1OB2FA |title=Saipem says Shamoon variant crippled hundreds of computers |author=Stephen Jewkes, Jim Finkle |publisher=[[Reuters]] |date=2018-12-12 |access-date=2020-09-24}}</ref>
+
+<ref name="Gallagher2016">{{cite news |url=https://arstechnica.com/information-technology/2016/12/shamoon-wiper-malware-returns-with-a-vengeance/ |title=Shamoon wiper malware returns with a vengeance |author=Sean Gallagher |work=Ars Technica |date=2016-12-01 |access-date=2017-07-03|language=en-us}}</ref>
+
+<ref name="PerlrothAug2012">{{cite web |url=https://bits.blogs.nytimes.com/2012/08/24/among-digital-crumbs-from-saudi-aramco-cyberattack-image-of-burning-u-s-flag/ |title=Among Digital Crumbs from Saudi Aramco Cyberattack, Image of Burning U.S. Flag |author=Nicole Perlroth |date=2012-08-24 |website=Bits |publisher=The New York Times |access-date=2017-07-03}}</ref>
+}}
+
+{{Hacking in the 2010s}}
+
+[[Category:Computer access control]]
+[[Category:Cyberattacks on the energy sector]]
+[[Category:Cyberwarfare in Iran]]
+[[Category:Cyberwarfare]]
+[[Category:Economic history of Saudi Arabia]]
+[[Category:Espionage scandals and incidents]]
+[[Category:Exploit-based worms]]
+[[Category:2012 in Saudi Arabia]]
+[[Category:Saudi Aramco]]
+[[Category:Spyware]]
+[[Category:2012 in computing]]
+[[Category:2010s in hacking]]
