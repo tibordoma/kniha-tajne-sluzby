@@ -125,6 +125,7 @@
 #include "kapitoly/ch35.typ"      // Nový protivník: Sü a GE Aviation, Larry Chin, sieť CIA v Číne, Aurora, 61398, OPM, Equifax, balón, tajfúny
 #include "kapitoly/ch36.typ"      // Špión vo vrecku: Mansúr a Pegasus, zero-click, Projekt Pegasus, Maďarsko a Poľsko, poloha a Strava, EncroChat, Sky ECC, Anom
 #include "kapitoly/ch37.typ"      // Kybernetické zbrane: Stuxnet a S7, Shamoon, Shadow Brokers a WannaCry, Sandworm, NotPetya, Viasat, Colonial Pipeline, kataster
+#include "kapitoly/ch38.typ"      // Tajomstvá na očiach: Higgins a Bellingcat, FBIS, Buk a MH17, chronolokácia, Petrov a Boširov, sledovatelia Navaľného, Grozev
 
 #show: appendix
 
