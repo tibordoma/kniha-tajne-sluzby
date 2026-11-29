@@ -126,6 +126,7 @@
 #include "kapitoly/ch36.typ"      // Špión vo vrecku: Mansúr a Pegasus, zero-click, Projekt Pegasus, Maďarsko a Poľsko, poloha a Strava, EncroChat, Sky ECC, Anom
 #include "kapitoly/ch37.typ"      // Kybernetické zbrane: Stuxnet a S7, Shamoon, Shadow Brokers a WannaCry, Sandworm, NotPetya, Viasat, Colonial Pipeline, kataster
 #include "kapitoly/ch38.typ"      // Tajomstvá na očiach: Higgins a Bellingcat, FBIS, Buk a MH17, chronolokácia, Petrov a Boširov, sledovatelia Navaľného, Grozev
+#include "kapitoly/ch39.typ"      // Ukrajina: vojna rozviedok – Burns a zverejnené varovania, Hostomeľ a 5. oddelenie FSB, Makijivka, Pavučina, sabotáže v Európe, Voice of Europe
 
 #show: appendix
 
