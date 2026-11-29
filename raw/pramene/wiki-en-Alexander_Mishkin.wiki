@@ -1,0 +1,62 @@
+{{Short description|Russian spy, military doctor}}
+{{Use dmy dates|date=July 2022}}
+{{Infobox military person
+| native_name         = Алекса́ндр Ми́шкин
+| native_name_lang    = ru
+| image               =
+| caption             = 
+| birth_name          = Alexander Yevgenyevich Mishkin
+| other_names         = 
+| nickname            = Alexander Petrov<br>Nicolaj Popa
+| birth_date          = {{Birth date and age|1979|07|13|df=y}}
+| birth_place         = Loyga, [[Arkhangelsk Oblast]], [[Russian SFSR]], [[Soviet Union]]
+| death_date          = 
+| death_place         = 
+| allegiance          = Russia
+| branch              = [[GRU (Russian Federation)|Main Intelligence Directorate]]
+| branch_label        = Service
+| service_years       = 
+| service_years_label = 
+| rank                = [[Polkovnik]] (equiv. [[colonel]])
+| units               = 
+| battles             = [[Russo-Ukrainian War]]
+| battles_label       = 
+| awards              = 
+| memorials           = 
+| spouse              = <!--Add spouse if reliably sourced-->
+| children            = 
+| relatives           = 
+| signature           =  
+}}
+'''Alexander Yevgenyevich Mishkin''' ({{langx|ru|Алекса́ндр Евге́ньевич Ми́шкин}}) is a doctor in the Russian General Staff's [[GRU (Russian Federation)|Main Directorate]] (also known as GRU), the [[military intelligence]] service of the [[Russian Federation]].<ref name=bellingcat>{{cite web|url=https://www.bellingcat.com/news/uk-and-europe/2018/10/08/second-skripal-poisoning-suspect-identified-as-dr-alexander-mishkin/|title=Second Skripal Poisoning Suspect Identified as Dr. Alexander Mishkin|date=8 October 2018|accessdate=10 October 2018|publisher=Bellingcat}}</ref>
+
+On 8 October 2018, investigative website [[Bellingcat]] and its partner ''[[The Insider (website)|The Insider]]'' claimed that Mishkin was one of the suspects in the [[poisoning of Sergei and Yulia Skripal]] and the [[2018 Amesbury poisonings|killing of Dawn Sturgess]], having travelled to the [[United Kingdom]] under the alias '''Alexander Petrov'''.<ref name=bellingcat/> Another alias he has used is '''Nicolaj Popa'''.<ref name=":0">{{Cite news|last=Corera|first=Gordon|author-link=Gordon Corera|date=2021-04-18|title=Salisbury poisoning suspects 'linked to Czech blast'|work=[[BBC News]]|url=https://www.bbc.com/news/uk-56790053|access-date=2021-04-18}}</ref>
+
+== Biography ==
+Mishkin was born on 13 July 1979, in the village of [[Loyga, Arkhangelsk Oblast]], Soviet Union.<ref name=":1">{{Cite web|last=Ibehej|first=Jaroslav|date=2021-04-17|title=Žádost o pomoc při pátrání po 2 osobách|trans-title=Request for assistance in searching for 2 people|url=https://www.policie.cz/clanek/zadost-o-pomoc-pri-patrani-po-2-osobach.aspx|access-date=2021-04-18|website=[[Police of the Czech Republic]]|language=cs}}</ref> He studied at the [[S. M. Kirov Military Medical Academy]].<ref name=":2">{{Cite web|date=2018-10-09|title=Full report: Skripal Poisoning Suspect Dr. Alexander Mishkin, Hero of Russia|url=https://www.bellingcat.com/news/uk-and-europe/2018/10/09/full-report-skripal-poisoning-suspect-dr-alexander-mishkin-hero-russia/|access-date=2021-04-18|website=[[Bellingcat]]}}</ref><ref>{{Cite news|last=Goryashko|first=Sergei|last2=Soshnikov|first2=Andrei|last3=Zakharov|first3=Andrei|date=2018-10-09|title=Skripal attack: GRU suspect Mishkin traced to Russian village|work=[[BBC News]]|url=https://www.bbc.com/news/world-europe-45799037|access-date=2021-04-18}}</ref>
+
+In 2014 he received the [[Hero of the Russian Federation|Hero of Russia]] award and free upscale apartment in Moscow for his GRU activities.<ref name=":2" />
+
+In April 2021 Mishkin, alongside [[Anatoliy Chepiga]], was alleged to be linked to the [[2014 Vrbětice ammunition warehouses explosions]] in the [[Czech Republic]].<ref name=":0" /> He is wanted by the [[Police of the Czech Republic|Czech Police]].<ref name=":1" /><ref>{{Cite web|last=Armstrong|first=Mark|date=2021-04-18|title=Salisbury poisoning suspects wanted by Czech police over 2014 blast|url=https://www.euronews.com/2021/04/18/czech-police-hunt-russian-salisbury-poisoning-suspects-over-deadly-2014-explosion|access-date=2021-04-28|website=euronews|language=en}}</ref>
+
+==See also==
+* [[Unit 29155]]
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Mishkin, Alexander}}
+[[Category:Living people]]
+[[Category:1979 births]]
+[[Category:Russian colonels]]
+[[Category:GRU officers]]
+[[Category:People from Ustyansky District]]
+[[Category:Russian military doctors]]
+[[Category:S.M. Kirov Military Medical Academy alumni]]
+[[Category:Russian individuals subject to European Union sanctions]]
+[[Category:Russian individuals subject to United Kingdom sanctions]]
+[[Category:Russian individuals subject to U.S. Department of the Treasury sanctions]]
+[[Category:Specially Designated Nationals and Blocked Persons List]]
+[[Category:Heroes of the Russian Federation]]
+
+{{Russia-bio-stub}}

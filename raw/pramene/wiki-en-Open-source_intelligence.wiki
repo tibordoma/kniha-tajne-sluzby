@@ -1,0 +1,149 @@
+{{Short description|Data collected from publicly available sources to be used in an intelligence context}}
+{{confuse|open-source artificial intelligence}}
+{{Multiple issues|{{Update | date=April 2017}}
+{{More citations needed|date=October 2024}}}}
+{{Intelligence}}
+
+'''Open-source intelligence''' ('''OSINT''') is the collection and analysis of data gathered from 'open sources' (overt sources and publicly available information) to produce [[intelligence (information)|intelligence]]. OSINT is primarily used in [[national security]], [[law enforcement]], and [[competitive intelligence|business intelligence]] and is used by analysts to answer [[classified information|classified]], [[Classified information#Unclassified|unclassified]], or [[trade secret|proprietary intelligence]] [[intelligence requirement|requirements]].
+
+==Definition==
+OSINT involves the gathering of and analyzing of publicly accessible information to produce usable intelligence.<ref>{{Cite web |title=What is OSINT (Open-Source Intelligence?) |url=https://www.sans.org/blog/what-is-open-source-intelligence/ |access-date=2025-02-18 |website=[[SANS Institute]] |date=23 February 2023 |archive-date=2025-02-22 |archive-url=https://web.archive.org/web/20250222130256/https://www.sans.org/blog/what-is-open-source-intelligence/ |url-status=live }}</ref> 
+
+The [[United States Department of Homeland Security|U.S. Department of Homeland Security]] defines OSINT as intelligence derived from publicly available information, collected and disseminated promptly to address specific intelligence needs.<ref>''[https://www.dhs.gov/sites/default/files/2022-09/Ethical%20Frameworks%20in%20OSINT%20Final.pdf Ethical Frameworks in Open Source Intelligence]''. (Report) (2022). Part of the 2022 Public Private Partnership Analytic Exchange Program. Washington, DC: [[United States Department of Homeland Security|US Department of Homeland Security]]. {{Webarchive|url=https://web.archive.org/web/20250210143237/https://www.dhs.gov/sites/default/files/2022-09/Ethical%20Frameworks%20in%20OSINT%20Final.pdf |date=2025-02-10 }}.</ref> [[NATO]] describes OSINT as intelligence obtained from publicly available information and other unclassified data with limited public distribution or access.<ref>{{Cite book |url=https://archive.org/details/NATOOSINTHandbookV1.2/mode/2up |title=NATO OSINT Handbook V 1.2 |date=2001-11-01 |publisher=[[NATO]]}}</ref> The [[European Union]] defines OSINT as the collecting and analyzing information from open sources to generate actionable intelligence, supporting areas like national security, law enforcement, and business intelligence.<ref>{{Cite web |date=2022-05-02 |title=OSINT: Open-source intelligence |url=https://data.europa.eu/en/publications/datastories/what-osint-open-source-intelligence |access-date=2025-02-18 |website=[[European Union]] Data |archive-date=2025-03-17 |archive-url=https://web.archive.org/web/20250317172550/https://data.europa.eu/en/publications/datastories/what-osint-open-source-intelligence |url-status=live }}</ref>
+
+In the [[private sector]], companies like [[IBM]] define OSINT as the process of gathering and analyzing publicly available information to assess threats, inform decisions, or answer specific questions. Similarly, cybersecurity firms such as [[CrowdStrike]] describe OSINT as the act of collecting and analyzing publicly available data for intelligence purposes.<ref>{{Cite web |last=Baker |first=Kurt |date=2025-01-17 |title=What is OSINT Open Source Intelligence? |url=https://www.crowdstrike.com/en-us/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/ |access-date=2025-02-18 |website=[[CrowdStrike]] |language=en-US |archive-date=2025-02-10 |archive-url=https://web.archive.org/web/20250210165437/https://www.crowdstrike.com/en-us/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/ |url-status=live }}</ref>
+
+== Categories ==
+OSINT sources can be divided up into six different categories of information flow:<ref>{{Cite book|title=The US Intelligence Community |isbn=978-0813349183 |last1=Richelson |first1=Jeffrey |year=2016 |publisher=Avalon }}</ref>
+
+*Media: print [[newspapers]], [[magazines]], [[radio]], and [[television]] from across and between countries.
+*[[Internet]]: [[online publication]]s, [[blogs]], [[discussion group]]s, citizen media (i.e. – cell phone [[digital video|videos]], and [[user created content]]), [[YouTube]], and other [[social media]] websites (i.e. – [[Facebook]], [[Twitter]], [[Instagram|<span lang="vi">Instagram</span>]], etc.). This source also outpaces a variety of other sources due to its timeliness and ease of access.
+*Public government data: public government reports, budgets, hearings, [[telephone directories]], press conferences, websites, and speeches. Although this source comes from an official source they are publicly accessible and may be used openly and freely.
+*Professional and academic publications: information acquired from [[Academic journal|journal]]s, conferences, symposia, [[academic publishing|academic papers]], dissertations, and theses.
+*Commercial data: [[satellite imagery|commercial imagery]], financial and industrial assessments, and databases.
+*[[Grey literature]]: technical reports, [[preprint]]s, patents, working papers, business documents, unpublished works, and [[newsletter]]s.
+
+OSINT is distinguished from research in that it applies the [[Military intelligence#Process|process of intelligence]] to create tailored knowledge supportive of a specific decision by a specific individual or group.<ref>{{cite web |title=Spy Agencies Turn to Newspapers, NPR, and Wikipedia for Information: The intelligence community is learning to value 'open-source' information |url=https://www.usnews.com/articles/news/national/2008/09/12/spy-agencies-turn-to-newspapers-npr-and-wikipedia-for-information.html |access-date=2008-09-15 |archive-url=https://web.archive.org/web/20121023193900/http://www.usnews.com/news/national/articles/2008/09/12/spy-agencies-turn-to-newspapers-npr-and-wikipedia-for-information |archive-date=2012-10-23 |url-status=live }}</ref>
+== Collection methodologies ==
+Collecting open-source intelligence is achieved in a variety of different ways,<ref>{{Cite web |last=Leos |first=Devan |date=2023-02-28 |title=Thinking Like a Spy: How Open Source Intelligence Can Give You a Competitive Advantage |url=https://www.entrepreneur.com/growing-a-business/thinking-like-a-spy-how-open-source-intelligence-can-give/444634 |access-date=2023-11-08 |website=Entrepreneur |language=en |archive-date=2024-04-17 |archive-url=https://web.archive.org/web/20240417070247/https://www.entrepreneur.com/growing-a-business/thinking-like-a-spy-how-open-source-intelligence-can-give/444634 |url-status=live }}</ref> such as:
+
+* [[Social media]] intelligence, which is acquired from viewing or observing a subject's online social profile activity.
+* [[Search engine]] data mining or scraping.
+* [[Public records]] checking.
+* Information matching and verification from [[data broker]] services.
+
+== Risks for practitioners ==
+A main problem for practical OSINT is the volume of information it has to deal with [[information explosion]]. The amount of data being distributed publicly in the world increases at a rate that it becomes difficult to [[Words of estimative probability|evaluate sources]] in [[intelligence analysis]].<ref>{{Cite magazine |title=Bellingcat's Eliot Higgins Explains Why Ukraine Is Winning the Information War |url=https://time.com/6155869/bellingcat-eliot-higgins-ukraine-open-source-intelligence/ |access-date=2022-04-13 |magazine=Time |language=en |archive-date=2022-04-12 |archive-url=https://web.archive.org/web/20220412164323/https://time.com/6155869/bellingcat-eliot-higgins-ukraine-open-source-intelligence/ |url-status=dead }}</ref>
+
+Private individuals illegally collecting data for a foreign military or intelligence agency is considered [[espionage]] in most countries. Espionage that is not [[treason]] (e.g. betraying one's country of citizenship) has been a tool of statecraft since ancient times.<ref>[[Sun Tzu]] ([[Warring States period]]), ''[[The Art of War]]'', Chapter 13: "Hostile armies may face each other for years, striving for the victory which is decided in a single day. This being so, to remain in ignorance of the enemy's condition simply because one grudges the outlay of 2 hundred ounces of silver in honors and emoluments, is the height of inhumanity."</ref>
+
+== Disinformation/Misinformation risk ==
+The open and accessible nature of public sources makes OSINT data particularly vulnerable to [[disinformation]] and/or [[misinformation]]. Extremist groups have been shown to use OSINT to spread misinformation and their viewpoints.<ref>{{Cite web |title=The Dark Side of OSINT: How Extremists Exploit Open-Source Intelligence |url=https://www.counterextremism.com/blog/dark-side-osint-how-extremists-exploit-open-source-intelligence |access-date=2025-12-24 |website=Counter Extremism Project |language=en |archive-date=2025-12-08 |archive-url=https://web.archive.org/web/20251208110632/https://www.counterextremism.com/blog/dark-side-osint-how-extremists-exploit-open-source-intelligence |url-status=live }}</ref>
+
+Governments and state actors have been documented intentionally disseminating disinformation through public channels to influence perceptions, confuse adversaries, or undermine trust in open-source findings. This can include planting false information in news outlets, social media, official statements, or  manipulated geospatial data to mislead OSINT practitioners who rely on such sources.<ref name="Royal United Services 2022">{{cite web |title=OSINT in an Age of Disinformation Warfare |website=Royal United Services Institute |date=2022-03-14 |url=https://www.rusi.org/explore-our-research/publications/commentary/osint-age-disinformation-warfare |access-date=2025-12-24 |archive-date=2025-12-28 |archive-url=https://web.archive.org/web/20251228052903/https://www.rusi.org/explore-our-research/publications/commentary/osint-age-disinformation-warfare |url-status=live }}</ref>
+
+== See also ==
+
+* [[Open Source Information System]]
+
+==References==
+{{Reflist|2}}
+*[http://www.washtimes.com/national/20060418-110124-3694r.htm WashTimes.com], Washington Times – CIA mines 'rich' content from blogs, 19 April 2006
+*[https://web.archive.org/web/20081201184220/http://www.gcn.com/print/25_6/40152-1.html GCN.com], Government Computer News – Intelligence units mine the benefits of public sources 20 March 2006
+*{{cite journal |last=Fast |first=Barbara G. |date=October–December 2005 |title=Open Source Intelligence |journal=Military Intelligence Professional Bulletin |volume=31 |issue=4 |via=[[FindArticles]] |url=http://findarticles.com/p/articles/mi_m0IBS/is_4_31/ai_n16419797 |archive-url=https://web.archive.org/web/20080310024429/http://findarticles.com/p/articles/mi_m0IBS/is_4_31/ai_n16419797 |archive-date=March 10, 2008 |url-status=usurped}}
+*[https://fas.org/irp/congress/2005_hr/062105jardines.pdf FAS.org] {{Webarchive|url=https://web.archive.org/web/20160303200702/http://fas.org/irp/congress/2005_hr/062105jardines.pdf |date=2016-03-03 }}, Congressional Testimony on OSINT and Homeland Security 21 June 2005
+* {{cite web | last=Thompson | first=Clive | title=Open-Source Spying | website=The New York Times | date=2006-12-03 | url=https://www.nytimes.com/2006/12/03/magazine/03intelligence.html | access-date=2018-05-29}}
+* {{cite web | title=The Intelligence Network : I n t r o d u c t i o n | website=intellnet.org | date=2008-05-09 | url=http://www.intellnet.org/ | archive-url=https://web.archive.org/web/20080509085418/http://www.intellnet.org/ | archive-date=2008-05-09 | url-status=unfit | ref={{sfnref | intellnet.org | 2008}} | access-date=2018-05-29}}
+
+== Further reading ==
+*{{cite book |author=United Nations Office of the High Commissioner for Human Rights |author-link=United Nations Office of the High Commissioner for Human Rights |author2=UC Berkeley Human Rights Center |author2-link=Berkeley Human Rights Center |title=Berkeley Protocol on Digital Open Source Investigations A Practical Guide on the Effective Use of Digital Open Source Information in Investigating Violations of International Criminal, Human Rights and Humanitarian Law |url=https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf |publication-place=New York, Geneva |publisher=UN Office of the High Commissioner for Human Rights; Human Rights Center, UC Berkeley School of Law |year=2022 |isbn=978-92-1-154233-2 |oclc=1334608062}}
+
+===Scientific publications===
+* {{cite journal
+ | editor1-last  = Deneuville
+ | editor1-first = Alexandre
+ | editor2-last  = Hernández López
+ | editor2-first = Germán
+ | editor3-last  = Rasmi
+ | editor3-first = Jamil
+ | title         = Contre-enquêtes en sources ouvertes
+ | journal       = Multitudes
+ | volume        = 89
+ | date          = 2022
+ | url           = https://www.multitudes.net/contre-enquetes-en-sources-ouvertes/
+ | archive-url   = https://web.archive.org/web/20230101000000/https://www.multitudes.net/contre-enquetes-en-sources-ouvertes/
+ | archive-date  = 2023-01-01
+ | quote         = Special issue edited by Deneuville, Hernández López, and Rasmi on open‑source investigative methods
+ | access-date   = 21 May 2026
+}}
+* {{cite book
+ | last        = Hulnick
+ | first       = Arthur S.
+ | chapter       = The Dilemma of Open Source Intelligence: Is OSINT Really Intelligence?
+ | editor1-last  = Johnson
+ | editor1-first = Loch K.
+ | editor2-last  = Wirtz
+ | editor2-first = James J.
+ | editor3-last  = Murray
+ | editor3-first = Michael
+ | title  = The Oxford Handbook of National Security Intelligence
+ | publisher   = Oxford University Press
+ | date        = 2010
+ | pages       = 229–241
+ | url         = https://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780195375886.001.0001/oxfordhb-9780195375886-e-0014
+ | archive-url = https://web.archive.org/web/20160304060131/https://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780195375886.001.0001/oxfordhb-9780195375886-e-0014
+ | archive-date = 2016-03-04
+ | quote       = Hulnick's foundational chapter assessing whether OSINT qualifies as intelligence within national‑security practice
+ | access-date = 21 May 2026
+}}
+* {{cite report
+ | last         = Burke
+ | first        = Cody
+ | title        = Freeing Knowledge, Telling Secrets: Open Source Intelligence and Development
+ | publisher    = Bond University
+ | date         = May 2007
+ | type         = Working paper
+ | url          = http://epublications.bond.edu.au/cgi/viewcontent.cgi?article=1010&context=cewces_papers
+ | archive-url  = https://web.archive.org/web/20160817134042/http://epublications.bond.edu.au/cgi/viewcontent.cgi?article=1010&context=cewces_papers
+ | archive-date = 2016-08-17
+ | quote        = Bond University working paper examining OSINT in development contexts
+ | access-date  = 21 May 2026
+}}
+* {{cite report
+ | last1        = Schaurer
+ | first1       = Florian
+ | last2        = Störger
+ | first2       = Jan
+ | title        = The Evolution of Open Source Intelligence
+ | publisher    = International Relations and Security Network, ETH Zürich
+ | date         = Oct 2010
+ | type         = OSINT Report 3/2010
+ | url          = http://www.isn.ethz.ch/isn/Digital-Library/Publications/Detail/?id=122008
+ | archive-url  = https://web.archive.org/web/20160304060131/http://www.isn.ethz.ch/isn/Digital-Library/Publications/Detail/?id=122008
+ | archive-date = 2016-03-04
+ | quote        = ISN/ETH Zürich analytical report tracing the conceptual and institutional development of OSINT
+ | access-date  = 21 May 2026
+}}
+* {{Cite book|last=Hassan, Nihad A.|title=Open source intelligence methods and tools : a practical guide to online intelligence|others=Hijazi, Rami|date=30 June 2018|isbn=978-1-4842-3213-2|location=[United States]|oclc=1043830928}}
+
+== External links ==
+
+* [https://rr.reuser.biz The Open Source Intelligence Resource Discovery Toolkit]
+*[https://web.archive.org/web/20020307050442/http://www.time.com/time/covers/1101020311/viewpoint.html The New Craft of Intelligence: Making the Most of Open Private Sector Knowledge]
+*[https://web.archive.org/web/20080216224135/http://www.cm2limited.com/casestudies/casestudies.php Actual Intelligence Case Studies Leveraging Open Source Intelligence (OSINT)]
+*[https://web.archive.org/web/20070613113235/https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol48no3/article05.html Sailing the Sea of OSINT in the Information Age]
+*[https://fas.org/sgp/crs/intel/RL34270.pdf Open Source Intelligence (OSINT): Issues for Congress] {{Webarchive|url=https://web.archive.org/web/20160128115924/http://www.fas.org/sgp/crs/intel/RL34270.pdf |date=2016-01-28 }}, Congressional Research Service, December 5, 2007
+*[https://web.archive.org/web/20160304031047/http://www.osint.org/crs-report-osint.pdf Open Source Intelligence (OSINT): Issues for Congress], Congressional Research Service, January 28, 2008
+*[https://www.thefreelibrary.com/FMSO-JRIC+and+Open+Source+Intelligence%3A+speaking+prose+in+a+world+of...-a0146354022 The Free Library], FMSO-JRIC and Open Source Intelligence: speaking prose in a world of verse, Military Intelligence Professional Bulletin, Oct–Dec, 2005 by Jacob W. Kipp
+
+{{Intelligence cycle management}}
+{{Authority control}}
+
+{{DEFAULTSORT:Open Source Intelligence}}
+[[Category:Open-source intelligence| ]]
+[[Category:Applied data mining]]
+[[Category:Intelligence gathering disciplines]]
+[[Category:Collective intelligence]]
+[[Category:American inventions]]
+[[Category:2005 introductions]]
+[[Category:2005 establishments in the United States]]

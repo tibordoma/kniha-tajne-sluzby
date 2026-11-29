@@ -1,0 +1,50 @@
+{{Short description|German journalist and pacifist (1898–1944)}}
+{{Use dmy dates|date=March 2020}}
+'''Berthold Jacob''' (12 December 1898 in [[Berlin]] – 26 February 1944 in Berlin) was a German journalist and [[pacifist]] during the [[Interwar period]].
+
+[[File:Berthold Jacob (cropped).jpg|thumb|Berthold Jacob]]
+
+==Biography==
+
+Jacob was born into a [[German Jews|Jewish]] family in [[Berlin]], on 12 December 1898, the son of art salesman and silk manufacturer David Jacob.<ref name=HDS>{{HDS|27987}}</ref> He served on the [[Western Front (World War I)|Western Front]] in 1918 during the [[First World War]], which led him to become a pacifist.<ref name="GDW">{{cite web|title=German Resistance Memorial Center – Biographie|url=http://www.gdw-berlin.de/en/recess/biographies/index_of_persons/biographie/view-bio/berthold-jacob/?no_cache=1|website=gdw-berlin.de|publisher=Gedenkstätte Deutscher Widerstand|accessdate=31 December 2017}}</ref> He became a journalist in 1920,<ref name=HDS/> and went on to become a radical critic of [[German militarism]], writing articles about [[German rearmament|German secret rearmament]] and the [[Feme murders]]. From 1925 to 1928 he wrote a series of articles for ''[[Die Weltbühne]]''<ref name=HDS/> under the pseudonym "Old Soldier". In 1928, Jacob was prosecuted for treason and imprisoned until 1929. He joined the [[Social Democratic Party of Germany|Social Democratic Party]] in 1928, but later moved to the [[Socialist Workers' Party of Germany|Socialist Workers' Party]] upon its foundation in 1931.<ref name=HDS/> Jacob left Germany for [[Strasbourg]] in 1932, where he set up an independent press service,<ref name="GDW"/> and was stripped of his German citizenship the following year.<ref name=HDS/>
+
+Having been enticed to [[Basel]], [[Switzerland]], by undercover [[Gestapo]] agent [[Hans Wesemann]], Jacob was kidnapped on 9 March 1935 and taken across the [[German-Swiss border]] to [[Weil am Rhein]].<ref name=HDS2>{{HDS|17338}}</ref> He had known Wesemann for some time and had served as best man at Wesemann's wedding.<ref name="Wiesenthal">{{cite web|title=Annual 3 Chapter 4-Simon Wiesenthal Center Multimedia Learning Center|url=http://motlc.wiesenthal.com/site/pp.asp?c=gvKVLcMVIuG&b=395033|website=motlc.wiesenthal.com|publisher=The Simon Wiesenthal Center|accessdate=31 December 2017|archive-url=https://web.archive.org/web/20171231104049/http://motlc.wiesenthal.com/site/pp.asp?c=gvKVLcMVIuG&b=395033|archive-date=31 December 2017|url-status=dead}}</ref> Wesemann was later sentenced to three years in jail for the kidnapping.<ref name="EC">{{cite web|title=Wesemann, Nazi agent, sentenced to three years for kidnapping Berthold Jacob|url=https://www.europeana.eu/portal/en/record/2024904/photography_ProvidedCHO_TopFoto_co_uk_EU045680.html|website=Europeana Collections|accessdate=31 December 2017}}</ref> The case was investigated by Swiss police officer Anton Ganz, who went to London to interview such people as [[Dora Fabian]] and [[Karl Korsch]]. The subsequent death of Fabian alongside her friend [[Mathilde Wurm]] led to concern that they had been murdered rather than committed suicide which was the verdict of the [[coroner's court]].<ref name="Brinson">{{cite journal|last1=Brinson|first1=Charmian|title=The Strange Case of Dora Fabian and Mathilde Wurm|journal=German Life and Letters|year=1992|volume=$5:4|issue=October 1992}}</ref> This contributed to the climate of opinion which led to a successful campaign for Jacob's release from [[Nazi Germany]]. This campaign was based on Swiss diplomatic pressure on the German government and German exile protests.<ref name="GDW"/>
+
+Upon being returned to Switzerland in September 1935, Jacob was deported to France.<ref name=HDS2/><ref name=HDS/> Here, he continued his work until the outbreak of the [[Second World War]]. He was interned with his wife in [[Southern France]] between 1939 and 1940, and attempted unsuccessfully to acquire a [[Travel visa|visa]] for the [[United States]].<ref name=HDS/> They managed to escape from [[Marseille]], travelling to Portugal in 1941. Jacob was one of the refugees aided by [[Varian Fry]].<ref>[http://www.varianfry.org/fry_2000_en.htm "Some of the 2,000 people assisted by Varian Fry and the Emergency Rescue Committee."] Varian Fry Institute, 12 February 2008. Retrieved 31 December 2017.</ref> However, he was once again kidnapped by the Gestapo in [[Lisbon]] and held in the Gestapo prison at [[Niederkirchnerstraße|Prinz-Albrecht-Straße]], Berlin. Owing to the harsh treatment he endured, Jacob died in the Berlin Jewish Hospital on 26 February 1944.<ref name=HDS/><ref name="GDW"/>
+
+==Works==
+* 1925: ''Weissbuch über die Schwarze Reichswehr'' (with [[Emil Julius Gumbel]]) Berlin: Verlag der Neuen Gesellschaft, 
+* 1925: ''Deutschlands geheime Rüstungen?'' Berlin: Verlag der Neuen Gesellschaft
+* 1929: ''Verräter verfallen der Feme: Opfer, Mörder, Richter 1919–1929'' (with Emil Julius Gumbel, Ernst Falck)  Berlin: Malik
+* 1934: ''Die Hindenburg-Legende.'' Verlag La République, Strasbourg
+* 1934: ''Wer? Aus dem Arsenal der Reichstagsbrandstifter.'' Strasbourg 
+* 1934: ''Memoiren des Stabschefs Röhm.'' (Anonymous) Strasbourg
+* 1936: ''Das neue deutsche Heer und seine Führer: Mit einer Rangliste des deutschen Heeres und Dienstaltersliste (nach dem Stande von Mitte August 1936).'' 
+* 1936: ''Warum schweigt die Welt?'' (with contributions from [[Carl von Ossietzky]], [[Georg Bernhard]], Wolf Franck, Jack Iwo, [[Alfred Kantorowicz]], [[Rudolf Leonhard]], [[Paul Westheim]]) Paris: Éditions du Phénix
+* 1937: ''Weltbürger Ossietzky. Ein Abriss seines Werkes'' (with a biography of Ossietzkys, and foreword by Wickham Steed) Paris: Éditions du Carrefour
+
+==See also==
+*[[List of peace activists]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{PM20|FID=pe/008609}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Jacob, Berthold}}
+[[Category:1898 births]]
+[[Category:1944 deaths]]
+[[Category:German pacifists]]
+[[Category:German Jewish military personnel of World War I who died in the Holocaust]]
+[[Category:German people who died in the Holocaust]]
+[[Category:20th-century German non-fiction writers]]
+[[Category:20th-century German journalists]]
+[[Category:20th-century German male journalists]]
+[[Category:Journalists from Berlin]]
+[[Category:Jewish journalists]]
+[[Category:Jewish pacifists]]
+[[Category:People deported from Switzerland]]
+[[Category:Kidnappings in Portugal]]

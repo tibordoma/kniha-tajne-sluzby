@@ -1,0 +1,129 @@
+
+{{Short description|CIA foreign news monitoring service (1941–2005)}}
+{{Infobox government agency
+| type            = service
+| logo            = Foreign Broadcast Information Service logo.jpg
+| logo_caption    = FBIS logo circa 1970
+| formed          = {{Start date|1941|2|26|df=}}
+| dissolved       = {{end date|2005|11}}
+| superseding1    = Central Intelligence Agency [[Open Source Center]]
+| jurisdiction    = [[United States government]]
+| headquarters    = [[Reston, Virginia]], US
+| caption         = 
+| name            = Foreign Broadcast Information Service
+| parent_agency   = {{unbulleted list|[[Federal Communications Commission]] (until 1945)|[[Central Intelligence Agency]] (from 1946)}}
+| keydocument1    = [[National Security Act of 1947]]
+| status          = Defunct
+| website         = https://web.archive.org/web/20041210234009/http://www.fbis.gov/
+}}
+
+The '''Foreign Broadcast Information Service''' ('''FBIS''') was an [[open source intelligence]] component of the Central Intelligence Agency's [[Directorate of Science and Technology]]. It monitored, translated, and disseminated within the [[Federal government of the United States|U.S. government]] openly available news and information from media sources outside the [[United States]]. Its headquarters was in [[Rosslyn, Virginia|Rosslyn]], later [[Reston, Virginia|Reston]], [[Virginia]], and it maintained approximately 20 monitoring stations worldwide. In November 2005, it was announced that FBIS would become the newly formed [[Open Source Center]], tasked with the collection and analysis of publicly available intelligence.{{ref|FBIStoOSC_WashingtonPost}}
+
+==History==
+On 26 February 1941, President Roosevelt directed that $150,000 be allocated for creation of the '''Foreign Broadcast Monitoring Service''' ('''FBMS''') under the authority of the [[Federal Communications Commission]]. The mandate of the FBMS was to record, translate, transcribe and analyze [[Shortwave radio|shortwave]] propaganda radio programs that were being beamed at the United States by the [[Axis powers]].<ref name="national">{{cite web|title=National Archive|url=https://www.archives.gov/research/guide-fed-records/groups/262.html|work=Records of the Foreign Broadcast Intelligence Service|access-date=2011-04-28}}</ref> Its first monitoring station was established in October 1941 in [[Portland, Oregon]].
+
+===Foreign Broadcast Intelligence Service===
+[[File:FBIS January 1945 Radio Electronics.jpg|thumb|FBIS staff listening to foreign broadcasts in January 1945]]
+The year following the [[attack on Pearl Harbor]] in December 1941, the system gained importance and changed its name to the '''Foreign Broadcast Intelligence Service''' partly to make it sound more like a war agency.<ref name="barnouw">{{cite book|last=Barnouw|first=Erik|title=A History of Broadcasting in the United States.|year=1968|publisher=Oxford University Press|location=New York|isbn=0-19-500475-2|pages=400|edition=[Verschiedene Aufl.]}}</ref><ref name="rand" />
+
+At four different listening centers it recorded shortwave broadcasts on plastic disks. Selected material was transcribed and translated and then sent to War agencies with weekly reports. These special reports included special titles such as ''Radio Tokyo's Racial Propaganda to the United States, Underground Movements and Morale in Japan,'' and ''New Nazi Portrait of the American Soldier.''<ref name="barnouw"/> Monitored stations included official stations in many countries, and "black" stations that were not what they pretended to be. These black stations broadcast attacks on President [[Franklin D. Roosevelt]] while pretending to be stations in the American Midwest. This tactic was used to stir up racial tensions and other issues.<ref name="barnouw"/>
+[[File:Foreign Broadcast Information Service equipment 1945.jpg|thumb|FBIS radio recording equipment in 1945]]
+Multiple speeches and recording were monitored including speeches by [[Adolf Hitler]], [[Joseph Goebbels]], [[Joachim von Ribbentrop]], [[Benito Mussolini]], [[Philippe Pétain]], [[Pierre Laval]], and others; broadcasts over German radio by American citizens, including [[Fred W. Kaltenbach]], [[Douglas Chandler]], and [[Edward Leo Delaney]]; and broadcasts from Japan or Japanese-held territory, including news reports and commentary by "[[Tokyo Rose]]."<ref name="national"/> The FBIS kept track of a total of sixty black stations, which included a German-language station that pretended to represent an anti-Nazi army group, an anti-Nazi "Catholic" station, and an English-language station that attacked [[Winston Churchill]].<ref name="barnouw"/>
+
+===Foreign Broadcast Information Service===
+With the termination of the [[Office of Strategic Services|OSS]] following the end of [[World War II]],<ref>{{cite web|url=https://www.presidency.ucsb.edu/documents/executive-order-9621-termination-the-office-strategic-services-and-disposition-its|title=Executive Order 9621—Termination of the Office of Strategic Services and Disposition of Its Functions|date=September 20, 1945|via=presidency.ucsb.edu/ The American Presidency Project}}</ref> the service was transferred to the [[United States Department of the Army|Department of the Army]]. Like many other wartime organizations, the service was threatened with disbandment. The possibility of its disbandment was roundly criticized in many different quarters, which helped ensure its survival. When President [[Harry S. Truman]] created the [[Central Intelligence Group]] under the direction of a [[Director of Central Intelligence]] by presidential directive on January 22, 1946,<ref>{{cite web|url=https://history.state.gov/historicaldocuments/frus1945-50Intel/d71|title=71. Presidential Directive on Coordination of Foreign Intelligence Activities|publisher=U.S. State Department Historian|date=January 22, 1946}}</ref> the FBIS became part of that group.{{sfn|Roob|1969|pp=298-304}}
+
+In 1946, the service was renamed the Foreign Broadcast Information Service (FBIS), and became a part of the [[Central Intelligence Agency]] (CIA) as that organization was formed following the [[National Security Act of 1947]]. Its original mission revolved around radio and press agency monitoring, built on what was already becoming an “almost mature, trained and disciplined” organization from the war experience.<ref name="rand">{{Cite book |last1=Williams |first1=Heather J. |last2=Blum |first2=Ilana |date=2018-05-17 |title=Defining Second Generation Open Source Intelligence (OSINT) for the Defense Enterprise |url=https://www.rand.org/pubs/research_reports/RR1964.html |language=en |publisher=[[RAND Corporation]] |doi=10.7249/rr1964 |isbn=9780833098832}}</ref>
+
+In response to the [[Cuban Missile Crisis]] and [[START Treaty]], FBIS was tasked with monitoring for clandestine and encoded messages from all nations and coordinating broadcast media contact points who could instantly broadcast urgent messages on "All Channels" and "All Calls".
+
+In 1967, the Service's mission was expanded to cover foreign mass media transmitted by radio, television, and print.
+[[File:Fbis.png|thumb|Logo of FBIS in the 2000s.]]
+In 2007, [[Readex]] announced its plans to create a digital edition entitled Foreign Broadcast Information Service (FBIS) Daily Reports, 1941–1996. {{As of|2017|03}}, this collection is available online via a paid subscription to Readex, as are Daily Report Annexes for 1974–1996.<ref>{{cite web|url=https://www.readex.com/content/foreign-broadcast-information-service-fbis-daily-reports-1941-1996 |title=Foreign Broadcast Information Service (FBIS) Daily Reports, 1941-1996 |date=19 April 2012 |access-date=29 March 2017}}</ref>
+
+The FBIS became the Open Source Center (OSC) within the CIA in 2005; the CIA discontinued public access to OSC in 2013.<ref>{{cite web|url=https://guides.library.manoa.hawaii.edu/c.php?g=105339&p=686901|archiveurl=https://web.archive.org/web/20191025044317/https://guides.library.manoa.hawaii.edu/c.php?g=105339&p=686901|archivedate=October 25, 2019|url-status=dead|title=Government Documents - Intelligence Agencies: Foreign Broadcast Information Service|work=Foreign Broadcast Information Service History, Part 1: 1941-1947|via=University of Hawaii}}</ref>
+
+==Services==
+FBIS had approximately 20 stations, commonly called bureaus, that were located around the world. These stations operated as an adjunct of a U.S. embassy/consulate or military command. Bureaus opened and closed at various times depending on the world situation and local circumstances. These stations were not covert and operated with the consent of the host government. In addition, a few of the bureaus were located on territory belonging to or administered by the U.S. such as [[Key West]], Florida, [[Bahia Sucia, Puerto Rico]],<ref>{{cite news|url=http://jfk.hood.edu/Collection/White%20Materials/Security-CIA-II/CIA%20II%20113.pdf|title=U.S. Radio-Monitoring Station In Puerto Rico Linked to C.I.A.|newspaper=The New York Times|date=December 11, 1967<!--see https://www.nytimes.com/1967/12/11/archives/us-radiomonitoring-station-in-puerto-rico-linked-to-cia-cuban.html for date-->|via=jfk.hood.edu/ The Harold Wisberg Archive Digital Collection}}</ref> the [[Panama Canal Zone]], etc. The personnel in the stations were both U.S. citizens and foreign nationals who were responsible for the collection, translation, and dissemination of foreign open source material. Depending on location, and the availability of print media, these personnel may have been responsible for translation of more than one language. Because of the large number print/radio/TV/satellite sources worldwide FBIS did not collect all open source material, but only those sources that met the requirements of the [[United States Intelligence Community|Intelligence Community]].
+
+Besides the translations done overseas a large volume of less-time sensitive material was sent to FBIS headquarters in Rosslyn and Reston where a more detailed translation could take place.
+
+Not only were translations provided by in-house FBIS personnel, but approximately 700 independent contractors were also employed.
+
+===Joint Publications Research Service===
+The '''Joint Publications Research Service''' ('''JPRS''') was a [[United States]] government defense-funded organization that was absorbed into FBIS but its funding and personnel did not transfer.  For all practical purposes it ceased its massive operations (80,000 reports since 1957) in 1970. JPRS translations were merged with daily reports of the FBIS in 1995, then wound down to virtually nothing under FBIS by 1997.
+
+According to FBIS, access to current and past JPRS reports is possible via [[World News Connection]].  In 2012, [[Readex]], a division of NewsBank, began releasing its digital edition entitled ''Joint Publications Research Service (JPRS) Reports, 1957–1994''. {{as of|2022}}, access to this material is available through some university libraries.<ref>{{cite web|url=https://www.library.nd.edu/database/pWCFbFv5Qs4IUQgW4Qaka|title=Joint Publications Research Service (JPRS) Reports, 1957-1994|via=University of Notre Dame|accessdate=February 5, 2022}}</ref>
+
+According to the [[Imperial War Museum]], JPRS was a [[CIA]] operation operating out of the [[Department of Commerce]].<ref>{{Cite journal|last=Imholtz|first=August A.|title=The Intelligence Agency That Came into the Cold|url=https://www.iwm.org.uk/sites/default/files/The%20Intelligence%20Agency%20That%20Came%20into%20the%20Cold-%20FBIS%20and%20the%20Cold%20War.pdf|journal=[[Imperial War Museum]]|pages=29}}</ref>
+
+==Customers==
+
+Material provided by FBIS was disseminated to over 700 recipients in not only the U.S. Intelligence Community, but also a large number of government, diplomatic and military organizations.
+
+The material provided by FBIS, although it came from openly available, public radio and TV broadcasts, was not made freely available to the American people, frequently due to copyright laws.
+
+==In the news==
+
+===Saving FBIS from budget cuts===
+
+The [[Federation of American Scientists]] launched a successful campaign in 1997 to save FBIS from planned budget cuts. During its campaign, FBIS was described by academicians at the time as the "biggest bang for the buck in the American intelligence community."<ref name="rand" />
+
+===The Larry Chin spy incident===
+
+[[Larry Wu-tai Chin]] worked for FBIS from 1952 to 1981 and sold classified documents to China.
+
+==Similar organizations==
+
+===Australia===
+* [[Office of National Intelligence]] [[Open Source Centre]]
+
+===Great Britain===
+* [[BBC Monitoring]]
+
+==References==
+{{reflist}}
+* [https://web.archive.org/web/20050418185420/http://www.govexec.com/features/0304/0304managetech.htm Fighting a War of Words]
+* [https://www.pbs.org/wgbh/pages/frontline/shows/spy/spies/four.html PBS Frontline on four Chinese espionage investigations]
+* [https://web.archive.org/web/20050527171909/http://www.ona.gov.au/index.shtml Australian Office of National Assessments]
+* [https://www.globalsecurity.org/intell/library/reports/2004/australia_intell-inquiry_7-2_ona.htm Australian Government Inquiry into Australian Intelligence Agencies]
+* [https://fas.org/irp/fbis/riddel.html Remarks by J. Niles Riddel D/Director FBIS at the 1st Int'l Symposium "National Security & National Competitiveness: Open Source Solutions" 2 Dec 92 ]
+* {{wikicite|reference=[https://web.archive.org/web/20090902005438/https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/foreign-broadcast-information-service/index.html "Foreign Broadcast Information Service History Part I: 1941–1947"] by Joseph E. Roob. Written in 1969, declassified in 2009.|ref={{harvid|Roob|1969}}}}
+
+===Specified references===
+# {{note|FBIStoOSC_WashingtonPost}} {{cite news|first=Susan B.|last=Glasser|pages=A35|title=Probing Galaxies of Data for Nuggets: FBIS Is Overhauled and Rolled Out to Mine the Web's Open-Source Information Lode|date=2005-11-25|newspaper=The Washington Post  |url=https://www.washingtonpost.com/wp-dyn/content/article/2005/11/24/AR2005112400848.html?referrer=email&referrer=email}}
+
+==Further reading==
+* Breckinridge, Scott D. (1986), ''The CIA and the US Intelligence System.'' About the structure of the US intelligence community.
+* Lowenthal, Mark M. (8th edition, 2020), ''Intelligence: From Secrets to Policy.'' About the role of intelligence in policymaking.
+* Richelson, Jeffrey T. (2002), ''The Wizards of Langley'' {{ISBN|0-81334-059-4}}. About the CIA Directorate of Science and Technology.
+* Shulsky, Abram N. and Gary James Schmitt (1991), ''Silent Warfare'' {{ISBN|1-57488-345-3}}. About basic concepts and issues involved in government intelligence.
+* [https://web.archive.org/web/20061005114905/https://www.odci.gov/csi/studies/vol48no3/article05.html "Sailing the Sea of OSINT (Open-Source Intelligence) in the Information Age"] by Stephen C. Mercado. Studies in Intelligence  vol. 48, no. 3, 2004.
+* [https://web.archive.org/web/20080917182601/https://www.odci.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/Vol49no2/reexamining_the_distinction_3.htm "Reexamining the Distinction Between Open Information and Secrets"] by Stephen C. Mercado. Studies in Intelligence, vol. 49, no. 2, 2005
+* [https://web.archive.org/web/20100424154808/https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/volume-54-number-1/the-scope-of-fbis-and-bbc-open-source-media.html "The Scope of FBIS and BBC Open Source Media Coverage, 1979–2008"] by Kalev Leetaru. Studies in Intelligence, Vol. 54, no.1, 2010
+
+==External links==
+* {{Official website|http://www.fbis.gov/}} {{Webarchive|url=https://web.archive.org/web/20041210234009/http://www.fbis.gov/|date=2004-12-10}}
+* [https://www.opensource.gov/ FBIS homepage] {{Webarchive|url=https://web.archive.org/web/20100527132652/https://www.opensource.gov/ |date=2010-05-27 }} 
+* {{Deprecated archive|url=https://archive.today/20130102182901/http://wnc.dialog.com/|title=World News Connection|sec=el}}
+* [http://www.readex.com/readex/product.cfm?product=246 Readex online edition of FBIS Daily Report] {{Webarchive|url=https://web.archive.org/web/20120206055640/http://www.readex.com/readex/product.cfm?product=246 |date=2012-02-06 }}
+* [https://www.readex.com/content/joint-publications-research-service-jprs-reports-1957-1994 Readex index of Joint Publications Research Service (JPRS) Reports, 1957-1994]
+* [https://www.readex.com/content/joint-publications-research-service-jprs-reports-1957-1995 Readex digital edition of Joint Publications Research Service (JPRS) Reports, 1957-1994]
+* [https://fas.org/irp/fbis/ Federation of American Scientists webpage on FBIS]
+* [https://fas.org/irp/fbis/riddel.html DD/FBIS Speech at 1992 Open Source Solutions Symposium]
+* [http://jesse.openflows.org/OSI.html An essay on Open Source Intelligence] {{Webarchive|url=https://web.archive.org/web/20050414083531/http://jesse.openflows.org/OSI.html |date=2005-04-14 }}
+* [https://www.archives.gov/research/guide-fed-records/groups/262.html National Archives - Records of the Foreign Broadcast Intelligence Service (1939-47)]
+* [https://www.oac.cdlib.org/findaid/ark:/13030/kt0k40329q/ Inventory of the United States Foreign Broadcast Intelligence Service Miscellaneous Records] and [https://digitalcollections.hoover.org/objects/91 selected sound recordings online] at the Hoover Institution Archives, Stanford University.
+* [https://www.lib.umn.edu/libdata/page_print.phtml?page_id=1734 Guide to JPRS (Joint Publications Research Service) Reports]
+* [https://guides.library.harvard.edu/jprs Research guide from Harvard's library]
+* [https://www.cia.gov/readingroom/sites/default/files/FBIS_history_part1_0.pdf Foreign Broadcast Information Service : History] (Part 1: 1941-1947)
+
+{{Authority control}}
+
+[[Category:Central Intelligence Agency]]
+[[Category:Open-source intelligence in the United States]]
+[[Category:Government agencies established in 1941]]
+[[Category:Federal Communications Commission]]
+[[Category:20th century in Portland, Oregon]]
+[[Category:Reston, Virginia]]
+[[Category:Organizations based in Fairfax County, Virginia]]
