@@ -26,3 +26,4 @@ Overené a opravené: nepotvrdené čipsy a „prvý prípad exfiltrácie“ vyp
 Drift: odstránená trojitá morálka (úvod, OIG, zhrnutie), úderné vety (Hudba sa zmenila., Doma fotografoval., Peniaze na Amesovi bolo vidno., Hanssen nebol nováčik.), otázka rámčeka preformulovaná (úvod prezrádzal krtka), odseky so začiatočným dátumom.
 Poznámka k AI 19-10: pôvodná verzia (otvorený kufor, čipsy z neovereného promptu) uložená ako raw/obrazky-stare/19-10-hranica-ai-v1.jpg; 2026-11-26 nahradená novou podľa opraveného promptu (zatvorený kufor Fordu Sierra, prebaľovanie na veku, pohraničník odvádza psa; čitateľný nápis SIERRA – ponechaný).
 Most von → kap. 20: Izrael 1948, Buenos Aires 1960, muž v automobilke (Eichmann bez mena).
+- 2026-11-27: ľahká štylistická redakcia podľa [[kontroly/plan-redakcie-cast4-2026-11-27]] (posudky troch čitateľov).

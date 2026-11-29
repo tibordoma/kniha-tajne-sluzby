@@ -1,0 +1,110 @@
+{{short description|Telecommunication interception facility}}
+{{Use mdy dates|date=March 2021}}
+{{coord|37|47|07|N|122|23|48|W|display=title|type:landmark_region:US-CA}}
+[[File:Picture 001-small.jpg|thumb|300px|Room 641A's exterior]]
+{{NSA surveillance}}
+
+'''Room 641A''' is a telecommunication interception facility operated by [[AT&T]] for the U.S. [[National Security Agency]], as part of an [[Mass surveillance in the United States|American mass surveillance program]]. The facility commenced operations in 2003, and its purpose was publicly revealed by AT&T technician [[Mark Klein]] in 2006.<ref name=WiredEvidence /><ref name=wired1/>
+
+==Description==
+Room 641A is located in the [[SBC Communications]] building at 611 Folsom Street, [[San Francisco]], three floors of which were occupied by [[AT&T]] before SBC purchased AT&T.<ref name=WiredEvidence /> The room was referred to in internal AT&T documents as the ''SG3 [Study Group 3] Secure Room''.
+
+The room measures about {{convert|24|by|48|ft}} and contains several racks of equipment, including a [[Narus Inc.|Narus]] STA 6400, a device designed to intercept and analyze Internet communications at very high speeds.<ref name=WiredEvidence/> It is fed by [[Optical fiber|fiber optic]] lines from [[beam splitter]]s installed in fiber optic trunks carrying [[Internet backbone]] traffic.<ref name=kleinex /> In the analysis of J. Scott Marcus, a former [[Chief technology officer|CTO]] for [[GTE]] and a former adviser to the [[Federal Communications Commission]], it has access to all Internet traffic that passes through the building, and therefore "the capability to enable surveillance and analysis of internet content on a massive scale, including both overseas and purely domestic traffic."<ref name=marcus1 />
+
+The existence of the room was revealed by former AT&T technician [[Mark Klein]] and was the subject of a 2006 [[class action]] lawsuit by the [[Electronic Frontier Foundation]] against AT&T.<ref name=EFFdocs/> Klein claims he was told that similar [[black room]]s are operated at other facilities around the country.<ref name=WiredVindicate/>
+
+Room 641A and the controversies surrounding it were subjects of an episode of ''[[Frontline (U.S. TV series)|Frontline]]'',<ref>{{cite web|url=https://www.pbs.org/wgbh/frontline/documentary/homefront/?|title=Spying on the Homefront|work=Frontline|publisher=PBS|access-date=August 1, 2013}}</ref> the current affairs documentary program on [[Public Broadcasting Service|PBS]]. It was originally broadcast on May 15, 2007. It was also featured on PBS's ''[[NOW on PBS|NOW]]'' on March 14, 2008. The room was also covered in the PBS ''[[Nova (American TV series)|Nova]]'' episode "The Spy Factory".
+
+==Lawsuits==
+The [[Electronic Frontier Foundation]] (EFF) filed a class-action lawsuit, ''[[Hepting v. AT&T]]'', against the company on January 31, 2006, accusing the telecommunication company of violating the law and the privacy of its customers by collaborating with the [[National Security Agency]] (NSA) in a massive, illegal program to [[wiretap]] and [[Data mining|data-mine]] Americans' communications. On July 20, 2006, a federal judge denied the government's and AT&T's motions to dismiss the case, chiefly on the ground of the [[state secrets privilege]], allowing the lawsuit to go forward. On August 15, 2007, the case was heard by the [[United States Court of Appeals for the Ninth Circuit|Ninth Circuit Court of Appeals]] and was dismissed on December 29, 2011, based on a [[Foreign Intelligence Surveillance Act of 1978 Amendments Act of 2008|retroactive grant of immunity]] by Congress for telecommunications companies that cooperated with the government. The U.S. Supreme Court declined to hear the case.<ref name="eff-hepting">{{cite web |title=Hepting v. AT&T &#124; Electronic Frontier Foundation |url=https://www.eff.org/cases/hepting |publisher=Eff.org |date=January 31, 2006 |access-date=February 12, 2014}}</ref>
+
+A separate case filed by the Electronic Frontier Foundation was titled ''[[Jewel v. NSA]]'' and was filed on September 18, 2008. After many years of litigation, on April 25, 2019, the ruling from the Northern District of California<ref name=JewelvNSA/> concluded that the evidence presented by the plaintiff's experts was insufficient: "the Court confirms its earlier finding that Klein cannot establish the content, function, or purpose of the secure room at the AT&T site based on his own independent knowledge." The ruling noted that "Klein can only speculate about what data were actually processed and by whom in the secure room and how and for what purpose, as he was never involved in its operation." The Court further went on to discredit other experts called upon, citing their heavy reliance on the Klein declaration.
+
+In the spring of 2006, over 50 other lawsuits were filed against various telecommunications companies in response to the article.<ref>{{cite web |title=Hepting v. AT&T |url=https://www.eff.org/cases/hepting |website=Electronic Frontier Foundation |date=July 1, 2011}}</ref> There has been speculation that several rooms similar to this exist all over the United States.<ref>{{cite journal |last=Wolfson |first=Stephen |title=The NSA, AT&T, and the Secrets of Room 641A |journal=VS: A Journal of Law and Policy for the Information Society |volume=3 |issue=3 |url=https://kb.osu.edu/bitstream/handle/1811/72816/1/ISJLP_V3N3_411.pdf |access-date=March 3, 2021}}</ref><ref>{{cite news |last1=Gallagher |first1=Ryan |last2=Moltke |first2=Henrik |title=The NSA's Hidden Spy Hubs in Eight U.S. Cities |url=https://theintercept.com/2018/06/25/att-internet-nsa-spy-hubs/ |work=The Intercept |date=June 25, 2018 |access-date=March 4, 2021}}</ref>
+
+==Gallery==
+<gallery>
+File:SER marcus decl.djvu|page=17|Page 17: Basic diagram of how the alleged wiretapping was accomplished. From [[Electronic Frontier Foundation|EFF]] court filings.<ref name=marcus1 />
+File:SER klein exhibits.djvu|page=9|Page 9: More complicated diagram of how it allegedly worked. From EFF court filings.<ref name=kleinex/>
+File:Fiber optic tap.png|A fiber optic tap
+</gallery>
+
+==See also==
+{{Portal|San Francisco Bay Area|United States|Politics}}
+* {{anl|33 Thomas Street}}
+* {{anl|Cabinet noir}}
+* {{anl|ECHELON}}
+* {{anl|Fairview (surveillance program)|Fairview}}
+* {{anl|Fiber tapping}}
+* [[Hemisphere Project]] – Mass surveillance program conducted by AT&T and paid for by the DEA
+* {{anl|Main Core}}
+* {{anl|NSA warrantless surveillance controversy}}
+* {{anl|President's Surveillance Program}}
+* {{anl|PRISM}}
+* {{anl|Signals intelligence}}
+* {{anl|Upstream collection}}
+* {{anl|Utah Data Center}}
+
+==References==
+{{reflist|30em|refs=
+<ref name=JewelvNSA>[https://www.eff.org/files/2019/04/25/2019-04-25_order_dckt_462_0.pdf Jewel v. NSA April 2019 ruling]</ref>
+
+<ref name=wired1>{{cite news |url=https://www.wired.com/2012/03/ff-nsadatacenter/ |title=The NSA Is Building the Country's Biggest Spy Center (Watch What You Say) |last=Bamford |first=James |magazine=Wired |date=March 15, 2012 |access-date=December 13, 2025|archive-date=April 4, 2012 |archive-url=https://web.archive.org/web/20120404172946/http://www.wired.com/threatlevel/2012/03/ff_nsadatacenter/all/1 |url-status=live|url-access=limited }}</ref>
+
+<ref name=WiredEvidence>{{cite magazine
+ |url         = http://www.wired.com/science/discoveries/news/2006/05/70908
+ |title       = AT&T Whistle-Blower's Evidence
+ |magazine     = Wired
+ |date        = May 17, 2006
+|access-date  = December 13, 2025
+|url-status     = dead
+ |archive-url  = https://web.archive.org/web/20080408142136/http://www.wired.com/science/discoveries/news/2006/05/70908
+ |archive-date = April 8, 2008
+}}</ref>
+
+<ref name=EFFdocs>{{cite web
+ |url=https://www.eff.org/cases/att
+ |title=NSA Multi-District Litigation
+ |publisher=Electronic Frontier Foundation
+ |access-date=February 27, 2009
+}}</ref>
+
+<ref name="WiredVindicate">{{cite news
+ |last1=Kravets
+ |first1=David
+ |title=NSA Leak Vindicates AT&T Whistleblower
+ |url=https://www.wired.com/2013/06/nsa-whistleblower-klein/
+ |newspaper=[[Wired (magazine)|Wired]]
+ |date=June 27, 2013
+|access-date=December 13, 2025
+|archive-url=https://web.archive.org/web/20130701040549/http://www.wired.com/threatlevel/2013/06/nsa-whistleblower-klein/
+|archive-date=July 1, 2013
+|url-status=live
+|url-access=limited
+}}</ref>
+
+<ref name=marcus1>
+"Marcus Declaration" Document from Hepting vs AT&T lawsuit from 2006. Reported by Ryan Singel in Wired Magazine, article [https://web.archive.org/web/20070717050658/http://www.wired.com/politics/law/news/2007/06/spy_room "AT&T 'Spy Room' Documents Unsealed; You've Already Seen Them"] 6/13/07, Documents posted at the Electronic Frontier Foundation [http://eff.org/legal/cases/att File "SER marcus decl.pdf website] (PDF)</ref>
+
+<ref name=kleinex>
+"Klein Exhibit" Document from Hepting vs AT&T lawsuit from 2007. Reported by Ryan Singel in Wired Magazine, article [https://web.archive.org/web/20070717050658/http://www.wired.com/politics/law/news/2007/06/spy_room "AT&T 'Spy Room' Documents Unsealed; You've Already Seen Them"] 6/13/07, Documents posted at the Electronic Frontier Foundation [http://eff.org/legal/cases/att File "SER_klein_exhibits.pdf website] (PDF)</ref>
+}}
+
+==External links==
+*{{cite web |title=Electronic Frontier Foundation's web page about NSA's domestic spying |url=https://www.eff.org/nsa-spying }}
+*{{cite web |title=Technician Mark Klein discussing Room 641A |work=[[Countdown with Keith Olbermann|Countdown]] episode |date=November 7, 2007 |via=[[YouTube]] |url=https://www.youtube.com/watch?v=QP2tKBtUpVg |archive-date=March 10, 2016 |archive-url=https://web.archive.org/web/20160310115202/https://www.youtube.com/watch?v=QP2tKBtUpVg |access-date=August 25, 2016 |url-status=bot: unknown }}
+*{{Cite web|url=http://jnslp.com/wp-content/uploads/2014/05/On-the-Bulk-Collection-of-Tangible-Things.pdf|title=On Bulk Collection of Tangible Things|last=Kris|first=David|date=2014|website=Journal of National Security Law & Policy|archive-url=https://web.archive.org/web/20171027001737/http://jnslp.com/2014/05/08/on-the-bulk-collection-of-tangible-things/|archive-date=2017-10-27|url-status=live}}
+
+{{AT&T}}
+{{National Security Agency}}
+
+[[Category:AT&T buildings]]
+[[Category:George W. Bush administration controversies]]
+[[Category:History of cryptography]]
+[[Category:Locations in the history of espionage]]
+[[Category:National Security Agency facilities]]
+[[Category:Privacy of telecommunications]]
+[[Category:Signals intelligence]]
+[[Category:Privacy in the United States]]
+[[Category:Organizations based in San Francisco]]
+[[Category:Individual rooms]]

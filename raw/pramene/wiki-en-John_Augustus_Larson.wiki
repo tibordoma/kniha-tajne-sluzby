@@ -1,0 +1,74 @@
+{{Short description|American police officer and inventor (1892–1965)}}
+{{Infobox scientist
+| image             = John Larson in 1921.jpg
+| caption           = John Larson in 1921
+| birth_date        = {{Birth date|1892|12|11}}
+| birth_place       = [[Shelburne County, Nova Scotia|Shelburne]], [[Nova Scotia]], [[Canada]]
+| death_date        = {{Death date and age|1965|10|01|1892|12|11}}
+| death_place       = [[Nashville, Tennessee|Nashville]], [[Tennessee]]
+| citizenship       = [[United States|U.S.]]
+| field             = [[Medicine]]<br/>[[Criminology]]
+| alma_mater        = [[University of California, Berkeley]], [[Rush Medical College]]
+| doctoral_advisor  = 
+| doctoral_students = 
+| known_for         = [[Criminology]], [[Polygraphy]]
+| education         = [[Boston University]] (M.Sc., 1915)<br> [[University of California, Berkeley]] (Ph.D., 1920) [[Rush Medical College]] (M.D.)
+| workplaces        = [[Berkeley Police Department]]
+| occupation        = Police Officer, Forensic Psychiatrist
+| influences        = 
+| influenced        = 
+| signature         = 
+}}
+'''John Augustus Larson''' (11 December 1892 – 1 October 1965) was a [[police officer]] and [[forensic psychiatrist]] and became famous for his invention of the modern [[polygraph]] device used in [[forensic identification|forensic investigations]].<ref>Bellis, M. {{Deprecated archive|url=https://archive.today/20120714143118/http://inventors.about.com/od/fstartinventions/a/forensic_2.htm|title=Police Technology and Forensic Science: History of the Lie Detector or Polygraph Machine}}.About.com Inventors.</ref> He was the first American police officer with an academic [[doctor of philosophy|doctorate]] and to use the polygraph in criminal investigations.<ref name="carlsen">Carlsen E (2010). [http://alumni.berkeley.edu/news/california-magazine/spring-2010-searchlight-gray-areas/truth-machine Truth in the machine] {{Webarchive|url=https://web.archive.org/web/20110624024640/http://alumni.berkeley.edu/news/california-magazine/spring-2010-searchlight-gray-areas/truth-machine |date=2011-06-24 }}. ''California Magazine'', Cal Alumni Association, Berkeley</ref><ref>Gordon, N. J. (2008). [http://www.policechiefmagazine.org/magazine/index.cfm?fuseaction=display_arch&article_id=1614&issue_id=92008 Today's Instruments for Truth Testing]. ''The Police Chief'', vol. '''75''', no. 9.</ref>
+After a famed career in criminal investigation, he died of a [[heart attack]] in [[Nashville, Tennessee]], at the age of 73.<ref>[https://web.archive.org/web/20080421133952/http://www.time.com/time/magazine/article/0,9171,834456,00.html Milestones on Time magazine]</ref>
+
+==Early life and career==
+Larson was born in [[Shelburne County, Nova Scotia|Shelburne]], [[Nova Scotia]], [[Canada]], to [[Swedes|Swedish]] parents. His family moved to [[New England]] in his early childhood, though his parents soon divorced. He studied [[biology]] at [[Boston University]] holding down odd jobs to support himself, ranging from busboy and paperboy to stonecutter and elevator operator. In 1915, he earned a master's degree with a thesis on [[fingerprinting|fingerprint identification]]. This work inspired his interest in [[forensic science]] and led him to the [[University of California, Berkeley]], where he obtained a [[Ph.D.]] in [[physiology]] in 1920.<ref>Alder, K (2007). [https://books.google.com/books?id=UXQQNJrGmHYC ''The Lie Detectors: The History of an American Obsession'']. Free Press, Simon and Schuster, Inc, pp. 23-25. {{ISBN|0-7432-5988-2}}</ref>
+
+Having done moonlighting work as a student for the Berkeley Police Department, he joined the force in 1920. His great insight was to integrate a test for [[blood pressure]], developed by [[William Moulton Marston]], with measurements for [[pulse]], [[respiration (physiology)|respiration]] and [[Galvanic skin response|skin conductivity]], to make a comprehensive lie detection tool. He was also highly encouraged by his police chief [[August Vollmer]].
+
+Larson later went to medical school and received an M.D. at [[Rush Medical College]]. He performed psychiatric evaluations of parolees in the Illinois State correctional system, and then worked at various mental health institutions including in Detroit, Seattle, and Indiana.<ref>{{Cite journal |last=Larson |first=John |date=1929 |title=Psychology in Criminal Investigation. |url=https://doi.org/10.1177/000271622914600128 |journal=The Annals of the American Academy of Political and Social Science |volume=146 |issue=1|pages=258–268 |doi=10.1177/000271622914600128 |s2cid=145380796 |url-access=subscription }}</ref><ref>{{Cite web |title=Truth in the Machine |url=https://alumni.berkeley.edu/california-magazine/spring-2010-searchlight-on-gray-areas/truth-machine/ |access-date=2023-11-08 |website=Cal Alumni Association |language=en-US}}</ref><ref>{{Cite journal |date=2019-03-01 |title=Chicago: Where Polygraph Becomes a Science |journal=European Polygraph |language=en |volume=13 |issue=1 |pages=7–23 |doi=10.2478/ep-2019-0001 |issn=1898-5238|doi-access=free |hdl=11315/25450 |hdl-access=free }}</ref>
+
+==Invention of polygraph==
+The instrument, with its diverse collection of physiological indices, became known as the polygraph, which Larson then fully developed for forensic use in 1921, and applied it in police investigations at the Berkeley Police Department.<ref>Matté, J A (1996). [https://books.google.com/books?id=4yThE6vChBAC&dq=john+larson+polygraph&pg=PA22 ''Forensic psychophysiology using the polygraph: scientific truth verification, lie detection'']. J.A.M. Publications, p. 22. {{ISBN|0-9655794-0-9}}</ref><ref>Segrave, K (2004). [https://books.google.com/books?id=Kr3xmUi61goC&dq=john+larson+polygraph&pg=PA10 ''Lie detectors: a social history'']. McFarland, pp. 18-19. {{ISBN|0-7864-1618-1}}</ref> His instrument provided continuous readings of blood pressure, rather than discontinuous readings of the sort found in Marston's device. 
+
+On April 19, 1921, the device used in a criminal case for the first time following a string of thefts at an all-girls dorm, College Hall, at the [[University of California, Berkeley]].<ref name=":0">{{Cite news |last=Katwala |first=Amit |title=The Lie Detector Was Never Very Good at Telling the Truth |url=https://www.wired.com/story/lie-detector-never-very-good-at-telling-truth/ |access-date=2026-04-16 |work=Wired |language=en-US |issn=1059-1028}}</ref> At the suggestion of police chief [[August Vollmer]], Larson questioned the 90 residents of the house with the polygraph.<ref name=":0" /> 
+
+In the summer of 1921, the [[San Francisco Call|''San Francisco Call and Post'']] arranged for Larson to use the apparatus to test William Hightower, accused of murdering a priest in [[San Francisco]]. The newspaper reported Larson's findings the following morning: Hightower was pronounced guilty by impartial science. The graphic results of the interrogation were printed large across the page, with arrows marking each presumed lie. Vollmer exalted the machine to the press, which renamed it the 'lie detector.' However, Larson himself used to refer to his apparatus as a 'cardio-pneumo psychogram,' which basically consisted of a modification of an Erlanger [[Sphygmomanometer]].<ref>[http://www.lie2me.net/thepolygraphmuseum/id16.html The Polygraph Museum John Larson's Breadboard Polygraph]</ref>
+
+==Legacy==
+Larson married Margaret Taylor, a [[freshman]] victim of the College Hall case at the University of California, Berkeley, who had been the first person he ever interrogated on the lie detector. According to called her back to the lab for more tests and asked her to answer the question, "Do you love me?".<ref name=":0" /> The pair married 16 months later. On the day of the wedding, a story about the couple appeared in ''[[San Francisco Examiner]]'', and the polygraph results were described as follows: "the wings of the ‘lie detector’ trembled, fluttered, waved a frantic SOS."<ref name=":0" />
+
+Over the next fifteen years, he collected hundreds of files on successful criminal cases where his polygraph solved murders, robberies, thefts and sex crimes. His instrument was nicknamed 'Sphyggy' by the press who covered Larson's crime solving escapades in the 1920s and '30s; Sphyggy because they couldn't pronounce 'Sphygmomanometer.' <ref>[http://www.kenalder.com/liedetectors/larson.htm John Larson’s California]</ref> The polygraph is included in the [[Encyclopædia Britannica]] Almanac 2003's list of 325 greatest inventions.<ref>{{cite web |title=Greatest Inventions of All Time |url=http://www.i-dineout.com/pages2003/inventions1.html |website=i-dineout.com |accessdate=23 March 2019 |date=2002 |archive-date=1 November 2008 |archive-url=https://web.archive.org/web/20081101020706/http://www.i-dineout.com/pages2003/inventions1.html |url-status=dead }}</ref> This first polygraph instrument of Larson is now at the [[Smithsonian Institution]] in [[Washington, D.C.]] It first appeared in action in a moving picture in 1926 in the silent police serial ‘’Officer 444’’.
+
+Due to differing methods of using his device that Larson felt were incorrect and abusive by some law enforcement, he eventually came to regret having invented it, writing in 1965:
+
+“Beyond my expectation, thru uncontrollable factors, this scientific investigation became for practical purposes a Frankenstein’s monster, which I have spent over 40 years in combating.”<ref>{{Cite web|url=https://alumni.berkeley.edu/california-magazine/spring-2010-searchlight-gray-areas/truth-machine|title=Truth in the Machine|date=2010-03-16|website=Cal Alumni Association|access-date=2019-01-18}}</ref>
+
+His contributions to the development of the polygraph are featured in the [[documentary film]] ''The Lie Detector'' which first aired on ''[[American Experience]]'' on January 3, 2023.<ref>[https://www.kpbs.org/news/2022/12/20/american-experience-the-lie-detector Robinson, Jennifer. "''American Experience'': ''The Lie Detector''," KPBS.org, Tuesday, December 20, 2022.] Retrieved January 3, 2023.</ref>
+
+==Bibliography==
+* ''The cardio-pneumo-psychogram in deception.'' Phillips Bros., Print (1924)
+* [https://www.amazon.com/dp/B00085JUN0  ''Single fingerprint system, (The Berkeley police monograph series)'']. D. Appleton (1924)
+* ''The use of the polygraph in the study of deception at the Institute of Juvenile Research, Chicago.'' Dept. of Public Welfare (1927)
+* ''Lying and its detection: A study of deception and deception tests (Behavior research fund. Monographs).'' The University of Chicago press (1932)
+* [https://alumni.berkeley.edu/california-magazine/spring-2010-searchlight-gray-areas/truth-machine  ''Truth in the Machine''] E. Carlson, Cal Alumni Association, UC Berkeley (2010)
+
+==See also==
+*[[Polygraph]]
+
+== References ==
+{{reflist}}
+
+==External links==
+* [http://www.lie2me.net/thepolygraphmuseum/id16.html The Polygraph Museum John Larson's Breadboard Polygraph] 
+{{Authority control}}
+
+{{DEFAULTSORT:Larson, John Augustus}}
+[[Category:American police detectives]]
+[[Category:Boston University College of Arts and Sciences alumni]]
+[[Category:University of California, Berkeley alumni]]
+[[Category:1892 births]]
+[[Category:1965 deaths]]
+[[Category:20th-century American inventors]]
+[[Category:Canadian emigrants to the United States]]

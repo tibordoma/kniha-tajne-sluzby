@@ -28,3 +28,4 @@ Oprava 2026-11-23: zhrnutie ešte uvádzalo „zoznam vedcov“ → „prelomil 
 Most von: „Homer“ = Maclean, Philby nazeral Gardnerovi cez plece → kap. 15.
 
 **Súvisiace stránky:** [[pripady/gouzenko-1945]], [[pripady/atomova-spionaz]], [[pripady/rosenbergovci]], [[technika/venona]], [[pramene/kap14-pramene]]
+- 2026-11-27: ľahká štylistická redakcia podľa [[kontroly/plan-redakcie-cast4-2026-11-27]] (posudky troch čitateľov).

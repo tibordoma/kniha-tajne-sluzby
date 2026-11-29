@@ -41,7 +41,7 @@ Porovnanie (kap. 1–4 / etalón kap. 7): priemerná veta 16,5 / 16,8, predložk
 
 ## Úprava metódy po pilote (kap. 20, posudky troch čitateľov)
 - Metriky nie sú kvóty. Otázka čitateľa len tam, kde ju naozaj má, a po udalosti; najviac jedna na podkapitolu; otvára odsek.
-- Začiatky viet sa pri redakcii vôbec nemenia (autor 2026-11-27: poradie sa nemá prehadzovať len pre to, aby veta nezačínala „V…“). Platí len drift 10 pri písaní nových textov.
+- Pri tejto redakcii sa začiatky viet neprehadzovali len preto, aby veta nezačínala „V…“ (dohoda platila len pre túto redakciu, autor ju 2026-11-27 zrušil ako trvalé pravidlo).
 - Súvetie deliť len pri dvoch súperiacich témach, inak prestavať.
 - Konce podkapitol: konkrétny fakt s iróniou ako v kap. 7, nie morálka; overiť, či myšlienku nenesie záverečný odsek, Na zamyslenie či zhrnutie.
 - Názory historikov stavať vedľa seba bez verdiktu. Po presunoch kontrolovať zámená, podmety a opakovania.
@@ -154,3 +154,16 @@ Porovnanie (kap. 1–4 / etalón kap. 7): priemerná veta 16,5 / 16,8, predložk
       [koniec „Philbyho podriadený“, otázok 0] … Chcel vraj napísať špionážny román bez konvenčného násilia, ktoré napriek Jamesovi Bondovi nikdy nebolo pre britskú tajnú službu typické, a ukázať ju bez romantiky, ako spôsob života mužov, ktorí chodia každý deň do kancelárie, ab
       [koniec „Muž, ktorého zradil Philby“, otázok 0] … Le Carré, ktorý viedol agentov, vypočúval a vlamoval sa do cudzích bytov, napísal hrdinu, ktorý sedí nad spismi a premýšľa, komu môže veriť. Každý z nich si z tajnej služby odniesol niečo iné, Fleming jej sny a le Carré jej pochyb
       [koniec „Reportér s balíčkom“, otázok 0] … Ani jeden z nich nepracoval pre cudziu mocnosť a ani jedného nebolo treba kupovať ani vydierať. Tajné služby však potrebujú aj ľudí na druhej strane, v cudzích ministerstvách, štáboch a službách, a tých treba najprv nájsť a získať
+
+## Výsledok (2026-11-27, redakcia ukončená)
+Všetky dvojice posúdili traja nezávislí čitatelia; zhodné pripomienky zapracované vo verziách 2. Podrobnosti: [[kontroly/redakcia-ch20-pred-po]], [[kontroly/redakcia-ch17-ch21-pred-po]], [[kontroly/redakcia-ch18-ch14-pred-po]], [[kontroly/redakcia-ch16-ch19-pred-po]]. Miesta „na rozhodnutie autora“ autor ponechal bez zmeny.
+
+| kap. | slov pred → po | priemerná veta pred → po | vety ≥ 40 slov pred → po | otázky pred → po |
+|---|---|---|---|---|
+| 14 | 3041 → 2994 | 17.3 → 16.5 | 2 → 1 | 0 → 0 |
+| 16 | 2386 → 2384 | 18.6 → 18.2 | 1 → 0 | 1 → 1 |
+| 17 | 2764 → 2731 | 18.7 → 18.1 | 4 → 4 | 0 → 1 |
+| 18 | 4008 → 3992 | 17.9 → 17.4 | 5 → 5 | 0 → 0 |
+| 19 | 2996 → 2997 | 17.6 → 17.2 | 1 → 1 | 1 → 1 |
+| 20 | 1981 → 2031 | 18.7 → 17.1 | 4 → 2 | 0 → 1 |
+| 21 | 3222 → 3175 | 19.1 → 18.7 | 1 → 1 | 0 → 0 |

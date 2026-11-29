@@ -12,7 +12,7 @@ Pramene: wiki-en-Lockheed_U-2, wiki-en-1960_U-2_incident, wiki-en-Francis_Gary_P
 - Eisenhower schvaľoval každý let osobne. 1955 Ženeva: Open Skies – Chruščov odmietol.
 
 ## 1. máj 1960
-- Grand Slam: Péšávar → Bajkonur, Čeľabinsk-65 (Majak), Pleseck → Bodø; lietadlo 56-6693 (Article 360). 15 dní pred summitom v Paríži.
+- Grand Slam: Péšávar → Bajkonur, Čeľabinsk-40 (v roku 1960; 1966 – 1994 Čeľabinsk-65, dnes Ozjorsk; Majak), Pleseck → Bodø; lietadlo 56-6693 (Article 360). 15 dní pred summitom v Paríži.
 - Pri Sverdlovsku (Kosulino) 3 rakety S-75, prvá zasiahla; celkom 14 rakiet; jedna zostrelila MiG-19, pilot Sergej Safronov zahynul. Powers nestihol samodeštrukciu kamery, vyhodilo ho z lietadla. Pri páde zahodil únikovú mapu, strieborný dolár s jedovatou ihlou (toxín z mäkkýšov, vyrobený len jeden) – ihlu si nechal. Na zemi zajatý (kolchozníci), Lubianka.
 - Krytie: 5. 5. NASA – lietadlo na výskum počasia, pilot hlásil problémy s kyslíkom; U-2 namaľované farbami NASA ukázané novinárom. 7. 5. Chruščov: „Musím vám prezradiť tajomstvo…“ – pilot žije. 11. 5. Eisenhower priznal zodpovednosť. Summit v Paríži sa rozpadol (16. 5.); OSN 23. – 26. 5. (erb – kap. 26).
 - Súd: priznal sa, 19. 8. 1960 – 3 roky väzenia + 7 rokov tábora; vymenený 10. 2. 1962 za Abela (kap. 16). V USA ho médiá najprv oslavovali, po ospravedlnení na súde označovali za zbabelca.

@@ -1,0 +1,64 @@
+{{Infobox Politik
+ | Meno             = Michal Kováč
+ | Rodné meno       = 
+ | Popis osoby      = 
+ | Portrét          = <!-- stačí presný názov súboru na Commons -->
+ | Veľkosť portrétu = 
+ | Popis portrétu   = 
+ | Podpis           = <!-- stačí presný názov súboru na Commons -->
+
+ | Poradie          = súčasný
+ | Úrad             = [[Zoznam veľvyslancov Slovenskej republiky|veľvyslanec Slovenskej republiky]] v [[Spojené arabské emiráty|SAE]] 
+ | Začiatok obdobia = [[12. november|12. novembra]] [[2019]]<ref>{{Citácia elektronického dokumentu | priezvisko =  | meno =  | autor =  | odkaz na autora =  | titul = Veľvyslanec Slovenskej republiky Michal Kováč odovzdal poverovacie listiny | url = https://www.mzv.sk/web/abudhabi/detail/-/asset_publisher/bZtjMy3iNwbo/content/velvyslanec-slovenskej-republiky-michal-kovac-odovzdal-poverovacie-listiny/ | vydavateľ = mzv.sk | dátum vydania =  | dátum aktualizácie =  | dátum prístupu = 2020-06-10 | miesto =  | jazyk =  | url archívu = https://web.archive.org/web/20200629132124/https://www.mzv.sk/web/abudhabi/detail/-/asset_publisher/bZtjMy3iNwbo/content/velvyslanec-slovenskej-republiky-michal-kovac-odovzdal-poverovacie-listiny/ | dátum archivácie = 2020-06-29 }}</ref>
+
+ | Koniec obdobia   = 
+ | Predchodca       = [[Dušan Horniak]]
+ | Nástupca         = 
+
+ | Poradie2         = 
+ | Úrad2            = poslanec [[Snemovňa národov Federálneho zhromaždenia|Snemovne národov FZ ČSFR]]
+ | Začiatok obdobia2= [[1992]]
+ | Koniec obdobia2  = [[31. december]] [[1992]]
+ | Predchodca2      = 
+ | Nástupca2        = 
+
+ | Dátum narodenia  = {{dnv|1961|12|5}}
+ | Miesto narodenia = [[Bratislava]], [[Československo|ČSSR]]
+ | Dátum úmrtia     = 
+ | Miesto úmrtia    = 
+ | Politická strana = [[Hnutie za demokratické Slovensko|HZDS]] (1992)
+ | Alma mater       = [[Ekonomická univerzita v Bratislave|VŠE]]
+ | Profesia         = podnikateľ, politik, diplomat
+ | Národnosť        = slovenská
+ | Vierovyznanie    = 
+ | Rodičia          = [[Michal Kováč]], [[Emília Kováčová]]
+ | Príbuzní         = 
+ | Súrodenci        = 
+ | Manžel           = 
+ | Manželka         = 
+ | Partner          = 
+ | Partnerka        = 
+ | Deti             = 
+ | Webstránka       = 
+ | Poznámky         = 
+ | Portál1          = 
+ | Portál2          = 
+}}
+Ing. '''Michal Kováč''' (* [[5. december]] [[1961]], [[Bratislava]]), označovaný často ako ''Michal Kováč mladší'', je slovenský podnikateľ, politik a diplomat, syn bývalého prezidenta Slovenskej republiky [[Michal Kováč|Michala Kováča]]. V minulosti pôsobil ako poslanec v [[Snemovňa národov Federálneho zhromaždenia|Snemovni národov FZ ČSFR]] za [[HZDS]].<ref name="sme"/> V 90. rokoch 20. storočia pôsobil ako podnikateľ, bol vyšetrovaný v rámci [[Kauza Technopol|kauzy Technopol]].<ref>{{Citácia periodika | priezvisko = | meno = | autor = | odkaz na autora = | titul = OĽaNO navrhuje zrušiť milosti pre obvinených v kauze Technopol, ktoré udelil exprezident Kováč | periodikum = WebNoviny.sk | odkaz na periodikum = | url = https://www.webnoviny.sk/olano-navrhuje-zrusit-milosti-pre-obvinenych-v-kauze-technopol-ktore-udelil-exprezident-kovac/ | issn = | vydavateľ = iSITA | miesto = Bratislava | dátum = 2019-09-05 | dátum prístupu = 2020-06-10 }}</ref> V roku 1995 bol [[Zavlečenie Michala Kováča ml.|násilne zavlečený do Rakúska]]. Neskôr pôsobil na [[Ministerstvo zahraničných vecí a európskych záležitostí Slovenskej republiky|Ministerstve zahraničných vecí a európskych záležitostí SR]]. Od roku 2019 pôsobí ako slovenský [[Zoznam veľvyslancov Slovenskej republiky|veľvyslanec]] v [[Spojené arabské emiráty|Spojených arabských emirátoch]].
+
+== Osobný život ==
+Kováč je ženatý, má dve dcéry, Michaelu a Kristínu.<ref name="sme">{{Citácia periodika | priezvisko = | meno = | autor = Pravda 2. 9. 1995 | odkaz na autora = | titul = Michal Kováč ml. a prípad Technopol | periodikum = SME | odkaz na periodikum = SME | url = https://www.sme.sk/c/2129697/michal-kovac-ml-a-pripad-technopol.html | issn = 1335-4418 | vydavateľ = Petit Press | miesto = Bratislava | dátum = 1995-09-02 | dátum prístupu = 2020-06-10 }}</ref>
+
+== Referencie ==
+<references />
+
+{{Biografický výhonok}}
+{{Autoritné údaje}}
+
+{{DEFAULTSORT:Kováč, Michal}}
+[[Kategória:Osobnosti z Bratislavy]]
+[[Kategória:Poslanci československého Federálneho zhromaždenia]]
+[[Kategória:Slovenskí diplomati]]
+[[Kategória:Absolventi Ekonomickej univerzity v Bratislave]]
+[[Kategória:Politici ĽS-HZDS]]
+[[Kategória:Veľvyslanci Slovenska v Spojených arabských emirátoch]]

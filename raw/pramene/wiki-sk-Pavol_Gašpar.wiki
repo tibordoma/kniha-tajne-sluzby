@@ -1,0 +1,101 @@
+{{Infobox Politik
+ | Meno              = Pavol Gašpar
+ | Rodné meno        = 
+ | Popis osoby       = slovenský právnik, riaditeľ [[Slovenská informačná služba|Slovenskej informačnej služby]]
+ | Portrét           = 
+ | Veľkosť portrétu  = 
+ | Popis portrétu    = 
+ | Podpis            = <!-- stačí presný názov súboru na Commons -->
+ | Poradie           = súčasný
+ | Úrad              = riaditeľ [[Slovenská informačná služba|Slovenskej informačnej služby]]
+ | Začiatok obdobia  = [[26. august]] [[2024]]
+ | Koniec obdobia    = 
+ | Predchodca        = 
+ | Nástupca          = 
+ | Poradie2          = bývalý
+ | Úrad2             = námestník riaditeľa [[Slovenská informačná služba|Slovenskej informačnej služby]]
+ | Začiatok obdobia2 = [[14. február]] [[2024]]
+ | Koniec obdobia2   = [[26. august]] [[2024]]
+ | Predchodca2       = 
+ | Nástupca2         = 
+ | Prezidenti2       = [[Zuzana Čaputová]] {{break}} [[Peter Pellegrini]]
+ | Premiér2          = [[Robert Fico]]
+ | Poradie3          = bývalý
+ | Úrad3             = štátny tajomník [[Ministerstvo spravodlivosti Slovenskej republiky|Ministerstva spravodlivosti]]
+ | Začiatok obdobia3 = [[25. október]] [[2023]]
+ | Koniec obdobia3   = [[14. február]] [[2024]]
+ | Predchodca3       = 
+ | Nástupca3         = 
+ | Premiér3          = [[Robert Fico]]
+ | Poradie4          = 
+ | Úrad4             = 
+ | Začiatok obdobia4 = 
+ | Predchodca4       = 
+ | Nástupca4         = 
+ | Dátum narodenia   = {{dnv|1988|01|07}}
+ | Miesto narodenia  = 
+ | Dátum úmrtia      = 
+ | Miesto úmrtia     = 
+ | Politická strana  = 
+ | Alma mater        = [[Paneurópska vysoká škola]]
+ | Profesia          = právnik
+ | Národnosť         = 
+ | Vierovyznanie     = 
+ | Rodičia           = [[Tibor Gašpar]]
+ | Príbuzní          = 
+ | Súrodenci         = Peter Gašpar
+ | Manželka          = Naďa Gašparová
+ | Partnerka         = 
+ | Deti              = 2
+ | Webstránka        = 
+ | Poznámky          = 
+ | Portál1           = Slovensko
+ | Portál2           = 
+ | Premiér           = [[Robert Fico]]
+ | Prezidenti        = [[Peter Pellegrini]]
+}}
+
+'''Pavol Gašpar''' (* [[7. január]] [[1988]], [[Nitra]]) je slovenský právnik, od augusta [[2024]] riaditeľ [[Slovenská informačná služba|Slovenskej informačnej služby]] (SIS).
+
+== Život ==
+Pavol Gašpar je synom bývalého slovenského policajného prezidenta, dnes člena parlamentného výboru pre obranu a bezpečnosť a podpredsedu [[Národná rada Slovenskej republiky|Národnej rady Slovenskej republiky]] [[Tibor Gašpar|Tibora Gašpara]].
+
+Podľa svojho životopisu vyštudoval v roku [[2011]] právo na súkromnej [[Paneurópska vysoká škola|Paneurópskej vysokej škole]]. Štúdium ukončil diplomovou prácou o [[Korupcia|korupcii]]. Denník ''[[SME]]'' však zistil, že ide o [[plagiát]], Gašpar doslovne odpísal celé kapitoly.<ref name="diplom">{{Citácia periodika | priezvisko = Vančo| meno = Martin | titul = Šéf SIS Pavol Gašpar napísal diplomovku o korupcii. Je to plagiát, doslovne odpísal celé kapitoly | periodikum = SME | odkaz na periodikum = SME | url = https://domov.sme.sk/c/23547479/gaspar-diplomova-praca-plagiat-sis.html?ref=tab | vydavateľ = Petit Press | miesto = Bratislava | dátum = 2025-09-22}}</ref> V rokoch [[2012]] až [[2013]] bol policajným vyšetrovateľom v [[Nitra|Nitre]]. Následne pôsobil ako štátny radca v kancelárii [[Súdna rada|Súdnej rady]]. V januári 2014 sa stal asistentom sudcu [[Najvyšší súd Slovenskej republiky|Najvyššieho súdu]]. V roku [[2016]] sa stal vyšším súdnym úradníkom.<ref name="sme-kandidat-na-sefa-sis-gaspar-junior"/> V životopise k nominácii na riaditeľa [[Slovenská informačná služba|SIS]] uviedol, že od roku [[2019]] pracuje v advokácii. Denník ''SME'' ale zistil, že do zoznamu advokátov bol zapísaný až [[25. január]]a [[2021]]. Od [[20. november|20. novembra]] [[2023]] mu bol výkon advokácie na vlastnú žiadosť pozastavený.<ref name="sme-kandidat-na-sefa-sis-gaspar-junior">{{Citácia periodika | priezvisko = Burčík | meno = Matúš | autor = | odkaz na autora = | titul = Kandidát na šéfa SIS Gašpar junior mlčí o tom, ako prišiel k luxusnej vile | periodikum = SME | odkaz na periodikum = SME | url = https://domov.sme.sk/c/23283464/gaspar-pavol-majetok-nehnutelnosti-sis.html#storm_gallery_226086 | issn = 1335-4418 | vydavateľ = Petit Press | miesto = Bratislava | dátum = 2024-02-16 | dátum prístupu = 2025-01-25 }}</ref>
+
+[[25. október|25. októbra]] [[2023]] ho [[Vláda Slovenskej republiky od 25. októbra 2023|štvrtá vláda Roberta Fica]] vymenovala za štátneho tajomníka [[Ministerstvo spravodlivosti Slovenskej republiky|Ministerstva spravodlivosti]].<ref name="dennikn-statnymi-tajomnikmi-budu-aj-gasparov">{{Citácia periodika | priezvisko = Koník | meno = Juraj | autor = | odkaz na autora = | titul = Štátnymi tajomníkmi budú aj Gašparov syn z poľovníckej chaty či otec a syn Kuffovci | periodikum = Denník N | odkaz na periodikum = Denník N | url = https://dennikn.sk/minuta/3646073/ | issn = 1339-844X | vydavateľ = N Press | miesto = Bratislava | dátum = 2023-10-25 | dátum prístupu = 2025-01-25 }}</ref>
+
+== Riaditeľ Slovenskej informačnej služby ==
+[[14. február]]a [[2024]] [[Vláda Slovenskej republiky od 25. októbra 2023|štvrtá vláda Roberta Fica]] odsúhlasila Gašparovu nomináciu na funkciu riaditeľa Slovenskej informačnej služby. SIS riadil ako námestník, vtedajšia prezidentka [[Zuzana Čaputová]] Gašpara do funkcie odmietla vymenovať.<ref name="dennikn-stal-sa">{{Citácia periodika | priezvisko = Kern | meno = Miro | autor = | odkaz na autora = Miro Kern | titul = Pavol Gašpar sa stal riaditeľom SIS, Pellegrini ho vymenoval po 72 dňoch | periodikum = Denník N | odkaz na periodikum = Denník N | url = https://dennikn.sk/minuta/4163483/ | issn = 1339-844X | vydavateľ = N Press | miesto = Bratislava | dátum = 2024-08-26 | dátum prístupu = 2025-01-25 }}</ref> [[26. august]]a [[2024]] ho prezident [[Peter Pellegrini]] vymenoval za riaditeľa [[Slovenská informačná služba|Slovenskej informačnej služby]].<ref>{{Citácia periodika | priezvisko = | meno = | autor = TASR | odkaz na autora = | titul = Prezident Pellegrini vymenoval Pavla Gašpara za riaditeľa SIS | periodikum = SME | odkaz na periodikum = SME | url = https://domov.sme.sk/c/23375320/pavol-gaspar-sis-riaditel-vymenovanie.html | issn = 1335-4418 | vydavateľ = Petit Press | miesto = Bratislava | dátum = 2024-08-26 | dátum prístupu = 2025-09-24}}</ref><ref>{{Citácia elektronického dokumentu | priezvisko = | meno = | autor = TASR | odkaz na autora = | titul = Prezident Peter Pellegrini vymenoval Pavla Gašpara za riaditeľa SIS | url = https://spravy.stvr.sk/2024/08/prezident-peter-pellegrini-vymenuje-pavla-gaspara-za-riaditela-sis/ | vydavateľ = Slovenská televízia a rozhlas | miesto = Bratislava | dátum vydania = 2024-08-26 | dátum aktualizácie = | dátum prístupu = 2025-09-24 | jazyk = }}</ref> Urobil tak 72 dní po vymenovaní inaugurácii do vlastnej funkcie.<ref name="dennikn-stal-sa"/> Pôvodne bol kandidátom [[SMER – sociálna demokracia|SMERu]] na funkciu riaditeľa Gašparov otec [[Tibor Gašpar]], prezidentka [[Zuzana Čaputová]] však dala najavo, že kvôli trestnému stíhaniu nomináciu Tibora Gašpara určite neschváli.<ref name="sme-kandidat-na-sefa-sis-gaspar-junior"/>
+
+== Kontroverzie ==
+Gašpar je vlastníkom viacerých nehnuteľností. Keď sa ho v súvislosti s tým novinári pýtali na zdroje príjmov, pretože v spomínaných funkciách nemohol potrebné prostriedky zarobiť, uviedol, že zastával funkcie, „o ktorých nemá potrebu vo svojom životopise verejne informovať“.<ref name=":1">{{Citácia elektronického dokumentu | priezvisko = Grim | meno = Jakub | autor = | odkaz na autora = | titul = Závan mečiarismu. Změní syn bývalého šéfa policie slovenskou tajnou službu na nástroj pomsty? | url = https://www.irozhlas.cz/zpravy-svet/zavan-meciarismu-zmeni-syn-byvaleho-sefa-policie-slovenskou-tajnou-sluzbu-na_2404190629_jgr | vydavateľ = Český rozhlas | miesto = Praha | dátum vydania = 2024-04-19 | dátum aktualizácie = | dátum prístupu = 2025-09-24 | jazyk = }}</ref>
+
+Vo februári 2022 bol Gašpar krátko obvinený za to, že na nahrávke z chaty v [[Čifáre|Čifároch]] prehováral vtedajšieho exministra vnútra a súčasného ministra obrany [[Robert Kaliňák|Roberta Kaliňáka]] (SMER) ku [[Krivá prísaha|krivej výpovedi]]. Prokurátor ale obvinenie po niekoľkých týždňoch zrušil a zastavil aj trestné stíhanie.<ref name=":1" />
+
+Bol tiež vyšetrovaný pre podozrenie, že v roku [[2015]] poskytol úplatok 60 tisíc eur bývalému policajnému vyšetrovateľovi. Polícia podozrenie odložila ako premlčané a trestné stíhanie ani nezahájila.<ref name=":1" />
+
+=== Dopravná nehoda ===
+V auguste 2025 mal dopravnú nehodu v Nitre, pri ktorej sa zranila jedna maloletá osoba. Vyšlo tak najavo, že vlastní žlté športové auto [[Dodge|Dodge Challenger SRT Hellcat]], ktoré neuviedol v majetkovom priznaní. Slovenská opozícia vyzvala Gašpara, aby odstúpil.<ref>{{Citácia elektronického dokumentu | priezvisko = | meno = | autor = TASR, STVR | odkaz na autora = | titul = PS a SaS v súvislosti s dopravnou nehodou vyzývajú šéfa SIS, aby odstúpil. Progresívci na to vidia viacero dôvodov | url = https://spravy.stvr.sk/2025/08/ps-v-suvislosti-s-dopravnou-nehodou-vyzyva-sefa-sis-aby-odstupil-strana-hovori-o-podozreniach-z-porusenia-zakona/ | vydavateľ = Slovenská televízia a rozhlas | miesto = Bratislava | dátum vydania = 2025-08-31 | dátum aktualizácie = | dátum prístupu = 2025-09-24 | jazyk = }}</ref>
+
+=== Diplomová práca ===
+V septembri 2025 denník ''[[SME]]'' publikoval rozbor, z ktorého vyplýva, že Gašparova [[diplomová práca]] je [[plagiát]] – doslova do nej prebral dve tretiny obsahu z cudzích publikácií. Zo štyroch zdrojov, z ktorých state opísal, dva nikde v práci ani neuviedol.<ref name="diplom" />
+
+== Referencie ==
+{{Referencie}}
+
+== Externé odkazy ==
+* [https://www.teraz.sk/tag/pavol-gaspar Spravodajstvo týkajúce sa Pavla Gašpara] na portáli Teraz.sk TASR
+* [https://sita.sk/osobnosti/pavol-gaspar/ Spravodajstvo týkajúce sa Pavla Gašpara] na portáli agentúry SITA
+
+== Zdroj ==
+{{Preklad|cs|Pavol Gašpar|24605386}}
+
+{{Riaditelia Slovenskej informačnej služby}}
+
+{{DEFAULTSORT:Gašpar, Pavol}}
+[[Kategória:Osobnosti z Nitry]]
+[[Kategória:Slovenskí právnici]]
+[[Kategória:Absolventi Paneurópskej vysokej školy]]
+[[Kategória:Štátni tajomníci Ministerstva spravodlivosti Slovenskej republiky]]
+[[Kategória:Riaditelia Slovenskej informačnej služby]]
+[[Kategória:Plagiátorské aféry]]

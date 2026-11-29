@@ -106,17 +106,29 @@
 #include "kapitoly/ch20.typ"      // Mossad: Eichmann, proces, Wisliceny na Slovensku, Mníchov, Boží hnev, Lillehammer
 #include "kapitoly/ch21.typ"      // Špióni s perom: Mackenzie, Fleming, Dahl, Greene, le Carré, Forsyth
 
-// Časti I -- IV sú hotové. Kapitola 26 (technický etalón) vznikla mimo
-// poradia; počítadlá častí a kapitol sa nastavia tak, aby mala správne čísla.
-#counter("part").update(4)
 #part[Remeslo a technika]
 #include "kapitoly/ch22.typ"      // Ako sa verbuje: Dejean, MICE, Walker, Montesová, Vassall, lastovičky, Stonehouse
 #include "kapitoly/ch23.typ"      // Moskovské pravidlá: Petersonová, Trigon, Tolkačov, sledovanie, JIB, IV. správa SNB
 #include "kapitoly/ch24.typ"      // Spojenie: Anschlagovci, číselné stanice, mikrobodky, mŕtve schránky, Jelínek
 #include "kapitoly/ch25.typ"      // Masky a pasy: Argo, Mendezovci, Howard, Deň šakala, Dubaj 2010
-#counter(heading).update(25)
 #include "kapitoly/ch26.typ"      // Ucho v stene: ploštice, rezonátory a lúč na okne
 #include "kapitoly/ch27.typ"      // Oči na oblohe: U-2, Powers, Corona, kubánska kríza, Javor
+#include "kapitoly/ch28.typ"      // Pod hladinou: SOSUS, K-129 a Azorian, Ivy Bells, Nord Stream, baltské káble
+#include "kapitoly/ch29.typ"      // Čudné projekty: MKUltra a Olson, Stargate, detektor lži, zvieratá, Hvaldimir, psychotronika
+#include "kapitoly/ch30.typ"      // Jedy: Markov, Stašinskij, Litvinenko, Skripaľ a Sturgessová, Kim Čong-nam, Navaľnyj, Vrbětice
+
+#part[Súčasnosť]
+#include "kapitoly/ch31.typ"      // Únos do Hainburgu: ŠtB → SIS, Lexa, Kováč ml., Fegyveres, Remiáš, amnestie a ich zrušenie
+#include "kapitoly/ch32.typ"      // Gorila, únos Trinh Xuan Thanha cez Bratislavu, Krasikov a vízum, Garbár, SIS 2016 – 2026
+#include "kapitoly/ch33.typ"      // Veľké uši: Klein a miestnosť 641A, UKUSA a Päť očí, Echelon, Snowden, metadáta
+#include "kapitoly/ch34.typ"      // Hon na bin Ládina: varovania pred 11. septembrom, Tora Bora, kuriér, Chóst, Abbottábád, Atta v Prahe
+#include "kapitoly/ch35.typ"      // Nový protivník: Sü a GE Aviation, Larry Chin, sieť CIA v Číne, Aurora, 61398, OPM, Equifax, balón, tajfúny
+#include "kapitoly/ch36.typ"      // Špión vo vrecku: Mansúr a Pegasus, zero-click, Projekt Pegasus, Maďarsko a Poľsko, poloha a Strava, EncroChat, Sky ECC, Anom
+#include "kapitoly/ch37.typ"      // Kybernetické zbrane: Stuxnet a S7, Shamoon, Shadow Brokers a WannaCry, Sandworm, NotPetya, Viasat, Colonial Pipeline, kataster
+#include "kapitoly/ch38.typ"      // Tajomstvá na očiach: Higgins a Bellingcat, FBIS, Buk a MH17, chronolokácia, Petrov a Boširov, sledovatelia Navaľného, Grozev
+#include "kapitoly/ch39.typ"      // Ukrajina: vojna rozviedok – Burns a zverejnené varovania, Hostomeľ a 5. oddelenie FSB, Makijivka, Pavučina, sabotáže v Európe, Voice of Europe
+#include "kapitoly/ch40.typ"      // Čo príde: deepfake (Arup, Zelenskyj, Rubio, KĽDR), Maven, LAMEHUG, GTG-1002, Big Sleep, Mission: Impossible, kvantový zlom, koniec legiend
+#include "kapitoly/epilog.typ"    // Epilóg: Dvaja beduíni (nečíslovaný)
 
 #show: appendix
 

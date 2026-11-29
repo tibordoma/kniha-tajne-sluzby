@@ -1,0 +1,205 @@
+{{Infobox - organizace
+| lídr titul = Ředitel
+| lídr jméno = [[Lukáš Kintr]]
+}}
+'''Národní úřad pro kybernetickou a informační bezpečnost''' (NÚKIB) je [[Ústřední orgán státní správy|ústředním]] [[správní úřad|správním úřadem]] pro kybernetickou bezpečnost včetně ochrany [[Utajovaná informace|utajovaných informací]] v oblasti informačních a komunikačních systémů a kryptografické ochrany.<ref name="181/2014">{{Citace právního předpisu
+ | typ = Zákon
+ | číslo = 181/2014 Sb.
+ | název = o kybernetické bezpečnosti, ve znění pozdějších předpisů
+ | paragraf = 21a.
+ | url = https://www.zakonyprolidi.cz/cs/2014-181#p21a
+ | url2 = https://portal.gov.cz/zakon/181/2014
+ | datum přístupu = 2017-08-02
+ | datum archivace = 2017-06-17
+ | url archivu = https://web.archive.org/web/20170617065016/https://www.zakonyprolidi.cz/cs/2014-181#p21a
+ | nedostupné = ano
+ }}</ref> Sídlem tohoto úřadu je [[Brno]].<ref name="205/2017">{{Citace právního předpisu
+ | typ = Zákon
+ | číslo = 205/2017 Sb.
+ | název = kterým se mění zákon č. 181/2014 Sb., o kybernetické bezpečnosti a o změně souvisejících zákonů (zákon o kybernetické bezpečnosti), ve znění zákona č. 104/2017 Sb., a některé další zákony.
+ | url = https://www.zakonyprolidi.cz/cs/2017-205#f6076881
+ | url2 = https://portal.gov.cz/zakon/205/2017
+}}</ref> Zavedla jej od [[1. srpen|1. srpna]] [[2017]] [[novela (právo)|novela]] ([[zákon]] č. 205/2017 Sb.) zákona o kybernetické bezpečnosti, tedy zákona č. 181/2014 Sb., ve znění pozdějších předpisů. Od 1. července 2022 je ředitelem NÚKIB [[Lukáš Kintr]].<ref>{{Citace elektronického periodika
+ | titul = Novým ředitelem Národního úřadu pro kybernetickou a informační bezpečnost bude náměstek Lukáš Kintr
+ | url = https://www.irozhlas.cz/zpravy-domov/kintr-nukib-narodni-urad-pro-kybernetickou-bezpecnost-zpravy_2206291831_kth
+ | periodikum = iROZHLAS
+ | odkaz na periodikum = iROZHLAS
+ | vydavatel = Český rozhlas
+ | odkaz na vydavatele = Český rozhlas
+ | datum vydání = 2022-06-29
+ | datum_přístupu = 2022-06-30
+}}</ref> Předtím byl ředitelem od března 2020 do června 2022 [[Karel Řehka]]<ref>{{Citace elektronického periodika
+ | titul = Novým šéfem úřadu pro kybernetickou bezpečnost je generál Karel Řehka
+ | url = https://www.irozhlas.cz/zpravy-domov/nukib-rehka_2003201043_cen
+ | periodikum = iROZHLAS
+ | odkaz na periodikum = iROZHLAS
+ | vydavatel = Český rozhlas
+ | odkaz na vydavatele = Český rozhlas
+ | datum vydání = 2020-03-20
+ | datum_přístupu = 2020-03-26
+}}</ref> a předtím do 16. prosince 2019 [[Dušan Navrátil]].<ref>{{Citace elektronického periodika
+ | titul = Na kybernetickou bezpečnost v ČR dohlíží nový úřad
+ | periodikum = ČTK – České noviny
+ | datum vydání = 2017-08-01
+ | datum přístupu = 2017-08-01
+ | url = http://www.ceskenoviny.cz/zpravy/na-kybernetickou-bezpecnost-v-cr-dohlizi-novy-urad/1512168
+}}</ref><ref name="Idnes">{{Citace elektronického periodika
+ | titul = Na počítačové piráty si posvítí nový úřad, má bránit kybernetickým útokům
+ | periodikum = iDNES.cz
+ | datum vydání = 2017-08-01
+ | datum přístupu = 2017-08-01
+ | url = http://brno.idnes.cz/narodni-urad-pro-kybernetickou-a-informacni-bezpecnost-brno-pra-/brno-zpravy.aspx?c=A170801_160512_brno-zpravy_krut
+}}</ref>
+
+== Činnost ==
+NÚKIB vykonává celou řadu činností dle zákona, například: vydává opatření, ukládá příslušné správní tresty, působí jako koordinační orgán ve stavu kybernetického nebezpečí, zajišťuje prevenci, vzdělávání a metodickou podporu v oblasti [[Kybernetická bezpečnost|kybernetické bezpečnosti]] a ve vybraných oblastech ochrany utajovaných informací, provádí analýzu a monitoring kybernetických hrozeb a rizik, vykonává působnost v oblasti veřejné regulované služby (anglicky Public Regulated Service; PRS) Evropského programu družicové navigace [[Navigační systém Galileo|Galileo]] atd.<ref>{{Citace právního předpisu
+ | typ = Zákon
+ | číslo = 181/2014 Sb.
+ | název = o kybernetické bezpečnosti, ve znění pozdějších předpisů
+ | paragraf = 22 písm. v
+ | url = https://www.zakonyprolidi.cz/cs/2014-181#p22-1
+ | url2 = https://portal.gov.cz/zakon/181/2014
+ | datum přístupu = 2017-08-02
+ | datum archivace = 2017-06-17
+ | url archivu = https://web.archive.org/web/20170617065016/https://www.zakonyprolidi.cz/cs/2014-181#p22-1
+ | nedostupné = ano
+ }}</ref><ref>{{Citace elektronické monografie
+| titul = Služba PRS
+| url = https://www.nukib.cz/cs/galileo-prs/sluzba-prs/
+| vydavatel = NÚKIB
+| místo = nukib.cz; Brno
+| datum přístupu = 2021-12-09
+| datum archivace = 2021-12-09
+| url archivu = https://web.archive.org/web/20211209151635/https://www.nukib.cz/cs/galileo-prs/sluzba-prs/
+| nedostupné = ano
+}}</ref> Úřad dále též vykonává příslušnou kontrolu.<ref>{{Citace právního předpisu
+ | typ = Zákon
+ | číslo = 181/2014 Sb.
+ | název = o kybernetické bezpečnosti, ve znění pozdějších předpisů
+ | paragraf = 23.
+ | url = https://www.zakonyprolidi.cz/cs/2014-181#p23-1
+ | url2 = https://portal.gov.cz/zakon/181/2014
+ | datum přístupu = 2017-08-02
+ | datum archivace = 2017-06-17
+ | url archivu = https://web.archive.org/web/20170617065016/https://www.zakonyprolidi.cz/cs/2014-181#p23-1
+ | nedostupné = ano
+ }}</ref>
+
+NÚKIB sídlí v budově kybernetického centra v [[Brno-Žabovřesky|Brně-Žabovřeskách]] v Mučednické ulici. V plánu je vybudování nové budovy v areálu kasáren v [[Černá Pole|Černých Polích]], kde má působit až 400 pracovníků. Nové sídlo má být uvedeno do provozu v roce 2023.<ref name="Idnes" /> Správní činnost NÚKIB a přestupky poskytovatelů služeb elektronických komunikací podrobně doplnil [[Zákon o právu na digitální služby]]<ref>[https://www.zakonyprolidi.cz/cs/2020-12 Zákon č. 12/2020 Sb., o právu na digitální služby]</ref> (změna zákona o kyb. bezpečnosti).<ref name="181/2014" />
+
+== Organizační struktura ==
+Vnitřní členění úřadu na sekce, odbory, oddělení a pracovní skupiny určuje organizační řád a je koncipováno tak, aby pokrývalo jak operativní obranu, tak strategické, legislativní a technické zázemí úřadu.
+
+{| class="wikitable" style="width:100%; border: 1px solid #a2a9b1; background-color: #f8f9fa; color: black; margin: 1em 0;"
+|+ '''Podrobná organizační struktura NÚKIB (stav k 05/2026)<ref name="nukib_struktura">[https://nukib.gov.cz/cs/o-nukib/organizacni-struktura-uradu/ Organizační struktura úřadu]. Národní úřad pro kybernetickou a informační bezpečnost. [cit. 2026-05-26].</ref>'''
+|-
+| style="padding: 15px;" |
+* '''Národní úřad pro kybernetickou a informační bezpečnost'''
+** '''Rozkladová komise ředitele NÚKIB'''
+** '''Odbor Kabinet ředitele (OKŘ)'''
+*** Oddělení vládní agendy a legislativy
+*** Oddělení komunikace
+*** Pracovní skupina sekretariát ředitele
+** '''Odbor bezpečnosti'''
+*** Oddělení spisové a archivní služby
+*** Oddělení fyzické bezpečnosti
+*** Oddělení informační bezpečnosti
+*** Oddělení personální bezpečnosti a krizového řízení
+*** Architekt kybernetické bezpečnosti
+*** Manažer kybernetické bezpečnosti
+** '''Sekce personalistiky, práva a provozu'''
+*** '''Odbor právní'''
+**** Oddělení právní
+**** Oddělení veřejných zakázek
+*** '''Odbor provozně ekonomický (OPE)'''
+**** Oddělení investic
+**** Oddělení rozpočtu
+**** Oddělení účetnictví
+**** Oddělení provozu a služeb
+*** '''Odbor plánování, řízení a fondů'''
+**** Oddělení plánování a řízení
+**** Oddělení projektová kancelář
+***** Pracovní skupina EU fondů
+*** Oddělení personálních věcí a vzdělávání
+** '''Sekce strategických agend a spolupráce'''
+*** '''Odbor mezinárodní spolupráce a Evropské unie'''
+**** Oddělení multilaterální spolupráce I
+**** Oddělení multilaterální spolupráce II
+**** Oddělení bilaterální spolupráce
+*** '''Odbor cvičení a vzdělávání'''
+**** Oddělení cvičení
+**** Oddělení vzdělávání
+*** '''Odbor centrální analytiky'''
+**** Oddělení strategických analýz
+**** Oddělení informačního šetření
+**** Oddělení správy a analýzy dat
+*** Oddělení národních strategií a politik
+*** Oddělení vědy, výzkumu a inovací
+** '''Sekce informačních systémů'''
+*** '''Odbor bezpečnosti informačních a komunikačních technologií'''
+**** Oddělení vývoje kryptografických prostředků
+**** Oddělení certifikací informačních a komunikačních systémů
+**** Oddělení certifikací kryptografických prostředků a pracovišť
+**** Oddělení TEMPEST
+**** Oddělení kryptografických analýz
+**** Oddělení odborné popisné podpory
+**** Oddělení Národní distribuční středisko
+*** '''Odbor informačních technologií'''
+**** Oddělení síťové infrastruktury a dohledu
+**** Oddělení serverové infrastruktury
+**** Oddělení podpory aplikací a rozvoje
+**** Oddělení klientské podpory
+**** Oddělení plánování, ekonomiky a logistiky v IT
+*** Oddělení bezpečnosti satelitních služeb
+** '''Sekce Národního centra kybernetické bezpečnosti (NCKB)'''
+*** '''Odbor vládní CERT (GovCERT)'''
+**** Oddělení Incident Handling
+**** Pracovní skupina Threat Intelligence and Information Sharing
+**** Oddělení analýzy kybernetických incidentů
+***** Pracovní skupina Threat Hunting
+**** Oddělení penetračního testování
+***** Pracovní skupina testování síťových služeb, zranitelností a operačních technologií
+**** Oddělení DevSecOps
+**** Pracovní skupina pro rozvoj a správu Portálu NÚKIB
+**** Pracovní skupina aplikační bezpečnosti
+*** '''Odbor regulace'''
+**** Oddělení regulace soukromého sektoru
+**** Oddělení regulace veřejného sektoru
+**** Oddělení regulace dodavatelů informačních technologií
+**** Pracovní skupina bezpečnosti dodavatelského řetězce
+**** Pracovní skupina Evropských certifikací
+**** Pracovní skupina registrace, evidence a podpory
+*** '''Odbor kontroly'''
+**** Oddělení kontroly 1
+**** Oddělení kontroly 2
+**** Oddělení kontroly 3
+|}
+
+== Historie ==
+Národní úřad pro kybernetickou a informační bezpečnost zahájil se 120 zaměstnanci svoji činnost 1. srpna 2017 a převzal agendy [[Národní bezpečnostní úřad|Národního bezpečnostního úřadu]], která byla v působnosti [[Národní centrum kybernetické bezpečnosti|Národního centra kybernetické bezpečnosti]] (NCKB), jež fungovalo od roku 2011. NÚKIB převzal sídlo v [[Brno-Žabovřesky|Brně-Žabovřeskách]] v Mučednické ulici, které do té doby sloužilo NCKB. 
+
+== Odkazy ==
+
+=== Reference ===
+<references />
+
+=== Související články ===
+* [[Národní bezpečnostní úřad]]
+* [[CSIRT.CZ]]
+
+=== Externí odkazy ===
+* {{Commonscat}}
+* {{oficiální web}}
+
+{{Pahýl}}
+{{Ústřední orgány státní správy České republiky}}
+{{Autoritní data}}
+{{Portály|Česko}}
+
+[[Kategorie:Úřady České republiky]]
+[[Kategorie:Organizace založené roku 2017]]
+[[Kategorie:Brno-Žabovřesky]]
+[[Kategorie:Ústřední orgány státní správy České republiky]]
+[[Kategorie:Úřady v Brně]]
+[[Kategorie:Národní centra kybernetické bezpečnosti]]
+[[Kategorie:Organizace v Brně]]

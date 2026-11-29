@@ -1,0 +1,93 @@
+{{Short description|Al-Qaeda courier who led U.S. intelligence to Osama bin Laden}}
+{{Use Pakistani English|date=August 2026}}
+{{Use dmy dates|date=July 2020}}
+{{Infobox person
+| name               = Ibrahim Saeed Ahmed
+| image              = 
+| image_size         = 
+| caption            = 
+| native_name        = أبو أحمد الكويتي
+| birth_name         = Ibrahim Saeed Ahmed
+| birth_date         = {{Birth date text|c. 1978}}
+| birth_place        = [[Kuwait]]
+| death_date         = {{death date and age|2011|5|2|1978|df=yes}}
+| death_place        = [[Abbottabad]], Khyber Pakhtunkhwa, Pakistan
+| death_cause        = [[#Death|Gunshot wounds]]
+| citizenship        = Pakistani
+| relatives          = Abrar Saeed Ahmed (brother)
+| module             = {{Infobox military person|embed=yes
+| allegiance   = [[Al-Qaeda]]
+| service_years = 1990s–2011
+| rank         = Senior courier
+| battles      = {{tree list}}
+*[[Afghan Civil War (1996–2001)|Afghan Civil War]]
+*[[War in Afghanistan (2001–2021)|War in Afghanistan]]
+**[[Battle of Tora Bora]] {{WIA}}
+*[[War in North-West Pakistan]]
+**[[Operation Neptune Spear]] {{KIA}}
+{{tree list/end}}
+}}
+}}
+
+'''Ibrahim Saeed Ahmed''' ({{circa|1978}}{{snd}}2 May 2011), known by the ''[[nom de guerre]]'' '''Abu Ahmed al-Kuwaiti''', was a Pakistani [[al-Qaeda]] courier who served as a trusted aide to [[Osama bin Laden]].<ref name="telegraph1"/><ref>{{cite news |last=Woodward |first=Bob |title=Death of Osama bin Laden: Phone call pointed U.S. to compound – and to 'the pacer' |url=https://www.washingtonpost.com/world/national-security/death-of-osama-bin-laden-phone-call-pointed-us-to-compound--and-to-the-pacer/2011/05/06/AFnSVaCG_story.html |work=[[The Washington Post]] |date=12 May 2011 |archive-url=https://web.archive.org/web/20130329030650/http://articles.washingtonpost.com/2011-05-06/world/35232344_1_lines-or-internet-service-abbottabad-osama-bin-laden |archive-date=29 March 2013}}</ref><ref name="ap"/>
+
+Born in [[Kuwait]] to Pakistani parents, al-Kuwaiti was an ethnic [[Pashtuns|Pashtun]] who adopted his ''nom de guerre'' to reflect his birthplace.<ref name="guardian"/><ref>{{cite news |title=Ibrahim Saeed Ahmed, Osama Bin Laden's Associate And Trusted Confidante, Identified: NATO |url=http://www.huffingtonpost.com/2011/06/02/ibrahim-saeed-ahmed-osama-bin-ladens-associat_n_870285.html |work=[[HuffPost]] |date=2 June 2011}}</ref> U.S. intelligence sources described him as one of bin Laden's most trusted associates, serving as his primary courier and facilitating communications within the al-Qaeda network.<ref name="npr"/> His phone communications ultimately led U.S. intelligence to [[Osama bin Laden's compound in Abbottabad|bin Laden's compound]] in [[Abbottabad]], Pakistan, where both men were [[Death of Osama bin Laden|killed during a raid]] by [[SEAL Team Six]] on 2 May 2011.<ref name="Bergen2012"/>
+
+==2000s==
+Arshad Khan was born in {{Circa|1978}} in Kuwait. His father's name is reported to be Naqab Khan.<ref>{{Cite news |date=2011-05-05 |title=Who was the courier who led US to Osama Bin Laden? |language=en-GB |work=BBC News |url=https://www.bbc.com/news/world-south-asia-13300680 |access-date=2023-09-22}}</ref> Al-Kuwaiti was a [[Pashtun people|Pashtun]] who was born and grew up in Kuwait and spoke [[Pashto language|Pashto]] (in a cultivated, urbane accent)<ref name="telegraph2"/> and [[Arabic language|Arabic]].<ref name="Isikoff4"/> He was a ''protégé'' of [[Khalid Sheikh Mohammed]] and had reportedly given computer training in [[Karachi]] to the perpetrators of the [[September 11 attacks]] on the United States.<ref name="msnbc1"/> He was implicated in the attacks and was contacted in the aftermath by Indonesian militant [[Riduan Isamuddin]]. Al-Kuwaiti provided a safe haven to Isamuddin and several of his close associates in his home in a quiet residential neighborhood of [[Karachi]].<ref>{{cite book |last=Conboy |first=Kenneth J. |title=The second front: inside Asia's most dangerous terrorist network |url= https://books.google.com/books?id=-JlKtzgo81QC&pg=PA151 |year=2006 |publisher=[[Equinox Publishing (Jakarta)|Equinox Publishing]] |isbn=978-979-3780-09-2 |page=151}}</ref><ref name="guardian"/>
+
+Guantanamo Bay documents dated 16 January 2008 revealed that [[Mohamedou Ould Salahi]] had claimed that Abu Ahmed al-Kuwaiti was wounded while fleeing [[Tora Bora]] after the [[Battle of Tora Bora]] in December 2001 and had later died from his arm injuries. The document claimed he was a mid-level al-Qaeda operative who facilitated the movement and safe haven of senior al-Qaeda members and families. As a speaker of Arabic and Pashto he could communicate and move easily among both the Arab members of al-Qaeda and the Pashtun tribesmen of Pakistan.<ref name="Isikoff4"/>
+
+Contradicting the claims by Salahi that al-Kuwaiti had died in December 2001, in 2007 U.S. officials discovered the courier's real name and, in 2009, that he lived in [[Abbottabad]], Pakistan. These findings were based on information collected from [[Guantánamo Bay]] detainees, notably [[Hassan Ghul]] in 2004.<ref name="Bergen2012"/> From Ghul, U.S. intelligence learned that al-Kuwaiti was also close to Mohammed's successor [[Abu Faraj al-Libi]].  Ghul further revealed that al-Kuwaiti had not been seen in some time, a fact which led U.S. officials to suspect he was traveling with bin Laden.<ref name="Bergen2012"/> 
+[[File:Osama bin Laden compound1.jpg|thumb|right|200px|View of [[Osama bin Laden's compound in Abbottabad|the compound]]]]
+He was reportedly tracked from [[Peshawar]] by Pakistanis working for the [[Central Intelligence Agency|CIA]]. "The [[National Security Agency]] reportedly tracked phone calls between the courier Abu Ahmed al-Kuwaiti's relatives in the Persian Gulf to all numbers in Pakistan, and NSA surveillance eventually tracked Abu Ahmed al-Kuwaiti's location in Pakistan via one such phone call", the AP writes.{{citation needed|date=September 2026}}
+
+In August 2010, they tracked al-Kuwaiti as he drove from Peshawar to [[Osama bin Laden's compound in Abbottabad|a residence in Abbottabad]] – and as analysts inventoried the compound's striking security features they became convinced that it housed a high-level al-Qaeda figure."<ref>{{cite web |last=Rozen |first=Laura |title=The courier: the multiple identities of the man who led U.S. to bin Laden |url=https://news.yahoo.com/s/yblog_theenvoy/20110504/ts_yblog_theenvoy/the-courier-the-multiple-identities-of-the-man-who-led-u-s-to-bin-laden |work=The Envoy |publisher=[[Yahoo!]] |date=4 May 2011 |access-date=6 May 2011 |archive-url=https://web.archive.org/web/20110519163918/http://news.yahoo.com/s/yblog_theenvoy/20110504/ts_yblog_theenvoy/the-courier-the-multiple-identities-of-the-man-who-led-u-s-to-bin-laden |archive-date=19 May 2011 |url-status=live}}</ref>
+
+[[File:Osama bin Laden hideout-en.svg|thumb|right|alt=Osama bin Laden's compound in Abbottabad|Compound where al-Kuwaiti hid Osama bin Laden and his family]]
+
+==2010s==
+Using satellite photos and intelligence reports, the CIA sought to identify the inhabitants of the fortified compound in Abbottabad. In September 2010, the CIA concluded that the compound was "custom built to hide someone of significance" and that it was very likely that bin Laden was residing there.<ref name="nytimes"/><ref name="msnbc2"/> Al-Kuwaiti was said to be one of the two tall fair-skinned bearded men who claimed to be ethnic [[Pashtun people|Pashtun]]s and were known in the community to be living at the house and occasionally attended local funerals.
+
+He went locally by the name Arshad Khan, and his brother (or cousin as some neighbors thought) went by the name Tareq Khan. They claimed to be from a village near the town of [[Charsadda]]. Some people believed he was from Shangla (Khakhtagatta area) as reported by ''[[The New York Times|New York Times]]'' reporter Sanaul Haq while following the origin of the man killed in the raid along with bin Laden. Charsadda lies about 180 kilometres to the west, while Shangla is situated on the northern side 190 kilometres from Abbottabad in Pakistan's [[Khyber Pakhtunkhwa]] province (old name NWFP). Some locals thought that the Khan brothers had obtained their wealth from a family-owned hotel in Dubai. Al-Kuwaiti also claimed that because of his occupation as a money changer, he needed high walls to keep out enemies he had encountered in his profession.<ref name="npr"/> He was described as "a friendly man from the tribal-areas".<ref name="npr"/>
+
+==Death==
+Al-Kuwaiti, along with bin Laden, was killed during the [[Killing of Osama bin Laden|raid on the compound]] by a [[United States Naval Special Warfare Development Group|U.S. Naval Special Warfare Development Group]] team on 2 May 2011.<ref name="npr"/> According to the 2012 book ''[[No Easy Day]]'' by Chief Petty Officer [[Matt Bissonnette (author)|Matt Bissonnette]] (under the pen name Mark Owen), al-Kuwaiti was shot and killed by Bissonnette and Petty Officer 1st Class Will Chesney (the latter was the handler of Cairo, a [[Belgian Shepherd]] and U.S. [[military working dog]] who also participated in the raid) during a short gunfight in the compound's guest house. Bissonnette was lightly injured with bullet fragments in the left shoulder while al-Kuwaiti's wife Mariam was shot and wounded in the right shoulder in the crossfire.{{full cn|date=February 2026}}
+
+==References==
+{{Reflist|30em|refs=
+
+<ref name="Bergen2012">{{cite book |last=Bergen |first=Peter |title=Manhunt: The Ten-Year Search for Bin Laden From 9/11 to Abbottabad |publisher=Crown Publishing Group |authorlink=Peter Bergen |year=2012 |isbn=978-0-307-95588-3}}</ref>
+
+<ref name="guardian">{{cite news |last=Bowden |first=Mark |title=The death of Osama bin Laden: how the US finally got its man |url=https://www.theguardian.com/world/2012/oct/12/death-osama-bin-laden-us |work=[[The Guardian]] |date=12 October 2012}}</ref>
+
+<ref name="Isikoff4">{{cite news |title=How profile of bin Laden courier led CIA to its target |first=Michael |last=Isikoff |author-link=Michael Isikoff |url=https://www.nbcnews.com/id/wbna42906157 |newspaper=[[TODAY News]] |date=4 May 2011 |access-date=7 May 2011 |url-status=live |archive-url=https://web.archive.org/web/20110508151719/http://today.msnbc.msn.com/id/42906157/ns/world_news-death_of_bin_laden |archive-date=8 May 2011}}</ref>
+
+<ref name="npr">{{cite web |url=https://www.npr.org/blogs/thetwo-way/2011/05/04/135994650/bin-ladens-courier-abu-ahmed-al-kuwaiti-had-several-responsibilities |title=Bin Laden's Courier, Abu Ahmed al-Kuwaiti, Had Several Responsibilities |last=Memmott |first=Mark |date=4 May 2011 |publisher=[[NPR]] |access-date=5 May 2011}}</ref>
+
+<ref name="msnbc1">{{cite news |title=Bin Laden's death rekindles 'enhanced' interrogation debate |first=Michael |last=Isikoff |url=https://www.nbcnews.com/id/wbna42863247 |work=[[NBC News]] |date=2 May 2011 |access-date=3 May 2011}}</ref>
+
+<ref name="nytimes">{{cite news |title=Detective Work on Courier Led to Breakthrough on Bin Laden |first1=Mark |last1=Mazzetti | author1link =Mark Mazzetti|first2=Helene |last2=Cooper | author2link =Helene Cooper|url=https://www.nytimes.com/2011/05/02/world/asia/02reconstruct-capture-osama-bin-laden.html|newspaper=[[The New York Times]] |date=2 May 2011 |access-date=2 May 2011}}</ref>
+
+<ref name="msnbc2">{{cite news|title=How the US tracked couriers to elaborate bin Laden compound |url=https://www.nbcnews.com/id/wbna42853221 |work=[[NBC News]] |date=2 May 2011 |access-date=2 May 2011}}</ref>
+
+<ref name="ap">{{cite news |title=Property records give new insights into bin Laden |first1=Nahal |last1=Toosi |first2=Zarar |last2=Khan |url=http://www.businessweek.com/ap/financialnews/D9N0U7681.htm |work=[[Business Week]] |date=4 May 2011 |access-date=8 January 2017 |archive-date=10 November 2012 |archive-url=https://web.archive.org/web/20121110160623/http://www.businessweek.com/ap/financialnews/D9N0U7681.htm |url-status=dead |quote=U.S. officials have identified the courier as Sheikh Abu Ahmed, a Pakistani man born in Kuwait who went by the nom de guerre Abu Ahmed al-Kuwaiti. They obtained his name from detainees held in secret CIA prison sites in Eastern Europe and vetted it with top al-Qaida operatives like Sept. 11 mastermind [[Khalid Sheikh Mohammed]].}}</ref>
+
+<ref name="telegraph1">{{cite news |last1=Ross |first1=Tim |last2=Quilty-Harper |first2=Conrad |title=WikiLeaks: Bin Laden's courier 'trained 9/11 hijack team' |url=https://www.telegraph.co.uk/news/worldnews/al-qaeda/8489866/WikiLeaks-Bin-Ladens-courier-trained-911-hijack-team.html |work=[[The Daily Telegraph]] |location=London |date=3 May 2011 |access-date=6 May 2011}}</ref>
+
+<ref name="telegraph2">{{cite news |title=Osama bin Laden dead: the mysterious Khan family who were 'good neighbours' |first=Peter |last=Oborne | author-link =Peter Oborne|url=https://www.telegraph.co.uk/news/worldnews/al-qaeda/8490859/Osama-bin-Laden-dead-the-mysterious-Khan-family-who-were-good-neighbours.html |newspaper=[[The Daily Telegraph]] |date=3 May 2011 |access-date=7 May 2011}}</ref>
+
+}}
+
+{{DEFAULTSORT:Kuwaiti, Abu Ahmed al}}
+[[Category:1978 births]]
+[[Category:2011 deaths]]
+[[Category:Kuwaiti al-Qaeda members]]
+[[Category:Pakistani al-Qaeda members]]
+[[Category:Al-Qaeda planners]]
+[[Category:Killing of Osama bin Laden]]
+[[Category:Deaths by firearm in Khyber Pakhtunkhwa]]
+[[Category:Pashtun people]]
+[[Category:Kuwaiti people of Pakistani descent]]
+[[Category:Date of birth missing]]
+[[Category:Place of birth missing]]

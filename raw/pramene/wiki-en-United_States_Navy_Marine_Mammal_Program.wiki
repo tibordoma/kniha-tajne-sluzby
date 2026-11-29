@@ -1,0 +1,129 @@
+{{Short description|US Navy usage of dolphins and sealions}}
+[[Image:US Navy Marine Mammal Program Logo.png|right]]
+
+The '''U.S. Navy Marine Mammal Program''' ('''NMMP''') is a program administered by the [[United States Navy|U.S. Navy]] which studies the [[military]] [[Military marine mammal|use]] of [[marine mammal]]s—principally [[bottlenose dolphin]]s and [[California sea lion]]s—and trains animals to perform tasks such as ship and harbor protection, [[naval mine|mine]] detection and clearance, and equipment recovery. The program is based in [[San Diego, California|San Diego]], California, where animals are housed and trained on an ongoing basis. NMMP animal teams have been deployed for use in [[combat]] zones, such as during the [[Vietnam War]] and the [[Iraq War]].
+
+The program has been dogged by controversy over the treatment of the animals and speculation as to the nature of its mission and training. This has been due at least in part to the secrecy of the program, which was [[classified information|de-classified]] in the early 1990s. Since the program's inception there have been ongoing [[animal welfare]] concerns and opposition to the use of marine mammals in military applications, even in [[non-combatant]] roles such as mine detection. The Navy cites external oversight, including ongoing monitoring, in defense of its animal care standards.
+
+==History==
+{{Primary sources|"History" section|date=June 2007}}
+The origins of the program date back to 1960, when a [[Pacific white-sided dolphin]] was acquired for [[hydrodynamic]] studies seeking to improve [[torpedo]] performance.<ref name="nmmphist">[http://www.spawar.navy.mil/sti/publications/pubs/td/627/revd/intro.html A Brief History of the Navy's Marine Mammal Program] {{webarchive|url=https://web.archive.org/web/20060205090515/http://www.spawar.navy.mil/sti/publications/pubs/td/627/revd/intro.html |date=2006-02-05}} from the foreword to the Annotated Bibliography of Publications from the NMMP</ref> The aim was to determine whether dolphins had a sophisticated [[Drag (physics)|drag]]-reduction system, but the technology of the day failed to demonstrate that dolphins have any unusual capabilities in this respect. This research has now resumed with the benefit of modern-day technology; among the possible drag-reducing mechanisms being studied for human use are skin compliance, [[biopolymer]]s, and [[boundary layer|boundary-layer]] heating.
+
+In 1962, the animals' intelligence, exceptional diving ability, and trainability led to the foundation of a new research program at [[Point Mugu, California]], where a research facility was built on a sand spit between [[Mugu Lagoon]] and the ocean. The intention was to study the dolphins' senses and capabilities, such as their natural [[sonar]] and deep-diving physiology, and to determine how dolphins and [[sea lions]] might be used to perform useful tasks, such as searching for and marking objects in the water. A major accomplishment was the discovery that trained dolphins and sea lions could be reliably worked untethered in the open sea.
+In 1965, a Navy dolphin named Tuffy participated in the [[SEALAB (US Navy)|SEALAB II]] project off [[La Jolla]], California, carrying tools and messages between the surface and the habitat 200&nbsp;feet (60&nbsp;m) below. Tuffy was also trained to locate and guide lost divers to safety.
+
+In 1967 the NMMP was classified and has since evolved into a major [[black budget]] program.<ref>{{Cite news|url=https://www.findarticles.com/p/articles/mi_m1316/is_v19/ai_4973378 |archive-url=https://web.archive.org/web/20060114232307/http://www.findarticles.com/p/articles/mi_m1316/is_v19/ai_4973378 |url-status=usurped |archive-date=January 14, 2006 |work=Washington Monthly |volume=19 |title=The dark secret of the black budget - Pentagon's defense budget}}</ref> The Point Mugu facility and its personnel were relocated to [[Point Loma]] in San Diego, and placed under the control of the [[Space and Naval Warfare Systems Center San Diego]]. Additionally, a laboratory was established in [[Hawaii]] at the [[Marine Corps Base Hawaii|Marine Corps Air Station]] on [[Kāne'ohe Bay|Kāne{{okina}}ohe Bay]] at the northern end of Mokapu Peninsula. However, in 1993, as the result of the [[Base Realignment and Closure]] process, the Hawaii lab was closed and the majority of the animals were moved to San Diego; some animals remained, as part of a program of joint research between the Navy and the [[University of Hawaiʻi]].
+
+==The program==
+The Navy Marine Mammal Program is based in [[San Diego]], California, as part of SSC San Diego. The animals are trained in [[San Diego Bay]]; dolphin handlers can frequently be seen on the bay, where specialized small boats are used to transport dolphins between their pens and the training areas. Other locations are sometimes used for specific research, such as [[San Clemente Island]] in the [[Channel Islands of California]], and torpedo test ranges in [[Seattle, Washington|Seattle]] and [[Canada]]. The program's stated animal activities include protecting ports and Navy assets from swimmer attack, locating and assisting in the recovery of expensive exercise and training targets, and locating potentially dangerous sea mines.
+
+There are five marine mammal teams, each trained for a specific type of mission. Each human-animal team is known in military jargon by a "mark" number (Mk for short); the five teams are called "Mk&nbsp;4", "Mk&nbsp;5", "Mk&nbsp;6", "Mk&nbsp;7", and "Mk&nbsp;8". The Mk&nbsp;4, 7 and 8 teams use dolphins; Mk&nbsp;5 uses sea lions; and Mk&nbsp;6 uses both sea lions and dolphins. These teams can be deployed at 72 hours' notice by ship, aircraft, helicopter, and land vehicle to regional conflicts or staging areas around the world.
+
+[[Image:NMMP dolphin with locator.jpeg|thumb|right|NMMP dolphins, such as the one pictured here wearing a locating pinger, performed mine clearance work in the [[Persian Gulf]] during the [[Iraq War]].]]
+
+===Mine hunting===
+Three of the marine mammal teams are trained to detect enemy [[naval mine|sea mines]], which constitute a major hazard to U.S. Navy ships.<ref>[http://www.spawar.navy.mil/sandiego/technology/mammals/mine_hunting.html U.S. Navy Marine Mammal Mine Hunting Systems] {{webarchive|url=https://web.archive.org/web/20090414132416/http://www.spawar.navy.mil/sandiego/technology/mammals/mine_hunting.html |date=2009-04-14 }} from the NMMP's home page</ref> Mk&nbsp;4 uses dolphins to detect and mark the location of tethered sea mines floating off the bottom, while Mk&nbsp;7 dolphins are trained to detect and mark the location of mines on the sea floor or buried in sediment. The Mk&nbsp;8 team is trained to swiftly identify safe corridors for the initial landing of troops ashore.
+
+In operations, a dolphin awaits a cue from its handler before starting to search a specific area using its [[Animal echolocation|natural echolocation]]. The dolphin reports back to its handler, giving particular responses to communicate whether a target object is detected. If a mine-like target is detected, the handler sends the dolphin to mark the location of the object by releasing a buoy, so it can be avoided by Navy vessels or neutralized by Navy divers.
+
+Mine-clearance dolphins were deployed to the [[Persian Gulf]] during the [[Iraq War]] in 2003. The Navy said these dolphins were effective in helping to detect more than 100 antiship mines and underwater [[booby trap]]s from the port of [[Umm Qasr]].<ref>[http://www.smithsonianmag.si.edu/smithsonian/issues03/sep03/phenomena.html Smithsonian Magazine: Uncle Sam's Dolphins] {{webarchive|url=https://web.archive.org/web/20050525221232/http://www.smithsonianmag.si.edu/smithsonian/issues03/sep03/phenomena.html |date=2005-05-25 }}&nbsp; — an article about the NMMP's mine-clearance work in [[Iraq]]</ref>
+
+===Force protection===
+MK 6 uses dolphins and sea lions as [[wikt:sentry|sentries]] to protect harbor installations and ships against unauthorized human swimmers. MK 6 was first operationally deployed with dolphins during the [[Vietnam War]] from 1965 to 1975 and in [[Bahrain]] from 1986 to 1988.<ref>{{cite web |url=https://www.pbs.org/wgbh/pages/frontline/shows/whales/etc/navycron.html |title=Navy Dolphins - Historical Chronology &#124; A Whale Of A Business &#124; FRONTLINE |publisher=PBS |access-date=2013-05-20 |archive-date=2008-12-30 |archive-url=https://web.archive.org/web/20081230160530/http://www.pbs.org/wgbh/pages/frontline/shows/whales/etc/navycron.html |url-status=live }}</ref> When an enemy diver is detected by a dolphin, the dolphin approaches from behind and bumps a device into the back of the enemy's air tank.  This device is attached to a buoy which then explodes, alerting the Navy personnel of the intruder. Sea lions carry a similar device in their mouth, but instead attach it by hand-cuffing one of the enemy's limbs.  The animals depend on their superior underwater senses and swimming ability to defend against counterattacks.
+
+===Object recovery===
+[[Image:NMMP Sea Lion Recovering Test Object.jpeg|thumb|right|An NMMP sea lion attaches a recovery line to a piece of test equipment during training.]]
+
+MK&nbsp;5 is dedicated to the recovery of test equipment that is fired from ships or dropped from planes into the ocean; the team uses California sea lions to locate and attach recovery hardware to underwater objects such as practice mines. In this role they can out-perform human divers, who are restricted to short working times and limited repeat diving.
+
+This team first demonstrated its capabilities when it recovered an [[ASROC]] (anti submarine rocket) from a depth of 180&nbsp;feet (50&nbsp;m) in November 1970. The team has trained in the recovery of dummy victims in a simulated airplane crash.
+
+===Attack missions===
+
+The Navy says that it has never trained its marine mammals for attack missions against people or ships.<ref>[http://www.spawar.navy.mil/sandiego/technology/mammals/NMMP_FAQ.html U.S. Navy Marine Mammal Program Frequently Asked Questions] {{webarchive|url=https://web.archive.org/web/20090115000228/http://www.spawar.navy.mil/sandiego/technology/mammals/NMMP_FAQ.html |date=2009-01-15 }} from the NMMP's home page</ref> The Navy stated that since dolphins cannot discern the difference between enemy and friendly vessels, or divers and swimmers, this would be a haphazard means of warfare; instead, the animals are trained to detect all mines and swimmers in an area of concern, and to report back to their handlers, who then decide upon an appropriate response.
+
+==Animals==
+[[Image:Bottlenose Dolphin KSC04pd0178.jpg|thumb|right|[[Bottlenose dolphin]]s are among the species used by the Navy's Marine Mammal Program.]]
+
+The Navy identifies the following animal species as having been used or studied by the program at various times:
+
+{| border="0" cellpadding="0" cellspacing="12" style="margin:auto;"
+|- valign="top"
+|[[Cetaceans]]:
+* [[Beluga (whale)|Beluga]]
+* [[Bottlenose dolphin]]
+* [[Common dolphin]]
+* [[Dall's porpoise]]
+* [[False killer whale]]
+* [[Orca]]
+* [[Pacific white-sided dolphin]]
+* [[Pilot whale]]
+* [[Risso's dolphin]]
+* [[Rough-toothed dolphin]]
+|[[Pinnipeds]]:
+* [[California sea lion]]
+* [[Common seal]]
+* [[Elephant seal]]
+* [[Fur seal]]s
+* [[Grey seal]]
+* [[Steller sea lion]]
+|Other:
+* [[Birds]]
+* [[Shark]]s
+* [[Ray (fish)|Ray]]s
+* [[Sea turtle]]s
+|}
+[[File:U.S. Navy Mammal Trainer Bottlenose Dolphin November 2023.jpg|alt=A mammal trainer of the U.S. Navy Marine Mammal Program demonstrates techniques with a bottlenose dolphin to local students during Fleet Week in San Diego, California, November 2023.|thumb|A mammal trainer of the NMMP demonstrates techniques with a bottlenose dolphin to local students during Fleet Week in San Diego, California, November 2023.]]
+Bottlenose dolphins and California sea lions are the main animals used, and are kept at the base in San Diego. Dolphins have powerful [[Animal echolocation|biological sonar]], unmatched by artificial sonar technology in detecting objects in the water column and on the sea floor. Sea lions lack this, but have very sensitive underwater directional hearing and exceptional vision in low-light conditions. Both of these species are trainable and capable of repetitive deep diving. As of the late 1990s, about 140 marine mammals were part of the program.<ref name="nmmphist"/>
+
+==Animal welfare==
+[[File:US Navy 030317-N-5319A-015 Signalman 2nd Class Diver (DV) Harlold Bickford a mammal handler from Commander Task Unit (CTU-55.4.3) brushes the teeth of a Bottle Nose Dolphin.jpg|thumb|A mammal handler brushing the teeth of a bottlenose dolphin in the well deck aboard the [[USS Gunston Hall (LSD-44)|USS ''Gunston Hall'' (LSD-44)]].]]
+
+There has been controversy related to alleged mistreatment of animals in the program, and controversy continues over the use of marine mammals for military purposes.
+
+The Navy's policy requires that only [[positive reinforcement]] techniques be used in the training of their animals, and that they be cared for in accordance with accepted standards. The NMMP says it complies strictly with United States Department of Defense requirements and federal laws regarding the proper care of the animals, including the [[Marine Mammal Protection Act of 1972|Marine Mammal Protection Act]] and the [[Animal Welfare Act of 1966|Animal Welfare Act]]. The program is listed as an accredited institution by the Association for the Accreditation of Animal Laboratory Animal Care (AAALAC), whose voluntary accreditation program requires research programs to demonstrate that they meet standards of animal care beyond those required by law.<ref>{{cite web|url=http://www.aaalac.org/|title=AAALAC International, Association for Assessment and Accreditation of Laboratory Animal Care International, animal research, accreditation, AAALAC, laboratory animals, animal welfare, biomedical research, animals in science, animal care and use|access-date=2005-10-03|archive-date=2005-10-18|archive-url=https://web.archive.org/web/20051018200954/http://www.aaalac.org/|url-status=live}}</ref> As a standard targeted at laboratory animals, this accreditation requires a specific standard of general animal care, but does not set restrictions on the purposes for which the animals are used.<ref>{{cite web|url=http://www.aaalac.org/programdesc/index.cfm|title=AAALAC: Program Description|access-date=2005-10-10|archive-date=2019-05-05|archive-url=https://web.archive.org/web/20190505101950/https://www.aaalac.org/programdesc/index.cfm|url-status=dead}}</ref> The NMMP is also listed as a member of the Alliance of Marine Mammal Parks and Aquariums.<ref>{{cite web|url=http://www.ammpa.org/|title=Alliance of Marine Mammal Parks and Aquariums|access-date=2005-10-01|archive-date=2007-06-21|archive-url=https://web.archive.org/web/20070621012456/http://ammpa.org/|url-status=live}}</ref> The NMMP protocols for both care and research must be approved by an institutional animal care and use committee (IACUC). The NMMP IACUC includes non-NMMP researchers, veterinarians, and members of the community.
+
+The use of marine mammals by the Navy, even in accordance with the Navy's stated policy, continues to meet opposition. Opponents cite the inevitable stresses involved in this type of training, which is contrary to the animals' natural lifestyles, particularly regarding their confinement when not training. There is continuing controversy over the use of anti-foraging devices, such as [[animal muzzle|muzzles]], which prevent the dolphins from [[foraging]] for food while working. The Navy states that this is to prevent their ingesting harmful objects, but opponents say that this is done to reinforce the handlers' control over the dolphins, which is based on food rewards.<ref>[http://www.eurocbc.org/page892.html European Cetacean Bycatch Campaign] {{Webarchive|url=https://web.archive.org/web/20050427223122/http://www.eurocbc.org/page892.html |date=2005-04-27 }}&mdash;a page on [[military dolphin]] use</ref> The re-integration and/or extended care of "retired" animals is also a concern.
+
+[[File:US Navy 091108-F-3798Y-197 Navy and Air Force personnel manage dolphins aboard a C-17 Globemaster III aircraft en route to New Caledonia.jpg|thumb|left|Personnel attending four dolphins during a flight aboard a [[C-17 Globemaster III]].]]
+The field use of the animals is also an issue for some critics, partly because of the stresses involved in transportation&mdash;particularly where dolphins are transported on dry carriers&mdash;as well as stresses arising from the sudden transplantation of the animals into an unfamiliar environment. Dolphins native to areas in which NMMP dolphins are introduced can also pose a threat, since they are known to defend their territory from intruders.
+
+Other people raise the issue of hazards to the animals in their working environments. The risk of accidental detonation of a mine by an animal is of concern to some; the Navy maintains that the chances of this are minimal, because the animals are trained not to touch the mines, which in any case are specifically designed not to be detonated by marine animals. Another fear is that opposing forces, aware of mine-hunting dolphins in a given area, may shoot dolphins in the water, leading to deaths of both NMMP and native animals. Still more criticism comes from the argument that it is immoral or arrogant to involve animals in the conflicts of human beings.
+
+==In the media==
+The NMMP has received much sensational coverage in the media, in some part because of the unusual nature of the program and the controversial concept of using [[intelligent]] marine mammals for military purposes. The NMMP was [[Classified information|classified]] until the early 1990s, which also contributed to speculation about its true nature and even its proper title, with some referring to it as the ''Cetacean Intelligence Mission''.
+
+From time to time, stories have surfaced in the media claiming that military dolphins trained for attack missions, or even equipped with weaponry, have escaped and pose a danger to the public, but the Navy has stated that its dolphins have never been trained for any kind of attack mission against ships or people. During [[Hurricane Katrina]] in 2005, there were media reports that some of the Navy's dolphins, equipped with poison dart guns and trained to attack hostile swimmers in the water, escaped when their containment area in [[Lake Pontchartrain]] was breached, posing a threat to swimmers.<ref>[https://www.theguardian.com/world/2005/sep/25/usa.theobserver Armed and dangerous&nbsp; — Flipper the firing dolphin let loose by Katrina] &nbsp; — story published in the Observer, September 25, 2005, about armed dolphins allegedly let loose by [[Hurricane Katrina]]</ref> However, the Navy reported that all of its dolphins were accounted for, and that its only dolphin training centre is in San Diego. During the hurricane, some dolphins did escape from the unrelated Marine Life Oceanarium in Gulfport, Mississippi, and were subsequently recaptured.<ref>[https://www.nbcnews.com/id/wbna9503310 Dispelling a myth of dangerous Navy dolphins] {{Webarchive|url=https://web.archive.org/web/20231205190744/https://www.nbcnews.com/id/wbna9503310 |date=2023-12-05 }}&nbsp; — [[NBC News]] story in response to the Katrina story in the Observer</ref><ref>[http://www.snopes.com/katrina/rumor/dolphins.asp Snopes: Killer Dolphins]&nbsp; — article on the Katrina story from the [http://www.snopes.com/ Urban Legends Reference] {{Webarchive|url=https://web.archive.org/web/20190630233025/https://www.snopes.com/ |date=2019-06-30 }} page</ref>
+
+==In fiction==
+The concept of military dolphins has been explored in fiction, notably in the film ''[[The Day of the Dolphin]]'' (Mike Nichols, 1973) loosely based on the novel ''Un animal doué de la raison'' (''A Sentient Animal'', 1967) by [[Robert Merle]].  [[Vonda McIntyre]] published a [[short story]] titled "The End's Beginning" with this theme in 1976; it was later collected in the anthology ''[[Fireflood]]''. The [[William Gibson]] short story "[[Johnny Mnemonic]]" and [[Johnny Mnemonic (film)|its film adaptation]] also featured a [[cyborg]] dolphin Navy veteran named "Jones" with a talent for [[decryption]], and a [[heroin]] addiction. The TV series ''[[seaQuest DSV]]'' featured a trained dolphin, Darwin, as a member of the crew. Dolphins armed with sonar cannons were also portrayed in the popular video games ''[[Red Alert 2]]'' and ''[[Red Alert 3]]''. The writer [[David Brin]]'s book ''[[Startide Rising]]'' is about genetically engineered dolphins crewing a spaceship. In the ''[[Star Trek: The Next Generation]]'' [[USS Enterprise (NCC-1701-D)|USS ''Enterprise'' (NCC-1701-D)]] Blueprints by [[Rick Sternbach]] there are multiple [[cetacea]]n operations locations on decks 13 & 14.
+
+==See also==
+{{portal|Marine life|Oceans|United States}}
+* [[Military dolphin]]
+* [[Military animal]]s
+* [[Cetacean intelligence]]
+* [[Vaquita#Recovery efforts]], US Navy dolphins are being deployed to locate the remaining vaquitas for captive breeding
+
+==References==
+{{Reflist}}
+
+==Further reading==
+* Sam H. Ridgway, Handbook of Marine Mammals (6 volumes) [[Academic Press]] [written by a NMMP veterinarian]
+* Sam H. Ridgway, "Dolphin Doctor: A Pioneering Veterinarian and Scientist Remembers the Extraordinary Dolphin that Inspired His Career". Dolphin Science Press {{ISBN|0-9642716-0-5}} (original publication, Yankee Books © 1987) [written by a NMMP veterinarian about his work with a dolphin named Tuffy when the facility was at Point Mugu, California]
+
+==External links==
+{{Commons category|United States Navy Marine Mammal Program}}
+* [https://www.niwcpacific.navy.mil/About/Departments/Intelligence-Surveillance-and-Reconnaissance/Marine-Mammal-Program/ NMMP Home Page] — the program's official web site
+* [https://www.niwcpacific.navy.mil/about/ Naval Information Warfare Center Pacific (SSC Pacific)] — home page of the Navy research unit which includes the NMMP
+* [http://www.ukdiving.co.uk/conservation/articles/dolphin_war.htm The Dolphins of War]&nbsp; — info on military uses of dolphins
+
+{{US Navy navbox}}
+
+[[Category:Cetology]]
+[[Category:Marine mammals]]
+[[Category:Equipment of the United States Navy]]
+[[Category:Organizations based in San Diego]]
+[[Category:Military animals]]
+[[Category:Military projects of the United States]]
+[[Category:Human–animal communication]]

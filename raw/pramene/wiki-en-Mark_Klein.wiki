@@ -1,0 +1,73 @@
+{{Short description|American whistleblower (1945–2025)}}
+{{about|the whistleblower|the singer|Mark Klein (singer)}}
+{{Use American English|date=August 2026}}
+{{Use mdy dates|date=March 2025}}
+{{Infobox scientist
+| name        = Mark Klein
+| image       = Mark Klein AT&T (3x4 cropped).jpg
+| image_size  = 
+| alt         = Headshot of Klein in a suit outdoors
+| caption     = Klein in 2006
+| birth_date  = {{Birth date|1945|5|2}}
+| birth_place = [[New York City]], U.S.
+| death_date  = {{death date and age|2025|3|8|1945|5|2}}
+| death_place = [[Oakland, California]], U.S.
+| field       = [[Telecommunications]]
+| workplaces  = [[AT&T]]
+| known_for   = Revelations regarding AT&T and the NSA domestic surveillance program [[Room 641A]]
+| awards      = [[EFF Pioneer Award]]
+}}
+{{NSA surveillance}}
+
+'''Mark Lee Klein''' (May 2, 1945 – March 8, 2025) was an American [[AT&T]] technician and [[whistleblower]] who revealed details of the company's cooperation with the United States [[National Security Agency]] in installing network hardware at a site known as [[Room 641A]] to monitor, [[Data Capture|capture]] and process American [[telecommunications]]. The subsequent media coverage became a major story in May 2006.
+
+==Early life and education==
+Klein was born the younger of two children in [[Brooklyn]] on May 2, 1945. His mother was a school teacher and his father was a pharmaceutical executive. Klein graduated from [[Cornell University]] with a bachelor's degree in history in 1966. He later attended technical school and worked in computer manufacturing before working at AT&T.<ref name=":0">{{Cite news |last=Smith |first=Harrison |date=March 13, 2025 |title=Mark Klein, AT&T technician who helped expose NSA spying, dies at 79 |url=https://www.washingtonpost.com/obituaries/2025/03/13/mark-klein-dead/ |url-access=registration |access-date=March 17, 2025 |newspaper=[[The Washington Post]]}}</ref>
+
+==Career==
+For over 22 years Mark Klein worked for AT&T. Starting with the company as a Communications Technician in New York, where he remained from November 1981 until March 1991, he later continued in that capacity in California until 1998. From January 1998 to October 2003, Klein worked as a Computer Network Associate in San Francisco. Starting in October 2003, he returned to the role of Communications Technician, after which he retired in May 2004.<ref>{{cite web|title=Declaration of Mark Klein, unredacted (June 8, 2006)|url=https://www.eff.org/files/filenode/att/SER_klein_decl.pdf|accessdate=October 24, 2011}}</ref>
+
+==Whistleblowing==
+In early 2006, Klein revealed details about AT&T's secretive cooperation with the National Security Agency (NSA) [[mass surveillance]] program. He found that the NSA was using a [[Fiber-optic splitter|splitter]] to intercept and monitor all internet and other data traffic, which was then directed to a secure room at AT&T's facility, called [[Room 641A]]. He came across blueprints and documents outlining the technology, the program's existence, and AT&T's involvement with the NSA. He also found evidence that the program was active in other cities across the United States. This surveillance initiative followed the [[Patriot Act]], which granted American defense and intelligence agencies broader powers after the [[9/11 attacks]].<ref>{{Cite web|url=https://www.pbs.org/newshour/nation/whistleblower-mark-klein-who-brought-nsas-mass-surveillance-of-americans-to-light-dies-at-79|title=Whistleblower Mark Klein, who brought NSA's mass surveillance of Americans to light, dies at 79|date=March 14, 2025|website=PBS News}}</ref> The [[Electronic Frontier Foundation]] (EFF) filed a lawsuit shortly afterwards.<ref>{{Cite web|url=https://www.nytimes.com/2006/04/29/us/us-steps-into-wiretap-suit-against-att.html|title=U.S. Steps Into Wiretap Suit Against AT&T (Published 2006)|work=The New York Times |date=April 29, 2006 |last1=Markoff |first1=John }}</ref>
+
+In 2009, Klein wrote a book titled ''Wiring Up The Big Brother Machine...And Fighting It'',<ref name="ISBN 978-1-4392-2996-5">{{cite book |last1=Klein |first1=Mark |title=Wiring up the big brother machine-- and fighting it |date=2009 |publisher=Charleston, S.C.: BookSurge |isbn=978-1-4392-2996-5 |url=https://archive.org/details/wiringupbigbroth0000klei |access-date=March 18, 2025}}</ref> in which he wrote about his experience discovering the relationship and his efforts to tell the public.<ref>{{Cite web|url=https://www.eff.org/deeplinks/2010/03/wiring-big-brother-machine|title=Wiring Up The Big Brother Machine... And Fighting It|first=Tim|last=Jones|date=March 17, 2010|website=Electronic Frontier Foundation}}</ref><ref>{{cite journal | url=https://ojs.library.queensu.ca/index.php/surveillance-and-society/article/view/3274/3237 | doi=10.24908/ss.v6i4.3274 | title=Review of Klein, Mark. 2009. Wiring up the Big Brother Machine… and Fighting It. Charleston, South Carolina: BookSurge | date=2009 | last1=Martin | first1=Aaron K. | journal=Surveillance & Society | volume=6 | issue=4 | pages=416–417 | doi-access=free }}</ref>
+
+==Personal life and death==
+Klein was predeceased by his wife, Linda Thurston.<ref name=":0" /> Klein died from [[pancreatic cancer]] in Oakland on March 8, 2025, at the age of 79.<ref>{{cite web |title=In Memoriam: Mark Klein, AT&T Whistleblower Who Revealed NSA Mass Spying |author1=Cindy Cohn |author2=Corynne McSherry |date=March 12, 2025 |url=https://www.eff.org/deeplinks/2025/03/memoriam-mark-klein-att-whistleblower-about-nsa-mass-spying|publisher=[[Electronic Frontier Foundation]]|access-date=March 13, 2025}}</ref><ref>{{cite news |last1=Novak |first1=Matt |title=Mark Klein, AT&T Whistleblower Who Exposed NSA's Mass Surveillance, Dies at 79 |url=https://gizmodo.com/mark-klein-att-whistleblower-who-exposed-nsas-mass-surveillance-dies-2000575334 |access-date=March 13, 2025 |work=Gizmodo |date=March 13, 2025}}</ref><ref name=":0" />
+
+==Awards==
+In recognition of his actions, the EFF picked Klein as one of the winners of its 2008 [[EFF Pioneer Award|Pioneer Awards]].<ref>{{cite news |title = AT&T Whistle-Blower Among Award Winners |first = Anick |last = Jesdanun |date = February 27, 2008 |accessdate =November 27, 2011 |url=http://www.newsvine.com/_news/2008/02/27/1329579-att-whistle-blower-among-award-winners|url-status=usurped|archive-url=https://web.archive.org/web/20120406121540/http://www.newsvine.com/_news/2008/02/27/1329579-att-whistle-blower-among-award-winners|archive-date=April 6, 2012}}</ref>
+
+==See also==
+*[[Edward Snowden]]
+
+==References==
+{{Reflist|2}}
+
+==External links==
+* [https://www.eff.org/files/filenode/att/SER_klein_decl.pdf Klein's Declaration (unredacted)], from the case ''[[Hepting v. AT&T]]'' – [[Electronic Frontier Foundation]]
+* [https://abcnews.go.com/Video/playerIndex?id=2930944 ABC ''Nightline'' Interview with Klein]{{dead link|date=November 2026|bot=medic}}{{cbignore|bot=medic}}
+* {{webarchive |url=https://web.archive.org/web/20060603014844/http://blog.wired.com/27BStroke6/att_klein_wired.pdf |date=June 3, 2006 |title=Klein's memo about the NSA program }}
+* [https://www.wired.com/2006/05/whistle-blowers-evidence-uncut/ ''Wired'' coverage]
+* [https://web.archive.org/web/20070218081832/http://www.pbs.org/now/shows/307/mark-klein.html PBS ''NOW'' | Whistleblower Mark Klein]
+* [https://web.archive.org/web/20070218082450/http://www.pbs.org/now/shows/307/index.html PBS ''NOW'' | For Your Eyes Only?]
+* [https://www.pbs.org/wgbh/frontline/documentary/homefront/? Spying On The Home Front, ''Frontline'', PBS]
+* {{Cite episode |title=United States of Secrets (Part Two): Privacy Lost |url=https://www.pbs.org/wgbh/frontline/documentary/united-states-of-secrets/ |series=Frontline |series-link=Frontline (American TV program) |network=[[PBS]] |station=[[WGBH-TV|WGBH]] |date=May 20, 2014 |season=32 |number=10 |access-date=April 8, 2025}}
+* [https://www.washingtonpost.com/wp-dyn/content/article/2007/11/07/AR2007110700006_pf.html A Story of Surveillance, ''Washington Post'', November 7, 2007]
+* [https://www.eff.org/deeplinks/2008/12/first-interview-nsa-whistleblower First Interview with the NSA Whistleblower] at EFF
+* [http://sites.google.com/site/markklein2009/Home ''Wiring Up the Big Brother Machine ...And Fighting It'' by Mark Klein]
+* [https://www.wired.com/2008/06/att-whistleblow/ ''Wired'' (2008) interview with Klein]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Klein, Mark}}
+[[Category:American computer specialists]]
+[[Category:American whistleblowers]]
+[[Category:AT&T people]]
+[[Category:Electronic Frontier Foundation people|*]]
+[[Category:National Security Agency]]
+[[Category:Cornell University alumni]]
+[[Category:People from New York City]]
+[[Category:Deaths from pancreatic cancer in California]]
+[[Category:1945 births]]
+[[Category:2025 deaths]]

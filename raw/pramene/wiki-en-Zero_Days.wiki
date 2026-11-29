@@ -1,0 +1,90 @@
+{{Short description|2016 documentary film on stuxnet virus}}
+{{Distinguish|Zero day (disambiguation)}}
+{{About|the film|the album by Prong|Zero Days (album)}}
+{{Use mdy dates|date=April 2020}}
+{{Infobox film
+| name           = Zero Days
+| image          = Zero Days.png
+| caption        = Theatrical release poster
+| director       = [[Alex Gibney]]
+| writer         = Alex Gibney
+| producer       = [[Marc Shmuger]]<br>Alex Gibney
+| starring       = 
+| cinematography = Antonio Rossi<br>Brett Wiley
+| editing        = Andy Grieve<br>Hannah Vanderlan {{small|(co-editor)}}
+| music          = Will Bates
+| studio         = [[Magnolia Pictures]]<br>[[Participant (company)|Participant Media]]<br>[[Showtime (TV network)|Showtime Documentary Films]] <br>Global Produce<br>Jigsaw Productions
+| distributor    = Magnolia Pictures
+| released       = {{Film date|2016|2|11|[[66th Berlin International Film Festival|Berlin]]|2016|7|8|US}}
+| runtime        = 116 minutes
+| country        = United States
+| language       = English
+}}
+
+'''''Zero Days''''' is a 2016 American [[documentary film]] directed by [[Alex Gibney]].<ref name="Berlin">{{cite web|url=https://www.berlinale.de/en/archiv/jahresarchive/2016/02_programm_2016/02_Filmdatenblatt_2016_201608480.php#tab=filmStills|title=Zero Days|access-date=August 29, 2016|work=Berlinale|date=2016|archive-url=https://web.archive.org/web/20170829035540/https://www.berlinale.de/en/archiv/jahresarchive/2016/02_programm_2016/02_Filmdatenblatt_2016_201608480.php#tab=filmStills|archive-date=August 29, 2017|url-status=live}}</ref> It was selected to compete for the [[Golden Bear]] at the [[66th Berlin International Film Festival]].<ref name="Next9">{{cite web |url=http://www.berlinale.de/en/presse/pressemitteilungen/wettbewerb/wettbewerb-presse-detail_30356.html |title=Jan 11, 2016: Berlinale Competition 2016: Another nine films selected |access-date=January 11, 2016 |work=Berlinale |archive-url=https://web.archive.org/web/20160112184813/http://www.berlinale.de/en/presse/pressemitteilungen/wettbewerb/wettbewerb-presse-detail_30356.html |archive-date=January 12, 2016 |url-status=live}}</ref><ref name="Variety">{{cite web |url=https://variety.com/2016/film/global/berlin-film-festival-competition-lineup-1201676845/ |title=Berlin Film Festival Adds Nine Films to Competition Lineup |access-date=January 11, 2016 |work=Variety |date=January 11, 2016 |archive-url=https://web.archive.org/web/20210518194245/https://variety.com/2016/film/global/berlin-film-festival-competition-lineup-1201676845/ |archive-date=May 18, 2021 |url-status=live }}</ref>
+
+==Synopsis==
+Although the entire subject is still shrouded in secrecy, the film attempts to tell the story of the development, deployment, discovery, and investigation of the [[Stuxnet]] computer virus and the [[malware]] software known as "[[Operation Olympic Games|Olympic Games]]" in as much detail, and as accurately, as possible. It concludes with a discussion of the follow-up cyber plan "[[Nitro Zeus]]", and the [[Joint Comprehensive Plan of Action|2015 Iran Nuclear Deal]].
+
+==Interviewees==
+*[[David E. Sanger]]
+*Emad Kiyaei, Director of External Affairs at the [[American Iranian Council]] (AIC)
+*Eric Chien, [[NortonLifeLock|Symantec]] security response
+*Liam O'Murchu, Symantec security response
+*Colonel [[Gary D. Brown]], staff judge advocate of the [[United States Cyber Command]]
+*[[Gary Samore]]
+*[[Chris Inglis]]
+*[[Amos Yadlin]]
+*[[Yossi Melman]]
+*[[Yuval Steinitz]]
+*[[Eugene Kaspersky]]
+*Vitaly Kamluk, [[Kaspersky Lab]]
+*[[Michael Hayden (general)|Michael Hayden]]
+*[[Olli Heinonen]]
+*Ralph Langner, control systems security consultant
+*[[Richard A. Clarke]]
+*Rolf Mowatt-Larssen, [[Central Intelligence Agency|CIA]] Officer (1982–2005)
+*Seán Paul McGurk, [[Department of Homeland Security]] Director of Cybersecurity (2008–2011)
+*Sergey Ulasen, Kaspersky Lab Belarus
+
+==Release==
+''Zero Days'' was released digitally on [[Amazon Prime Video]] and [[iTunes]] on December 6, 2016, broadcast in the UK on [[BBC Four]] in the ''[[Storyville (TV series)|Storyville]]'' strand on January 16, 2017, and released on DVD on January 17, 2017.<ref>{{cite web |title=Zero Days DVD Release Date |url=http://www.dvdsreleasedates.com/movies/8223/zero-days |access-date=May 6, 2017 |publisher=DVDs Release Dates |archive-url=https://web.archive.org/web/20250330152649/http://www.dvdsreleasedates.com/movies/8223/zero-days |archive-date=March 30, 2025 |url-status=live}}</ref>
+
+==Reception==
+
+=== Critical response ===
+On the [[review aggregator]] website [[Rotten Tomatoes]], 90% of 73 critics' reviews of the film are positive, with an average rating of 7.3/10; the site's "critics consensus" reads: "Factors beyond Gibney's control prevent ''Zero Days'' from offering a comprehensive look at its subject, but the partial picture that emerges remains as frightening as it is impossible to ignore."<ref name="rotten tomatoes">{{cite web|url=https://www.rottentomatoes.com/m/zero_days/|title=Zero Days|publisher=Rotten Tomatoes|access-date=December 6, 2024|archive-url=https://web.archive.org/web/20250311090019/https://www.rottentomatoes.com/m/zero_days|archive-date=March 11, 2025|url-status=live}}</ref> On [[Metacritic]], the film has a [[weighted average]] score of 77 out of 100 based on reviews from 23 critics, indicating "generally favorable" reviews.<ref name="metacritic">{{cite web|url=http://www.metacritic.com/movie/zero-days|title=Zero Days|publisher=Metacritic|access-date=May 6, 2017|archive-url=https://web.archive.org/web/20240803231553/https://www.metacritic.com/movie/zero-days/|archive-date=August 3, 2024|url-status=live}}</ref>
+
+Writing for [[RogerEbert.com]], [[Godfrey Cheshire]] praised the film as "Easily the most important film anyone has released this year, it is a documentary that deserves to be seen by every sentient citizen of this country—and indeed the world."<ref>{{cite web|url=http://www.rogerebert.com/reviews/zero-days-2016|title=Zero Days Movie Review|publisher=RogerEbert.com|access-date=May 6, 2017|archive-url=https://web.archive.org/web/20250514152553/http://www.rogerebert.com/reviews/zero-days-2016|archive-date=May 14, 2025|url-status=live}}</ref>
+
+===Accolades===
+''Zero Days'' was among the 15 films shortlisted for [[Academy Award for Best Documentary Feature Film|Best Documentary Feature]] at the [[89th Academy Awards]],<ref>{{cite web |title=Oscars: What the Doc Shortlist Got Right and Wrong, and Which of the 15 Will Make the Final 5 |url=http://www.hollywoodreporter.com/race/oscars-what-doc-shortlist-got-right-wrong-15-will-make-top-5-953412 |date=December 6, 2016 |author=Scott Feinberg |work=The Hollywood Reporter |access-date=April 21, 2017 |archive-url=https://web.archive.org/web/20210212023639/https://www.hollywoodreporter.com/race/oscars-what-doc-shortlist-got-right-wrong-15-will-make-top-5-953412 |archive-date=February 12, 2021 |url-status=live}}</ref><ref>{{cite web |title=Oscars 2017 Documentary Shortlist Analysis: Netflix Edges Out HBO, and Other Snubs and Surprises |url=http://www.indiewire.com/2016/12/oscars-2017-documentary-shortlist-snubs-surprises-1201753158/ |website=IndieWire |author=Anne Thompson |date=December 6, 2016 |access-date=April 21, 2017 |archive-url=https://web.archive.org/web/20230217145431/https://www.indiewire.com/2016/12/oscars-2017-documentary-shortlist-snubs-surprises-1201753158/ |archive-date=February 17, 2023 |url-status=live}}</ref> but it was not chosen as one of the final five nominees in the category. It was nominated for [[Writers Guild of America Award for Best Documentary Screenplay|Best Documentary Screenplay]] at the [[69th Writers Guild of America Awards]].<ref>{{cite web|title=2017 Writers Guild Awards Winners|url=https://www.indiewire.com/2017/02/2017-writers-guild-awards-winners-1201783066/|website=indiewire.com|date=February 20, 2017|publisher=IndieWire|access-date=February 17, 2019|archive-url=https://web.archive.org/web/20170220221303/https://www.indiewire.com/2017/02/2017-writers-guild-awards-winners-1201783066/|archive-date=February 20, 2017|url-status=live}}</ref> The film won a [[Peabody Award]] in 2017.<ref>{{cite web | url=https://www.participantmedia.com/2017/04/alex-gibneys-documentary-zero-days-wins-peabody-award/ | title=Zero Days wins Peadbody Award | date=April 18, 2017 | author=Participant Media | access-date=May 10, 2017 | archive-date=June 27, 2017 | archive-url=https://web.archive.org/web/20170627002751/http://www.participantmedia.com/2017/04/alex-gibneys-documentary-zero-days-wins-peabody-award | url-status=dead }}</ref>
+
+==See also==
+* ''[[Not for the Faint of Heart: Lessons in Courage, Power and Persistence]]''
+* ''[[The Pragmatic Entente: Israeli-Iranian Relations, 1948-1988]]''
+
+==References==
+{{reflist}}
+
+==External links==
+* {{IMDb title|5446858|Zero Days}}
+* {{Rotten tomatoes|zero_days}}
+
+{{Alex Gibney}}
+
+{{DEFAULTSORT:Zero Days}}
+[[Category:2016 films]]
+[[Category:2016 documentary films]]
+[[Category:American documentary films]]
+[[Category:2016 English-language films]]
+[[Category:Films directed by Alex Gibney]]
+[[Category:Documentary films about cyberwarfare]]
+[[Category:Cyberattacks on the energy sector]]
+[[Category:Cyberwarfare in Iran]]
+[[Category:Documentary films about Iran]]
+[[Category:Nuclear program of Iran]]
+[[Category:Peabody Award–winning broadcasts]]
+[[Category:Works about computer hacking]]
+[[Category:2016 American films]]
+[[Category:English-language documentary films]]

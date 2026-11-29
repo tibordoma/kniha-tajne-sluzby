@@ -29,3 +29,4 @@ Poznámka k AI 16-10: tunel ako štôlňa s výdrevou; skutočný mal oceľové 
 Most von → kap. 17: kto bol muž, ktorého poznali ako Rudolfa Abela (William Fisher, Newcastle) – v kap. 16 neprezradené.
 
 **Súvisiace stránky:** [[pripady/operacia-gold]], [[osoby/blake]], [[pripady/glienicky-most]], [[pramene/kap16-pramene]]
+- 2026-11-27: ľahká štylistická redakcia podľa [[kontroly/plan-redakcie-cast4-2026-11-27]] (posudky troch čitateľov).

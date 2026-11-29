@@ -1,0 +1,61 @@
+{{Use American English|date = February 2019}}
+{{Short description|2001 US presidential intelligence memo}}
+{{Italic title}}{{Use mdy dates|date=January 2020}}
+{{Infobox document
+| document_name        = Bin Ladin Determined To Strike in US
+| image                = Bin Ladin Determined To Strike in US (August 2001).pdf
+| image_size           = 
+| image_alt            = 
+| caption              = The briefing
+| orig_lang_code       = en
+| title_orig           = 
+| date_created         = August 6, 2001
+| date_presented       = July 22, 2004 (public)
+| date_ratified        = 
+| date_effective       = 
+| date_repeal          = 
+| location_of_document = 
+| commissioned         = 
+| writer               = 
+| signers              = 
+| media_type           = [[President's Daily Brief]]
+| subject              = Terrorism threats indicating the [[September 11 attacks]]
+| purpose              = 
+}}
+{{Osama bin Laden series}}
+
+"'''Bin Ladin Determined To Strike in US'''" is a [[President's Daily Brief]] prepared by the [[Central Intelligence Agency]] that was given to [[President of the United States|U.S. president]] [[George W. Bush]] on Monday, August 6, 2001. The brief warned, 36 days before the [[September 11 attacks]], of [[terrorism]] threats from [[Osama bin Laden]] and [[al-Qaeda]], including "patterns of suspicious activity in this country consistent with preparations for a [[Aircraft hijacking|hijacking]]" of U.S. [[aircraft]].<ref name="Blanton">{{cite web|last=Blanton|first=Thomas S.|date=April 12, 2004|url=http://www.gwu.edu/~nsarchiv/NSAEBB/NSAEBB116/index.htm|title=The President's Daily Brief|publisher=[[National Security Archive]]|access-date=August 7, 2007|archive-url=https://web.archive.org/web/20070806112749/http://www.gwu.edu/~nsarchiv/NSAEBB/NSAEBB116/index.htm|archive-date=August 6, 2007|url-status=live}}</ref>
+
+== President's Daily Brief ==
+The President's Daily Brief (PDB) is a brief of crucial [[classified information]] on [[national security]] collected by various [[United States Intelligence Community|U.S. intelligence agencies]] given to the president and a select group of senior officials. On August 6, 2001, the Central Intelligence Agency delivered a President's Daily Brief to President Bush, who was vacationing at [[Prairie Chapel Ranch|his ranch]] in [[Crawford, Texas]].<ref name="Thompson"/><ref>{{YouTube|id=DIpEwGmSsmM|title="Condoleezza Rice asserts 'Bin Laden Determined To Attack' wasn't a warning. sickhorses.com"}}</ref>
+
+President Bush's response of "All right. You've covered your ass" has been erroneously linked to this PDB. This response, however, came from a separate PDB linked to Bin Laden from several months earlier. During 2001, CIA analysts produced several reports warning of imminent attacks by Bin Laden and al-Qaeda. Senior officials, including [[Vice President of the United States|Vice President]] [[Dick Cheney]] and staff from [[Donald Rumsfeld]]'s office at the [[United States Department of Defense|Department of Defense]], questioned whether these reports might not be deception on the part of al-Qaeda, purposely designed to expend resources in response needlessly. After re-evaluating the legitimate risks of these recent reports, CIA analysts produced a report titled "UBL [Usama Bin Laden] Threats Are Real." It was after this report that the president gave that now-infamous response.<ref>[[Michael Morell]], "The Great War of Our Time: The CIA's Fight Against Terrorism - from al Qa'ida to ISIS" (New York: [[Hatchette Book Group]], 2015), p. 41</ref>
+
+== Release ==
+Like all but a handful of PDBs, the memo's content was kept secret until it was leaked in 2002.<ref name="Thompson">{{cite book|last=Thompson|first=Paul|year=2004|title=[[The Terror Timeline]]|publisher=[[HarperCollins]]|isbn=0-06-078338-9|page=100}}</ref> ''[[CBS Evening News]]'' reported on the document on May 15.<ref name="Blanton"/>
+
+The PDB was declassified and approved for release to the [[9/11 Commission]] on April 10, 2004, and was included in the commission's ''[[9/11 Commission Report]]'', published on July 22, 2004.<ref>{{cite book|author=9/11 Commission|authorlink=9/11 Commission Report|year=2004|url=http://www.gpoaccess.gov/911/pdf/fullreport.pdf|chapter=The System was Blinking Red|title=9/11 Commission Report|publisher=[[U.S. Government Printing Office]]|isbn=0-16-072304-3|url-status=dead|archiveurl=https://web.archive.org/web/20160423032225/http://www.gpoaccess.gov/911/pdf/fullreport.pdf|archivedate=April 23, 2016}}</ref> According to the [[National Security Archive]], President Bush was the first sitting president to release a PDB to the public.<ref name="Blanton"/>
+
+== Analysis ==
+In response to accusations that the administration failed to act on the contents of the briefing, [[United States Secretary of State|U.S. secretary of state]] [[Condoleezza Rice]] and General [[Richard Myers]] emphasized that the CIA's PDB did not warn the president of a specific new threat but "contained historical information based on old reporting."<ref>{{cite book|last=Myers|first=Richard|authorlink=Richard Myers|year=2009|title=Eyes on the Horizon: Serving on the Front Lines of National Security|publisher=Simon and Schuster|isbn=978-1-4165-6031-9|page=186}}</ref><ref>{{cite book|last=Felix|first=Antonia|year=2005|title=Condi: The Condoleezza Rice Story|publisher=Newmarket Press|isbn=1-55704-675-1|pages=[https://archive.org/details/condicondoleezza00feli/page/228 228–229]|url-access=registration|url=https://archive.org/details/condicondoleezza00feli/page/228}} 
+
+According to Felix's testimony before the [[9/11 Commission]], "Condi stressed that the administration did not anticipate any strikes within the country, but was focused on terrorist activities in other parts of the world. Commission member Richard Ben-Veniste brought the subject back to the memo, however, to point out that its very title pointed to a domestic attack."<blockquote>BEN-VENISTE: Isn't it a fact, Dr. Rice, that the Aug. 6 P.D.B. warned against possible attacks in this country? [...]<br> RICE: You said did it not warn of attacks. It did not warn of attacks inside the United States. It was historical information based on old reporting. There was no new threat information. And it did not, in fact, warn of any coming attacks inside the United States.</blockquote></ref>
+
+== See also ==
+*[[Phoenix Memo]], July 10, 2001
+
+== References ==
+{{reflist}}
+
+==External links==
+*{{wikisource inline|August 6, 2001 Presidential Daily Brief}}
+*{{Commons category inline}}
+
+{{September 11 attacks}}
+
+[[Category:September 11 attacks]]
+[[Category:Classified documents]]
+[[Category:2001 documents]]
+[[Category:George W. Bush administration controversies]]
+[[Category:Works about Osama bin Laden]]
+[[Category:Government documents of the United States]]

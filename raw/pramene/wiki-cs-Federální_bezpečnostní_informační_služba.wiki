@@ -1,0 +1,44 @@
+{{infobox - organizace}}
+'''Federální bezpečnostní informační služba''' ('''FBIS''', slovensky '''Federálna bezpečnostná informačná služba''') byla [[Československo|československá]] státní [[zpravodajská služba]] s vnitřním polem působnosti ([[kontrarozvědka]]), existující v letech 1991–1992. Jejími nástupci se v rozděleném Československu staly od počátku roku 1993 [[Bezpečnostní informační služba České republiky]] (v Česku) a [[Slovenská informační služba]] (na Slovensku).
+
+== Historie ==
+Po [[sametová revoluce|sametové revoluci]] vznikl v únoru 1990, na základě rozkazu ministra vnitra, Úřad pro ochranu ústavy a demokracie Federálního Ministerstva vnitra (ÚOÚD), který sloužil pro kontrarozvědné účely a který fungoval do konce roku 1990. Tehdy byl podle rozkazu ministra vnitra přetransformován na Federální informační službu Federálního Ministerstva vnitra (FIS FMV). Ta fungovala do června 1991.<ref>{{Citace kvalifikační práce | příjmení = Aulický | jméno = Petr | instituce = Masarykova univerzita, Právnická fakulta – Katedra správní vědy a správního práva | titul = Bezpečnostní správa České republiky se zaměřením na aktuální problematiku zpravodajských služeb | url = https://is.muni.cz/th/x0su1/ | typ práce = Rigorózní práce | místo = Brno | rok = 2009 | strany = 114–115}}</ref>
+
+Na základě zákona č. 244/1991 Sb. vznikla k 1. červenci 1991 samostatně působící Federální bezpečnostní informační služba (FBIS). Její kontrolu vykonávalo [[Federální shromáždění]]. V čele FBIS stál ředitel, jenž byl odpovědný Federálnímu shromáždění. Jmenován byl prezidentem republiky na návrh federální vlády a odvoláván byl prezidentem republiky na návrh federální vlády nebo Federálního shromáždění. Federální bezpečnostní informační služba plnila úkoly ve věcech vnitřního pořádku, bezpečnosti státu a jeho ústavního zřízení.<ref>{{Citace právního předpisu | typ = zákon | číslo = 244/1991 Sb. | název = o Federální bezpečnostní informační službě a o používání zpravodajských prostředků | url = https://www.zakonyprolidi.cz/cs/1991-244 | datum přístupu = 2019-12-29}}</ref>
+
+Vzhledem k [[zánik Československa|zániku Československa]] na konci roku 1992 byla FBIS zákonem č. 543/1992 Sb. k 31. prosinci 1992 zrušena.<ref>{{Citace právního předpisu | typ = zákon | číslo = 543/1992 Sb. | název = o zrušení Federální bezpečnostní informační služby | url = https://www.zakonyprolidi.cz/cs/1992-543 | datum přístupu = 2019-12-29}}</ref> V Česku ji nahradila [[Bezpečnostní informační služba České republiky]], zřízená již 24. listopadu 1992,<ref>{{Citace právního předpisu | typ = zákon | číslo = 527/1992 Sb. | název = o Bezpečnostní informační službě České republiky | url = https://www.zakonyprolidi.cz/cs/1992-527 | datum přístupu = 2019-12-29}}</ref> a na Slovensku [[Slovenská informační služba]].
+
+== Seznam ředitelů ==
+;Úřad pro ochranu ústavy a demokracie Federálního Ministerstva vnitra<ref name="HistorieBIS">{{Citace elektronické monografie | titul = Historie vzniku BIS | url = https://www.bis.cz/historie/ | datum přístupu = 2019-12-29 | vydavatel = Bis.cz}}</ref>
+* [[Zdeněk Formánek (ředitel kontrarozvědky)|Zdeněk Formánek]] (únor–duben 1990)
+* [[Jan Ruml]] (duben–červen 1990)
+* [[Jiří Müller]] (červen–listopad 1990)
+* [[Jiří Novotný (ředitel kontrarozvědky)|Jiří Novotný]] (listopad–prosinec 1990)
+
+;Federální informační služba Federálního Ministerstva vnitra<ref name="HistorieBIS" />
+* [[Jiří Novotný (ředitel kontrarozvědky)|Jiří Novotný]] (prosinec 1990 – červen 1991)
+
+;Federální bezpečnostní informační služba<ref name="HistorieBIS" />
+* [[Jiří Novotný (ředitel kontrarozvědky)|Jiří Novotný]] (červenec–prosinec 1991)
+* [[Štefan Bačinský]] (leden–srpen 1992)
+* [[Pavol Slovák]] (září–prosinec 1992)
+
+== Odkazy ==
+
+=== Reference ===
+<references />
+
+=== Literatura ===
+* ''Civilní kontrarozvědka v letech 1990–1993''. Bezpečnostní informační služba, 2020. 73 s. [https://www.bis.cz/public/site/bis.cz/content/kniha-bis.pdf Dostupné online].
+
+=== Externí odkazy ===
+* {{NK ČR|ko2006341681}}
+* [https://www.zakonyprolidi.cz/cs/1991-244 Zákon č. 244/1991 Sb., o Federální bezpečnostní informační službě a o používání zpravodajských prostředků], zakonyprolidi.cz
+* [https://www.zakonyprolidi.cz/cs/1992-543 Zákon č. 543/1992 Sb., o zrušení Federální bezpečnostní informační služby], zakonyprolidi.cz
+
+{{Autoritní data}}
+{{Portály|Česko}}
+
+[[Kategorie:Československé zpravodajské služby]]
+[[Kategorie:Organizace založené roku 1991]]
+[[Kategorie:Zaniklo 1992]]

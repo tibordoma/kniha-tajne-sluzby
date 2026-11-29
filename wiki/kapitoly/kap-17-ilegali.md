@@ -28,3 +28,4 @@ Poznámky k AI: 17-10 – minca „napuchnutá“ (príliš hrubá), profil Wash
 Most von → kap. 18: Guillaumeovci 1956 na Západ na rozkaz Stasi, Brandt 1974; otázka o HVA a ŠtB.
 
 **Súvisiace stránky:** [[osoby/abel]], [[pripady/portland-1961]], [[pripady/ilegali-2010-2024]], [[pramene/kap17-pramene]]
+- 2026-11-27: ľahká štylistická redakcia podľa [[kontroly/plan-redakcie-cast4-2026-11-27]] (posudky troch čitateľov).

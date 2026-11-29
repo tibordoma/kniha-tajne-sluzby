@@ -1,0 +1,151 @@
+{{Short description|British Television series}}
+{{Use British English|date=November 2022}}
+{{Use dmy dates|date=November 2022}}
+{{Infobox television
+| image                =
+| genre                = [[Drama (film and television)|Drama]]
+| creator              =
+| based_on             =
+| writer               = [[George Kay (writer)|George Kay]]
+| screenplay           =
+| story                =
+| director             = [[Jim Field Smith]]
+| starring             = {{Plainlist|*[[David Tennant]]
+* [[Mark Bonnar]]
+* [[Margarita Levieva]]
+* [[Neil Maskell]]}}
+| narrator             =
+| composer             = [[Gabriel Prokofiev]]
+| country              =
+| language             = English
+| num_series           =
+| num_episodes         = 4
+| executive_producer   = {{Plainlist|
+* Patrick Spence
+* Josephine Zapata Genetay
+* Lucy Bedford
+* George Kay
+* Jim Field Smith
+* David Tennant}}
+| producer             = {{Plainlist|*Chris May
+* Richard Kerbaj}}
+| editor               = David Webb, Robert Frost
+| cinematography       = Ed Moore
+| runtime              =
+| company              = {{Plainlist|
+* [[ITV Studios]]
+* [[Tiger Aspect]]}}
+* [[Viaplay]]
+* [[Livedrop]]
+| budget               =
+| network              = [[ITV (TV network)|ITV]]<br/>[[ITVX]]
+| released             = {{Start date|2022|12|15|df=y}}
+}}
+'''''Litvinenko''''' is a 2022 four-part British television mini-series based on real events, about the 2006 [[poisoning of Alexander Litvinenko]] in [[London]]. It stars [[David Tennant]] as [[Alexander Litvinenko|Litvinenko]] and [[Margarita Levieva]] as his wife [[Marina Litvinenko]]. Made for [[ITVX]] by [[Tiger Aspect]], the series was directed by [[Jim Field Smith]], and written by [[George Kay (writer)|George Kay]]. It premiered on 15 December 2022.
+
+==Synopsis==
+The series is a dramatisation of the 10-year fight of Marina Litvinenko and the [[Metropolitan Police|London police force]] as they work to prove the guilt and release the names of those responsible for the 2006 [[poisoning of Alexander Litvinenko]].<ref>{{cite news |last1=Moss |first1=Molly |title=Litvinenko release date, cast and plot for David Tennant ITVX drama |url=https://www.radiotimes.com/tv/drama/litvinenko-itv-release-date/ |access-date=21 January 2023 |work=Radio Times |date=3 August 2022 |language=en |archive-date=19 January 2023 |archive-url=https://web.archive.org/web/20230119222247/https://www.radiotimes.com/tv/drama/litvinenko-itv-release-date/ |url-status=live }}</ref>
+
+==Cast==
+* [[David Tennant]] as [[Alexander Litvinenko]]
+* [[Margarita Levieva]] as [[Marina Litvinenko]]
+*  [[Mark Bonnar]] as [[Detective Superintendent]] Clive Timmons, [[Metropolitan Police]]
+* [[Neil Maskell]] as [[Detective Inspector]] Brent Hyatt, Metropolitan Police
+* [[Stephen Campbell Moore]] as [[Ben Emmerson]], [[King's Council|KC]]
+* [[Simon Paisley Day]] as Sir [[John Scarlett]]
+* [[Daniel Ryan (actor)|Daniel Ryan]] as [[Deputy assistant commissioner|DAC]] [[Peter Clarke (police officer)|Peter Clarke]], Metropolitan Police
+* [[Barry Sloane]] as [[Detective Sergeant]] Jim Dawson, Metropolitan Police
+* [[Sam Troughton]] as Detective Inspector Brian Tarpey, Metropolitan Police
+* Kirsten Foster as Jenny Hyatt, wife of Brian Hyatt
+* [[Radosław Kaim]] as [[Andrey Lugovoy]]
+* [[Simon Haines]] as Dr Benjamin Swift
+* Maggie Evans as Professor Pat Troop
+* Nikolai Tsankov as [[Boris Berezovsky (businessman)|Boris Berezovsky]]
+* Sam Marks as Detective Constable Oliver Gadney, Metropolitan Police
+* [[Mark Ivanir]] as [[Alexander Goldfarb (biologist)|Alexander Goldfarb]]
+* [[Zoe Telford]] as Ingrid Campbell
+* [[Joanna Kanska]] as Nika Privalova
+* [[Selina Cadell]] as Louise Christiansen<ref>{{Cite web |title=Meet the cast of Litvinenko |url=https://www.radiotimes.com/tv/drama/litvinenko-itvx-cast/ |access-date=2022-12-18 |website=Radio Times |language=en-US |archive-date=18 December 2022 |archive-url=https://web.archive.org/web/20221218203026/https://www.radiotimes.com/tv/drama/litvinenko-itvx-cast/amp/ |url-status=live }}</ref><ref>{{Cite web |title=ITV Litvinenko Press Pack |url=https://www.itv.com/presscentre/sites/default/files/itvx_litvinenko_press_pack_december_2022.pdf |access-date=18 Dec 2022 |website=ITV.com |archive-date=18 December 2022 |archive-url=https://web.archive.org/web/20221218203028/https://www.itv.com/presscentre/sites/default/files/itvx_litvinenko_press_pack_december_2022.pdf |url-status=live }}</ref>
+
+==Episodes==
+{{Episode table |background=#000000 |overall= |title= |director= |writer= |airdate= |airdateR=<ref name="TFC">{{cite web |title=Litvinenko (ITVX) |url=https://www.itv.com/presscentre/ep1week50/litvinenko-itvx |website=[[itv.com]] |access-date=December 14, 2022}}</ref> |episodes=
+{{Episode list
+ |EpisodeNumber   = 1
+ |RTitle           = Episode 1
+ |DirectedBy      = [[Jim Field Smith]]
+ |WrittenBy       = [[George Kay (writer)|George Kay]]
+ |OriginalAirDate = {{Start date|2022|12|15}}
+ |ShortSummary    =
+ |LineColor       = 000000
+}}
+{{Episode list
+ |EpisodeNumber   = 2
+ |RTitle           = Episode 2
+ |DirectedBy      = Jim Field Smith
+ |WrittenBy       = George Kay
+ |OriginalAirDate = {{Start date|2022|12|15}}
+ |ShortSummary    =
+ |LineColor       = 000000
+}}
+{{Episode list
+ |EpisodeNumber   = 3
+ |RTitle           = Episode 3
+ |DirectedBy      = Jim Field Smith
+ |WrittenBy       = George Kay
+ |OriginalAirDate = {{Start date|2022|12|15}}
+ |ShortSummary    =
+ |LineColor       = 000000
+}}
+{{Episode list
+ |EpisodeNumber   = 4
+ |RTitle           = Episode 4
+ |DirectedBy      = Jim Field Smith
+ |WrittenBy       = George Kay
+ |OriginalAirDate = {{Start date|2022|12|15}}
+ |ShortSummary    =
+ |LineColor       = 000000
+}}
+}}
+
+==Production==
+In September 2021 it was announced that Tennant and Margarita Levieva were to take on the roles of Alexander and Marina Litvinenko for [[ITV Studios|ITV]] and [[Nordic Entertainment Group]] from a script from [[George Kay (writer)|George Kay]], with [[Tiger Aspect]] also producing. [[Jim Field Smith]] was announced as director with [[Neil Maskell]] and [[Mark Bonnar]] appearing as the police officers who interviewed Litvinenko in his hospital bed.<ref>{{Cite web|url=https://deadline.com/2021/09/david-tennant-litvinenko-poison-drama-itv-viaplay-lupin-george-kay-1234846718/|title=David Tennant To Star In 'Litvinenko' Poison Drama For ITV & Viaplay From 'Lupin' Creator George Kay|website=Deadline|date=30 September 2021|access-date=3 November 2022|archive-date=3 November 2022|archive-url=https://web.archive.org/web/20221103011355/https://deadline.com/2021/09/david-tennant-litvinenko-poison-drama-itv-viaplay-lupin-george-kay-1234846718/|url-status=live}}</ref> Tennant met with Marina Litvinenko and said he felt a responsibility to her, saying, “it’s so relevant to the world we live in what happened to that man and the things that he spent his life talking about and that his wife Marina, who is an extraordinary human, is still doing. The reason we tell that story is because it’s so raw and vivid and important.”<ref>{{Cite web|url=https://www.independent.co.uk/arts-entertainment/tv/news/david-tennant-alexander-litvinenko-wife-marina-b2077413.html%3F|title=David Tennant Says He Felt Responsibility of Playing Alexander Litvinenko After Meeting Spy's wife Marina|website=The Independent|date=12 May 2022|access-date=3 November 2022|archive-date=19 September 2023|archive-url=https://web.archive.org/web/20230919012044/https://www.independent.co.uk/arts-entertainment/tv/news/david-tennant-alexander-litvinenko-wife-marina-b2077413.html|url-status=live}}</ref> Filming took place in London from
+October 2021.<ref>{{Cite web|url=https://productionlist.com/production/litvinenko/|title=Litvinenko|website=Productionlist|date=4 May 2020|access-date=3 November 2022|archive-date=3 November 2022|archive-url=https://web.archive.org/web/20221103011402/https://productionlist.com/production/litvinenko/|url-status=live}}</ref><ref>{{Cite web|url=https://filmlondon.org.uk/latest/october-2021-london-on-screen-and-filming|title=October 2021: London On Screen and Filming|website=FilmLondon.org|access-date=3 November 2022|archive-date=3 November 2022|archive-url=https://web.archive.org/web/20221103011402/https://filmlondon.org.uk/latest/october-2021-london-on-screen-and-filming|url-status=live}}</ref>
+
+To air in conjunction with the series, ITV commissioned Firecracker Films to produce an hour-long film detailing the events of the [[Polonium-210]] poisoning of Litvinenko in 2006, including an interview with Marina Litvinenko, Assistant Commissioner for the Metropolitan Police [[Andy Hayman]] and James Cairns, who was the Police Radiation Protection Advisor.<ref>{{Cite web|url=https://www.televisual.com/news/firecracker-to-tell-litvinenko-murder-story-for-itv/|title=Firecracker to tell Litvinenko murder story for ITV|website=Televisual.com|date=5 April 2022|access-date=3 November 2022|archive-date=3 November 2022|archive-url=https://web.archive.org/web/20221103011419/https://www.televisual.com/news/firecracker-to-tell-litvinenko-murder-story-for-itv/|url-status=live}}</ref>
+
+==Broadcast==
+In March 2022 the project was announced to be included in the productions set to be launched in the UK on the new for 2022 ITV streaming service [[ITVX]].<ref>{{Cite web|url=https://www.itv.com/presscentre/press-releases/introducing-itvx-britains-freshest-new-free-streaming-service-launching-later-year|title=Introducing ITVX - Britain's freshest new free streaming service launching later this year|website=ITV.com|access-date=3 November 2022|archive-date=1 April 2022|archive-url=https://web.archive.org/web/20220401225650/https://www.itv.com/presscentre/press-releases/introducing-itvx-britains-freshest-new-free-streaming-service-launching-later-year|url-status=live}}</ref> In October 2022, it was announced the project had also been sold internationally to more than 80 international markets, including [[Seven Network]] in Australia, Stockholm based [[Viaplay]] and their streaming service in the Nordics, Netherlands, Poland and the Baltics, and [[TVNZ]] in New Zealand, with [[AMC+]] having exclusive rights in the US, and [[Amazon Prime Video]] in Canada.<ref>{{Cite web|url=https://www.variety.com/2022/tv/global/itv-studios-litvinenko-80-plus-territories-1235405507/|title=ITV Studios Sells 'Litvinenko' to 80-Plus Territories|website=Variety|date=17 October 2022|access-date=3 November 2022|archive-date=3 November 2022|archive-url=https://web.archive.org/web/20221103011354/https://variety.com/2022/tv/global/itv-studios-litvinenko-80-plus-territories-1235405507/|url-status=live}}</ref><ref>{{Cite web|url=https://deadline.com/2022/10/amc-and-prime-video-among-buyers-of-david-tennant-drama-litvinenko-my-mom-your-dad-lands-itv-studios-remakes-mipcom-cannes-1235146624/|title=AMC And Prime Video Among Buyers Of David Tennant Drama 'Litvinenko - Mipcom Cannes|website=Deadline|date=17 October 2022|access-date=3 November 2022|archive-date=3 November 2022|archive-url=https://web.archive.org/web/20221103011354/https://deadline.com/2022/10/amc-and-prime-video-among-buyers-of-david-tennant-drama-litvinenko-my-mom-your-dad-lands-itv-studios-remakes-mipcom-cannes-1235146624/|url-status=live}}</ref> The series premiered on ITVX on 15 December 2022.
+
+==Reception==
+===Critical reception===
+On the [[review aggregator]] website [[Rotten Tomatoes]], ''Litvinenko'' holds an approval rating of 64%.<ref>{{cite web|url=https://www.rottentomatoes.com/tv/litvinenko |title=Litvinenko|publisher=[[Rotten Tomatoes]]|language=en|access-date=December 5, 2023}}</ref>
+
+===Accolades===
+In November 2023, David Tennant was nominated in the Best Actor category at the [[TV Choice]] Awards for his work on the series.<ref>{{cite web|url=https://www.yorkshirepost.co.uk/arts-and-culture/film-and-tv/tv-choice-awards-nominees-2024-all-creatures-great-and-small-happy-valley-and-james-martin-all-up-for-awards-4395456|website=Yorkshire Post|accessdate=3 November 2023|title= TV Choice Awards nominees 2024: All Creatures Great and Small, Happy Valley and James Martin all up for awards|first=Jonathan|last=Pritchard|date=3 November 2023}}</ref>
+
+Samantha Kininmonth and [[Suzi Battersby]] were nominated in the Best Make Up Design - Scripted category at the 2023 [[Royal Television Society Craft & Design Awards]].<ref>{{cite web|url=
+https://rts.org.uk/award/rts-craft-design-awards-2023 |website=RTS|title= RTS CRAFT & DESIGN AWARDS 2023 |accessdate=5 December 2023|date=4 December 2023}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{IMDb title|15568702}}
+
+{{George Kay}}
+
+[[Category:Alexander Litvinenko]]
+[[Category:Television shows shot in the United Kingdom]]
+[[Category:Television shows shot in England]]
+[[Category:Television shows set in London]]
+[[Category:2022 British television series debuts]]
+[[Category:2022 English-language television series debuts]]
+[[Category:2022 British television series endings]]
+[[Category:2022 English-language television series endings]]
+[[Category:2020s British drama television series]]
+[[Category:ITV television dramas]]
+[[Category:2020s British television miniseries]]
+[[Category:Television series by ITV Studios]]
+[[Category:Television series by Banijay]]
+[[Category:Television series by Tiger Aspect Productions]]
+[[Category:British spy television series]]
