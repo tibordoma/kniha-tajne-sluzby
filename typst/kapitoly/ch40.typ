@@ -86,10 +86,16 @@ Stroje však pomáhajú aj obrancom. V júli 2025 oznámil Google, že jeho agen
 
 Pri Venone v kapitole o atómových špiónoch sme videli, že zachytená a uložená správa nikdy úplne nestarne. Americkí lúštitelia čítali sovietske telegramy zo 40. rokov ešte desaťročia potom, ako ich Moskva odoslala, pretože Sovieti urobili chybu a niektoré jednorazové tabuľky použili dvakrát. Dnes sa podobne ukladá všetko, čo sa šifruje, a čaká sa na chybu, ktorú možno neurobí človek, ale prinesie ju nový stroj.
 
-Takmer všetka zabezpečená komunikácia na internete, od bankovníctva po správy v telefónoch, stojí na šifrovaní verejným kľúčom (obrázok~@fig:kvant). Pri najznámejšom spôsobe, nazvanom RSA, je verejný kľúč obrovské číslo, ktoré vzniklo vynásobením dvoch tajných prvočísel. Vynásobiť ich je ľahké, no rozložiť výsledok späť na prvočísla je pri číslach so stovkami číslic také náročné, že by to bežné počítače nezvládli ani za vek vesmíru. V roku 1994 však matematik Peter Shor z Bellových laboratórií ukázal, že kvantový počítač by to dokázal rýchlo. Rovnako by prelomil aj šifry, ktoré stoja na podobnej úlohe s eliptickými krivkami.
+Takmer všetka zabezpečená komunikácia na internete, od bankovníctva po správy v telefónoch, stojí na šifrovaní verejným kľúčom (obrázok~@fig:kvant). Pri najznámejšom spôsobe, nazvanom RSA, je verejný kľúč obrovské číslo, ktoré vzniklo vynásobením dvoch tajných prvočísel. Vynásobiť ich je ľahké, no rozložiť výsledok späť na prvočísla je pri číslach so stovkami číslic také náročné, že by to bežné počítače nezvládli ani za vek vesmíru. V roku 1994 však matematik Peter Shor (obrázok~@fig:shor) z Bellových laboratórií ukázal, že kvantový počítač by to dokázal rýchlo. Rovnako by prelomil aj šifry, ktoré stoja na podobnej úlohe s eliptickými krivkami.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch40/40-01-shor.jpg", width: 42%),
+  caption: [Peter Shor pri prednáške v Medzinárodnom stredisku teoretickej fyziky v Terste, kde v roku 2017 prevzal Diracovu medailu. Foto: ICTP, CC~BY~3.0],
+) <fig:shor>
 
 #ako-to-funguje[
-  Bežný počítač pracuje s bitmi, ktoré majú hodnotu nula alebo jedna. Kvantový počítač pracuje s kvantovými bitmi, qubitmi, ktoré môžu byť v zvláštnom stave „trochu nula a trochu jedna“ naraz a dajú sa navzájom previazať. Vďaka tomu sa pri niektorých úlohách dá preskúmať obrovské množstvo možností naraz. Kvantový počítač nie je rýchlejší vo všetkom, ale na niekoľko špeciálnych úloh, medzi ktoré patrí aj rozklad čísel, má postup, s ktorým bežný počítač nemôže súťažiť. Shorov algoritmus prevedie rozklad čísla na hľadanie periódy, teda toho, ako často sa v istom výpočte opakujú hodnoty, a periódu kvantový počítač nájde rýchlo. Má to háčik: qubity sú mimoriadne citlivé a pri najmenšom otrase či zmene teploty strácajú svoj stav. Musia sa chladiť takmer na absolútnu nulu (obrázok~@fig:kvantovy-ai) a ich chyby sa musia neustále opravovať, na čo treba mnoho ďalších qubitov. Pri bežných šifrách, ktorými sa šifrujú samotné správy, napríklad AES, by kvantový počítač pomohol menej a stačí, ak sa kľúč predĺži.
+  Bežný počítač pracuje s bitmi, ktoré majú hodnotu nula alebo jedna. Kvantový počítač pracuje s kvantovými bitmi, qubitmi, ktoré môžu byť v zvláštnom stave „trochu nula a trochu jedna“ naraz a dajú sa navzájom previazať. Vďaka tomu sa pri niektorých úlohách dá preskúmať obrovské množstvo možností naraz. Kvantový počítač nie je rýchlejší vo všetkom, ale na niekoľko špeciálnych úloh, medzi ktoré patrí aj rozklad čísel, má postup, s ktorým bežný počítač nemôže súťažiť. Shorov algoritmus prevedie rozklad čísla na hľadanie periódy, teda toho, ako často sa v istom výpočte opakujú hodnoty, a periódu kvantový počítač nájde rýchlo. Má to háčik: qubity sú mimoriadne citlivé a pri najmenšom otrase či zmene teploty strácajú svoj stav. Musia sa chladiť takmer na absolútnu nulu (obrázok~@fig:ibm-q) a ich chyby sa musia neustále opravovať, na čo treba mnoho ďalších qubitov. Pri bežných šifrách, ktorými sa šifrujú samotné správy, napríklad AES, by kvantový počítač pomohol menej a stačí, ak sa kľúč predĺži.
 ]
 
 #figure(
@@ -101,9 +107,9 @@ Taký počítač zatiaľ neexistuje. Najväčšie kvantové počítače majú st
 
 #figure(
   placement: auto,
-  image("../obrazky/ch40/40-11-kvantovy-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: technik pri chladiacom zariadení kvantového počítača, v ktorom sa qubity chladia takmer na absolútnu nulu. Ilustrácia vytvorená umelou inteligenciou],
-) <fig:kvantovy-ai>
+  image("../obrazky/ch40/40-02-ibm-q.jpg", width: 55%),
+  caption: [Chladiace zariadenie kvantového počítača IBM Quantum System One, vystavené na letisku O'Hare v Chicagu. Qubity sú v jeho spodnej časti a pri prevádzke sú chladené takmer na absolútnu nulu. Foto: Brainandforce, CC~BY~4.0],
+) <fig:ibm-q>
 
 Pre tajné služby z toho vyplýva hrozba, ktorá sa po anglicky nazýva _harvest now, decrypt later_, zbieraj teraz a dešifruj neskôr. Kto dnes zachytí a uloží zašifrovanú diplomatickú depešu, plány zbraní alebo zdravotné záznamy, nemusí ich vedieť prečítať hneď. Stačí počkať. Americké úrady na to upozornili v spoločnom dokumente agentúr CISA, NSA a NIST v auguste 2023 a britské Národné centrum kybernetickej bezpečnosti NCSC už predtým. Tajomstvá, ktoré majú zostať tajné desaťročia, sú preto v ohrození už dnes.
 
