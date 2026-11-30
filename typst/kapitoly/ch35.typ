@@ -117,13 +117,13 @@ Americké služby ho podľa neskorších vyjadrení sledovali od chvíle, keď h
   Je 1.~februára 2023. Nad Montanou letí cudzí balón s anténami a vy ste americký prezident. Ak ho dáte zostreliť hneď, trosky vážiace tonu dopadnú z výšky osemnástich kilometrov na zem a môžu niekoho zabiť, ale zabránite tomu, aby preletel nad ďalšími vojenskými základňami. Ak počkáte, kým bude nad morom, preletí celou krajinou, ale trosky sa dajú vyloviť a preskúmať. Ak ho necháte letieť, vyhnete sa sporu s Čínou, no doma vás obvinia zo slabosti. Ako sa rozhodnete a čo by ste urobili, aby balón nad krajinou nič užitočné nezachytil?
 ]
 
+Prezident Joe Biden dal súhlas na zostrelenie už 1.~februára, ale armáda mu odporučila počkať, kým balón nebude nad vodou. Minister zahraničných vecí Antony Blinken odložil návštevu Pekingu, ktorá mala po rokoch napätia zlepšiť vzťahy. V sobotu 4.~februára o 14.39 vystrelila stíhačka F-22 z výšky vyše sedemnástich kilometrov raketu, ktorá balón zasiahla nad pobrežnými vodami pri Myrtle Beach v Južnej Karolíne. Bolo to prvé zostrelenie v dejinách týchto stíhačiek a podľa odborníkov možno najvyššie vo vzdušnom boji vôbec. Námorníctvo z mora vylovilo veľkú časť nákladu (obrázok~@fig:trosky). Podľa úradov boli medzi súčiastkami aj americké a európske čipy a satelitný modem americkej firmy. Senzory balóna nad Spojenými štátmi podľa rozboru neboli zapnuté a neposielali údaje.
+
 #figure(
   placement: auto,
   image("../obrazky/ch35/35-03-balon-trosky.jpg", width: 85%),
   caption: [Potápači námorníctva USA vyťahujú 5.~februára 2023 z mora pri Myrtle Beach obal zostreleného balóna. Foto: námorníctvo USA, Tyler Thompson, voľné dielo],
 ) <fig:trosky>
-
-Prezident Joe Biden dal súhlas na zostrelenie už 1.~februára, ale armáda mu odporučila počkať, kým balón nebude nad vodou. Minister zahraničných vecí Antony Blinken odložil návštevu Pekingu, ktorá mala po rokoch napätia zlepšiť vzťahy. V sobotu 4.~februára o 14.39 vystrelila stíhačka F-22 z výšky vyše sedemnástich kilometrov raketu, ktorá balón zasiahla nad pobrežnými vodami pri Myrtle Beach v Južnej Karolíne. Bolo to prvé zostrelenie v dejinách týchto stíhačiek a podľa odborníkov možno najvyššie vo vzdušnom boji vôbec. Námorníctvo z mora vylovilo veľkú časť nákladu (obrázok~@fig:trosky). Podľa úradov boli medzi súčiastkami aj americké a európske čipy a satelitný modem americkej firmy. Senzory balóna nad Spojenými štátmi podľa rozboru neboli zapnuté a neposielali údaje.
 
 Balón sa stal symbolom, no ako špionážny nástroj bol skôr anachronizmom. Spojené štáty samy v 50. rokoch v projekte Genetrix vypúšťali stovky prieskumných balónov, aby fotografovali územie Sovietskeho zväzu, východného bloku aj Číny, a tiež tvrdili, že slúžia meteorológom. Satelity dnes dokážu z obežnej dráhy vidieť viac a nevyvolávajú taký rozruch. Balón ukázal niečo iné: Čína sa už neskrýva s tým, že chce vidieť, čo robí Amerika, a Amerika už neskrýva, že sa jej to nepáči. Podľa amerického ministerstva zahraničných vecí podobné balóny preleteli nad vyše štyridsiatimi krajinami.
 
