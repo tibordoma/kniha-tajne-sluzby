@@ -45,7 +45,7 @@ def krajiny():
     podľa medzinárodne uznaných hraníc (doplnené 2026-11-29, kap. 39)."""
     k = {f["properties"]["ADM0_A3"]: shape(f["geometry"]) for f in nacitaj("ne_50m_admin_0_countries")}
     if "RUS" in k and "UKR" in k:
-        krym = k["RUS"].buffer(0).intersection(box(32.3, 44.2, 36.66, 46.25))
+        krym = k["RUS"].buffer(0).intersection(box(32.3, 44.2, 36.60, 46.25))
         if not krym.is_empty:
             k["UKR"] = unary_union([k["UKR"].buffer(0), krym])
             k["RUS"] = k["RUS"].buffer(0).difference(krym)

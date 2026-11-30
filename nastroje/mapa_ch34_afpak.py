@@ -8,9 +8,9 @@ from mapy import Mapa, CERVENA, TMAVA, KOREN
 
 m = Mapa("+proj=lcc +lat_1=30 +lat_2=37 +lat_0=33.5 +lon_0=70 +datum=WGS84", (62.5, 29.5, 76.5, 37.6), velkost=(16, 11))
 m.podklad(zvyraznit=("PAK",))
-m.rieky(["Indus", "Kabul"])
+m.rieky(["Indus"])
 m.trasa([(70.45, 34.43), (73.242, 34.169)], farba=CERVENA, sirka=1.4, styl=(0, (4, 2.5)), sipka=True)
-m.bod(73.242, 34.169, "Abbottábád\n(2. 5. 2011)", dx=8, dy=4, velky=True, tucne=True)
+m.bod(73.242, 34.169, "Abbottábád\n(2. 5. 2011)", dx=-4, dy=17, ha="right", velky=True, tucne=True)
 m.bod(73.06, 33.69, "Islamabad", dx=8, dy=-6)
 m.bod(70.45, 34.43, "Džalálábád", dx=-2, dy=9, ha="center")
 m.bod(69.265, 34.946, "Bagram", dx=-7, dy=4, ha="right")
