@@ -99,15 +99,15 @@ Takmer všetka zabezpečená komunikácia na internete, od bankovníctva po spr�
 ]
 
 #figure(
+  context scale(118%, reflow: true, schema-kvant(states.colors.get().primary)),
+  caption: [Prečo kvantový počítač ohrozuje dnešné šifry. Šifrovanie verejným kľúčom stojí na tom, že sa veľké číslo nedá v rozumnom čase rozložiť na prvočísla. Kto si dnes uloží zašifrované správy, môže ich otvoriť, keď bude mať dosť veľký kvantový počítač. Zjednodušené. Vlastná schéma],
+) <fig:kvant>
+
+#figure(
   placement: auto,
   image("../obrazky/ch40/40-02-ibm-q.jpg", width: 55%),
   caption: [Chladiace zariadenie kvantového počítača IBM Quantum System One, vystavené na letisku O'Hare v Chicagu. Qubity sú v jeho spodnej časti a pri prevádzke sú chladené takmer na absolútnu nulu. Foto: Brainandforce, CC~BY~4.0],
 ) <fig:ibm-q>
-
-#figure(
-  context scale(118%, reflow: true, schema-kvant(states.colors.get().primary)),
-  caption: [Prečo kvantový počítač ohrozuje dnešné šifry. Šifrovanie verejným kľúčom stojí na tom, že sa veľké číslo nedá v rozumnom čase rozložiť na prvočísla. Kto si dnes uloží zašifrované správy, môže ich otvoriť, keď bude mať dosť veľký kvantový počítač. Zjednodušené. Vlastná schéma],
-) <fig:kvant>
 
 Taký počítač zatiaľ neexistuje. Najväčšie kvantové počítače majú stovky až tisíce qubitov a pokusy so Shorovým algoritmom zatiaľ rozložili len malé čísla ako pätnásť či dvadsaťjeden. Google v decembri 2024 predstavil čip Willow so stopiatimi qubitmi a ukázal, že sa chyby dajú opravovať tak, že s rastúcim počtom qubitov klesajú, čo bol dlho očakávaný krok. V máji 2025 výskumník Googlu Craig Gidney vypočítal, že na rozklad čísla, na ktorom stojí bežný kľúč RSA s dĺžkou 2048~bitov, by stačil počítač s menej ako miliónom qubitov a výpočet by trval necelý týždeň. Ešte v roku 2019 ten istý autor odhadoval dvadsať miliónov qubitov, hoci s nimi by rozklad trval len osem hodín. Odhady, kedy taký stroj vznikne, sa rozchádzajú, no vzdialenosť sa skracuje z oboch strán.
 
