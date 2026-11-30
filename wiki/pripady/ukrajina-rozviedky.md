@@ -85,3 +85,8 @@ Stav: rešerš pred schválením plánu (2026-11-29). [s] = len zo zhrnutia Wiki
   - podľa WaPo išlo až o 1 milión eur mesačne politikom, ide však len o obvinenie.
 - BIS 2025: operácia GRU s bieloruskou novinárkou Natallou Sudlenkovou (vyhostená).
 - Slovensko: darovanie S-300 (apríl 2022) a MiG-29 (2023), obe overiť. Slovenský prípad sabotáže nenájdený. Garbár je v kap. 32.
+
+
+## Doplnené po kontrole Časti VI (2026-11-30)
+- Sporné operácie ukrajinských služieb (B2): Duginová (8/2022) – podľa amerických spravodajcov (NYT 10/2022) ju schválili časti ukrajinskej vlády, Ukrajina popiera; gen. Kirillov (12/2024, Moskva) – podľa ukrajinských médií so zdrojmi v SBU. Pramene: scratchpad b-39.md (prenesené do textu kap. 39).
+- Nord Stream nepatrí medzi ruské sabotáže (nemecká obžaloba – ukrajinské orgány, pozri kap. 28).
