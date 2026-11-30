@@ -50,7 +50,7 @@
     _sipka(6.2, 1.7, 6.2, 3.55, p, hrubka: 1.6pt, prerusovana: true)
     _na(6.45, 2.35, _popis([kópia všetkého, \ čo vláknom prechádza, \ o poschodie nižšie], farba: p))
     // miestnosť 641A
-    _na(3.2, 3.6, rect(width: 6.0cm, height: 1.55cm, radius: 3pt, fill: p.lighten(90%), stroke: (paint: p, thickness: 1.2pt, dash: "dashed")))
+    _na(3.2, 3.6, rect(width: 7.1cm, height: 1.55cm, radius: 3pt, fill: p.lighten(90%), stroke: (paint: p, thickness: 1.2pt, dash: "dashed")))
     _na(3.35, 3.68, _popis([*miestnosť 641A* (6. poschodie, prístup len s previerkou NSA)]))
     _ram(3.45, 4.1, 2.6, 0.9, [analyzátor \ Narus STA 6400], p)
     _ram(6.4, 4.1, 2.6, 0.9, [servery \ a smerovače], p)

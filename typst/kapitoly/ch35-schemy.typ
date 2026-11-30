@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------
-// Schéma ku kap. 35 (kreslená priamo v Typste), v ch33.typ zväčšená
+// Schéma ku kap. 35 (kreslená priamo v Typste), v ch35.typ zväčšená
 // scale(118%). Pomocné funkcie ako v ch26-schemy.typ.
 // Prienik do firemnej siete krok za krokom podľa opisov útokov
 // Aurora (2010), OPM (2014 – 2015) a Equifax (2017). Zjednodušené.

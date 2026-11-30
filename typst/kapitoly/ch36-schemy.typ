@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------
-// Schéma ku kap. 36 (kreslená priamo v Typste), v ch33.typ zväčšená
+// Schéma ku kap. 36 (kreslená priamo v Typste), v ch36.typ zväčšená
 // scale(118%). Pomocné funkcie ako v ch26-schemy.typ.
 // Ako telefón prezrádza polohu: vysielače operátora, GPS, siete Wi-Fi
 // a falošný vysielač (IMSI catcher). Zjednodušené, nie v mierke.
@@ -60,7 +60,7 @@
     _ram(9.6, 3.0, 2.7, 1.1, [siete Wi-Fi okolo: \ databázy ich polôh], p, plny: false)
     _sipka(9.55, 3.55, 6.75, 3.65, siva, prerusovana: true)
     // falošný vysielač
-    _ram(6.9, 5.0, 5.4, 1.2, [*falošný vysielač* (IMSI catcher): silnejší \ ako skutočný, telefón sa k nemu prihlási \ a prezradí svoje číslo a identitu], p)
+    _ram(6.9, 5.0, 5.4, 1.2, [*falošný vysielač* (IMSI catcher): silnejší \ ako skutočný, telefón sa k nemu prihlási \ a prezradí čísla SIM karty a prístroja], p)
     _sipka(6.85, 5.5, 6.35, 4.45, p, hrubka: 1.2pt)
   })
 }

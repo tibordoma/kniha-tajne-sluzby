@@ -7,26 +7,26 @@
 #casova-os("digitálny vek")
 
 #uvodna-scena[
-  V stredu 10.~augusta 2016 pípol v Spojených arabských emirátoch iPhone Ahmeda Mansúra. Prišla mu správa v arabčine. Sľubovala „nové tajomstvá o mučení Emiratčanov vo štátnych väzniciach“ a pod ňou bol odkaz. Na druhý deň prišla ďalšia, podobná. Mansúr bol inžinier a básnik a patril k posledným ľuďom v Emirátoch, ktorí ešte verejne písali o porušovaní ľudských práv. Za kritiku vládcov už raz sedel vo väzení, nesmel vycestovať z krajiny a od roku 2011 sa niekto opakovane pokúšal dostať do jeho počítačov a telefónov, najprv programom FinFisher a potom programom talianskej firmy Hacking Team. Takéto správy dostávali ľudia ako on a vedeli, čo môžu znamenať. Mansúr na odkaz neklikol. Obe správy preposlal výskumníkom v Toronte, ktorí sa zaoberajú práve tým, ako vlády sledujú svojich kritikov.
+  V stredu 10.~augusta 2016 pípol v Spojených arabských emirátoch iPhone Ahmeda Mansúra. Prišla mu správa v arabčine. Sľubovala „nové tajomstvá o mučení Emiratčanov v štátnych väzniciach“ a pod ňou bol odkaz. Na druhý deň prišla ďalšia, podobná. Mansúr bol inžinier a básnik a patril k posledným ľuďom v Emirátoch, ktorí ešte verejne písali o porušovaní ľudských práv. Za kritiku vládcov už raz sedel vo väzení, nesmel vycestovať z krajiny a od roku 2011 sa niekto opakovane pokúšal dostať do jeho počítačov a telefónov, najprv programom FinFisher a potom programom talianskej firmy Hacking Team. Takéto správy dostávali ľudia ako on a vedeli, čo môžu znamenať. Mansúr na odkaz neklikol. Obe správy preposlal výskumníkom v Toronte, ktorí sa zaoberajú práve tým, ako vlády sledujú svojich kritikov.
 ]
 
 #figure(
   placement: auto,
   image("../obrazky/ch36/36-10-mansur-ai.jpg", width: 100%),
-  caption: [Ako to mohlo vyzerať: aktivista Ahmed Mansúr si v auguste 2016 číta správu s podozrivým odkazom. Podoba aj prostredie sú vymyslené, kde správu čítal, nie je známe. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to mohlo vyzerať: aktivista Ahmed Mansúr si v auguste 2016 číta správu s podozrivým odkazom. Podoba aj prostredie sú vymyslené; kde správu čítal, nie je známe. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:mansur-ai>
 
-Výskumníci z laboratória Citizen Lab pri Torontskej univerzite otvorili odkaz v bezpečnom prostredí a spolu s bezpečnostnou firmou Lookout zistili, čo by sa stalo, keby naň Mansúr klikol. Odkaz by na jeho telefón spustil reťaz troch útokov na tri dovtedy neznáme diery v operačnom systéme iPhonu. Útočníci by telefón ovládli a nainštalovali doň program, ktorý by odosielal jeho správy, hovory, heslá aj polohu, a Mansúr by si nič nevšimol. V kóde našli stopy, ktoré viedli k izraelskej firme NSO Group a k jej programu s názvom Pegasus. Apple diery opravil v aktualizácii, ktorú vydal 25.~augusta, v deň, keď Citizen Lab zverejnil správu. Výskumníci ju nazvali Disident za milión dolárov.
+Výskumníci z laboratória Citizen Lab pri Torontskej univerzite otvorili odkaz v bezpečnom prostredí a spolu s bezpečnostnou firmou Lookout zistili, čo by sa stalo, keby naň Mansúr klikol. Odkaz by spustil reťaz troch útokov, ktoré by zneužili tri dovtedy neznáme diery v operačnom systéme iPhonu. Útočníci by telefón ovládli a nainštalovali doň program, ktorý by odosielal jeho správy, hovory, heslá aj polohu, a Mansúr by si nič nevšimol. V kóde našli stopy, ktoré viedli k izraelskej firme NSO Group a k jej programu s názvom Pegasus. Apple diery opravil v aktualizácii, ktorú vydal 25.~augusta, v deň, keď Citizen Lab zverejnil správu. Výskumníci ju nazvali _Disident za milión dolárov_ (_The Million Dollar Dissident_).
 
-V tejto kapitole sa pozrieme, čo všetko o nás prezrádza telefón, ktorý nosíme celý deň pri sebe. Začneme pri programoch, ktoré z neho urobia dokonalú plošticu, potom sa pozrieme na to, ako ho možno sledovať, aj keď do neho nikto nevnikne, a skončíme pri telefónoch, ktoré si zločinci kupovali, aby ich nikto nepočúval, a ktoré im predávala polícia.
+V tejto kapitole sa pozrieme, čo všetko o nás prezrádza telefón, ktorý nosíme celý deň pri sebe. Začneme pri programoch, ktoré z neho urobia dokonalú plošticu, potom sa pozrieme na to, ako ho možno sledovať, aj keď do neho nikto nevnikne, a skončíme pri telefónoch, ktoré si zločinci kupovali, aby ich nikto nepočúval.
 
 #minitoc
 
 == Odkaz, na ktorý neklikol
 
-Firmu NSO Group založili v roku 2010 traja Izraelčania a prvú verziu Pegasu mala hotovú o rok neskôr. Takmer všetci jej výskumníci prišli z izraelskej vojenskej rozviedky. Program predáva len vládam a len so súhlasom izraelského ministerstva obrany, ktoré ho pokladá za vojenský vývozný tovar. Podľa firmy slúži na boj proti terorizmu a zločinu a jej zmluvy zakazujú použiť ho na čokoľvek iné. Mansúr nebol ani terorista, ani zločinec.
+Firmu NSO Group založili v roku 2010 traja Izraelčania a firma mala prvú verziu Pegasu hotovú o rok neskôr. Takmer všetci jej výskumníci prišli z izraelskej vojenskej rozviedky. Firma program predáva len vládam a len so súhlasom izraelského ministerstva obrany, ktoré ho pokladá za vojenský vývozný tovar. Podľa firmy slúži na boj proti terorizmu a zločinu a jej zmluvy zakazujú použiť ho na čokoľvek iné. Mansúr nebol ani terorista, ani zločinec. Amnesty International ho po odsúdení vyhlásila za väzňa svedomia.
 
-To, že na odkaz neklikol, ho nezachránilo. V marci 2017 ho emirátska polícia zatkla doma v Adžmáne a v máji 2018 ho súd v Abú Zabí odsúdil na desať rokov väzenia za to, čo písal na sociálnych sieťach. Najvyšší súd trest v decembri potvrdil. Jeho príbeh však zmenil, čo svet vie o odpočúvaní telefónov. Ukázal, že nie je nutné vkladať plošticu do steny ani napojiť sa na vedenie, ako sme to videli pri erbe v Spaso House a v budove AT&T. Stačí, aby človek, ktorého chcú sledovať, raz klikol (obrázok~@fig:mansur).
+To, že na odkaz neklikol, ho nezachránilo. V marci 2017 ho emirátska polícia zatkla doma v Adžmáne a v máji 2018 ho súd v Abú Zabí odsúdil na desať rokov väzenia za to, čo písal na sociálnych sieťach. Najvyšší súd trest v decembri potvrdil. Jeho príbeh však zmenil to, čo svet vedel o odpočúvaní telefónov. Ukázal, že netreba vložiť plošticu do steny ani sa napojiť na vedenie. Stačí, aby človek, ktorého chcú sledovať, raz klikol (obrázok~@fig:mansur).
 
 #figure(
   placement: auto,
@@ -41,17 +41,17 @@ To, že na odkaz neklikol, ho nezachránilo. V marci 2017 ho emirátska polícia
   pouzivany: [od roku 2011; podľa firmy len vlády, so súhlasom izraelského ministerstva obrany],
   rozmery: [program bez hmotnosti a rozmerov, inštaluje sa na diaľku do telefónov iPhone a Android],
   napajanie: [batéria napadnutého telefónu],
-  dosah: [celý svet, kade má telefón signál; údaje posiela cez sieť skrytých serverov],
+  dosah: [celý svet, všade, kde má telefón signál; údaje posiela cez sieť skrytých serverov],
   odhalenie: [august 2016, vďaka odkazu, ktorý Ahmed Mansúr neotvoril a poslal výskumníkom Citizen Lab],
 )
 
-Pegasus je ploštica, akú si Lev Termen nemohol ani predstaviť. Ako mikrofón mu slúži mikrofón telefónu, ako kameru kamera telefónu, energiu berie z batérie, ktorú majiteľ sám každý večer nabíja, a cestou von je internetové pripojenie, ktoré majiteľ platí. Číta správy ešte predtým, ako ich aplikácie zašifrujú, a teda obchádza šifrovanie rovnako ako sovietska ploštica v písacom stroji IBM. Zbiera heslá, polohu, kontakty a fotografie a dokáže tajne zapnúť mikrofón. Ak sa nemôže dlhšie spojiť so svojimi servermi, sám sa zničí, aby nezostala stopa.
+Pegasus je ploštica, akú si Lev Termen nemohol ani predstaviť. Ako mikrofón slúži Pegasu mikrofón telefónu, ako kamera kamera telefónu, energiu berie z batérie telefónu a cestou von je internetové pripojenie, ktoré majiteľ platí. Číta správy ešte predtým, ako ich aplikácie zašifrujú, a teda obchádza šifrovanie. Zbiera heslá, polohu, kontakty a fotografie a dokáže tajne zapnúť mikrofón. Ak sa nemôže dlhšie spojiť so svojimi servermi, sám sa zničí, aby nezostala stopa.
 
 == Bez jediného kliknutia
 
 Pri Mansúrovi potreboval Pegasus ešte pomoc obete: niekto musel kliknúť. Firma NSO a jej zákazníci sa však o pár rokov naučili, ako sa obísť aj bez nej. V máji 2019 zistil WhatsApp, že útočníci zneužívajú dieru v jeho hovoroch. Stačilo, aby obeti zavolali, a program sa nainštaloval, aj keď hovor nezdvihla. Neskôr sa ukázalo, že takto napadli asi tisícštyristo používateľov, medzi nimi novinárov, právnikov a aktivistov.
 
-#pojem-box("nultý deň a útok bez kliknutia", slovnik: [nultý deň (zero-day): chyba v programe, o ktorej výrobca ešte nevie, a preto proti nej nemá opravu; útok bez kliknutia (zero-click): útok, pri ktorom obeť nemusí nič urobiť, ani otvoriť odkaz.])[
+#pojem-box("nultý deň a útok bez kliknutia", slovnik: [nultý deň (_zero-day_): chyba v programe, o ktorej výrobca ešte nevie, a preto proti nej nemá opravu; útok bez kliknutia (_zero-click_): útok, pri ktorom obeť nemusí nič urobiť, ani otvoriť odkaz.])[
   Diera nultého dňa je chyba v programe, o ktorej výrobca ešte nevie. Nemal teda ani jeden deň na to, aby ju opravil, a preto sa jej hovorí nultý deň. Takéto diery sa kupujú a predávajú, a čím populárnejší je program, tým sú drahšie. Útok bez kliknutia je taký, pri ktorom obeť nemusí urobiť nič: neotvorí prílohu, neklikne na odkaz, len jej príde správa alebo hovor, ktorý telefón spracuje sám. Proti takému útoku nepomôže nijaká opatrnosť, pomôže len aktualizácia, ktorá dieru zavrie.
 ]
 
