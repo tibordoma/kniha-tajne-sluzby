@@ -7,7 +7,7 @@
 #casova-os("digitálny vek")
 
 #uvodna-scena[
-  V stredu 10.~augusta 2016 pípol v Spojených arabských emirátoch iPhone Ahmeda Mansúra. Prišla mu správa v arabčine. Sľubovala „nové tajomstvá o mučení Emiratčanov v štátnych väzniciach“ a pod ňou bol odkaz. Na druhý deň prišla ďalšia, podobná. Mansúr bol inžinier a básnik a patril k posledným ľuďom v Emirátoch, ktorí ešte verejne písali o porušovaní ľudských práv. Za kritiku vládcov už raz sedel vo väzení, nesmel vycestovať z krajiny a od roku 2011 sa niekto opakovane pokúšal dostať do jeho počítačov a telefónov, najprv programom FinFisher a potom programom talianskej firmy Hacking Team. Takéto správy dostávali ľudia ako on a vedeli, čo môžu znamenať. Mansúr na odkaz neklikol. Obe správy preposlal výskumníkom v Toronte, ktorí sa zaoberajú práve tým, ako vlády sledujú svojich kritikov.
+  V Spojených arabských emirátoch pípol 10.~augusta 2016 iPhone Ahmeda Mansúra. Prišla mu správa v arabčine. Sľubovala „nové tajomstvá o mučení Emiratčanov v štátnych väzniciach“ a pod ňou bol odkaz. Na druhý deň prišla ďalšia, podobná. Mansúr bol inžinier a básnik a patril k posledným ľuďom v Emirátoch, ktorí ešte verejne písali o porušovaní ľudských práv. Za kritiku vládcov už raz sedel vo väzení, nesmel vycestovať z krajiny a od roku 2011 sa niekto opakovane pokúšal dostať do jeho počítačov a telefónov, najprv programom FinFisher a potom programom talianskej firmy Hacking Team. Takéto správy dostávali ľudia ako on a vedeli, čo môžu znamenať. Mansúr na odkaz neklikol. Obe správy preposlal výskumníkom v Toronte, ktorí sa zaoberajú práve tým, ako vlády sledujú svojich kritikov.
 ]
 
 #figure(
@@ -18,13 +18,13 @@
 
 Výskumníci z laboratória Citizen Lab pri Torontskej univerzite otvorili odkaz v bezpečnom prostredí a spolu s bezpečnostnou firmou Lookout zistili, čo by sa stalo, keby naň Mansúr klikol. Odkaz by spustil reťaz troch útokov, ktoré by zneužili tri dovtedy neznáme diery v operačnom systéme iPhonu. Útočníci by telefón ovládli a nainštalovali doň program, ktorý by odosielal jeho správy, hovory, heslá aj polohu, a Mansúr by si nič nevšimol. V kóde našli stopy, ktoré viedli k izraelskej firme NSO Group a k jej programu s názvom Pegasus. Apple diery opravil v aktualizácii, ktorú vydal 25.~augusta, v deň, keď Citizen Lab zverejnil správu. Výskumníci ju nazvali _Disident za milión dolárov_ (_The Million Dollar Dissident_).
 
-Mansúrov telefón nebol jediný, na ktorý sa niekto takto zameral, a útočníci sa čoskoro naučili obísť aj opatrnosť, ktorá ho uchránila pred nákazou. Telefón však prezrádza svojho majiteľa aj vtedy, keď doň nikto nevnikne, a niekedy na to stačí obyčajná športová aplikácia. Najviac sa toho báli ľudia, ktorí sa skrývali pred políciou, a zháňali telefóny, ktoré by ich nezradili.
+Mansúrov telefón nebol jediný, na ktorý sa niekto takto zameral, a útočníci sa čoskoro naučili obísť aj opatrnosť, ktorá ho uchránila pred nákazou. Telefón však prezrádza svojho majiteľa aj vtedy, keď doň nikto nevnikne, a niekedy na to stačí obyčajná športová aplikácia.
 
 #minitoc
 
 == Odkaz, na ktorý neklikol
 
-Firmu NSO Group založili v roku 2010 traja Izraelčania a firma mala prvú verziu Pegasu hotovú o rok neskôr. Takmer všetci jej výskumníci prišli z izraelskej vojenskej rozviedky. Firma program predáva len vládam a len so súhlasom izraelského ministerstva obrany, ktoré ho pokladá za vojenský vývozný tovar. Podľa firmy slúži na boj proti terorizmu a zločinu a jej zmluvy zakazujú použiť ho na čokoľvek iné. Mansúr nebol ani terorista, ani zločinec. Amnesty International ho po odsúdení vyhlásila za väzňa svedomia.
+NSO Group predáva Pegasus len vládam a len so súhlasom izraelského ministerstva obrany, ktoré ho pokladá za vojenský vývozný tovar. Firmu založili v roku 2010 traja Izraelčania, prvú verziu programu mala hotovú o rok neskôr a takmer všetci jej výskumníci prišli z izraelskej vojenskej rozviedky. Podľa firmy slúži na boj proti terorizmu a zločinu a jej zmluvy zakazujú použiť ho na čokoľvek iné. Mansúr nebol ani terorista, ani zločinec. Amnesty International ho po odsúdení vyhlásila za väzňa svedomia.
 
 To, že na odkaz neklikol, ho nezachránilo. V marci 2017 ho emirátska polícia zatkla doma v Adžmáne a v máji 2018 ho súd v Abú Zabí odsúdil na desať rokov väzenia za to, čo písal na sociálnych sieťach. Najvyšší súd trest v decembri potvrdil. Jeho príbeh však zmenil to, čo svet vedel o odpočúvaní telefónov. Ukázal, že netreba vložiť plošticu do steny ani sa napojiť na vedenie. Stačí, aby človek, ktorého chcú sledovať, raz klikol (obrázok~@fig:mansur).
 
@@ -62,7 +62,7 @@ V júli 2021 sa Pegasus dostal na titulné strany. Novinárska organizácia Forb
 
 Najtemnejšia stopa viedla k vražde novinára Džamála Chášukdžího, ktorého v októbri 2018 zabili na saudskoarabskom konzuláte v Istanbule. Citizen Lab už v tom mesiaci uviedol, že Pegasus bol mesiace predtým nainštalovaný v telefóne saudskoarabského disidenta Umara Abdulazíza v Kanade, s ktorým si Chášukdží písal a plánoval spoločné projekty. Abdulazíz tvrdí, že program prezradil saudskoarabským úradom ich súkromnú kritiku vládcov. Firma NSO akúkoľvek účasť na vražde poprela.
 
-Americký súd v decembri 2024 rozhodol, že NSO porušila zákony o počítačovej kriminalite, keď cez WhatsApp napadla tisícštyristo telefónov, a porota v máji 2025 jej nariadila zaplatiť vyše stošesťdesiatsedem miliónov dolárov. Sudkyňa v októbri 2025 sumu znížila asi na štyri milióny, firme však natrvalo zakázala útočiť na používateľov WhatsAppu. Spojené štáty ju už v novembri 2021 zaradili na zoznam firiem, ktorým americké spoločnosti nesmú bez povolenia nič predávať.
+Spojené štáty zaradili NSO už v novembri 2021 na zoznam firiem, ktorým americké spoločnosti nesmú bez povolenia nič predávať. Americký súd v decembri 2024 rozhodol, že NSO porušila zákony o počítačovej kriminalite, keď cez WhatsApp napadla tisícštyristo telefónov, a porota v máji 2025 jej nariadila zaplatiť vyše stošesťdesiatsedem miliónov dolárov. Sudkyňa v októbri 2025 sumu znížila asi na štyri milióny, firme však natrvalo zakázala útočiť na používateľov WhatsAppu.
 
 == Pegasus v Európe
 
