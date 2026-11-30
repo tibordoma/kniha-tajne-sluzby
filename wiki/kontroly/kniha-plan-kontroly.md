@@ -35,3 +35,9 @@ Cieľ: čitateľnosť v odtieňoch sivej (farebný význam sa zachovávať nemus
 
 ## Navrhované poradie
 A (schémy a mapy) → B (prílohy) → D1 – D2 (súdržnosť, opakovania) → C (pramene, po častiach) → D3 – D5 (aktuálnosť, sadzba, EPUB) na úplný koniec.
+
+## Výsledok A (2026-11-30)
+Všetkých 56 strán so schémami a mapami prezreté v 16 odtieňoch sivej pri šírke 758 px (6-palcová čítačka).
+- Schémy: čitateľné; opravené dve – 26.10 (bodkovaná čiara Lamphone žltá, v sivej takmer neviditeľná → tmavá jantárová, hrubšia) a 40.3 (text „súkromný kľúč“ pretekal z rámčeka – aj vo farbe).
+- Mapy: zvýraznené štáty takmer splývali so súšou (ZVYRAZNENIE #F3DEDC → #E2C3BF, aj v kap. 16 a 19), svetlosivé trasy a popisy stmavené (#8A8A8A → #6E6E6E, #8C857A → #6E675D, #9C9284 → #7E7468, popisy vôd #8A9BAA → #6E7F8E); dve legendy rozlišovali čiary len farbou – 10.1 (tanková divízia) a 11.1 (útek Hallovej) teraz čiarkobodkovane. Všetkých 37 máp pregenerovaných.
+- Na neskôr (sadzba): str. 79 – jediný riadok textu medzi obrázkom a mapou.

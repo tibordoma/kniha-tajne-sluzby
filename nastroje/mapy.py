@@ -28,9 +28,9 @@ TMAVA = "#5A1013"
 SUS = "#ECE7DF"
 SUS_HRANICA = "#C9C1B4"
 VODA = "#F4F6F8"
-ZVYRAZNENIE = "#F3DEDC"
+ZVYRAZNENIE = "#E2C3BF"
 TEXT = "#3A3A3A"
-VODA_TEXT = "#8A9BAA"
+VODA_TEXT = "#6E7F8E"
 # svetlý lem okolo popisov bodov: čiary (hranice, trasy), ktoré popis pretnú, ho neprečiarknu
 HALO = [patheffects.withStroke(linewidth=2.2, foreground="white", alpha=0.75)]
 
@@ -302,5 +302,5 @@ class PlanMesta(Mapa):
 
     def popis_ulice(self, lon, lat, text, uhol=0, velkost=6.5):
         x, y = self.p(lon, lat)
-        self.ax.text(x, y, text, ha="center", va="center", fontsize=velkost, color="#8C857A",
+        self.ax.text(x, y, text, ha="center", va="center", fontsize=velkost, color="#6E675D",
                      fontstyle="italic", rotation=uhol, zorder=6)

@@ -21,7 +21,7 @@ m.bod(38.763, 47.975, "pole pri Pervomajskom\n(odpálenie, 16:20)", dx=8, dy=-8,
 m.krizik(38.65, 48.13, "trosky MH17\n(Hrabove)", dx=-10, dy=10, ha="right")
 m.bod(39.31, 48.57, "Luhansk\n(18. 7., chýba raketa)", dx=-16, dy=-12, ha="right")
 m.nazov(38.15, 48.55, "UKRAJINA", velkost=10, farba=TMAVA)
-m.nazov(39.3, 47.72, "RUSKO", velkost=10, farba="#8C857A")
+m.nazov(39.3, 47.72, "RUSKO", velkost=10, farba="#6E675D")
 m.legenda([("17. 7. 2014 (podľa fotografií a videí)", CERVENA, "-"),
            ("po zostrelení, ráno 18. 7. v Luhansku", CERVENA, (0, (4, 2.5))),
            ("potom do Ruska (smer, presná cesta neznáma)", TMAVA, (0, (2, 2)))], poloha="upper right")

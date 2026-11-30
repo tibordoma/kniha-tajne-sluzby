@@ -22,7 +22,7 @@ for (p, t, dx, dy, ha) in zakladne:
 m.bod(ch[0], ch[1], "Čeľabinsk\n(sklad)", dx=8, dy=-8, velky=True, tucne=True)
 m.bod(30.52, 50.45, "Kyjev", dx=-6, dy=4, ha="right")
 m.nazov(30.6, 48.7, "UKRAJINA", velkost=7.5, farba=TMAVA)
-m.nazov(88, 62, "RUSKO", velkost=11, farba="#8C857A")
+m.nazov(88, 62, "RUSKO", velkost=11, farba="#6E675D")
 m.legenda([("cesta nákladiakov s dronmi (schematicky)", CERVENA, (0, (4, 2.5)))], poloha="lower left")
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch39", "39-01-mapa-pavucina.svg"))
 print("ok")

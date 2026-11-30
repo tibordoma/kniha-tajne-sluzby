@@ -36,7 +36,7 @@
     // --- dnes ---
     _na(0, 0, _popis([*šifrovanie verejným kľúčom (napr. RSA)*]))
     _ram(0, 0.45, 3.0, 0.95, [verejný kľúč: \ veľké číslo $N = p times q$ \ (pozná ho každý)], p, plny: false)
-    _ram(0, 1.65, 3.0, 0.95, [súkromný kľúč: \ odvodený z prvočísel $p$, $q$ \ (pozná len príjemca)], p)
+    _ram(0, 1.65, 3.0, 0.95, [súkromný kľúč: \ z prvočísel $p$ a $q$ \ (pozná len príjemca)], p)
     _sipka(3.05, 0.92, 4.0, 0.92, siva)
     _ram(4.05, 0.45, 2.6, 0.95, [správa zamknutá \ verejným kľúčom], p, plny: false)
     _sipka(3.05, 2.12, 4.0, 2.12, p, hrubka: 1.2pt)

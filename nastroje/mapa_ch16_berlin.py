@@ -40,7 +40,7 @@ m = Mapa("+proj=tmerc +lon_0=13.4 +lat_0=52.5 +k=1 +datum=WGS84 +units=m", (13.0
 SUS_OKOLIE = "#F1EEE8"
 m.ax.set_facecolor(SUS_OKOLIE); m.fig.patch.set_facecolor(SUS_OKOLIE)
 FARBY = {"USA": "#E8DCCB", "GB": "#E2E2D2", "FR": "#DCE2E4"}
-m._polygon(vychod, facecolor="#F3DEDC", edgecolor="none", zorder=1)
+m._polygon(vychod, facecolor="#E2C3BF", edgecolor="none", zorder=1)
 for k, g in sektor.items():
     m._polygon(g, facecolor=FARBY[k], edgecolor="#B9B0A3", linewidth=0.5, zorder=1)
 # voda a toky (len väčšie plochy; čiary spojené do jednej cesty kvôli veľkosti SVG)
@@ -61,7 +61,7 @@ def obrys(g, **kw):
     for p in getattr(g, "geoms", [g]):
         xs, ys = zip(*[m.p(*q) for q in p.exterior.coords])
         m.ax.plot(xs, ys, **kw)
-obrys(berlin.buffer(0), color="#9C9284", linewidth=0.8, linestyle=(0, (4, 2)), zorder=4)
+obrys(berlin.buffer(0), color="#7E7468", linewidth=0.8, linestyle=(0, (4, 2)), zorder=4)
 obrys(zapad, color=CERVENA, linewidth=2.0, zorder=5)
 
 m.nazov(13.285, 52.588, "Francúzsky\nsektor", velkost=7.5, farba=TMAVA)
@@ -81,6 +81,6 @@ body = [
 for lon, lat, t, dx, dy, ha, v, f in body:
     m.bod(lon, lat, t, dx=dx, dy=dy, ha=ha, velky=v, tucne=v, farba=f)
 m.legenda([("hranica Západného Berlína (od roku 1961 múr)", CERVENA, "-"),
-           ("hranica dnešného Berlína", "#9C9284", "--")], poloha="lower right")
+           ("hranica dnešného Berlína", "#7E7468", "--")], poloha="lower right")
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch16", "16-09-mapa-berlin.svg"))
 print("ok")

@@ -15,7 +15,7 @@ m.trasa([(-77.0, 38.9), (-94.8, 29.3), (-99.1, 19.4)], farba=CERVENA, sirka=1.3,
 # švédska okľuka
 m.trasa([(18.1, 59.3), (-0.1, 51.5), (-58.4, -34.6), (-99.1, 19.4)], farba=MODRA, sirka=1.3, styl="--", sipka=True)
 # rádio
-m.trasa([(12.9, 52.6), (-73.1, 40.7)], farba="#8A8A8A", sirka=1.1, styl=":", sipka=True)
+m.trasa([(12.9, 52.6), (-73.1, 40.7)], farba="#6E6E6E", sirka=1.1, styl=":", sipka=True)
 body = [
     (13.4, 52.5, "Berlín", 8, -9, "left", True),
     (18.1, 59.3, "Štokholm", 7, 3, "left", False),
@@ -31,6 +31,6 @@ for lon, lat, t, dx, dy, ha, v in body:
 m.nazov(-42, 30, "Atlantický oceán", velkost=8, voda=True)
 m.legenda([("americká diplomatická linka (16. 1. 1917)", CERVENA, "-"), ("obchodný telegraf cez Galveston (19. 1.)", CERVENA, (0, (4, 1.5, 1, 1.5))),
            ("„švédska okľuka“", MODRA, "--"),
-           ("rádio Nauen – Sayville", "#8A8A8A", ":")], poloha="lower left")
+           ("rádio Nauen – Sayville", "#6E6E6E", ":")], poloha="lower left")
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch08", "08-01-mapa-telegram.svg"))
 print("ok")
