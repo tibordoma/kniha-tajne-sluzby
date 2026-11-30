@@ -322,3 +322,4 @@
 - 2026-11-30 štýlová redakcia kap. 37: scéna bez „netušil“, upútavka bez náznaku katastra, WannaCry s pointou, deň v týždni preč, refrén beztrestnosti nahradený úvahou o pripisovaní útokov; WannaCry v styl.typ bez delenia.
 - 2026-11-30 štýlová redakcia kap. 35: dni v týždni preč (scéna, Billings, zostrelenie), upútavka bez výpočtu a náznaku, mapa balóna presunutá do časti Balón, konce r. 128, 132, 134 prestavané.
 - 2026-11-30 štýlová redakcia kap. 36: scéna bez dňa v týždni, kratšia upútavka, NSO bez heslového vstupu, súdy v chronologickom poradí s koncom zákazom útokov.
+- 2026-11-30 štýlová redakcia kap. 38: scéna bez dňa v týždni a bez „nevedeli“, upútavka bez náznaku, jeden komparzista menej, FBIS, JIT a Haag bez holých koncov, refrén beztrestnosti preč, pointy r. 149 a 157 prestavané.
