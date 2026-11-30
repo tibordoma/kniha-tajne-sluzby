@@ -165,3 +165,23 @@ Kap. 37 (Č-39) ostáva technicky podrobná, ako si chcel.
 - O-15, O-16a: vynechané, len vlastná znalosť kontrolóra.
 
 **Návrh: nechať tak.**
+
+---
+
+## Rozhodnutia autora a vykonanie B (2026-11-30)
+
+Autor: všetko podľa návrhu, okrem B1 (v Predhovore len všeobecne – už tam bolo; Claude a Anthropic až v kap. 40), B4 (Malchárek ostáva), B10 (filmový rámček v kap. 34 sa smie deliť, neskracovať), B11 (Kašmír áno; do budúcna mapy čitateľné aj čiernobielo kvôli EPUB), B12 (nechať tak).
+
+- **B1** kap. 40: pri správe Anthropicu „útok poznáme len z jej opisu“ a priznanie, že pri písaní knihy pomáhal aj model Claude od tej istej firmy.
+- **B2** kap. 39: odsek o Duginovej (NYT 10/2022, Ukrajina popiera) a Kirillovovi (ukrajinské médiá so zdrojmi v SBU).
+- **B3** SORM a čínsky zákon o spravodajstve 2017 (kap. 33), protest Pakistanu a osobitní spravodajcovia OSN (kap. 34), Shotgiant (kap. 35), Shamoon podľa NYT pripísaný Iránu (kap. 37), ruský pohľad na Bellingcat a granty NED s odpoveďou Bellingcatu (kap. 38), vecná veta o kontrarozviedke (kap. 39).
+- **B4** Pulatov bez mena; Fegyveres, Sergejev, Malchárek a plagát FBI ostávajú.
+- **B5** Gorila: povolenia zrušil Ústavný súd 20. 11. 2012 (nález III. ÚS 97/2012), tretie 2. 2. 2016; krajský súd 2020 len v civilnom spore (kap. 32, 33, wiki opravená). Sandworm 2015 – tri distribučné spoločnosti; OB35 overené v Symantec Dossier; verejný kľúč a AES; súkromný kľúč „odvodený z“; „za polárnym kruhom“; Equifax – certifikát podľa správy výboru Snemovne (12/2018); „takmer 20 krajín“.
+- **B6** úvody kap. 31 – 33 a 35 – 40 prepísané bez šablóny (kap. 34 nebola šablónová).
+- **B7** podľa zoznamu; kap. 31 – podkapitola premenovaná na „Služba v rukách jednej strany“; kap. 32 – premostenie k roku 2005; kap. 33 – menej krycích názvov, Citizenfour pri Poitrasovej; kap. 35 – Medzitým so spojivom (vyhlásenie veľvyslanectva podľa ČT24), Chinova smrť v texte; kap. 37 – slovo „červ“ vysvetlené; kap. 39 – odsek o sabotážach so spojivom, Beseda jednou vetou. Nevykonané: Č-16 (ako prišli na Garbára – len mediálne zdroje), JA-28 (funkcia M. Balázsa – neznáma).
+- **B8** kap. 40 – mýtus kratší a presunutý za podkapitolu o analytikoch, bez Ramessa; Epilóg – odsek s piatimi otázkami prerozprávaný cez tri príbehy.
+- **B9** Na cestách pred mostom aj v kap. 31 a 32.
+- **B10** odkazové heslá slovníka: útok bez kliknutia, SCADA, prebunking; delenie „Tiergarten“.
+- **B11** Kašmír na mape 34.1 prerušovanou líniou kontroly a popisom „sporné územie“.
+
+Kniha 641 strán, bez varovaní.

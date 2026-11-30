@@ -51,6 +51,7 @@ Pegasus je ploštica, akú si Lev Termen nemohol ani predstaviť. Ako mikrofón 
 
 Pri Mansúrovi potreboval Pegasus ešte pomoc obete: niekto musel kliknúť. Firma NSO a jej zákazníci sa však o pár rokov naučili, ako sa obísť aj bez nej. V máji 2019 zistil WhatsApp, že útočníci zneužívajú dieru v jeho hovoroch. Stačilo, aby obeti zavolali, a program sa nainštaloval, aj keď hovor nezdvihla. Neskôr sa ukázalo, že takto napadli asi tisícštyristo používateľov, medzi nimi novinárov, právnikov a aktivistov.
 
+#do-slovnika("útok bez kliknutia")[pozri heslo nultý deň a útok bez kliknutia.]
 #pojem-box("nultý deň a útok bez kliknutia", slovnik: [nultý deň (_zero-day_): chyba v programe, o ktorej výrobca ešte nevie, a preto proti nej nemá opravu; útok bez kliknutia (_zero-click_): útok, pri ktorom obeť nemusí nič urobiť, ani otvoriť odkaz.])[
   Diera nultého dňa je chyba v programe, o ktorej výrobca ešte nevie. Nemal teda ani jeden deň na to, aby ju opravil, a preto sa jej hovorí nultý deň. Takéto diery sa kupujú a predávajú, a čím populárnejší je program, tým sú drahšie. Útok bez kliknutia je taký, pri ktorom obeť nemusí urobiť nič: neotvorí prílohu, neklikne na odkaz, len jej príde správa alebo hovor, ktorý telefón spracuje sám. Proti takému útoku nepomôže opatrnosť. Pomôže až aktualizácia, keď výrobca dieru odhalí a zavrie, a dovtedy aspoň režim, ktorý vypína najzraniteľnejšie funkcie telefónu.
 ]
