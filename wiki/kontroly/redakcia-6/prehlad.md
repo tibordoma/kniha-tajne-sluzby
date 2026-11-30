@@ -52,3 +52,10 @@ Podklad: [[kontroly/styl-porovnanie-2026-11-30]]. Rozhodnutie autora: kap. 31 a 
 | 32 | Krasikov | irónia času: Kremeľ potvrdil FSB, až keď bol doma |
 | 32 | záver | návrat k osi (trezor, vyšetrovanie, vyhostenie), kto sa nahlas opýta |
 | 32 | tabuľka | Riaditelia SIS |
+| 39 | r. 21 | upútavka skrátená na myšlienku (príprava, ktorú by poznal každý vyzvedač) |
+| 39 | piate oddelenie FSB | výhrada k prameňu s motívom (protivníci FSB), Beseda ako doklad; koniec „vieme zatiaľ len od jeho protivníkov“ |
+| 39 | Makijivka | pohodlné vysvetlenie: vina na mŕtvych, nie na veliteľoch |
+| 39 | Baza | hodnota prameňa: hovorí viac o podozreniach FSB |
+| 39 | Európa | metóda pred prípadmi; málo dôkazov = dôsledok metódy; Leyton ako doklad slabiny |
+| 39 | Duginová, Kirillov | koniec: prečo o tom Kyjev mlčí |
+| 39 | tabuľka | Vybrané sabotáže v Európe |
