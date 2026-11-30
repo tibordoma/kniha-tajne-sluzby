@@ -54,7 +54,7 @@
     // 6 von
     _ram(3.4, 2.5, 3.15, 1.35, [*6 von* \ údaje zbalené \ a zašifrované, \ v malých dávkach], p)
     _sipka(3.35, 3.17, 1.75, 4.55, p, hrubka: 1.3pt, prerusovana: true)
-    _ram(0, 4.6, 3.3, 1.3, [prestupné servery \ v iných krajinách \ (pri Equifaxe 34 \ v 20 krajinách)], p, plny: false)
-    _na(4.0, 4.45, box(width: 8.2cm, _popis([Pri Equifaxe si obrancovia útok všimli až pri odchádzajúcich \ údajoch, vyše dva mesiace po vstupe (máj – júl 2017).], farba: siva)))
+    _ram(0, 4.6, 3.3, 1.3, [prestupné servery \ v iných krajinách \ (pri Equifaxe 34 \ v takmer 20 krajinách)], p, plny: false)
+    _na(4.0, 4.45, box(width: 8.2cm, _popis([Pri Equifaxe si obrancovia útok všimli až vyše dva mesiace po vstupe, keď 29.~7.~2017 vymenili certifikát, ktorý zariadeniu na kontrolu šifrovanej prevádzky 19~mesiacov chýbal.], farba: siva)))
   })
 }

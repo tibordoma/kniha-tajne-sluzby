@@ -18,7 +18,7 @@
 
 Výskumníci z laboratória Citizen Lab pri Torontskej univerzite otvorili odkaz v bezpečnom prostredí a spolu s bezpečnostnou firmou Lookout zistili, čo by sa stalo, keby naň Mansúr klikol. Odkaz by spustil reťaz troch útokov, ktoré by zneužili tri dovtedy neznáme diery v operačnom systéme iPhonu. Útočníci by telefón ovládli a nainštalovali doň program, ktorý by odosielal jeho správy, hovory, heslá aj polohu, a Mansúr by si nič nevšimol. V kóde našli stopy, ktoré viedli k izraelskej firme NSO Group a k jej programu s názvom Pegasus. Apple diery opravil v aktualizácii, ktorú vydal 25.~augusta, v deň, keď Citizen Lab zverejnil správu. Výskumníci ju nazvali _Disident za milión dolárov_ (_The Million Dollar Dissident_).
 
-V tejto kapitole sa pozrieme, čo všetko o nás prezrádza telefón, ktorý nosíme celý deň pri sebe. Začneme pri programoch, ktoré z neho urobia dokonalú plošticu, potom sa pozrieme na to, ako ho možno sledovať, aj keď do neho nikto nevnikne, a skončíme pri telefónoch, ktoré si zločinci kupovali, aby ich nikto nepočúval.
+Mansúrov telefón nebol jediný, na ktorý sa niekto takto zameral, a útočníci sa čoskoro naučili obísť aj opatrnosť, ktorá ho uchránila pred nákazou. Telefón však prezrádza svojho majiteľa aj vtedy, keď doň nikto nevnikne, a niekedy na to stačí obyčajná športová aplikácia. Najviac sa toho báli ľudia, ktorí sa skrývali pred políciou, a zháňali telefóny, ktoré by ich nezradili.
 
 #minitoc
 

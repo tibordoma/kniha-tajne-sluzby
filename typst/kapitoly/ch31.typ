@@ -17,7 +17,7 @@
 
 Kto Rakúšanom zatelefonoval, zistila až slovenská polícia. Podľa jej vyšetrovania to bol dôstojník Slovenskej informačnej služby, ktorý v ten deň popoludní pricestoval do Hainburgu. Podľa vyšetrovateľov teda prezidentovho syna do cudziny nezavliekli zločinci ani cudzí agenti, ale tajná služba jeho vlastnej krajiny, ktorá mala štát chrániť. Na Slovensku sa tomu dodnes hovorí jednoducho únos, hoci polícia, prokurátori aj súdy používajú presnejšie slovo zavlečenie do cudziny.
 
-V tejto kapitole uvidíme, ako vznikla slovenská tajná služba z trosiek Štátnej bezpečnosti a ako sa zaplietla do politiky. Uvidíme, ako jej riaditeľ bránil vyšetrovaniu, ako zomrel mladý muž, ktorý pomáhal kľúčovému svedkovi, a ako premiér, ktorý na čas prevzal právomoci prezidenta, zastavil stíhanie amnestiou.
+Slovenská informačná služba vtedy existovala len dva a pol roka. Vznikla spolu so samostatným Slovenskom ako v poradí štvrtá tajná služba od pádu komunizmu a jej riaditeľa niekoľko mesiacov pred únosom prvý raz nevymenoval prezident, ale vláda. Aby bolo jasné, ako sa práve ona ocitla na ceste do Hainburgu, treba sa vrátiť až k zániku Štátnej bezpečnosti. Z Hainburgu potom vedie stopa späť do Bratislavy, k vyšetrovateľom, ktorí sa ju pokúšali sledovať, k autu, ktoré vybuchlo na Karloveskej ulici, a k amnestii, ktorá mala celý prípad navždy uzavrieť.
 
 #mapa(
   image("../obrazky/ch31/31-01-mapa-unos.svg", width: 100%),
@@ -108,7 +108,7 @@ Vyšetrovateľ v takej situácii vie, kde je pravda, a nemôže sa k nej dostať
 
 Fegyveres sa skrýval v cudzine a so Slovenskom ho spájal jeho priateľ Róbert Remiáš, dvadsaťpäťročný bývalý policajt. V marci 1996 sa Remiáš sťažoval vyšetrovateľovi, že ho sledujú, a nadiktoval mu typy a evidenčné čísla áut. Ukázalo sa, že patrili jednej z bratislavských zločineckých skupín.
 
-V pondelok 29.~apríla 1996 o 22.15 vybuchlo Remiášovo BMW na križovatke Karloveskej a Botanickej ulice v Bratislave. Auto začalo horieť a Remiáš v plameňoch zomrel. Prvé policajné správy tvrdili, že príčinou bol plynový pohon, na ktorý bolo auto upravené. Až 5.~septembra 1996 oznámil vyšetrovateľ, že výbuch spôsobila nastražená nálož. Na mieste, kde Remiáš zomrel, stojí od roku 1996 šesťmetrový kríž (obrázok~@fig:kriz).
+V pondelok 29.~apríla 1996 o 22.15 vybuchlo Remiášovo BMW na križovatke Karloveskej a Botanickej ulice v Bratislave. Auto začalo horieť a Remiáš v plameňoch zomrel. Prvé policajné správy tvrdili, že príčinou bol plynový pohon, na ktorý bolo auto upravené. Až 5.~septembra 1996 oznámil vyšetrovateľ, že výbuch spôsobila nastražená nálož. Na mieste, kde Remiáš zomrel, dnes stojí kríž (obrázok~@fig:kriz).
 
 #figure(
   placement: auto,
@@ -142,11 +142,11 @@ Pokusy o zrušenie amnestií sa v parlamente opakovali celé roky a sedem z nich
 
 Obžaloba z roku 2000 sa tak vrátila na súd. Obhajoba namietla, že o veci už raz právoplatne rozhodli a nikoho nemožno stíhať dvakrát za ten istý čin. Okresný súd v Bratislave preto v júni 2019 konanie prerušil a spýtal sa Súdneho dvora Európskej únie. Ten v decembri 2021 rozhodol, že konanie môže pokračovať. Súdu však chýbali ľudia do senátu, ktorý okrem sudcu tvoria aj prísediaci z radov občanov. Pretože spis obsahuje utajované skutočnosti, musia mať prísediaci bezpečnostnú previerku na stupeň prísne tajné. Takých prísediacich súd roky nenašiel. Až v lete 2025 dostali previerku štyria a v októbri 2025 sa senát Mestského súdu Bratislava~I prvý raz zišiel. Prísediaci začali študovať spis, no termín pojednávania súd zatiaľ neurčil. V auguste 2026, tridsaťjeden rokov po únose, Ivan Lexa pred súdom ešte nestál.
 
-== Kto ovláda službu
+== Služba v rukách jednej strany
 
-Prípad zavlečenia prezidentovho syna ukázal, kde je najslabšie miesto tajnej služby v mladej demokracii. Nie je ním nedostatok peňazí ani skúseností, ale to, kto ju ovláda. Každý štát potrebuje službu, ktorá môže tajne sledovať, odpočúvať a zisťovať, čo sa skrýva. Tie isté schopnosti sa však dajú obrátiť proti politickým súperom a proti vlastným občanom a nič tomu nezabráni, ak službu riadia a zároveň kontrolujú ľudia z jednej strany sporu. Na Slovensku v roku 1995 viedol tajnú službu bývalý šéf jej kontrolného orgánu, ktorého vymenovala vláda v otvorenom spore s prezidentom, a polícia dvakrát vymenila vyšetrovateľa, až kým tretí vec neuložil.
+Prípad zavlečenia prezidentovho syna ukázal, čo sa v mladej demokracii stane, keď tajnú službu ovládne jedna strana politického sporu. Každý štát potrebuje službu, ktorá môže tajne sledovať, odpočúvať a zisťovať, čo sa skrýva. Tie isté schopnosti sa však dajú obrátiť proti politickým súperom a proti vlastným občanom. Na Slovensku v roku 1995 viedol tajnú službu bývalý šéf jej kontrolného orgánu, ktorého vymenovala vláda v otvorenom spore s prezidentom, a polícia dvakrát vymenila vyšetrovateľa, až kým tretí vec neuložil.
 
-Cena bola vysoká aj navonok. SIS za Lexu vylúčili z Middle European Conference, fóra, v ktorom spolupracovali tajné služby strednej Európy, pretože ju od začiatku podozrievali, že uniesla vlastného občana do cudziny. Mitro v správe z roku 1999 upozornil aj na „nadštandardné“ vzťahy SIS za Lexu s ruskou tajnou službou. Služba, ktorej spojenci prestanú dôverovať, od nich prestane dostávať informácie a za to platí celý štát.
+Lexovo vedenie poškodilo SIS aj v cudzine: vylúčili ju z Middle European Conference, fóra, v ktorom spolupracovali tajné služby strednej Európy, pretože ju od začiatku podozrievali, že uniesla vlastného občana do cudziny. Mitro v správe z roku 1999 upozornil aj na „nadštandardné“ vzťahy SIS za Lexu s ruskou tajnou službou. Služba, ktorej spojenci prestanú dôverovať, od nich prestane dostávať informácie a za to platí celý štát.
 
 Po roku 1998 sa SIS vrátila k nenápadnej práci, akú od tajných služieb čakáme, a o jej činnosti sa na verejnosti takmer nehovorilo. Riaditeľa dnes opäť vymenúva prezident na návrh vlády a činnosť služby kontroluje osobitný výbor parlamentu. V decembri 2011 sa však na internete objavil text, ktorý vyzeral ako záznamy SIS z rokov 2005 a 2006 o rozhovoroch politikov s podnikateľmi v jednom bratislavskom byte. Akcia, z ktorej mal pochádzať, sa volala Gorila.
 

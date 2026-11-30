@@ -48,7 +48,7 @@
     // PLC
     _na(6.05, 0, rect(width: 6.3cm, height: 3.3cm, radius: 3pt, fill: p.lighten(92%), stroke: 0.9pt + p))
     _na(6.2, 0.08, _popis([*automat Siemens S7-315*]))
-    _ram(6.25, 0.55, 2.9, 1.25, [hlavný cyklus (OB1): \ na začiatku vložený \ kód Stuxnetu], p)
+    _ram(6.25, 0.55, 2.9, 1.25, [hlavný cyklus (OB1) \ a prerušenie OB35: \ vložený kód Stuxnetu], p)
     _ram(9.3, 0.55, 2.9, 1.25, [legitímny program \ pozastavený, \ hodnoty sa nemenia], p, plny: false)
     _ram(6.25, 1.95, 5.95, 1.2, [Stuxnet útočí, len ak nájde meniče Vacon alebo \ Fararo Paya a motory v pásme 807 – 1 210 Hz, \ v akom sa točia plynové centrifúgy], p, plny: false)
     // Profibus a meniče

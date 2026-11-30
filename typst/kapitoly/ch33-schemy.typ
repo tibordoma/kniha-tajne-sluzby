@@ -35,7 +35,7 @@
   box(width: 12.4cm, height: 5.3cm, {
     // obe strany vlákna
     _ram(0, 0.55, 2.5, 1.2, [siete iných \ operátorov \ a uzly internetu], p, plny: false)
-    _ram(9.9, 0.55, 2.5, 1.2, [sieť AT&T \ WorldNet \ (7. poschodie)], p, plny: false)
+    _ram(9.9, 0.55, 2.5, 1.2, [internetová \ sieť AT&T \ (7. poschodie)], p, plny: false)
     // vlákno pred rozdeľovačom a za ním
     _sipka(2.6, 1.15, 5.45, 1.15, p, hrubka: 1.6pt)
     _sipka(6.95, 1.15, 9.8, 1.15, p, hrubka: 1.6pt)
@@ -52,7 +52,7 @@
     // miestnosť 641A
     _na(3.2, 3.6, rect(width: 7.1cm, height: 1.55cm, radius: 3pt, fill: p.lighten(90%), stroke: (paint: p, thickness: 1.2pt, dash: "dashed")))
     _na(3.35, 3.68, _popis([*miestnosť 641A* (6. poschodie, prístup len s previerkou NSA)]))
-    _ram(3.45, 4.1, 2.6, 0.9, [analyzátor \ Narus STA 6400], p)
+    _ram(3.45, 4.1, 2.6, 0.9, [analyzátor \ prevádzky], p)
     _ram(6.4, 4.1, 2.6, 0.9, [servery \ a smerovače], p)
     _sipka(6.1, 4.55, 6.35, 4.55, p)
   })

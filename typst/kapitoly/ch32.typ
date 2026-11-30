@@ -15,7 +15,7 @@
   caption: [Ako to mohlo vyzerať: únoscovia vťahujú Trinh Xuan Thanha a jeho spoločníčku do auta v berlínskej štvrti Tiergarten 23.~júla 2017. Podľa svedkov sa to stalo na ulici pri hoteli, nie na parkovom chodníku. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:tiergarten-ai>
 
-Ako sa unesený človek dostal z Berlína na palubu slovenského vládneho lietadla, Slovensko dodnes nevyšetrilo do konca. Je to jeden z troch prípadov, ktoré v posledných dvoch desaťročiach ukázali, kde sa slovenský štát stretáva s tajnými službami, vlastnými aj cudzími. Prvým je spis Gorila, ktorý v roku 2011 unikol zo Slovenskej informačnej služby a ktorý mal byť dôkazom korupcie. Druhým je únos z Tiergartenu. Tretím sú ruskí diplomati podozriví zo špionáže, ktorých Slovensko vyhostilo celé desiatky.
+Ako sa unesený človek dostal z Berlína na palubu slovenského vládneho lietadla, Slovensko dodnes nevyšetrilo do konca. Nebol to pritom prvý príbeh tajnej služby, v ktorom sa slovenský štát musel rozhodnúť, čo urobí s tým, čo vie. Iný sa začal o dvanásť rokov skôr v dome v centre Bratislavy a nešlo v ňom o cudzincov, ale o vlastnú Slovenskú informačnú službu. Únos z Tiergartenu preto chvíľu počká a kapitola sa vráti do roku 2005. K Thanhovi sa dostane potom a po ňom k ruským diplomatom podozrivým zo špionáže, ktorých Slovensko vyhostilo celé desiatky.
 
 #minitoc
 
@@ -47,7 +47,7 @@ Haščák na otázku, či je Gorila pravdivá, odpovedal: „Sú pravdivé osoby
 
 Vyšetrovanie sa ťahalo takmer trinásť rokov a vystriedalo sa pri ňom niekoľko tímov, prokurátorov aj vlád. V roku 2013 špeciálny prokurátor v správe pre parlament oznámil, že sa nepodarilo zadovážiť dôkazy na obvinenie konkrétnej osoby. V októbri 2018 našla polícia nahrávku Gorily alebo jej kópiu pri prehliadke u podnikateľa Mariana Kočnera, ktorý bol v tom čase vo väzbe, a v októbri 2019 ju niekto anonymne rozoslal redakciám. Mala tridsaťdeväť hodín a podľa porovnaní zodpovedala zverejnenému spisu. V rokoch 2020 až 2024 polícia v súvislosti s Gorilou obvinila viacerých ľudí, medzi nimi bývalého ministra Malchárka a bývalého šéfa kontrarozviedky SIS, ktorého vinila z toho, že nahrávku vyniesol zo služby a predal ju. Ústavný súd v máji 2024 nariadil SIS nahrávky zničiť. Krajská prokuratúra v Bratislave 2.~septembra 2024 všetky obvinenia zrušila s tým, že závery vyšetrovateľov nemajú oporu v dôkazoch. Na prelome rokov 2025 a 2026 uplynula pri skutkoch z rokov 2005 a 2006 aj dvadsaťročná premlčacia lehota.
 
-Súdy v prípade Gorila rozhodovali najmä o tom, ako sa nahrávky získali a čo s nimi bude. Slovenské súdy zrušili povolenia na odpočúvanie a Európsky súd pre ľudské práva v júli 2021 uznal, že SIS porušila právo na súkromie majiteľa bytu, a Slovensko mu muselo zaplatiť odškodné. O tom, čo sa na nahrávkach hovorilo, nerozhodol nijaký súd. Spravodajská informácia, ktorá mala vláde včas povedať o korupcii, sa nestala ani včasnou informáciou, ani dôkazom.
+Súdy v prípade Gorila rozhodovali najmä o tom, ako sa nahrávky získali a čo s nimi bude. Ústavný súd v rokoch 2012 a 2016 zrušil ako nezákonné povolenia, na základe ktorých SIS odpočúvala. Európsky súd pre ľudské práva v júli 2021 uznal, že služba porušila právo majiteľa bytu na súkromie, a Slovensko mu muselo zaplatiť odškodné. O tom, čo sa na nahrávkach hovorilo, nerozhodol nijaký súd. Spravodajská informácia, ktorá mala vláde včas povedať o korupcii, sa nestala ani včasnou informáciou, ani dôkazom.
 
 == Lietadlo do Moskvy
 
@@ -107,7 +107,7 @@ Od roku 2016 sa v čele Slovenskej informačnej služby (obrázok~@fig:sis) vyst
   caption: [Sídlo Slovenskej informačnej služby na Vajnorskej ulici v Bratislave. Foto: Wizzard, CC~BY-SA~4.0],
 ) <fig:sis>
 
-Riaditeľa tajnej služby navrhuje vláda, a tak je služba vždy blízko politike. Nemusí robiť nič zlé, no je v pokušení, ktorému Lexova SIS v 90. rokoch podľa Mitrovej správy z roku 1999 neodolala: pomáhať tým, ktorí sú pri moci, a ich súperom škodiť. Proti tomu stoja kontrola parlamentu, súdy, ktoré povoľujú odpočúvanie, a novinári. Gorila aj únos z Tiergartenu ukázali, že všetky tri poistky fungujú len vtedy, keď ich niekto naozaj použije.
+Riaditeľa tajnej služby navrhuje vláda, a tak je služba vždy blízko politike. Nemusí robiť nič zlé, no je v pokušení, ktorému Lexova SIS v 90. rokoch podľa Mitrovej správy z roku 1999 neodolala: pomáhať tým, ktorí sú pri moci, a ich súperom škodiť. Proti tomu stoja kontrola parlamentu, súdy, ktoré povoľujú odpočúvanie, a novinári.
 
 Odpočúvať jeden byt na Vazovovej ulici je pritom remeslo, ktoré by poznal aj Lev Termen. V čase, keď SIS prepisovala rozhovory zo susedného bytu, počúvali najväčšie tajné služby sveta telefóny, satelitné spojenia a internetové káble celých kontinentov a ľudia o tom nevedeli. Dozvedeli sa to v júni 2013, keď bývalý zmluvný pracovník americkej Národnej bezpečnostnej agentúry Edward Snowden odovzdal novinárom v hongkonskom hoteli tisíce tajných dokumentov.
 
@@ -116,7 +116,7 @@ Odpočúvať jeden byt na Vazovovej ulici je pritom remeslo, ktoré by poznal aj
 ]
 
 #na-zamyslenie[
-  Spis Gorila mohol byť pravdivý, a predsa nepoužiteľný, pretože ho súd nikdy neuznal za dôkaz a odpočúvanie bolo podľa súdu v Štrasburgu nezákonné. Je lepšie, keď sa spravodajská informácia o korupcii dostane na verejnosť aj za cenu porušenia zákona alebo keď zostane v trezore, kde nikomu neublíži, ale ani nepomôže? A kto má rozhodnúť, čo sa z trezoru tajnej služby dostane von?
+  Spis Gorila sa na verejnosť nedostal z rozhodnutia vlády ani súdu, ale únikom zo služby. Je lepšie, keď sa spravodajská informácia o korupcii dostane na verejnosť aj za cenu porušenia zákona alebo keď zostane v trezore, kde nikomu neublíži, ale ani nepomôže? A kto má rozhodnúť, čo sa z trezoru tajnej služby dostane von?
 ]
 
 #zhrnutie[
