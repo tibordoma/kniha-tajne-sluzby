@@ -171,7 +171,7 @@ Všetky programy, ktoré Snowden odhalil, sa začali alebo rozšírili po jednom
 ]
 
 #na-zamyslenie[
-  Telefónny operátor, internetový obchod aj aplikácia v mobile o nás dnes zbierajú rovnaké metadáta, aké NSA získavala tajne, a my im ich dávame dobrovoľne výmenou za pohodlie. Prekáža vám viac, keď vaše údaje zbiera štát, ktorý ich má podľa zákona chrániť, alebo firma, ktorá na nich zarába? A zmenilo by sa niečo, keby ste vedeli, že si ich štát môže od firmy vyžiadať?
+  Telefónny operátor, internetový obchod aj aplikácia v mobile o nás dnes zbierajú rovnaké metadáta, aké NSA získavala tajne, a my im ich dávame dobrovoľne výmenou za pohodlie. Prekáža vám viac, keď vaše údaje zbiera štát, ktorý ich má podľa zákona chrániť, alebo firma, ktorá na nich zarába? A čo ak si ich štát môže od firmy kedykoľvek vyžiadať?
 ]
 
 #zhrnutie[

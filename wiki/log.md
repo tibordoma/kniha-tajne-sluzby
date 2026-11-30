@@ -328,3 +328,4 @@
 - 2026-11-30 návrh kontroly celej knihy: [[kontroly/kniha-plan-kontroly]] (schémy a mapy čiernobielo, prílohy, pramene v texte – kap. 14 – 40 takmer bez citácií, súdržnosť, opakovania, aktuálnosť, sadzba, EPUB). Čaká na rozhodnutie autora.
 - 2026-11-30 kontrola A (čiernobiele čítačky): schémy 26.10 a 40.3 opravené, mapy – tmavšie zvýraznenie, sivé trasy a popisy, čiarkobodkované trasy v 10.1 a 11.1; 37 máp pregenerovaných. Kniha 641 strán.
 - 2026-11-30 kontrola B (prílohy): slovník (radenie GCHQ, odkazové heslo), riešenia úloh overené, licencie a popisy obrázkov úplné, tri popisy AI scén z legiend, predhovor zladený s hotovou knihou (40 kapitol, epilóg, pramene).
+- 2026-11-30 kontrola D1 – D2: krížové odkazy a fakty naprieč knihou bez rozporov, prepis mien jednotný; doslovné opakovania v kap. 10, 26, 28, 33, 38 prepísané. Kniha 641 strán.

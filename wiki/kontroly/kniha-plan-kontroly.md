@@ -48,3 +48,8 @@ Všetkých 56 strán so schémami a mapami prezreté v 16 odtieňoch sivej pri �
 - Literatúra (53): úplná; 4 webové záznamy bez roku (seb, cryptomuseum-thing, cryptomuseum-selectric, cia-revolucia) – doplniť pri časti C.
 - Obrázky: všetkých 148 fotografií má licenčný záznam v `raw/licencie` a autora a licenciu v popise; 119 AI ilustrácií má dovetok; tri scény z legiend zjednotené („Ako to opisuje Biblia / Herodotos / antickí autori:“).
 - Predhovor: „tridsaťosem kapitol“ → štyridsať, doplnené jedy a čudné projekty v Časti V a epilóg, vypustený sľub „stavu spisu“ (je len v kap. 3), veta o žijúcich ľuďoch zladená s rozhodnutím o novinových prameňoch.
+
+## Výsledok D1 – D2 (2026-11-30)
+- Krížové odkazy (70 výskytov „kapitola N“, „v N-tej kapitole“, „v kapitole o…“): všetky vedú na správnu kapitolu a cieľ v nej naozaj je.
+- Fakty o osobách vo viacerých kapitolách (Krasikov, Vrbětice, Venona, Skripaľ, Navaľnyj, Abel a Powers, Blake a Goleniewski, Koecher, Penkovskij, Gordijevskij, Tolkačov a Howard, Jurčenko, Petersonová, Wolf, Cairncross, Chin): bez rozporov. Prepis mien jednotný.
+- Doslovné opakovania naprieč kapitolami: Fleming a prvý Bond (kap. 10 rámček / kap. 21), Walker a hluk skrutiek (kap. 22 / 28), rozhovor v RT (kap. 30 / 38), otázka „A zmenilo by sa niečo…“ v piatich rámčekoch Na zamyslenie (kap. 26 a 33 prepísané, ostávajú tri). Zámerné ozveny (kap. 1 → 2, kap. 1 → Epilóg) ponechané.
