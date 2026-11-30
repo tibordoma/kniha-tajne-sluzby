@@ -109,11 +109,11 @@ Od roku 2016 sa v čele Slovenskej informačnej služby (obrázok~@fig:sis) vyst
 
 Riaditeľa tajnej služby navrhuje vláda, a tak je služba vždy blízko politike. Nemusí robiť nič zlé, no je v pokušení, ktorému Lexova SIS v 90. rokoch podľa Mitrovej správy z roku 1999 neodolala: pomáhať tým, ktorí sú pri moci, a ich súperom škodiť. Proti tomu stoja kontrola parlamentu, súdy, ktoré povoľujú odpočúvanie, a novinári.
 
-Odpočúvať jeden byt na Vazovovej ulici je pritom remeslo, ktoré by poznal aj Lev Termen. V čase, keď SIS prepisovala rozhovory zo susedného bytu, počúvali najväčšie tajné služby sveta telefóny, satelitné spojenia a internetové káble celých kontinentov a ľudia o tom nevedeli. Dozvedeli sa to v júni 2013, keď bývalý zmluvný pracovník americkej Národnej bezpečnostnej agentúry Edward Snowden odovzdal novinárom v hongkonskom hoteli tisíce tajných dokumentov.
-
 #na-cestach[
   Vazovova ulica leží v bratislavskom Starom Meste neďaleko Námestia slobody. V Berlíne sa dá z okolia hotelov v štvrti Tiergarten, kde v roku 2017 uniesli Trinh Xuan Thanha, prejsť pešo do parku Kleiner Tiergarten v susednej štvrti Moabit, kde o dva roky neskôr zastrelili Zelimchana Changošviliho.
 ]
+
+Odpočúvať jeden byt na Vazovovej ulici je pritom remeslo, ktoré by poznal aj Lev Termen. V čase, keď SIS prepisovala rozhovory zo susedného bytu, počúvali najväčšie tajné služby sveta telefóny, satelitné spojenia a internetové káble celých kontinentov a ľudia o tom nevedeli. Dozvedeli sa to v júni 2013, keď bývalý zmluvný pracovník americkej Národnej bezpečnostnej agentúry Edward Snowden odovzdal novinárom v hongkonskom hoteli tisíce tajných dokumentov.
 
 #na-zamyslenie[
   Spis Gorila sa na verejnosť nedostal z rozhodnutia vlády ani súdu, ale únikom zo služby. Je lepšie, keď sa spravodajská informácia o korupcii dostane na verejnosť aj za cenu porušenia zákona alebo keď zostane v trezore, kde nikomu neublíži, ale ani nepomôže? A kto má rozhodnúť, čo sa z trezoru tajnej služby dostane von?

@@ -148,11 +148,11 @@ Prípad zavlečenia prezidentovho syna ukázal, čo sa v mladej demokracii stane
 
 Lexovo vedenie poškodilo SIS aj v cudzine: vylúčili ju z Middle European Conference, fóra, v ktorom spolupracovali tajné služby strednej Európy, pretože ju od začiatku podozrievali, že uniesla vlastného občana do cudziny. Mitro v správe z roku 1999 upozornil aj na „nadštandardné“ vzťahy SIS za Lexu s ruskou tajnou službou. Služba, ktorej spojenci prestanú dôverovať, od nich prestane dostávať informácie a za to platí celý štát.
 
-Po roku 1998 sa SIS vrátila k nenápadnej práci, akú od tajných služieb čakáme, a o jej činnosti sa na verejnosti takmer nehovorilo. Riaditeľa dnes opäť vymenúva prezident na návrh vlády a činnosť služby kontroluje osobitný výbor parlamentu. V decembri 2011 sa však na internete objavil text, ktorý vyzeral ako záznamy SIS z rokov 2005 a 2006 o rozhovoroch politikov s podnikateľmi v jednom bratislavskom byte. Akcia, z ktorej mal pochádzať, sa volala Gorila.
-
 #na-cestach[
   Hainburg an der Donau leží necelých pätnásť kilometrov západne od Bratislavy, na pravom brehu Dunaja, a dá sa tam z mesta zájsť aj na bicykli po ceste popri rieke. Svätý Jur pod Malými Karpatmi je vinárske mestečko pri severovýchodnom okraji Bratislavy. Šesťmetrový kríž na križovatke Karloveskej a Botanickej ulice, kde zomrel Róbert Remiáš, osadili v roku 1996 výtvarníci Fero Guldan a Ján Kodoň (mapa~@map:unos).
 ]
+
+Po roku 1998 sa SIS vrátila k nenápadnej práci, akú od tajných služieb čakáme, a o jej činnosti sa na verejnosti takmer nehovorilo. Riaditeľa dnes opäť vymenúva prezident na návrh vlády a činnosť služby kontroluje osobitný výbor parlamentu. V decembri 2011 sa však na internete objavil text, ktorý vyzeral ako záznamy SIS z rokov 2005 a 2006 o rozhovoroch politikov s podnikateľmi v jednom bratislavskom byte. Akcia, z ktorej mal pochádzať, sa volala Gorila.
 
 #na-zamyslenie[
   Mečiarove amnestie zastavili stíhanie činu, z ktorého obžaloba vinila riaditeľa tajnej služby podriadenej jeho vláde. Ústavný súd v roku 2017 povedal, že premiér amnestiu zneužil. Smie politik odpúšťať činy, ktoré mohli spáchať ľudia v službách jeho vlastnej vlády? A čo znamená spravodlivosť, keď obžalovaní, svedkovia aj obete medzitým starnú a umierajú?

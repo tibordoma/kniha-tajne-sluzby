@@ -30,6 +30,7 @@ Ovládače, ktorými sa Stuxnet ukrýval v systéme, mal podpísané digitálnym
 
 Že cieľom sú centrifúgy, zistil v septembri 2010 nemecký odborník na priemyselné riadenie Ralph Langner. Jeho tím rozobral časť Stuxnetu, ktorá sa týkala automatov Siemens, a pochopil, že program nekradne údaje, ale chce niečo zničiť. Langner to povedal verejne a vyslovil podozrenie, že za ním stoja štáty, ktoré chcú zabrániť Iránu, aby získal jadrovú zbraň.
 
+#do-slovnika("SCADA")[pozri heslo PLC a SCADA.]
 #pojem-box("PLC a SCADA", slovnik: [PLC (programovateľný logický automat): malý odolný počítač, ktorý riadi stroje v továrni, napríklad motory, ventily a čerpadlá; SCADA: systém, ktorým operátori na obrazovkách sledujú a riadia celý technologický proces.])[
   Továreň, elektráreň či vodáreň neriadi bežný počítač, ale programovateľné automaty, označované skratkou PLC. Automat je odolný počítač v rozvádzači, ktorý v nekonečnom cykle číta vstupy zo snímačov, vyhodnocuje ich podľa programu a nastavuje výstupy, napríklad otvára ventil alebo mení otáčky motora. Program doň nahráva inžinier zo svojho počítača cez špeciálny softvér, pri automatoch Siemens je to Step 7. Nad automatmi je systém SCADA, ktorý zbiera ich hodnoty a ukazuje ich operátorom na obrazovkách, aby mohli dohliadať na celý proces.
 ]

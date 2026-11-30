@@ -40,6 +40,7 @@ Začiatkom novembra 2021 priletel do Moskvy riaditeľ CIA William Burns (obrázo
 
 Potom Washington a Londýn urobili to, čo tajné služby robia len výnimočne, a začali verejne hovoriť, čo vedia. V decembri 2021 sa v amerických novinách objavil odhad, podľa ktorého môže Rusko pri hranici sústrediť vyše stosedemdesiatpäťtisíc vojakov. Britské ministerstvo zahraničných vecí 22.~januára 2022 oznámilo, že Moskva chystá v Kyjeve proruskú vládu, a menovalo aj bývalého ukrajinského poslanca Jevhena Murajeva, ktorý ju mal viesť. Murajev to nazval nezmyslom a Moskva dezinformáciou. Začiatkom februára americká vláda varovala, že Rusko pripravuje falošné video údajného ukrajinského útoku s hercami a mŕtvolami, ktoré malo poslúžiť ako zámienka na vojnu. Rusko to poprelo. A 18.~februára prezident Joe Biden vyhlásil, že je presvedčený, že sa Putin rozhodol zaútočiť.
 
+#do-slovnika("prebunking")[pozri heslo vopred vyvrátená lož (prebunking).]
 #do-slovnika("vopred vyvrátená lož (prebunking)")[zverejnenie klamstva či zámienky, ktoré protivník iba chystá, skôr než ich použije, aby im už nikto neuveril.]
 
 Zverejňovanie malo jasný cieľ. Ak svet vopred vie, že Rusko chystá zámienku, zámienka stratí cenu, a ak vie, kde stoja vojská, invázia neprekvapí. Služby tým riskovali, že Rusi zistia, odkiaľ informácie pochádzajú, a zdroj zatvoria. V tomto prípade vlády usúdili, že varovanie má väčšiu cenu ako zdroj. Odborníci tomu hovoria _prebunking_, vyvrátenie lži vopred.
