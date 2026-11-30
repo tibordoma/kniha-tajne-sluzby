@@ -1,0 +1,39 @@
+# Štýlová redakcia Časti VI – prehľad (2026-11-30)
+
+Podklad: [[kontroly/styl-porovnanie-2026-11-30]]. Rozhodnutie autora: kap. 31 a 32 môžu skrátiť kroniku konaní, čo zmizne, prípadne do tabuľky; `hlas.md` sa nemení.
+
+## Ako sa rediguje
+- Rediguje jeden človek, kapitolu po kapitole, nie paralelní agenti.
+- Z textu kapitoly, nie z wiki; fakty sa overia osobitne po redakcii.
+- Pred každou kapitolou znova úsek etalónu, ktorý sa k nej hodí: Kadéš (výhrada k prameňu s motívom), súd s Máriou v kap. 3 (súd v jednom odseku a zastavenie), kap. 7 (spor o prameň ako pointa); pri technike kap. 26, 36 a 40. Po zhustení kontextu znova.
+- Kapitoly Časti VI sa ako vzor nečítajú.
+- Pred úpravou pasáže krátka poznámka: čo si o tom rozprávač myslí a z akého prameňa s akým záujmom to vie.
+- Na konci: čítanie Časti VI za sebou (len opakovania naprieč kapitolami + otázka „kde je v odseku rozprávač“), právna kontrola (jedna výhrada pre celú pasáž namiesto „podľa“ v každej vete, kde je to bezpečné), `drift.md`.
+
+## Poradie a rozsah
+| Kap. | Rozsah | List |
+|---|---|---|
+| 31 | hlbší, tabuľka | [[kontroly/redakcia-6/kap-31]] |
+| 32 | hlbší, tabuľka | [[kontroly/redakcia-6/kap-32]] |
+| 39 | stredný, tabuľka | [[kontroly/redakcia-6/kap-39]] |
+| 33 | stredný až jemný | [[kontroly/redakcia-6/kap-33]] |
+| 34 | jemný | [[kontroly/redakcia-6/kap-34]] |
+| 37 | jemný až stredný | [[kontroly/redakcia-6/kap-37]] |
+| 35, 36, 38 | jemný | [[kontroly/redakcia-6/kap-35]], [[kontroly/redakcia-6/kap-36]], [[kontroly/redakcia-6/kap-38]] |
+| 40 | minimálny | [[kontroly/redakcia-6/kap-40]] |
+| Epilóg | bez zásahu | – |
+
+## Rozdelenie ťahov naprieč kapitolami (aby nevznikla nová šablóna)
+- **Deň v týždni** pri dátume: preč všade (scény 31, 32, 34, 35, 36, 38, 39; text 35 ×2, 37). Ponechať len tam, kde nesie dej (zatiaľ nikde).
+- **Scéna končiaca „nevedel/netušil, že…“:** mení sa v 34, 37, 38; ostáva v 35 (tam je zvrat, nie koniec).
+- **Upútavka:** ostáva v 40 (otázka) a v 33 (úvaha o mene a počúvaní); v 32 jediná podoba sprievodcu („kým sa k Thanhovi vrátime…“), v 34 jediná otázka namiesto výpočtu; v 31, 35, 36, 37, 38, 39 sa skráti na myšlienku bez výpočtu a náznaku.
+- **Beztrestnosť ako koniec:** ostáva len v 31 (Lexa). Mení sa v 32, 37, 38 (dvakrát); v 35 (r. 86) ide o zvrat, ostáva.
+- **Tabuľky:** len 31 (konanie), 32 (riaditelia SIS), 39 (sabotáže, prípadne základne). Inde nie.
+- **Pointa „X, ktorý…, …“:** ostáva 31 r. 55, 32 r. 50, 33 r. 54, 34 r. 152, 36 r. 114, 38 r. 139. Mení sa 31 r. 149, 32 r. 70, 35 r. 134, 38 r. 149 a 157, 39 r. 62, 40 r. 39.
+- **Rečnícka otázka v hlavnom texte:** nová len v 34 (úvod). Inde sa nepridáva, aby sa z nej nestal tik; sprievodca sa vracia úsudkom, nie otázkami.
+- **Výhrada k prameňu s motívom (Kadéš):** 31 r. 73, 32 r. 56, 39 r. 60 a 74. Pri ostatných nie, aby sa neopakovala.
+- **„vraj“, „my“:** nepridávajú sa mechanicky; len ak vyplynú z úsudku.
+
+## Zoznam použitých ťahov (vypĺňa sa pri redakcii)
+| Kap. | Miesto | Ťah (obraz, otázka, typ konca, výhrada) |
+|---|---|---|
