@@ -43,7 +43,7 @@
     _ram(4.05, 1.65, 2.6, 0.95, [odomkne ju \ len súkromný kľúč], p)
     // klasický vs kvantový
     _ram(7.2, 0.45, 5.1, 0.95, [*bežný počítač:* rozložiť $N$ s vyše 600 \ číslicami na $p$ a $q$ nevie v nijakom \ rozumnom čase], p, plny: false)
-    _ram(7.2, 1.65, 5.1, 0.95, [*veľký kvantový počítač so Shorovým \ algoritmom:* $p$ a $q$ by našiel rýchlo \ a odomkol by správy chránené týmto spôsobom], p)
+    _ram(7.2, 1.65, 5.1, 0.95, [*veľký kvantový počítač so Shorovým \ algoritmom:* $p$ a $q$ by našiel rýchlo \ a odomkol by takto chránené správy], p)
     // zbieraj teraz
     _na(0, 3.05, _popis([*zbieraj teraz, dešifruj neskôr*]))
     place(line(start: (0.2cm, 4.55cm), end: (12.2cm, 4.55cm), stroke: 1pt + siva))
