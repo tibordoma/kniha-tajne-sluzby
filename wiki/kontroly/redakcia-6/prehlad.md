@@ -45,3 +45,10 @@ Podklad: [[kontroly/styl-porovnanie-2026-11-30]]. Rozhodnutie autora: kap. 31 a 
 | 31 | r. 143 | irónia: tajomstvá z roku 1995 brzdia aj súd; jediný koniec s beztrestnosťou |
 | 31 | záver | úvaha: zlyhali poistky, pravdu udržali jednotlivci (výpočet štyroch) |
 | 31 | tabuľka | Tridsať rokov bez rozsudku |
+| 32 | scéna | dátum vnútri vety, pointa „muž unesený v Tiergartene“ |
+| 32 | r. 18 | os „čo štát urobí s tým, čo vie“ + sprievodca „pozrieme sa najprv do toho domu“ |
+| 32 | Gorila | kronika zhustená, koniec „nebolo už čo vyšetrovať“ |
+| 32 | Thanh | irónia z poradia (dobrovoľný návrat → doživotie); výhrada k prameňu: príbeh lietadla poznáme z nemeckého súdu |
+| 32 | Krasikov | irónia času: Kremeľ potvrdil FSB, až keď bol doma |
+| 32 | záver | návrat k osi (trezor, vyšetrovanie, vyhostenie), kto sa nahlas opýta |
+| 32 | tabuľka | Riaditelia SIS |
