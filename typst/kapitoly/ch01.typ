@@ -136,7 +136,7 @@ O štyridsať rokov neskôr, keď mal Izrael konečne prekročiť Jordán, posla
 #figure(
   placement: auto,
   image("../obrazky/ch01/01-11-rahab-ai.jpg", width: 100%),
-  caption: [Rahab pomáha Jozuovým vyzvedačom uniknúť z Jericha oknom svojho domu, ktorý stál priamo na hradbe. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to opisuje Biblia: Rahab pomáha Jozuovým vyzvedačom uniknúť z Jericha oknom svojho domu, ktorý stál priamo na hradbe. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:rahab-ai>
 
 Vyzvedačov však ktosi zbadal a jerišský kráľ poslal k Rahab svojich mužov. Tá ich medzitým ukryla na plochej streche pod stonkami ľanu, ktoré tam mala rozložené, a kráľovým poslom povedala, že cudzinci u nej síce boli, ale odišli za súmraku, tesne predtým, ako sa zatvárala mestská brána, a ak sa ponáhľajú, ešte ich dostihnú. Prenasledovatelia vybehli z mesta a brána sa za nimi zavrela. Rahab potom vystúpila na strechu a povedala vyzvedačom vetu, ktorá bola cennejšia než akékoľvek počítanie hradieb: „Viem, že Hospodin vám dal túto krajinu, lebo strach z vás na nás padol a všetci obyvatelia krajiny sa pred vami chvejú.“ Za svoju pomoc si vyžiadala sľub, že ju a jej rodinu pri dobytí mesta ušetria. Vyzvedačov spustila po povraze oknom, pretože jej dom stál priamo na hradbe, a poradila im, aby sa tri dni skrývali v horách, kým ich prestanú hľadať. Ako znamenie mala do okna zavesiť šarlátovú šnúru, aby ju útočníci spoznali (obrázok~@fig:rahab-ai). Keď sa vyzvedači vrátili, Jozuovi nepriniesli správu o počte vojakov ani o výške múrov. Priniesli správu o náladách: „Všetci obyvatelia krajiny sa pred nami trasú.“ Aj to je spravodajstvo, a často to najcennejšie.
@@ -238,7 +238,7 @@ Scipio najprv začal so Syfaxom rokovať o mieri. Rokovania sa ťahali celé tý
 #figure(
   placement: auto,
   image("../obrazky/ch01/01-12-scipio-ai.jpg", width: 100%),
-  caption: [Rímske poselstvo prechádza numídskym táborom pri Utike. Muži v jednoduchých tunikách vľavo nie sú otroci, ale prezlečení centurióni, ktorí si zapamätávajú vchody, stráže a trstinové chatrče. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to opisujú antickí autori: rímske poselstvo prechádza numídskym táborom pri Utike. Muži v jednoduchých tunikách vľavo nie sú otroci, ale prezlečení centurióni, ktorí si zapamätávajú vchody, stráže a trstinové chatrče. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:scipio-ai>
 
 Najdôležitejší poznatok, ktorý centurióni priniesli, sa týkal stavebného materiálu. Kartáginci si postavili zimné prístrešky z dreva, ktoré narýchlo pozbierali po okolí, a Numíďania z trstiny a rohoží, mnohí z nich dokonca mimo valu a bez akéhokoľvek poriadku (obrázok~@fig:scipio-ai). Keď mal Scipio všetko, čo potreboval, rokovania formálne ukončil. Livius to zdôrazňuje zámerne: už starovekí autori cítili, že prepadnúť nepriateľa uprostred prímeria by bolo na hrane cti. V noci jeho vojsko podpálilo numídsky tábor, a keď Kartáginci vybehli zo svojho tábora na pomoc v domnení, že ide o nešťastnú náhodu, Rimania podpálili aj ten. Podľa Livia v plameňoch a pri útoku zahynulo okolo štyridsaťtisíc mužov. To číslo je zrejme prehnané, ako to už v rímskych správach o víťazstvách býva, no z oboch armád zostali po tej noci len zvyšky. Rokovania o mieri, prezlečení dôstojníci, palica na chrbte jedného z nich a trstina, ktorá horí: na úspech nebolo treba nič zložitejšie.

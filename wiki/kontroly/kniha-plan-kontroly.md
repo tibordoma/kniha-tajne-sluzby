@@ -41,3 +41,10 @@ Všetkých 56 strán so schémami a mapami prezreté v 16 odtieňoch sivej pri �
 - Schémy: čitateľné; opravené dve – 26.10 (bodkovaná čiara Lamphone žltá, v sivej takmer neviditeľná → tmavá jantárová, hrubšia) a 40.3 (text „súkromný kľúč“ pretekal z rámčeka – aj vo farbe).
 - Mapy: zvýraznené štáty takmer splývali so súšou (ZVYRAZNENIE #F3DEDC → #E2C3BF, aj v kap. 16 a 19), svetlosivé trasy a popisy stmavené (#8A8A8A → #6E6E6E, #8C857A → #6E675D, #9C9284 → #7E7468, popisy vôd #8A9BAA → #6E7F8E); dve legendy rozlišovali čiary len farbou – 10.1 (tanková divízia) a 11.1 (útek Hallovej) teraz čiarkobodkovane. Všetkých 37 máp pregenerovaných.
 - Na neskôr (sadzba): str. 79 – jediný riadok textu medzi obrázkom a mapou.
+
+## Výsledok B (2026-11-30)
+- Slovník (113 hesiel): bez duplicít a odkazov bez cieľa; GCHQ sa radilo ako s písmenom „ch“ (radenie opravené pre skratky), „dvojitý agent – pozri heslo…“ zjednotené.
+- Riešenia úloh (12): všetky majú riešenie; 2.1, 2.2 (aj tvrdenie o najčastejších znakoch), 4.1, 6.1 a 14.1 prepočítané – správne.
+- Literatúra (53): úplná; 4 webové záznamy bez roku (seb, cryptomuseum-thing, cryptomuseum-selectric, cia-revolucia) – doplniť pri časti C.
+- Obrázky: všetkých 148 fotografií má licenčný záznam v `raw/licencie` a autora a licenciu v popise; 119 AI ilustrácií má dovetok; tri scény z legiend zjednotené („Ako to opisuje Biblia / Herodotos / antickí autori:“).
+- Predhovor: „tridsaťosem kapitol“ → štyridsať, doplnené jedy a čudné projekty v Časti V a epilóg, vypustený sľub „stavu spisu“ (je len v kap. 3), veta o žijúcich ľuďoch zladená s rozhodnutím o novinových prameňoch.

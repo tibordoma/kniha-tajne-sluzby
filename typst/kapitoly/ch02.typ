@@ -70,7 +70,7 @@ Herodotos rozpráva ešte jeden príbeh o tajnej správe z perzského dvora a te
 #figure(
   placement: auto,
   image("../obrazky/ch02/02-11-gorgo-ai.jpg", width: 100%),
-  caption: [Gorgó zoškrabuje vosk z Démaratovej tabuľky a starší Sparťania prekvapene sledujú, ako sa pod ním objavujú písmená. Ilustrácia vytvorená umelou inteligenciou],
+  caption: [Ako to opisuje Herodotos: Gorgó zoškrabuje vosk z Démaratovej tabuľky a starší Sparťania prekvapene sledujú, ako sa pod ním objavujú písmená. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:gorgo-ai>
 
 Démaratos aj Histiaios ukryli samotnú existenciu správy. Kto by o nej nevedel, prešiel by okolo nej bez povšimnutia. Grécky vojenský spisovateľ Aineias Taktikos, ktorý v 4. storočí pred~n.~l. napísal príručku o obrane obliehaného mesta, venoval takým trikom celú kapitolu @aineias1923. Radí do nevinného listu nenápadne označiť bodkami písmená, ktoré po prečítaní dajú tajnú správu. Inokedy treba poslať posla s obyčajným listom a bez jeho vedomia mu do podrážky sandála zašiť tenký plech s textom. Ženy vraj môžu nosiť správy na tenkých olovených plieškoch zvinutých namiesto náušníc.
