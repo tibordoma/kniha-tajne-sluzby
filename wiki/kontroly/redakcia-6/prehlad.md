@@ -62,3 +62,6 @@ Podklad: [[kontroly/styl-porovnanie-2026-11-30]]. Rozhodnutie autora: kap. 31 a 
 | 33 | súdy po Snowdenovi | jeden odsek, výber podstatného (výbor: nepomohol ani raz), koniec nuansou ESĽP |
 | 34 | úvod | jediná nová rečnícka otázka v Časti VI (prečo tak dlho a prečo v meste) |
 | 34 | scéna | koniec Atharovou obavou, odhalenie až v ďalšom odseku |
+| 37 | scéna | koniec varovaním VirusBlokAdi, význam v ďalšom odseku |
+| 37 | WannaCry | koniec: nástroj americkej služby v britských nemocniciach |
+| 37 | pripisovanie | úvaha o odstrašení namiesto refrénu beztrestnosti |
