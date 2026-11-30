@@ -65,3 +65,5 @@ Podklad: [[kontroly/styl-porovnanie-2026-11-30]]. Rozhodnutie autora: kap. 31 a 
 | 37 | scéna | koniec varovaním VirusBlokAdi, význam v ďalšom odseku |
 | 37 | WannaCry | koniec: nástroj americkej služby v britských nemocniciach |
 | 37 | pripisovanie | úvaha o odstrašení namiesto refrénu beztrestnosti |
+| 35 | Ťiang-su | ministerstvo vstupuje cez pobočku, ktorá poslala Süa |
+| 35 | balón, tajfúny | konce prestavané (postreh, zásah FBI), bez popretia na konci |
