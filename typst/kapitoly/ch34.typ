@@ -6,7 +6,7 @@
 #casova-os("digitálny vek")
 
 #uvodna-scena[
-  V noci na pondelok 2.~mája 2011 sedel Sohaib Athar pri počítači vo svojom dome v Abbottábáde. Bol to programátor, ktorý sa sem z veľkomesta presťahoval, aby si oddýchol od zhonu, a na Twitteri sa predstavoval ako „IT konzultant, ktorý sa schoval v horách“. Abbottábád bol pokojné mesto v kopcoch na severe Pakistanu, známe najmä vojenskou akadémiou. Dve minúty pred jednou v noci Athar napísal, že nad Abbottábádom visí helikoptéra, čo je tu o tomto čase vzácnosť. Zvuk neprestával a o chvíľu dodal, že helikoptéru zaženie obrovskou plácačkou na muchy. Potom sa ozval výbuch, z ktorého sa mu triasli okná. Napísal, že dúfa, že to nie je začiatok niečoho zlého. Nevedel, že na druhom konci mesta práve vtrhli americkí vojaci do domu za vysokým múrom, v ktorom žil najhľadanejší človek na svete.
+  Sohaib Athar sedel v noci na 2.~mája 2011 pri počítači vo svojom dome v Abbottábáde. Bol to programátor, ktorý sa sem z veľkomesta presťahoval, aby si oddýchol od zhonu, a na Twitteri sa predstavoval ako „IT konzultant, ktorý sa schoval v horách“. Abbottábád bol pokojné mesto v kopcoch na severe Pakistanu, známe najmä vojenskou akadémiou. Dve minúty pred jednou v noci Athar napísal, že nad Abbottábádom visí helikoptéra, čo je tu o tomto čase vzácnosť. Zvuk neprestával a o chvíľu dodal, že helikoptéru zaženie obrovskou plácačkou na muchy. Potom sa ozval výbuch, z ktorého sa mu triasli okná. Napísal, že dúfa, že to nie je začiatok niečoho zlého.
 ]
 
 #figure(
@@ -15,9 +15,9 @@
   caption: [Ako to mohlo vyzerať: obyvateľ Abbottábádu pri počítači v noci na 2.~mája 2011, nad mestom helikoptéra. Či Sohaib Athar helikoptéru videl, alebo ju len počul, z jeho príspevkov nevyplýva. Ilustrácia vytvorená umelou inteligenciou],
 ) <fig:noc-ai>
 
-Athar sa ráno dozvedel z televízie, čo opisoval. Prezident Barack Obama oznámil, že americkí vojaci v Abbottábáde zabili Usámu bin Ládina, zakladateľa siete al-Káida, ktorá 11.~septembra 2001 zaútočila na New York a Washington. Athar napísal, že sa z neho práve stal človek, ktorý o zásahu proti Usámovi písal naživo bez toho, aby o tom vedel.
+Athar sa ráno dozvedel z televízie, čo opisoval. Na druhom konci mesta vtrhli v noci americkí vojaci do domu za vysokým múrom a prezident Barack Obama oznámil, že v ňom zabili Usámu bin Ládina, zakladateľa siete al-Káida, ktorá 11.~septembra 2001 zaútočila na New York a Washington. Athar napísal, že sa z neho práve stal človek, ktorý o zásahu proti Usámovi písal naživo bez toho, aby o tom vedel.
 
-Hon na bin Ládina trval takmer desať rokov a nie je to príbeh len o komandách a helikoptérach. Je to príbeh o informáciách: o tom, čo služby vedeli pred útokom, o jedinej prezývke, ktorú roky skúmali v protokoloch z výsluchov, a o rozhodnutí, ktoré musel prezident urobiť bez istoty. Je to aj príbeh o cene, ktorú za tie informácie zaplatili iní: väzni, ktorých CIA mučila, agenti, ktorí naleteli dvojitej hre, a lekár, ktorý podľa pakistanských vyšetrovateľov pomáhal CIA.
+Hon na bin Ládina trval takmer desať rokov. Prečo ho najväčšie tajné služby sveta hľadali tak dlho a prečo ho napokon nenašli v jaskyni, ale v pokojnom meste s vojenskou akadémiou? Odpoveď neprinesú komandá a helikoptéry, ale informácie: to, čo služby vedeli pred útokom, jediná prezývka, ktorú roky skúmali v protokoloch z výsluchov, a rozhodnutie, ktoré musel prezident urobiť bez istoty.
 
 #mapa(
   image("../obrazky/ch34/34-01-mapa-afpak.svg", width: 100%),
@@ -61,7 +61,7 @@ Bin Ládin po Tora Bore zmizol, no stále posielal posolstvá, nahrávky a pokyn
 
 Najviac ich však zaujalo, čo hovorili iní. Chálid Šajch Muhammad, ktorý útoky z 11.~septembra plánoval a ktorého zajali v roku 2003, tvrdil, že „al-Kuvajtího“ pozná, no že v al-Káide už nie je aktívny. Jeho nástupca Abu Faradž al-Libí, zajatý v roku 2005, poprel, že by ho vôbec poznal, a ako bin Ládinovho kuriéra uviedol muža, ktorého CIA nikdy nenašla a ktorého meno si podľa jej záveru vymyslel. Keď dvaja najvyšší muži organizácie bagatelizujú to isté meno, je to podozrivé. Analytici z toho usúdili, že „al-Kuvajtí“ je pre bin Ládina dôležitejší, než chcú priznať.
 
-V roku 2007 CIA zistila jeho skutočné meno, podľa pakistanských úradov Ibrahím Saíd Ahmad, Pakistanec pôvodom zo Svátu. Ako na to prišla, dodnes nepovedala. Človeka s týmto menom bolo ešte treba nájsť.
+V roku 2007 CIA zistila jeho skutočné meno, podľa pakistanských úradov Ibrahím Saíd Ahmad, Pakistanec pôvodom zo Svátu. Človeka s týmto menom bolo ešte treba nájsť.
 
 #mytus[
   Po zásahu v Abbottábáde bývalí predstavitelia CIA tvrdili, že k bin Ládinovi priviedli výsluchy väzňov v tajných väzniciach, kde ich CIA vystavovala takzvaným zosilneným výsluchovým technikám vrátane topenia na doske, spánkovej deprivácie a dlhého státia v putách. Výbor amerického Senátu pre spravodajské služby skúmal tisíce dokumentov CIA a v decembri 2014 zverejnil súhrn svojej správy. Podľa neho nijaký dôkaz nenasvedčuje, že by program mučenia priniesol informácie, ktoré viedli k bin Ládinovi. Rozhodujúce údaje pochádzali z odpočúvania, od spojeneckých služieb a z výsluchov bez násilia. Chálid Šajch Muhammad, ktorého CIA opakovane topila na doske, o kuriérovi naopak klamal. Senátor John McCain, ktorého samého mučili ako vojnového zajatca vo Vietname, to povedal priamo: mučenie neprinieslo kľúčovú stopu, ale falošné informácie.

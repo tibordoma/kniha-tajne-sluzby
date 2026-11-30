@@ -318,3 +318,4 @@
 - 2026-11-30 štýlová redakcia kap. 32 (podľa [[kontroly/redakcia-6/kap-32]]): os kapitoly „čo štát urobí s tým, čo vie“, Gorila zhustená, výhrada k prameňu pri Thanhovi, bez refrénu beztrestnosti, tabuľka 32.1 Riaditelia SIS; Slovensko a Berlín v styl.typ bez delenia. Kniha 643 strán.
 - 2026-11-30 štýlová redakcia kap. 39 (podľa [[kontroly/redakcia-6/kap-39]]): výhrady k prameňom s motívom (piate oddelenie FSB, Baza), Makijivka, prestavaná časť o sabotážach v Európe (metóda pred prípadmi), tabuľka 39.1 Vybrané sabotáže v Európe (pribudol požiar v rumunskej zbrojovke Carfil z wiki). Kniha 643 strán.
 - 2026-11-30 štýlová redakcia kap. 33 (podľa [[kontroly/redakcia-6/kap-33]]): menej dátumov pri Kleinovi, súdy po Snowdenovi v jednom odseku, Rusko a Čína samostatne. Kniha 641 strán.
+- 2026-11-30 štýlová redakcia kap. 34: scéna bez dňa v týždni a bez „nevedel, že“, upútavka nahradená otázkou, vypustená formulka „dodnes nepovedala“.
