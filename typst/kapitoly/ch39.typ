@@ -7,7 +7,7 @@
 #casova-os("digitálny vek")
 
 #uvodna-scena[
-  Olenegorsk je mestečko na polostrove Kola, za polárnym kruhom, kde v júni slnko nezapadá ani o polnoci. Neďaleko od neho leží letecká základňa Olenja, odkiaľ štartujú ruské strategické bombardéry Tu-95, obrovské vrtuľové stroje, ktorých prvá verzia vzlietla v 50. rokoch, ktoré v tretej zime vojny niesli riadené strely na ukrajinské mestá. V máji 2025 ich tam podľa satelitných snímok stálo viac ako zvyčajne. Základňu delí od Ukrajiny takmer dvetisíc kilometrov a útok odtiaľ sa zdal nemožný. Na čerpacej stanici pri ceste neďaleko základne zastal 1.~júna 2025 nákladiak. Na korbe viezol drevené prenosné domčeky, aké sa v Rusku bežne prevážajú na stavby a do záhradných osád. Šoférovi niekto telefonicky povedal, kde má zastaviť. Po chvíli sa strechy domčekov samy zdvihli a spod nich jeden za druhým vyleteli malé čierne drony. Zamierili k základni. O niekoľko minút neskôr stúpali nad stojiskami Olenje čierne stĺpy dymu.
+  Olenegorsk je mestečko na polostrove Kola, za polárnym kruhom, kde v júni slnko nezapadá ani o polnoci. Neďaleko od neho leží letecká základňa Olenja, odkiaľ štartujú ruské strategické bombardéry Tu-95, obrovské vrtuľové stroje, ktorých prvá verzia vzlietla v 50. rokoch a ktoré v tretej zime vojny niesli riadené strely na ukrajinské mestá. V máji 2025 ich tam podľa satelitných snímok stálo viac ako zvyčajne. Základňu delí od Ukrajiny takmer dvetisíc kilometrov a útok odtiaľ sa zdal nemožný. Na čerpacej stanici pri ceste neďaleko základne zastal 1.~júna 2025 nákladiak. Na korbe viezol drevené prenosné domčeky, aké sa v Rusku bežne prevážajú na stavby a do záhradných osád. Šoférovi niekto telefonicky povedal, kde má zastaviť. Po chvíli sa strechy domčekov samy zdvihli a spod nich jeden za druhým vyleteli malé čierne drony. Zamierili k základni. O niekoľko minút neskôr stúpali nad stojiskami Olenje čierne stĺpy dymu.
 ]
 
 #figure(
@@ -18,7 +18,7 @@
 
 V ten istý deň zaútočili drony z podobných nákladiakov na ďalšie štyri ruské letecké základne, od Ivanova a Riazane pri Moskve po Amurskú oblasť na Ďalekom východe. Ukrajinská bezpečnostná služba SBU, ktorá akciu pripravovala vyše roka priamo na ruskom území, ju nazvala operáciou Pavučina (ukrajinsky Pavutyna). Bola to jedna z najodvážnejších tajných operácií od čias studenej vojny a zároveň výsledok vojny, v ktorej tajné služby hrajú od prvého dňa takú veľkú úlohu ako azda nikdy predtým.
 
-Aby drony vôbec doleteli k bombardérom tisíce kilometrov od frontu (mapa~@map:pavucina), bolo treba najprv nájsť sklad, založiť firmu, kúpiť nákladiaky a najať šoférov, a to všetko na území štátu, s ktorým je Ukrajina vo vojne. Takú prípravu by poznal každý vyzvedač zo starších kapitol tejto knihy, nové sú len nástroje. Do tejto vojny sa však tajné služby zapojili už dávno predtým, skôr než sa začalo strieľať.
+Aby drony vôbec doleteli k bombardérom tisíce kilometrov od frontu (mapa~@map:pavucina), bolo treba najprv nájsť sklad, založiť firmu, kúpiť nákladiaky a najať šoférov, a to všetko na území štátu, s ktorým je Ukrajina vo vojne. Takú prípravu by poznal každý vyzvedač zo starších kapitol tejto knihy, nové sú len nástroje. Do tejto vojny sa však tajné služby zapojili skôr, než sa začalo strieľať.
 
 #mapa(
   image("../obrazky/ch39/39-01-mapa-pavucina.svg", width: 100%),

@@ -24,7 +24,7 @@ Sü nehľadal vojenské plány ani mená agentov, ale vedomosti, ako vyrobiť le
 
 == Tisíc zrniek piesku?
 
-Ministerstvo štátnej bezpečnosti provincie Ťiang-su, ktoré poslalo Süa do Belgicka, je jednou zo silných, do veľkej miery samostatných pobočiek čínskej tajnej služby. Jej ústredie sídli v pekinskej štvrti Si-jüan a samotné ministerstvo vzniklo v roku 1983 zlúčením zahraničnej rozviedky a kontrarozviedky. Dnes patrí k najväčším a najutajenejším tajným službám sveta, no jeho korene sú staršie: čínska komunistická strana mala vlastnú tajnú službu už v roku 1927, dve desaťročia predtým, ako prevzala moc.
+Ministerstvo štátnej bezpečnosti provincie Ťiang-su, ktoré poslalo Süa do Belgicka, je jednou zo silných, do veľkej miery samostatných pobočiek čínskej tajnej služby. Ústredie služby sídli v pekinskej štvrti Si-jüan a samotné ministerstvo vzniklo v roku 1983 zlúčením zahraničnej rozviedky a kontrarozviedky. Dnes patrí k najväčším a najutajenejším tajným službám sveta, no jeho korene sú staršie: čínska komunistická strana mala vlastnú tajnú službu už v roku 1927, dve desaťročia predtým, ako prevzala moc.
 
 O tom, ako čínske služby pracujú, sa na Západe dlho šírila jednoduchá predstava. Kým Rusi verbujú zradcov a platia im, Číňania vraj posielajú tisíce obyčajných ľudí, študentov, turistov a podnikateľov, a každý z nich prinesie domov len jedno zrnko piesku. Z tisícov zrniek potom doma poskladajú celú pláž. Predstava sa ujala, pretože vysvetľovala, prečo sa čínskych špiónov chytá tak málo, a zároveň robila podozrivým každého Číňana v cudzine.
 
