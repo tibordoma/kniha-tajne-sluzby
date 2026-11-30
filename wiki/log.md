@@ -325,3 +325,4 @@
 - 2026-11-30 štýlová redakcia kap. 38: scéna bez dňa v týždni a bez „nevedeli“, upútavka bez náznaku, jeden komparzista menej, FBIS, JIT a Haag bez holých koncov, refrén beztrestnosti preč, pointy r. 149 a 157 prestavané.
 - 2026-11-30 štýlová redakcia kap. 40 (pointa r. 39, téza r. 120) a kontrola opakovaní naprieč Časťou VI; redakcia Časti VI hotová. Kniha 641 strán, bez varovaní.
 - 2026-11-30 súvislé čítanie Časti VI po redakcii: 7 drobných opráv (dvojité „či“, nejasné „Jej“, slovosled pri obvinení dôstojníkov 74455, opakovanie „falošné zábery“, dvojitá vzťažná veta v scéne kap. 39, „už dávno predtým, skôr“, opakovanie „Ilegál… roky“ v kap. 40). Právna kontrola zmenených viet pri žijúcich ľuďoch bez nálezu.
+- 2026-11-30 návrh kontroly celej knihy: [[kontroly/kniha-plan-kontroly]] (schémy a mapy čiernobielo, prílohy, pramene v texte – kap. 14 – 40 takmer bez citácií, súdržnosť, opakovania, aktuálnosť, sadzba, EPUB). Čaká na rozhodnutie autora.

@@ -1,0 +1,37 @@
+# Kontrola celej knihy – návrh (2026-11-30)
+
+Stav: kniha dopísaná, 641 strán, Časti I – VI skontrolované po častiach. Návrh čaká na rozhodnutie autora.
+
+## Čo je v knihe
+- 40 kapitol + Predhovor a Epilóg; prílohy: Slovník špióna (156 hesiel), Riešenia úloh (6 úloh), Literatúra (53 položiek, `full: true`), Zoznam máp, obrázkov a tabuliek.
+- 17 schém (súbory `chNN-schemy.typ` a schémy v kap. 1, 3), 37 máp (`#mapa`), asi 310 obrázkov, 93 licenčných záznamov v `raw/licencie`.
+- Citácie v texte (okrem odkazov na obrázky): kap. 1: 14, 2: 8, 3: 4, 4: 6, 5: 12, 6: 5, 7: 2, 8: 1, 9 – 13: 1 – 3, **kap. 14 – 40: takmer nula** (výnimky kap. 26: 14, kap. 33 a 40: po 1). Stránky prameňov vo wiki existujú pre kap. 2 – 21, 26, 33 – 35 a 38; pre ostatné sú pramene len na stránkach prípadov a v `raw/`.
+
+## A. Schémy, mapy a farebné prvky na čiernobielej čítačke
+Cieľ: čitateľnosť v odtieňoch sivej (farebný význam sa zachovávať nemusí).
+- Každú schému a mapu vysadiť samostatne, previesť do 16 odtieňov sivej (e-ink) vo veľkosti 6-palcovej čítačky a pozrieť: text na farebnej ploche, čiary a plochy rozlíšené len farbou, legenda len farbou, tenké svetlé čiary, malé písmo.
+- Oprava: tmavšie výplne, šrafy alebo prerušované čiary namiesto farby, popisy priamo pri objekte namiesto farebnej legendy, väčšie písmo.
+- Popri tom: hlavičky tabuliek (biely text na farbe palety), farebné rámčeky, nadpisy rámčekov v sivej.
+
+## B. Prílohy
+- Slovník: duplicity, odkazové heslá vedú na existujúce heslo, abecedné radenie podľa slovenských pravidiel (ch, diakritika), definícia v slovníku zodpovedá textu, heslá bez použitia.
+- Riešenia úloh: každá úloha má riešenie, odkazy na strany oboma smermi.
+- Literatúra: úplnosť a jednotnosť záznamov, funkčné adresy.
+- Zoznamy obrázkov a máp: každá stiahnutá fotografia má licenčný záznam a správny údaj o autorovi a licencii v popise; AI ilustrácie majú dovetok.
+- Predhovor: sľubuje to, čo kniha naozaj obsahuje (po prestavbe Časti VI).
+
+## C. Pramene v texte a v Literatúre (najväčšia úloha)
+- Pravidlo podľa etalónov: citovať tam, kde text priamo cituje alebo sa opiera o konkrétny dokument, sporné číslo či výrok (správa komisie, rozsudok, odtajnený dokument, kniha, novinárske vyšetrovanie). Nie pri všeobecne známych faktoch. Najviac 1 – 2 citácie v odseku, väčšina odsekov bez citácie; orientačne 5 – 12 na kapitolu.
+- Wikipédia sa necituje; pri každej citácii treba nájsť a overiť pôvodný prameň (existencia, údaje, že tvrdenie naozaj obsahuje).
+- Odhad: kap. 9 – 40 asi 200 nových záznamov v `literatura.bib`. Postup po častiach (najprv tam, kde sú stránky prameňov vo wiki), záznamy aj do `wiki/pramene/`.
+
+## D. Ďalšie kontroly celej knihy
+1. **Súdržnosť naprieč knihou:** krížové odkazy („v kapitole 30“, „v štrnástej kapitole“), tie isté osoby, dátumy a čísla v rôznych kapitolách (napr. Krasikov 17/32, Vrbětice 30/32/38/39, Venona 14/33/40), prepis mien.
+2. **Opakovania naprieč celou knihou:** tá istá anekdota alebo citát dvakrát, opakované morálky a formulky (drift 12).
+3. **Aktuálnosť:** zoznam viet „k uzávierke“, „dodnes“, „zatiaľ“, „v roku 2026“ na poslednú kontrolu pred vydaním.
+4. **Sadzba celej knihy** (až na konci, po všetkých zmenách): delenie mien, vdovy a siroty, obrázky ďaleko od odkazu, rámčeky cez stranu.
+5. **EPUB** (ak sa bude robiť): alternatívne texty obrázkov, tabuľky na malej obrazovke, spôsob prevodu.
+6. Voliteľne **register mien**.
+
+## Navrhované poradie
+A (schémy a mapy) → B (prílohy) → D1 – D2 (súdržnosť, opakovania) → C (pramene, po častiach) → D3 – D5 (aktuálnosť, sadzba, EPUB) na úplný koniec.
