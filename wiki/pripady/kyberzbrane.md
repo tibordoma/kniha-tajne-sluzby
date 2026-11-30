@@ -12,3 +12,8 @@ Pramene: wiki-en-Stuxnet, Natanz_Nuclear_Facility, December_2015_Ukraine_power_g
 - Kataster SR: útok zistený v nedeľu 5. 1. 2025 o 8.50, ransomvér, všetky systémy odstavené, ministerstvo vnútra – rozsiahly útok zo zahraničia, polícia vyšetruje; Celler – nijaký právny vzťah ani vlastníctvo nezasiahnuté; postupná obnova; ukrajinské veľvyslanectvo odmietlo obvinenia politikov; páchatelia neznámi (stopy zo štyroch krajín); NBÚ medzi najväčšie incidenty 2025.
 - Zero Days (Gibney 2016, Berlinale); Zero Day (Netflix 20. 2. 2025, De Niro – George Mullen, komisia).
 Kapitola: [[kapitoly/kap-37-kyberzbrane]]
+
+
+## Oprava po kontrole Časti VI (2026-11-30)
+- Limit troch nákaz platil pre kópiu na USB kľúči (po treťom nakazenom počítači sa z kľúča vymazala), nie pre každý napadnutý počítač (Symantec, W32.Stuxnet Dossier).
+- Stuxnet skrýval upravené bloky len pri čítaní cez napadnutý počítač; z čistého počítača by ich technik videl.
