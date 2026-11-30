@@ -4,11 +4,21 @@ Trasa helikoptér zjednodušená (let asi 90 minút, nízko cez hornatý terén)
 bin Laden, Battle of Tora Bora, Camp Chapman attack). Polohy približné."""
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
-from mapy import Mapa, CERVENA, TMAVA, KOREN
+from shapely.geometry import box
+from shapely.ops import linemerge
+from mapy import Mapa, CERVENA, TMAVA, KOREN, SUS, krajiny
 
 m = Mapa("+proj=lcc +lat_1=30 +lat_2=37 +lat_0=33.5 +lon_0=70 +datum=WGS84", (62.5, 29.5, 76.5, 37.6), velkost=(16, 11))
 m.podklad(zvyraznit=("PAK",))
 m.rieky(["Indus"])
+# Kašmír: línia kontroly (hranica PAK – IND severne od 32,5° s. š.) prerušovane, ako sporné územie
+k = krajiny()
+spol = linemerge(k["PAK"].buffer(0).boundary.intersection(k["IND"].buffer(0).boundary)).intersection(box(70, 32.5, 80, 40))
+for ln in getattr(spol, "geoms", [spol]):
+    xs, ys = zip(*[m.p(*q) for q in ln.coords])
+    m.ax.plot(xs, ys, color=SUS, linewidth=2.2, zorder=4)
+    m.ax.plot(xs, ys, color=TMAVA, linewidth=0.9, linestyle=(0, (3, 2)), zorder=4)
+m.nazov(75.3, 35.55, "Kašmír\n(sporné územie)", velkost=7, farba="#8C857A")
 m.trasa([(70.45, 34.43), (73.242, 34.169)], farba=CERVENA, sirka=1.4, styl=(0, (4, 2.5)), sipka=True)
 m.bod(73.242, 34.169, "Abbottábád\n(2. 5. 2011)", dx=-4, dy=17, ha="right", velky=True, tucne=True)
 m.bod(73.06, 33.69, "Islamabad", dx=8, dy=-6)
