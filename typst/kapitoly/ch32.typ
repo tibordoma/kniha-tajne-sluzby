@@ -99,7 +99,7 @@ V marci 2022, niekoľko týždňov po začiatku ruskej invázie na Ukrajinu, zad
 
 == Služba, ktorá patrí štátu
 
-Slovenská informačná služba (obrázok~@fig:sis) sa po roku 1998 vrátila k nenápadnej práci, no pokojná nebola nikdy dlho. Od roku 2016 sa v jej čele vystriedalo päť ľudí a viaceré výmeny sprevádzali politické spory. Riaditeľa Vladimíra Pčolinského, ktorého vymenovali v apríli 2020, zadržala o necelý rok neskôr Národná kriminálna agentúra pre podozrenie z korupcie a on sa funkcie vzdal. Špecializovaný trestný súd ho v júni 2025 oslobodil, rozsudok však nie je právoplatný, pretože prokurátor sa odvolal. Jeho nástupca Michal Aláč viedol službu do augusta 2023. Nového riaditeľa Pavla Gašpara, syna bývalého policajného prezidenta, navrhla vláda vo februári 2024, no prezidentka Zuzana Čaputová ho odmietla vymenovať. Do funkcie ho vymenoval až jej nástupca Peter Pellegrini v auguste 2024.
+Od roku 2016 sa v čele Slovenskej informačnej služby (obrázok~@fig:sis) vystriedali viacerí riaditelia a mnohé výmeny sprevádzali politické spory. Riaditeľa Vladimíra Pčolinského, ktorého vymenovali v apríli 2020, zadržala o necelý rok neskôr Národná kriminálna agentúra pre podozrenie z korupcie a Pčolinský sa funkcie vzdal. Špecializovaný trestný súd ho v júni 2025 oslobodil, rozsudok však nie je právoplatný, pretože sa prokurátor odvolal. Jeho nástupca Michal Aláč viedol službu do augusta 2023. Nového riaditeľa Pavla Gašpara, syna bývalého policajného prezidenta, navrhla vláda vo februári 2024, no prezidentka Zuzana Čaputová ho do konca svojho obdobia nevymenovala a rozhodnutie nechala na nástupcu. Gašpar medzitým viedol službu ako námestník. Za riaditeľa ho vymenoval až Peter Pellegrini v auguste 2024.
 
 #figure(
   placement: auto,
@@ -107,22 +107,22 @@ Slovenská informačná služba (obrázok~@fig:sis) sa po roku 1998 vrátila k n
   caption: [Sídlo Slovenskej informačnej služby na Vajnorskej ulici v Bratislave. Foto: Wizzard, CC~BY-SA~4.0],
 ) <fig:sis>
 
-Riaditeľa tajnej služby navrhuje vláda, a tak je služba vždy blízko politike. Nemusí robiť nič zlé, no je v pokušení, ktorému Lexova SIS v 90. rokoch neodolala: pomáhať tým, ktorí sú pri moci, a tým, ktorí sú v opozícii, škodiť. Proti tomu stoja kontrola parlamentu, súdy, ktoré povoľujú odpočúvanie, a novinári. Gorila aj Vietnamec ukázali, že všetky tri poistky fungujú len vtedy, keď ich niekto naozaj použije.
+Riaditeľa tajnej služby navrhuje vláda, a tak je služba vždy blízko politike. Nemusí robiť nič zlé, no je v pokušení, ktorému Lexova SIS v 90. rokoch podľa Mitrovej správy z roku 1999 neodolala: pomáhať tým, ktorí sú pri moci, a ich súperom škodiť. Proti tomu stoja kontrola parlamentu, súdy, ktoré povoľujú odpočúvanie, a novinári. Gorila aj únos z Tiergartenu ukázali, že všetky tri poistky fungujú len vtedy, keď ich niekto naozaj použije.
 
-Odpočúvať jeden byt na Vazovovej ulici je pritom remeslo, ktoré by poznal aj Lev Termen. V čase, keď SIS prepisovala rozhovory zo susedného bytu, počúvali najväčšie tajné služby sveta telefóny, satelity a internetové káble celých kontinentov, a ľudia o tom nevedeli. Dozvedeli sa to v júni 2013, keď bývalý zmluvný pracovník americkej Národnej bezpečnostnej agentúry Edward Snowden odovzdal novinárom v hongkonskom hoteli tisíce tajných dokumentov.
+Odpočúvať jeden byt na Vazovovej ulici je pritom remeslo, ktoré by poznal aj Lev Termen. V čase, keď SIS prepisovala rozhovory zo susedného bytu, počúvali najväčšie tajné služby sveta telefóny, satelitné spojenia a internetové káble celých kontinentov a ľudia o tom nevedeli. Dozvedeli sa to v júni 2013, keď bývalý zmluvný pracovník americkej Národnej bezpečnostnej agentúry Edward Snowden odovzdal novinárom v hongkonskom hoteli tisíce tajných dokumentov.
 
 #na-cestach[
   Vazovova ulica leží v bratislavskom Starom Meste neďaleko Námestia slobody. V Berlíne sa dá z okolia hotelov v štvrti Tiergarten, kde v roku 2017 uniesli Trinh Xuan Thanha, prejsť pešo do parku Kleiner Tiergarten v susednej štvrti Moabit, kde o dva roky neskôr zastrelili Zelimchana Changošviliho.
 ]
 
 #na-zamyslenie[
-  Spis Gorila mohol byť pravdivý a predsa nepoužiteľný, pretože ho súd nikdy neuznal za dôkaz a odpočúvanie bolo podľa súdu v Štrasburgu nezákonné. Je lepšie, keď sa spravodajská informácia o korupcii dostane na verejnosť aj za cenu porušenia zákona, alebo keď zostane v trezore, kde nikomu neublíži, ale ani nepomôže? A kto má rozhodnúť, čo sa z trezoru tajnej služby dostane von?
+  Spis Gorila mohol byť pravdivý, a predsa nepoužiteľný, pretože ho súd nikdy neuznal za dôkaz a odpočúvanie bolo podľa súdu v Štrasburgu nezákonné. Je lepšie, keď sa spravodajská informácia o korupcii dostane na verejnosť aj za cenu porušenia zákona alebo keď zostane v trezore, kde nikomu neublíži, ale ani nepomôže? A kto má rozhodnúť, čo sa z trezoru tajnej služby dostane von?
 ]
 
 #zhrnutie[
   - Akciou *Gorila* odpočúvala SIS v rokoch 2005 a 2006 byt na Vazovovej ulici v Bratislave. Spis s prepismi rozhovorov o províziách unikol v decembri 2011 a vyvolal protesty. Obvinenia, ktoré polícia vzniesla v rokoch 2020 až 2024, prokuratúra v septembri 2024 zrušila, skutky sa premlčali a Európsky súd pre ľudské práva uznal odpočúvanie za porušenie práva na súkromie.
   - Vietnamca *Trinh Xuan Thanha* uniesla 23. júla 2017 v Berlíne vietnamská tajná služba. Podľa berlínskeho súdu ho 26. júla odviezli z Bratislavy do Moskvy slovenským vládnym lietadlom, ktoré si požičala vietnamská delegácia. Na Slovensku za to nikoho neodsúdili.
-  - Slovensko v roku 2020 vyhostilo troch ruských diplomatov pre vízum, na ktoré pricestoval vrah z berlínskeho *Kleiner Tiergarten*, a v roku 2022 tridsaťosem ďalších.
-  - *Bohuš Garbár* dostal v roku 2023 podmienku za špionáž pre ruskú vojenskú rozviedku GRU.
+  - Slovensko v roku 2020 vyhostilo troch ruských diplomatov pre vízum, na ktoré pricestoval vrah z berlínskeho parku *Kleiner Tiergarten*, a v roku 2022 tridsaťosem ďalších.
+  - *Bohuš Garbár* dostal v roku 2023 podmienečný trest za špionáž pre ruskú vojenskú rozviedku GRU.
   - SIS sa v rokoch 2016 – 2024 dostala do politických sporov; jej bývalého riaditeľa súd v roku 2025 neprávoplatne oslobodil spod obžaloby z korupcie.
 ]
