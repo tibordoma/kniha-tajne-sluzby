@@ -21,3 +21,4 @@ Obrázky: 33-01 UKUSA, 33-02 Menwith Hill, 33-03 Folsom St, 33-04 Snowden, 33-05
 Most von: 11. september – služby mali stopy a nespojili ich; hľadanie bin Ládina, dom za múrom v Pakistane. Kap. 34 nemá opakovať vetu mosta.
 Pozor pre kap. 34: o 11. septembri sa v kap. 33 hovorí len ako o dôvode programov (Patriot Act, odpočúvanie bez súdu); zlyhanie pred útokom ponechané na kap. 34.
 Verdikt: čaká na autora.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-33]] (hlas sprievodcu, menej kroniky).

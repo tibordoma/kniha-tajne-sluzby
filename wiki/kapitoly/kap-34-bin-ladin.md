@@ -19,3 +19,4 @@ Podkapitoly (7): Systém blikal načerveno (+ Medzitým Atta v Prahe) · Tora Bo
 Most von → kap. 35: Google v januári 2010 (dva týždne po Chóste) oznámil útok hackerov zo stôp vedúcich do Číny. Kap. 35 nemá túto vetu opakovať; Aurora môže rozviesť.
 Obrázky: 34-01 mapa (nastroje/mapa_ch34_afpak.py), 34-02 PDB, 34-03 Situation Room, 34-04 letecký záber CIA, 34-05 dom 4. 5. 2011, AI 34-10 a 34-11 s poznámkami.
 Verdikt: čaká na autora.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-34]] (hlas sprievodcu, menej kroniky).

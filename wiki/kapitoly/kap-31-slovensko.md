@@ -19,3 +19,4 @@ AI (2026-11-28): 31-10 Hainburg (Gendarmerie, auto, žandár s baterkou – over
 **Stav súdu k 28. 11. 2026:** senát Mestského súdu Bratislava I (október 2025), pojednávanie neurčené; SME 8/2026: Lexa pred súdom nestál. Pred vydaním overiť znova.
 **Most von:** Gorila (únik v decembri 2011, záznamy SIS 2005 – 2006) → kap. 32.
 **Nemenovaní:** príslušníci SIS okrem Lexu, Svěchotu, Fegyveresa; údajní vykonávatelia vraždy Remiáša; autor listu z Győru.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-31]] (hlas sprievodcu, menej kroniky).

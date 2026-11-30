@@ -21,3 +21,4 @@ Most von → kap. 36: najcennejšie sú spisy o ľuďoch; telefón vo vrecku je 
 Obrázky: 35-01 mapa (nastroje/mapa_ch35_balon.py), 35-02 balón z U-2, 35-03 vyťahovanie obalu (námorníctvo), 35-04 plagát FBI 61398, AI 35-10 a 35-11.
 Pozor: o stanici v Bratislave nemáme slovenské oficiálne zistenia – v texte len ako tvrdenie Safeguard Defenders. Český prípad z januára 2026 (zadržaný podozrivý) nepoužitý – len obvinenie.
 Verdikt: čaká na autora.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-35]] (hlas sprievodcu, menej kroniky).

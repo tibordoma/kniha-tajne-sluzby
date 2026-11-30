@@ -18,3 +18,4 @@ Podkapitoly: Odkaz, na ktorý neklikol (karta Pegasus) · Bez jediného kliknuti
 Most von → kap. 37: Stuxnet – centrifúgy, operátori videli, že je všetko v poriadku. Kap. 37 túto vetu neopakovať.
 Fotky od autora: File:Ahmed Mansoor Al Shehhi EFF.png (36-01), File:Stingray.png (36-02).
 Verdikt: čaká na autora.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-36]] (hlas sprievodcu, menej kroniky).

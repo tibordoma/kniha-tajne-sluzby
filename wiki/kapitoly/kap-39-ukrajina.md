@@ -20,3 +20,4 @@ Mapa 39-01 (mapa_ch39_pavucina.py); v nastroje/mapy.py sa odteraz Krym kreslí a
 Most von → kap. 40: drony, ktoré pri strate spojenia hľadali cieľ samy (AI trénovaná v Poltave) – umelá inteligencia v tajných operáciách. Kap. 40 neopakovať.
 Na overenie pri kontrole časti: WaPo 8/2022 o 5. oddelení FSB (článok sa nepodarilo prečítať); Patruševov citát „nová šľachta“; McCallumov citát (10/2024); falošné video „s hercami a mŕtvolami“ (3. 2. 2022); vrtuľníky z Bieloruska; Poltavské múzeum (Tu-160, Tu-95, Tu-22M3); Zelenského čísla o vlastizrade (7/2022).
 Verdikt: čaká na autora.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-39]] (hlas sprievodcu, menej kroniky).

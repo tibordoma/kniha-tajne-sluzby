@@ -70,3 +70,7 @@ Podklad: [[kontroly/styl-porovnanie-2026-11-30]]. Rozhodnutie autora: kap. 31 a 
 | 38 | scéna | koniec večernými správami ruských televízií |
 | 38 | Haag, Salisbury | beztrestnosť len vo vedľajšej vete, koniec zistením súdu / zmenou priezviska |
 | 38 | záver | dvojitý aforizmus nahradený konkrétnym obrazom (tiene, pečiatky, falošné zábery) |
+| 40 | r. 39, 120 | pointa a téza zapojené do vety |
+
+## Stav (2026-11-30)
+Redakcia kap. 31 – 40 hotová podľa listov. Kontrola opakovaní naprieč kapitolami: odstránené nové opakovania „nahlas“ (32, 39) a „dodnes“ (31, 32). Tabuľky 31.1, 32.1, 39.1. Do styl.typ pridané Slovensk, Berlín, WannaCry (bez delenia). Kniha 641 strán, bez varovaní. Celé súvislé čítanie Časti VI a právna kontrola zmenených viet zatiaľ nevykonané.

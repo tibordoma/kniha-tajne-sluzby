@@ -19,3 +19,4 @@ Podkapitoly: Muž, ktorý pozeral videá (AI 38-10, karta osobnosti Higgins s fo
 Most von → kap. 39: na prelome 2021/22 videá vlakov s technikou na TikToku, dobrovoľníci geolokovali; tentoraz ich sledovali aj najväčšie služby a čoskoro mali povedať nahlas, čo vyčítali. Kap. 39 neopakovať.
 Na overenie pri kontrole časti: BBC Monitoring 1939; ICC 2017 (Líbya, sedem videí); Berkeleyský protokol 2020; videá vlakov na TikToku 2021/22; tvrdenie o FSB a zdrojoch pasových databáz (podľa Bellingcatu citujúceho ruské médiá).
 Verdikt: čaká na autora.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-38]] (hlas sprievodcu, menej kroniky).
