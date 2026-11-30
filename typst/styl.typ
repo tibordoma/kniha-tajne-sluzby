@@ -373,11 +373,13 @@
 )
 #let _kluc-sk(slovo) = {
   let z = lower(slovo).clusters()
+  let o = slovo.clusters()
   let out = ""
   let i = 0
   while i < z.len() {
     let c = z.at(i)
-    if c == "c" and i + 1 < z.len() and z.at(i + 1) == "h" { c = "ch"; i += 1 }
+    // „ch“ je samostatné písmeno, nie však v skratke (GCHQ)
+    if c == "c" and i + 1 < z.len() and z.at(i + 1) == "h" and not (o.at(i) == "C" and o.at(i + 1) == "H") { c = "ch"; i += 1 }
     let c = _zaklad.at(c, default: c)
     let k = _poradie.position(x => x == c)
     out += if k == none { "99" } else if k < 10 { "0" + str(k) } else { str(k) }
