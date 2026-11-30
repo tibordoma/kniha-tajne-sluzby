@@ -37,3 +37,11 @@ Podklad: [[kontroly/styl-porovnanie-2026-11-30]]. Rozhodnutie autora: kap. 31 a 
 ## Zoznam použitých ťahov (vypĺňa sa pri redakcii)
 | Kap. | Miesto | Ťah (obraz, otázka, typ konca, výhrada) |
 |---|---|---|
+| 31 | scéna | vstup anonymným telefonátom, dátum vnútri vety |
+| 31 | r. 20 | sprievodca „pochopíme, len ak sa vrátime“ (jediné „my“ navigácie v kapitole) |
+| 31 | dokument z 26. 5. 1995 | hodnota prameňa: ako dôkaz neobstojí, ako opis „prvá z troch ciest“ |
+| 31 | Dodávka vo Svätom Jure | výhrada k prameňu s motívom (verziu obžaloby nikto nemusel vyvracať – amnestia, súd) + rozpor kufor/sedadlo ako postreh |
+| 31 | Svěchota | kruh 1968 – 1999 (priznanie), koniec „priznanie sa pred súd už nedostalo“ |
+| 31 | r. 143 | irónia: tajomstvá z roku 1995 brzdia aj súd; jediný koniec s beztrestnosťou |
+| 31 | záver | úvaha: zlyhali poistky, pravdu udržali jednotlivci (výpočet štyroch) |
+| 31 | tabuľka | Tridsať rokov bez rozsudku |
