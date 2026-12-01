@@ -331,3 +331,4 @@
 - 2026-11-30 kontrola D1 – D2: krížové odkazy a fakty naprieč knihou bez rozporov, prepis mien jednotný; doslovné opakovania v kap. 10, 26, 28, 33, 38 prepísané. Kniha 641 strán.
 - 2026-11-30 kontrola C (pramene), ukážka kap. 14: 9 citácií v texte, 10 nových záznamov v literatura.bib, overenie v [[pramene/kap14-citacie]].
 - 2026-12-01 Rozhodnutie autora: podoba citácií z ukážky kap. 14 schválená; odkaz na Rhodesa v texte vypustený.
+- 2026-12-01 | Pramene C | kap. 21: 4 citácie (hellman1962, macdonald2001, singh2010, forsyth2015) → [[pramene/kap21-citacie]]; Časť IV hotová.
