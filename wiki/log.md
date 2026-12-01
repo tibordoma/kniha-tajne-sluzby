@@ -330,3 +330,4 @@
 - 2026-11-30 kontrola B (prílohy): slovník (radenie GCHQ, odkazové heslo), riešenia úloh overené, licencie a popisy obrázkov úplné, tri popisy AI scén z legiend, predhovor zladený s hotovou knihou (40 kapitol, epilóg, pramene).
 - 2026-11-30 kontrola D1 – D2: krížové odkazy a fakty naprieč knihou bez rozporov, prepis mien jednotný; doslovné opakovania v kap. 10, 26, 28, 33, 38 prepísané. Kniha 641 strán.
 - 2026-11-30 kontrola C (pramene), ukážka kap. 14: 9 citácií v texte, 10 nových záznamov v literatura.bib, overenie v [[pramene/kap14-citacie]].
+- 2026-12-01 Rozhodnutie autora: podoba citácií z ukážky kap. 14 schválená; odkaz na Rhodesa v texte vypustený.

@@ -10,5 +10,5 @@ Overenie: tvrdenie v texte ↔ prameň, ako ho uvádza uložený článok Wikip�
 | haynes1999 | menej ako 3 000 depeší, podiely podľa rokov | wiki-en-Venona_project (Haynes – Klehr, s. 55) |
 | haynes2009 | Vasiljevove poznámky, Ethel ako pomocníčka | Haynes v HNN; Yale UP 2009 |
 | roberts2001 | Greenglass priznal krivú výpoveď | wiki-en-Ethel_Rosenberg; Open Library (Random House 2001) |
-| rhodes1995 | odhad „asi o dva roky“ | len nepriamo (prehľady Dark Sun); slabšie overené |
+| rhodes1995 | (odkaz v texte vypustený na pokyn autora, kniha ostáva v Literatúre) | – |
 Necitované v texte, len v Literatúre: benson1996.
