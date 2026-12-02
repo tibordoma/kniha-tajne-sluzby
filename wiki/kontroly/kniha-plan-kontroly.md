@@ -66,3 +66,15 @@ Kniha 647 strán, bez varovaní.
 
 ## Výsledok D3 (2026-12-02)
 Zoznam viet na overenie tesne pred vydaním: [[kontroly/aktualnost-pred-vydanim]] (jednotný dátum uzávierky, 13 bežiacich konaní, 15 stavov vecí, technológie, úmrtia, miesta). Opravené hneď: kap. 27 – U-2 „lieta dodnes“ → „od roku 2024 ho letectvo postupne vyraďuje“.
+
+## Výsledok D4 – sadzba (2026-12-02)
+Automatická kontrola PDF (pdfplumber, pypdf) a vizuálna kontrola sporných strán.
+- Pretečenie riadkov za okraj: žiadne. Vdovy a siroty: žiadne (typst ich drží sám; dva nálezy boli nadpis a titulná strana).
+- Delenie vlastných mien: do zoznamu bez delenia v `styl.typ` pridané Stuartov, Ľudovít, Charles, Napole(on), Churchill, Montagu, Smolianoff, Christopher, Plewman, Gabčík, Rochefort, Winston (delil sa cez stranu), Bartolomej, Göttingen, Zygalsk, Nemc (typst delil „Ne-mcami“). Ostáva delenie bežných slov a miestnych názvov (Petro-hrade, Lon-dýne), čo slovenská sadzba pripúšťa.
+- Str. 79: osamelý riadok medzi obrázkom a mapou – obrázok Ulmu presunutý za nasledujúci odsek; str. 79 je teraz mapa a obrázok s niekoľkými riadkami.
+- Úvodné mapy kap. 18, 20, 31 boli pevné bloky, ktoré nechávali na strane s úvodnou AI ilustráciou dve tretiny prázdne – dostali `placement: auto`.
+- Mapy, na ktoré text odkazoval až o 3 – 7 strán neskôr: odkaz doplnený do úvodu kap. 5, 23, 31, 34.
+- Rámčeky, ktoré sa nezmestili a nechávali 30 – 40 % strany prázdnej, umiestnené ako plávajúce (`place(auto, float: true)`): Medzitým u nás v kap. 29, Ako to funguje a karta Higginsa v kap. 38, Ako to funguje v kap. 24, Vyskúšajte si 5.1.
+- Pokus o plávajúcu schému Enigmy (kap. 9) spôsobil, že dokument nekonvergoval (nestabilné čísla strán) – vrátené.
+- Ostáva (prijateľné): rámček Zhrnutie na novej strane na konci šiestich kapitol (str. 27, 162, 327, 365, 454, 567), medzera asi 30 % na str. 133 (karta Enigmy a schéma) a 390.
+Kniha 645 strán, bez varovaní.

@@ -17,7 +17,7 @@
 
 Jazdec sa v skutočnosti volal John André a bol šéfom britského spravodajstva v Severnej Amerike. Generál, ktorého rukopis mal v pančuchách, bol Benedict Arnold, hrdina americkej revolúcie, ktorý sa rozhodol pevnosť predať Britom za dvadsaťtisíc libier. Keby milicionári vzali koňa a hodinky, Briti by mohli o pár dní ovládnuť rieku Hudson a odrezať Novú Angliu od ostatných štátov. Takto sa z Andrého stal zajatec a meno Benedict Arnold sa v Amerike stalo synonymom zradcu.
 
-K náhode pri Tarrytowne sa ešte vrátime, táto kapitola však rozpráva predovšetkým o tom, ako sa v storočí revolúcií z vyzvedania stalo remeslo. Začneme pri mladom učiteľovi, ktorý sa dobrovoľne vydal za nepriateľské línie bez akejkoľvek prípravy. Potom sa pozrieme na sieť farmárov, obchodníkov a lodníkov z Long Islandu, ktorí si posielali správy medzi riadkami nevinných listov, a na atrament, ktorý sa nedal vidieť (mapa~@map:newyork). Vrátime sa k Arnoldovi a Andrému a napokon prejdeme cez oceán k Napoleonovi, k pašerákovi z Bádenska, o ktorom sa dodnes rozpráva, že jediným klamstvom pripravil Rakúsko o celú armádu. Uvidíme, že skutočnosť bola zložitejšia.
+K náhode pri Tarrytowne (mapa~@map:newyork) sa ešte vrátime, táto kapitola však rozpráva predovšetkým o tom, ako sa v storočí revolúcií z vyzvedania stalo remeslo. Začneme pri mladom učiteľovi, ktorý sa dobrovoľne vydal za nepriateľské línie bez akejkoľvek prípravy. Potom sa pozrieme na sieť farmárov, obchodníkov a lodníkov z Long Islandu, ktorí si posielali správy medzi riadkami nevinných listov, a na atrament, ktorý sa nedal vidieť (mapa~@map:newyork). Vrátime sa k Arnoldovi a Andrému a napokon prejdeme cez oceán k Napoleonovi, k pašerákovi z Bádenska, o ktorom sa dodnes rozpráva, že jediným klamstvom pripravil Rakúsko o celú armádu. Uvidíme, že skutočnosť bola zložitejšia.
 
 #mapa(
   image("../obrazky/ch05/05-01-mapa-new-york.svg", width: 100%),
@@ -113,7 +113,8 @@ Washington teda nežiadal len neviditeľné písmo. Žiadal, aby list, na ktorom
 
 #do-slovnika("sympatetický atrament")[neviditeľný atrament, ktorý sa zviditeľní až po natretí druhou, „spriaznenou“ látkou; v širšom zmysle akýkoľvek neviditeľný atrament.]
 
-#vyskusajte-si[
+#place(auto, float: true, clearance: 1.2em)[
+  #vyskusajte-si[
   Táto správa je napísaná v štýle Culperovho krúžku. Mená a miesta sú nahradené číslami z Tallmadgeovej kódovej knihy, ostatné slová Tallmadgeovou zámennou abecedou. V hornom riadku tabuľky je písmeno správy, v dolnom písmeno, ktoré ho nahrádza. Pri lúštení teda hľadajte písmeno šifry v dolnom riadku a prečítajte písmeno nad ním. Čísla: 711 – Washington, 724 – Austin Roe, 727 – New York, 729 – Setauket, 734 – Rhode Island.
 
   #align(center, text(size: 0.9em, tracking: 0.04em, table(
@@ -127,6 +128,7 @@ Washington teda nežiadal len neviditeľné písmo. Žiadal, aby list, na ktorom
   A pokus na záver: napíšte na biely papier niekoľko slov citrónovou šťavou, nechajte ich uschnúť a potom papier opatrne zohrejte nad žiarovkou alebo žehličkou (nie nad otvoreným ohňom). Čo sa stane a prečo?
 ][
   Písmeno F je v dolnom riadku pod B, L pod R, C pod I a V pod T, takže FLCVC je BRITI. Rovnako GBSUVEDW je CHYSTAJU, WVQO je UTOK a PE je NA. Správa pre Washingtona (711) znie *BRITI CHYSTAJU UTOK NA RHODE ISLAND* (734), teda presne to, čo Townsend zistil v júli 1780 o francúzskom vojsku v Newporte. Tallmadgeova abeceda je jednoduchá zámena, akú by prelomila frekvenčná analýza z druhej kapitoly. Chránilo ju len to, že bola krátka, mala ju v rukách hŕstka ľudí a správy sa písali neviditeľným atramentom. Pri pokuse sa písmo po chvíli zahrievania objaví ako hnedé, pretože cukry a kyseliny z citróna sa pri teple rozkladajú a hnednú skôr než papier okolo nich. Presne tak, ako to v roku 1780 mohol urobiť ktorýkoľvek britský dôstojník, a preto Washington uprednostňoval Jayov atrament, ktorý teplo nevyvolalo.
+]
 ]
 
 == Cena za West Point
@@ -187,12 +189,6 @@ Klam bol v tejto vojne rovnako dôležitý ako správy, a to platilo aj o druhej
 V lete 1805 stálo v táboroch pri Boulogne na pobreží Lamanšského prielivu dvestotisíc francúzskych vojakov, ktorí mali preplávať do Anglicka. Rakúsko, Rusko a Británia sa však spojili proti Napoleonovi a cisár musel svoje plány zmeniť. Koncom augusta otočil celú armádu na východ. Rakúsky generál Karl Mack, ktorý mal skutočné velenie nad armádou v Bavorsku, čakal Francúzov z tej strany, odkiaľ prichádzali v minulých vojnách, zo západu cez priesmyky Schwarzwaldu, a so zhruba sedemdesiattisíc mužmi sa usadil pri meste Ulm na Dunaji. Napoleonova jazda mu v Schwarzwalde ukazovala presne to, čo čakal, a hlavné francúzske zbory ho zatiaľ rýchlymi pochodmi obchádzali zo severu (mapa~@map:1805). Keď sa to Mack dozvedel, mohol ešte ustúpiť na juh, no rozhodol sa brániť v Ulme. Dvadsiateho októbra kapituloval. Pred Napoleonom, ktorý stál na svahu pod Michelsbergom nad mestom, celých päť hodín pochodovali rakúske pluky a skladali zbrane (obrázok~@fig:ulm). Mack prišiel ako prvý, podal cisárovi svoj meč a podľa svedkov povedal: „Tu je nešťastný Mack.“ Napoleon zajal väčšinu rakúskej armády bez veľkej bitky.
 
 
-#figure(
-  placement: auto,
-  image("../obrazky/ch05/05-05-kapitulacia-ulmu.jpg", width: 100%),
-  caption: [Kapitulácia Ulmu 20. októbra 1805. Napoleon (vľavo) prijíma rakúskych generálov, v pozadí mesto Ulm a pochodujúce rakúske pluky. Obraz Charlesa Thévenina, Versailles, voľné dielo],
-) <fig:ulm>
-
 #mapa(
   image("../obrazky/ch05/05-09-mapa-1805.svg", width: 100%),
   [Ťaženie roku 1805: Napoleonova armáda z táborov pri Boulogne obkľúčila Mackovu armádu pri Ulme, obsadila Viedeň a po víťazstve pri Slavkove uzavrela mier v Prešporku. Podklad: Natural Earth, voľné dielo],
@@ -200,6 +196,12 @@ V lete 1805 stálo v táboroch pri Boulogne na pobreží Lamanšského prielivu 
 ) <map:1805>
 
 Prečo Mack zostal v Ulme, keď mohol ešte niekoľko dní ustupovať na juh? Na túto otázku má populárna literatúra pohotovú odpoveď a volá sa Karl Ludwig Schulmeister. Narodil sa v roku 1770 v Neufreistette v Bádensku, na pravom brehu Rýna neďaleko Štrasburgu, ako syn luteránskeho farára. Bol pisárom, obchodníkom so železom a v 90. rokoch, keď revolúcia rozvrátila hranice, sa stal pašerákom. Postupne viedol celú sieť, ktorá prevážala tovar cez Rýn tam a späť, a s tovarom prevážala aj správy. Podľa príbehu, ktorý sa opakuje v knihách aj v televíznom seriáli, sa pred Ulmom vydával za uhorského šľachtica, získal si Mackovu dôveru a presvedčil ho, že vo Francúzsku vypukla vzbura, Angličania sa vylodili pri Boulogne a Napoleon sa bude musieť stiahnuť. Na podporu svojich slov mu vraj priniesol aj falošné výtlačky parížskych novín. Mack uveril, zostal v Ulme a čakal, kým Francúzi odtiahnu. Zo Schulmeistera sa stal Napoleonov „hlavný špión“.
+
+#figure(
+  placement: auto,
+  image("../obrazky/ch05/05-05-kapitulacia-ulmu.jpg", width: 100%),
+  caption: [Kapitulácia Ulmu 20. októbra 1805. Napoleon (vľavo) prijíma rakúskych generálov, v pozadí mesto Ulm a pochodujúce rakúske pluky. Obraz Charlesa Thévenina, Versailles, voľné dielo],
+) <fig:ulm>
 
 #figure(
   placement: auto,

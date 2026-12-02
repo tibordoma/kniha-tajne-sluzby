@@ -17,7 +17,7 @@
 
 Prijímač, ktorý ju mal varovať pred sledovaním, jej nepomohol, pretože tím KGB na ňu pri moste čakal. Agent „Trigon“ bol už vyše troch týždňov mŕtvy. CIA sa o tom nedozvedela, a tak KGB mohla pri schránke počkať, kto k nej príde. Petersonovú odviezli na Lubianku, vypočúvali ju celé hodiny a fotografovali ju s výbavou, ktorú pri nej našli. Mala diplomatický pas, a tak ju na druhý deň vyhostili ako nežiaducu osobu.
 
-Moskva patrila pre západné tajné služby k najťažším miestam na svete. Sovietska kontrarozviedka sledovala cudzincov na ulici, odpočúvala ich byty a kancelárie a všímala si každého sovietskeho občana, ktorý sa s nimi stýkal. Dôstojník CIA, ktorý v takom meste riadil agenta, mohol svojho človeka zabiť jedinou chybou, a preto sa naučil pohybovať tak, aby za ním nikto nešiel. Zásadám, ktoré pritom dodržiaval, sa začalo hovoriť moskovské pravidlá.
+Moskva patrila pre západné tajné služby k najťažším miestam na svete (mapa~@map:moskva23). Sovietska kontrarozviedka sledovala cudzincov na ulici, odpočúvala ich byty a kancelárie a všímala si každého sovietskeho občana, ktorý sa s nimi stýkal. Dôstojník CIA, ktorý v takom meste riadil agenta, mohol svojho človeka zabiť jedinou chybou, a preto sa naučil pohybovať tak, aby za ním nikto nešiel. Zásadám, ktoré pritom dodržiaval, sa začalo hovoriť moskovské pravidlá.
 
 #mapa(
   image("../obrazky/ch23/23-01-mapa-moskva.svg", width: 100%),

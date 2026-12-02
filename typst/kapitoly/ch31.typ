@@ -17,11 +17,12 @@
 
 Kto Rakúšanom zatelefonoval, zistila až slovenská polícia: podľa jej vyšetrovania to bol dôstojník Slovenskej informačnej služby, ktorý v ten deň popoludní pricestoval do Hainburgu. Prezidentovho syna teda do cudziny nezavliekli zločinci ani cudzí agenti, ale podľa všetkého tajná služba jeho vlastnej krajiny, ktorá mala štát chrániť. Na Slovensku sa tomu dodnes hovorí jednoducho únos, hoci polícia, prokurátori aj súdy používajú presnejšie slovo zavlečenie do cudziny.
 
-Slovenská informačná služba vtedy existovala len dva a pol roka. Vznikla spolu so samostatným Slovenskom ako v poradí štvrtá tajná služba od pádu komunizmu a jej riaditeľa niekoľko mesiacov pred únosom prvý raz nevymenoval prezident, ale vláda. Ako sa práve ona ocitla na ceste do Hainburgu, pochopíme, len ak sa vrátime až k zániku Štátnej bezpečnosti.
+Slovenská informačná služba vtedy existovala len dva a pol roka. Vznikla spolu so samostatným Slovenskom ako v poradí štvrtá tajná služba od pádu komunizmu a jej riaditeľa niekoľko mesiacov pred únosom prvý raz nevymenoval prezident, ale vláda. Ako sa práve ona ocitla na ceste do Hainburgu (mapa~@map:unos), pochopíme, len ak sa vrátime až k zániku Štátnej bezpečnosti.
 
 #mapa(
   image("../obrazky/ch31/31-01-mapa-unos.svg", width: 100%),
   [Okolie Bratislavy: Svätý Jur, pri ktorom 31.~augusta 1995 prepadli Michala Kováča mladšieho, Petržalka, kde ho podľa obžaloby odovzdali druhej skupine, Hainburg, kde ho našli v aute pred policajnou stanicou, a križovatka na Karloveskej ulici, kde 29.~apríla 1996 vybuchlo auto Róberta Remiáša. Prerušovaná čiara len naznačuje smer, presnú cestu nepoznáme. Podklad: © prispievatelia OpenStreetMap (ODbL)],
+  placement: auto,
 ) <map:unos>
 
 #minitoc

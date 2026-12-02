@@ -22,6 +22,7 @@ Muž, ktorý o niekoľko sekúnd neskôr ležal na zadnom sedadle Buicka so zvia
 #mapa(
   image("../obrazky/ch20/20-09-mapa-mossad.svg", width: 100%),
   [Miesta z tejto kapitoly: Eichmannov let do Izraela v máji 1960 (len schematicky), proces v Jeruzaleme, Mníchov 1972 a miesta, kde Mossad po Mníchove zabíjal, a Bratislava, kde pôsobil Eichmannov podriadený Dieter Wisliceny, poradca slovenskej vlády pre židovské otázky. Podklad: Natural Earth, voľné dielo],
+  placement: auto,
 ) <map:mossad>
 
 #minitoc

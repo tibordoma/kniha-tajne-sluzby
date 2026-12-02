@@ -20,6 +20,7 @@ V tejto kapitole prejdeme na východnú stranu železnej opony a pozrieme sa na 
 #mapa(
   image("../obrazky/ch18/18-09-mapa-opona.svg", width: 100%),
   [Československo a NDR v rokoch 1949 – 1990 a miesta z tejto kapitoly. Hranica NDR je zostavená z dnešných spolkových krajín, a preto len približná. Západný Berlín nepatril NDR; jeho hranica, od roku 1961 múr, bola súčasťou železnej opony. Podklad: Natural Earth, voľné dielo; Berlín © prispievatelia OpenStreetMap (ODbL)],
+  placement: auto,
 ) <map:opona>
 
 #minitoc

@@ -36,7 +36,8 @@ Higgins začal v marci 2012 písať blog pod prezývkou „Brown Moses“, ktor�
 
 Jeho blog čoskoro začali čítať aj profesionáli. Higgins doložil, že sýrska armáda zhadzuje na mestá sudové bomby (sudy naplnené výbušninou a kovovým šrotom) a kazetové bomby, ktorých použitie vláda popierala. Sledoval, ako sa k povstalcom dostávajú zbrane z Chorvátska, a príbeh potom rozpracoval denník _The New York Times_. Po útoku sarinom na predmestie Damasku Ghúta v auguste 2013, pri ktorom zomreli stovky ľudí, podrobne rozoberal zábery zvyškov rakiet, ktoré jed priniesli. Vojnový reportér C.~J.~Chivers z _The New York Times_ napísal, že sa mnohí novinári, či to priznajú alebo nie, spoliehajú na každodennú prácu blogu, ktorý prechádza nespočetné videá z konfliktu.
 
-#karta-osobnosti(
+#place(auto, float: true, clearance: 1.2em)[
+  #karta-osobnosti(
   [Eliot Higgins],
   zil: [nar. 1979],
   posobil: [blog Brown Moses (2012 – 2014), Bellingcat (od roku 2014)],
@@ -44,6 +45,7 @@ Jeho blog čoskoro začali čítať aj profesionáli. Higgins doložil, že sýr
   uloha: [založil Bellingcat a ukázal, ako sa z verejne dostupných záberov a údajov dajú vyšetrovať vojny a tajné akcie],
   obrazok: image("../obrazky/ch38/38-03-higgins.jpg"),
 )[Bellingcat sídlil najprv v Leicestri, v roku 2018 sa pre brexit presťahoval do Amsterdamu. Higgins o jeho začiatkoch napísal knihu _We Are Bellingcat_ (2021). V roku 2015 dostal s Bellingcatom nemeckú novinársku Cenu Hannsa Joachima Friedrichsa a v roku 2025 mu Leidenská univerzita udelila čestný doktorát za to, že pomocou otvorených zdrojov prispieva k historickej presnosti a spravodlivému súdnemu procesu. V roku 2023 si vyskúšal, ako ľahko sa dá klamať obrazom: dal umelej inteligencii vytvoriť fotografie zatknutého Donalda Trumpa a zverejnil ich, za čo mu služba Midjourney zablokovala účet. Na fotografii pri odovzdávaní ceny v Kolíne nad Rýnom v októbri 2015. Foto: Superbass, CC~BY-SA~4.0.]
+]
 
 V júli 2014 Higgins spustil novú stránku, kde mali podobne pracovať aj ďalší. Nazval ju Bellingcat podľa stredovekej bájky o myšiach, ktoré sa radili, ako sa zbaviť mačky. Jedna navrhla zavesiť jej na krk zvonček, aby ju bolo počuť, kamkoľvek pôjde. Všetky myši nápad pochválili, no ani jedna sa nepodujala zvonček mačke zavesiť. Higgins chcel, aby sa našiel niekto, kto zvonček zavesí. Peniaze na začiatok, päťdesiattisíc libier, vyzbieral v nasledujúcom mesiaci na internete od drobných darcov, a v prvom roku s ním pracovalo osem dobrovoľníkov. Stránku spustil len pár dní pred zostrelením lietadla nad Donbasom a toto vyšetrovanie sa stalo jej prvým veľkým prípadom.
 
@@ -87,8 +89,10 @@ Dobrovoľníci zbierali všetko, čo z 17.~júla našli (mapa~@map:buk). Francú
 
 Pri každom zábere museli dobrovoľníci zistiť, kde a kedy vznikol. Pri určovaní miesta hľadali v obraze všetko, čo sa dá porovnať s mapou: tvar križovatky, stĺpy elektrického vedenia, nápisy na obchodoch, obrys hôr či háld na obzore. Potom prechádzali satelitné snímky a panoramatické fotografie ulíc, kým nenašli miesto, kde všetko súhlasí. Pri určovaní času im pomohlo Slnko.
 
-#ako-to-funguje[
+#place(auto, float: true, clearance: 1.2em)[
+  #ako-to-funguje[
   Určovanie miesta záberu sa volá geolokácia, určovanie času chronolokácia. Pri chronolokácii pomáhajú tiene (obrázok~@fig:tien). Slnko prejde po oblohe za hodinu pätnásť stupňov svojej dennej dráhy a tieň stĺpa, auta či človeka sa otáča s ním: ráno ukazuje na západ, na poludnie na sever a popoludní na východ. Neotáča sa však rovnomerne. V lete sa okolo poludnia stočí aj o tridsať stupňov za hodinu, ráno a podvečer len o polovicu, a na presný čas preto treba výpočet, nie odhad. Ak vieme z geolokácie, kadiaľ vedie ulica, stačí porovnať smer tieňa so smerom ulice na mape a dostaneme hodinu. Druhú pomôcku dáva dĺžka tieňa. Na východnej Ukrajine stojí Slnko v polovici júla na poludnie asi šesťdesiattri stupňov nad obzorom a tieň dvojmetrového stĺpa meria asi meter. O tri hodiny skôr alebo neskôr je Slnko štyridsaťpäť stupňov nad obzorom a tieň je rovnako dlhý ako stĺp. Výpočty dnes robia bezplatné programy, ktoré pre každé miesto a deň ukážu polohu Slnka. Rovnako sa dá overiť aj dátum. Ak tiene nezodpovedajú tvrdenému dňu, záber je starší alebo upravený. Pri dôkladnom rozbore sa porovnávajú aj ďalšie stopy: počasie v ten deň, oblečenie ľudí, úroda na poliach či lešenie na dome, ktoré na satelitnej snímke z iného mesiaca chýba.
+]
 ]
 
 #figure(

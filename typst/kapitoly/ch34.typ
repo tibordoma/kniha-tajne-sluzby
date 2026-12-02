@@ -17,7 +17,7 @@
 
 Athar sa ráno dozvedel z televízie, čo opisoval. Na druhom konci mesta vtrhli v noci americkí vojaci do domu za vysokým múrom a prezident Barack Obama oznámil, že v ňom zabili Usámu bin Ládina, zakladateľa siete al-Káida, ktorá 11.~septembra 2001 zaútočila na New York a Washington. Athar napísal, že sa z neho práve stal človek, ktorý o zásahu proti Usámovi písal naživo bez toho, aby o tom vedel.
 
-Hon na bin Ládina trval takmer desať rokov. Prečo ho najväčšie tajné služby sveta hľadali tak dlho a prečo ho napokon nenašli v jaskyni, ale v pokojnom meste s vojenskou akadémiou? Odpoveď neprinesú komandá a helikoptéry, ale informácie: to, čo služby vedeli pred útokom, jediná prezývka, ktorú roky skúmali v protokoloch z výsluchov, a rozhodnutie, ktoré musel prezident urobiť bez istoty.
+Hon na bin Ládina trval takmer desať rokov (mapa~@map:afpak). Prečo ho najväčšie tajné služby sveta hľadali tak dlho a prečo ho napokon nenašli v jaskyni, ale v pokojnom meste s vojenskou akadémiou? Odpoveď neprinesú komandá a helikoptéry, ale informácie: to, čo služby vedeli pred útokom, jediná prezývka, ktorú roky skúmali v protokoloch z výsluchov, a rozhodnutie, ktoré musel prezident urobiť bez istoty.
 
 #mapa(
   image("../obrazky/ch34/34-01-mapa-afpak.svg", width: 100%),
