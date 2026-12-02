@@ -335,3 +335,4 @@
 - 2026-12-02 | Pramene C | kap. 9 – 13: 14 citácií, 13 nových záznamov v Literatúre → [[pramene/kap09-13-citacie]]. Kniha 645 strán.
 - 2026-12-02 | Pramene C | Časť II: kap. 8 + polmar1998; Crypto Museum rok 2015; kap. 5 – 7 bez zmeny. Úloha Časti III a II hotová.
 - 2026-12-02 | Pramene C | Časť V: 28 citácií v kap. 22 – 25, 27 – 30, nová sekcia Literatúry → [[pramene/kap22-30-citacie]].
+- 2026-12-02 | Pramene C | Časť VI: 26 citácií v kap. 31 – 40 (súdy, úradné správy, výskum) → [[pramene/kap31-40-citacie]]. Kontrola C hotová. Kniha 647 strán.
