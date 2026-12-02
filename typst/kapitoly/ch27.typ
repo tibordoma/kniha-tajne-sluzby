@@ -39,7 +39,7 @@ Všetko sa robilo v tajnosti a narýchlo. Prvých 1,26 milióna dolárov poslala
   [Lockheed U-2],
   krajina: [Spojené štáty],
   autor: [Clarence „Kelly“ Johnson (Lockheed, Skunk Works), kamera James Baker],
-  pouzivany: [od roku 1956 CIA, neskôr letectvo; lieta dodnes],
+    pouzivany: [od roku 1956 CIA, neskôr letectvo; od roku 2024 ho letectvo postupne vyraďuje],
   napajanie: [jeden prúdový motor; pilot v tlakovom obleku dýcha čistý kyslík],
   dosah: [výška letu vyše 21~km; kamera z výšky 18~km rozoznala predmety s veľkosťou asi 75~cm],
   odhalenie: [sovietske radary ho sledovali od prvého preletu v júli 1956; verejne po zostrelení v máji 1960],

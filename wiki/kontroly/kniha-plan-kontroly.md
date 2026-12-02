@@ -63,3 +63,6 @@ Postup podľa rozhodnutia autora („kombinácia“): v texte len to, čo sa dal
 - Webové záznamy bez roku: Crypto Museum doplnené (2015); seb a cia-revolucia ostávajú bez roku.
 - Otvorené pre D3: dátum správy Citizen Lab (24. alebo 25. 8. 2016) v kap. 36; chýbajúce spisové značky pri piatich súdnych záznamoch.
 Kniha 647 strán, bez varovaní.
+
+## Výsledok D3 (2026-12-02)
+Zoznam viet na overenie tesne pred vydaním: [[kontroly/aktualnost-pred-vydanim]] (jednotný dátum uzávierky, 13 bežiacich konaní, 15 stavov vecí, technológie, úmrtia, miesta). Opravené hneď: kap. 27 – U-2 „lieta dodnes“ → „od roku 2024 ho letectvo postupne vyraďuje“.
