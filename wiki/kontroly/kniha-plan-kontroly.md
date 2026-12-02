@@ -53,3 +53,13 @@ Všetkých 56 strán so schémami a mapami prezreté v 16 odtieňoch sivej pri �
 - Krížové odkazy (70 výskytov „kapitola N“, „v N-tej kapitole“, „v kapitole o…“): všetky vedú na správnu kapitolu a cieľ v nej naozaj je.
 - Fakty o osobách vo viacerých kapitolách (Krasikov, Vrbětice, Venona, Skripaľ, Navaľnyj, Abel a Powers, Blake a Goleniewski, Koecher, Penkovskij, Gordijevskij, Tolkačov a Howard, Jurčenko, Petersonová, Wolf, Cairncross, Chin): bez rozporov. Prepis mien jednotný.
 - Doslovné opakovania naprieč kapitolami: Fleming a prvý Bond (kap. 10 rámček / kap. 21), Walker a hluk skrutiek (kap. 22 / 28), rozhovor v RT (kap. 30 / 38), otázka „A zmenilo by sa niečo…“ v piatich rámčekoch Na zamyslenie (kap. 26 a 33 prepísané, ostávajú tri). Zámerné ozveny (kap. 1 → 2, kap. 1 → Epilóg) ponechané.
+
+## Výsledok C (2026-12-01 – 02)
+Postup podľa rozhodnutia autora („kombinácia“): v texte len to, čo sa dalo overiť v uloženom prameni alebo v odkaze Wikipédie s konkrétnym dielom a stranou; štandardné knihy len v Literatúre. Najviac 1 – 2 citácie v odseku.
+- Časť IV (kap. 14 – 21): asi 45 citácií → `wiki/pramene/kap14…21-citacie.md`.
+- Časť III a II (kap. 8 – 13): 15 citácií → `wiki/pramene/kap09-13-citacie.md`; kap. 5 – 7 bez zmeny.
+- Časť V (kap. 22 – 30): 28 citácií → `wiki/pramene/kap22-30-citacie.md`; kap. 26 bez zmeny.
+- Časť VI (kap. 31 – 40): 26 citácií → `wiki/pramene/kap31-40-citacie.md`; pri Slovensku len súdy, úradné dokumenty a TASR.
+- Webové záznamy bez roku: Crypto Museum doplnené (2015); seb a cia-revolucia ostávajú bez roku.
+- Otvorené pre D3: dátum správy Citizen Lab (24. alebo 25. 8. 2016) v kap. 36; chýbajúce spisové značky pri piatich súdnych záznamoch.
+Kniha 647 strán, bez varovaní.
