@@ -45,7 +45,7 @@
   let drevo = rgb("#C9A66B")
   box(width: 12.4cm, height: 5.7cm, {
     // --- kamión ---
-    _na(0, 0, _popis([*kamión s „mobilným domčekom“*]))
+    _na(0, 0, _popis([*nákladiak s dreveným domčekom*]))
     // ťahač
     _na(0.1, 3.3, rect(width: 1.1cm, height: 1.0cm, radius: 2pt, fill: luma(200), stroke: 0.6pt + siva))
     _na(0.25, 3.45, rect(width: 0.5cm, height: 0.35cm, fill: luma(240), stroke: 0.4pt + siva))
@@ -76,7 +76,7 @@
     _sipka(rx + 1.25, 3.6, rx + 1.25, 4.05, p, hrubka: 1.2pt)
     _ram(rx, 4.05, 2.5, 0.75, [lietadlo: palivové \ nádrže v krídlach], p, plny: false)
     _na(rx + 2.7, 1.65, box(width: 2.9cm, _popis([cez mobilnú sieť podľa \ odhadu analytikov, \ nie úradne potvrdené], farba: siva)))
-    _na(rx + 2.7, 2.85, box(width: 2.9cm, _popis([pri výpadku spojenia \ rozpoznáva cieľ \ umelá inteligencia \ (trénovaná na Tu-22M3 \ v múzeu v Poltave)], farba: p)))
+    _na(rx + 2.7, 2.85, box(width: 2.9cm, _popis([pri výpadku spojenia \ rozpoznáva cieľ \ umelá inteligencia \ (trénovaná na Tu-22M3 \ v múzeu v Poltave; \ podľa ukrajinských zdrojov)], farba: p)))
     _na(rx, 5.05, box(width: 5.7cm, _popis([od plánovania po útok 18 mesiacov a 9 dní \ (podľa prezidenta Zelenského)], farba: siva)))
   })
 }

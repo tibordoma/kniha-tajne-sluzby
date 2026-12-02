@@ -146,7 +146,7 @@ Mária bola v tom čase práve prevezená do Chartley (mapa~@map:anglicko) a dlh
   prostriedky: [dvojitý agent Gilbert Gifford, podplatený sládok, lúštiteľ Thomas Phelippes, odpisy všetkých listov],
   odtajnene: [listy a odpisy sú v anglických štátnych spisoch, dnes v Národnom archíve v Londýne],
 )
-#do-slovnika("dvojitý agent")[pozri obrátený (dvojitý) agent.]
+#do-slovnika("dvojitý agent")[pozri heslo obrátený (dvojitý) agent.]
 
 Pre Máriu to po rokoch mlčania znamenalo nový život. Celé balíky listov, ktoré sa na ňu nahromadili u francúzskeho vyslanca, k nej odrazu začali prúdiť, a ona na ne odpovedala. Písala Morganovi do Paríža, španielskemu vyslancovi, ktorý medzitým sídlil vo Francúzsku, aj svojim priaznivcom v Anglicku. Walsingham čítal všetko a čakal. Vedel, že v Anglicku sa medzitým pripravuje sprisahanie. Kňaz John Ballard, ktorý prichádzal z Francúzska, presvedčil mladého, bohatého a romanticky založeného katolíckeho šľachtica Anthonyho Babingtona, aby sa postavil na čelo skupiny priateľov, ktorí chceli Máriu oslobodiť a Alžbetu odstrániť. Walsingham mal v ich okolí ďalších informátorov a vedel o nich takmer všetko. Chýbalo mu len jediné: Máriin podpis pod ich plánom.
 

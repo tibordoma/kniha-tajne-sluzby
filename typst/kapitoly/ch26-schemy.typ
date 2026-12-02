@@ -117,7 +117,7 @@
     _na(2.6, 2.95, _popis([odrazený lúč nesie reč], farba: cervena))
     // ďalekohľad na žiarovku
     _ram(0, 4.3, 2.9, 0.9, [ďalekohľad + snímač], p, plny: false)
-    place(line(start: (2.95cm, 4.75cm), end: (9.15cm, 0.95cm), stroke: (paint: rgb("#C9A227"), thickness: 0.8pt, dash: "dotted")))
+    place(line(start: (2.95cm, 4.75cm), end: (9.15cm, 0.95cm), stroke: (paint: rgb("#8A6D0B"), thickness: 1.1pt, dash: "dotted")))
     _na(3.2, 4.95, _popis([svetlo žiarovky (Lamphone, 2020)], farba: rgb("#8A6D0B")))
   })
 }

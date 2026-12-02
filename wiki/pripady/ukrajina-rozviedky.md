@@ -57,7 +57,8 @@ Stav: rešerš pred schválením plánu (2026-11-29). [s] = len zo zhrnutia Wiki
   - Ivanovo: dva drony na anténach A-50 (stav lietadiel nejasný);
   - FT: asi 20 % operačného letectva dlhého doletu.
 - Ruské ministerstvo obrany hovorilo o „teroristickom útoku“: v troch oblastiach útok odrazili a potvrdilo škody v Olenji a Belaji. Trump 4. 6. telefonoval s Putinom a ten mu povedal, že Rusko odpovie.
-- Šoféri: štyria zadržaní a obvinení z terorizmu, piaty zahynul [s]. Mestský súd v Moskve ich v septembri 2026 podľa Meduzy prepustil [s], OVERIŤ.
+- Šoféri: štyria zadržaní a obvinení z terorizmu, piaty zahynul [s]. Moskovský mestský súd ich 16. 9. 2026 prepustil z väzby, generálna prokuratúra pre nedostatok dôkazov neschválila obžalobu a vec vrátila vyšetrovateľom (Hromadske, LB.ua, Zona.media, The Insider – overené 29. 11. 2026). Piaty šofér (62 r.) zahynul v Amurskej oblasti; jeho smrť uvádza Mediazona, gubernátor hovoril o zranenom šoférovi.
+- Stav k uzávierke: 29. 11. 2026 Zelenskyj ponúkol prímerie na línii frontu; rokovania pod americkým sprostredkovaním v Abú Zabí, Rusko nesúhlasí (Al Jazeera 16. 11. 2026, Kyiv Post 29. 11. 2026).
 
 ## Sabotáž v Európe (súdy a úrady)
 - Leyton (Londýn), požiar skladu firmy s ukrajinskými väzbami 20. 3. 2024, na objednávku Wagnera; škoda asi 1 milión libier.
@@ -84,3 +85,8 @@ Stav: rešerš pred schválením plánu (2026-11-29). [s] = len zo zhrnutia Wiki
   - podľa WaPo išlo až o 1 milión eur mesačne politikom, ide však len o obvinenie.
 - BIS 2025: operácia GRU s bieloruskou novinárkou Natallou Sudlenkovou (vyhostená).
 - Slovensko: darovanie S-300 (apríl 2022) a MiG-29 (2023), obe overiť. Slovenský prípad sabotáže nenájdený. Garbár je v kap. 32.
+
+
+## Doplnené po kontrole Časti VI (2026-11-30)
+- Sporné operácie ukrajinských služieb (B2): Duginová (8/2022) – podľa amerických spravodajcov (NYT 10/2022) ju schválili časti ukrajinskej vlády, Ukrajina popiera; gen. Kirillov (12/2024, Moskva) – podľa ukrajinských médií so zdrojmi v SBU. Pramene: scratchpad b-39.md (prenesené do textu kap. 39).
+- Nord Stream nepatrí medzi ruské sabotáže (nemecká obžaloba – ukrajinské orgány, pozri kap. 28).

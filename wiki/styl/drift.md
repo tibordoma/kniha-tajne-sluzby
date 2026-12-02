@@ -34,6 +34,7 @@ Kde to funguje: kap. 1, odsek hneď po scéne („Ramesses bitku prežil, no len
 Čo sa pokazilo: krátka efektná veta na začiatku odseku znie ako upútavka; predbieha fakt, ktorý príde hneď potom, a vytrhne čitateľa z plynulého rozprávania (pripomienka autora 2026-11-18).
 Ďalšie úryvky (Časť II, pôvodné znenie): „Prvým bola zrada. Druhým bol súd.“ / „Tak sa začala jeho kariéra.“ / „Stačilo ich zachytiť a prečítať.“ / „Hall medzitým vymyslel krytie.“
 Kde to funguje: kap. 1 – odseky sa začínajú faktom alebo otázkou, ktorú si kladie aj čitateľ („Prečo Ramesses beduínom uveril?“), a prirovnanie je súčasťou vety, nie samostatné heslo.
+Čo nie je chyba (doplnené 2026-11-30): krátka veta uprostred odseku, na ktorej sa myšlienka láme a ktorú nasledujúce vety hneď rozvíjajú („Skutočnosť bola skromnejšia.“, „Lenže zhoda ešte nie je overenie.“, obe kap. 1). Skúška: ak sa veta vynechá a odsek stratí zlom, je to kĺb, nie upútavka. Krátke vety sa pri oprave neškrtajú plošne.
 
 ## 6. Osoba nastúpi encyklopedickým heslom
 Úryvok (Časť II, pôvodné znenie, osemkrát): „Jevno Azef sa narodil v roku 1869 v chudobnej rodine krajčíra…“ / „Margaretha Geertruida Zelleová sa narodila v roku 1876 v holandskom Leeuwardene.“
@@ -45,6 +46,7 @@ Kde to funguje: kap. 1 – Arminius vstúpi ako Varov dôverník, Sun-c' cez ane
 Čo sa pokazilo: pochybnosť sa vyslovuje stále tým istým tvarom vety, takže ju čitateľ začne počuť ako tik a súhrnne to pôsobí, že „nič nevieme“.
 Ďalšie úryvky (Časť III, pôvodné znenie): „Ako veľmi Ultra pomohla vyhrať vojnu, sa odhaduje ťažko.“ / „Koľko presne Mincemeat zmenil, nevie nikto.“ / „Prečo zradzoval, nie je jasné.“ / „Ktoré hlásenie Stalina presvedčilo, sa už asi nedozvieme.“ Tik sa preniesol z Časti II napriek zápisu.
 Kde to funguje: kap. 1 – pochybnosť zaznie raz, s menom a dôvodom („celý príbeh poznáme len z egyptskej strany“, Kenyonová pri Jerichu), a text ide ďalej.
+Čo nie je chyba (doplnené 2026-11-30): poctivé „nevieme“, „vraj“ alebo „zrejme“. Chybou je len stále rovnaký tvar vety. Pochybnosť sa pri oprave nevyškrtáva, ale povie sa, prečo nevieme (kto mlčí, kto mal dôvod klamať) a čo z toho plynie. Rozprávač, ktorý nikdy nepochybuje, je horší než ten, ktorý pochybuje formulkou.
 
 ## 8. Výklad v číslovanej osnove
 Úryvok (kap. 6, pôvodné znenie): „Najstaršou metódou Ochrany bola perlustrácia… Druhou metódou boli informátori… Treťou metódou, najtemnejšou, boli provokatéri.“

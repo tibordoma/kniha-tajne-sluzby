@@ -11,7 +11,7 @@ m.trasa([(-0.55, 47.47), (2.35, 48.86)], farba=CERVENA, sirka=1.6)
 m.trasa([(2.35, 48.86), (8.70, 48.89)], farba=CERVENA, sirka=1.6)
 m.trasa([(8.70, 48.89), (11.43, 48.26)], farba=CERVENA, sirka=1.6)
 # Hallová 1942: Lyon → Perpignan → Pyreneje
-m.trasa([(4.84, 45.76), (4.89, 44.93), (4.81, 43.95), (3.0, 43.18), (2.90, 42.70), (2.25, 42.30)], farba=TMAVA, sirka=1.6)
+m.trasa([(4.84, 45.76), (4.89, 44.93), (4.81, 43.95), (3.0, 43.18), (2.90, 42.70), (2.25, 42.30)], farba=TMAVA, sirka=1.6, styl=(0, (4, 1.5, 1, 1.5)))
 # Hallová 1944: Bretónsko (Beg-an-Fry) → Haute-Loire
 m.trasa([(-3.75, 48.70), (2.3, 47.9), (4.30, 45.06)], farba=TMAVA, sirka=1.3, styl="--")
 body = [
@@ -36,7 +36,7 @@ m.nazov(-3.0, 42.2, "Španielsko", velkost=8, farba=TMAVA)
 m.nazov(10.2, 51.0, "Nemecko", velkost=8.5, farba=TMAVA)
 m.nazov(8.2, 46.9, "Švajčiarsko", velkost=7.5, farba=TMAVA)
 m.legenda([("Noor Inayat Khanová (1943 – 1944)", CERVENA, "-"), ("let Lysanderom", CERVENA, ":"),
-           ("Virginia Hallová – útek (1942)", TMAVA, "-"), ("Hallová – návrat (1944, zjednodušene)", TMAVA, "--")],
+           ("Virginia Hallová – útek (1942)", TMAVA, (0, (4, 1.5, 1, 1.5))), ("Hallová – návrat (1944, zjednodušene)", TMAVA, "--")],
           poloha="lower right")
 m.uloz(os.path.join(KOREN, "typst", "obrazky", "ch11", "11-09-mapa-cesty.svg"))
 print("ok")

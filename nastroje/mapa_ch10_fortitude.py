@@ -3,7 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from mapy import Mapa, CERVENA, TMAVA, KOREN
 
-SIVA = "#8A8A8A"
+SIVA = "#6E6E6E"
 m = Mapa("+proj=tmerc +lon_0=0.5 +lat_0=50.5 +k=0.9996 +datum=WGS84", (-2.6, 48.2, 3.6, 52.3), velkost=(16, 10.5))
 m.podklad_10m()
 m.trasa([(1.1, 51.2), (1.75, 50.85)], farba=SIVA, sirka=1.6, styl="--")

@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from mapy import Mapa, CERVENA, TMAVA, KOREN, TEXT
 
 m = Mapa("+proj=lcc +lat_1=56 +lat_2=66 +lon_0=28 +lat_0=60 +datum=WGS84", (21.5, 54.9, 40.0, 64.2), velkost=(16, 12))
-m.podklad(zvyraznit=("RUS", "EST", "LVA", "LTU", "BLR", "UKR"), zvyraznenie="#F3DEDC")
+m.podklad(zvyraznit=("RUS", "EST", "LVA", "LTU", "BLR", "UKR"), zvyraznenie="#E2C3BF")
 # vlak Moskva – Leningrad a sám ďalej k miestu stretnutia južne od Vyborgu
 m.trasa([(37.62, 55.75), (30.31, 59.94), (28.95, 60.55)], farba=TMAVA, sirka=1.2, styl="--", sipka=False)
 # autom Leningrad – stretnutie – hranica – cez Fínsko do Nórska (schematicky)

@@ -373,11 +373,13 @@
 )
 #let _kluc-sk(slovo) = {
   let z = lower(slovo).clusters()
+  let o = slovo.clusters()
   let out = ""
   let i = 0
   while i < z.len() {
     let c = z.at(i)
-    if c == "c" and i + 1 < z.len() and z.at(i + 1) == "h" { c = "ch"; i += 1 }
+    // „ch“ je samostatné písmeno, nie však v skratke (GCHQ)
+    if c == "c" and i + 1 < z.len() and z.at(i + 1) == "h" and not (o.at(i) == "C" and o.at(i + 1) == "H") { c = "ch"; i += 1 }
     let c = _zaklad.at(c, default: c)
     let k = _poradie.position(x => x == c)
     out += if k == none { "99" } else if k < 10 { "0" + str(k) } else { str(k) }
@@ -545,6 +547,9 @@
     "precestoval": "pre-ces-to-val", "odcestoval": "od-ces-to-val", "pricestoval": "pri-ces-to-val",
     "prelistovať": "pre-lis-to-vať", "pozostalých": "po-zo-sta-lých", "pozostalí": "po-zo-sta-lí",
     "roztiahnutými": "roz-tiah-nu-tý-mi", "roztiahnutý": "roz-tiah-nu-tý", "roztiahnuté": "roz-tiah-nu-té",
+    // kontrola Časti VI
+    "nedostatok": "ne-do-sta-tok", "nedostatku": "ne-do-stat-ku", "nepotrebujú": "ne-po-tre-bu-jú",
+    "programu": "pro-gra-mu", "dvestotridsaťtisíc": "dve-sto-tridsať-ti-síc", "dvestodeväťdesiatosem": "dve-sto-de-väť-de-siat-osem",
     // kontrola Časti V
     "stoštyroch": "sto-šty-roch", "neprezradila": "ne-pre-zra-di-la", "prekvapenie": "pre-kva-pe-nie",
     "nepostrehnuteľne": "ne-po-streh-nu-teľ-ne", "vysokoškolského": "vy-so-ko-škol-ské-ho", "psychotroniky": "psy-cho-tro-ni-ky",
@@ -565,9 +570,9 @@
   )
   show regex("\\b(" + delenie.keys().join("|") + ")\\b"): it => text(hyphenate: false,
     delenie.at(it.text).replace("-", "\u{00AD}"))
-  show regex("\\b(Dahl|Berezovsk|Fínsk|Honolul|Mendez|Chambers|Sheardown|Mabhúh|Herrmann|Schatz|Anders|Anschlag|Poeteray|Jelínk|Haarlem|Dagron|Goldberg|Hernández|Rimington|Montesov|Stonehous|Krasnolužsk|Solženicyn|Ogorodnik|Tolkačov|Petersonov|Hathaway|Kudrinsk|Semionov|Jakeš|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs|Harriman|Averell|Weizmann|OpenStreetMap|Bezjian|Lipset|Termen|Theremin|Selectric|Pinkerton|Warne|Račkovsk|Malinovsk|Bernstorff|Thomson|Masaryk|Frederick|Philadelph|Montgomer|Schulmeister|Tallmadge|Woodhull|Townsend|Zimmermann|Ridley|Cholmondeley|Hocumi|Macintyre|Molièr|Kroger|Häyhän|Goldfus|Lonsdal|Molod|William|Abrahamovi|Ludwigsburg|Stasimuse|Bohumil|Margol|Koecherov|Associated|Washington|Vertefeuil|Cumberbatch|Gordijevsk|Penkovsk|Hanssen|Foxstone|Tolkačov|Jurčenk|Chisholm|Benedict|Eichmann|Wisliceny|Bouchikhi|Lillehammer|Hamšarí|Zuajtir|Salámeh|Garibaldi|Aharoni|Stangneth|Gladnikoff|Roschmann|Hausner|Mengele|Jeruzal|Bratislav|Mníchov|Guinness|Dulcev|Rosari|Semionov|Stierlitz|Andropov|Naddžár|Adván|Násir|Fradkov|Fleming|Homer|Blunt|Fisher|Thatcher|Mahmúd|Klement|Ashenden|Rockefeller|Forester|Cornwell|Clanmorris|Wormold|Oracabessa|Mackenzie|Stephenson|Wünsdorf|Checkpoint|Glienick|Koecher|Teufelsberg|Cairncross|Burgess|Maclean|Golicyn|Modržinsk|Kronberg|Lincolnshire|Lockheed|Skripaľ|Brd|Cheltenham|Newsham|Snowden|Poitras|Greenwald|Waihopai|Menwith|Morwenstow|WorldNet|Athar|Abbottábád|Afrídí|Balav|Kuvajt|Mihdhár|Hazmí|Scheuer|Berntsen|Moussaoui|Zavahr|Chastain|Džalálábád|Mattis|Zheng|Equifax|Malmstrom|Billings|Lipavsk|Ťiang|Chaj-nan|Genetrix|Mansúr|Ruser|Brejz|Giertych|Wrzosek|EncroChat|Strava|Chášukdž|Abdulazíz|Brest|Ulasen|Langner|Stuxnet|Natanz|Sandworm|Viasat|Enercon|Hutchins|Prykarpat|Anthropic|Bellingcat|Higgins|Grozev|Rubio|Gidney|LAMEHUG|Tódov|Šimečk)\\w*"): it => text(hyphenate: false, it.text)
+  show regex("\\b(Dahl|WannaCry|Slovensk|Berlín|Berezovsk|Fínsk|Honolul|Mendez|Chambers|Sheardown|Mabhúh|Herrmann|Schatz|Anders|Anschlag|Poeteray|Jelínk|Haarlem|Dagron|Goldberg|Hernández|Rimington|Montesov|Stonehous|Krasnolužsk|Solženicyn|Ogorodnik|Tolkačov|Petersonov|Hathaway|Kudrinsk|Semionov|Jakeš|Walsingham|Gordijevsk|Penkovsk|Philby|Bletchley|Phelipp|Gilbert|Robbie|Babington|Throckmorton|Rossignol|Bazeries|Kerckhoffs|Harriman|Averell|Weizmann|OpenStreetMap|Bezjian|Lipset|Termen|Theremin|Selectric|Pinkerton|Warne|Račkovsk|Malinovsk|Bernstorff|Thomson|Masaryk|Frederick|Philadelph|Montgomer|Schulmeister|Tallmadge|Woodhull|Townsend|Zimmermann|Ridley|Cholmondeley|Hocumi|Macintyre|Molièr|Kroger|Häyhän|Goldfus|Lonsdal|Molod|William|Abrahamovi|Ludwigsburg|Stasimuse|Bohumil|Margol|Koecherov|Associated|Washington|Vertefeuil|Cumberbatch|Gordijevsk|Penkovsk|Hanssen|Foxstone|Tolkačov|Jurčenk|Chisholm|Benedict|Eichmann|Wisliceny|Bouchikhi|Lillehammer|Hamšarí|Zuajtir|Salámeh|Garibaldi|Aharoni|Stangneth|Gladnikoff|Roschmann|Hausner|Mengele|Jeruzal|Bratislav|Mníchov|Guinness|Dulcev|Rosari|Semionov|Stierlitz|Andropov|Naddžár|Adván|Násir|Fradkov|Fleming|Homer|Blunt|Fisher|Thatcher|Mahmúd|Klement|Ashenden|Rockefeller|Forester|Cornwell|Clanmorris|Wormold|Oracabessa|Mackenzie|Stephenson|Wünsdorf|Checkpoint|Glienick|Koecher|Teufelsberg|Cairncross|Burgess|Maclean|Golicyn|Modržinsk|Kronberg|Lincolnshire|Lockheed|Skripaľ|Brd|Cheltenham|Newsham|Snowden|Poitras|Greenwald|Waihopai|Menwith|Morwenstow|WorldNet|Athar|Abbottábád|Afrídí|Balav|Kuvajt|Mihdhár|Hazmí|Scheuer|Berntsen|Moussaoui|Zavahr|Chastain|Džalálábád|Mattis|Zheng|Equifax|Malmstrom|Billings|Lipavsk|Ťiang|Chaj-nan|Genetrix|Mansúr|Ruser|Brejz|Giertych|Wrzosek|EncroChat|Strava|Chášukdž|Abdulazíz|Brest|Ulasen|Langner|Stuxnet|Natanz|Sandworm|Viasat|Enercon|Hutchins|Prykarpat|Anthropic|Bellingcat|Higgins|Grozev|Rubio|Gidney|LAMEHUG|Tódov|Šimečk|Intercept|Foundation|VirusBlokAd|Krasnoarmijsk|Pervomajsk|Navaľn|Tiergarten|Stuartov|Ľudovít|Charles|Napole|Churchill|Montagu|Smolianoff|Christopher|Plewman|Gabčík|Rochefort|Winston|Bartolomej|Göttingen|Zygalsk|Nemc)\\w*"): it => text(hyphenate: false, it.text)
   // Viacdielne miestne názvy so spojovníkom sa nedelia.
-  show regex("Pas-de-Calais|Redl-Zipfe|Curie-Skłodowsk\\w*"): it => box(it.text)
+  show regex("Pas-de-Calais|Redl-Zipfe|Wu-tai|Fu-čou|Curie-Skłodowsk\\w*"): it => box(it.text)
   // Sun-c' sa nesmie rozdeliť na spojovníku.
   show regex("Sun-c\\b"): it => box(it.text)
   body

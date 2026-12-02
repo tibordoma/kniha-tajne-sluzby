@@ -52,10 +52,10 @@ m.bod(17.108, 48.118, "Petržalka\n(odovzdanie druhej skupine)", velky=True, dx=
 m.bod(16.940, 48.147, "Hainburg\n(auto pred policajnou\nstanicou)", velky=True, tucne=True, dx=-2, dy=24, ha="center")
 m.krizik(17.064, 48.1485, "Karloveská ulica\n(Remiáš, 29. 4. 1996)", dx=-9, dy=12, ha="right")
 
-m.nazov(17.125, 48.160, "Bratislava", velkost=10, farba=TMAVA)
+m.nazov(17.10, 48.170, "Bratislava", velkost=10, farba=TMAVA)
 m.nazov(17.02, 48.128, "Dunaj", velkost=8, voda=True)
-m.nazov(16.975, 48.210, "Rakúsko", velkost=8.5, farba="#8C857A")
-m.nazov(17.255, 48.150, "Slovensko", velkost=8.5, farba="#8C857A")
+m.nazov(16.995, 48.098, "Rakúsko", velkost=8.5, farba="#6E675D")
+m.nazov(17.255, 48.150, "Slovensko", velkost=8.5, farba="#6E675D")
 
 # mierka 5 km
 x0, x1 = m.ax.get_xlim(); y0, y1 = m.ax.get_ylim()

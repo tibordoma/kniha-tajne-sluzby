@@ -228,7 +228,7 @@ Ucho v stene má jednu slabinu, ktorú nijaká technika neodstráni: musí byť 
 ]
 
 #na-zamyslenie[
-  Lamphone a vizuálny mikrofón ukazujú, že na odpočúvanie už netreba nič vniesť do miestnosti. Mali by vedci takéto postupy zverejňovať, ak ich môže zneužiť ktokoľvek, alebo je lepšie, aby o nich vedeli aj tí, ktorí sa majú brániť? A zmenilo by sa niečo na vašej odpovedi, keby proti zverejnenému postupu zatiaľ neexistovala nijaká obrana?
+  Lamphone a vizuálny mikrofón ukazujú, že na odpočúvanie už netreba nič vniesť do miestnosti. Mali by vedci takéto postupy zverejňovať, ak ich môže zneužiť ktokoľvek, alebo je lepšie, aby o nich vedeli aj tí, ktorí sa majú brániť? Odpovedali by ste rovnako aj vtedy, keby proti zverejnenému postupu zatiaľ neexistovala nijaká obrana?
 ]
 
 #zhrnutie[

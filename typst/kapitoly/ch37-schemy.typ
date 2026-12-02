@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------
-// Schéma ku kap. 37 (kreslená priamo v Typste), v ch33.typ zväčšená
+// Schéma ku kap. 37 (kreslená priamo v Typste), v ch37.typ zväčšená
 // scale(118%). Pomocné funkcie ako v ch26-schemy.typ.
 // Stuxnet medzi inžinierskym počítačom a automatom Siemens S7-315
 // (Wikipedia/Symantec, Langner 2013). Zjednodušené.
@@ -48,15 +48,15 @@
     // PLC
     _na(6.05, 0, rect(width: 6.3cm, height: 3.3cm, radius: 3pt, fill: p.lighten(92%), stroke: 0.9pt + p))
     _na(6.2, 0.08, _popis([*automat Siemens S7-315*]))
-    _ram(6.25, 0.55, 2.9, 1.25, [hlavný cyklus (OB1): \ na začiatku vložený \ kód Stuxnetu], p)
+    _ram(6.25, 0.55, 2.9, 1.25, [hlavný cyklus (OB1) \ a prerušenie OB35: \ vložený kód Stuxnetu], p)
     _ram(9.3, 0.55, 2.9, 1.25, [legitímny program \ pozastavený, \ hodnoty sa nemenia], p, plny: false)
-    _ram(6.25, 1.95, 5.95, 1.2, [Stuxnet útočí, len ak nájde meniče Vacon alebo Fararo \ Paya a motory v pásme 807 – 1 210 Hz, \ v akom sa točia plynové centrifúgy], p, plny: false)
+    _ram(6.25, 1.95, 5.95, 1.2, [Stuxnet útočí, len ak nájde meniče Vacon alebo \ Fararo Paya a motory v pásme 807 – 1 210 Hz, \ v akom sa točia plynové centrifúgy], p, plny: false)
     // Profibus a meniče
     _sipka(9.2, 3.35, 9.2, 4.2, p, hrubka: 1.3pt)
     _na(9.35, 3.55, _popis([Profibus], farba: p))
     _ram(6.05, 4.25, 6.3, 0.95, [frekvenčné meniče → motory 164 centrifúg kaskády], p, plny: false)
     // priebeh útoku
-    _na(0, 4.0, box(width: 5.7cm, _popis([*priebeh (podľa rozborov):* \ bežne asi 1 064 Hz (63 000 ot./min) \ → 15 minút 1 410 Hz (84 600 ot./min) \ → o mesiac neskôr 50 minút takmer \ zastavenie (2 Hz, 120 ot./min) \ rotory prechádzajú kritickými otáčkami, \ trpia a praskajú])))
+    _na(0, 4.0, box(width: 5.7cm, _popis([*priebeh (podľa rozborov):* \ bežne asi 1 064 Hz (asi 64 000 ot./min) \ → 15 minút 1 410 Hz (84 600 ot./min) \ → o mesiac neskôr 50 minút takmer \ zastavenie (2 Hz, 120 ot./min) \ rotory prechádzajú kritickými otáčkami, \ trpia a praskajú])))
     _na(6.05, 5.5, box(width: 6.3cm, _popis([Staršia verzia útočila cez automat S7-417 na ventily \ a tlak v kaskáde a operátorom prehrávala 21 sekúnd \ zaznamenaných normálnych hodnôt dookola.], farba: siva)))
   })
 }

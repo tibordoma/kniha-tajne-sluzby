@@ -37,3 +37,13 @@ Stav: rešerš pred schválením plánu (2026-11-29).
 - „Zbieraj teraz, dešifruj neskôr“ – nadviazať na Venonu (kap. 14).
 - NIST 13. 8. 2024: prvé tri postkvantové štandardy (FIPS 203 ML-KEM, 204 ML-DSA, 205 SLH-DSA).
 - Google Willow (december 2024, 105 qubitov) – overiť.
+
+## Doplnené po kontrole Časti VI (FB-16, overené webom 29. – 30. 11. 2026)
+- Rubio: kábel ministerstva zahraničia zo 3. 7. 2025; účet na Signale založený v polovici júna s menom marco.rubio@state.gov; správy najmenej piatim ľuďom (3 ministri zahraničia, guvernér, člen Kongresu); FBI varovala v máji 2025 pred podobnou kampaňou. [CBS, NPR, Reuters]
+- KĽDR: ministerstvo spravodlivosti USA 30. 6. 2025 – prehliadky 29 fariem notebookov v 16 štátoch; FBI: výmena tváre pri pohovoroch. [justice.gov]
+- LAMEHUG: CERT-UA 10. 7. 2025, phishing na výkonné orgány, Python, Qwen2.5-Coder-32B-Instruct cez Hugging Face, APT28 so strednou istotou; MITRE S9035 – prvý známy malvér s LLM v útoku. [The Hacker News, BleepingComputer]
+- Microsoft a OpenAI 14. 2. 2024: Forest Blizzard (APT28), Charcoal a Salmon Typhoon, Emerald Sleet, Crimson Sandstorm; „nijaké významné útoky“. 
+- Big Sleep: Google 7/2025, CVE-2025-6965 (SQLite pred 3.50.2), „prvý raz agent AI priamo zmaril pokus o zneužitie“. [SecurityWeek]
+- Willow: Google 9. 12. 2024, 105 qubitov, oprava chýb pod prahom; Gidney arXiv:2505.15917 (21. 5. 2025): RSA-2048 pod milión qubitov, pod týždeň; 2019 – 20 mil. qubitov.
+- Biden a Mission: Impossible: Bruce Reed pre AP (koniec októbra 2023), nariadenie 30. 10. 2023. [Fortune, CSM]
+- Plán EÚ: „A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography“, 23. 6. 2025.

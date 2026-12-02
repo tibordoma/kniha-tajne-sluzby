@@ -56,7 +56,7 @@
     slnko(x0, y0 + 1.5, [poludnie \ asi 12:30])
     slnko(x0 - 2.3, y0 + 1.1, [popoludní \ asi 15:30])
     _na(x0 - 2.95, y0 - 1.25, box(width: 1.6cm, _popis([tieň ráno \ (na západ)])))
-    _na(x0 - 0.6, y0 - 1.95, box(width: 1.2cm, _popis([na poludnie \ (na sever)], zarovnaj: center)))
+    _na(x0 - 0.8, y0 - 1.6, box(width: 1.6cm, _popis([na poludnie \ (na sever)], zarovnaj: center)))
     _na(x0 + 1.45, y0 - 1.25, box(width: 1.7cm, _popis([popoludní \ (na východ)])))
     // --- pohľad zboku ---
     let zx = 6.9

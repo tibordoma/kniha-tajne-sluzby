@@ -16,3 +16,4 @@ AI (od autora 2026-11-29): 37-10 svadba (muž s telefónom), 37-11 dispečer na 
 Podkapitoly: Červ z Bieloruska (pojem PLC a SCADA, fotka S7-300) · Olympijské hry (Ako to funguje + schéma `schema-stuxnet`, karta Stuxnet, Čo by ste usúdili, mýtus) · Zbraň, ktorá sa vráti · Tma na Ukrajine · Vojna v sieti (Medzitým kataster) · Čo je kybernetická zbraň (film Zero Days + seriál Zero Day).
 Most von → kap. 38: útočníkov odhaľujú aj súkromní výskumníci a nadšenci z verejných stôp (MH17, otrávený disident). Kap. 38 neopakovať.
 Verdikt: čaká na autora.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-37]] (hlas sprievodcu, menej kroniky).

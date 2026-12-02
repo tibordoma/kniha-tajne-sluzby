@@ -3,7 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from mapy import Mapa, CERVENA, TMAVA, KOREN
 
-SIVA = "#8A8A8A"
+SIVA = "#6E6E6E"
 m = Mapa("+proj=lcc +lat_1=40 +lat_2=50 +lon_0=8 +lat_0=45 +datum=WGS84", (-10.5, 34.8, 28.5, 54.5), velkost=(16, 11.5))
 m.podklad()
 # 1939: Varšava → Rumunsko → Bukurešť → Paríž

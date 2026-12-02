@@ -19,3 +19,4 @@ Epilóg (typst/kapitoly/epilog.typ, chapter-nonum): Dvaja beduíni – päť ot�
 Fotky Petra Shora (ICTP, CC BY 3.0) a IBM Quantum System One (Brainandforce, CC BY 4.0) poslal autor; AI 40-11 (kvantový počítač) na želanie autora vyradená do raw/obrazky-stare.
 Na overenie pri kontrole časti: podrobnosti falošného videa Zelenského; Arup – počiatočné podozrenie zamestnanca; Maven (petícia, rok 2018); výhrady odborníkov k správe Anthropicu (chýbajúce technické stopy); plán EÚ z júna 2025; NCSC; „Odplata – prvá časť“ ako slovenský názov.
 Verdikt: čaká na autora.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-40]] (hlas sprievodcu, menej kroniky).

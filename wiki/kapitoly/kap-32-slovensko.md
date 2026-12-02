@@ -16,3 +16,4 @@ AI (2026-11-28): 32-10 Tiergarten (únos do dodávky, bežec v diaľke), 32-11 v
 **Mená:** Gorila podľa rozhodnutia 2026-11-28 (Malchárek ako minister a obvinený, Haščák pri vyjadrení a spore o spis, Kočner – súdne odsúdený); Kaliňák nemenovaný (pri únose nijaké súdne zistenie, obvinenia v kauze zrušené); analytik SIS len krycím menom; Pčolinský (neprávoplatne oslobodený), Aláč, Gašpar ako riaditelia.
 **Most von:** Snowden (jún 2013) → kap. 33 Veľké uši.
 **Fotky (od autora 2026-11-28):** 32-01 pozvánka na protest Gorila (Iswikinumber2, CC BY 3.0), 32-02 Airbus A319 OM-BYA (Anna Zvereva, CC BY-SA 2.0; ktoré lietadlo letelo 26. 7. 2017, pramene neuvádzajú), 32-03 Kleiner Tiergarten (Dguendel, CC BY 4.0), 32-04 Vajnorská 39 – sídlo SIS (Wizzard, CC BY-SA 4.0). Hotel Pestana v Tiergartene nepoužitý – nie je overené, či je to hotel, pri ktorom došlo k únosu.
+- 2026-11-30: štýlová redakcia podľa [[kontroly/redakcia-6/kap-32]] (hlas sprievodcu, menej kroniky).
