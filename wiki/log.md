@@ -333,3 +333,4 @@
 - 2026-12-01 Rozhodnutie autora: podoba citácií z ukážky kap. 14 schválená; odkaz na Rhodesa v texte vypustený.
 - 2026-12-01 | Pramene C | kap. 21: 4 citácie (hellman1962, macdonald2001, singh2010, forsyth2015) → [[pramene/kap21-citacie]]; Časť IV hotová.
 - 2026-12-02 | Pramene C | kap. 9 – 13: 14 citácií, 13 nových záznamov v Literatúre → [[pramene/kap09-13-citacie]]. Kniha 645 strán.
+- 2026-12-02 | Pramene C | Časť II: kap. 8 + polmar1998; Crypto Museum rok 2015; kap. 5 – 7 bez zmeny. Úloha Časti III a II hotová.
