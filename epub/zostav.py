@@ -14,6 +14,7 @@ BUILD = 'epub/build'
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'epub/prisne-tajne-skuska.epub'
 OEBPS = os.path.join(BUILD, 'OEBPS')
 MAX_SIRKA = 1200          # px, fotografie
+MAX_VYSKA = 1600          # px, fotografie (výška obrazovky čítačky)
 PNG_SIRKA = 1400          # px, mapy a schémy
 NAZOV = 'Prísne tajné'
 PODTITUL = 'Dejiny špionáže, jej remesla a vynálezov'
@@ -91,8 +92,9 @@ for subor, _, uzly in casti:
                     pozadie.paste(im, mask=im.split()[-1]); im = pozadie
                 else:
                     im = im.convert('RGB')
-                if im.width > MAX_SIRKA:
-                    im = im.resize((MAX_SIRKA, round(im.height * MAX_SIRKA / im.width)), Image.LANCZOS)
+                mierka = min(1.0, MAX_SIRKA / im.width, MAX_VYSKA / im.height)
+                if mierka < 1.0:
+                    im = im.resize((round(im.width * mierka), round(im.height * mierka)), Image.LANCZOS)
                 meno = nove_meno(subor, 'jpg')
                 im.save(os.path.join(OEBPS, meno), 'JPEG', quality=80, optimize=True, progressive=False)
             nove = soup.new_tag('img', src=meno, alt=alt_z_popisu(fig))

@@ -35,7 +35,7 @@ r = ['#import "/epub/epub-styl.typ": *', '#show: epub-pravidla', '']
 def kapitola(n):
     return [f'#_nonum.update(false)', f'#counter(heading).update({n - 1})',
             '#counter(figure.where(kind: image)).update(0)', '#counter(figure.where(kind: "mapa")).update(0)',
-            '#counter(figure.where(kind: table)).update(0)',
+            '#counter(figure.where(kind: table)).update(0)', '#counter("vyskusajte-si").update(0)',
             f'#include "/typst/_epub_kap/ch{n:02d}.typ"', f'#riesenia-kapitoly({n})', '']
 
 if kapitoly_len:

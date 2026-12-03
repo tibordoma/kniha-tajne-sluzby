@@ -340,3 +340,4 @@
 - 2026-12-02 | D4 sadzba | delenie mien, plávajúce mapy a rámčeky, str. 79 → [[kontroly/kniha-plan-kontroly]]. 645 strán.
 - 2026-12-03 | EPUB | skúšobný EPUB kap. 9 a 26 (epub/), epubcheck bez chýb → [[kontroly/epub]].
 - 2026-12-03 | EPUB | predložky (nezlomiteľná medzera), časti, Predhovor, Slovník; priebežný EPUB Časť I.
+- 2026-12-03 | EPUB | Časť II: číslovanie úloh od 1 v každej kapitole (oprava), fotky max. 1600 px na výšku; čísla obrázkov a úloh zhodné s PDF.
