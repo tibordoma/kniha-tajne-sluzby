@@ -5,3 +5,4 @@ __pycache__/
 epub/build/
 typst/_epub_kap/
 *.epub
+epub/obalka-nahlad.jpg
