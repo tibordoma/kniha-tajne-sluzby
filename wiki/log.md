@@ -341,3 +341,4 @@
 - 2026-12-03 | EPUB | skúšobný EPUB kap. 9 a 26 (epub/), epubcheck bez chýb → [[kontroly/epub]].
 - 2026-12-03 | EPUB | predložky (nezlomiteľná medzera), časti, Predhovor, Slovník; priebežný EPUB Časť I.
 - 2026-12-03 | EPUB | Časť II: číslovanie úloh od 1 v každej kapitole (oprava), fotky max. 1600 px na výšku; čísla obrázkov a úloh zhodné s PDF.
+- 2026-12-03 | EPUB | Časť III: 127 obrázkov a úlohy zhodné s PDF, epubcheck bez chýb (20,5 MB).
