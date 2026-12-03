@@ -18,6 +18,7 @@ PNG_SIRKA = 1400          # px, mapy a schémy
 NAZOV = 'Prísne tajné'
 PODTITUL = 'Dejiny špionáže, jej remesla a vynálezov'
 AUTOR = 'Erik Kučera'
+POZNAMKA = sys.argv[2] if len(sys.argv) > 2 else ''
 
 # ---- 1. Typst → HTML -------------------------------------------------
 h, warn = typst.compile_with_warnings(os.path.join(BUILD, 'kniha.typ'), root='.', format='html',
@@ -37,6 +38,14 @@ for uzol in list(body.children):
         if 'kapitola' in trieda:
             n = int(re.search(r'\d+', uzol.find(class_='kap-cislo').get_text()).group())
             casti.append((f'kap{n:02d}.xhtml', uzol, [uzol]))
+        elif 'cast' in trieda:
+            rim = uzol.find(class_='cast-cislo').get_text().split()[-1]
+            casti.append((f'cast-{rim.lower()}.xhtml', uzol, [uzol]))
+        elif 'nonum' in trieda:
+            meno = 'epilog' if 'Epilóg' in uzol.get_text() else 'predhovor'
+            casti.append((f'{meno}.xhtml', uzol, [uzol]))
+        elif 'slovnik' in trieda:
+            casti.append(('slovnik.xhtml', uzol, [uzol]))
         else:
             casti.append(('literatura.xhtml', uzol, [uzol]))
     elif casti:
@@ -131,7 +140,34 @@ if svg_na_vykreslenie:
 _styl = open('typst/styl.typ', encoding='utf-8').read()
 _m = re.search(r'show regex\("\\\\b\(((?:Dahl|[^)])*)\)\\\\w\*"\)', _styl)
 NEDELIT = re.compile(r'\b(?:' + _m.group(1) + r')\w*|\b[A-ZÁČĎÉÍĽŇÓŠŤÚÝŽ]{6,}\b') if _m else None
+# Slovenské pravidlá zalomenia ako v PDF (predlozky-sk v styl.typ):
+# jednopísmenová predložka/spojka, radová číslovka, „s. 251“, rozsah rokov.
+NBSP, WJ = ' ', '⁠'
+def nezlomit(s):
+    s = re.sub(r'(?<!\w)([aiksvzouAIKSVZOU]) ', r'\1' + NBSP, s)
+    s = re.sub(r'(\d+\.) (?=\S)', r'\1' + NBSP, s)
+    s = re.sub(r'(?<!\w)([sS]\.) (\d)', r'\1' + NBSP + r'\2', s)
+    s = re.sub(r'(\d)[  ]–[  ](\d)', r'\1' + NBSP + '–' + WJ + NBSP + r'\2', s)
+    return s
+NEZALAMOVAT = re.compile(r'CC[  ]BY(?:-NC)?(?:-ND)?(?:-SA)?[  ]\d\.\d|Pas-de-Calais|Redl-Zipfe|Wu-tai|Fu-čou|Curie-Skłodowsk\w*|Sun-c\b')
+
 def nedelit(uzol):
+    for t in list(uzol.find_all(string=True)):
+        if t.parent.name in ('script', 'style'): continue
+        s2 = nezlomit(str(t))
+        if s2 != str(t):
+            n = NavigableString(s2); t.replace_with(n); t = n
+    for t in list(uzol.find_all(string=True)):
+        s = str(t)
+        zhody = list(NEZALAMOVAT.finditer(s))
+        if not zhody: continue
+        posl = 0
+        for m in zhody:
+            if m.start() > posl: t.insert_before(NavigableString(s[posl:m.start()]))
+            sp = soup.new_tag('span', attrs={'class': 'nowrap'}); sp.string = m.group(0)
+            t.insert_before(sp); posl = m.end()
+        if posl < len(s): t.insert_before(NavigableString(s[posl:]))
+        t.extract()
     if NEDELIT is None: return
     for t in list(uzol.find_all(string=True)):
         if t.parent.name in ('script', 'style', 'span') and 'nodel' in (t.parent.get('class') or []): continue
@@ -216,10 +252,14 @@ def obsah_html(uzly):
 
 spine, toc = [], []
 for subor, h1, uzly in casti:
-    if subor == 'literatura.xhtml':
-        titul = 'Literatúra'
-    else:
+    if subor.startswith('kap'):
         titul = h1.find(class_='kap-cislo').get_text() + ': ' + h1.find(class_='kap-nazov').get_text()
+        uroven = 1 if any(s.startswith('cast-') for s, _, _ in casti) else 0
+    elif subor.startswith('cast-'):
+        titul = h1.find(class_='cast-cislo').get_text() + ': ' + h1.find(class_='cast-nazov').get_text()
+        uroven = 0
+    else:
+        titul = h1.get_text(); uroven = 0
     # kotvy pre podkapitoly v obsahu
     podkap = []
     for i, h2 in enumerate([u for u in uzly if getattr(u, 'name', None) == 'h2']):
@@ -227,13 +267,13 @@ for subor, h1, uzly in casti:
         podkap.append((h2['id'], h2.get_text()))
     h1['id'] = subor[:-6]
     open(os.path.join(OEBPS, subor), 'w', encoding='utf-8').write(xhtml(titul, obsah_html(uzly)))
-    spine.append(subor); toc.append((subor, titul, podkap))
+    spine.append(subor); toc.append((subor, titul, podkap, uroven))
 
 # Titulná strana a obálka
 open(os.path.join(OEBPS, 'titul.xhtml'), 'w', encoding='utf-8').write(xhtml(NAZOV,
     f'<div class="titul"><p class="titul-nazov">{NAZOV}</p><p class="titul-podtitul">{PODTITUL}</p>'
-    f'<p class="titul-autor">{AUTOR}</p><p class="titul-poznamka">Skúšobná elektronická verzia: '
-    f'{", ".join(t[1].split(":")[0] for t in toc if t[0] != "literatura.xhtml")}</p></div>'))
+    f'<p class="titul-autor">{AUTOR}</p>'
+    + ('' if POZNAMKA == '' else f'<p class="titul-poznamka">{POZNAMKA}</p>') + '</div>'))
 obalka = os.path.join(BUILD, 'obalka.jpg')
 _png = typst.compile('epub/obalka.typ', root='.', format='png', ppi=288, font_paths=['/root/.fonts'])
 if isinstance(_png, list): _png = _png[0]
@@ -246,30 +286,41 @@ if ma_obalku:
 shutil.copy('epub/epub.css', os.path.join(OEBPS, 'epub.css'))
 
 # Navigácia (EPUB 3) a NCX (staršie čítačky, Calibre)
-nav = ['<nav epub:type="toc" id="toc"><h1>Obsah</h1><ol>']
-for subor, titul, podkap in toc:
-    nav.append(f'<li><a href="{subor}">{htmlmod.escape(titul)}</a>')
-    if podkap:
-        nav.append('<ol>' + ''.join(f'<li><a href="{subor}#{i}">{htmlmod.escape(t)}</a></li>' for i, t in podkap) + '</ol>')
-    nav.append('</li>')
-nav.append('</ol></nav>')
+def strom():
+    # [(subor, titul, podkap, [deti])] -- kapitoly pod časťami
+    vysl = []
+    for subor, titul, podkap, uroven in toc:
+        if uroven == 1 and vysl and vysl[-1][0].startswith('cast-'):
+            vysl[-1][3].append((subor, titul, podkap, []))
+        else:
+            vysl.append((subor, titul, podkap, []))
+    return vysl
+def nav_li(subor, titul, podkap, deti):
+    s = f'<li><a href="{subor}">{htmlmod.escape(titul)}</a>'
+    vnut = ''.join(f'<li><a href="{subor}#{i}">{htmlmod.escape(t)}</a></li>' for i, t in podkap)
+    vnut += ''.join(nav_li(*d) for d in deti)
+    return s + (f'<ol>{vnut}</ol>' if vnut else '') + '</li>'
+nav = ['<nav epub:type="toc" id="toc"><h1>Obsah</h1><ol>' + ''.join(nav_li(*u) for u in strom()) + '</ol></nav>']
 nav.append('<nav epub:type="landmarks" hidden=""><ol>'
            + (f'<li><a epub:type="cover" href="obalka.xhtml">Obálka</a></li>' if ma_obalku else '')
-           + f'<li><a epub:type="bodymatter" href="{spine[0]}">Text</a></li>'
+                      + f'<li><a epub:type="bodymatter" href="{next(s for s in spine if s.startswith(("cast-", "kap")))}">Text</a></li>'
            + '<li><a epub:type="bibliography" href="literatura.xhtml">Literatúra</a></li></ol></nav>')
 open(os.path.join(OEBPS, 'nav.xhtml'), 'w', encoding='utf-8').write(xhtml('Obsah', ''.join(nav).replace('epub:type=', 'epub_type=')))
 
 ident = 'urn:uuid:' + str(uuid.uuid5(uuid.NAMESPACE_URL, 'prisne-tajne-epub'))
 ncx = []
 poc = 0
-for subor, titul, podkap in toc:
+def ncx_bod(subor, titul, podkap, deti, kotva=''):
+    global poc
     poc += 1
-    hlavny = f'<navPoint id="np{poc}" playOrder="{poc}"><navLabel><text>{htmlmod.escape(titul)}</text></navLabel><content src="{subor}"/>'
-    vnor = ''
+    s = f'<navPoint id="np{poc}" playOrder="{poc}"><navLabel><text>{htmlmod.escape(titul)}</text></navLabel><content src="{subor}{kotva}"/>'
     for i, t in podkap:
-        poc += 1
-        vnor += f'<navPoint id="np{poc}" playOrder="{poc}"><navLabel><text>{htmlmod.escape(t)}</text></navLabel><content src="{subor}#{i}"/></navPoint>'
-    ncx.append(hlavny + vnor + '</navPoint>')
+        s += ncx_bod(subor, t, [], [], '#' + i)
+    for d in deti:
+        s += ncx_bod(*d)
+    return s + '</navPoint>'
+for u in strom():
+    ncx.append(ncx_bod(*u))
 open(os.path.join(OEBPS, 'toc.ncx'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="utf-8"?>\n<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">'
     f'<head><meta name="dtb:uid" content="{ident}"/></head><docTitle><text>{NAZOV}</text></docTitle>'

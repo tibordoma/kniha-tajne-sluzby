@@ -14,6 +14,13 @@ Rozhodnutia autora (2026-12-03): hlavne Kindle (neskôr AZW3 cez Calibre) a Goog
 - Plávajúce rámčeky z PDF (`place`) stoja v EPUB na svojom mieste.
 - Číslovanie citácií v EPUB podľa poradia v EPUB (pri celej knihe zhodné s PDF).
 
+## Pravidlá zistené po častiach
+- Jednopísmenové predložky a spojky, radové číslovky, „s. 251“, rozsah rokov: nezlomiteľná medzera ako v PDF (zostav.py, nezlomit); licencie CC BY… a mená so spojovníkom v `span.nowrap`.
+- `grid` mimo obrázkov (šifrové tabuľky v úlohách, nomenklátor) sa vykreslí ako obrázok so šírkou textu PDF (453 pt); schémy v obrázkoch tiež.
+- `#align(` v kapitolách → `#epub-align(` (Typst v HTML zahodí align aj s obsahom).
+- Predhovor a Epilóg: `chapter-nonum` → nečíslovaný nadpis; Časť: vlastná stránka `cast-x.xhtml`; obsah vnorený podľa častí.
+
 ## Stav
 - 2026-12-03: skúšobný EPUB kap. 9 a 26 (4,5 MB, 24 obrázkov), epubcheck bez chýb. Čaká na skúšku autora na Kindli a v Play Knihách.
+- 2026-12-03: priebežný EPUB Predhovor + Časť I (4,9 MB, 33 obrázkov), epubcheck bez chýb; predložky opravené podľa autora.
 - Pred celou knihou doplniť: časti (Časť I – VI), Predhovor, Epilóg, Slovník špióna, obsah kapitoly (minitoc) vynechaný, `obrazky-vedla`, tabuľky v úzkom zobrazení (39.1), `video`.

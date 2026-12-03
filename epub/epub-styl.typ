@@ -22,6 +22,21 @@
 // V tlačenej knihe plávajúce rámčeky; v EPUB stoja na svojom mieste.
 #let place(..args) = args.pos().last()
 #let bez-prvej-zarazky(body) = body
+// Mriežky (šifrové tabuľky, nomenklátor) HTML nepozná -- mimo obrázkov sa
+// vykreslia ako obrázok; vnútri vykreslenej schémy ostávajú obyčajnou mriežkou.
+#let _sirka = 453pt   // šírka textu v PDF: vykreslené schémy a mriežky majú rovnaké rozmery
+#let grid(..args) = context {
+  if target() == "html" { html.frame(block(width: _sirka, std.grid(..args))) } else { std.grid(..args) }
+}
+// align HTML zahodí aj s obsahom -- priprav.py v kópiách kapitol mení
+// „#align(“ na „#epub-align(“: obsah sa ponechá (centrovaný).
+#let epub-align(..args) = context {
+  let obsah = args.pos().last()
+  if target() == "html" {
+    let kde = if args.pos().len() > 1 { args.pos().first() } else { left }
+    if kde == center or kde == center + horizon { html.elem("div", attrs: (class: "stred"), obsah) } else { obsah }
+  } else { std.align(..args) }
+}
 #let minitoc = none
 
 // ---- Rámčeky --------------------------------------------------------
@@ -182,7 +197,43 @@
   )
 }
 
-#let slovnik-spiona = none
+// Nečíslovaná kapitola (Predhovor, Epilóg) a popisy -- v EPUB stačí stav.
+#let _nonum = state("epub-nonum", false)
+#let chapter-nonum(body) = { _nonum.update(true); body }
+#let popisy-sk(body) = body
+
+// Slovník špióna: heslá zo všetkých kapitol, slovenská abeceda (ako v PDF).
+#let _poradie = "a b c č d e f g h ch i j k l m n o p q r s š t u v w x y z ž".split(" ")
+#let _zaklad = (
+  "á": "a", "ä": "a", "ď": "d", "é": "e", "ě": "e", "í": "i", "ĺ": "l", "ľ": "l",
+  "ň": "n", "ó": "o", "ô": "o", "ö": "o", "ŕ": "r", "ť": "t", "ú": "u", "ü": "u", "ý": "y",
+)
+#let _kluc-sk(slovo) = {
+  let z = lower(slovo).clusters()
+  let o = slovo.clusters()
+  let out = ""
+  let i = 0
+  while i < z.len() {
+    let c = z.at(i)
+    if c == "c" and i + 1 < z.len() and z.at(i + 1) == "h" and not (o.at(i) == "C" and o.at(i + 1) == "H") { c = "ch"; i += 1 }
+    let c = _zaklad.at(c, default: c)
+    let k = _poradie.position(x => x == c)
+    out += if k == none { "99" } else if k < 10 { "0" + str(k) } else { str(k) }
+    i += 1
+  }
+  out + "|" + lower(slovo)
+}
+#let slovnik-spiona = context {
+  let videne = ()
+  let hesla = ()
+  for m in query(<slovnik-heslo>) {
+    let h = lower(m.value.heslo)
+    if h not in videne { videne.push(h); hesla.push(m) }
+  }
+  for m in hesla.sorted(key: m => _kluc-sk(m.value.heslo)) {
+    html.elem("p", attrs: (class: "heslo"))[#strong(m.value.heslo) – #m.value.text]
+  }
+}
 #let zoznam-map = none
 
 // ---- Pravidlá pre celý dokument (volá epub/kniha.typ) -----------------
@@ -201,7 +252,7 @@
   }
   // Obrázok, mapa, schéma: <figure> s popisom; schéma (nie obrázok) ako vykreslený rámec.
   show figure: it => {
-    let telo = if it.kind == table { it.body } else if it.body.func() == image { it.body } else { html.frame(it.body) }
+    let telo = if it.kind == table { it.body } else if it.body.func() == image { it.body } else { html.frame(block(width: _sirka, it.body)) }
     let cislo = context it.counter.display(it.numbering)
     html.elem("figure", attrs: (class: "obr " + if type(it.kind) == str { it.kind } else { repr(it.kind) }), {
       telo
@@ -211,10 +262,16 @@
     })
   }
   // Kapitola: „Kapitola N“ nad názvom; podkapitoly s číslom N.M.
-  show heading.where(level: 1): it => html.elem("h1", attrs: (class: "kapitola"), {
-    html.elem("span", attrs: (class: "kap-cislo"), context [Kapitola #counter(heading).display("1")])
-    html.elem("span", attrs: (class: "kap-nazov"), it.body)
-  })
+  show heading.where(level: 1): it => context {
+    if _nonum.get() {
+      html.elem("h1", attrs: (class: "nonum"), html.elem("span", attrs: (class: "kap-nazov"), it.body))
+    } else {
+      html.elem("h1", attrs: (class: "kapitola"), {
+        html.elem("span", attrs: (class: "kap-cislo"))[Kapitola #counter(heading).display("1")]
+        html.elem("span", attrs: (class: "kap-nazov"), it.body)
+      })
+    }
+  }
   show heading.where(level: 2): it => html.elem("h2", context [#counter(heading).display("1.1") #it.body])
   show heading.where(level: 3): it => html.elem("h3", it.body)
   body

@@ -74,3 +74,13 @@ div.obalka img { max-width: 100%; max-height: 100%; }
 
 /* Mená a šifrové reťazce sa nedelia */
 span.nodel { hyphens: none; -webkit-hyphens: none; }
+span.nowrap { white-space: nowrap; }
+
+/* Časti, nečíslované kapitoly, slovník */
+h1.cast { page-break-before: always; margin-top: 35%; text-align: center; font-weight: bold; }
+h1.cast .cast-cislo { display: block; font-size: 0.8em; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.6em; }
+h1.cast .cast-nazov { display: block; font-size: 1.3em; }
+h1.nonum, h1.slovnik { page-break-before: always; margin: 2em 0 1.5em; font-size: 1.4em; border-bottom: 1px solid #000; padding-bottom: 0.3em; }
+p.heslo { text-indent: -1em; margin: 0 0 0.6em 1em; text-align: left; }
+div.stred { text-align: center; margin: 0.6em 0; } div.stred p { text-align: center; text-indent: 0; }
+img { max-width: 100%; height: auto; }
