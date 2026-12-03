@@ -23,4 +23,8 @@ Rozhodnutia autora (2026-12-03): hlavne Kindle (neskôr AZW3 cez Calibre) a Goog
 ## Stav
 - 2026-12-03: skúšobný EPUB kap. 9 a 26 (4,5 MB, 24 obrázkov), epubcheck bez chýb. Čaká na skúšku autora na Kindli a v Play Knihách.
 - 2026-12-03: priebežný EPUB Predhovor + Časť I (4,9 MB, 33 obrázkov), epubcheck bez chýb; predložky opravené podľa autora.
-- Pred celou knihou doplniť: časti (Časť I – VI), Predhovor, Epilóg, Slovník špióna, obsah kapitoly (minitoc) vynechaný, `obrazky-vedla`, tabuľky v úzkom zobrazení (39.1), `video`.
+- 2026-12-03: celá kniha `epub/prisne-tajne.epub` (36,7 MB, 331 obrázkov, 60 máp a schém ako PNG), epubcheck bez chýb; 330 obrázkov/máp/tabuliek a 11 úloh zhodných s PDF (`epub/porovnaj.py`), čísla citácií zhodné s PDF, Literatúra 168 položiek (aj necitované).
+- Doplnené po častiach: číslovanie úloh od 1 v každej kapitole; fotky max. 1 100 × 1 500 px, JPEG 75; mapy a schémy PNG s paletou 256 farieb; široké tabuľky s dlhým textom (28.1, 28.2, 32.1, 39.1) ako zoznam riadkov; Predhovor a Epilóg bez čísel podkapitol; opravy štýlu citácií ako v main.typ.
+- Zostavenie celej knihy: `python3 -I epub/priprav.py 1 2 3 4 5 6 && python3 -I epub/zostav.py epub/prisne-tajne.epub`.
+- Otvorené: skúška autora na Kindli (vyskakovacie riešenia, AZW3 vs. Send to Kindle) a v Play Knihách.
+- Pôvodne plánované doplniť (hotové): časti (Časť I – VI), Predhovor, Epilóg, Slovník špióna, obsah kapitoly (minitoc) vynechaný, `obrazky-vedla`, tabuľky v úzkom zobrazení (39.1), `video`.

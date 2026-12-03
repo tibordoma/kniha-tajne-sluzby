@@ -78,3 +78,6 @@ Automatická kontrola PDF (pdfplumber, pypdf) a vizuálna kontrola sporných str
 - Pokus o plávajúcu schému Enigmy (kap. 9) spôsobil, že dokument nekonvergoval (nestabilné čísla strán) – vrátené.
 - Ostáva (prijateľné): rámček Zhrnutie na novej strane na konci šiestich kapitol (str. 27, 162, 327, 365, 454, 567), medzera asi 30 % na str. 133 (karta Enigmy a schéma) a 390.
 Kniha 645 strán, bez varovaní.
+
+## Výsledok D5 – EPUB (2026-12-03)
+Celá kniha ako EPUB 3 (`epub/prisne-tajne.epub`, 36,7 MB), čiernobiely štýl, riešenia úloh ako vyskakovacie poznámky, obálka 1 600 × 2 560 px; epubcheck bez chýb, čísla obrázkov, úloh a citácií zhodné s PDF. Postup a pravidlá: [[kontroly/epub]].

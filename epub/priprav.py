@@ -52,6 +52,7 @@ else:
 r += ['#_nonum.update(true)',
       '#html.elem("h1", attrs: (class: "slovnik"))[Slovník špióna]', '#slovnik-spiona', '',
       '#html.elem("h1", attrs: (class: "literatura"))[Literatúra]',
+      '#show bibliography: it => { show "..)": ".)"; show "?.": "?"; it }',
       '#bibliography("/typst/literatura.bib", style: "/typst/iso690-numeric-kniha.csl", title: none, full: '
       + ('true' if casti == [1, 2, 3, 4, 5, 6] else 'false') + ')']
 open('epub/build/kniha.typ', 'w', encoding='utf-8').write('\n'.join(r) + '\n')

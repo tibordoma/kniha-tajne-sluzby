@@ -84,3 +84,10 @@ h1.nonum, h1.slovnik { page-break-before: always; margin: 2em 0 1.5em; font-size
 p.heslo { text-indent: -1em; margin: 0 0 0.6em 1em; text-align: left; }
 div.stred { text-align: center; margin: 0.6em 0; } div.stred p { text-align: center; text-indent: 0; }
 img { max-width: 100%; height: auto; }
+
+/* Široké tabuľky ako zoznam riadkov */
+div.tab-zoznam { margin: 0.6em 0; }
+div.tab-riadok { margin: 0 0 0.7em; padding-bottom: 0.5em; border-bottom: 1px solid #000; }
+div.tab-riadok p { text-indent: 0; text-align: left; margin: 0 0 0.2em; }
+span.tab-hlav { font-weight: bold; font-size: 0.9em; }
+nav ol { list-style-type: none; padding-left: 1em; margin: 0; } nav li { margin: 0.2em 0; }

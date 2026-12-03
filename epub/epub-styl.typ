@@ -272,7 +272,9 @@
       })
     }
   }
-  show heading.where(level: 2): it => html.elem("h2", context [#counter(heading).display("1.1") #it.body])
+  show heading.where(level: 2): it => html.elem("h2", context {
+    if _nonum.get() { it.body } else [#counter(heading).display("1.1") #it.body]
+  })
   show heading.where(level: 3): it => html.elem("h3", it.body)
   body
 }

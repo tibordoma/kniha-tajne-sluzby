@@ -13,8 +13,8 @@ KOREN = os.getcwd()
 BUILD = 'epub/build'
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'epub/prisne-tajne-skuska.epub'
 OEBPS = os.path.join(BUILD, 'OEBPS')
-MAX_SIRKA = 1200          # px, fotografie
-MAX_VYSKA = 1600          # px, fotografie (výška obrazovky čítačky)
+MAX_SIRKA = 1100          # px, fotografie
+MAX_VYSKA = 1500          # px, fotografie (výška obrazovky čítačky)
 PNG_SIRKA = 1400          # px, mapy a schémy
 NAZOV = 'Prísne tajné'
 PODTITUL = 'Dejiny špionáže, jej remesla a vynálezov'
@@ -96,7 +96,7 @@ for subor, _, uzly in casti:
                 if mierka < 1.0:
                     im = im.resize((round(im.width * mierka), round(im.height * mierka)), Image.LANCZOS)
                 meno = nove_meno(subor, 'jpg')
-                im.save(os.path.join(OEBPS, meno), 'JPEG', quality=80, optimize=True, progressive=False)
+                im.save(os.path.join(OEBPS, meno), 'JPEG', quality=75, optimize=True, progressive=False)
             nove = soup.new_tag('img', src=meno, alt=alt_z_popisu(fig))
             img.replace_with(nove)
         for svg in uzol.find_all('svg'):
@@ -135,6 +135,8 @@ if svg_na_vykreslenie:
                           min(im.width, bbox[2] + okraj), min(im.height, bbox[3] + okraj)))
         if im.width > PNG_SIRKA:
             im = im.resize((PNG_SIRKA, round(im.height * PNG_SIRKA / im.width)), Image.LANCZOS)
+        # mapy a schémy majú málo farieb: paleta 256 farieb (bez rozptylu) zmenší súbor
+        im = im.quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
         im.save(os.path.join(OEBPS, meno), 'PNG', optimize=True)
 
 # ---- 4. Úpravy HTML -----------------------------------------------------
@@ -192,6 +194,30 @@ def nedelit(uzol):
 for subor, _, uzly in casti:
     for uzol in uzly:
         if not hasattr(uzol, 'find_all'): continue
+        # Široké tabuľky s dlhým textom (3+ stĺpce) -> zoznam riadkov (úzka obrazovka čítačky)
+        for tab in uzol.find_all('table'):
+            riadky = tab.find_all('tr')
+            if not riadky: continue
+            hlav = [c.get_text(' ', strip=True) for c in riadky[0].find_all(['th', 'td'])]
+            ma_hlavicku = bool(riadky[0].find('th'))
+            telo = riadky[1:] if ma_hlavicku else riadky
+            najdlhsia = max((len(c.get_text(' ', strip=True)) for r in telo for c in r.find_all(['td', 'th'])), default=0)
+            if len(hlav) < 3 or najdlhsia <= 70: continue
+            zoznam = soup.new_tag('div', attrs={'class': 'tab-zoznam'})
+            for r in telo:
+                bunky = r.find_all(['td', 'th'])
+                blok = soup.new_tag('div', attrs={'class': 'tab-riadok'})
+                for i, c in enumerate(bunky):
+                    pp = soup.new_tag('p', attrs={'class': 'tab-prvy' if i == 0 else 'tab-bunka'})
+                    if i == 0:
+                        s = soup.new_tag('strong'); s.extend(list(c.contents)); pp.append(s)
+                    else:
+                        if ma_hlavicku and i < len(hlav):
+                            h = soup.new_tag('span', attrs={'class': 'tab-hlav'}); h.string = hlav[i] + ': '; pp.append(h)
+                        pp.extend(list(c.contents))
+                    blok.append(pp)
+                zoznam.append(blok)
+            tab.replace_with(zoznam)
         # „10. septembra“ na začiatku poľa Typst chápe ako číslovaný zoznam
         for ol in uzol.find_all('ol'):
             lis = ol.find_all('li', recursive=False)
@@ -273,7 +299,7 @@ for subor, h1, uzly in casti:
 
 # Titulná strana a obálka
 open(os.path.join(OEBPS, 'titul.xhtml'), 'w', encoding='utf-8').write(xhtml(NAZOV,
-    f'<div class="titul"><p class="titul-nazov">{NAZOV}</p><p class="titul-podtitul">{PODTITUL}</p>'
+    f'<div class="titul"><p class="titul-nazov">{NAZOV}</p><p class="titul-podtitul">{nezlomit(PODTITUL)}</p>'
     f'<p class="titul-autor">{AUTOR}</p>'
     + ('' if POZNAMKA == '' else f'<p class="titul-poznamka">{POZNAMKA}</p>') + '</div>'))
 obalka = os.path.join(BUILD, 'obalka.jpg')
