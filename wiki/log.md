@@ -338,3 +338,4 @@
 - 2026-12-02 | Pramene C | Časť VI: 26 citácií v kap. 31 – 40 (súdy, úradné správy, výskum) → [[pramene/kap31-40-citacie]]. Kontrola C hotová. Kniha 647 strán.
 - 2026-12-02 | D3 | zoznam viet na poslednú kontrolu pred vydaním → [[kontroly/aktualnost-pred-vydanim]]; U-2 v kap. 27 opravené.
 - 2026-12-02 | D4 sadzba | delenie mien, plávajúce mapy a rámčeky, str. 79 → [[kontroly/kniha-plan-kontroly]]. 645 strán.
+- 2026-12-03 | EPUB | skúšobný EPUB kap. 9 a 26 (epub/), epubcheck bez chýb → [[kontroly/epub]].
